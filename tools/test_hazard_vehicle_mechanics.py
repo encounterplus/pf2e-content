@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from hazard_vehicle_mechanics import HAZARD_SUMMARIES, STRIKES, VEHICLE_SUMMARIES, link_condition_mentions, supplement
+from system_path import SYSTEM
 
 
 class HazardVehicleMechanicsTests(unittest.TestCase):
@@ -100,22 +101,22 @@ class HazardVehicleMechanicsTests(unittest.TestCase):
             ("hazard", ("data.stealthDC", "data.stealth", "data.description", "data.hp.bt", "data.immunities", "data.disable", "data.attacks", "data.abilities", "data.routine", "data.reset")),
             ("vehicle", ("data.price", "data.description", "data.hp.bt", "data.immunities", "data.space.long", "data.pilotingCheck", "data.collisionDamage", "data.abilities")),
         ):
-            view = json.loads((ROOT / f"views/{kind}.json").read_text())
-            html_view = (ROOT / f"views/{kind}.html").read_text()
-            form = json.loads((ROOT / f"forms/{kind}.json").read_text())
+            view = json.loads((SYSTEM / f"views/{kind}.json").read_text())
+            html_view = (SYSTEM / f"views/{kind}.html").read_text()
+            form = json.loads((SYSTEM / f"forms/{kind}.json").read_text())
             self.assertIn(f'{kind}-stats.md', json.dumps(view))
             # Default entities use the HTML renderer. The JSON view alone
             # must never count as a rendered-sheet regression test.
             self.assertIn(f'include "{kind}-stats.md"', html_view)
             self.assertIn('extends "base.html"', html_view)
             self.assertIn('include "footer.html"', html_view)
-            combined = (ROOT / f"views/partials/{kind}-stats.md").read_text() + json.dumps(form)
+            combined = (SYSTEM / f"views/partials/{kind}-stats.md").read_text() + json.dumps(form)
             for field in fields:
                 self.assertIn(field, combined)
 
     def test_scalar_immunities_use_native_text_list_controls(self) -> None:
         for kind in ("hazard", "vehicle"):
-            form = json.loads((ROOT / f"forms/{kind}.json").read_text())
+            form = json.loads((SYSTEM / f"forms/{kind}.json").read_text())
             controls = [field for section in form["sections"] for field in section.get("fields", [])
                         if field.get("attribute") == "data.immunities"]
             self.assertEqual(len(controls), 1, kind)
@@ -128,7 +129,7 @@ class HazardVehicleMechanicsTests(unittest.TestCase):
 
     def test_new_partials_use_balanced_supported_control_tags(self) -> None:
         for kind in ("hazard", "vehicle"):
-            content = (ROOT / f"views/partials/{kind}-stats.md").read_text()
+            content = (SYSTEM / f"views/partials/{kind}-stats.md").read_text()
             stack = []
             for tag in re.findall(r"{%\s*(\w+)[^%]*%}", content):
                 if tag in {"if", "for"}:

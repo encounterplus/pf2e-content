@@ -2,7 +2,7 @@
   {
     "id": "D5E39FE5-352E-549D-B636-067208ACDFE2",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "DCs by Level",
     "slug": "dcs-by-level-gm-core",
@@ -146,7 +146,7 @@
   {
     "id": "68318E76-F080-5B36-B8F7-988F4CA2FB10",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Spell Rank DCs",
     "slug": "spell-rank-dcs-gm-core",
@@ -226,7 +226,7 @@
   {
     "id": "CDB1D286-53FF-51BE-AD2F-A81382FEDB60",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Simple DCs",
     "slug": "simple-dcs-gm-core",
@@ -286,7 +286,7 @@
   {
     "id": "2DF2F786-9A96-589B-9F51-6256E1AF2E80",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "DC Adjustments",
     "slug": "dc-adjustments-gm-core",
@@ -361,7 +361,7 @@
   {
     "id": "CB7FE3D5-B7CC-531E-B960-09A995D075F0",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Creature Building — Attribute Modifiers",
     "slug": "creature-building-attribute-modifiers-gm-core",
@@ -598,7 +598,7 @@
   {
     "id": "CF79E86E-1848-5343-87A9-FCA9ACEB2180",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Creature Building — Perception",
     "slug": "creature-building-perception-gm-core",
@@ -866,7 +866,7 @@
   {
     "id": "3EF223A8-8733-5687-8063-DDFC3CCB1F46",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Creature Building — Skills",
     "slug": "creature-building-skills-gm-core",
@@ -1103,7 +1103,7 @@
   {
     "id": "92C57C19-318D-5425-8D2C-4B3BF5E375B8",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Creature Building — Armor Class",
     "slug": "creature-building-armor-class-gm-core",
@@ -1340,7 +1340,7 @@
   {
     "id": "E504BDB3-CD12-5339-B830-37C0CEF1517C",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Creature Building — Saving Throws",
     "slug": "creature-building-saving-throws-gm-core",
@@ -1608,7 +1608,7 @@
   {
     "id": "2776BDF6-7743-575F-A911-45F1A5A0E5BA",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Creature Building — Hit Points",
     "slug": "creature-building-hit-points-gm-core",
@@ -1814,7 +1814,7 @@
   {
     "id": "ED982A5B-C67B-5E6E-960B-18E970E702DA",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Creature Building — Resistances and Weaknesses",
     "slug": "creature-building-resistances-and-weaknesses-gm-core",
@@ -1989,7 +1989,7 @@
   {
     "id": "F65109CF-3406-53BD-AE42-1A4A3F6A510C",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Creature Building — Strike Attack Bonus",
     "slug": "creature-building-strike-attack-bonus-gm-core",
@@ -2226,7 +2226,7 @@
   {
     "id": "61AFF8CE-1E24-586B-9CFD-3FC420791D10",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Creature Building — Strike Damage",
     "slug": "creature-building-strike-damage-gm-core",
@@ -2463,7 +2463,7 @@
   {
     "id": "C123469E-B1E4-52D1-81EB-DF5A9DBCAB9C",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Creature Building — Spell DC and Attack",
     "slug": "creature-building-spell-dc-and-attack-gm-core",
@@ -2762,7 +2762,7 @@
   {
     "id": "EFCB2239-2C5C-51B7-8C61-EED460837FF9",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Creature Building — Area Damage",
     "slug": "creature-building-area-damage-gm-core",
@@ -2937,7 +2937,7 @@
   {
     "id": "CC796AC8-AC7A-5738-AA54-4DAAD9562E57",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Encounter XP Budget",
     "slug": "encounter-xp-budget-gm-core",
@@ -3007,7 +3007,7 @@
   {
     "id": "E48FECA1-61AB-5E8E-B85B-49098342D658",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Creature XP and Role",
     "slug": "creature-xp-and-role-gm-core",
@@ -3097,7 +3097,7 @@
   {
     "id": "CC9FD154-2B48-550C-A33D-E22570B8B6E7",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Party Treasure by Level",
     "slug": "party-treasure-by-level-gm-core",
@@ -3317,7 +3317,7 @@
   {
     "id": "09048A3A-1ED3-5E78-9793-564EC9196F95",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Environmental Damage",
     "slug": "environmental-damage-gm-core",
@@ -3373,7 +3373,7 @@
   {
     "id": "07C9248D-5DDD-5468-8170-5957F7391C91",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Environmental Features",
     "slug": "environmental-features-gm-core",
@@ -3581,7 +3581,7 @@
   {
     "id": "9AFCA875-9FD4-5689-B2AC-B7F55B81A0CF",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Material Hardness, HP, and BT",
     "slug": "material-hardness-hp-and-bt-gm-core",
@@ -3769,7 +3769,7 @@
   {
     "id": "5DC34D53-57AE-5533-8E3D-780258803E42",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Random Encounter Type",
     "slug": "random-encounter-type-gm-core",
@@ -3822,7 +3822,7 @@
   {
     "id": "787BB2BB-F41F-5282-A59D-598458ED6CC6",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Random Terrain Type",
     "slug": "random-terrain-type-gm-core",
@@ -3895,7 +3895,7 @@
   {
     "id": "5FF908FF-3354-5947-A010-AACE9378D8AD",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Random Terrain Feature",
     "slug": "random-terrain-feature-gm-core",
@@ -3952,7 +3952,7 @@
   {
     "id": "E2A9DF59-D7A0-5250-8BD4-A042084689C9",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Lesser Semiprecious Stones",
     "slug": "lesser-semiprecious-stones-gm-core",
@@ -4068,7 +4068,7 @@
   {
     "id": "8A8A9781-B350-5AAF-893E-91E4FCBFBA23",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Moderate Semiprecious Stones",
     "slug": "moderate-semiprecious-stones-gm-core",
@@ -4184,7 +4184,7 @@
   {
     "id": "A64DE586-D523-5654-AC1B-5457A39895DF",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Greater Semiprecious Stones",
     "slug": "greater-semiprecious-stones-gm-core",
@@ -4280,7 +4280,7 @@
   {
     "id": "2E0F2CE6-89B5-5F20-ADA3-540C914BC9B0",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Lesser Precious Stones",
     "slug": "lesser-precious-stones-gm-core",
@@ -4346,7 +4346,7 @@
   {
     "id": "D57BA9C2-9D96-5BCD-B226-C11643727557",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Moderate Precious Stones",
     "slug": "moderate-precious-stones-gm-core",
@@ -4412,7 +4412,7 @@
   {
     "id": "5ECE112F-882E-5355-B8C3-28574348214C",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Greater Precious Stones",
     "slug": "greater-precious-stones-gm-core",
@@ -4478,7 +4478,7 @@
   {
     "id": "95BF36C6-8681-532B-8464-B3F0EE29182F",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Minor Art Object",
     "slug": "minor-art-object-gm-core",
@@ -4624,7 +4624,7 @@
   {
     "id": "4E3D2B27-EF33-54DD-94BE-A2D55973DEA3",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Lesser Art Object",
     "slug": "lesser-art-object-gm-core",
@@ -4770,7 +4770,7 @@
   {
     "id": "16416940-B4CB-5116-9883-4FD257BA92BA",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Moderate Art Object",
     "slug": "moderate-art-object-gm-core",
@@ -4916,7 +4916,7 @@
   {
     "id": "CC0F5A26-D8EE-5C61-A805-975434A69620",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Greater Art Object",
     "slug": "greater-art-object-gm-core",
@@ -5062,7 +5062,7 @@
   {
     "id": "5151E587-2879-5DF6-A54F-F82D39418FE9",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Major Art Object",
     "slug": "major-art-object-gm-core",
@@ -5208,7 +5208,7 @@
   {
     "id": "93B552F7-AD07-591A-9206-874184084E13",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Madcap Top Effect",
     "slug": "madcap-top-effect-gm-core",

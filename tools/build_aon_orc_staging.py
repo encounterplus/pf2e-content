@@ -23,7 +23,7 @@ from typing import Any, Callable
 REPO = Path(__file__).resolve().parents[1]
 DEFAULT_INPUT = REPO / "reference" / "aon-orc-sources"
 DEFAULT_OUTPUT = REPO.parent / "structured-modules"
-SYSTEM = "pf2e-remaster"
+SYSTEM = "pf2e"
 SYSTEM_VERSION = "1.2.10"
 BUILD_DATE = "2026-09-09T00:00:00Z"
 NAMESPACE = uuid.UUID("bbb7d31f-bca6-4827-a517-6f8cad56a986")
@@ -1050,7 +1050,7 @@ def main() -> int:
             "system": SYSTEM,
             "systemVersion": SYSTEM_VERSION,
             "name": module_name,
-            "slug": f"pf2e-remaster-{module_id}",
+            "slug": f"pf2e-{module_id}",
             "category": "other",
             "descr": "Remaster rules and game mechanics for Encounter+.",
             "author": "Paizo Inc.; Encounter+ adaptation by Saharory and contributors",

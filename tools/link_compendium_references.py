@@ -319,8 +319,6 @@ def clean_label(value: str) -> str:
 def approved_source_ids() -> set[str]:
     sources = json.loads((REPO / "compendium" / "sources.json").read_text())
     result = {str(record["id"]) for record in sources}
-    ogl = json.loads((REPO / "compendium" / "ogl-sources.json").read_text())
-    result.update(str(record["id"]) for record in ogl)
     return result
 
 

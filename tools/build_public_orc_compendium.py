@@ -705,7 +705,7 @@ def sanitize_entity(entity: dict[str, Any], expected_kind: str) -> dict[str, Any
 
     result = scrub_tree(copy.deepcopy(entity))
     normalize_trait_arrays(result)
-    result["system"] = "pf2e-remaster"
+    result["system"] = "pf2e"
     result.setdefault("attributes", {})["license"] = "ORC-1.0a"
 
     if expected_kind in STRIP_TOP_LEVEL_DESCRIPTION:
@@ -785,7 +785,7 @@ This module is based on the following Licensed Material:
 If you use the Adapted Licensed Material in this module in your own published
 work, please credit it as follows:
 
-Pathfinder Second Edition Remaster system for Encounter+ community compendium
+Pathfinder 2E Remaster Content for Encounter+
 © 2026 Saharory and contributors.
 
 ## Reserved Material
@@ -861,7 +861,7 @@ This compendium is based on the following Licensed Material:
 If you use the Adapted Licensed Material in this compendium in your own
 published work, please credit it as follows:
 
-Pathfinder Second Edition Remaster system for Encounter+ community compendium
+Pathfinder 2E Remaster Content for Encounter+
 © 2026 Saharory and contributors.
 
 ## Reserved Material
@@ -940,10 +940,10 @@ def build_module(
     original_module = json.loads((source_dir / "module.json").read_text())
     module = {
         "id": original_module["id"],
-        "system": "pf2e-remaster",
+        "system": "pf2e",
         "systemVersion": original_module.get("systemVersion", "1.2.10"),
         "name": source["name"],
-        "slug": f"pf2e-remaster-{source['id']}",
+        "slug": f"pf2e-{source['id']}",
         "category": "other",
         "descr": "ORC-licensed game mechanics and functional rules text for Encounter+.",
         "author": "Paizo Inc.; Encounter+ adaptation by Saharory and contributors",
@@ -958,7 +958,7 @@ def build_module(
             {
                 "id": source["id"],
                 "name": source["name"],
-                "system": "pf2e-remaster",
+                "system": "pf2e",
                 "license": "ORC-1.0a",
                 "verification": source["verification"],
                 "counts": counts,

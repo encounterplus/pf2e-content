@@ -38,12 +38,8 @@ FOCUS_POINTS = re.compile(r"\b(\d+)\s+Focus Points?\b", re.I)
 ORDINAL = re.compile(r"\b(\d+)(?:st|nd|rd|th)\b", re.I)
 PAREN_RANK = re.compile(r"\((\d+)(?:st|nd|rd|th)\)", re.I)
 EXPECTED_DISPLAY_ONLY = {
-    ("crystal-strider-rage-of-elements", "Chromatic Ray (Release Light)"),
-    ("jann-shuyookh-rage-of-elements", "Wall of Water"),
     ("stone-lion-cub-monster-core-2", "Detect Alignment (At Will) (Evil Only)"),
-    ("tantriog-rage-of-elements", "Wall of Water"),
     ("urdefhan-tormentor-monster-core-2", "Daemonic Pact"),
-    ("wood-scamp-rage-of-elements", "Verdant Sprout"),
 }
 ABILITY_GRANTED_SPELL_QUALIFIERS = {"echo the past"}
 

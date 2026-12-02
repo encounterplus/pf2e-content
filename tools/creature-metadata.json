@@ -1,6 +1,6 @@
 {
   "stats": {
-    "creatures": 1477
+    "creatures": 1396
   },
   "creatures": {
     "aapoph-granitescale-monster-core": {
@@ -136,39 +136,6 @@
           "traits": [
             "range-increment-20",
             "unholy"
-          ]
-        }
-      ]
-    },
-    "abysium-horror-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "talican"
-      ],
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "resistances": {
-        "electricity": 10
-      },
-      "attacks": [
-        {
-          "name": "claw",
-          "type": "melee",
-          "traits": [
-            "reach-15"
-          ]
-        },
-        {
-          "name": "radioactive shrapnel",
-          "type": "ranged",
-          "traits": [
-            "brutal",
-            "propulsive",
-            "range-increment-60"
           ]
         }
       ]
@@ -1137,61 +1104,6 @@
         }
       ]
     },
-    "anemos-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "common",
-        "empyrean",
-        "sussuran"
-      ],
-      "languagesDetails": "truespeech",
-      "hpDetails": "regeneration 15 (deactivated by earthbane)",
-      "immunities": [
-        "Bleed",
-        "Electricity",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "resistances": {
-        "cold": 20
-      },
-      "movementOther": "swiftness",
-      "attacks": [
-        {
-          "name": "Thunderbolt",
-          "type": "melee",
-          "traits": [
-            "electricity",
-            "magical"
-          ]
-        },
-        {
-          "name": "Thunderbolt",
-          "type": "ranged",
-          "traits": [
-            "electricity",
-            "magical",
-            "thrown-30"
-          ]
-        },
-        {
-          "name": "Air Blast",
-          "type": "melee",
-          "traits": [
-            "agile",
-            "air",
-            "magical"
-          ]
-        }
-      ],
-      "loreSkills": [
-        {
-          "name": "Planar Lore",
-          "value": 33
-        }
-      ]
-    },
     "angelic-chorus-battlecry": {
       "senses": "Darkvision",
       "languages": [
@@ -1952,33 +1864,6 @@
       },
       "movementOther": "troop movement"
     },
-    "ardande-gardener-rage-of-elements": {
-      "senses": "Low-Light Vision",
-      "languages": [
-        "common",
-        "muan"
-      ],
-      "attacks": [
-        {
-          "name": "sickle",
-          "type": "melee",
-          "traits": [
-            "agile",
-            "finesse",
-            "trip"
-          ]
-        },
-        {
-          "name": "shortbow",
-          "type": "ranged",
-          "traits": [
-            "deadly-d10",
-            "range-increment-60"
-          ]
-        }
-      ],
-      "items": "[Shortbow](/item/shortbow-player-core), [Sickle](/item/sickle-player-core), [Glowing Lantern Fruit](/item/glowing-lantern-fruit-rage-of-elements)"
-    },
     "argorth-monster-core-2": {
       "senses": "Bloodsense (precise) 120 feet, Scent (imprecise) 60 feet",
       "languages": [],
@@ -2199,23 +2084,6 @@
         }
       ],
       "items": "Piggy Clod (6), [War Flail](/item/war-flail-player-core)"
-    },
-    "asp-of-grief-rage-of-elements": {
-      "senses": "Low-Light Vision, magnetic vision",
-      "languages": [
-        "common",
-        "empyrean",
-        "talican"
-      ],
-      "resistances": {
-        "physical": "10 (except Adamantine)"
-      },
-      "loreSkills": [
-        {
-          "name": "Psychology Lore",
-          "value": 19
-        }
-      ]
     },
     "assassin-npc-core": {
       "languages": [
@@ -2523,79 +2391,6 @@
           "value": 12
         }
       ]
-    },
-    "austral-the-south-wind-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "common",
-        "empyrean",
-        "sussuran"
-      ],
-      "languagesDetails": "truespeech",
-      "hpDetails": "regeneration 15 (deactivated by earthbane)",
-      "immunities": [
-        "Bleed",
-        "Electricity",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "resistances": {
-        "cold": 20
-      },
-      "movementOther": "swiftness",
-      "attacks": [
-        {
-          "name": "Thunderbolt",
-          "type": "melee",
-          "traits": [
-            "electricity",
-            "magical"
-          ]
-        },
-        {
-          "name": "Thunderbolt",
-          "type": "ranged",
-          "traits": [
-            "electricity",
-            "magical",
-            "thrown-30"
-          ]
-        },
-        {
-          "name": "Air Blast",
-          "type": "melee",
-          "traits": [
-            "agile",
-            "air",
-            "magical"
-          ]
-        }
-      ],
-      "loreSkills": [
-        {
-          "name": "Planar Lore",
-          "value": 33
-        }
-      ]
-    },
-    "avalanche-legion-rage-of-elements": {
-      "senses": "Darkvision, Tremorsense (imprecise) 60 feet",
-      "languages": [
-        "petran"
-      ],
-      "hpDetails": "16 squares Thresholds 160 (3 segments), 80 (2 segments)",
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "weaknesses": {
-        "area-damage": 10,
-        "splash-damage": 10
-      },
-      "movementOther": "earth glide, troop movement"
     },
     "avuncular-professor-npc-core": {
       "languages": [
@@ -3479,24 +3274,6 @@
         ]
       }
     },
-    "blustering-gale-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "sussuran"
-      ],
-      "hpDetails": "(16 squares); Thresholds 100 (3 segments), 50 (2 segments)",
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "weaknesses": {
-        "area-damage": 10,
-        "splash-damage": 10
-      },
-      "movementOther": "troop movement"
-    },
     "boar-monster-core": {
       "senses": "Low-Light Vision, Scent (imprecise) 30 feet",
       "languages": []
@@ -3682,42 +3459,6 @@
         }
       ]
     },
-    "boiling-spring-rage-of-elements": {
-      "senses": "Darkvision, steam vision",
-      "languages": [
-        "thalassic"
-      ],
-      "immunities": [
-        "Bleed",
-        "Fire",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "weaknesses": {
-        "cold": 15
-      },
-      "attacks": [
-        {
-          "name": "blistering fist",
-          "type": "melee",
-          "traits": [
-            "fire"
-          ]
-        },
-        {
-          "name": "heat wave",
-          "type": "ranged",
-          "traits": [
-            "fire",
-            "range-increment-50"
-          ]
-        }
-      ],
-      "abilityCategories": {
-        "Freeze and Shatter": "defensive"
-      }
-    },
     "bone-mother-npc-core": {
       "senses": "Low-Light Vision",
       "languages": [
@@ -3789,61 +3530,6 @@
         "kholo"
       ],
       "items": "[Dagger](/item/dagger-player-core) (2)"
-    },
-    "boreal-the-north-wind-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "common",
-        "empyrean",
-        "sussuran"
-      ],
-      "languagesDetails": "truespeech",
-      "hpDetails": "regeneration 15 (deactivated by earthbane)",
-      "immunities": [
-        "Bleed",
-        "Electricity",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "resistances": {
-        "cold": 20
-      },
-      "movementOther": "swiftness",
-      "attacks": [
-        {
-          "name": "Thunderbolt",
-          "type": "melee",
-          "traits": [
-            "electricity",
-            "magical"
-          ]
-        },
-        {
-          "name": "Thunderbolt",
-          "type": "ranged",
-          "traits": [
-            "electricity",
-            "magical",
-            "thrown-30"
-          ]
-        },
-        {
-          "name": "Air Blast",
-          "type": "melee",
-          "traits": [
-            "agile",
-            "air",
-            "magical"
-          ]
-        }
-      ],
-      "loreSkills": [
-        {
-          "name": "Planar Lore",
-          "value": 33
-        }
-      ]
     },
     "bosun-npc-core": {
       "languages": [
@@ -3925,35 +3611,6 @@
         }
       ]
     },
-    "brass-bastion-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [],
-      "immunities": [
-        "Bleed",
-        "Death Effects",
-        "Disease",
-        "Doomed",
-        "Drained",
-        "Fatigued",
-        "Fire",
-        "Healing",
-        "Mental",
-        "Nonlethal Attacks",
-        "Paralyzed",
-        "Poison",
-        "Sickened",
-        "Sleep",
-        "Spirit",
-        "Unconscious",
-        "Vitality",
-        "Void"
-      ],
-      "resistances": {
-        "physical": "15 (except Adamantine)",
-        "spells": "15 (except Water)"
-      },
-      "items": "[Falchion](/item/falchion-player-core)"
-    },
     "brimorak-monster-core": {
       "senses": "Darkvision, smoke vision",
       "languages": [
@@ -4005,53 +3662,6 @@
           "grab"
         ]
       }
-    },
-    "brochmaw-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "common",
-        "pyric"
-      ],
-      "immunities": [
-        "Bleed",
-        "Fire",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "weaknesses": {
-        "cold": 15
-      },
-      "attackEffects": {
-        "skewer": [
-          "improved-grab"
-        ],
-        "hot oil": [
-          "marinade"
-        ]
-      },
-      "attacks": [
-        {
-          "name": "skewer",
-          "type": "melee",
-          "traits": [
-            "reach-15"
-          ]
-        },
-        {
-          "name": "hot oil",
-          "type": "ranged",
-          "traits": [
-            "range-30-feet"
-          ]
-        }
-      ],
-      "loreSkills": [
-        {
-          "name": "Cooking Lore",
-          "value": 24
-        }
-      ]
     },
     "brontosaurus-monster-core": {
       "senses": "Low-Light Vision, Scent (imprecise) 30 feet",
@@ -4324,60 +3934,6 @@
         }
       ]
     },
-    "capritellix-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "talican"
-      ],
-      "languagesDetails": "plus one language for each of their mouths; telepathy 100 feet",
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "resistances": {
-        "electricity": 10,
-        "physical": "10 (except Adamantine)"
-      },
-      "attackEffects": {
-        "metal hand": [
-          "plentiful-metals",
-          "push"
-        ]
-      },
-      "attacks": [
-        {
-          "name": "metal hand",
-          "type": "melee",
-          "traits": [
-            "agile",
-            "finesse",
-            "magical",
-            "reach-15"
-          ]
-        },
-        {
-          "name": "eye beam",
-          "type": "ranged",
-          "traits": [
-            "electricity",
-            "magical",
-            "range-120-feet"
-          ]
-        }
-      ],
-      "loreSkills": [
-        {
-          "name": "Plane of Metal Lore",
-          "value": 30
-        }
-      ],
-      "abilityCategories": {
-        "Shift Mood": "offensive",
-        "Whirling Hands": "defensive"
-      }
-    },
     "captain-of-the-guard-npc-core": {
       "languages": [
         "common"
@@ -4456,25 +4012,6 @@
       },
       "abilityCategories": {
         "Headbutt": "defensive"
-      }
-    },
-    "carved-beast-rage-of-elements": {
-      "languages": [],
-      "acDetails": "(24 while Dug In)",
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "weaknesses": {
-        "axe-vulnerability": 5,
-        "fire": 10
-      },
-      "attackEffects": {
-        "statue": [
-          "knockdown"
-        ]
       }
     },
     "cassisian-monster-core": {
@@ -5564,26 +5101,6 @@
       ],
       "items": "[Hand Crossbow](/item/hand-crossbow-player-core), [Shortsword](/item/shortsword-player-core), [Thieves' Toolkit](/item/thieves-toolkit-player-core), [Spider Venom](/item/spider-venom-player-core-2) (2)"
     },
-    "coldmire-pond-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "thalassic"
-      ],
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "resistances": {
-        "fire": 10
-      },
-      "attackEffects": {
-        "clammy pseudopod": [
-          "grab"
-        ]
-      }
-    },
     "combat-engineer-npc-core": {
       "languages": [
         "common"
@@ -5636,32 +5153,6 @@
         }
       ],
       "items": "[Sickle](/item/sickle-player-core)"
-    },
-    "comozant-wyrd-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "sussuran"
-      ],
-      "immunities": [
-        "Disease",
-        "Electricity",
-        "Paralyzed",
-        "Poison",
-        "Precision"
-      ],
-      "resistances": {
-        "all-damage": "5 (except Force, Ghost Touch; double vs. Non Magical)"
-      },
-      "attacks": [
-        {
-          "name": "lightning lash",
-          "type": "ranged",
-          "traits": [
-            "electricity",
-            "range-30-feet"
-          ]
-        }
-      ]
     },
     "compsognathus-monster-core": {
       "senses": "Low-Light Vision, Scent (imprecise) 30 feet",
@@ -6523,39 +6014,6 @@
         "Wings Flat": "interaction"
       }
     },
-    "crystal-strider-rage-of-elements": {
-      "senses": "Darkvision, Tremorsense (imprecise) 60 feet",
-      "languages": [
-        "petran"
-      ],
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "weaknesses": {
-        "sonic": 10
-      },
-      "movementOther": "precise steps",
-      "attacks": [
-        {
-          "name": "leg",
-          "type": "melee",
-          "traits": [
-            "reach-15",
-            "versatile-p"
-          ]
-        },
-        {
-          "name": "crystal dart",
-          "type": "ranged",
-          "traits": [
-            "range-increment-30"
-          ]
-        }
-      ]
-    },
     "cuckoo-hag-monster-core": {
       "senses": "Darkvision",
       "languages": [
@@ -6576,39 +6034,6 @@
       "resistances": {
         "mental": 10
       }
-    },
-    "cullitox-rage-of-elements": {
-      "senses": "Scent (imprecise) 60 feet, Darkvision",
-      "languages": [
-        "petran"
-      ],
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "attackEffects": {
-        "tail spike": [
-          "sink-into-stone"
-        ]
-      },
-      "attacks": [
-        {
-          "name": "Crystal Stinger",
-          "type": "melee",
-          "traits": [
-            "agile"
-          ]
-        },
-        {
-          "name": "Tail Spike",
-          "type": "ranged",
-          "traits": [
-            "range-increment-60"
-          ]
-        }
-      ]
     },
     "cult-leader-npc-core": {
       "languages": [
@@ -7406,30 +6831,6 @@
         "Sleep"
       ]
     },
-    "despairing-pall-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "sussuran"
-      ],
-      "immunities": [
-        "Bleed",
-        "Electricity",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "attacks": [
-        {
-          "name": "hot air",
-          "type": "melee",
-          "traits": [
-            "air",
-            "effect-pushed-5-feet-ranged-one-action-lightning-bolt-7-electricity",
-            "range-increment-50"
-          ]
-        }
-      ]
-    },
     "despot-npc-core": {
       "languages": [
         "common",
@@ -7485,21 +6886,6 @@
           ]
         }
       ]
-    },
-    "dewdrop-jelly-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "thalassic"
-      ],
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "resistances": {
-        "fire": 5
-      }
     },
     "dezullon-monster-core": {
       "senses": "Low-Light Vision",
@@ -8934,46 +8320,6 @@
         "swim": 35
       }
     },
-    "elder-outcrop-rage-of-elements": {
-      "senses": "Darkvision, Tremorsense (imprecise) 120 feet",
-      "languages": [
-        "common",
-        "fey",
-        "petran"
-      ],
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "movementOther": "earth glide",
-      "attackEffects": {
-        "column": [
-          "knockdown"
-        ],
-        "rock": [
-          "call-of-earth"
-        ]
-      },
-      "attacks": [
-        {
-          "name": "column",
-          "type": "melee",
-          "traits": [
-            "reach-15"
-          ]
-        },
-        {
-          "name": "rock",
-          "type": "ranged",
-          "traits": [
-            "brutal",
-            "range-increment-120"
-          ]
-        }
-      ]
-    },
     "eldritch-emeritus-npc-core": {
       "languages": [
         "common",
@@ -9127,25 +8473,6 @@
           ]
         }
       ]
-    },
-    "elemental-thicket-rage-of-elements": {
-      "languages": [],
-      "hpDetails": "regeneration 15 (deactivated by fire)",
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "weaknesses": {
-        "axe-vulnerability": 10,
-        "fire": 15
-      },
-      "attackEffects": {
-        "gnarled branch": [
-          "grab"
-        ]
-      }
     },
     "elemental-tsunami-monster-core": {
       "senses": "Darkvision",
@@ -9839,61 +9166,6 @@
         }
       ]
     },
-    "eural-the-east-wind-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "common",
-        "empyrean",
-        "sussuran"
-      ],
-      "languagesDetails": "truespeech",
-      "hpDetails": "regeneration 15 (deactivated by earthbane)",
-      "immunities": [
-        "Bleed",
-        "Electricity",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "resistances": {
-        "cold": 20
-      },
-      "movementOther": "swiftness",
-      "attacks": [
-        {
-          "name": "Thunderbolt",
-          "type": "melee",
-          "traits": [
-            "electricity",
-            "magical"
-          ]
-        },
-        {
-          "name": "Thunderbolt",
-          "type": "ranged",
-          "traits": [
-            "electricity",
-            "magical",
-            "thrown-30"
-          ]
-        },
-        {
-          "name": "Air Blast",
-          "type": "melee",
-          "traits": [
-            "agile",
-            "air",
-            "magical"
-          ]
-        }
-      ],
-      "loreSkills": [
-        {
-          "name": "Planar Lore",
-          "value": 33
-        }
-      ]
-    },
     "evangelist-monster-core-2": {
       "senses": "Greater Darkvision, painsight",
       "languages": [
@@ -10245,23 +9517,6 @@
       },
       "items": "[Trident](/item/trident-player-core)"
     },
-    "faydhaan-shuyookh-rage-of-elements": {
-      "senses": "Darkvision, Wavesense (imprecise) 60 feet, detect magic, (+25 to Sense Motive)",
-      "languages": [
-        "common",
-        "muan",
-        "petran",
-        "pyric",
-        "sussuran",
-        "talican",
-        "thalassic"
-      ],
-      "languagesDetails": "telepathy 100 feet, truespeech",
-      "resistances": {
-        "fire": 15
-      },
-      "items": "+2 Striking Jambiya"
-    },
     "feathered-bear-monster-core-2": {
       "senses": "Darkvision, Scent (imprecise) 60 feet",
       "languages": [
@@ -10323,24 +9578,6 @@
         }
       ],
       "items": "[Dagger](/item/dagger-player-core) (10), [Shortsword](/item/shortsword-player-core), [Disguise Kit](/item/disguise-kit-player-core), [Thieves' Toolkit](/item/thieves-toolkit-player-core), [Darkvision Elixir (Lesser)](/item/darkvision-elixir-lesser-gm-core), [Smoke Ball (Lesser)](/item/smoke-ball-lesser-gm-core) (2)"
-    },
-    "ferrous-butterfly-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [],
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "resistances": {
-        "electricity": 3
-      },
-      "attackEffects": {
-        "wing": [
-          "a-thousand-cuts"
-        ]
-      }
     },
     "ferrugon-monster-core-2": {
       "senses": "Greater Darkvision",
@@ -11568,28 +10805,6 @@
       ],
       "items": "[Composite Longbow](/item/composite-longbow-player-core), [Flail](/item/flail-player-core), [Gauntlet](/item/gauntlet-player-core), [Half Plate](/item/half-plate-player-core)"
     },
-    "gennayn-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "common",
-        "muan",
-        "petran",
-        "pyric",
-        "sussuran",
-        "talican",
-        "thalassic"
-      ],
-      "attacks": [
-        {
-          "name": "elemental fist",
-          "type": "melee",
-          "traits": [
-            "magical",
-            "finesse"
-          ]
-        }
-      ]
-    },
     "ghost-ape-howl-of-the-wild": {
       "senses": "Darkvision, Scent (imprecise) 30 feet",
       "languages": [
@@ -12364,23 +11579,6 @@
         "tendril": [
           "grab",
           "nauseating-slap"
-        ]
-      }
-    },
-    "gluttonous-geode-rage-of-elements": {
-      "senses": "Darkvision, Tremorsense (imprecise) 30 feet",
-      "languages": [
-        "petran"
-      ],
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "attackEffects": {
-        "crystal teeth": [
-          "attach"
         ]
       }
     },
@@ -14224,20 +13422,6 @@
       ],
       "items": "[Sickle](/item/sickle-player-core), Harrow Deck (Simple)"
     },
-    "harvest-regiment-rage-of-elements": {
-      "senses": "Low-Light Vision",
-      "languages": [
-        "fey",
-        "muan"
-      ],
-      "hpDetails": "Thresholds: 90, 45",
-      "weaknesses": {
-        "area-damage": 8,
-        "fire": 8,
-        "splash-damage": 8
-      },
-      "movementOther": "troop movement"
-    },
     "heavy-cavalry-npc-core": {
       "languages": [
         "common"
@@ -15558,22 +14742,6 @@
       },
       "items": "[Scimitar](/item/scimitar-player-core), [Breastplate](/item/breastplate-player-core)"
     },
-    "ifrit-shuyookh-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "common",
-        "pyric"
-      ],
-      "languagesDetails": "truespeech",
-      "immunities": [
-        "Fire"
-      ],
-      "weaknesses": {
-        "cold": 15,
-        "water": 15
-      },
-      "items": "[Scimitar](/item/scimitar-player-core), [Breastplate](/item/breastplate-player-core)"
-    },
     "iguanodon-monster-core-2": {
       "senses": "Low-Light Vision, Scent (imprecise) 30 feet",
       "languages": []
@@ -16114,61 +15282,6 @@
       ],
       "items": "[Scimitar](/item/scimitar-player-core)"
     },
-    "jaathoom-shuyookh-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "common",
-        "sussuran"
-      ],
-      "languagesDetails": "can't speak any language; cloud of visions",
-      "attacks": [
-        {
-          "name": "jambiya",
-          "type": "melee",
-          "traits": [
-            "agile",
-            "finesse",
-            "magical",
-            "reach-10",
-            "versatile-s"
-          ]
-        },
-        {
-          "name": "fist",
-          "type": "melee",
-          "traits": [
-            "agile",
-            "finesse",
-            "nonlethal",
-            "reach-10"
-          ]
-        },
-        {
-          "name": "crashing wind",
-          "type": "ranged",
-          "traits": [
-            "air",
-            "arcane",
-            "range-increment-50"
-          ]
-        },
-        {
-          "name": "jambiya",
-          "type": "ranged",
-          "traits": [
-            "agile",
-            "magical",
-            "thrown-20",
-            "versatile-s"
-          ]
-        }
-      ],
-      "items": "+1 Striking Jambiya",
-      "movement": {
-        "walk": 25,
-        "fly": 75
-      }
-    },
     "jabali-monster-core": {
       "senses": "Darkvision, Tremorsense (imprecise) 60 feet",
       "languages": [
@@ -16183,58 +15296,6 @@
           "shove-into-stone"
         ]
       },
-      "items": "[Falchion](/item/falchion-player-core)"
-    },
-    "jabali-shuyookh-rage-of-elements": {
-      "senses": "Darkvision, Tremorsense (imprecise) 60 feet",
-      "languages": [
-        "common",
-        "petran"
-      ],
-      "languagesDetails": "truespeech",
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "movementOther": "earth glide",
-      "attackEffects": {
-        "fist": [
-          "push",
-          "stone-clutch"
-        ]
-      },
-      "attacks": [
-        {
-          "name": "falchion",
-          "type": "melee",
-          "traits": [
-            "forceful",
-            "magical",
-            "reach-10",
-            "sweep"
-          ]
-        },
-        {
-          "name": "fist",
-          "type": "melee",
-          "traits": [
-            "agile",
-            "magical",
-            "nonlethal",
-            "reach-10"
-          ]
-        },
-        {
-          "name": "rock",
-          "type": "ranged",
-          "traits": [
-            "brutal",
-            "range-increment-120"
-          ]
-        }
-      ],
       "items": "[Falchion](/item/falchion-player-core)"
     },
     "jah-tohl-monster-core": {
@@ -16362,69 +15423,6 @@
         }
       ],
       "items": "[Composite Shortbow](/item/composite-shortbow-player-core), [Scimitar](/item/scimitar-player-core)"
-    },
-    "jann-shuyookh-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "common",
-        "muan",
-        "petran",
-        "pyric",
-        "sussuran",
-        "talican",
-        "thalassic"
-      ],
-      "languagesDetails": "truespeech",
-      "resistances": {
-        "air": 10,
-        "earth": 10,
-        "fire": 10,
-        "metal": 10,
-        "water": 10,
-        "wood": 10
-      },
-      "attackEffects": {
-        "scimitar": [
-          "all-made-one"
-        ],
-        "fist": [
-          "all-made-one"
-        ],
-        "composite longbow": [
-          "all-made-one"
-        ]
-      },
-      "attacks": [
-        {
-          "name": "scimitar",
-          "type": "melee",
-          "traits": [
-            "forceful",
-            "magical",
-            "sweep"
-          ]
-        },
-        {
-          "name": "fist",
-          "type": "melee",
-          "traits": [
-            "agile",
-            "magical",
-            "nonlethal"
-          ]
-        },
-        {
-          "name": "composite longbow",
-          "type": "ranged",
-          "traits": [
-            "deadly-d10",
-            "magical",
-            "propulsive",
-            "volley-30"
-          ]
-        }
-      ],
-      "items": "[Scimitar](/item/scimitar-player-core), [Composite Longbow](/item/composite-longbow-player-core)"
     },
     "jinkin-monster-core": {
       "senses": "Darkvision",
@@ -16922,24 +15920,6 @@
         ]
       }
     },
-    "kinzaruk-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [],
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "resistances": {
-        "electricity": 5
-      },
-      "movementOther": "(can't ascend more than 5 feet off the ground)",
-      "movement": {
-        "fly": 10,
-        "walk": 5
-      }
-    },
     "kithangian-monster-core-2": {
       "senses": "Darkvision",
       "languages": [
@@ -17003,45 +15983,6 @@
         }
       ],
       "items": "[Dagger](/item/dagger-player-core), Flute"
-    },
-    "kizidhar-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "common",
-        "muan"
-      ],
-      "languagesDetails": "speak with plants, truespeech",
-      "acDetails": "(24 with shield raised)",
-      "weaknesses": {
-        "axe-vulnerability": 5,
-        "fire": 5
-      },
-      "movementOther": "parting the trees",
-      "attacks": [
-        {
-          "name": "staff",
-          "type": "melee",
-          "traits": [
-            "two-hand-d8"
-          ]
-        }
-      ],
-      "items": "[Staff](/item/staff-player-core)"
-    },
-    "kizidhar-shuyookh-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "common",
-        "muan"
-      ],
-      "languagesDetails": "speak with plants, truespeech",
-      "acDetails": "(32 with shield raised)",
-      "weaknesses": {
-        "axe-vulnerability": 10,
-        "fire": 10
-      },
-      "movementOther": "parting with trees",
-      "items": "[Spear](/item/spear-player-core)"
     },
     "knight-npc-core": {
       "languages": [
@@ -17706,24 +16647,6 @@
         }
       ]
     },
-    "lava-otter-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [],
-      "immunities": [
-        "Bleed",
-        "Fire",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "weaknesses": {
-        "cold": 3
-      },
-      "movementOther": "Swim in lava only",
-      "abilityCategories": {
-        "Molten Form": "defensive"
-      }
-    },
     "lawbringer-warpriest-monster-core": {
       "senses": "Darkvision",
       "languages": [
@@ -18123,42 +17046,6 @@
         ]
       }
     },
-    "lithic-locus-rage-of-elements": {
-      "senses": "Darkvision, Tremorsense (imprecise) 60 feet",
-      "languages": [
-        "petran"
-      ],
-      "languagesDetails": "plus one ancient language",
-      "immunities": [
-        "Bleed",
-        "Death Effects",
-        "Disease",
-        "Doomed",
-        "Drained",
-        "Fatigued",
-        "Healing",
-        "Mental",
-        "Nonlethal Attacks",
-        "Paralyzed",
-        "Poison",
-        "Sickened",
-        "Spirit",
-        "Unconscious",
-        "Vitality",
-        "Void"
-      ],
-      "attackEffects": {
-        "ancient stone": [
-          "bury"
-        ]
-      },
-      "loreSkills": [
-        {
-          "name": "One Ancient Civilization Lore",
-          "value": 29
-        }
-      ]
-    },
     "living-boulder-monster-core-2": {
       "senses": "Darkvision, Tremorsense (imprecise) 30 feet",
       "languages": [],
@@ -18169,39 +17056,6 @@
         "Sleep"
       ],
       "movementOther": "earth glide"
-    },
-    "living-grove-rage-of-elements": {
-      "senses": "Tremorsense (imprecise) 30 feet",
-      "languages": [
-        "arboreal",
-        "muan"
-      ],
-      "languagesDetails": "understands but can't speak",
-      "acDetails": "21 without defensive camouflage",
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "weaknesses": {
-        "axe-vulnerability": 5,
-        "fire": 7
-      },
-      "attacks": [
-        {
-          "name": "branch",
-          "type": "melee",
-          "traits": []
-        },
-        {
-          "name": "nuts",
-          "type": "ranged",
-          "traits": [
-            "range-increment-20"
-          ]
-        }
-      ]
     },
     "living-landslide-monster-core": {
       "senses": "Darkvision, Tremorsense (imprecise) 60 feet",
@@ -18215,56 +17069,6 @@
         "Sleep"
       ],
       "movementOther": "earth glide"
-    },
-    "living-lodestone-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [],
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "resistances": {
-        "electricity": 5
-      },
-      "movementOther": "hover",
-      "attacks": [
-        {
-          "name": "Jolt",
-          "type": "melee",
-          "traits": []
-        },
-        {
-          "name": "Hurled Metal Object",
-          "type": "ranged",
-          "traits": [
-            "magical",
-            "primal",
-            "range-increment-60"
-          ]
-        }
-      ]
-    },
-    "living-magma-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "pyric"
-      ],
-      "immunities": [
-        "Bleed",
-        "Fire",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "weaknesses": {
-        "cold": 15
-      },
-      "movementOther": "Swim in lava only",
-      "abilityCategories": {
-        "Volcanic Heat": "defensive"
-      }
     },
     "living-tar-monster-core": {
       "senses": "Motion Sense (precise) 60 feet",
@@ -18498,40 +17302,6 @@
         }
       ],
       "items": "[Staff](/item/staff-player-core), Cooking Pot, Medicine Bag (Functions as a Healer's Toolkit)"
-    },
-    "lomori-sprout-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "muan",
-        "rasu",
-        "utopian"
-      ],
-      "weaknesses": {
-        "fire": 3,
-        "void": 3
-      },
-      "attackEffects": {
-        "grass lash": [
-          "knockdown"
-        ]
-      },
-      "attacks": [
-        {
-          "name": "grass lash",
-          "type": "melee",
-          "traits": [
-            "disarm",
-            "finesse",
-            "reach"
-          ]
-        }
-      ],
-      "loreSkills": [
-        {
-          "name": "Gardening Lore",
-          "value": 11
-        }
-      ]
     },
     "lovelorn-monster-core-2": {
       "senses": "Darkvision, Lifesense (precise) 30 feet",
@@ -19323,45 +18093,6 @@
         }
       ]
     },
-    "melomach-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "talican"
-      ],
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "resistances": {
-        "electricity": 15
-      },
-      "attacks": [
-        {
-          "name": "fist",
-          "type": "melee",
-          "traits": [
-            "agile",
-            "reach-15",
-            "versatile-p",
-            "versatile-s"
-          ]
-        },
-        {
-          "name": "lightning",
-          "type": "ranged",
-          "traits": [
-            "electricity",
-            "magical",
-            "range-120-feet"
-          ]
-        }
-      ],
-      "abilityCategories": {
-        "Heavy": "interaction"
-      }
-    },
     "mercenary-band-npc-core": {
       "languages": [
         "common"
@@ -19389,48 +18120,6 @@
         }
       ],
       "items": "[Club](/item/club-player-core), [Padded Armor](/item/padded-armor-player-core)"
-    },
-    "mercurial-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "common",
-        "talican"
-      ],
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "resistances": {
-        "electricity": 5
-      },
-      "attacks": [
-        {
-          "name": "fist",
-          "type": "melee",
-          "traits": [
-            "agile",
-            "finesse"
-          ]
-        },
-        {
-          "name": "shuriken",
-          "type": "ranged",
-          "traits": [
-            "agile",
-            "range-increment-20",
-            "thrown"
-          ]
-        }
-      ],
-      "loreSkills": [
-        {
-          "name": "Plane of Metal Lore",
-          "value": 8
-        }
-      ],
-      "items": "[Shuriken](/item/shuriken-player-core) (5)"
     },
     "merfolk-warrior-monster-core": {
       "senses": "Low-Light Vision",
@@ -19494,48 +18183,6 @@
         "Special Delivery": "offensive"
       },
       "items": "[Dagger](/item/dagger-player-core), [Sling](/item/sling-player-core), Satchel of Mail"
-    },
-    "metal-scamp-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "talican"
-      ],
-      "hpDetails": "fast healing 2 (while touching metal)",
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "resistances": {
-        "electricity": 3
-      }
-    },
-    "metal-wisp-rage-of-elements": {
-      "senses": "Darkvision, rust vision",
-      "languages": [
-        "talican"
-      ],
-      "immunities": [
-        "Bleed",
-        "Electricity",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "resistances": {
-        "electricity": 2
-      },
-      "loreSkills": [
-        {
-          "name": "Mining Lore",
-          "value": 4
-        },
-        {
-          "name": "Plane of Metal Lore",
-          "value": 4
-        }
-      ]
     },
     "mi-go-monster-core-2": {
       "senses": "Low-Light Vision, Tremorsense (precise) 30 feet",
@@ -20076,38 +18723,6 @@
         "Auditory Swipe": "defensive"
       }
     },
-    "moss-sloth-rage-of-elements": {
-      "languages": [],
-      "hpDetails": "regeneration 5 (deactivated by fire)",
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "weaknesses": {
-        "fire": 4,
-        "slashing": 3
-      },
-      "resistances": {
-        "bludgeoning": 5
-      },
-      "movementOther": "hold fast",
-      "attacks": [
-        {
-          "name": "wooden claw",
-          "type": "melee",
-          "traits": []
-        },
-        {
-          "name": "fruit",
-          "type": "ranged",
-          "traits": [
-            "range-increment-15"
-          ]
-        }
-      ]
-    },
     "mother-mitera-dark-archive": {
       "languages": [
         "common"
@@ -20266,45 +18881,6 @@
       },
       "items": "[Bastard Sword](/item/bastard-sword-player-core), [Breastplate](/item/breastplate-player-core)"
     },
-    "munsahir-gatecrasher-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "common",
-        "pyric"
-      ],
-      "immunities": [
-        "Fire"
-      ],
-      "weaknesses": {
-        "cold": 5
-      },
-      "attacks": [
-        {
-          "name": "hammer gauntlet",
-          "type": "melee",
-          "traits": [
-            "free-hand",
-            "shove"
-          ]
-        },
-        {
-          "name": "flame jet",
-          "type": "ranged",
-          "traits": [
-            "brutal",
-            "fire",
-            "range-increment-20"
-          ]
-        }
-      ],
-      "loreSkills": [
-        {
-          "name": "Plane of Fire Lore",
-          "value": 10
-        }
-      ],
-      "items": "Gatecrasher Armor"
-    },
     "munsahir-monster-core-2": {
       "senses": "Darkvision",
       "languages": [
@@ -20324,68 +18900,6 @@
         }
       ],
       "items": "[Light Hammer](/item/light-hammer-player-core) (5), [Warhammer](/item/warhammer-player-core), [Scale Mail](/item/scale-mail-player-core)"
-    },
-    "munsahir-trooper-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "common",
-        "pyric"
-      ],
-      "immunities": [
-        "Fire"
-      ],
-      "weaknesses": {
-        "cold": 5
-      },
-      "attacks": [
-        {
-          "name": "warhammer",
-          "type": "melee",
-          "traits": [
-            "shove"
-          ]
-        },
-        {
-          "name": "dueling pistol",
-          "type": "ranged",
-          "traits": [
-            "concealable",
-            "concussive",
-            "fatal-d10",
-            "range-increment-60",
-            "reload-1"
-          ]
-        }
-      ],
-      "loreSkills": [
-        {
-          "name": "Plane of Fire Lore",
-          "value": 11
-        }
-      ],
-      "items": "[Warhammer](/item/warhammer-player-core), [Dueling Pistol](/item/dueling-pistol-guns-and-gears-remastered), [Breastplate](/item/breastplate-player-core)"
-    },
-    "murajau-rage-of-elements": {
-      "senses": "Darkvision, Scent (imprecise) 30 feet",
-      "languages": [
-        "common",
-        "thalassic"
-      ],
-      "attackEffects": {
-        "leg": [
-          "grab"
-        ]
-      },
-      "loreSkills": [
-        {
-          "name": "Talisman Lore",
-          "value": 13
-        }
-      ],
-      "abilityCategories": {
-        "Retract": "offensive"
-      },
-      "items": "[Spear](/item/spear-player-core) (3), [Mesmerizing Opal](/item/mesmerizing-opal-gm-core), [Potency Crystal](/item/potency-crystal-gm-core), [Shark Tooth Charm](/item/shark-tooth-charm-gm-core)"
     },
     "musketeer-npc-core": {
       "languages": [
@@ -20628,53 +19142,6 @@
         }
       ]
     },
-    "nanoshard-swarm-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "talican"
-      ],
-      "immunities": [
-        "Bleed",
-        "Grabbed",
-        "Paralyzed",
-        "Poison",
-        "Precision",
-        "Prone",
-        "Restrained",
-        "Sleep",
-        "Swarm Mind"
-      ],
-      "weaknesses": {
-        "area-damage": 10,
-        "splash-damage": 10
-      },
-      "resistances": {
-        "bludgeoning": 5,
-        "electricity": 10,
-        "piercing": 10,
-        "slashing": 10
-      },
-      "attacks": [
-        {
-          "name": "tendril",
-          "type": "melee",
-          "traits": [
-            "reach-60",
-            "versatile-b"
-          ]
-        },
-        {
-          "name": "limb",
-          "type": "melee",
-          "traits": [
-            "reach-20"
-          ]
-        }
-      ],
-      "movement": {
-        "walk": 25
-      }
-    },
     "narrik-monster-core-2": {
       "senses": "Darkvision, Scent (imprecise) 120 feet, taste fear, vestigial eyes",
       "languages": [
@@ -20867,45 +19334,6 @@
       "resistances": {
         "fire": 10
       }
-    },
-    "nightwood-guardian-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "fey",
-        "jotun",
-        "muan"
-      ],
-      "hpDetails": "flesh of wood",
-      "weaknesses": {
-        "axe-vulnerability": 10,
-        "fire": 10
-      },
-      "attacks": [
-        {
-          "name": "club",
-          "type": "melee",
-          "traits": [
-            "reach-10"
-          ]
-        },
-        {
-          "name": "jaws",
-          "type": "melee",
-          "traits": [
-            "reach-10"
-          ]
-        }
-      ],
-      "loreSkills": [
-        {
-          "name": "Nightwood Lore",
-          "value": 15
-        }
-      ],
-      "abilityCategories": {
-        "Light Blindness": "interaction"
-      },
-      "items": "[Club](/item/club-player-core)"
     },
     "nilith-monster-core": {
       "senses": "Darkvision",
@@ -21192,38 +19620,6 @@
             "deadly-d10",
             "magical",
             "unholy"
-          ]
-        }
-      ]
-    },
-    "nursery-crawler-rage-of-elements": {
-      "languages": [],
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "weaknesses": {
-        "axe-vulnerability": 5,
-        "fire": 5
-      },
-      "attackEffects": {
-        "seed": [
-          "germinate"
-        ]
-      },
-      "attacks": [
-        {
-          "name": "root",
-          "type": "melee",
-          "traits": []
-        },
-        {
-          "name": "seed",
-          "type": "ranged",
-          "traits": [
-            "range-increment-20"
           ]
         }
       ]
@@ -21562,20 +19958,6 @@
       ],
       "abilityCategories": {
         "Legendary Vigor": "offensive"
-      }
-    },
-    "olobigonde-rage-of-elements": {
-      "senses": "Scent (imprecise) 60 feet",
-      "languages": [],
-      "attackEffects": {
-        "jaws": [
-          "decomposing-toxin"
-        ]
-      },
-      "abilityCategories": {
-        "Camouflage": "interaction",
-        "Ambush": "defensive",
-        "Reactive Grab": "defensive"
       }
     },
     "omen-dragon-adult-monster-core": {
@@ -21962,40 +20344,6 @@
         ]
       }
     },
-    "ore-louse-rage-of-elements": {
-      "senses": "Darkvision, Wavesense (imprecise) 120 feet, metal scent 30 feet",
-      "languages": [],
-      "movementOther": "water stride",
-      "attackEffects": {
-        "mandibles": [
-          "metal-snack",
-          "rust"
-        ],
-        "leg": [
-          "knockdown"
-        ],
-        "oxidizing spit": [
-          "rust"
-        ]
-      },
-      "attacks": [
-        {
-          "name": "mandibles",
-          "type": "melee",
-          "traits": [
-            "finesse"
-          ]
-        },
-        {
-          "name": "leg",
-          "type": "melee",
-          "traits": [
-            "finesse",
-            "10-feet-reach"
-          ]
-        }
-      ]
-    },
     "oread-guard-monster-core-2": {
       "languages": [
         "common",
@@ -22005,43 +20353,6 @@
         "thalassic"
       ],
       "items": "[Bastard Sword](/item/bastard-sword-player-core), [Light Hammer](/item/light-hammer-player-core), [Full Plate](/item/full-plate-player-core)"
-    },
-    "oregorger-rage-of-elements": {
-      "senses": "Darkvision, rust vision",
-      "languages": [
-        "talican"
-      ],
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "resistances": {
-        "acid": 10,
-        "electricity": 10
-      },
-      "attackEffects": {
-        "adamantine bite": [
-          "devour-metal"
-        ]
-      },
-      "attacks": [
-        {
-          "name": "adamantine bite",
-          "type": "melee",
-          "traits": [
-            "reach-10"
-          ]
-        },
-        {
-          "name": "claw",
-          "type": "melee",
-          "traits": [
-            "agile"
-          ]
-        }
-      ]
     },
     "ort-monster-core": {
       "senses": "Greater Darkvision",
@@ -22253,25 +20564,6 @@
         }
       ],
       "items": "[Sickle](/item/sickle-player-core), [Sling](/item/sling-player-core), [Leather Armor](/item/leather-armor-player-core)"
-    },
-    "painted-stag-rage-of-elements": {
-      "languages": [],
-      "hpDetails": "regeneration 10 (deactivated by fire)",
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "weaknesses": {
-        "axe-vulnerability": 10,
-        "fire": 10
-      },
-      "attackEffects": {
-        "antler": [
-          "grab"
-        ]
-      }
     },
     "pairaka-monster-core-2": {
       "senses": "Greater Darkvision",
@@ -22485,22 +20777,6 @@
         "common"
       ],
       "languagesDetails": "(Can't Speak Any Language)"
-    },
-    "pelegox-cube-rage-of-elements": {
-      "senses": "metalsense (imprecise) 60 feet",
-      "languages": [
-        "talican"
-      ],
-      "languagesDetails": "telepathy 30 feet",
-      "hpDetails": "140 (3 segments), 70 (2 segments)",
-      "weaknesses": {
-        "area-damage": 10,
-        "splash-damage": 10
-      },
-      "resistances": {
-        "electricity": 10
-      },
-      "movementOther": "troop movement"
     },
     "penanggalan-monster-core-2": {
       "senses": "Darkvision",
@@ -22856,41 +21132,6 @@
       ],
       "items": "[Healer's Toolkit](/item/healer-s-toolkit-player-core), [Elixir of Life (Minor)](/item/elixir-of-life-minor-gm-core) (2), Medical Textbook"
     },
-    "picture-in-clouds-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "sussuran"
-      ],
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "movementOther": "swiftness",
-      "attackEffects": {
-        "gust": [
-          "push"
-        ]
-      },
-      "attacks": [
-        {
-          "name": "gust",
-          "type": "melee",
-          "traits": [
-            "finesse",
-            "reach-20"
-          ]
-        },
-        {
-          "name": "lightning lash",
-          "type": "ranged",
-          "traits": [
-            "range-increment-100"
-          ]
-        }
-      ]
-    },
     "pilgrim-of-irori-npc-core": {
       "languages": [
         "common"
@@ -22902,24 +21143,6 @@
         }
       ],
       "items": "Walking Stick (Functions as a Staff), [Explorer's Clothing](/item/explorer-s-clothing-player-core), Religious Symbol of Irori"
-    },
-    "pine-pangolin-rage-of-elements": {
-      "languages": [],
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "weaknesses": {
-        "axe-vulnerability": 5,
-        "fire": 10
-      },
-      "attackEffects": {
-        "tongue": [
-          "grab"
-        ]
-      }
     },
     "pipefox-monster-core": {
       "senses": "Darkvision",
@@ -23782,26 +22005,6 @@
         ]
       }
     },
-    "quickiron-plasm-rage-of-elements": {
-      "senses": "Darkvision, magic scent",
-      "languages": [],
-      "immunities": [
-        "Bleed",
-        "Critical Hits",
-        "Paralyzed",
-        "Poison",
-        "Precision",
-        "Sleep"
-      ],
-      "resistances": {
-        "electricity": 5
-      },
-      "attackEffects": {
-        "pseudopod": [
-          "grab"
-        ]
-      }
-    },
     "radiant-warden-monster-core-2": {
       "senses": "Darkvision",
       "languages": [],
@@ -23902,28 +22105,6 @@
         ]
       },
       "items": "Taravari"
-    },
-    "rakkatak-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "pyric"
-      ],
-      "languagesDetails": "can't speak any language",
-      "immunities": [
-        "Bleed",
-        "Fire",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "weaknesses": {
-        "cold": 5
-      },
-      "attackEffects": {
-        "mouth": [
-          "grab"
-        ]
-      }
     },
     "raktavarna-monster-core": {
       "senses": "Darkvision",
@@ -25190,32 +23371,6 @@
         ]
       }
     },
-    "rust-scarab-rage-of-elements": {
-      "senses": "Darkvision, rust vision",
-      "languages": [
-        "talican"
-      ],
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "resistances": {
-        "electricity": 5
-      },
-      "attackEffects": {
-        "claw": [
-          "tetanus"
-        ]
-      },
-      "loreSkills": [
-        {
-          "name": "Plane of Metal Lore",
-          "value": 11
-        }
-      ]
-    },
     "sabosan-monster-core-2": {
       "senses": "Echolocation (precise) 20 feet, Low-Light Vision, Scent (imprecise) 30 feet",
       "languages": [
@@ -25342,37 +23497,6 @@
         ]
       },
       "items": "[Staff](/item/staff-player-core)"
-    },
-    "saltborn-stalkers-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "thalassic"
-      ],
-      "hpDetails": "troop defenses",
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "weaknesses": {
-        "area-damage": 10,
-        "splash-damage": 10
-      },
-      "movementOther": "troop movement",
-      "loreSkills": [
-        {
-          "name": "Plane of Water Lore",
-          "value": 22
-        },
-        {
-          "name": "Warfare Lore",
-          "value": 22
-        }
-      ],
-      "abilityCategories": {
-        "Saline Crust": "defensive"
-      }
     },
     "samsaran-anchorite-monster-core-2": {
       "senses": "Low-Light Vision",
@@ -27056,29 +25180,6 @@
         ]
       }
     },
-    "skymetal-striker-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "talican"
-      ],
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "resistances": {
-        "electricity": 5
-      },
-      "attackEffects": {
-        "inubrix fangs": [
-          "phase-blade"
-        ],
-        "orichalcum fangs": [
-          "temporal-stutter"
-        ]
-      }
-    },
     "slime-mold-monster-core-2": {
       "senses": "Motion Sense (precise) 60 feet",
       "languages": [],
@@ -27217,31 +25318,6 @@
         "fire": 5
       }
     },
-    "snapdrake-rage-of-elements": {
-      "languages": [
-        "arboreal",
-        "common",
-        "muan"
-      ],
-      "languagesDetails": "can't speak any language",
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "weaknesses": {
-        "axe-vulnerability": 10,
-        "fire": 10
-      },
-      "movementOther": "greater forest passage",
-      "attackEffects": {
-        "fangs": [
-          "grab",
-          "snapdrake-pollen"
-        ]
-      }
-    },
     "snapping-flytrap-monster-core": {
       "senses": "Tremorsense (imprecise) 30 feet",
       "languages": [],
@@ -27364,30 +25440,6 @@
         ]
       }
     },
-    "solar-crow-rage-of-elements": {
-      "senses": "Darkvision, smoke vision",
-      "languages": [
-        "pyric"
-      ],
-      "immunities": [
-        "Bleed",
-        "Fire",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "attackEffects": {
-        "talon": [
-          "grab"
-        ]
-      },
-      "loreSkills": [
-        {
-          "name": "Sun Lore",
-          "value": 18
-        }
-      ]
-    },
     "soniphak-howl-of-the-wild": {
       "senses": "Echolocation (precise) 120 feet, sensitive echolocation (precise) 120 feet",
       "languages": [
@@ -27435,69 +25487,6 @@
         "Snatch": "offensive",
         "Disruptive Screech": "defensive"
       }
-    },
-    "sootsoldiers-rage-of-elements": {
-      "senses": "Darkvision, smoke vision",
-      "languages": [
-        "pyric"
-      ],
-      "hpDetails": "(16 squares); Thresholds 110 (3 segments), 55 (2 segments)",
-      "immunities": [
-        "Bleed",
-        "Fire",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "weaknesses": {
-        "area-damage": 10,
-        "cold": 10,
-        "splash-damage": 10
-      },
-      "movementOther": "troop movement",
-      "loreSkills": [
-        {
-          "name": "Plane of Fire Lore",
-          "value": 18
-        },
-        {
-          "name": "Warfare Lore",
-          "value": 18
-        }
-      ],
-      "abilityCategories": {
-        "Smoke Vision": "interaction"
-      }
-    },
-    "sootsoldiers-the-radiant-host-rage-of-elements": {
-      "senses": "Darkvision, smoke vision",
-      "languages": [
-        "pyric"
-      ],
-      "hpDetails": "(16 squares); Thresholds 110 (3 segments), 55 (2 segments)",
-      "immunities": [
-        "Bleed",
-        "Fire",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "weaknesses": {
-        "area-damage": 10,
-        "cold": 10,
-        "splash-damage": 10
-      },
-      "movementOther": "troop movement",
-      "loreSkills": [
-        {
-          "name": "Plane of Fire Lore",
-          "value": 18
-        },
-        {
-          "name": "Warfare Lore",
-          "value": 18
-        }
-      ]
     },
     "sordesdaemon-monster-core-2": {
       "senses": "Darkvision",
@@ -29101,66 +27090,6 @@
         }
       ]
     },
-    "talos-gadgeteer-rage-of-elements": {
-      "languages": [
-        "common",
-        "talican"
-      ],
-      "hpDetails": "ablative armor plating",
-      "resistances": {
-        "electricity": 1
-      },
-      "items": "[Light Hammer](/item/light-hammer-player-core) (3), [Leather Armor](/item/leather-armor-player-core), Artisan's Tools, [Formula Book (Blank)](/item/formula-book-blank-player-core), [Blast Boots (Lesser)](/item/blast-boots-lesser-guns-and-gears-remastered), [Explosive Mine (Lesser)](/item/explosive-mine-lesser-guns-and-gears-remastered) (3), [Ablative Armor Plating (Lesser)](/item/ablative-armor-plating-lesser-guns-and-gears-remastered)"
-    },
-    "tantriog-rage-of-elements": {
-      "senses": "all-around vision",
-      "languages": [
-        "thalassic"
-      ],
-      "resistances": {
-        "fire": 8
-      },
-      "attackEffects": {
-        "beak": [
-          "listless-saliva"
-        ],
-        "spitball": [
-          "listless-saliva"
-        ]
-      },
-      "attacks": [
-        {
-          "name": "claw",
-          "type": "melee",
-          "traits": []
-        },
-        {
-          "name": "beak",
-          "type": "melee",
-          "traits": []
-        },
-        {
-          "name": "spitball",
-          "type": "ranged",
-          "traits": [
-            "range-20-feet"
-          ]
-        }
-      ],
-      "loreSkills": [
-        {
-          "name": "Art Lore",
-          "value": 15
-        },
-        {
-          "name": "Cooking Lore",
-          "value": 17
-        }
-      ],
-      "abilityCategories": {
-        "Shell Defense": "offensive"
-      }
-    },
     "tanuki-village-hero-monster-core-2": {
       "languages": [
         "common",
@@ -30709,55 +28638,6 @@
         }
       ]
     },
-    "twins-of-rowan-rage-of-elements": {
-      "senses": "Tremorsense (imprecise) 30 feet",
-      "languages": [
-        "arboreal",
-        "common",
-        "fey",
-        "muan"
-      ],
-      "immunities": [
-        "Bleed",
-        "Blinded",
-        "Dazzled",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "weaknesses": {
-        "axe-vulnerability": 15,
-        "fire": 15
-      },
-      "attacks": [
-        {
-          "name": "rapier",
-          "type": "melee",
-          "traits": [
-            "deadly-d8",
-            "disarm",
-            "finesse",
-            "reach-15"
-          ]
-        },
-        {
-          "name": "fist",
-          "type": "melee",
-          "traits": [
-            "agile",
-            "reach-15"
-          ]
-        },
-        {
-          "name": "stump",
-          "type": "ranged",
-          "traits": [
-            "brutal",
-            "range-increment-120"
-          ]
-        }
-      ]
-    },
     "two-headed-troll-monster-core-2": {
       "senses": "Darkvision",
       "languages": [
@@ -31486,210 +29366,6 @@
           "value": 33
         }
       ]
-    },
-    "vault-builder-rage-of-elements": {
-      "senses": "Darkvision, Tremorsense (imprecise) 120 feet",
-      "languages": [
-        "orvian",
-        "petran"
-      ],
-      "languagesDetails": "telepathy 300 feet",
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Radiation",
-        "Sleep"
-      ],
-      "resistances": {
-        "physical": "20 (except Adamantine)"
-      },
-      "movementOther": "earth glide",
-      "attackEffects": {
-        "claw": [
-          "constraining-crystal"
-        ]
-      },
-      "attacks": [
-        {
-          "name": "crystal staff",
-          "type": "melee",
-          "traits": [
-            "magical",
-            "radiation",
-            "two-hand-d8"
-          ]
-        },
-        {
-          "name": "crystal wand",
-          "type": "melee",
-          "traits": [
-            "finesse",
-            "magical",
-            "radiation"
-          ]
-        },
-        {
-          "name": "claw",
-          "type": "melee",
-          "traits": [
-            "agile",
-            "finesse",
-            "magical"
-          ]
-        },
-        {
-          "name": "crystal shard",
-          "type": "ranged",
-          "traits": [
-            "earth",
-            "finesse",
-            "magical",
-            "range-increment-100"
-          ]
-        }
-      ],
-      "loreSkills": [
-        {
-          "name": "Architecture Lore",
-          "value": 42
-        },
-        {
-          "name": "Engineering Lore",
-          "value": 42
-        },
-        {
-          "name": "Planar Lore",
-          "value": 42
-        }
-      ],
-      "abilityText": {
-        "Crystal Burst": "An explosion of razor-sharp splinters deals 24d6 piercing damage in a 30-foot burst within 120 feet, with a DC 46 basic Reflex save. The vault keeper can't use Crystal Burst again for 1d4 rounds."
-      },
-      "movement": {
-        "walk": 35,
-        "burrow": 25,
-        "climb": 35
-      }
-    },
-    "vault-keeper-rage-of-elements": {
-      "senses": "Darkvision, Tremorsense (imprecise) 120 feet",
-      "languages": [
-        "orvian",
-        "petran"
-      ],
-      "languagesDetails": "telepathy 300 feet",
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Radiation",
-        "Sleep"
-      ],
-      "resistances": {
-        "physical": "15 (except Adamantine)"
-      },
-      "attackEffects": {
-        "claw": [
-          "constraining-crystal"
-        ]
-      },
-      "attacks": [
-        {
-          "name": "claw",
-          "type": "melee",
-          "traits": [
-            "agile",
-            "finesse",
-            "magical"
-          ]
-        },
-        {
-          "name": "crystal wand",
-          "type": "melee",
-          "traits": [
-            "finesse",
-            "magical",
-            "radiation"
-          ]
-        },
-        {
-          "name": "crystal shard",
-          "type": "ranged",
-          "traits": [
-            "earth",
-            "magical",
-            "range-increment-100"
-          ]
-        }
-      ],
-      "loreSkills": [
-        {
-          "name": "Planar Lore",
-          "value": 28
-        }
-      ],
-      "abilityText": {
-        "Crystal Burst": "An explosion of razor-sharp splinters deals 15d6 piercing damage in a 30-foot burst within 120 feet, with a DC 35 basic Reflex save. The vault keeper can't use Crystal Burst again for 1d4 rounds."
-      }
-    },
-    "vegetable-lamb-rage-of-elements": {
-      "languages": [],
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "weaknesses": {
-        "fire": 3,
-        "slashing": 2
-      }
-    },
-    "veiled-current-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "sussuran"
-      ],
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "attacks": [
-        {
-          "name": "static fold",
-          "type": "melee",
-          "traits": [
-            "agile",
-            "finesse",
-            "reach-10"
-          ]
-        },
-        {
-          "name": "static scream",
-          "type": "ranged",
-          "traits": [
-            "range-increment-50"
-          ]
-        }
-      ]
-    },
-    "veldenar-rage-of-elements": {
-      "senses": "Darkvision, all-around vision",
-      "languages": [
-        "sussuran"
-      ],
-      "immunities": [
-        "Cold"
-      ],
-      "weaknesses": {
-        "fire": 10
-      },
-      "resistances": {
-        "electricity": 10
-      }
     },
     "velociraptor-monster-core": {
       "senses": "Low-Light Vision, Scent (imprecise) 30 feet",
@@ -33384,27 +31060,6 @@
       ],
       "items": "[Battle Axe](/item/battle-axe-player-core), [Composite Shortbow](/item/composite-shortbow-player-core), [Studded Leather Armor](/item/studded-leather-armor-player-core)"
     },
-    "whipping-willow-rage-of-elements": {
-      "languages": [
-        "arboreal",
-        "muan"
-      ],
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "weaknesses": {
-        "fire": 5,
-        "axe-vulnerability": 5
-      },
-      "attackEffects": {
-        "whip": [
-          "strangling-vines"
-        ]
-      }
-    },
     "whisper-dragon-adult-monster-core-2": {
       "senses": "Darkvision, Scent (imprecise) 60 feet, (+23 to Sense Motive)",
       "languages": [
@@ -33726,50 +31381,6 @@
           "knockdown"
         ]
       }
-    },
-    "wood-scamp-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "muan"
-      ],
-      "hpDetails": "regeneration 5 (deactivated by fire)",
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "weaknesses": {
-        "fire": 3,
-        "slashing": 3
-      },
-      "attackEffects": {
-        "claw": [
-          "thorn-puncture"
-        ]
-      }
-    },
-    "wood-wisp-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "muan"
-      ],
-      "immunities": [
-        "Bleed",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "weaknesses": {
-        "axe-vulnerability": 2,
-        "fire": 2
-      },
-      "loreSkills": [
-        {
-          "name": "Plane of Wood Lore",
-          "value": 4
-        }
-      ]
     },
     "woodland-scouts-npc-core": {
       "senses": "Low-Light Vision",
@@ -34270,61 +31881,6 @@
         "Sleep"
       ]
     },
-    "zephyr-the-west-wind-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "common",
-        "empyrean",
-        "sussuran"
-      ],
-      "languagesDetails": "truespeech",
-      "hpDetails": "regeneration 15 (deactivated by earthbane)",
-      "immunities": [
-        "Bleed",
-        "Electricity",
-        "Paralyzed",
-        "Poison",
-        "Sleep"
-      ],
-      "resistances": {
-        "cold": 20
-      },
-      "movementOther": "swiftness",
-      "attacks": [
-        {
-          "name": "Thunderbolt",
-          "type": "melee",
-          "traits": [
-            "electricity",
-            "magical"
-          ]
-        },
-        {
-          "name": "Thunderbolt",
-          "type": "ranged",
-          "traits": [
-            "electricity",
-            "magical",
-            "thrown-30"
-          ]
-        },
-        {
-          "name": "Air Blast",
-          "type": "melee",
-          "traits": [
-            "agile",
-            "air",
-            "magical"
-          ]
-        }
-      ],
-      "loreSkills": [
-        {
-          "name": "Planar Lore",
-          "value": 33
-        }
-      ]
-    },
     "zhuraita-monster-core-2": {
       "senses": "Darkvision, Truesight (precise) 60 feet",
       "languages": [
@@ -34486,30 +32042,6 @@
           "grab"
         ]
       }
-    },
-    "zuhra-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "common",
-        "talican"
-      ],
-      "languagesDetails": "truespeech",
-      "resistances": {
-        "electricity": 10
-      },
-      "items": "[Spiked Chain](/item/spiked-chain-player-core)"
-    },
-    "zuhra-shuyookh-rage-of-elements": {
-      "senses": "Darkvision",
-      "languages": [
-        "common",
-        "talican"
-      ],
-      "languagesDetails": "truespeech",
-      "resistances": {
-        "electricity": 10
-      },
-      "items": "[Spiked Chain](/item/spiked-chain-player-core)"
     },
     "zuishin-monster-core-2": {
       "senses": "Darkvision",

@@ -2,7 +2,7 @@
   {
     "id": "EBE6EA44-F7FC-5223-AB8A-5EC12CFF1510",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Acquiring a Deviant Ability",
     "slug": "acquiring-a-deviant-ability-rules-3501",
@@ -41,7 +41,7 @@
   {
     "id": "58A7A249-0ECA-5780-BD45-F67E2AAFFC37",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Aftermath Feats",
     "slug": "aftermath-feats-rules-3492",
@@ -77,7 +77,7 @@
   {
     "id": "722F0A8D-426B-5073-B877-4E8D36D7EF67",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Apocryphal Domain Spells",
     "slug": "apocryphal-domain-spells-rules-3510",
@@ -113,7 +113,7 @@
   {
     "id": "83E8767C-583A-596B-BBD1-33A23047CE6B",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Attacks and Defenses",
     "slug": "attacks-and-defenses-rules-3517",
@@ -152,7 +152,7 @@
   {
     "id": "B14AEF55-1422-52EB-93D2-E593F72E30DE",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Awakened Powers",
     "slug": "awakened-powers-rules-3508",
@@ -193,7 +193,7 @@
   {
     "id": "64CF1381-03D5-5142-8446-34C20FFE2D2E",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Background Deviant Abilities",
     "slug": "background-deviant-abilities-rules-3502",
@@ -234,7 +234,7 @@
   {
     "id": "DB0797AB-20F7-5BE5-822F-6B1C211DDD27",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Backlash",
     "slug": "backlash-rules-3507",
@@ -275,7 +275,7 @@
   {
     "id": "969821D1-6D95-551F-BC0D-A7D4D79BD6E3",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Bargained Contracts",
     "slug": "bargained-contracts-rules-3512",
@@ -311,7 +311,7 @@
   {
     "id": "8DD3AF80-C533-5DB7-85C0-CBDCD6AA5732",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Building a Deviant Ability",
     "slug": "building-a-deviant-ability-rules-3504",
@@ -350,7 +350,7 @@
   {
     "id": "13AFEE20-AB5F-58B6-A5B2-CDC3F10040BE",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Campaign Deviant Abilities",
     "slug": "campaign-deviant-abilities-rules-3503",
@@ -391,7 +391,7 @@
   {
     "id": "8DB831E2-55C9-5407-B158-55C8C0569500",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Cryptid Adjustments",
     "slug": "cryptid-adjustments-rules-3493",
@@ -427,7 +427,7 @@
   {
     "id": "2DEA41C5-11FF-5111-A939-FB5A61B0D52D",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Deviant Abilities",
     "slug": "deviant-abilities-rules-3500",
@@ -463,7 +463,7 @@
   {
     "id": "E247D98C-FC17-5FE2-9D1E-19FE5E13A048",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Deviant Classifications",
     "slug": "deviant-classifications-rules-3505",
@@ -502,7 +502,7 @@
   {
     "id": "8726F204-A4CA-53C1-B6AA-53A23F93F865",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Deviation Saves and Attack Rolls",
     "slug": "deviation-saves-and-attack-rolls-rules-3506",
@@ -543,7 +543,7 @@
   {
     "id": "1B079B3D-B514-5B52-ADEC-E98ECB6A6622",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Experimental Cryptids",
     "slug": "experimental-cryptids-rules-3494",
@@ -582,7 +582,7 @@
   {
     "id": "1355A28D-8646-5707-B86F-6A9894F21A27",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Gear and Companions",
     "slug": "gear-and-companions-rules-3519",
@@ -623,7 +623,7 @@
   {
     "id": "A5D92FE5-C49F-5D27-A56A-47268268A916",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Initiative and Dueling Actions",
     "slug": "initiative-and-dueling-actions-rules-3516",
@@ -662,7 +662,7 @@
   {
     "id": "A0FA28CD-5AB9-547D-B3F1-E58773B3AAC8",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Mindscape Statistics",
     "slug": "mindscape-statistics-rules-3513",
@@ -698,7 +698,7 @@
   {
     "id": "4E7377BA-289C-57E0-A33C-B395D3A67C6A",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Movement and Location",
     "slug": "movement-and-location-rules-3520",
@@ -737,7 +737,7 @@
   {
     "id": "94D3C6BF-B327-59DE-89B0-B8A5EECA8BC7",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Mutant Cryptids",
     "slug": "mutant-cryptids-rules-3495",
@@ -776,7 +776,7 @@
   {
     "id": "9492BF8F-B4AF-5785-91CB-200DA21EDB85",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Natural Psychic Spells",
     "slug": "natural-psychic-spells-rules-3518",
@@ -817,7 +817,7 @@
   {
     "id": "A7AC49F3-4D68-5B38-B748-A7D4AA9F083B",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Primeval Cryptid",
     "slug": "primeval-cryptid-rules-3496",
@@ -856,7 +856,7 @@
   {
     "id": "763F4A63-D096-5A54-9BCE-B63DA52762D7",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Psychic Duels",
     "slug": "psychic-duels-rules-3514",
@@ -892,7 +892,7 @@
   {
     "id": "658B9C78-F17C-5986-A3F0-9E1147561057",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Quirks",
     "slug": "quirks-rules-3509",
@@ -931,7 +931,7 @@
   {
     "id": "A84B4BC6-DF7C-5C02-B7D7-91245250DA47",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Rumored Cryptid",
     "slug": "rumored-cryptid-rules-3497",
@@ -970,7 +970,7 @@
   {
     "id": "27BD8718-1166-563B-BBB0-F3B10735FADA",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Secret Society Member",
     "slug": "secret-society-member-rules-3499",
@@ -1006,7 +1006,7 @@
   {
     "id": "65D558B0-0468-519F-A147-DEBFD752E0AD",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Tempting Curses",
     "slug": "tempting-curses-rules-3511",
@@ -1042,7 +1042,7 @@
   {
     "id": "D2A79CDF-E1DA-5257-A390-CB0A831CDE1A",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Terms of the Duel",
     "slug": "terms-of-the-duel-rules-3515",
@@ -1081,7 +1081,7 @@
   {
     "id": "5D681DB1-9E84-594C-A681-138C30D5AB38",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Unseen Animal Companion",
     "slug": "unseen-animal-companion-rules-3498",

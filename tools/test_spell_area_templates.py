@@ -6,6 +6,7 @@ from __future__ import annotations
 import json
 import os
 import subprocess
+import sys
 from copy import deepcopy
 from pathlib import Path
 
@@ -15,12 +16,16 @@ from spell_area_templates import parse_spell_area
 from spell_load_data import (
     MANUAL_REMINDER_DURATION, configure_spell_load_data, parse_spell_duration,
 )
-from eplus_dev import validate_form_definition
+from system_path import SYSTEM
+
+# Form-type validation is the system's own check; reuse it rather than copy it.
+sys.path.append(str(SYSTEM / "tools"))
+from eplus_dev import validate_form_definition  # noqa: E402
 
 
 REPO = Path(__file__).resolve().parents[1]
-EXPECTED_AREA_SPELLS = 333
-EXPECTED_CONFIGURED = 308
+EXPECTED_AREA_SPELLS = 292
+EXPECTED_CONFIGURED = 267
 EXPECTED_SKIPPED = 25
 
 PILOT_SPELLS = {
@@ -56,7 +61,7 @@ def main() -> None:
     durations: list[dict] = []
     manual_reminders = 0
 
-    roots = (REPO / "compendium" / "packs", REPO / "compendium" / "ogl-packs")
+    roots = (REPO / "compendium" / "packs",)
     for root in roots:
         for path in sorted(root.glob("*/spells.json")):
             for record in load_json(path):
@@ -112,7 +117,7 @@ def main() -> None:
         assert data["areaEffectShape"] == shape, f"{slug}: wrong template shape"
         assert data["areaEffectSize"] == size, f"{slug}: wrong template size"
 
-    entities = json5.loads((REPO / "entities.json").read_text(encoding="utf-8"))
+    entities = json5.loads((SYSTEM / "entities.json").read_text(encoding="utf-8"))
     spell = next(entity for entity in entities if entity.get("name") == "Spell")
     assert spell.get("loadable") is True, "Spell must be loadable for map placement"
 
@@ -184,10 +189,10 @@ process.stdout.write(JSON.stringify(fixtures));
 """
     migrated = subprocess.run(
         [os.environ.get("NODE", "node"), "-e", runner], input=json.dumps(fixtures),
-        cwd=REPO, text=True, capture_output=True, check=True,
+        cwd=SYSTEM, text=True, capture_output=True, check=True,
     )
     assert json.loads(migrated.stdout) == converted, "native migration and builder disagree"
-    assert manual_reminders == 595, f"unexpected manual reminder count: {manual_reminders}"
+    assert manual_reminders == 549, f"unexpected manual reminder count: {manual_reminders}"
     # A missing or empty expiry type cannot turn a manual marker into a timer,
     # even when switching a GM-authored timed spell to manual leaves an amount.
     for original, result in zip(fixtures, converted):
@@ -200,7 +205,7 @@ process.stdout.write(JSON.stringify(fixtures));
         "durationText": "until your next daily preparations", "durationUnit": "round"
     }, "already-converted spells did not gain manual loading"
 
-    types = json5.loads((REPO / "types.json").read_text(encoding="utf-8"))
+    types = json5.loads((SYSTEM / "types.json").read_text(encoding="utf-8"))
     shapes = set(types["AreaEffectShape"])
     configured_shapes = {
         record["data"]["areaEffectShape"]
@@ -209,7 +214,7 @@ process.stdout.write(JSON.stringify(fixtures));
     }
     assert configured_shapes <= shapes, "AreaEffectShape is missing a configured shape"
 
-    form = json5.loads((REPO / "forms" / "spell.json").read_text(encoding="utf-8"))
+    form = json5.loads((SYSTEM / "forms" / "spell.json").read_text(encoding="utf-8"))
     assert not validate_form_definition(form), "spell editor has invalid native form types"
     area_path, area_field = next(
         (path, node) for path, node in form_nodes(form)
@@ -257,7 +262,7 @@ process.stdout.write(JSON.stringify(fixtures));
     assert effect_field["form"] == {
         "title": "Spell.Duration", "partial": "spell-effect-duration",
     }, "duration controls must stay in a dedicated partial form, not on the main spell page"
-    effect_form = json5.loads((REPO / "forms" / "partials" / "spell-effect-duration.json").read_text())
+    effect_form = json5.loads((SYSTEM / "forms" / "partials" / "spell-effect-duration.json").read_text())
     assert not validate_form_definition(effect_form), "duration partial has invalid native form types"
     # Regrouping must retain every editable mechanic, including variable casting
     # actions and both the legacy prose and native numeric duration controls.
@@ -324,7 +329,7 @@ process.stdout.write(JSON.stringify(fixtures));
     assert unit_section["defaultValue"] == "round"
     for section in (duration_section, unit_section):
         assert section["visibleIf"] == "{% if data.durationType == 'time' %}true{% endif %}", "timer controls must use the 5e template pattern to expand below Time"
-    collections = json5.loads((REPO / "collections.json").read_text())
+    collections = json5.loads((SYSTEM / "collections.json").read_text())
     assert collections["DurationType"] == [
         "savingThrow", "sourceEndNextTurn", "sourceStartNextTurn",
         "targetEndNextTurn", "targetStartNextTurn", "time", "untilDispelled",
@@ -359,16 +364,16 @@ process.stdout.write(JSON.stringify(fixtures));
     ))
     required_labels.update(f"DurationUnit.{unit.title()}" for unit in ("round", "minute", "hour", "day"))
     required_labels.update(f"durationunit.{unit}.{count}" for unit in ("round", "minute", "hour", "day") for count in ("one", "other"))
-    for path in sorted((REPO / "lang").glob("*.json")):
+    for path in sorted((SYSTEM / "lang").glob("*.json")):
         language = json5.loads(path.read_text(encoding="utf-8"))
         for key in required_labels:
             assert language.get(key) and language[key] != key, f"{path.name}: untranslated duration label {key}"
-    summary = (REPO / "views" / "partials" / "spell-effect-duration.md").read_text()
+    summary = (SYSTEM / "views" / "partials" / "spell-effect-duration.md").read_text()
     assert "map: 'DurationType'" in summary, "spell summary does not use native expiry labels"
     assert "'Common.None'|l" in summary, "unconfigured expiry must match the native None label"
     assert "data.duration == 1" in summary and "suffix: '.one'" in summary and "suffix: '.other'" in summary, "spell summary loses singular/plural units"
 
-    primary = (REPO / "views" / "partials" / "spell-primary.md").read_text()
+    primary = (SYSTEM / "views" / "partials" / "spell-primary.md").read_text()
     assert "data.durationText|lowercase" in primary, "spell card lost source duration text"
     assert "data.duration|lowercase" in primary, "spell card lost legacy/custom fallback"
 

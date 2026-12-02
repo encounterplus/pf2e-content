@@ -1,0 +1,117 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - '[0-9]+.[0-9]+.[0-9]+'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Existing tag to (re)build and release, e.g. 1.0.1'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+env:
+  MODULE_ID: pf2e-content
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      PF2E_SYSTEM: ${{ github.workspace }}/system
+    steps:
+      - name: Resolve tag
+        id: tag
+        run: echo "tag=${{ inputs.tag || github.ref_name }}" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout tag
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.tag.outputs.tag }}
+
+      - name: Check out the PF2E system
+        uses: actions/checkout@v4
+        with:
+          repository: encounterplus/pf2e
+          path: system
+
+      - name: Verify versions and download URL
+        env:
+          TAG: ${{ steps.tag.outputs.tag }}
+        run: |
+          set -euo pipefail
+
+          manifest_version=$(jq -r '.version' manifest.json)
+          module_version=$(jq -r '.version' module.json)
+          manifest_id=$(jq -r '.id' manifest.json)
+          module_id=$(jq -r '.id' module.json)
+          download=$(jq -r '.download' manifest.json)
+          expected_download="https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/${MODULE_ID}.module"
+
+          fail=0
+
+          if [ "$manifest_id" != "$MODULE_ID" ]; then
+            echo "::error file=manifest.json::id is '$manifest_id', expected '$MODULE_ID'"
+            fail=1
+          fi
+
+          if [ "$module_id" != "$MODULE_ID" ]; then
+            echo "::error file=module.json::id is '$module_id', expected '$MODULE_ID'"
+            fail=1
+          fi
+
+          if [ "$manifest_version" != "$TAG" ]; then
+            echo "::error file=manifest.json::version is '$manifest_version', expected '$TAG' (the tag)"
+            fail=1
+          fi
+
+          if [ "$module_version" != "$TAG" ]; then
+            echo "::error file=module.json::version is '$module_version', expected '$TAG' (the tag)"
+            fail=1
+          fi
+
+          if [ "$download" != "$expected_download" ]; then
+            echo "::error file=manifest.json::download is '$download', expected '$expected_download'"
+            fail=1
+          fi
+
+          if [ "$fail" -ne 0 ]; then
+            echo "Run python3 scripts/bump-version.py ${TAG} to fix these files, then re-tag."
+            exit 1
+          fi
+
+          echo "Versions OK: ${TAG}"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install development checks
+        run: python3 -m pip install -r requirements-dev.txt
+
+      - name: Build and check ${{ env.MODULE_ID }}.module
+        run: |
+          set -euo pipefail
+          python3 scripts/build.py
+          python3 tools/check.py --module "dist/${MODULE_ID}.module"
+          unzip -l "dist/${MODULE_ID}.module"
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.tag.outputs.tag }}
+          name: ${{ steps.tag.outputs.tag }}
+          generate_release_notes: true
+          make_latest: true
+          files: |
+            dist/${{ env.MODULE_ID }}.module
+            manifest.json

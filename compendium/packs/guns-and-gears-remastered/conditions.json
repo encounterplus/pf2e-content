@@ -2,7 +2,7 @@
   {
     "id": "0D42E93A-E771-5DC2-AA05-2D4DB3F3774D",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Ablative Armor Plating (Greater)",
     "slug": "effect-ablative-armor-plating-greater-guns-and-gears-remastered",
@@ -35,7 +35,7 @@
   {
     "id": "B36D9C53-CC4B-5C69-845C-6813835A8C8E",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Ablative Armor Plating (Lesser)",
     "slug": "effect-ablative-armor-plating-lesser-guns-and-gears-remastered",
@@ -68,7 +68,7 @@
   {
     "id": "71912AAC-38B7-5A69-8D28-116FD65A70E5",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Ablative Armor Plating (Major)",
     "slug": "effect-ablative-armor-plating-major-guns-and-gears-remastered",
@@ -101,7 +101,7 @@
   {
     "id": "97081C8E-A2DE-520A-9BBA-D4B6E24722AF",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Ablative Armor Plating (Moderate)",
     "slug": "effect-ablative-armor-plating-moderate-guns-and-gears-remastered",
@@ -134,7 +134,7 @@
   {
     "id": "31B5F56F-5D21-5787-84BC-E33B5E22DBED",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Ablative Armor Plating (True)",
     "slug": "effect-ablative-armor-plating-true-guns-and-gears-remastered",
@@ -167,7 +167,7 @@
   {
     "id": "8B92AD91-2E04-51A5-87DD-DF2785AF16CB",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Arcane Propulsion",
     "slug": "effect-arcane-propulsion-guns-and-gears-remastered",
@@ -200,7 +200,7 @@
   {
     "id": "C4D2B803-FF77-5D16-B4DF-4B2F4CDF7A6F",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Armor Tampered With (Critical Success)",
     "slug": "effect-armor-tampered-with-critical-success-guns-and-gears-remastered",
@@ -233,7 +233,7 @@
   {
     "id": "83864834-1CFB-5DBC-AD3D-2FD5E0597E58",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Armor Tampered With (Success)",
     "slug": "effect-armor-tampered-with-success-guns-and-gears-remastered",
@@ -266,7 +266,7 @@
   {
     "id": "B25E52C5-8E86-5943-BC2D-1D7508E9F988",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Aromatic Ammunition",
     "slug": "effect-aromatic-ammunition-guns-and-gears-remastered",
@@ -299,7 +299,7 @@
   {
     "id": "0896CF79-9D9D-57CE-876A-5B27B4AA0E99",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Called Shot",
     "slug": "effect-called-shot-guns-and-gears-remastered",
@@ -332,7 +332,7 @@
   {
     "id": "17D7F5BB-7CC4-532F-A3EA-9695D73CEBC8",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Called Shot (Critical)",
     "slug": "effect-called-shot-critical-guns-and-gears-remastered",
@@ -365,7 +365,7 @@
   {
     "id": "6B0BA3BE-27EE-5726-B454-BCDD28F3713A",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Clockwork Goggles",
     "slug": "effect-clockwork-goggles-guns-and-gears-remastered",
@@ -398,7 +398,7 @@
   {
     "id": "79E4968B-9B06-538A-B613-719408DE78CA",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Control Tower",
     "slug": "effect-control-tower-guns-and-gears-remastered",
@@ -431,7 +431,7 @@
   {
     "id": "374A1B08-1464-5247-861F-E6BC0B03DAF1",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Core Cannon",
     "slug": "effect-core-cannon-guns-and-gears-remastered",
@@ -464,7 +464,7 @@
   {
     "id": "25A2D325-095F-5141-8233-E0838846D1D4",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Deep Freeze",
     "slug": "effect-deep-freeze-guns-and-gears-remastered",
@@ -497,7 +497,7 @@
   {
     "id": "200B27E9-69E7-5200-82BD-DCD6D644E9F9",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Drake Rifle (Cold)",
     "slug": "effect-drake-rifle-cold-guns-and-gears-remastered",
@@ -530,7 +530,7 @@
   {
     "id": "6CFD99B2-E3C8-504B-8931-025EA9C25FED",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Electromuscular Stimulator",
     "slug": "effect-electromuscular-stimulator-guns-and-gears-remastered",
@@ -563,7 +563,7 @@
   {
     "id": "10FEF17F-9B42-5467-81B2-F5EEA50EFE51",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Electromuscular Stimulator (Failure)",
     "slug": "effect-electromuscular-stimulator-failure-guns-and-gears-remastered",
@@ -596,7 +596,7 @@
   {
     "id": "EB8ECDAB-6E48-57F7-99C2-CED90DF2C190",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Energized Cartridge",
     "slug": "effect-energized-cartridge-guns-and-gears-remastered",
@@ -629,7 +629,7 @@
   {
     "id": "234A9A14-57AB-5835-BB9A-460A602669F0",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Energy Shot",
     "slug": "effect-energy-shot-guns-and-gears-remastered",
@@ -662,7 +662,7 @@
   {
     "id": "0662D807-D006-5297-9A00-A1D89196D51E",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Engine of Destruction",
     "slug": "effect-engine-of-destruction-guns-and-gears-remastered",
@@ -695,7 +695,7 @@
   {
     "id": "41E29489-FF6E-5CCD-9CD2-8021E85A1279",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Fulminating Shot",
     "slug": "effect-fulminating-shot-guns-and-gears-remastered",
@@ -728,7 +728,7 @@
   {
     "id": "5A7F7A56-59A1-5A6E-92CA-B22A2688EFC8",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Glue Bullet",
     "slug": "effect-glue-bullet-guns-and-gears-remastered",
@@ -761,7 +761,7 @@
   {
     "id": "79B22F01-C520-547E-9FFA-B05F1943E4AF",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Gunpowder Gauntlet",
     "slug": "effect-gunpowder-gauntlet-guns-and-gears-remastered",
@@ -794,7 +794,7 @@
   {
     "id": "30A6ADCD-C19F-5403-8E77-E5CBBA063884",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Helpful Tinkering",
     "slug": "effect-helpful-tinkering-guns-and-gears-remastered",
@@ -827,7 +827,7 @@
   {
     "id": "309E86FC-B762-5466-AEBA-62D4D6F780F8",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Holy Steam Ball",
     "slug": "effect-holy-steam-ball-guns-and-gears-remastered",
@@ -860,7 +860,7 @@
   {
     "id": "573F401E-E892-5C23-B7DF-E20C5C2B3705",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Hot Foot (Critical Success)",
     "slug": "effect-hot-foot-critical-success-guns-and-gears-remastered",
@@ -893,7 +893,7 @@
   {
     "id": "F48099D1-44B8-59DB-B5F6-2ECB22D424F7",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Living Fortification",
     "slug": "effect-living-fortification-guns-and-gears-remastered",
@@ -926,7 +926,7 @@
   {
     "id": "B2B33F0C-C21B-5EB9-98F6-F504D60CF51F",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Lock On",
     "slug": "effect-lock-on-guns-and-gears-remastered",
@@ -959,7 +959,7 @@
   {
     "id": "7925E4AC-93B2-5846-837B-17E6F88C2F6F",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Overdrive",
     "slug": "effect-overdrive-guns-and-gears-remastered",
@@ -992,7 +992,7 @@
   {
     "id": "18F52A56-9007-53DB-BCE8-16B7BBD351A8",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Overdrive Ally (Shared Overdrive)",
     "slug": "effect-overdrive-ally-shared-overdrive-guns-and-gears-remastered",
@@ -1025,7 +1025,7 @@
   {
     "id": "90283BD2-3BD8-526A-AD20-A76CB5D0F404",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Overwatch Field",
     "slug": "effect-overwatch-field-guns-and-gears-remastered",
@@ -1058,7 +1058,7 @@
   {
     "id": "E3197060-B742-595B-9C9B-4E28E15620E0",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Phenom Verve",
     "slug": "effect-phenom-verve-guns-and-gears-remastered",
@@ -1091,7 +1091,7 @@
   {
     "id": "5418142E-4048-5C09-A526-D93D8734B62D",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Pistolero's Challenge",
     "slug": "effect-pistolero-s-challenge-guns-and-gears-remastered",
@@ -1124,7 +1124,7 @@
   {
     "id": "BC1ADE39-7A5E-588E-9728-F66828BAB7CA",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Prepared Camouflage Suit",
     "slug": "effect-prepared-camouflage-suit-guns-and-gears-remastered",
@@ -1157,7 +1157,7 @@
   {
     "id": "20D603EF-2F97-5D8D-B3F4-C12D02A9536C",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Sniping Duo Dedication",
     "slug": "effect-sniping-duo-dedication-guns-and-gears-remastered",
@@ -1190,7 +1190,7 @@
   {
     "id": "FAD94908-E993-5372-ABFA-318C58782DF6",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Spark Fist",
     "slug": "effect-spark-fist-guns-and-gears-remastered",
@@ -1223,7 +1223,7 @@
   {
     "id": "3B8EE387-5CF1-5C81-8D62-F2216B03D27E",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Storm Chair",
     "slug": "effect-storm-chair-guns-and-gears-remastered",
@@ -1256,7 +1256,7 @@
   {
     "id": "0F4339A2-9498-5A7D-9A84-F8F754CE8369",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Topple Giants",
     "slug": "effect-topple-giants-guns-and-gears-remastered",
@@ -1289,7 +1289,7 @@
   {
     "id": "B1EA0CDF-0F77-54CA-B8CB-81FCF694517B",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Weapon Tampered With (Critical Success)",
     "slug": "effect-weapon-tampered-with-critical-success-guns-and-gears-remastered",
@@ -1322,7 +1322,7 @@
   {
     "id": "2F60EA21-C228-526F-A41C-A6B0EBCFA1D1",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Weapon Tampered With (Success)",
     "slug": "effect-weapon-tampered-with-success-guns-and-gears-remastered",
@@ -1355,7 +1355,7 @@
   {
     "id": "C1835534-97D1-53CA-BA37-5C3D7A78F0A5",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Stance: Bullet Dancer Stance",
     "slug": "stance-bullet-dancer-stance-guns-and-gears-remastered",

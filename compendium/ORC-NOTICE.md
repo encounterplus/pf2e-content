@@ -38,7 +38,7 @@ This compendium is based on the following Licensed Material:
 If you use the Adapted Licensed Material in this compendium in your own
 published work, please credit it as follows:
 
-Pathfinder Second Edition Remaster system for Encounter+ community compendium
+Pathfinder 2E Remaster Content for Encounter+
 © 2026 Saharory and contributors.
 
 ## Reserved Material

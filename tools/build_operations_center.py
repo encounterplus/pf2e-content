@@ -18,6 +18,7 @@ from pathlib import Path
 
 
 REPO = Path(__file__).resolve().parents[1]
+from system_path import SYSTEM
 NAMESPACE = uuid.UUID("69c971eb-925c-44e1-8a5a-791d364ba773")
 HOME = "pf2e-operations-center"
 ENCOUNTERS = "pf2e-ops-encounters-combat"
@@ -47,7 +48,7 @@ def embedded_styles() -> str:
     older on-disk styles. Embedding the scoped rules makes bookmark panels
     independent of that cache without maintaining a second CSS source.
     """
-    stylesheet = (REPO / "styles" / "default.css").read_text(encoding="utf-8")
+    stylesheet = (SYSTEM / "styles" / "default.css").read_text(encoding="utf-8")
     marker = stylesheet.find(STYLE_MARKER)
     if marker < 0:
         raise ValueError("Operations Center style marker is missing from styles/default.css")
@@ -57,7 +58,7 @@ def embedded_styles() -> str:
 
 @lru_cache(maxsize=1)
 def embedded_xp_styles() -> str:
-    stylesheet = (REPO / "styles" / "default.css").read_text(encoding="utf-8")
+    stylesheet = (SYSTEM / "styles" / "default.css").read_text(encoding="utf-8")
     start = stylesheet.find(XP_STYLE_MARKER)
     end = stylesheet.find(STYLE_MARKER)
     if start < 0 or end <= start:
@@ -67,12 +68,12 @@ def embedded_xp_styles() -> str:
 
 @lru_cache(maxsize=1)
 def embedded_xp_script() -> str:
-    return (REPO / "scripts" / "xp-calculator.js").read_text(encoding="utf-8")
+    return (SYSTEM / "scripts" / "xp-calculator.js").read_text(encoding="utf-8")
 
 
 @lru_cache(maxsize=1)
 def embedded_reference_script() -> str:
-    return (REPO / "scripts" / "reference-tables.js").read_text(encoding="utf-8")
+    return (SYSTEM / "scripts" / "reference-tables.js").read_text(encoding="utf-8")
 
 
 @lru_cache(maxsize=1)
@@ -1719,8 +1720,8 @@ def random_tables_page() -> Page:
         roll_table_group("Travel & exploration", "Generate an encounter category, terrain type, or terrain feature when the journey needs an uncertain prompt.", ["Random Encounter Type", "Random Terrain Type", "Random Terrain Feature"]),
         roll_table_group("Treasure", "Generate a specific gem or art object from the value tier already chosen for the reward.", ["Lesser Semiprecious Stones", "Moderate Semiprecious Stones", "Greater Semiprecious Stones", "Lesser Precious Stones", "Moderate Precious Stones", "Greater Precious Stones", "Minor Art Object", "Lesser Art Object", "Moderate Art Object", "Greater Art Object", "Major Art Object"]),
         roll_table_group("Downtime & inspiration", "Resolve published random crafting events, quirks, and war-situation prompts.", ["Crafting Downtime Event", "Signature Crafting Quirk", "Deviant Ability Quirk", "War Situation — Strategic", "War Situation — Operational", "War Situation — Tactical"]),
-        roll_table_group("Abilities, spells & creatures", "Use the die result required by the named ability, spell, or creature effect.", ["Eerie Proclamation Failure", "Portents of the Haruspex Damage", "Protean Warpwave Effect", "Creative Splash Color", "Chthonian Wrath Realm", "Rainbow Fumarole Color"]),
-        roll_table_group("Magic items", "Resolve the random effect or selection specified by the item.", ["Madcap Top Effect", "Lucky Draw Bandolier Ammunition", "Pistol of Wonder Effect", "Octopus Potion Added Effect"]),
+        roll_table_group("Abilities, spells & creatures", "Use the die result required by the named ability, spell, or creature effect.", ["Eerie Proclamation Failure", "Portents of the Haruspex Damage", "Protean Warpwave Effect", "Creative Splash Color", "Chthonian Wrath Realm"]),
+        roll_table_group("Magic items", "Resolve the random effect or selection specified by the item.", ["Madcap Top Effect", "Lucky Draw Bandolier Ammunition", "Pistol of Wonder Effect"]),
         related([("pf2e-ops-hexploration-vehicles", "Hexploration & vehicles", "Use travel generators in the context of a journey."), ("pf2e-ops-treasure-rewards", "Treasure & rewards", "Choose a level-appropriate reward before rolling its details."), ("pf2e-ops-crafting-repair", "Crafting & repair", "Use crafting events and quirks with the complete procedure.")]),
     )
     return Page("Random Tables", "pf2e-ops-random-tables", "gm-subsystems", 7, shell("Random Tables", "Open a sourced PF2E table in Encounter+'s native roller.", body, [("GM Subsystems & Campaign Tools", SUBSYSTEMS), ("Random Tables", "pf2e-ops-random-tables")]))

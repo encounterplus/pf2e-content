@@ -9,7 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from build_reference_tables import OGL_PACKS, PACKS, build_tables, markdown_tables
+from build_reference_tables import PACKS, build_tables, markdown_tables
 from build_operations_center import REPO, groups, pages, reference_picker, reference_tables, validate
 
 
@@ -58,12 +58,6 @@ class ReferenceTableTests(unittest.TestCase):
                 self.assertTrue(all(table["sources"][0].get("name") for table in saved))
                 self.assertTrue(all(table["attributes"]["license"] == "ORC-1.0a" for table in saved))
 
-        ogl = OGL_PACKS / "rage-of-elements"
-        saved = json.loads((ogl / "tables.json").read_text())
-        self.assertEqual(saved, build_tables(records_in(ogl), "rage-of-elements"))
-        self.assertEqual(len(saved), 2)
-        self.assertTrue(all(table["attributes"]["license"] == "OGL-1.0a" for table in saved))
-
     def test_roll_tables_encode_dice_ranges_for_the_native_roller(self) -> None:
         roll_tables = []
         for source_id in EXPECTED_ORC_TABLES:
@@ -72,9 +66,8 @@ class ReferenceTableTests(unittest.TestCase):
                 for table in json.loads((PACKS / source_id / "tables.json").read_text())
                 if "rollable" in table.get("tags", [])
             )
-        roll_tables.extend(json.loads((OGL_PACKS / "rage-of-elements/tables.json").read_text()))
-        self.assertEqual(len(roll_tables), 30)
-        self.assertEqual(len({table["name"] for table in roll_tables}), 30)
+        self.assertEqual(len(roll_tables), 28)
+        self.assertEqual(len({table["name"] for table in roll_tables}), 28)
 
         for table in roll_tables:
             with self.subTest(name=table["name"]):

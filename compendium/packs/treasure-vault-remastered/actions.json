@@ -2,7 +2,7 @@
   {
     "id": "6411C98B-C547-58D2-B31B-38214ED6792B",
     "kind": "Action",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Alchemical Gut",
     "slug": "alchemical-gut-treasure-vault-remastered",
@@ -37,7 +37,7 @@
   {
     "id": "63BC123A-639A-5FE0-9D2E-2DFF1722993E",
     "kind": "Action",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Compose Missive",
     "slug": "compose-missive-treasure-vault-remastered",
@@ -86,7 +86,7 @@
   {
     "id": "642C2886-E37D-5431-90EE-D7B0625374F0",
     "kind": "Action",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Deconstruct",
     "slug": "deconstruct-treasure-vault-remastered",
@@ -129,7 +129,7 @@
   {
     "id": "2294B2C8-CBD3-533E-963E-F4110AF210B1",
     "kind": "Action",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Grow",
     "slug": "grow-treasure-vault-remastered",

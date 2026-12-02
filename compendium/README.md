@@ -11,10 +11,10 @@ Community Use notices so those terms and credits travel with an individual
 [ORC-NOTICE.md](ORC-NOTICE.md), and the upstream source and license review is
 recorded in [sources.json](sources.json).
 
-The separately licensed OGL module lives in `ogl-packs/rage-of-elements/`.
-It carries the complete OGL 1.0a text and COPYRIGHT NOTICE in
-`OGL-1.0a.txt`; it is not part of the ORC compendium and is not designated as
-ORC Licensed Material.
+*Rage of Elements* is OGL 1.0a content and is not part of this repository.
+It is maintained and distributed separately as its own module. Some ORC
+records link to its spells and creatures; the validator reports those links
+instead of failing on them.
 
 ## What is included
 
@@ -47,15 +47,12 @@ python3 tools/sync_aon_core_traits.py --staging /path/to/private/structured-modu
 python3 tools/refresh_aon_rule_descriptions.py --staging /path/to/private/structured-modules --reference /path/to/aon-remaster.json
 python3 tools/link_compendium_references.py --staging /path/to/private/structured-modules --foundry /path/to/foundry-pf2e/packs/pf2e --aon-reference /path/to/aon-remaster.json --write
 python3 tools/build_public_orc_compendium.py --source /path/to/private/structured-modules
-python3 tools/build_public_ogl_compendium.py --source /path/to/private/structured-modules/rage-of-elements
 python3 tools/validate_public_orc_compendium.py
-python3 tools/validate_public_ogl_compendium.py
 ```
 
 The builder uses a fail-closed source allowlist. A new book is not included
 until its ORC status, required attribution, and record types are reviewed.
-The OGL builder is deliberately restricted to the separately reviewed
-*Rage of Elements* module. The cross-link pass is read-only unless `--write`
+The cross-link pass is read-only unless `--write`
 is supplied. It restores source-authored Foundry/AoN references, adds only
 context-disambiguated fallback links, and never processes Operations Center
 pages. Validation rejects missing destinations and repeated links to the same

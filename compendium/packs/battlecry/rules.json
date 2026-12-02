@@ -2,7 +2,7 @@
   {
     "id": "3B67095E-E011-5CF0-9BF7-093EB5078185",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "1. Set Objectives",
     "slug": "1-set-objectives-rules-3454",
@@ -43,7 +43,7 @@
   {
     "id": "EA95C2FC-04A4-599D-BD45-003D2F60B38F",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "2. Pick the Battlefield",
     "slug": "2-pick-the-battlefield-rules-3458",
@@ -84,7 +84,7 @@
   {
     "id": "19F89346-5EAF-5562-9621-A77B575CA922",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "3. Choose a Difficulty",
     "slug": "3-choose-a-difficulty-rules-3461",
@@ -125,7 +125,7 @@
   {
     "id": "8422B30E-3DBC-5BE9-9A50-5FC9FB175955",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "3D Terrain",
     "slug": "3d-terrain-rules-3460",
@@ -168,7 +168,7 @@
   {
     "id": "38DD1847-B2C7-54CE-A02D-9FFB9ED12F2C",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "4. Add the Right Enemies",
     "slug": "4-add-the-right-enemies-rules-3462",
@@ -209,7 +209,7 @@
   {
     "id": "85E7DEE5-B999-55D1-A0D4-A4F39EA4CBA7",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Abominable Armies (Level 8)",
     "slug": "abominable-armies-level-8-rules-3473",
@@ -250,7 +250,7 @@
   {
     "id": "D113B545-6D13-5E90-83E7-71B749840134",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Back-Up Plans",
     "slug": "back-up-plans-rules-3449",
@@ -291,7 +291,7 @@
   {
     "id": "22D195D7-DA3D-5B62-8F9D-E5FCBF2F7442",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Banners",
     "slug": "banners-rules-3421",
@@ -327,7 +327,7 @@
   {
     "id": "AD051DC2-11A2-5A6B-8A1B-90AD4D75DDDA",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Behind Enemy Lines",
     "slug": "behind-enemy-lines-rules-3432",
@@ -366,7 +366,7 @@
   {
     "id": "A4CC779E-0FA9-5B30-B2EC-A8058CF8BCD7",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Being in Command",
     "slug": "being-in-command-rules-3438",
@@ -405,7 +405,7 @@
   {
     "id": "68792B0B-AC8E-505C-8934-0CD4813DA3B7",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Boosted Morale",
     "slug": "boosted-morale-rules-3444",
@@ -444,7 +444,7 @@
   {
     "id": "ACD41E6E-FEBD-594C-AD6C-FB2A42E83FA6",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Building Skirmish Encounters",
     "slug": "building-skirmish-encounters-rules-3453",
@@ -483,7 +483,7 @@
   {
     "id": "CCB4487C-9A5B-5740-BF0C-472E2BF76513",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Clash of Steel (Level 6)",
     "slug": "clash-of-steel-level-6-rules-3472",
@@ -524,7 +524,7 @@
   {
     "id": "89B2A313-3FAF-53CF-8D44-2A62EB7D6CA7",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Combined Movement",
     "slug": "combined-movement-rules-3442",
@@ -565,7 +565,7 @@
   {
     "id": "237A7096-A262-5197-9440-CF137C503FBB",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Customizing Troops",
     "slug": "customizing-troops-rules-3469",
@@ -604,7 +604,7 @@
   {
     "id": "25C2DEFE-B2E5-59C6-A64D-0E92EFDA8281",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Defend",
     "slug": "defend-rules-3455",
@@ -647,7 +647,7 @@
   {
     "id": "00DC0677-EA7C-588F-A416-CE882E6D6F9C",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Designing Troops",
     "slug": "designing-troops-rules-3427",
@@ -683,7 +683,7 @@
   {
     "id": "4C5E1CAC-0A11-5042-A6C6-7F0A67B21932",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Downtime",
     "slug": "downtime-rules-3477",
@@ -722,7 +722,7 @@
   {
     "id": "873E9A5A-FCC3-5220-9681-08221DDF79FD",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Eliminate",
     "slug": "eliminate-rules-3456",
@@ -765,7 +765,7 @@
   {
     "id": "6CDB396C-27B9-5F06-B6E8-840D5CD682E0",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Establishing a New Command",
     "slug": "establishing-a-new-command-rules-3450",
@@ -806,7 +806,7 @@
   {
     "id": "34671292-5FB6-5972-952E-4F9E1D2AADF0",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Five Actions",
     "slug": "five-actions-rules-3443",
@@ -845,7 +845,7 @@
   {
     "id": "CAD9917B-DF36-5A65-9EA0-4479B260F975",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Follower Actions",
     "slug": "follower-actions-rules-3423",
@@ -884,7 +884,7 @@
   {
     "id": "A0DD7996-BA19-5377-A3AF-621560839AFD",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Follower Types",
     "slug": "follower-types-rules-3426",
@@ -923,7 +923,7 @@
   {
     "id": "8BF53347-5EC0-5468-8AA9-34264F5D7DF7",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Followers",
     "slug": "followers-rules-3422",
@@ -959,7 +959,7 @@
   {
     "id": "9688DC40-E121-5DFA-BF7A-11C497AF6763",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Genres of War",
     "slug": "genres-of-war-rules-3428",
@@ -995,7 +995,7 @@
   {
     "id": "7603F0A2-D7A1-54A1-8D4D-FFEEC58F40FE",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Glorious Death! (Level 11)",
     "slug": "glorious-death-level-11-rules-3475",
@@ -1036,7 +1036,7 @@
   {
     "id": "74FDBA7E-1A30-55AB-9A86-946CE03E72D3",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "How to Have a War",
     "slug": "how-to-have-a-war-rules-3433",
@@ -1072,7 +1072,7 @@
   {
     "id": "80289AD5-11E8-56EE-9A19-DA97EF17456B",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Leaders",
     "slug": "leaders-rules-3464",
@@ -1115,7 +1115,7 @@
   {
     "id": "8DF8088A-A54A-5E06-8320-FEB672EE2E03",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Lone Wolf PCs",
     "slug": "lone-wolf-pcs-rules-3467",
@@ -1158,7 +1158,7 @@
   {
     "id": "DE6CA268-1DA9-5A11-B193-4F529E78DAB0",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Loosing a Troop",
     "slug": "loosing-a-troop-rules-3447",
@@ -1199,7 +1199,7 @@
   {
     "id": "4DA5DA86-CD22-553F-BDEB-23D42BE51C1D",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Losing a Leader",
     "slug": "losing-a-leader-rules-3448",
@@ -1240,7 +1240,7 @@
   {
     "id": "90AB7480-4022-5284-B237-C178AB26968C",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Nature Versus Nature (Level 13)",
     "slug": "nature-versus-nature-level-13-rules-3476",
@@ -1281,7 +1281,7 @@
   {
     "id": "307AE7F0-C366-587E-ABF0-E112B37A5420",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Novice Followers",
     "slug": "novice-followers-rules-3425",
@@ -1320,7 +1320,7 @@
   {
     "id": "FAFD7684-1697-525C-B1A2-B74D4746242F",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "On the Front Lines",
     "slug": "on-the-front-lines-rules-3431",
@@ -1359,7 +1359,7 @@
   {
     "id": "A8B98758-B95D-56A1-9BE1-E7BD6CED0FA2",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "One Tough Enemy",
     "slug": "one-tough-enemy-rules-3468",
@@ -1402,7 +1402,7 @@
   {
     "id": "4FCE6C7B-8223-5DB0-B61F-B6E11D056EE6",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Onward to Victory (Points)!",
     "slug": "onward-to-victory-points-rules-3437",
@@ -1441,7 +1441,7 @@
   {
     "id": "F82FDD17-7D52-5048-A6ED-33A89202950A",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Open the Gates of Hell (Level 9)",
     "slug": "open-the-gates-of-hell-level-9-rules-3474",
@@ -1482,7 +1482,7 @@
   {
     "id": "C634A251-9D1E-58B2-A8B3-5E363DAAC24A",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Quick Skirmish Groups",
     "slug": "quick-skirmish-groups-rules-3470",
@@ -1521,7 +1521,7 @@
   {
     "id": "0890B969-65FE-561C-B02F-6173591658BB",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Return of the Leader",
     "slug": "return-of-the-leader-rules-3451",
@@ -1562,7 +1562,7 @@
   {
     "id": "BD187E6F-C02E-5B7B-ADB1-2AB810590772",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Roleplaying Followers",
     "slug": "roleplaying-followers-rules-3424",
@@ -1601,7 +1601,7 @@
   {
     "id": "0350F084-2906-5EF5-857F-F6CB7EB7C495",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Routing Troops",
     "slug": "routing-troops-rules-3446",
@@ -1642,7 +1642,7 @@
   {
     "id": "8CFE9E9C-6B4C-5AF4-A8EA-16B0E63EAB09",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Seize",
     "slug": "seize-rules-3457",
@@ -1685,7 +1685,7 @@
   {
     "id": "1746FC2D-1D52-576A-BE16-D5E62DF55F84",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Shared Space",
     "slug": "shared-space-rules-3441",
@@ -1726,7 +1726,7 @@
   {
     "id": "B08AB7A4-D16E-50E0-BFBC-A2BF28BACDC2",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Shared Space and Movement",
     "slug": "shared-space-and-movement-rules-3440",
@@ -1765,7 +1765,7 @@
   {
     "id": "7512A2DE-AADD-5F38-AD1D-5FD31C89B9B6",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Skirmish Bonds",
     "slug": "skirmish-bonds-rules-3452",
@@ -1801,7 +1801,7 @@
   {
     "id": "2F7BEE09-997D-5384-86A3-7B532F494B4A",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Skirmish Overview",
     "slug": "skirmish-overview-rules-3478",
@@ -1837,7 +1837,7 @@
   {
     "id": "7F3F3B76-B306-54DC-91BE-C17CDC43DBBF",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Skirmish Units",
     "slug": "skirmish-units-rules-3439",
@@ -1873,7 +1873,7 @@
   {
     "id": "856474BA-EA1C-558E-AE7E-576D06869009",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Special Considerations",
     "slug": "special-considerations-rules-3466",
@@ -1914,7 +1914,7 @@
   {
     "id": "D8385EC9-552A-5DA0-890F-405C92980ADF",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Taking the Lead",
     "slug": "taking-the-lead-rules-3479",
@@ -1950,7 +1950,7 @@
   {
     "id": "E4A846B6-B670-5555-A6D6-3D8426BADD13",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Terrain and Hazards",
     "slug": "terrain-and-hazards-rules-3459",
@@ -1993,7 +1993,7 @@
   {
     "id": "F5C05DCC-59F5-5568-A936-1694C210823A",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Troop Variety",
     "slug": "troop-variety-rules-3463",
@@ -2036,7 +2036,7 @@
   {
     "id": "DD982179-038B-51E5-AC8A-CE2098B68C90",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Troops in Skirmishes",
     "slug": "troops-in-skirmishes-rules-3445",
@@ -2075,7 +2075,7 @@
   {
     "id": "1F8EDEA5-AA4A-52CE-92AC-EFB6354B8EC8",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Undead Soldiers (Level 4)",
     "slug": "undead-soldiers-level-4-rules-3471",
@@ -2116,7 +2116,7 @@
   {
     "id": "24F6B2CC-C237-5B4D-A748-31826012FEF7",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "War as a Backdrop",
     "slug": "war-as-a-backdrop-rules-3429",
@@ -2155,7 +2155,7 @@
   {
     "id": "8863150C-BFD8-5CE0-85B4-6FC5FF50EE5B",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "War on the Horizon",
     "slug": "war-on-the-horizon-rules-3430",
@@ -2194,7 +2194,7 @@
   {
     "id": "FC7C1C10-62E5-5ADA-80AC-01D65FC40B21",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "What Do the Heroes Do?",
     "slug": "what-do-the-heroes-do-rules-3436",
@@ -2233,7 +2233,7 @@
   {
     "id": "7BC3FF71-3876-58B5-A08C-44143F03F5B7",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "What Kind of War?",
     "slug": "what-kind-of-war-rules-3434",
@@ -2272,7 +2272,7 @@
   {
     "id": "E57185BD-1EC4-5FA3-B084-59481BC444B9",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Where Are the Heroes?",
     "slug": "where-are-the-heroes-rules-3435",
@@ -2311,7 +2311,7 @@
   {
     "id": "A01ADBB0-F664-57A3-AC62-4F180DC278F7",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Whetstones",
     "slug": "whetstones-rules-3420",
@@ -2347,7 +2347,7 @@
   {
     "id": "D3E15D5C-B2BB-53CA-AC57-C9C0FD9CE08B",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Wild Cards",
     "slug": "wild-cards-rules-3465",

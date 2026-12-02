@@ -227,7 +227,7 @@ def main() -> None:
     """
     repo = Path(__file__).resolve().parents[1]
     converted = primary = additional = crafting = files = 0
-    for root in (repo / "compendium/packs", repo / "compendium/ogl-packs"):
+    for root in (repo / "compendium/packs",):
         for path in sorted(root.glob("*/items.json")):
             records = json.loads(path.read_text())
             changed = False

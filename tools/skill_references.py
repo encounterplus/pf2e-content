@@ -81,7 +81,7 @@ def skill_reference_records() -> list[dict[str, Any]]:
             {
                 "id": str(uuid.uuid5(uuid.NAMESPACE_URL, f"pf2e-remaster:{slug}")).upper(),
                 "kind": "Rule",
-                "system": "pf2e-remaster",
+                "system": "pf2e",
                 "systemVersion": "1.2.10",
                 "name": name,
                 "slug": slug,

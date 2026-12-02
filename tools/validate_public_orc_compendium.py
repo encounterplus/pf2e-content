@@ -80,6 +80,10 @@ ROUTE_BY_KIND = {
     "Vehicle": "vehicle",
 }
 INTERNAL_LINK = re.compile(r"\[[^\]]+\]\(/([a-z-]+)/([^)\s]+)\)")
+# Rage of Elements is OGL content distributed separately from this module.
+# Links into it resolve only when that module is installed, so they are
+# counted and reported instead of failing validation.
+EXTERNAL_SLUG_SUFFIX = "-rage-of-elements"
 EXTERNAL_MARKDOWN_LINK = re.compile(r"\[[^\]]+\]\(https?://[^)]+\)", re.I)
 RICH_TEXT_KEYS = {
     "classDescription",
@@ -187,7 +191,7 @@ def main() -> int:
                     ids.add(record_id)
                     if not record.get("name") or not record.get("slug"):
                         errors.append(f"{path}: record lacks a name or slug")
-                    if record.get("system") != "pf2e-remaster":
+                    if record.get("system") != "pf2e":
                         errors.append(f"{path}: wrong entity system")
                     inspect_sources(record, str(path), errors)
                     if record.get("attributes", {}).get("license") != "ORC-1.0a":
@@ -228,13 +232,13 @@ def main() -> int:
             errors.append(f"{source_id}: missing Community Use notice")
         else:
             community_text = community_notice.read_text()
-            if "expressly prohibited from charging" not in community_text or "Saharory" not in community_text:
+            if "expressly prohibited from charging" not in community_text or "\nContact: " not in community_text:
                 errors.append(f"{source_id}: incomplete Community Use notice")
         source_meta = json.loads((PACKS / source_id / "source.json").read_text())
         if source_meta.get("counts") != collection_counts.get(source_id, {}):
             errors.append(f"{source_id}: source.json counts do not match entity files")
         module = json.loads((PACKS / source_id / "module.json").read_text())
-        if module.get("system") != "pf2e-remaster" or not UUID.match(str(module.get("id") or "")):
+        if module.get("system") != "pf2e" or not UUID.match(str(module.get("id") or "")):
             errors.append(f"{source_id}: invalid module metadata")
         if module.get("communityUseNotice") != "COMMUNITY-USE-NOTICE.md":
             errors.append(f"{source_id}: module does not identify its Community Use notice")
@@ -334,22 +338,7 @@ def main() -> int:
     if not create_undead or "| Creature Level | Spell Rank Required | Cost |" not in str(create_undead.get("descr")):
         errors.append("Create Undead ritual table is missing or flattened")
 
-    # OGL records are installed in the same system bundle and are therefore
-    # valid cross-link destinations from ORC records (and vice versa).
-    for path in sorted((COMPENDIUM / "ogl-packs").rglob("*.json")):
-        if path.name in {"module.json", "source.json"}:
-            continue
-        value = json.loads(path.read_text())
-        if not isinstance(value, list):
-            continue
-        for record in value:
-            if not isinstance(record, dict):
-                continue
-            linked_records.append((path, record))
-            route_kind = ROUTE_BY_KIND.get(str(record.get("kind") or ""))
-            if route_kind and record.get("slug"):
-                valid_routes.add((route_kind, str(record["slug"])))
-
+    external_links = 0
     for path, record in linked_records:
         displayed_text = [str(record.get("descr") or "")]
         displayed_text.extend(rich_text_values(record.get("data")))
@@ -367,7 +356,15 @@ def main() -> int:
             for value in displayed_text
             for match in INTERNAL_LINK.finditer(value)
         ]
-        missing = [destination for destination in destinations if destination not in valid_routes]
+        external = [
+            destination for destination in destinations
+            if destination not in valid_routes and destination[1].endswith(EXTERNAL_SLUG_SUFFIX)
+        ]
+        external_links += len(external)
+        missing = [
+            destination for destination in destinations
+            if destination not in valid_routes and destination not in external
+        ]
         if missing:
             errors.append(
                 f"{path}: {record.get('name')} links to missing entries {missing[:5]}"
@@ -425,7 +422,10 @@ def main() -> int:
             print(f"- ...and {len(errors) - 100} more", file=sys.stderr)
         return 1
 
-    print(f"Validated {len(pack_ids)} ORC modules and {total} entity records")
+    print(
+        f"Validated {len(pack_ids)} ORC modules and {total} entity records "
+        f"({external_links} links into the separate Rage of Elements module)"
+    )
     return 0
 
 

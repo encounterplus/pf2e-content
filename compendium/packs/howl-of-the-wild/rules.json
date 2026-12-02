@@ -2,7 +2,7 @@
   {
     "id": "C44F58CB-B5D2-58F9-91BE-51500438D2E6",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Aquatic PCs",
     "slug": "aquatic-pcs-rules-3273",
@@ -41,7 +41,7 @@
   {
     "id": "233D4D73-5B4A-51D3-BE59-779B26000C85",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Damaging a Graft",
     "slug": "damaging-a-graft-rules-3278",
@@ -80,7 +80,7 @@
   {
     "id": "54E994E2-4024-52CC-9999-D7EDB7E97F4B",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Flying PCs",
     "slug": "flying-pcs-rules-3274",
@@ -119,7 +119,7 @@
   {
     "id": "20E8FB23-B387-597E-B425-A7CBFDF2A048",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Grafting Rules",
     "slug": "grafting-rules-rules-3275",
@@ -155,7 +155,7 @@
   {
     "id": "A0E0E67C-8E6A-5BF2-8046-87E0CCB8BF45",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Implanting a Graft",
     "slug": "implanting-a-graft-rules-3277",
@@ -194,7 +194,7 @@
   {
     "id": "A8E0A716-0F2C-57E8-BF47-0481BE6C187A",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Large PCs",
     "slug": "large-pcs-rules-3270",
@@ -233,7 +233,7 @@
   {
     "id": "53F06E02-D8FB-59A4-A790-D24A50615FC6",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Riding PCs",
     "slug": "riding-pcs-rules-3272",
@@ -272,7 +272,7 @@
   {
     "id": "37EB1AE8-F39E-5E2D-8838-51A81B86A4F9",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Special Ancestry Rules",
     "slug": "special-ancestry-rules-rules-3269",
@@ -308,7 +308,7 @@
   {
     "id": "6075A22F-7ACE-5007-A36A-EFA460C2FC92",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "The Graft Trait",
     "slug": "the-graft-trait-rules-3279",
@@ -347,7 +347,7 @@
   {
     "id": "D581E29D-30A6-55E8-9809-1F3D2CC64AB0",
     "kind": "Rule",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Tiny PCs",
     "slug": "tiny-pcs-rules-3271",

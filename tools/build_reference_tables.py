@@ -17,7 +17,6 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
 PACKS = REPO / "compendium" / "packs"
-OGL_PACKS = REPO / "compendium" / "ogl-packs"
 NAMESPACE = uuid.UUID("cc23cc69-3bc8-4df1-8605-a82bf1114c86")
 
 # (source rule slug, native table title, zero-based table index in that rule)
@@ -111,10 +110,6 @@ ROLL_TABLES: dict[str, list[RollTableSpec]] = {
     "treasure-vault-remastered": [
         RollTableSpec("Rule", "crafting-downtime-events-rules-1920", "Crafting Downtime Event"),
     ],
-    "rage-of-elements": [
-        RollTableSpec("Item", "octopus-potion-lesser-rage-of-elements", "Octopus Potion Added Effect"),
-        RollTableSpec("Spell", "rainbow-fumarole-rage-of-elements", "Rainbow Fumarole Color"),
-    ],
 }
 
 # These rule sections begin on page 52, but the printed tables are on page 53.
@@ -171,7 +166,7 @@ def make_table(rule: dict, name: str, headers: list[str], rows: list[list[str]])
     result = {
         "id": str(uuid.uuid5(NAMESPACE, f"{source_id}:{slug}")).upper(),
         "kind": "Table",
-        "system": "pf2e-remaster",
+        "system": "pf2e",
         "systemVersion": rule["systemVersion"],
         "name": name,
         "slug": f"{slug}-{source_id}",
@@ -326,12 +321,8 @@ def build_tables(records: list[dict], source_id: str) -> list[dict]:
 def main() -> None:
     summary_path = REPO / "compendium" / "summary.json"
     summary = json.loads(summary_path.read_text(encoding="utf-8"))
-    ogl_summary_path = REPO / "compendium" / "ogl-summary.json"
-    ogl_summary = json.loads(ogl_summary_path.read_text(encoding="utf-8"))
     for source_id in sorted(set(TABLES) | set(ROLL_TABLES)):
         pack = PACKS / source_id
-        if not pack.is_dir():
-            pack = OGL_PACKS / source_id
         records: list[dict] = []
         for path in sorted(pack.glob("*.json")):
             if path.name in {"manifest.json", "module.json", "source.json", "tables.json"}:
@@ -345,13 +336,9 @@ def main() -> None:
         source = json.loads(source_path.read_text(encoding="utf-8"))
         source["counts"]["Table"] = len(tables)
         source_path.write_text(json.dumps(source, ensure_ascii=False, indent=2) + "\n")
-        if pack.parent == PACKS:
-            summary[source_id]["Table"] = len(tables)
-        else:
-            ogl_summary[source_id]["Table"] = len(tables)
+        summary[source_id]["Table"] = len(tables)
         print(f"{source_id}: {len(tables)} native tables")
     summary_path.write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n")
-    ogl_summary_path.write_text(json.dumps(ogl_summary, ensure_ascii=False, indent=2) + "\n")
 
 
 if __name__ == "__main__":

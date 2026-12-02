@@ -9,16 +9,13 @@ from pathlib import Path
 import json5
 
 from creature_spellcasting import CATALOG_STATS, CREATURE_SPELLCASTING
+from system_path import SYSTEM
 
 
 REPO = Path(__file__).resolve().parents[1]
 EXPECTED_UNRESOLVED = {
-    ("crystal-strider-rage-of-elements", "Chromatic Ray (Release Light)"),
-    ("jann-shuyookh-rage-of-elements", "Wall of Water"),
     ("stone-lion-cub-monster-core-2", "Detect Alignment (At Will) (Evil Only)"),
-    ("tantriog-rage-of-elements", "Wall of Water"),
     ("urdefhan-tormentor-monster-core-2", "Daemonic Pact"),
-    ("wood-scamp-rage-of-elements", "Verdant Sprout"),
 }
 
 
@@ -31,23 +28,21 @@ def records(base: Path, name: str) -> list[dict]:
 
 def main() -> int:
     creatures = records(REPO / "compendium" / "packs", "creatures.json")
-    creatures += records(REPO / "compendium" / "ogl-packs", "creatures.json")
     by_slug = {record.get("slug"): record for record in creatures}
     spells = records(REPO / "compendium" / "packs", "spells.json")
-    spells += records(REPO / "compendium" / "ogl-packs", "spells.json")
     rituals = records(REPO / "compendium" / "packs", "rituals.json")
-    rituals += records(REPO / "compendium" / "ogl-packs", "rituals.json")
     routes = {f"/spell/{record['slug']}" for record in spells}
     routes.update(f"/ritual/{record['slug']}" for record in rituals)
 
-    if len(CREATURE_SPELLCASTING) < 680:
+    if len(CREATURE_SPELLCASTING) < 655:
         raise SystemExit("creature spellcasting catalog is unexpectedly incomplete")
-    if CATALOG_STATS.get("spells", 0) < 6000 or CATALOG_STATS.get("rituals", 0) < 140:
+    if CATALOG_STATS.get("spells", 0) < 5800 or CATALOG_STATS.get("rituals", 0) < 130:
         raise SystemExit("creature spell or ritual totals are unexpectedly incomplete")
 
     unresolved: set[tuple[str, str]] = set()
     linked = 0
     at_will = 0
+    external = 0
     spell_count = 0
     ritual_count = 0
     for slug, configured in CREATURE_SPELLCASTING.items():
@@ -92,6 +87,11 @@ def main() -> int:
             if not reference:
                 unresolved.add((slug, entry["name"]))
             elif reference not in routes:
+                # Rage of Elements (OGL) is a separate module; its spells
+                # resolve only when that module is installed.
+                if reference.endswith("-rage-of-elements"):
+                    external += 1
+                    continue
                 raise SystemExit(f"unresolved creature reference: {slug}: {reference}")
             else:
                 linked += 1
@@ -148,7 +148,7 @@ def main() -> int:
     if astradaemon_casting.get("spellDC") != 37 or astradaemon_casting.get("spellAttack") != 29:
         raise SystemExit("Astradaemon numeric spellcasting fixture changed")
     casting_form = json5.loads(
-        (REPO / "forms/partials/spellcasting.json").read_text(encoding="utf-8")
+        (SYSTEM / "forms/partials/spellcasting.json").read_text(encoding="utf-8")
     )
     casting_fields = {
         field.get("attribute"): field
@@ -180,10 +180,10 @@ def main() -> int:
                 raise SystemExit(f"creature repeats at-will casting as an ability: {creature['slug']}")
 
     group_form = json.loads(
-        (REPO / "forms/partials/spellcasting-group.json").read_text(encoding="utf-8")
+        (SYSTEM / "forms/partials/spellcasting-group.json").read_text(encoding="utf-8")
     )
     ritual_form = json.loads(
-        (REPO / "forms/partials/ritual-group.json").read_text(encoding="utf-8")
+        (SYSTEM / "forms/partials/ritual-group.json").read_text(encoding="utf-8")
     )
     if group_form["sections"][1].get("attributeType") != "Spell":
         raise SystemExit("spellcasting group must use Encounter+'s Spell picker")
@@ -191,8 +191,8 @@ def main() -> int:
         raise SystemExit("ritual group must use Encounter+'s Ritual picker")
 
     views = [
-        (REPO / "views/partials/spellcasting.md").read_text(encoding="utf-8"),
-        (REPO / "views/partials/creature-tertiary.md").read_text(encoding="utf-8"),
+        (SYSTEM / "views/partials/spellcasting.md").read_text(encoding="utf-8"),
+        (SYSTEM / "views/partials/creature-tertiary.md").read_text(encoding="utf-8"),
     ]
     if any("{% elsif" in view or "{% elseif" in view for view in views):
         raise SystemExit("creature views use a template tag unsupported by Encounter+")
@@ -200,7 +200,7 @@ def main() -> int:
         raise SystemExit("at-will spell labels do not link to their shared rule")
 
     spell_form = json.loads(
-        (REPO / "forms/partials/spellcasting-spell.json").read_text(encoding="utf-8")
+        (SYSTEM / "forms/partials/spellcasting-spell.json").read_text(encoding="utf-8")
     )
     spell_form_attributes = {
         field.get("attribute")
@@ -213,7 +213,8 @@ def main() -> int:
     print(
         f"Validated {linked} linked spell/ritual references on "
         f"{len(CREATURE_SPELLCASTING)} creatures, {at_will} at-will spells; "
-        f"{len(unresolved)} legacy references remain display-only"
+        f"{len(unresolved)} legacy references remain display-only; "
+        f"{external} point into the separate Rage of Elements module"
     )
     return 0
 

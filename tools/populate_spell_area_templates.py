@@ -22,7 +22,7 @@ def main() -> None:
     effect_durations = 0
     manual_reminders = 0
 
-    roots = (REPO / "compendium" / "packs", REPO / "compendium" / "ogl-packs")
+    roots = (REPO / "compendium" / "packs",)
     for root in roots:
         for path in sorted(root.glob("*/spells.json")):
             records = json.loads(path.read_text(encoding="utf-8"))

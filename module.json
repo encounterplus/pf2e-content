@@ -1,0 +1,15 @@
+{
+  "id" : "pf2e-content",
+  "banner" : "banner.jpg",
+  "name" : "Pathfinder 2E Remaster Content",
+  "shortDescr" : "ORC rules content for Pathfinder 2E Remaster: rules, creatures, spells, items and the GM Operations Center",
+  "descr" : "Game mechanics and functional rules text that Paizo released under the ORC License, from 22 Remaster books: actions, conditions, ancestries, classes, feats, spells, rituals, items, creatures, hazards, vehicles, deities and reference tables, plus the GM Operations Center and the Encounter XP Planner. Requires the Pathfinder 2E game system.",
+  "slug" : "pf2e-content",
+  "author" : "Paizo Inc. (ORC content); Encounter+ adaptation by Saharory and contributors",
+  "package" : "https://github.com/encounterplus/pf2e-content/releases/latest/download/manifest.json",
+  "repository" : "https://github.com/encounterplus/pf2e-content",
+  "system" : "pf2e",
+  "category": "compendium",
+  "systemVersion": "0.9.4",
+  "version" : "1.0.0"
+}

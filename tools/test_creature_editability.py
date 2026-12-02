@@ -14,6 +14,7 @@ from build_creature_metadata import PUBLISHED_OVERRIDES
 from creature_ability_glossary import GLOSSARY, GLOSSARY_ROUTES
 from creature_metadata import CREATURE_IDENTIFICATION_SKILLS
 from creature_senses import SENSE_ROUTES, link_shared_senses
+from system_path import SYSTEM
 from creature_editor_data import (
     parse_ability_editor_fields,
     parse_item_entries,
@@ -64,7 +65,7 @@ def recall_entries(subjects: list[str]) -> list[dict]:
 
 def records(name: str) -> list[dict]:
     result: list[dict] = []
-    for base in (REPO / "compendium" / "packs", REPO / "compendium" / "ogl-packs"):
+    for base in (REPO / "compendium" / "packs",):
         for path in base.glob(f"**/{name}"):
             result.extend(json.loads(path.read_text(encoding="utf-8")))
     return result
@@ -81,7 +82,7 @@ def field_attributes(partial: dict) -> set[str]:
 
 def form(name: str) -> dict:
     return json5.loads(
-        (REPO / "forms" / name).read_text(encoding="utf-8"),
+        (SYSTEM / "forms" / name).read_text(encoding="utf-8"),
         allow_duplicate_keys=False,
     )
 
@@ -124,17 +125,13 @@ def validate_form_refresh_bindings() -> None:
                 child_form = form(f"partials/{child_form['partial']}.json")
             walk(child_form, "form", f"{location}.form", row or kind == "list", True)
 
-    for path in sorted((REPO / "forms").glob("*.json")):
+    for path in sorted((SYSTEM / "forms").glob("*.json")):
         walk(form(path.name), "form", path.name, False, False)
 
 
 def main() -> int:
     validate_form_refresh_bindings()
     source_generation_examples = {
-        "murajau-rage-of-elements",
-        "lithic-locus-rage-of-elements",
-        "solar-crow-rage-of-elements",
-        "vault-builder-rage-of-elements",
         "adult-executor-dragon-draconic-codex-creature-creature-4139",
     }
     if source_generation_examples.intersection(PUBLISHED_OVERRIDES):
@@ -304,123 +301,6 @@ def main() -> int:
         if expected not in abilities["Moonlight's Kiss"]["text"]:
             raise SystemExit(f"Moon Hag is missing AoN-style inline reference: {expected}")
 
-    murajau = by_slug["murajau-rage-of-elements"]
-    murajau_data = murajau["data"]
-    expected_items = "[Spear](/item/spear-player-core) (3), [Mesmerizing Opal](/item/mesmerizing-opal-gm-core), [Potency Crystal](/item/potency-crystal-gm-core), [Shark Tooth Charm](/item/shark-tooth-charm-gm-core)"
-    if murajau_data.get("items") != expected_items:
-        raise SystemExit("Murajau item links or quantities are incomplete")
-    if murajau_data["attacks"][2].get("type") != "ranged":
-        raise SystemExit("Murajau thrown spear is not a ranged Strike")
-    if any(ability.get("name") == "Retract" for ability in murajau_data["abilities"]["defensive"]):
-        raise SystemExit("Murajau Retract is still classified as defensive")
-    if not any(ability.get("name") == "Retract" for ability in murajau_data["abilities"]["offensive"]):
-        raise SystemExit("Murajau Retract is missing from its active abilities")
-    if murajau_data.get("recallKnowledge", {}).get("subjects") != ["humanoid"]:
-        raise SystemExit("Murajau is missing its Humanoid Recall Knowledge subject")
-    retract = next(
-        ability
-        for ability in murajau_data["abilities"]["offensive"]
-        if ability.get("name") == "Retract"
-    )
-    for expected in ("[auditory](/trait/auditory)", "[move](/trait/move) actions"):
-        if expected not in str(retract.get("text") or ""):
-            raise SystemExit(f"Murajau Retract is missing its inline rule link: {expected}")
-
-    lithic = by_slug["lithic-locus-rage-of-elements"]
-    lithic_spells = {
-        spell["name"]
-        for casting in lithic["data"].get("spellcasting", [])
-        for group in casting.get("spellGroups", [])
-        for spell in group.get("spells", [])
-    }
-    if lithic_spells != {"One with Stone", "Daze"}:
-        raise SystemExit("Lithic Locus repeats Echo the Past spells in innate spellcasting")
-    if any(
-        ability.get("name", "").startswith("Tremorsense")
-        for ability in lithic["data"]["abilities"]["interaction"]
-    ):
-        raise SystemExit("Lithic Locus repeats Tremorsense as an interaction ability")
-    lithic_recall = lithic["data"].get("recallKnowledge") or {}
-    if lithic_recall.get("entries") != recall_entries(["construct", "elemental", "spirit"]):
-        raise SystemExit("Lithic Locus does not pair each Recall Knowledge subject with its skills")
-    lithic_bury = next(
-        ability
-        for ability in lithic["data"]["abilities"]["offensive"]
-        if ability.get("name") == "Bury"
-    )
-    if "[Escape](/action/escape-player-core) DC 34" not in str(lithic_bury.get("text") or ""):
-        raise SystemExit("Lithic Locus Bury is missing its Escape DC")
-
-    solar = by_slug["solar-crow-rage-of-elements"]
-    solar_abilities = {
-        ability["name"]: ability
-        for entries in solar["data"]["abilities"].values()
-        for ability in entries
-    }
-    if "[concealment](/condition/concealed-player-core)" not in solar_abilities["Glinting Wing"]["text"]:
-        raise SystemExit("Solar Crow Glinting Wing is missing its concealment link")
-    if solar["data"].get("recallKnowledge") != {
-        "dc": 27,
-        "entries": recall_entries(["elemental"]),
-        "subjects": ["elemental"],
-        "skills": ["arcana", "nature"],
-    }:
-        raise SystemExit("Solar Crow has the wrong elemental Recall Knowledge skills")
-    if [attack.get("traits") for attack in solar["data"].get("attacks", [])] != [
-        ["finesse"],
-        ["agile", "finesse"],
-    ]:
-        raise SystemExit("Solar Crow natural Strikes retain the incorrect unarmed trait")
-    solar_outcomes = str(solar_abilities["Blinding Heat"].get("text") or "")
-    for label in ("Critical Success", "Success", "Failure", "Critical Failure"):
-        if f"\u2003**{label}**" not in solar_outcomes:
-            raise SystemExit(f"Solar Crow outcome is not grouped under Blinding Heat: {label}")
-
-    vault = by_slug["vault-builder-rage-of-elements"]
-    vault_data = vault["data"]
-    vault_abilities = {
-        ability["name"]: ability
-        for entries in vault_data["abilities"].values()
-        for ability in entries
-    }
-    if vault_data.get("movement", {}).get("burrow") != 25:
-        raise SystemExit("Vault Builder has the wrong burrow Speed")
-    if vault_data.get("recallKnowledge") != {
-        "dc": 51,
-        "entries": recall_entries(["elemental"]),
-        "subjects": ["elemental"],
-        "skills": ["arcana", "nature"],
-    }:
-        raise SystemExit("Vault Builder has the wrong elemental Recall Knowledge skills")
-    if vault_data.get("languagesDetails") != "[Telepathy](/action/telepathy-monster-core) 300 feet":
-        raise SystemExit("Vault Builder telepathy is not linked to its internal rule")
-    expected_resistance = "20 (except [Adamantine](/item/adamantine-weapon-gm-core))"
-    if vault_data.get("resistances", {}).get("physical") != expected_resistance:
-        raise SystemExit("Vault Builder physical resistance lacks its adamantine exception link")
-    if vault_abilities.get("Reactive Strike", {}).get("reference") != "/action/reactive-strike-monster-core":
-        raise SystemExit("Vault Builder does not use the remastered Reactive Strike reference")
-    craft_text = str(vault_abilities.get("Craft Crystal Wand", {}).get("text") or "")
-    for expected in (
-        "[earth](/trait/earth)",
-        "[greater striking](/item/striking-greater-gm-core)",
-    ):
-        if expected not in craft_text:
-            raise SystemExit(f"Vault Builder Craft Crystal Wand is missing: {expected}")
-    shard = next(attack for attack in vault_data["attacks"] if attack["name"] == "Crystal Shard")
-    if shard.get("traits") != ["earth", "finesse", "magical", "range-increment-100"]:
-        raise SystemExit("Vault Builder crystal shard is missing finesse or its range increment")
-    prepared = vault_data["spellcasting"][0]["spellGroups"]
-    prepared_spells = {
-        (spell["name"], spell.get("details"))
-        for group in prepared
-        for spell in group["spells"]
-    }
-    for repeated in (("Disintegrate", "×2"), ("Earthquake", "×2"), ("Haste", "×2")):
-        if repeated not in prepared_spells:
-            raise SystemExit(f"Vault Builder prepared spell is not compacted: {repeated[0]}")
-    if "+1 Status to All Saves vs. Magic" in vault_abilities or "+4 Status to All Saves vs. Earth" in vault_abilities:
-        raise SystemExit("Vault Builder repeats save details as empty abilities")
-
     executor = by_slug["adult-executor-dragon-draconic-codex-creature-creature-4139"]
     executor_abilities = {
         ability["name"]: ability
@@ -588,9 +468,9 @@ def main() -> int:
     }:
         raise SystemExit("ability form does not expose every rendered ability field")
 
-    ability_view = (REPO / "views/partials/ability.md").read_text(encoding="utf-8")
-    attack_view = (REPO / "views/partials/attack.md").read_text(encoding="utf-8")
-    creature_view = (REPO / "views/partials/creature-primary.md").read_text(encoding="utf-8")
+    ability_view = (SYSTEM / "views/partials/ability.md").read_text(encoding="utf-8")
+    attack_view = (SYSTEM / "views/partials/attack.md").read_text(encoding="utf-8")
+    creature_view = (SYSTEM / "views/partials/creature-primary.md").read_text(encoding="utf-8")
     # The native reference picker includes a source suffix, e.g.
     # /item/chest-player-core/player core. A bare Markdown destination treats
     # its space as a separator and displays the entire link as literal text.
@@ -605,7 +485,7 @@ def main() -> int:
         "spellcasting.md": {"spell.reference"},
     }
     for filename, expected_references in reference_templates.items():
-        template = (REPO / "views/partials" / filename).read_text(encoding="utf-8")
+        template = (SYSTEM / "views/partials" / filename).read_text(encoding="utf-8")
         destinations = re.findall(r"\]\((<?)\{\{([^}]+)\}\}(>?)\)", template)
         safe_references = set()
         for opening, attribute, closing in destinations:
@@ -621,7 +501,7 @@ def main() -> int:
         raise SystemExit("creature abilities do not render the optional Effect field")
     if "ability.trigger" not in ability_view:
         raise SystemExit("creature abilities do not render the optional Trigger field")
-    activation_view = (REPO / "views/partials/item-activation.md").read_text(encoding="utf-8")
+    activation_view = (SYSTEM / "views/partials/item-activation.md").read_text(encoding="utf-8")
     for attribute in field_attributes(ability_form) | {"text"}:
         if f"activation.{attribute}" not in activation_view:
             raise SystemExit(f"named item activations do not render their editable/legacy {attribute}")
@@ -631,8 +511,8 @@ def main() -> int:
     for flag in ("triggerBeforeDescription", "triggerParagraphBreak"):
         if f"activation.{flag}" not in activation_view:
             raise SystemExit(f"named activations lose the shared ability's {flag} ordering")
-    item_html = (REPO / "views/item.html").read_text(encoding="utf-8")
-    native_item_view = json5.loads((REPO / "views/item.json").read_text(encoding="utf-8"))
+    item_html = (SYSTEM / "views/item.html").read_text(encoding="utf-8")
+    native_item_view = json5.loads((SYSTEM / "views/item.json").read_text(encoding="utf-8"))
     for template in (item_html, json.dumps(native_item_view)):
         if "for activation in data.activations" not in template or "item-activation.md" not in template:
             raise SystemExit("both item display modes must use the named-activation renderer in its row context")
@@ -640,7 +520,7 @@ def main() -> int:
             raise SystemExit("both item display modes must render editable crafting requirements")
         if "for type in data.types" not in template or "item-type.md" not in template:
             raise SystemExit("both item display modes must render editable variants")
-    variant_view = (REPO / "views/partials/item-type.md").read_text(encoding="utf-8")
+    variant_view = (SYSTEM / "views/partials/item-type.md").read_text(encoding="utf-8")
     for attribute in field_attributes(form("partials/item-type.json")):
         if not re.search(r"{{\s*" + re.escape(attribute) + r"(?:\s*\||\s*}})", variant_view):
             raise SystemExit(f"item variants do not render their editable {attribute}")
@@ -679,7 +559,7 @@ def main() -> int:
     ):
         raise SystemExit("named Lore skills are not integrated into the Skills field")
 
-    secondary_view = (REPO / "views/partials/creature-secondary.md").read_text(encoding="utf-8")
+    secondary_view = (SYSTEM / "views/partials/creature-secondary.md").read_text(encoding="utf-8")
     if "/rule/immunity-rules-2313" not in secondary_view or "/rule/resistance-rules-2318" not in secondary_view:
         raise SystemExit("creature defenses are missing quick-rule links")
     if (
@@ -843,7 +723,7 @@ def main() -> int:
     ):
         raise SystemExit("empty immunities do not use a clear None editor state")
     type_definitions = json5.loads(
-        (REPO / "types.json").read_text(encoding="utf-8"),
+        (SYSTEM / "types.json").read_text(encoding="utf-8"),
         allow_duplicate_keys=False,
     )
     if "lore" in type_definitions.get("CreatureSkill", {}):
@@ -865,7 +745,7 @@ def main() -> int:
                         if any(field.get("attribute") == "acuityReference" for field in section.get("fields", [])))
     if custom_acuity.get("visibleIf") != "{% if acuity and acuity != 'precise' and acuity != 'imprecise' and acuity != 'vague' %}true{% endif %}":
         raise SystemExit("manual acuity reference must appear only for a nonempty custom acuity")
-    for path in (REPO / "forms").rglob("*.json"):
+    for path in (SYSTEM / "forms").rglob("*.json"):
         for node in form_nodes(json5.loads(path.read_text())):
             if any(field.get("type") == "reference" for field in node.get("fields", [])):
                 if node.get("title") not in {"Reference", "Custom Acuity Reference"}:
@@ -896,7 +776,7 @@ def main() -> int:
                          "Critical Hits": "/rule/immunity-to-critical-hits-rules-2314"}.items():
         if routes.get(label.lower()) != route:
             raise SystemExit(f"wrong automatic immunity route for {label}")
-    immunity_view = (REPO / "views/partials/creature-secondary.md").read_text()
+    immunity_view = (SYSTEM / "views/partials/creature-secondary.md").read_text()
     if "immunityName|valueMap: 'ImmunityReference'" not in immunity_view or "[{{immunity.customText|lowercase}}](<{{immunity.reference}}>)" not in immunity_view:
         raise SystemExit("immunity view lacks automatic choices or linked custom text")
     if immunity_view.index("if immunityRoute") > immunity_view.index("elif immunity.reference"):
@@ -945,9 +825,9 @@ def main() -> int:
     item_editor = form("item.json")
     if re.search(r"{%\s*elsif\b", json.dumps(item_editor)):
         raise SystemExit("item category visibility uses unsupported elsif syntax")
-    deity_native = (REPO / "views/deity.json").read_text()
-    deity_html = (REPO / "views/deity.html").read_text()
-    deity_stats = (REPO / "views/partials/deity-stats.md").read_text()
+    deity_native = (SYSTEM / "views/deity.json").read_text()
+    deity_html = (SYSTEM / "views/deity.html").read_text()
+    deity_stats = (SYSTEM / "views/partials/deity-stats.md").read_text()
     if "deity-stats.md" not in deity_native:
         raise SystemExit("native deity preview does not render current editable fields")
     for field in ("areasOfConcern", "edicts", "anathema", "divineAttribute", "clericFont",
@@ -1072,7 +952,7 @@ def main() -> int:
     recall_form = form("partials/recall-knowledge-entry.json")
     if field_attributes(recall_form) != {"subject", "skills"}:
         raise SystemExit("Recall Knowledge editor does not expose subject-skill pairs")
-    migration = (REPO / "migrations" / "1.7.3.js").read_text(encoding="utf-8")
+    migration = (SYSTEM / "migrations" / "1.7.3.js").read_text(encoding="utf-8")
     for field in (
         "recall.entries",
         "data.skillsEditor",
@@ -1160,7 +1040,7 @@ def main() -> int:
         if "details" not in detail:
             raise SystemExit(f"{filename}: previews omit entry usage notes")
     for language in ("en", "fr"):
-        labels = json.loads((REPO / "lang" / (language + ".json")).read_text())
+        labels = json.loads((SYSTEM / "lang" / (language + ".json")).read_text())
         if not labels.get("Spellcasting.AtWill"):
             raise SystemExit(f"{language}: at-will summaries need a localized label")
 

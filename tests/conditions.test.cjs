@@ -4,6 +4,10 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const root = path.resolve(__dirname, '..');
+// The status menu groups live in the system's config.json; see tools/system_path.py.
+const system = path.resolve(
+  process.env.PF2E_SYSTEM || path.join(root, '..', '..', 'systems', 'pf2e')
+);
 const canonical = new Set([
   'Blinded', 'Broken', 'Clumsy', 'Concealed', 'Confused', 'Controlled',
   'Cursebound', 'Dazzled', 'Deafened', 'Doomed', 'Drained', 'Dying',
@@ -48,7 +52,7 @@ function readJson(file) {
 }
 
 test('combat status menu uses canonical StatusEffect records', () => {
-  const config = readJson(path.join(root, 'config.json'));
+  const config = readJson(path.join(system, 'config.json'));
   assert.deepEqual(
     config.statusEffects.menuProvider,
     Object.keys(groups).map((group) => `StatusEffect:${group}`)
@@ -83,13 +87,4 @@ test('the 43 canonical Remaster conditions are picker-ready', () => {
     assert.equal(record.data.valued, valued.has(record.name));
     assert.equal(record.data.stage > 0, valued.has(record.name));
   }
-});
-
-test('the status-effect editor does not duplicate the built-in description field', () => {
-  const form = readJson(path.join(root, 'forms', 'status-effect.json'));
-  const fields = form.sections
-    .flatMap((section) => section.fields || [])
-  const customDescriptionFields = fields.filter((field) => field.attribute === 'descr');
-
-  assert.equal(customDescriptionFields.length, 0);
 });

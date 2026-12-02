@@ -2,7 +2,7 @@
   {
     "id": "7C5C13C1-1732-55A3-B3FC-0E7D40498C0F",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Accept Echo",
     "slug": "effect-accept-echo-dark-archive",
@@ -35,7 +35,7 @@
   {
     "id": "C682C728-1C34-52DD-80D7-9DBDCBD32925",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Amulet's Abeyance",
     "slug": "effect-amulet-s-abeyance-dark-archive",
@@ -68,7 +68,7 @@
   {
     "id": "9E5BD0EC-1679-50EA-BF39-934DAC50B7E6",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Bone Spikes",
     "slug": "effect-bone-spikes-dark-archive",
@@ -101,7 +101,7 @@
   {
     "id": "81933F66-F6BC-543F-952D-E9EA436289D8",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Calculate Threats",
     "slug": "effect-calculate-threats-dark-archive",
@@ -134,7 +134,7 @@
   {
     "id": "7A348EF3-A6AE-5CD3-A6E2-987D8A00EC9D",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Chalice Adept Benefit (Self)",
     "slug": "effect-chalice-adept-benefit-self-dark-archive",
@@ -167,7 +167,7 @@
   {
     "id": "D13B9116-E248-54CA-8C25-92CC37EADF62",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Combat Premonition",
     "slug": "effect-combat-premonition-dark-archive",
@@ -200,7 +200,7 @@
   {
     "id": "ED10C055-A13A-5D7E-B99F-1D2A5E2D7563",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Curse Maelstrom State",
     "slug": "effect-curse-maelstrom-state-dark-archive",
@@ -233,7 +233,7 @@
   {
     "id": "EBEE34B9-7CE1-59CD-A685-187D2D5E9D79",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Daydream Trance",
     "slug": "effect-daydream-trance-dark-archive",
@@ -266,7 +266,7 @@
   {
     "id": "916DD7F5-38AE-579C-99DF-9EF92E1DE6F1",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Distant Wandering",
     "slug": "effect-distant-wandering-dark-archive",
@@ -299,7 +299,7 @@
   {
     "id": "1FF829CA-3A6D-5541-A7AC-7CE3EB8DF6FE",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Drink from the Chalice",
     "slug": "effect-drink-from-the-chalice-dark-archive",
@@ -332,7 +332,7 @@
   {
     "id": "7148AA1A-24F8-53EF-98C3-4AF58F5B1838",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Emotional Surge",
     "slug": "effect-emotional-surge-dark-archive",
@@ -365,7 +365,7 @@
   {
     "id": "19AD60F7-1713-535F-A723-33C38BF0F759",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Energetic Meltdown",
     "slug": "effect-energetic-meltdown-dark-archive",
@@ -398,7 +398,7 @@
   {
     "id": "6547EFB6-22BE-527D-B0C0-10BBA1110EAF",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Entity's Resurgence",
     "slug": "effect-entity-s-resurgence-dark-archive",
@@ -431,7 +431,7 @@
   {
     "id": "61E5BF9F-0456-5C3B-8734-954524558653",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Expel Maelstrom (Failure or Critical Failure)",
     "slug": "effect-expel-maelstrom-failure-or-critical-failure-dark-archive",
@@ -464,7 +464,7 @@
   {
     "id": "E602CA2B-F609-5C7F-8661-32B523029CC7",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Expel Maelstrom (Success)",
     "slug": "effect-expel-maelstrom-success-dark-archive",
@@ -497,7 +497,7 @@
   {
     "id": "7F9EC85C-A89A-55FB-98FA-D436AFD3F611",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Fling Magic (Adept Cold)",
     "slug": "effect-fling-magic-adept-cold-dark-archive",
@@ -530,7 +530,7 @@
   {
     "id": "1A26DAF8-1FC4-5E91-9013-350E1224D094",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Glimpse Vulnerability",
     "slug": "effect-glimpse-vulnerability-dark-archive",
@@ -563,7 +563,7 @@
   {
     "id": "F7FCCFC7-A491-55D4-900D-1CCF89482F23",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Guide the Timeline",
     "slug": "effect-guide-the-timeline-dark-archive",
@@ -596,7 +596,7 @@
   {
     "id": "F31933F9-242C-51A0-A7A4-5D3C3538B5B4",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: High-Speed Regeneration Speed Boost",
     "slug": "effect-high-speed-regeneration-speed-boost-dark-archive",
@@ -629,7 +629,7 @@
   {
     "id": "3197D9D5-722F-5974-B181-B079B7139FB0",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Lantern",
     "slug": "effect-lantern-dark-archive",
@@ -662,7 +662,7 @@
   {
     "id": "2481D55C-20F3-5747-85A3-A923CBB8700D",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Pact of the Final Breath",
     "slug": "effect-pact-of-the-final-breath-dark-archive",
@@ -695,7 +695,7 @@
   {
     "id": "8DCFE49D-1661-5A63-B847-6E8304D9F083",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Propulsive Leap",
     "slug": "effect-propulsive-leap-dark-archive",
@@ -728,7 +728,7 @@
   {
     "id": "0D58E4B8-71AF-5577-9C99-C5765125E6AF",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Psi Strikes",
     "slug": "effect-psi-strikes-dark-archive",
@@ -761,7 +761,7 @@
   {
     "id": "E679AFDD-368F-5B92-97A1-E17267CDE14C",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Strained Metabolism",
     "slug": "effect-strained-metabolism-dark-archive",
@@ -794,7 +794,7 @@
   {
     "id": "28CBDFE8-8019-51B4-9E20-2C93615DBE95",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Thoughtform Summoning",
     "slug": "effect-thoughtform-summoning-dark-archive",
@@ -827,7 +827,7 @@
   {
     "id": "6E51E129-7306-5C06-A957-EF706A0CB53A",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Tome Adept Benefit",
     "slug": "effect-tome-adept-benefit-dark-archive",
@@ -860,7 +860,7 @@
   {
     "id": "5B7EEB19-3304-5510-9DC1-7768323F56D8",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Trance of Celerity",
     "slug": "effect-trance-of-celerity-dark-archive",
@@ -893,7 +893,7 @@
   {
     "id": "B9F513B3-313A-5734-94EF-1C851C6E15FE",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Turn Back The Clock",
     "slug": "effect-turn-back-the-clock-dark-archive",
@@ -926,7 +926,7 @@
   {
     "id": "44F9FAAF-7D11-5183-A09C-C114681C58AB",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Unleash Psyche",
     "slug": "effect-unleash-psyche-dark-archive",
@@ -959,7 +959,7 @@
   {
     "id": "59FB6E90-0DAD-5A07-BAE5-E116F4190AD0",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Wine of the Blood",
     "slug": "effect-wine-of-the-blood-dark-archive",
@@ -992,7 +992,7 @@
   {
     "id": "00D21E44-F9EB-5F21-9B14-38237FCB83F9",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Spell Effect: Cinder Gaze",
     "slug": "spell-effect-cinder-gaze-dark-archive",
@@ -1025,7 +1025,7 @@
   {
     "id": "5FE5BD14-83E2-54FD-903C-6E2CE99C6627",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Spell Effect: Contagious Idea (Pleasant Thought)",
     "slug": "spell-effect-contagious-idea-pleasant-thought-dark-archive",
@@ -1058,7 +1058,7 @@
   {
     "id": "3B79E4F5-4400-5892-93AB-1C7AC232D920",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Spell Effect: Entropic Wheel",
     "slug": "spell-effect-entropic-wheel-dark-archive",
@@ -1091,7 +1091,7 @@
   {
     "id": "7D25AF22-BBCE-53B0-974C-04F1222961B9",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Spell Effect: Euphoric Renewal",
     "slug": "spell-effect-euphoric-renewal-dark-archive",
@@ -1124,7 +1124,7 @@
   {
     "id": "A61BB8BF-CF74-5479-B2C7-49BDB6A98CE6",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Spell Effect: Frenzied Revelry",
     "slug": "spell-effect-frenzied-revelry-dark-archive",
@@ -1157,7 +1157,7 @@
   {
     "id": "34D4D1AA-9820-59CD-ACB1-3FB00E50AF6A",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Spell Effect: Ghostly Shift",
     "slug": "spell-effect-ghostly-shift-dark-archive",
@@ -1190,7 +1190,7 @@
   {
     "id": "70DFDCE3-04D5-5675-BF70-2F0AE4D227E6",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Spell Effect: Glimpse Weakness",
     "slug": "spell-effect-glimpse-weakness-dark-archive",
@@ -1223,7 +1223,7 @@
   {
     "id": "A38FF9D5-D2FC-53E5-83D6-F6470E4FE5AB",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Spell Effect: Phase Bolt",
     "slug": "spell-effect-phase-bolt-dark-archive",
@@ -1256,7 +1256,7 @@
   {
     "id": "263B7C31-6ADC-57DD-9506-F73C5DAB1B76",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Spell Effect: Return the Favor",
     "slug": "spell-effect-return-the-favor-dark-archive",
@@ -1289,7 +1289,7 @@
   {
     "id": "B52D7A8D-4F3A-5F61-9D11-847F41E9A64F",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Spell Effect: Shield (Amped)",
     "slug": "spell-effect-shield-amped-dark-archive",
@@ -1322,7 +1322,7 @@
   {
     "id": "4A022E60-D5BE-55EC-914D-55E300E4FFAE",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Spell Effect: Thermal Stasis",
     "slug": "spell-effect-thermal-stasis-dark-archive",
@@ -1355,7 +1355,7 @@
   {
     "id": "204FC8B4-5C8B-593F-B996-4A51FB34269E",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Spell Effect: Warp Step",
     "slug": "spell-effect-warp-step-dark-archive",

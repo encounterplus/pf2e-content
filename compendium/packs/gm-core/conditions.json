@@ -2,7 +2,7 @@
   {
     "id": "3DE90259-E419-5AF4-877D-292B4001BAA8",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Aura: Righteous Call",
     "slug": "aura-righteous-call-gm-core",
@@ -35,7 +35,7 @@
   {
     "id": "461DD464-2D42-510A-ADF7-D922274A2771",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Aura: Searing Blade (Greater)",
     "slug": "aura-searing-blade-greater-gm-core",
@@ -68,7 +68,7 @@
   {
     "id": "B8C79FE2-585C-5F2F-ACF2-2344227B625E",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Aura: Shining Symbol",
     "slug": "aura-shining-symbol-gm-core",
@@ -101,7 +101,7 @@
   {
     "id": "F777AD9B-7612-5BFA-8812-4601E7369BB4",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Aeon Stone (Sprouting)",
     "slug": "effect-aeon-stone-sprouting-gm-core",
@@ -134,7 +134,7 @@
   {
     "id": "16544A32-0186-564E-ADE6-2AAB1D487C6D",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Aeon Stone Resonance (Amplifying)",
     "slug": "effect-aeon-stone-resonance-amplifying-gm-core",
@@ -167,7 +167,7 @@
   {
     "id": "0E566FC7-C73D-5697-9A46-ED1348038F97",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Alloy Orb (Exquisite High-Grade)",
     "slug": "effect-alloy-orb-exquisite-high-grade-gm-core",
@@ -200,7 +200,7 @@
   {
     "id": "9841219F-F743-57F1-AA1B-75B1975DDB31",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Alloy Orb (Exquisite Standard-Grade)",
     "slug": "effect-alloy-orb-exquisite-standard-grade-gm-core",
@@ -233,7 +233,7 @@
   {
     "id": "DE2936C3-D6C4-50D9-A484-120D1FDCD26B",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Alloy Orb (High-Grade)",
     "slug": "effect-alloy-orb-high-grade-gm-core",
@@ -266,7 +266,7 @@
   {
     "id": "0645B07D-4DD1-5F07-A6C0-E635431B7849",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Alloy Orb (Low-Grade)",
     "slug": "effect-alloy-orb-low-grade-gm-core",
@@ -299,7 +299,7 @@
   {
     "id": "A20C98BF-BF52-5388-8878-95A1D12322A2",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Alloy Orb (Standard-Grade)",
     "slug": "effect-alloy-orb-standard-grade-gm-core",
@@ -332,7 +332,7 @@
   {
     "id": "640D8925-5253-5B57-B52F-19D3FB013A53",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Antidote",
     "slug": "effect-antidote-gm-core",
@@ -365,7 +365,7 @@
   {
     "id": "37371A0A-E527-50E5-BE76-582C59F2345C",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Antiplague",
     "slug": "effect-antiplague-gm-core",
@@ -398,7 +398,7 @@
   {
     "id": "27290AB4-E50B-5169-A630-2AB8392473FA",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Barding of the Zephyr",
     "slug": "effect-barding-of-the-zephyr-gm-core",
@@ -431,7 +431,7 @@
   {
     "id": "933EFE52-3765-571A-8912-4795B2AD377C",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Bloodseeker Beak",
     "slug": "effect-bloodseeker-beak-gm-core",
@@ -464,7 +464,7 @@
   {
     "id": "8D65F322-C3E6-59D4-B6E5-5E133223141B",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Bomber's Eye Elixir",
     "slug": "effect-bomber-s-eye-elixir-gm-core",
@@ -497,7 +497,7 @@
   {
     "id": "9D2151F8-8D10-5203-8868-26CF00BF0892",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Bomber's Eye Elixir Cover Reduction",
     "slug": "effect-bomber-s-eye-elixir-cover-reduction-gm-core",
@@ -530,7 +530,7 @@
   {
     "id": "D05432C0-97C5-5F5A-BCCB-1D31FC3C243C",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Bravo's Brew",
     "slug": "effect-bravo-s-brew-gm-core",
@@ -563,7 +563,7 @@
   {
     "id": "CB3F7176-1B90-55E9-8D69-56DA11ADF5E6",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Bronze Bull Pendant",
     "slug": "effect-bronze-bull-pendant-gm-core",
@@ -596,7 +596,7 @@
   {
     "id": "3E991D16-72FF-5234-BA62-C771B5A7E4BC",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Call Upon the Ancient Life",
     "slug": "effect-call-upon-the-ancient-life-gm-core",
@@ -629,7 +629,7 @@
   {
     "id": "5F4B58FE-8288-5C15-B2FB-54B05743AD39",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Cheetah's Elixir (Greater)",
     "slug": "effect-cheetah-s-elixir-greater-gm-core",
@@ -662,7 +662,7 @@
   {
     "id": "465C70D1-EF3F-5FE2-93CD-5830857C2949",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Cheetah's Elixir (Lesser)",
     "slug": "effect-cheetah-s-elixir-lesser-gm-core",
@@ -695,7 +695,7 @@
   {
     "id": "5ACBE1BF-265F-57B8-8D2A-D1451A0202D3",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Cheetah's Elixir (Moderate)",
     "slug": "effect-cheetah-s-elixir-moderate-gm-core",
@@ -728,7 +728,7 @@
   {
     "id": "DC50CB53-0227-5705-97EF-D0113D460364",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Clawed Bracers",
     "slug": "effect-clawed-bracers-gm-core",
@@ -761,7 +761,7 @@
   {
     "id": "9D064D14-50E4-5E99-BB4C-41C3DAA25615",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Cloak of Swiftness",
     "slug": "effect-cloak-of-swiftness-gm-core",
@@ -794,7 +794,7 @@
   {
     "id": "AFA47520-A2B6-52CD-BB3E-03EEF9090115",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Darkvision Elixir (Greater)",
     "slug": "effect-darkvision-elixir-greater-gm-core",
@@ -827,7 +827,7 @@
   {
     "id": "23E0B985-E418-5505-92DB-F0EB5805A177",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Darkvision Elixir (Lesser)",
     "slug": "effect-darkvision-elixir-lesser-gm-core",
@@ -860,7 +860,7 @@
   {
     "id": "EA2D74AA-D0B3-5A11-A036-78C07F8F35DE",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Darkvision Elixir (Moderate)",
     "slug": "effect-darkvision-elixir-moderate-gm-core",
@@ -893,7 +893,7 @@
   {
     "id": "1442D69E-7303-57F2-82DC-37F2ABDF699B",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Diplomat's Badge",
     "slug": "effect-diplomat-s-badge-gm-core",
@@ -926,7 +926,7 @@
   {
     "id": "14142674-41B7-56A1-81A9-93717E9C9080",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Dragon Turtle Scale",
     "slug": "effect-dragon-turtle-scale-gm-core",
@@ -959,7 +959,7 @@
   {
     "id": "19E3A026-EF43-5280-8FA4-9038E1429CFB",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Eagle Eye Elixir",
     "slug": "effect-eagle-eye-elixir-gm-core",
@@ -992,7 +992,7 @@
   {
     "id": "D7DD98FD-8F9C-5540-A131-E261E92EA355",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Elixir of Life",
     "slug": "effect-elixir-of-life-gm-core",
@@ -1025,7 +1025,7 @@
   {
     "id": "34AEEE13-3737-50F1-87F4-28B270531F4A",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Force Shield",
     "slug": "effect-force-shield-gm-core",
@@ -1058,7 +1058,7 @@
   {
     "id": "29108B7E-1CAF-5C37-8293-A2EC4E40E257",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Forge Warden",
     "slug": "effect-forge-warden-gm-core",
@@ -1091,7 +1091,7 @@
   {
     "id": "A056ED21-4B53-521C-A21A-61FE1C1D591B",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Forgefather's Seal",
     "slug": "effect-forgefather-s-seal-gm-core",
@@ -1124,7 +1124,7 @@
   {
     "id": "BA792DC0-6B43-5BBF-A31C-89C1F885EB18",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Forgefather's Seal (Stalwart Sacrifice)",
     "slug": "effect-forgefather-s-seal-stalwart-sacrifice-gm-core",
@@ -1157,7 +1157,7 @@
   {
     "id": "C6665BC2-0556-53EC-819C-F6596AA35E03",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Glow Rod",
     "slug": "effect-glow-rod-gm-core",
@@ -1190,7 +1190,7 @@
   {
     "id": "02D3A93C-B82D-5394-BDB1-91377E444386",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Glue Bomb",
     "slug": "effect-glue-bomb-gm-core",
@@ -1223,7 +1223,7 @@
   {
     "id": "48F96C4A-60AF-5232-B607-4448D278EFF5",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Horn of Exorcism (Sacred Seeds)",
     "slug": "effect-horn-of-exorcism-sacred-seeds-gm-core",
@@ -1256,7 +1256,7 @@
   {
     "id": "29731754-BDA1-5374-BD2E-64E510323FC3",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Impenetrable Scale",
     "slug": "effect-impenetrable-scale-gm-core",
@@ -1289,7 +1289,7 @@
   {
     "id": "268A4056-B937-5AAF-8545-BB1313B5C537",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Iron Medallion",
     "slug": "effect-iron-medallion-gm-core",
@@ -1322,7 +1322,7 @@
   {
     "id": "0C840E9E-6F8B-52B8-934F-BAB4FD4082B5",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Lion's Bite",
     "slug": "effect-lion-s-bite-gm-core",
@@ -1355,7 +1355,7 @@
   {
     "id": "5B25B936-51E9-51B2-A150-10E4C7E6A809",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Mummified Bat",
     "slug": "effect-mummified-bat-gm-core",
@@ -1388,7 +1388,7 @@
   {
     "id": "003AF230-D1F7-5792-B591-C3E290A25BC5",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Obsidian Goggles",
     "slug": "effect-obsidian-goggles-gm-core",
@@ -1421,7 +1421,7 @@
   {
     "id": "286A4583-01FD-502D-845D-642DD544A57B",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Obsidian Goggles (Greater)",
     "slug": "effect-obsidian-goggles-greater-gm-core",
@@ -1454,7 +1454,7 @@
   {
     "id": "5848CC5A-9FA7-5D20-B65F-FDBF9A23FCDF",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Obsidian Goggles (Major)",
     "slug": "effect-obsidian-goggles-major-gm-core",
@@ -1487,7 +1487,7 @@
   {
     "id": "816263BB-4DAC-5420-BEC1-7FC169A91E1D",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Oil of Keen Edges",
     "slug": "effect-oil-of-keen-edges-gm-core",
@@ -1520,7 +1520,7 @@
   {
     "id": "840D4302-334C-5B39-B1AB-AC1F6B4D17CC",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Oil of Potency",
     "slug": "effect-oil-of-potency-gm-core",
@@ -1553,7 +1553,7 @@
   {
     "id": "2DA82D49-5478-5A17-83E9-9C43433C445A",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Potency Crystal",
     "slug": "effect-potency-crystal-gm-core",
@@ -1586,7 +1586,7 @@
   {
     "id": "DAB4225E-280D-5851-8B3F-48D299FF4464",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Potion of Acid Resistance",
     "slug": "effect-potion-of-acid-resistance-gm-core",
@@ -1619,7 +1619,7 @@
   {
     "id": "345F0FB6-B28E-50D4-B10F-9E558005D404",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Potion of Electricity Resistance",
     "slug": "effect-potion-of-electricity-resistance-gm-core",
@@ -1652,7 +1652,7 @@
   {
     "id": "4B87BAB6-2D78-579A-B014-E4C0A1DE5690",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Potion of Emergency Escape",
     "slug": "effect-potion-of-emergency-escape-gm-core",
@@ -1685,7 +1685,7 @@
   {
     "id": "3D51016C-ECAF-505A-ABB6-C863F77E2487",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Potion of Fire Resistance",
     "slug": "effect-potion-of-fire-resistance-gm-core",
@@ -1718,7 +1718,7 @@
   {
     "id": "35640C82-05E4-52E0-808D-267D3C52225F",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Potion of Flying (Greater)",
     "slug": "effect-potion-of-flying-greater-gm-core",
@@ -1751,7 +1751,7 @@
   {
     "id": "A54C466D-D413-5063-84D1-4FFE183D07F4",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Potion of Flying (Standard)",
     "slug": "effect-potion-of-flying-standard-gm-core",
@@ -1784,7 +1784,7 @@
   {
     "id": "E3B7C62D-DA74-5F20-BF1B-B2614627F559",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Potion of Sonic Resistance",
     "slug": "effect-potion-of-sonic-resistance-gm-core",
@@ -1817,7 +1817,7 @@
   {
     "id": "C01902B4-72D6-5F6E-A708-6F4D7C1432A4",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Potion of Swimming",
     "slug": "effect-potion-of-swimming-gm-core",
@@ -1850,7 +1850,7 @@
   {
     "id": "940CF375-EFF7-53B7-B337-2A4BA86C9F71",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Potion of Swimming (Greater)",
     "slug": "effect-potion-of-swimming-greater-gm-core",
@@ -1883,7 +1883,7 @@
   {
     "id": "E5EDBA5A-3C47-55AA-A936-C89E58E90CF4",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Powder Burst",
     "slug": "effect-powder-burst-gm-core",
@@ -1916,7 +1916,7 @@
   {
     "id": "A1CF25EC-F38A-51F3-90C9-3922A474A2F1",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Predator's Claw",
     "slug": "effect-predator-s-claw-gm-core",
@@ -1949,7 +1949,7 @@
   {
     "id": "97955F0B-2FE7-5007-A8B7-FA6D46D27593",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Righteous Call",
     "slug": "effect-righteous-call-gm-core",
@@ -1982,7 +1982,7 @@
   {
     "id": "E2DA41B0-6F68-5FEB-8094-96DC1EF48D27",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Sea Touch Elixir (Greater)",
     "slug": "effect-sea-touch-elixir-greater-gm-core",
@@ -2015,7 +2015,7 @@
   {
     "id": "2D65E8C1-2829-539D-93DE-D3059D2A95D2",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Sea Touch Elixir (Lesser)",
     "slug": "effect-sea-touch-elixir-lesser-gm-core",
@@ -2048,7 +2048,7 @@
   {
     "id": "4D71ADA9-D13A-5F4A-9864-9AF8EBE3AB6D",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Sea Touch Elixir (Moderate)",
     "slug": "effect-sea-touch-elixir-moderate-gm-core",
@@ -2081,7 +2081,7 @@
   {
     "id": "52275618-C3E5-5807-BCF7-0D6EEF3D0B98",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Searing Blade (Greater)",
     "slug": "effect-searing-blade-greater-gm-core",
@@ -2114,7 +2114,7 @@
   {
     "id": "14193CF2-E0FF-5E02-AD56-0C5CECC367F4",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Shark Tooth Charm",
     "slug": "effect-shark-tooth-charm-gm-core",
@@ -2147,7 +2147,7 @@
   {
     "id": "20C37E9D-2EFA-5E06-8A92-F53A17765349",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Shining Ammunition",
     "slug": "effect-shining-ammunition-gm-core",
@@ -2180,7 +2180,7 @@
   {
     "id": "081E9027-337A-5935-B64D-2318911AC5A2",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Shining Symbol",
     "slug": "effect-shining-symbol-gm-core",
@@ -2213,7 +2213,7 @@
   {
     "id": "F1556DD1-AD6A-5529-A841-D95CDDDE79F0",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Shining Symbol Weakness",
     "slug": "effect-shining-symbol-weakness-gm-core",
@@ -2246,7 +2246,7 @@
   {
     "id": "39A2154D-90C3-5777-B028-5A45A0639D55",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Shrinking Potion",
     "slug": "effect-shrinking-potion-gm-core",
@@ -2279,7 +2279,7 @@
   {
     "id": "10EEE04F-F102-53C1-9B23-9A36AEF264FF",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Shrinking Potion (Greater)",
     "slug": "effect-shrinking-potion-greater-gm-core",
@@ -2312,7 +2312,7 @@
   {
     "id": "721B916E-5A7A-53A3-83DF-9708FEA673A0",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Silver Salve",
     "slug": "effect-silver-salve-gm-core",
@@ -2345,7 +2345,7 @@
   {
     "id": "470ABC53-979E-5E73-935E-2BE91C3E1E48",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Sneaky Key",
     "slug": "effect-sneaky-key-gm-core",
@@ -2378,7 +2378,7 @@
   {
     "id": "C001A4FE-6DF3-52B6-8193-3B3ECD36F007",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Staff of Illumination",
     "slug": "effect-staff-of-illumination-gm-core",
@@ -2411,7 +2411,7 @@
   {
     "id": "492FBF31-6CD0-5D19-B0D3-3A33817475F1",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Swift Block Cabochon",
     "slug": "effect-swift-block-cabochon-gm-core",
@@ -2444,7 +2444,7 @@
   {
     "id": "98B6D2C7-5A98-5A1E-9012-CF22994408F9",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Thurible of Revelation",
     "slug": "effect-thurible-of-revelation-gm-core",
@@ -2477,7 +2477,7 @@
   {
     "id": "F7247BF2-67CE-5640-83E9-6710DC16CECF",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Tiger Menuki",
     "slug": "effect-tiger-menuki-gm-core",
@@ -2510,7 +2510,7 @@
   {
     "id": "75186898-DFC1-562E-B47B-6E3A25037CAE",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Wind Barrier",
     "slug": "effect-wind-barrier-gm-core",
@@ -2543,7 +2543,7 @@
   {
     "id": "201C8F79-97D1-5918-8949-7CA54A322823",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Winged Sandals",
     "slug": "effect-winged-sandals-gm-core",
@@ -2576,7 +2576,7 @@
   {
     "id": "1645F2AC-E6C2-51E7-ACF4-99A8AD1ED957",
     "kind": "StatusEffect",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Spell Effect: Hidden Mind",
     "slug": "spell-effect-hidden-mind-gm-core",

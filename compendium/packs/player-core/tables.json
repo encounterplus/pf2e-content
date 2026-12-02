@@ -2,7 +2,7 @@
   {
     "id": "8FBD8575-3202-5C4A-8200-59FB2E2ABEF2",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Cover",
     "slug": "cover-player-core",
@@ -62,7 +62,7 @@
   {
     "id": "E2BDE6D6-085F-5316-96ED-AA4D3F355E8A",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Counteract Results by Rank",
     "slug": "counteract-results-by-rank-player-core",
@@ -178,7 +178,7 @@
   {
     "id": "272E9562-B98B-5F9C-9691-AE14EDB9A6F0",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Creative Splash Color",
     "slug": "creative-splash-color-player-core",
@@ -251,7 +251,7 @@
   {
     "id": "8A8F75E1-5FFB-56CF-9041-ED2B58D304F1",
     "kind": "Table",
-    "system": "pf2e-remaster",
+    "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Detection and Targeting",
     "slug": "detection-and-targeting-player-core",

@@ -112,7 +112,7 @@ def main() -> None:
     """Deterministic post-link enrichment; preserve unrelated published data."""
     repo = Path(__file__).resolve().parents[1]
     changed = files = 0
-    for root in (repo / "compendium/packs", repo / "compendium/ogl-packs"):
+    for root in (repo / "compendium/packs",):
         for path in sorted(root.glob("*/spells.json")):
             records = json.loads(path.read_text())
             count = sum(configure_spell_editor_data(record) for record in records)

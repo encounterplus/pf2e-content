@@ -29,7 +29,7 @@ def known_spell_references() -> dict[str, str]:
     """Resolve reviewed published spell names, preferring the core catalog."""
     repo = Path(__file__).resolve().parents[1]
     choices = {}
-    for root in (repo / "compendium/packs", repo / "compendium/ogl-packs"):
+    for root in (repo / "compendium/packs",):
         for path in sorted(root.glob("*/spells.json")):
             for spell in json.loads(path.read_text()):
                 name = spell_name(spell["name"])
@@ -45,7 +45,7 @@ def known_item_references() -> dict[str, str]:
     """Resolve favored weapons against published items, preferring Player Core."""
     repo = Path(__file__).resolve().parents[1]
     choices = {}
-    for root in (repo / "compendium/packs", repo / "compendium/ogl-packs"):
+    for root in (repo / "compendium/packs",):
         for path in sorted(root.glob("*/items.json")):
             for item in json.loads(path.read_text()):
                 name, slug = spell_name(item["name"]), item["slug"]

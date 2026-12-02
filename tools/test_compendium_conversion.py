@@ -9,14 +9,12 @@ from collections import Counter
 import json
 import re
 import sys
-import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from build_aon_orc_staging import item_price
 from foundry_markup import has_conversion_artifact, replace_foundry_directives
-from package_public_release import clear_owned_output
 from item_editor_data import configure_item_editor_data, parse_item_activations
 from creature_editor_data import render_ability_editor_fields
 from spell_editor_data import configure_spell_editor_data
@@ -199,7 +197,7 @@ class ItemActivationTests(unittest.TestCase):
     def test_published_named_activation_rules_and_links_are_preserved(self) -> None:
         repo = Path(__file__).resolve().parents[1]
         checked = 0
-        for root in (repo / "compendium/packs", repo / "compendium/ogl-packs"):
+        for root in (repo / "compendium/packs",):
             for path in root.glob("*/items.json"):
                 for item in json.loads(path.read_text()):
                     for activation in item.get("data", {}).get("activations", []):
@@ -472,26 +470,6 @@ class DeityDisplayTests(unittest.TestCase):
                     count += 1
                 self.assertIsInstance(data["spells"], list, deity["name"])
         self.assertGreater(count, 4000)
-
-
-class ReleaseOutputTests(unittest.TestCase):
-    def test_cleanup_removes_generated_conflict_copies_only(self) -> None:
-        with tempfile.TemporaryDirectory() as temporary:
-            output = Path(temporary)
-            generated = {
-                "manifest.json",
-                "manifest 2.json",
-                "release-summary 3.json",
-                "SHA256SUMS 12.txt",
-                "pf2e-remaster 2.system",
-            }
-            for name in [*generated, "notes 2.txt"]:
-                (output / name).write_text(name, encoding="utf-8")
-
-            clear_owned_output(output)
-
-            self.assertFalse(any((output / name).exists() for name in generated))
-            self.assertTrue((output / "notes 2.txt").is_file())
 
 
 if __name__ == "__main__":
