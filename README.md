@@ -9,6 +9,19 @@ records: actions, conditions, rules, traits, ancestries, heritages,
 backgrounds, classes, archetypes, feats, spells, rituals, items, creatures,
 hazards, vehicles, deities, domains, languages and reference tables.
 
+## Installing
+
+The module needs the [Pathfinder 2E game system](https://github.com/encounterplus/pf2e)
+(`pf2e`). The system's package recommends this module, so once the system is
+installed, its screen in the System Manager lists the module under
+**Additional Content**, where it can be installed and updated. To install it
+by hand, download `pf2e-content.module` from the
+[latest release](https://github.com/encounterplus/pf2e-content/releases/latest)
+and import it with **Settings → Import**.
+
+Install the module alongside the system: the system's combat status menu, for
+example, lists the module's conditions.
+
 ## Source and license
 
 - **Rules records:** game mechanics and functional rules text that Paizo
@@ -25,8 +38,9 @@ hazards, vehicles, deities, domains, languages and reference tables.
 and [LEGAL-REVIEW.md](LEGAL-REVIEW.md) records the publication review.
 
 *Rage of Elements* is OGL 1.0a content and is not in this module; it is
-distributed separately. About 100 links in ORC records point at its spells
-and creatures, and they resolve only when that module is installed.
+maintained separately as its own module. 97 links in ORC records point at its
+spells and creatures, and they resolve only when that module is installed.
+`tools/check.py` reports them as external links instead of failing.
 
 ## Repository layout
 
@@ -97,3 +111,9 @@ git push origin HEAD && git push origin 1.0.1
 Pushing a `major.minor.patch` tag runs the Release workflow. It checks the
 versions and the download URL, builds and checks the module, and publishes
 `pf2e-content.module` and `manifest.json` as a GitHub release.
+
+The Check and Release workflows check out `encounterplus/pf2e` `main` for the
+contract tests, so push system changes the content depends on before tagging
+the module. When a system release changes the shape of content records,
+release the matching module version before the system's tag: the system's
+`manifest.json` recommends this module's latest release.
