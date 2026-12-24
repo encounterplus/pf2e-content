@@ -74,8 +74,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 23
+        "name": "Dark Archive (Remastered)",
+        "page": 22
       }
     ],
     "modifiers": [],
@@ -89,7 +89,7 @@
     "systemVersion": "1.2.10",
     "name": "Awaken Entropy",
     "slug": "awaken-entropy-dark-archive",
-    "descr": "All things age, all things die, and at the end of days, even the universe will grow quiet and still. You awaken the cosmic principle of entropy, accelerating time in an area—flesh falters, plants shrivel, and even stone begins to crumble. Any creature that enters or begins its turn in the area takes 8d6 void damage with a basic Fortitude save, or 8d6 force damage if the creature normally doesn't take void damage, such as if the creature is a construct or undead. Even beings such as fiends with unlimited lifespans can be worn away by entropy.\n\nThe first time you Sustain the Spell on each subsequent turn, the entropic zone grows stronger in addition to having its duration increased. The radius of the burst increases by 10 feet (to a maximum of 40 feet), and the size of the damage dice increases by one step (from d6 to (2+spell rank)d8 void, then to (2+spell rank)d10 void, and finally to (2+spell rank)d12 void).\n\n---\n\n**Heightened (+1)** The damage increases by 1d6.",
+    "descr": "All things age, all things die, and at the end of days, even the universe will grow quiet and still. You awaken the cosmic principle of entropy, accelerating time in an area—flesh falters, plants shrivel, and even stone begins to crumble. Any creature that enters or begins its turn in the area takes 8d6 void damage with a basic Fortitude save, or 8d6 force damage if the creature normally doesn't take void damage, such as if the creature is a construct or undead. Even beings such as fiends with unlimited lifespans can be worn away by entropy.\n\nThe first time you Sustain the Spell on each subsequent turn, the entropic zone grows stronger in addition to having its duration increased. The radius of the burst increases by 10 feet (to a maximum of 40 feet), and the size of the damage dice increases by one step (from d6 to d8, then to d10, and finally to d12).\n\n---\n\n**Heightened (+1)** The damage increases by 1d6.",
     "data": {
       "rank": 6,
       "rarity": "common",
@@ -127,7 +127,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 10,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -145,8 +145,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 182
+        "name": "Dark Archive (Remastered)",
+        "page": 181
       }
     ],
     "modifiers": [],
@@ -160,7 +160,7 @@
     "systemVersion": "1.2.10",
     "name": "Behold the Weave",
     "slug": "behold-the-weave-dark-archive",
-    "descr": "You behold the many timelines that weave around a creature, and in so doing, you make one more likely to occur. The target must attempt a Will save.\n\n---\n\n**Critical Success** You can make neither heads nor tails of the target's timeline, and the target is unaffected.\n\n**Success** The target must commit to a single action that it will take at some point during its next turn: \"Stride toward Valeros,\" \"Cast shield,\" \"Strike Amiri with your jaws.\" That action is now locked in, and the creature must attempt it, even if the situation has changed—if the creature stated that it would Strike at Amiri with its jaws, it must try to do so. If the creature is entirely unable to fulfill the action it committed to—for instance, if it had only 1 action left and Amiri was out of the range of its jaws Strike—it loses the last action of its turn as it reels in a temporal paradox. The creature can choose to lock in a 2- or 3-action activity if it prefers to do so, but if it does, it loses all the associated actions if it can't perform the activity on its turn. If the situation changes oddly (perhaps the creature is forcibly teleported away and has no idea which direction is \"toward Valeros\" any longer), the GM determines what happens.\n\n**Failure** As success, but the creature must commit at least two of its actions for the next turn—\"I will Stride toward Valeros and then Strike with my claws.\" All of these actions are similarly locked in and can't be changed, but the creature can take them in any order.\n\n**Critical Failure** As failure, but the creature must commit all of its actions for the next turn.\n\n---\n\n**Heightened (7th)** Instead of affecting a single target, the spell affects all enemies within a 30-foot emanation.",
+    "descr": "You behold the many timelines that weave around a creature, and in so doing, you make one more likely to occur. The target must attempt a Will save.\n\n---\n\n**Critical Success** You can make neither heads nor tails of the target's timeline, and the target is unaffected.\n\n**Success** The target must commit to a single action that it will take at some point during its next turn. That action is now locked in, and the creature must attempt it, even if the situation has changed. If the creature is entirely unable to fulfill the action it committed to, it loses the last action of its turn as it reels in a temporal paradox. The creature can choose to lock in a 2- or 3-action activity if it prefers to do so, but if it does, it loses all the associated actions if it can't perform the activity on its turn. If the situation changes oddly, the GM determines what happens.\n\n**Failure** As success, but the creature must commit at least two of its actions for the next turn. All of these actions are similarly locked in and can't be changed, but the creature can take them in any order.\n\n**Critical Failure** As failure, but the creature must commit all of its actions for the next turn.\n\n---\n\n**Heightened (7th)** Instead of affecting a single target, the spell affects all enemies within a 30-foot emanation.",
     "data": {
       "rank": 3,
       "rarity": "common",
@@ -224,7 +224,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
+        "name": "Dark Archive (Remastered)",
         "page": 181
       }
     ],
@@ -290,8 +290,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 105
+        "name": "Dark Archive (Remastered)",
+        "page": 104
       }
     ],
     "modifiers": [],
@@ -362,7 +362,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
+        "name": "Dark Archive (Remastered)",
         "page": 104
       }
     ],
@@ -451,7 +451,7 @@
     "systemVersion": "1.2.10",
     "name": "Contagious Idea",
     "slug": "contagious-idea-dark-archive",
-    "descr": "Nothing is so contagious as a thought. You place either a pleasant thought or a terrifying one in a creature's mind. You can then plant the same thought in a second creature's mind. You can't choose a creature that's already been a target of this casting of contagious idea, nor can you choose yourself. The second target can be beyond the range of the spell, but it must be within 30 feet of the first target.\n\n**Pleasant Thought** The target is soothed by a pleasant memory, gaining 5 temporary Hit Points that last for 1 minute. Spell Effect: Contagious Idea (Pleasant Thought)\n\n**Terrifying Thought** You plant a nameless unease in the target's mind. The target must attempt a Will save.\n\n**Critical Success** The target is unaffected and is temporarily immune for 1 minute.**Success** The target is [Frightened 1](/condition/frightened-player-core) and is then temporarily immune for 1 minute.**Failure** The target becomes Frightened 2.**Critical Failure** The target becomes Frightened 3.\n\n---\n\n**Heightened (+1)** The temporary Hit Points for a pleasant thought increase by 1.",
+    "descr": "Nothing is so contagious as a thought. You place either a pleasant thought or a terrifying one in a creature's mind. You can then plant the same thought in a second creature's mind. You can't choose a creature that's already been a target of this casting of contagious idea, nor can you choose yourself. The second target can be beyond the range of the spell, but it must be within 30 feet of the first target.\n\n**Pleasant Thought** The target is soothed by a pleasant memory, gaining 5 temporary Hit Points that last for 1 minute.\n\n**Terrifying Thought** You plant a nameless unease in the target's mind. The target must attempt a Will save.\n\n**Critical Success** The target is unaffected and is temporarily immune for 1 minute.**Success** The target is [Frightened 1](/condition/frightened-player-core) and is then temporarily immune for 1 minute.**Failure** The target becomes Frightened 2.**Critical Failure** The target becomes Frightened 3.\n\n---\n\n**Heightened (+1)** The temporary Hit Points for a pleasant thought increase by 1.",
     "data": {
       "rank": 5,
       "rarity": "uncommon",
@@ -521,7 +521,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
+        "name": "Dark Archive (Remastered)",
         "page": 21
       }
     ],
@@ -576,7 +576,7 @@
           "slug": "psychic"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -596,7 +596,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
+        "name": "Dark Archive (Remastered)",
         "page": 17
       }
     ],
@@ -649,7 +649,7 @@
       ],
       "areaEffectShape": "square",
       "areaEffectSize": 5,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -668,8 +668,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 24
+        "name": "Dark Archive (Remastered)",
+        "page": 23
       }
     ],
     "modifiers": [],
@@ -740,8 +740,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 106
+        "name": "Dark Archive (Remastered)",
+        "page": 105
       }
     ],
     "modifiers": [],
@@ -755,7 +755,7 @@
     "systemVersion": "1.2.10",
     "name": "Entropic Wheel",
     "slug": "entropic-wheel-dark-archive",
-    "descr": "You stockpile thermal energy in a magical wheel-like construct that lets you burn opponents with cold or freeze their bodies with heat. When you Cast the Spell, the wheel has one mote of thermal energy, and when you use a cold or fire effect or deal cold or fire damage, the wheel spins, siphoning off a bit of energy and gaining another mote. The wheel can't gain motes more than once on a given turn, and the maximum number of motes is equal to *entropic wheel*'s rank.\n\nWhen you Cast a Spell that deals fire damage, the target also takes cold damage equal to the number of motes in the *entropic wheel*. When you Cast a Spell that deals cold damage, the target also takes fire damage equal to the number of motes in the *entropic wheel*. This applies only to the initial damage of the spell, not to any persistent damage or ongoing effects.\n\nSpell Effect: Entropic Wheel",
+    "descr": "You stockpile thermal energy in a magical wheel-like construct that lets you burn opponents with cold or freeze their bodies with heat. When you Cast the Spell, the wheel has one mote of thermal energy, and when you use a cold or fire effect or deal cold or fire damage, the wheel spins, siphoning off a bit of energy and gaining another mote. The wheel can't gain motes more than once on a given turn, and the maximum number of motes is equal to *entropic wheel*'s rank.\n\nWhen you Cast a Spell that deals fire damage, the target also takes cold damage equal to the number of motes in the *entropic wheel*. When you Cast a Spell that deals cold damage, the target also takes fire damage equal to the number of motes in the *entropic wheel*. This applies only to the initial damage of the spell, not to any persistent damage or ongoing effects.",
     "data": {
       "rank": 3,
       "rarity": "uncommon",
@@ -822,8 +822,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 21
+        "name": "Dark Archive (Remastered)",
+        "page": 20
       }
     ],
     "modifiers": [],
@@ -898,8 +898,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 106
+        "name": "Dark Archive (Remastered)",
+        "page": 105
       }
     ],
     "modifiers": [],
@@ -1046,8 +1046,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 106
+        "name": "Dark Archive (Remastered)",
+        "page": 105
       }
     ],
     "modifiers": [],
@@ -1061,7 +1061,7 @@
     "systemVersion": "1.2.10",
     "name": "False Nature",
     "slug": "false-nature-dark-archive",
-    "descr": "You create an illusion that makes an object seem to be something entirely different. When you Cast this Spell, speak aloud a declarative statement that the target is a different, nonspecific object. Your statement can't presuppose any other facts. For instance, you could claim an object is \"a stone\" or \"an antidote,\" but not \"the Starstone\" or \"the antidote to the lethal poison you already drank.\" Creatures who previously observed the target receive an immediate Will save to disbelieve, but on a failure, the illusion temporarily rewrites their memory that the object was something different. A creature who failed their Will save, or didn't already see the item's original form, must Interact with the illusion as normal to receive a Perception check against the spell DC to disbelieve. When the spell ends, targets remember the object's true nature, even if they never disbelieved the spell.",
+    "descr": "You create an illusion that makes an object seem to be something entirely different. When you Cast this Spell, speak aloud a declarative statement that the target is a different, nonspecific object. Your statement can't presuppose any other facts. For instance, you could claim an object is \"a stone\" or \"an antidote,\" but not \"the antidote to the lethal poison you already drank.\" Creatures who previously observed the target receive an immediate Will save to disbelieve, but on a failure, the illusion temporarily rewrites their memory that the object was something different. A creature who failed their Will save, or didn't already see the item's original form, must Interact with the illusion as normal to receive a Perception check against the spell DC to disbelieve. When the spell ends, targets remember the object's true nature, even if they never disbelieved the spell.",
     "data": {
       "rank": 4,
       "rarity": "uncommon",
@@ -1116,8 +1116,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 94
+        "name": "Dark Archive (Remastered)",
+        "page": 93
       }
     ],
     "modifiers": [],
@@ -1167,7 +1167,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 15,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -1185,8 +1185,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 106
+        "name": "Dark Archive (Remastered)",
+        "page": 105
       }
     ],
     "modifiers": [],
@@ -1265,8 +1265,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 22
+        "name": "Dark Archive (Remastered)",
+        "page": 21
       }
     ],
     "modifiers": [],
@@ -1280,7 +1280,7 @@
     "systemVersion": "1.2.10",
     "name": "Foresee the Path",
     "slug": "foresee-the-path-dark-archive",
-    "descr": "You see just a split second into the future and glean how an enemy will move, making it easier for your allies to strike it mid-action. Make a Perception against the target enemy's Will DC or Deception DC, whichever is higher. The GM may judge a different DC is more appropriate if it's higher; for instance, using the Warfare Lore DC of a military captain. The target is then temporarily immune for 1 minute.\n\n---\n\n**Critical Success** The target ally gains a reaction that lets it make a melee Strike against the target enemy, triggered if the enemy leaves a square within the ally's reach. If the ally already has an ability that lets it make melee Strikes as a reaction, such as Reactive Strike, the ally can forgo gaining the temporary reaction to instead gain a +2 status bonus to melee Strikes it makes as reactions.\n\n**Success** As critical success, but the status bonus an ally gets if it forgoes the reaction is +1.\n\n**Failure** The spell has no effect.",
+    "descr": "You see just a split second into the future and glean how an enemy will move, making it easier for your allies to strike it mid-action. Make a Perception check against the target enemy's Will DC or Deception DC, whichever is higher. The GM may judge a different DC is more appropriate if it's higher; for instance, using the Warfare Lore DC of a military captain. The target is then temporarily immune for 1 minute.\n\n---\n\n**Critical Success** The target ally gains a reaction that lets it make a melee Strike against the target enemy, triggered if the enemy leaves a square within the ally's reach. If the ally already has an ability that lets it make melee Strikes as a reaction, such as Reactive Strike, the ally can forgo gaining the temporary reaction to instead gain a +2 status bonus to melee Strikes it makes as reactions.\n\n**Success** As critical success, but the status bonus an ally gets if it forgoes the reaction is +1.\n\n**Failure** The spell has no effect.",
     "data": {
       "rank": 5,
       "rarity": "uncommon",
@@ -1315,7 +1315,7 @@
           "slug": "psychic"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -1334,7 +1334,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
+        "name": "Dark Archive (Remastered)",
         "page": 18
       }
     ],
@@ -1438,7 +1438,7 @@
     "systemVersion": "1.2.10",
     "name": "Ghostly Shift",
     "slug": "ghostly-shift-dark-archive",
-    "descr": "Your body becomes insubstantial as you partially phase out. You gain resistance 2 to all damage (except force).\n\nSpell Effect: Ghostly Shift\n\n---\n\n**Heightened (+2)** The resistance increases by 1.",
+    "descr": "Your body becomes insubstantial as you partially phase out. You gain resistance 2 to all damage (except force).\n\n---\n\n**Heightened (+2)** The resistance increases by 1.",
     "data": {
       "rank": 3,
       "rarity": "uncommon",
@@ -1473,7 +1473,7 @@
           "slug": "psychic"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -1492,8 +1492,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 24
+        "name": "Dark Archive (Remastered)",
+        "page": 23
       }
     ],
     "modifiers": [],
@@ -1507,7 +1507,7 @@
     "systemVersion": "1.2.10",
     "name": "Glimpse Weakness",
     "slug": "glimpse-weakness-dark-archive",
-    "descr": "You glimpse a loose scale, a seam in a foe's armor, or a similar weakness, aiding your allies in landing a precise hit. The first ally that hits the target with a successful Strike deals additional precision damage equal to 1 + this spell's rank, and then the spell ends.\n\nSpell Effect: Glimpse Weakness",
+    "descr": "You glimpse a loose scale, a seam in a foe's armor, or a similar weakness, aiding your allies in landing a precise hit. The first ally that hits the target with a successful Strike deals additional precision damage equal to 1 + this spell's rank, and then the spell ends.",
     "data": {
       "rank": 1,
       "rarity": "uncommon",
@@ -1561,8 +1561,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 19
+        "name": "Dark Archive (Remastered)",
+        "page": 18
       }
     ],
     "modifiers": [],
@@ -1742,7 +1742,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
+        "name": "Dark Archive (Remastered)",
         "page": 22
       }
     ],
@@ -1827,8 +1827,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 23
+        "name": "Dark Archive (Remastered)",
+        "page": 22
       }
     ],
     "modifiers": [],
@@ -1912,7 +1912,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
+        "name": "Dark Archive (Remastered)",
         "page": 105
       }
     ],
@@ -2354,8 +2354,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 107
+        "name": "Dark Archive (Remastered)",
+        "page": 106
       }
     ],
     "modifiers": [],
@@ -2411,7 +2411,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 5,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -2430,8 +2430,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 183
+        "name": "Dark Archive (Remastered)",
+        "page": 182
       }
     ],
     "modifiers": [],
@@ -2573,8 +2573,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 19
+        "name": "Dark Archive (Remastered)",
+        "page": 18
       }
     ],
     "modifiers": [],
@@ -2794,8 +2794,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 107
+        "name": "Dark Archive (Remastered)",
+        "page": 106
       }
     ],
     "modifiers": [],
@@ -2846,7 +2846,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 20,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -2864,7 +2864,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive (Remastered)"
+        "name": "Dark Archive (Remastered)",
+        "page": 106
       }
     ],
     "modifiers": [],
@@ -3025,8 +3026,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 183
+        "name": "Dark Archive (Remastered)",
+        "page": 182
       }
     ],
     "modifiers": [],
@@ -3100,8 +3101,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 107
+        "name": "Dark Archive (Remastered)",
+        "page": 106
       }
     ],
     "modifiers": [],
@@ -3115,7 +3116,7 @@
     "systemVersion": "1.2.10",
     "name": "Redistribute Potential",
     "slug": "redistribute-potential-dark-archive",
-    "descr": "**Area** two adjacent 5-foot squares\n\n---\n\nEnergy attempts to balance out, but with your magic, you can shunt all the energy in one area to another. Creatures in either area take 4d4 damage with a basic Fortitude save. Choose one of the squares to steal heat, dealing cold damage, and the other to concentrate the stolen heat, dealing fire damage. A creature that fails its save also becomes [Clumsy 1](/condition/clumsy-player-core) from numbness if it's in the area of stolen heat or [Enfeebled 1](/condition/enfeebled-player-core) from heat stroke if it's in the area of concentrated heat; these conditions last until the start of your next turn. If a creature is large enough to be in both squares, you choose only one of the areas for it to attempt its save against; it's unaffected by the other area.\n\n---\n\n**Heightened (+1)** The damage increases by 1d4.",
+    "descr": "Energy attempts to balance out, but with your magic, you can shunt all the energy in one area to another. Creatures in either area take 4d4 damage with a basic Fortitude save. Choose one of the squares to steal heat, dealing cold damage, and the other to concentrate the stolen heat, dealing fire damage. A creature that fails its save also becomes [Clumsy 1](/condition/clumsy-player-core) from numbness if it's in the area of stolen heat or [Enfeebled 1](/condition/enfeebled-player-core) from heat stroke if it's in the area of concentrated heat; these conditions last until the start of your next turn. If a creature is large enough to be in both squares, you choose only one of the areas for it to attempt its save against; it's unaffected by the other area.\n\n---\n\n**Heightened (+1)** The damage increases by 1d4.",
     "data": {
       "rank": 5,
       "rarity": "uncommon",
@@ -3132,7 +3133,7 @@
       "range": "60 feet",
       "targets": "",
       "requirements": "",
-      "area": "5-foot square",
+      "area": "2 adjacent 5-foot squares",
       "defense": "basicfortitude",
       "traditions": [],
       "traditionsText": "",
@@ -3167,8 +3168,6 @@
           "slug": "psychic"
         }
       ],
-      "areaEffectShape": "square",
-      "areaEffectSize": 5,
       "durationText": "",
       "durationUnit": "round"
     },
@@ -3189,7 +3188,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
+        "name": "Dark Archive (Remastered)",
         "page": 20
       }
     ],
@@ -3332,7 +3331,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
+        "name": "Dark Archive (Remastered)",
         "page": 106
       }
     ],
@@ -3392,8 +3391,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 108
+        "name": "Dark Archive (Remastered)",
+        "page": 107
       }
     ],
     "modifiers": [],
@@ -3630,8 +3629,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 108
+        "name": "Dark Archive (Remastered)",
+        "page": 107
       }
     ],
     "modifiers": [],
@@ -3700,8 +3699,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 183
+        "name": "Dark Archive (Remastered)",
+        "page": 182
       }
     ],
     "modifiers": [],
@@ -3755,7 +3754,7 @@
           "slug": "manipulate"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -3775,7 +3774,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive (Remastered)"
+        "name": "Dark Archive (Remastered)",
+        "page": 143
       }
     ],
     "modifiers": [],
@@ -3846,7 +3846,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
+        "name": "Dark Archive (Remastered)",
         "page": 182
       }
     ],
@@ -3861,7 +3861,7 @@
     "systemVersion": "1.2.10",
     "name": "Suspended Retribution",
     "slug": "suspended-retribution-dark-archive",
-    "descr": "All life dances one step from the precipice, one heartbeat from disaster. You open your eyes wide and see doom waiting in the wings, then invite it to step forward. A spectral omen of disaster appears above the target's head—traditionally, this is a downward-pointing sword, but some spellcasters report seeing a hangman's noose or a grinning skull instead. When you Cast this Spell, pick one of the following triggers.\n\nThe target moves more than its Speed in a single round.The target makes more than one Strike in a single round.The target Casts a Spell.The target uses a specific skill you name.The target uses a specific ability you name.\n\nThe target uses a specific ability you name. If the target takes the triggering action, the portent of doom activates—the sword strikes down, the noose loops around the target's neck, the skull bares its fangs—and the target takes 70 mental damage with a basic Reflex save. The target instinctively knows which action will trigger the omen and can ward off the omen by spending a total of 3 actions, which have the [concentrate](/trait/concentrate) trait, to pray, make signs against doom, or similar apotropaic actions. These actions need not be consecutive. After the creature spends the actions, the spell ends.\n\n---\n\n**Heightened (+1)** The damage increases by 10.",
+    "descr": "All life dances one step from the precipice, one heartbeat from disaster. You open your eyes wide and see doom waiting in the wings, then invite it to step forward. A spectral omen of disaster appears above the target's head—traditionally, this is a downward-pointing sword, but some spellcasters report seeing a hangman's noose or a grinning skull instead. When you Cast this Spell, pick one of the following triggers.\n\n- The target moves more than its Speed in a single round.\n- The target makes more than one Strike in a single round.\n- The target Casts a Spell.\n- The target uses a specific skill you name.\n- The target uses a specific ability you name.\n\nIf the target takes the triggering action, the portent of doom activates—the sword strikes down, the noose loops around the target's neck, the skull bares its fangs—and the target takes 70 mental damage with a basic Reflex save. The target instinctively knows which action will trigger the omen and can ward off the omen by spending a total of 3 actions, which have the [concentrate](/trait/concentrate) trait, to pray, make signs against doom, or similar apotropaic actions. These actions need not be consecutive. After the creature spends the actions, the spell ends.\n\n---\n\n**Heightened (+1)** The damage increases by 10.",
     "data": {
       "rank": 6,
       "rarity": "common",
@@ -3931,8 +3931,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 184
+        "name": "Dark Archive (Remastered)",
+        "page": 183
       }
     ],
     "modifiers": [],
@@ -3999,8 +3999,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 108
+        "name": "Dark Archive (Remastered)",
+        "page": 107
       }
     ],
     "modifiers": [],
@@ -4076,8 +4076,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 18
+        "name": "Dark Archive (Remastered)",
+        "page": 17
       }
     ],
     "modifiers": [],
@@ -4209,8 +4209,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 184
+        "name": "Dark Archive (Remastered)",
+        "page": 183
       }
     ],
     "modifiers": [],
@@ -4269,7 +4269,7 @@
           "slug": "teleportation"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -4290,7 +4290,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
+        "name": "Dark Archive (Remastered)",
         "page": 23
       }
     ],
@@ -4305,7 +4305,7 @@
     "systemVersion": "1.2.10",
     "name": "Thermal Stasis",
     "slug": "thermal-stasis-dark-archive",
-    "descr": "The same abilities that let you raise or lower thermal energy also let you keep it at a safe medium. The target gains resistance 2 against fire damage and resistance 2 against cold damage.\n\nSpell Effect: Thermal Stasis\n\n---\n\n**Heightened (+1)** Each resistance increases by 2.",
+    "descr": "The same abilities that let you raise or lower thermal energy also let you keep it at a safe medium. The target gains resistance 2 against fire damage and resistance 2 against cold damage.\n\n---\n\n**Heightened (+1)** Each resistance increases by 2.",
     "data": {
       "rank": 1,
       "rarity": "uncommon",
@@ -4359,8 +4359,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 21
+        "name": "Dark Archive (Remastered)",
+        "page": 20
       }
     ],
     "modifiers": [],
@@ -4417,8 +4417,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 184
+        "name": "Dark Archive (Remastered)",
+        "page": 183
       }
     ],
     "modifiers": [],
@@ -4477,8 +4477,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 184
+        "name": "Dark Archive (Remastered)",
+        "page": 183
       }
     ],
     "modifiers": [],
@@ -4541,7 +4541,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
+        "name": "Dark Archive (Remastered)",
         "page": 183
       }
     ],
@@ -4687,8 +4687,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 18
+        "name": "Dark Archive (Remastered)",
+        "page": 17
       }
     ],
     "modifiers": [],
@@ -4816,7 +4816,7 @@
           "slug": "mental"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -4836,7 +4836,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive (Remastered)"
+        "name": "Dark Archive (Remastered)",
+        "page": 207
       }
     ],
     "modifiers": [],
@@ -4850,7 +4851,7 @@
     "systemVersion": "1.2.10",
     "name": "Warp Step",
     "slug": "warp-step-dark-archive",
-    "descr": "When you walk, the earth warps beneath your feet—your steps extend, distance contracts, and everything is just a little bit closer. You gain a +5-foot status bonus to your Speed until the end of your turn. You then Stride twice. You can use warp step to Burrow, Climb, Fly, or Swim instead of Stride if you have the corresponding movement type.\n\nSpell Effect: Warp Step",
+    "descr": "When you walk, the earth warps beneath your feet—your steps extend, distance contracts, and everything is just a little bit closer. You gain a +5-foot status bonus to your Speed until the end of your turn. You then Stride twice. You can use warp step to Burrow, Climb, Fly, or Swim instead of Stride if you have the corresponding movement type.",
     "data": {
       "rank": 1,
       "rarity": "common",
@@ -4905,7 +4906,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
+        "name": "Dark Archive (Remastered)",
         "page": 107
       }
     ],

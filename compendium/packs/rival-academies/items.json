@@ -491,56 +491,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "9D4243FA-AC8F-534A-A561-2290C4FDF713",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Branch Attendant's Mask",
-    "slug": "branch-attendant-s-mask-rival-academies",
-    "descr": "Although not all attendants' masks are enchanted, many apply a first enchantment to celebrate their acceptance into a branch of the academy. While you wear the mask or have it as your bonded item, add the associated cantrip to your prepared cantrips. This has no effect if you do not prepare cantrips from the arcane or primal lists.\n\n**Cascade Bearers** [Read Aura](/spell/read-aura-player-core)**Emerald Boughs** [Root Reading](/spell/root-reading-rage-of-elements)**Rain-Scribes** [Deep Breath](/spell/deep-breath-rage-of-elements)**Tempest-Sun Mages** [Electric Arc](/spell/electric-arc-player-core)**Uzunjati** [Prestidigitation](/spell/prestidigitation-player-core)",
-    "data": {
-      "level": 2,
-      "rarity": "uncommon",
-      "traits": [
-        "invested",
-        "magical"
-      ],
-      "category": "worn",
-      "price": "25 gp",
-      "usage": "worn",
-      "bulk": "—",
-      "traitLinks": [
-        {
-          "label": "invested",
-          "slug": "invested"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "rival-academies",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "invested",
-      "magical",
-      "remaster",
-      "rival-academies"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Rival Academies"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "E2A16063-23B4-548C-AD8E-4F93C410786B",
     "kind": "Item",
     "system": "pf2e",
@@ -803,7 +753,7 @@
     "systemVersion": "1.2.10",
     "name": "Demon-Hunting Bands",
     "slug": "demon-hunting-bands-rival-academies",
-    "descr": "---\n\n**Trigger** You Stride.\n\nThese strips of supple leather, typically about 2 inches wide and 3 feet long, feature sigils, runes, and divine marks that reflect family lineage and beliefs in the old gods of Sarkoris. When activated, the band's holy patterns surround you as you move, preventing your movement from triggering reactions from demons. The holy patterns scour nearby demons; any demons you pass adjacent to during the triggering movement take damage equal to their weakness to holy effects. You can activate the bands when you Burrow, Climb, Fly, or Swim (instead of Stride) if you have the corresponding movement type.",
+    "descr": "---\n\n**Trigger** You Stride.\n\nThese strips of supple leather, typically about 2 inches wide and 3 feet long, feature sigils, runes, and divine marks. When activated, the band's holy patterns surround you as you move, preventing your movement from triggering reactions from demons. The holy patterns scour nearby demons; any demons you pass adjacent to during the triggering movement take damage equal to their weakness to holy effects. You can activate the bands when you Burrow, Climb, Fly, or Swim (instead of Stride) if you have the corresponding movement type.",
     "data": {
       "level": 3,
       "rarity": "rare",
@@ -1067,68 +1017,6 @@
       "rival-academies",
       "talisman",
       "water"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Rival Academies"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "AC19EBEE-BB47-54E4-B595-FF323DC75460",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Echo Token",
-    "slug": "echo-token-rival-academies",
-    "descr": "Visitors to the Echo Repository always emerge with one of these silver coins, stamped with the visage of a faceless queen, somewhere on their person. An *echo token* carries a minute shard of the Echo Repository's mission to impart lost information.",
-    "data": {
-      "level": 1,
-      "rarity": "rare",
-      "traits": [
-        "consumable",
-        "magical"
-      ],
-      "category": "consumable",
-      "price": "3 gp",
-      "usage": "held-in-one-hand",
-      "bulk": "L",
-      "traitLinks": [
-        {
-          "label": "consumable",
-          "slug": "consumable"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "one",
-          "traits": [
-            "manipulate"
-          ],
-          "name": "Flip Coin",
-          "text": "---\n\n**Effect** When flipped, the coin disintegrates into a glittery mist. You learn and memorize one random fact about a specific type of Lore (such as Architecture Lore, Elf Lore, Astral Plane Lore) that you didn't previously know, chosen by the GM. The next time you attempt a check to Recall Knowledge on this type of Lore within the next year, you gain a +1 status bonus on the check. You can benefit from only one *echo token* at a time in this way; if you Flip another *echo token*, the Lore skill changes. However, the memorized fact will remain perfectly in your memory forever unless magically altered or removed.",
-          "effect": "When flipped, the coin disintegrates into a glittery mist. You learn and memorize one random fact about a specific type of Lore (such as Architecture Lore, Elf Lore, Astral Plane Lore) that you didn't previously know, chosen by the GM. The next time you attempt a check to Recall Knowledge on this type of Lore within the next year, you gain a +1 status bonus on the check. You can benefit from only one *echo token* at a time in this way; if you Flip another *echo token*, the Lore skill changes. However, the memorized fact will remain perfectly in your memory forever unless magically altered or removed.",
-          "description": "---"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "rival-academies",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "consumable",
-      "magical",
-      "remaster",
-      "rival-academies"
     ],
     "sources": [
       {
@@ -1542,7 +1430,7 @@
     "systemVersion": "1.2.10",
     "name": "Krasovnatype",
     "slug": "krasovnatype-rival-academies",
-    "descr": "---\n\nA krasovnatype (named after Dr. Krasovna Gerenevich) consists of a carefully prepared silvered glass plate charged by a Stasian coil. When you touch the front of the glass or hold it near a living creature within your reach, an image of that creature's aura is imprinted on the glass. Once a krasovnatype has an image on it, you can't use the glass plate on another creature. If you are trained in Occultism, you can look at the image and learn if the associated creature has innate, prepared, or spontaneous spellcasting, along with the tradition of that casting and the highest rank of spells they can cast. Referencing the image grants a +1 item bonus to any Recall Knowledge check regarding the creature.",
+    "descr": "---\n\nA krasovnatype consists of a carefully prepared silvered glass plate charged by a coil. When you touch the front of the glass or hold it near a living creature within your reach, an image of that creature's aura is imprinted on the glass. Once a krasovnatype has an image on it, you can't use the glass plate on another creature. If you are trained in Occultism, you can look at the image and learn if the associated creature has innate, prepared, or spontaneous spellcasting, along with the tradition of that casting and the highest rank of spells they can cast. Referencing the image grants a +1 item bonus to any Recall Knowledge check regarding the creature.",
     "data": {
       "level": 4,
       "rarity": "uncommon",
@@ -1585,7 +1473,8 @@
     ],
     "sources": [
       {
-        "name": "Lost Omens: Rival Academies"
+        "name": "Lost Omens: Rival Academies",
+        "page": 92
       }
     ],
     "modifiers": [],
@@ -1950,7 +1839,7 @@
     "systemVersion": "1.2.10",
     "name": "Mutator Onyx",
     "slug": "mutator-onyx-rival-academies",
-    "descr": "---\n\nA mutator onyx is a jet-black, alien mineral first found within the walls of the Onyx Citadel but is now used primarily as an alchemical teaching or experimentation tool within Oprak. Pressing the gem into a solid, unattended inanimate object with Hardness 5 or less transforms that object's surface into a curious syrupy, liquid-like state, reducing its Hardness to 0. One mutator onyx can transform up to a 5-foot cube. After 10 minutes, the matter reverts to its solid state, regaining its Hardness.",
+    "descr": "---\n\nPressing the gem into a solid, unattended inanimate object with Hardness 5 or less transforms that object's surface into a curious syrupy, liquid-like state, reducing its Hardness to 0. One mutator onyx can transform up to a 5-foot cube. After 10 minutes, the matter reverts to its solid state, regaining its Hardness.",
     "data": {
       "level": 3,
       "rarity": "rare",
@@ -1999,7 +1888,8 @@
     ],
     "sources": [
       {
-        "name": "Lost Omens: Rival Academies"
+        "name": "Lost Omens: Rival Academies",
+        "page": 104
       }
     ],
     "modifiers": [],
@@ -2071,7 +1961,8 @@
     ],
     "sources": [
       {
-        "name": "Lost Omens: Rival Academies"
+        "name": "Lost Omens: Rival Academies",
+        "page": 103
       }
     ],
     "modifiers": [],
@@ -2211,7 +2102,7 @@
     "systemVersion": "1.2.10",
     "name": "Portable Seal (Lesser)",
     "slug": "portable-seal-lesser-rival-academies",
-    "descr": "---\n\nA portable seal is a stiff framework of copper wires and strategically placed hinges, so that when the device is snapped open it forms an instant geometric design. A tiny Stasian coil is attached, which when activated runs a mixture of occult energy and high-voltage electricity through the wire. The design covers a 5-foot burst when unfolded and must be unfolded into an area free of major obstructions such as rocks or [hostile](/condition/hostile-player-core) creatures. When a creature with the [summoned](/trait/summoned) trait attempts to enter the seal's area or make a melee Strike against a creature in that area, the summoned creature must attempt a Will DC 20 save.\n\n---\n\n**Success** The action occurs normally, and the creature is immune to the effects of this portable seal this round.\n\n**Failure** The movement or Strike is disrupted, but the creature is immune to further effects of the portable seal this round.\n\n**Critical Failure** The movement or Strike is disrupted.",
+    "descr": "---\n\nA portable seal is a stiff framework of copper wires and strategically placed hinges, so that when the device is snapped open it forms an instant geometric design. A tiny coil is attached, which when activated runs a mixture of occult energy and high-voltage electricity through the wire. The design covers a 5-foot burst when unfolded and must be unfolded into an area free of major obstructions such as rocks or [hostile](/condition/hostile-player-core) creatures. When a creature with the [summoned](/trait/summoned) trait attempts to enter the seal's area or make a melee Strike against a creature in that area, the summoned creature must attempt a Will DC 20 save.\n\n---\n\n**Success** The action occurs normally, and the creature is immune to the effects of this portable seal this round.\n\n**Failure** The movement or Strike is disrupted, but the creature is immune to further effects of the portable seal this round.\n\n**Critical Failure** The movement or Strike is disrupted.",
     "data": {
       "level": 6,
       "rarity": "uncommon",
@@ -2260,7 +2151,8 @@
     ],
     "sources": [
       {
-        "name": "Lost Omens: Rival Academies"
+        "name": "Lost Omens: Rival Academies",
+        "page": 93
       }
     ],
     "modifiers": [],
@@ -2274,7 +2166,7 @@
     "systemVersion": "1.2.10",
     "name": "Portable Seal (Major)",
     "slug": "portable-seal-major-rival-academies",
-    "descr": "---\n\nA portable seal is a stiff framework of copper wires and strategically placed hinges, so that when the device is snapped open it forms an instant geometric design. A tiny Stasian coil is attached, which when activated runs a mixture of occult energy and high-voltage electricity through the wire. The design covers a 5-foot burst when unfolded and must be unfolded into an area free of major obstructions such as rocks or [hostile](/condition/hostile-player-core) creatures. When a creature with the [summoned](/trait/summoned) trait attempts to enter the seal's area or make a melee Strike against a creature in that area, the summoned creature must attempt a Will DC 36 save.\n\n---\n\n**Success** The action occurs normally, and the creature is immune to the effects of this portable seal this round.\n\n**Failure** The movement or Strike is disrupted, but the creature is immune to further effects of the portable seal this round.\n\n**Critical Failure** The movement or Strike is disrupted.",
+    "descr": "---\n\nA portable seal is a stiff framework of copper wires and strategically placed hinges, so that when the device is snapped open it forms an instant geometric design. A tiny coil is attached, which when activated runs a mixture of occult energy and high-voltage electricity through the wire. The design covers a 5-foot burst when unfolded and must be unfolded into an area free of major obstructions such as rocks or [hostile](/condition/hostile-player-core) creatures. When a creature with the [summoned](/trait/summoned) trait attempts to enter the seal's area or make a melee Strike against a creature in that area, the summoned creature must attempt a Will DC 36 save.\n\n---\n\n**Success** The action occurs normally, and the creature is immune to the effects of this portable seal this round.\n\n**Failure** The movement or Strike is disrupted, but the creature is immune to further effects of the portable seal this round.\n\n**Critical Failure** The movement or Strike is disrupted.",
     "data": {
       "level": 18,
       "rarity": "uncommon",
@@ -2323,7 +2215,8 @@
     ],
     "sources": [
       {
-        "name": "Lost Omens: Rival Academies"
+        "name": "Lost Omens: Rival Academies",
+        "page": 93
       }
     ],
     "modifiers": [],
@@ -2337,7 +2230,7 @@
     "systemVersion": "1.2.10",
     "name": "Portable Seal (Moderate)",
     "slug": "portable-seal-moderate-rival-academies",
-    "descr": "---\n\nA portable seal is a stiff framework of copper wires and strategically placed hinges, so that when the device is snapped open it forms an instant geometric design. A tiny Stasian coil is attached, which when activated runs a mixture of occult energy and high-voltage electricity through the wire. The design covers a 5-foot burst when unfolded and must be unfolded into an area free of major obstructions such as rocks or [hostile](/condition/hostile-player-core) creatures. When a creature with the [summoned](/trait/summoned) trait attempts to enter the seal's area or make a melee Strike against a creature in that area, the summoned creature must attempt a Will DC 28 save.\n\n---\n\n**Success** The action occurs normally, and the creature is immune to the effects of this portable seal this round.\n\n**Failure** The movement or Strike is disrupted, but the creature is immune to further effects of the portable seal this round.\n\n**Critical Failure** The movement or Strike is disrupted.",
+    "descr": "---\n\nA portable seal is a stiff framework of copper wires and strategically placed hinges, so that when the device is snapped open it forms an instant geometric design. A tiny coil is attached, which when activated runs a mixture of occult energy and high-voltage electricity through the wire. The design covers a 5-foot burst when unfolded and must be unfolded into an area free of major obstructions such as rocks or [hostile](/condition/hostile-player-core) creatures. When a creature with the [summoned](/trait/summoned) trait attempts to enter the seal's area or make a melee Strike against a creature in that area, the summoned creature must attempt a Will DC 28 save.\n\n---\n\n**Success** The action occurs normally, and the creature is immune to the effects of this portable seal this round.\n\n**Failure** The movement or Strike is disrupted, but the creature is immune to further effects of the portable seal this round.\n\n**Critical Failure** The movement or Strike is disrupted.",
     "data": {
       "level": 12,
       "rarity": "uncommon",
@@ -2386,7 +2279,8 @@
     ],
     "sources": [
       {
-        "name": "Lost Omens: Rival Academies"
+        "name": "Lost Omens: Rival Academies",
+        "page": 93
       }
     ],
     "modifiers": [],
@@ -2858,7 +2752,7 @@
     "systemVersion": "1.2.10",
     "name": "Shaping Sweet",
     "slug": "shaping-sweet-rival-academies",
-    "descr": "Many inhabitants of the First World can shape their environment around them; weaker creatures can only make minor changes, while powerful entities such as the Eldest can remake entire landscapes. A *shaping sweet* is a gelatinous, fruit-flavored candy that confers a whisper of this ability on you when you eat it. For 1 hour after eating a *shaping sweet*, you can make each of the following changes to your surroundings with an [Interact](/action/interact-player-core) action. You can make each change only once.\n\n**Alter Weather** You create or eliminate minor precipitation in a 30-foot emanation.**Fairy Ring** A ring of flowers and mushrooms appears in a 10-foot burst around you, restoring 1 Hit Point at the start of each of your turns to a randomly chosen fey creature within. The ring lasts for 1 minute.**Foliate Vegetation** grows around you in a 10-foot radius burst, creating light undergrowth that lasts for 1 minute.**Terrain Shift** The ground in your space rises or falls by 5 feet, remaining at that height for 1 minute.",
+    "descr": "A *shaping sweet* is a gelatinous, fruit-flavored candy that confers a whisper of this ability on you when you eat it. For 1 hour after eating a *shaping sweet*, you can make each of the following changes to your surroundings with an [Interact](/action/interact-player-core) action. You can make each change only once.\n\n**Alter Weather** You create or eliminate minor precipitation in a 30-foot emanation.**Fairy Ring** A ring of flowers and mushrooms appears in a 10-foot burst around you, restoring 1 Hit Point at the start of each of your turns to a randomly chosen fey creature within. The ring lasts for 1 minute.**Foliate Vegetation** grows around you in a 10-foot radius burst, creating light undergrowth that lasts for 1 minute.**Terrain Shift** The ground in your space rises or falls by 5 feet, remaining at that height for 1 minute.",
     "data": {
       "level": 2,
       "rarity": "rare",
@@ -2908,7 +2802,7 @@
     "systemVersion": "1.2.10",
     "name": "Spark Wafer",
     "slug": "spark-wafer-rival-academies",
-    "descr": "---\n\nThese wafers contain ground-up alchemical reagents that activate shortly after being snapped. First popularized by technicians in Absalom's Ivy Playhouse, they have spread throughout Golarion as an inexpensive way to add to the visual splendor of a show without relying on magic. When you activate a spark wafer, you bend the wafer, nearly snapping it in two, and then throw it at a corner of a square within 20 feet (all part of the same manipulate action). The wafer then releases a 10-foot-high column of sparks for 1 round. The sparks shed bright light in a 5-foot burst and dim light in the next 5 feet. Any creature that begins their turn in the burst takes 1d4 fire damage (basic Reflex DC 14 save).",
+    "descr": "---\n\nThese wafers contain ground-up alchemical reagents that activate shortly after being snapped. When you activate a spark wafer, you bend the wafer, nearly snapping it in two, and then throw it at a corner of a square within 20 feet (all part of the same manipulate action). The wafer then releases a 10-foot-high column of sparks for 1 round. The sparks shed bright light in a 5-foot burst and dim light in the next 5 feet. Any creature that begins their turn in the burst takes 1d4 fire damage (basic Reflex DC 14 save).",
     "data": {
       "level": 1,
       "rarity": "uncommon",
@@ -3040,7 +2934,7 @@
     "systemVersion": "1.2.10",
     "name": "Static Muscular Relay",
     "slug": "static-muscular-relay-rival-academies",
-    "descr": "---\n\nThis glass orb has a Stasian coil in the center, allowing visible electricity to be safely seen within the glass. The electricity that dances within this orb can be transferred to the user of this gadget, allowing their muscles to react and respond much quicker. When activated, you gain a +2 circumstance bonus to Reflex saves and AC for 1 minute, or until you are hit by an attack or fail a Reflex saving throw, whichever happens first.\n\nEffect: Static Muscular Relay",
+    "descr": "---\n\nThis glass orb has a coil in the center, allowing visible electricity to be safely seen within the glass. The electricity that dances within this orb can be transferred to the user of this gadget, allowing their muscles to react and respond much quicker. When activated, you gain a +2 circumstance bonus to Reflex saves and AC for 1 minute, or until you are hit by an attack or fail a Reflex saving throw, whichever happens first.\n\nEffect: Static Muscular Relay",
     "data": {
       "level": 10,
       "rarity": "uncommon",
@@ -3089,7 +2983,8 @@
     ],
     "sources": [
       {
-        "name": "Lost Omens: Rival Academies"
+        "name": "Lost Omens: Rival Academies",
+        "page": 93
       }
     ],
     "modifiers": [],
@@ -3103,7 +2998,7 @@
     "systemVersion": "1.2.10",
     "name": "Talented Tap Shoes",
     "slug": "talented-tap-shoes-rival-academies",
-    "descr": "These stylish shoes were originally created by the Tappin' Toes Troupe, a group of tap-dancing Taldan bards who achieved massive popularity for their line dance routines. Notoriously lazy when it came to practicing choreography, the troupe enchanted their footwear to enhance their agility. Upon retirement, the troupe sold off their shoe designs, and talented tap shoes have become popular among professional dancers ever since. While wearing the shoes, you gain a +2 item bonus to Acrobatics checks to [Balance](/action/balance-player-core) and [Tumble Through](/action/tumble-through-player-core) an enemy's space and to Performance checks using dance.",
+    "descr": "While wearing the shoes, you gain a +2 item bonus to Acrobatics checks to [Balance](/action/balance-player-core) and [Tumble Through](/action/tumble-through-player-core) an enemy's space and to Performance checks using dance.",
     "data": {
       "level": 11,
       "rarity": "rare",
@@ -3151,7 +3046,8 @@
     ],
     "sources": [
       {
-        "name": "Lost Omens: Rival Academies"
+        "name": "Lost Omens: Rival Academies",
+        "page": 57
       }
     ],
     "modifiers": [],
@@ -3165,7 +3061,7 @@
     "systemVersion": "1.2.10",
     "name": "Tangibility Resonator (Lesser)",
     "slug": "tangibility-resonator-lesser-rival-academies",
-    "descr": "---\n\nOne of the stranger devices to come out of the University of Lepidstadt is a twisted glass contraption that hums with electricity. This vibration is harmless to most but is massively disruptive to the locomotion of incorporeal creatures. When activated, one incorporeal creature within 15 feet must attempt a Fortitude DC 19 saving throw. Once used, the vibrations cause the glass to shatter.\n\n---\n\n**Success** The target is unaffected.\n\n**Failure** The target is [Immobilized](/condition/immobilized-player-core) for 1 round.\n\n**Critical Failure** The target is immobilized and [Off Guard](/condition/off-guard-player-core) for 1 round.",
+    "descr": "A twisted glass contraption hums with electricity. This vibration is harmless to most but is massively disruptive to the locomotion of incorporeal creatures. When activated, one incorporeal creature within 15 feet must attempt a Fortitude DC 19 saving throw. Once used, the vibrations cause the glass to shatter.\n\n---\n\n**Success** The target is unaffected.\n\n**Failure** The target is [Immobilized](/condition/immobilized-player-core) for 1 round.\n\n**Critical Failure** The target is immobilized and [Off Guard](/condition/off-guard-player-core) for 1 round.",
     "data": {
       "level": 5,
       "rarity": "uncommon",
@@ -3214,7 +3110,8 @@
     ],
     "sources": [
       {
-        "name": "Lost Omens: Rival Academies"
+        "name": "Lost Omens: Rival Academies",
+        "page": 93
       }
     ],
     "modifiers": [],
@@ -3228,7 +3125,7 @@
     "systemVersion": "1.2.10",
     "name": "Tangibility Resonator (Major)",
     "slug": "tangibility-resonator-major-rival-academies",
-    "descr": "---\n\nOne of the stranger devices to come out of the University of Lepidstadt is a twisted glass contraption that hums with electricity. This vibration is harmless to most but is massively disruptive to the locomotion of incorporeal creatures. When activated, one incorporeal creature within 15 feet must attempt a Fortitude DC 35 saving throw. Once used, the vibrations cause the glass to shatter.\n\n---\n\n**Success** The target is unaffected.\n\n**Failure** The target is [Immobilized](/condition/immobilized-player-core) for 1 round.\n\n**Critical Failure** The target is immobilized and [Off Guard](/condition/off-guard-player-core) for 1 round.",
+    "descr": "A twisted glass contraption hums with electricity. This vibration is harmless to most but is massively disruptive to the locomotion of incorporeal creatures. When activated, one incorporeal creature within 15 feet must attempt a Fortitude DC 35 saving throw. Once used, the vibrations cause the glass to shatter.\n\n---\n\n**Success** The target is unaffected.\n\n**Failure** The target is [Immobilized](/condition/immobilized-player-core) for 1 round.\n\n**Critical Failure** The target is immobilized and [Off Guard](/condition/off-guard-player-core) for 1 round.",
     "data": {
       "level": 17,
       "rarity": "uncommon",
@@ -3277,7 +3174,8 @@
     ],
     "sources": [
       {
-        "name": "Lost Omens: Rival Academies"
+        "name": "Lost Omens: Rival Academies",
+        "page": 93
       }
     ],
     "modifiers": [],
@@ -3291,7 +3189,7 @@
     "systemVersion": "1.2.10",
     "name": "Tangibility Resonator (Moderate)",
     "slug": "tangibility-resonator-moderate-rival-academies",
-    "descr": "---\n\nOne of the stranger devices to come out of the University of Lepidstadt is a twisted glass contraption that hums with electricity. This vibration is harmless to most but is massively disruptive to the locomotion of incorporeal creatures. When activated, one incorporeal creature within 15 feet must attempt a Fortitude DC 27 saving throw. Once used, the vibrations cause the glass to shatter.\n\n---\n\n**Success** The target is unaffected.\n\n**Failure** The target is [Immobilized](/condition/immobilized-player-core) for 1 round.\n\n**Critical Failure** The target is immobilized and [Off Guard](/condition/off-guard-player-core) for 1 round.",
+    "descr": "A twisted glass contraption hums with electricity. This vibration is harmless to most but is massively disruptive to the locomotion of incorporeal creatures. When activated, one incorporeal creature within 15 feet must attempt a Fortitude DC 27 saving throw. Once used, the vibrations cause the glass to shatter.\n\n---\n\n**Success** The target is unaffected.\n\n**Failure** The target is [Immobilized](/condition/immobilized-player-core) for 1 round.\n\n**Critical Failure** The target is immobilized and [Off Guard](/condition/off-guard-player-core) for 1 round.",
     "data": {
       "level": 11,
       "rarity": "uncommon",
@@ -3340,7 +3238,8 @@
     ],
     "sources": [
       {
-        "name": "Lost Omens: Rival Academies"
+        "name": "Lost Omens: Rival Academies",
+        "page": 93
       }
     ],
     "modifiers": [],
@@ -3425,8 +3324,8 @@
             "detection"
           ],
           "name": "Second Blessing",
-          "text": "---\n\n**Effect** You learn the direction of the yang na tree that gave the blossom used in creating your tattoo. Most such trees are in Tang Mai, far to the west of the Inner Sea.\n\n---",
-          "effect": "You learn the direction of the yang na tree that gave the blossom used in creating your tattoo. Most such trees are in Tang Mai, far to the west of the Inner Sea.\n\n---",
+          "text": "---\n\n**Effect** You learn the direction of the yang na tree that gave the blossom used in creating your tattoo.\n\n---",
+          "effect": "You learn the direction of the yang na tree that gave the blossom used in creating your tattoo.\n\n---",
           "description": "---"
         },
         {
@@ -3458,7 +3357,8 @@
     ],
     "sources": [
       {
-        "name": "Lost Omens: Rival Academies"
+        "name": "Lost Omens: Rival Academies",
+        "page": 108
       }
     ],
     "modifiers": [],
@@ -3522,70 +3422,6 @@
       "magical",
       "mental",
       "plant",
-      "remaster",
-      "rival-academies"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Rival Academies"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "56AE1D14-A9F6-5013-AAAB-DAFE6BC5154C",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Uzunjati Storytelling Amulet",
-    "slug": "uzunjati-storytelling-amulet-rival-academies",
-    "descr": "This round, flat amulet can be made of metal, clay, or leather and is usually highly personalized with runes, sigils, lines of poetry, or a depiction of a storyteller at work. In Azimbye's case, their gold-rimmed metal amulet boasts fine dwarven workmanship, and bears lines from one of the oldest epic poems of the legendary folk hero Kgalaserke on one side and a stylized portrait of a storytelling event in Ranage's Circle on the other. While wearing the amulet, you gain a +1 item bonus to Performance checks.\n\n---",
-    "data": {
-      "level": 5,
-      "rarity": "rare",
-      "traits": [
-        "invested",
-        "magical"
-      ],
-      "category": "worn",
-      "price": "145 gp",
-      "usage": "worn",
-      "bulk": "—",
-      "traitLinks": [
-        {
-          "label": "invested",
-          "slug": "invested"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "free",
-          "traits": [
-            "concentrate"
-          ],
-          "name": "Enamoring Story",
-          "text": "**Frequency** once per day\n\n**Trigger** The perfect anecdote or story to impress your interlocutor comes floating to your memory.\n\n---\n\nYou attempt to Make an Impression or Request, using a Performance check instead of a Diplomacy check.",
-          "trigger": "The perfect anecdote or story to impress your interlocutor comes floating to your memory.",
-          "triggerBeforeDescription": false,
-          "triggerParagraphBreak": true,
-          "description": "**Frequency** once per day; ---\n\nYou attempt to Make an Impression or Request, using a Performance check instead of a Diplomacy check."
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "rival-academies",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "invested",
-      "magical",
       "remaster",
       "rival-academies"
     ],

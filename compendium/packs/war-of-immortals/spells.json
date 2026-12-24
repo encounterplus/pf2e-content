@@ -160,86 +160,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "1A2F7455-13EC-5CAB-917C-C4A35D5D3375",
-    "kind": "Spell",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Beseech Arcanotheign",
-    "slug": "beseech-arcanotheign-war-of-immortals",
-    "descr": "With a whispered prayer or arcane sending, you conjure Arcanotheign, herald of Nethys. She's a storm of magic, half white and half black, roiling in a vaguely humanoid shape. She occupies the space of a Medium creature and has a Speed of 40 feet and a fly Speed of 60 feet.\n\n**Arrive** (sonic) *Storm's Unbridled Destruction* Arcanotheign arrives with a flash of light and a cacophonous crash of colliding magic. All enemies in a 60-foot emanation take 8d12 sonic damage with a basic Reflex save. A creature that critically fails is additionally [Deafened](/condition/deafened-player-core) for 10 minutes.\n\n**Depart** (electricity, healing) *Flash of Brilliance* Arcanotheign fires a powerful arcane blast at one target within 100 feet, dealing 5d12 electricity damage with a basic Reflex save, and a powerful divine blast at one ally, healing 5d12 Hit Points. Then, Arcanotheign asks for payment in the form of a fond memory. If you pay this cost, you lose this memory, Arcanotheign gains this memory, and Arcanotheign whispers a secret into your mind; you can immediately [Recall Knowledge](/action/recall-knowledge-player-core) on any subject at mythic proficiency.",
-    "data": {
-      "rank": 9,
-      "rarity": "rare",
-      "traits": [
-        "concentrate",
-        "incarnate",
-        "manipulate",
-        "mythic"
-      ],
-      "cost": "",
-      "cast": "3",
-      "range": "100 feet",
-      "targets": "",
-      "requirements": "",
-      "traditions": [
-        "arcane",
-        "divine",
-        "occult",
-        "primal"
-      ],
-      "traditionsText": "Arcane, Divine, Occult, Primal",
-      "type": "spell",
-      "castActions": [
-        "three"
-      ],
-      "actions": "three",
-      "traitLinks": [
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        },
-        {
-          "label": "incarnate",
-          "slug": "incarnate"
-        },
-        {
-          "label": "manipulate",
-          "slug": "manipulate"
-        },
-        {
-          "label": "mythic",
-          "slug": "mythic"
-        }
-      ],
-      "durationText": "until the end of your next turn",
-      "duration": 1,
-      "durationType": "sourceEndNextTurn",
-      "durationUnit": "round"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "war-of-immortals",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "concentrate",
-      "incarnate",
-      "manipulate",
-      "mythic",
-      "remaster",
-      "war-of-immortals"
-    ],
-    "sources": [
-      {
-        "name": "War of Immortals",
-        "page": 154
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "213CC489-4356-5D7E-8014-044C7A175914",
     "kind": "Spell",
     "system": "pf2e",
@@ -313,7 +233,7 @@
     "sources": [
       {
         "name": "War of Immortals",
-        "page": 156
+        "page": 155
       }
     ],
     "modifiers": [],
@@ -362,7 +282,7 @@
           "slug": "polymorph"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -381,7 +301,8 @@
     ],
     "sources": [
       {
-        "name": "War of Immortals"
+        "name": "War of Immortals",
+        "page": 20
       }
     ],
     "modifiers": [],
@@ -430,7 +351,7 @@
           "slug": "morph"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -449,7 +370,8 @@
     ],
     "sources": [
       {
-        "name": "War of Immortals"
+        "name": "War of Immortals",
+        "page": 19
       }
     ],
     "modifiers": [],
@@ -535,7 +457,7 @@
     "sources": [
       {
         "name": "War of Immortals",
-        "page": 158
+        "page": 157
       }
     ],
     "modifiers": [],
@@ -598,7 +520,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 5,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -619,7 +541,8 @@
     ],
     "sources": [
       {
-        "name": "War of Immortals"
+        "name": "War of Immortals",
+        "page": 18
       }
     ],
     "modifiers": [],
@@ -677,7 +600,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 10,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -697,7 +620,8 @@
     ],
     "sources": [
       {
-        "name": "War of Immortals"
+        "name": "War of Immortals",
+        "page": 21
       }
     ],
     "modifiers": [],
@@ -741,7 +665,7 @@
           "slug": "focus"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -759,7 +683,8 @@
     ],
     "sources": [
       {
-        "name": "War of Immortals"
+        "name": "War of Immortals",
+        "page": 21
       }
     ],
     "modifiers": [],
@@ -839,7 +764,7 @@
     "sources": [
       {
         "name": "War of Immortals",
-        "page": 156
+        "page": 155
       }
     ],
     "modifiers": [],
@@ -906,7 +831,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 10,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -928,7 +853,8 @@
     ],
     "sources": [
       {
-        "name": "War of Immortals"
+        "name": "War of Immortals",
+        "page": 18
       }
     ],
     "modifiers": [],
@@ -1078,7 +1004,7 @@
     "sources": [
       {
         "name": "War of Immortals",
-        "page": 157
+        "page": 156
       }
     ],
     "modifiers": [],
@@ -1140,7 +1066,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 10,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -1162,7 +1088,7 @@
     "sources": [
       {
         "name": "War of Immortals",
-        "page": 64
+        "page": 63
       }
     ],
     "modifiers": [],
@@ -1235,7 +1161,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 10,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -1258,7 +1184,8 @@
     ],
     "sources": [
       {
-        "name": "War of Immortals"
+        "name": "War of Immortals",
+        "page": 19
       }
     ],
     "modifiers": [],
@@ -1346,7 +1273,7 @@
     "sources": [
       {
         "name": "War of Immortals",
-        "page": 157
+        "page": 156
       }
     ],
     "modifiers": [],
@@ -1425,7 +1352,7 @@
     "sources": [
       {
         "name": "War of Immortals",
-        "page": 157
+        "page": 156
       }
     ],
     "modifiers": [],
@@ -1493,7 +1420,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 10,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -1514,7 +1441,8 @@
     ],
     "sources": [
       {
-        "name": "War of Immortals"
+        "name": "War of Immortals",
+        "page": 156
       }
     ],
     "modifiers": [],
@@ -1563,7 +1491,7 @@
           "slug": "water"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -1582,7 +1510,8 @@
     ],
     "sources": [
       {
-        "name": "War of Immortals"
+        "name": "War of Immortals",
+        "page": 21
       }
     ],
     "modifiers": [],
@@ -1650,7 +1579,7 @@
           "slug": "visual"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -1788,7 +1717,7 @@
           "slug": "focus"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -1806,85 +1735,8 @@
     ],
     "sources": [
       {
-        "name": "War of Immortals"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "EEE8FEEF-7EAB-5441-853C-D8325EBC20C3",
-    "kind": "Spell",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Summon Oliphaunt of Jandelay",
-    "slug": "summon-oliphaunt-of-jandelay-war-of-immortals",
-    "descr": "You briefly summon the mythical Oliphaunt of Jandelay, unleashing a manifestation of pure destruction that obliterates everything unfortunate enough to stand in its path. The summoned Oliphaunt occupies the space of a Gargantuan creature. It has a Speed of 200 feet.\n\n**Arrive** *(force) Devastating Displacement* Using hidden magics and long-lost techniques, you conjure an immense gate to Jandelay, compelling the Oliphaunt to step through. The Oliphaunt arrives in a 60-foot burst. Each creature in the area takes 8d10 force damage (basic Reflex save). On a failure, the creature is also pushed 60 feet away from the Oliphaunt.\n\n**Depart** *Annihilating Trample* The Oliphaunt becomes aware that it has been summoned to a world that isn't on the verge of annihilation. It summons another enormous gate to Jandelay 200 feet in front of it. The Oliphaunt then rages forward through the gate, crushing everything in its path, before closing the gate behind it and disappearing. The Oliphaunt creates an 80-foot-wide path of devastation that extends 200 feet. Each creature and vehicle in the area takes 8d8 bludgeoning damage (basic Fortitude save). A creature or vehicle reduced to 0 Hit Points is smashed into fine powder; its gear, passengers, and cargo remain. An unattended object in the area is destroyed unless it succeeds at a Fortitude save, regardless of Hardness, or unless it's an artifact or similarly hard to destroy. This trample automatically destroys any force effect, such as a wall of force.",
-    "data": {
-      "rank": 10,
-      "rarity": "rare",
-      "traits": [
-        "concentrate",
-        "incarnate",
-        "manipulate",
-        "mythic"
-      ],
-      "cost": "",
-      "cast": "2",
-      "range": "500 feet",
-      "targets": "",
-      "requirements": "",
-      "traditions": [
-        "arcane",
-        "occult"
-      ],
-      "traditionsText": "Arcane, Occult",
-      "type": "spell",
-      "castActions": [
-        "two"
-      ],
-      "actions": "two",
-      "traitLinks": [
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        },
-        {
-          "label": "incarnate",
-          "slug": "incarnate"
-        },
-        {
-          "label": "manipulate",
-          "slug": "manipulate"
-        },
-        {
-          "label": "mythic",
-          "slug": "mythic"
-        }
-      ],
-      "durationText": "until the end of your next turn",
-      "duration": 1,
-      "durationType": "sourceEndNextTurn",
-      "durationUnit": "round"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "war-of-immortals",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "concentrate",
-      "incarnate",
-      "manipulate",
-      "mythic",
-      "remaster",
-      "war-of-immortals"
-    ],
-    "sources": [
-      {
         "name": "War of Immortals",
-        "page": 158
+        "page": 18
       }
     ],
     "modifiers": [],
@@ -1956,7 +1808,7 @@
     "sources": [
       {
         "name": "War of Immortals",
-        "page": 158
+        "page": 157
       }
     ],
     "modifiers": [],
@@ -2005,7 +1857,7 @@
           "slug": "manipulate"
         }
       ],
-      "durationText": "1 minute, or 8 hours",
+      "durationText": "sustained up to 1 minute, or 8 hours (see text)",
       "durationUnit": "round"
     },
     "attributes": {
@@ -2022,7 +1874,8 @@
     ],
     "sources": [
       {
-        "name": "War of Immortals"
+        "name": "War of Immortals",
+        "page": 17
       }
     ],
     "modifiers": [],
@@ -2167,7 +2020,7 @@
           "slug": "visual"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -2188,7 +2041,8 @@
     ],
     "sources": [
       {
-        "name": "War of Immortals"
+        "name": "War of Immortals",
+        "page": 19
       }
     ],
     "modifiers": [],

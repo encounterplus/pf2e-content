@@ -1020,7 +1020,7 @@
     "systemVersion": "1.2.10",
     "name": "Winter's Kiss",
     "slug": "winter-s-kiss-treasure-vault-remastered",
-    "descr": "Whether in the heart of a volcanic passageway or the glacial tundras of the Crown of the World, the only temperature you ever personally experience is an oddly comfortable chill. You are now protected from extreme cold and extreme heat, and you gain resistance to fire equal to half your level. If you would already have resistance to fire equal to half your level from a heritage, ancestry feat, class feat, or another archetype feat, you instead gain resistance to fire equal to your level.",
+    "descr": "You are now protected from extreme cold and extreme heat, and you gain resistance to fire equal to half your level. If you would already have resistance to fire equal to half your level from a heritage, ancestry feat, class feat, or another archetype feat, you instead gain resistance to fire equal to your level.",
     "data": {
       "level": 14,
       "rarity": "common",
@@ -1031,7 +1031,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Whether in the heart of a volcanic passageway or the glacial tundras of the Crown of the World, the only temperature you ever personally experience is an oddly comfortable chill. You are now protected from extreme cold and extreme heat, and you gain resistance to fire equal to half your level. If you would already have resistance to fire equal to half your level from a heritage, ancestry feat, class feat, or another archetype feat, you instead gain resistance to fire equal to your level.",
+      "benefits": "You are now protected from extreme cold and extreme heat, and you gain resistance to fire equal to half your level. If you would already have resistance to fire equal to half your level from a heritage, ancestry feat, class feat, or another archetype feat, you instead gain resistance to fire equal to your level.",
       "traitLinks": [
         {
           "label": "archetype",
@@ -1051,7 +1051,8 @@
     ],
     "sources": [
       {
-        "name": "Treasure Vault (Remastered)"
+        "name": "Treasure Vault (Remastered)",
+        "page": 185
       }
     ],
     "modifiers": [],

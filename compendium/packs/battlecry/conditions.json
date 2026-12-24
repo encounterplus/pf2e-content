@@ -33,39 +33,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "FA252857-F570-5818-926D-B814F4E39D07",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Aldori Swordlord (Temporary Hit Points)",
-    "slug": "effect-aldori-swordlord-temporary-hit-points-battlecry",
-    "descr": "Granted by [Aldori Swordlord](/feat/aldori-swordlord-battlecry)\n\nYou gain temporary Hit Points.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "battlecry",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "18542326-1C76-552E-BF09-88B98F6AEA6E",
     "kind": "StatusEffect",
     "system": "pf2e",
@@ -1101,39 +1068,6 @@
       "traits": [],
       "stage": 0,
       "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "battlecry",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "9FCFB099-7B8E-5D4C-AA62-DE9945A6E3AD",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Defense of Liberty",
-    "slug": "effect-defense-of-liberty-battlecry",
-    "descr": "Granted by [Talonstrike Blade](/item/talonstrike-blade-battlecry), [Talonstrike Blade (Greater)](/item/talonstrike-blade-greater-battlecry)\n\nYou gain a +2 circumstance bonus to AC against the triggering attack.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": -1,
       "traitLinks": []
     },
     "attributes": {
@@ -2223,72 +2157,6 @@
       "traits": [],
       "stage": 0,
       "duration": -1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "battlecry",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "162F17CE-274A-5D3A-857A-E37A58567BB3",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Lesson of the Broken Wing",
-    "slug": "effect-lesson-of-the-broken-wing-battlecry",
-    "descr": "Granted by [Lesson Of The Broken Wing](/feat/lesson-of-the-broken-wing-battlecry)\n\nIf you're the origin, you take a –1 penalty to your AC against the marked creature's Strikes. Otherwise, you gain a +1 circumstance bonus to your Strikes against the creature.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "battlecry",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "EB3E216F-3786-54F5-AA3E-53A8301D10BA",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Lesson of the Splintered Aegis",
-    "slug": "effect-lesson-of-the-splintered-aegis-battlecry",
-    "descr": "Granted by [Lesson Of The Splintered Aegis](/feat/lesson-of-the-splintered-aegis-battlecry)\n\nYou can roll your next Strike or spell attack roll against the target twice and take the better result.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 1,
       "traitLinks": []
     },
     "attributes": {
@@ -4236,39 +4104,6 @@
       "traits": [],
       "stage": 0,
       "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "battlecry",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "9804DCE6-1FE0-54E4-9E08-F25A3ABBE388",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Stance: Duelist's Form",
-    "slug": "stance-duelist-s-form-battlecry",
-    "descr": "Granted by [Duelist'S Form](/feat/duelist-s-form-battlecry)\n\nYou are Quickened while in this stance.You can use this extra action only to Step or use a single-action activity gained from the [Aldori duelist](/archetype/aldori-duelist-battlecry) archetype. If you use your free hand for anything, this stance ends. When this stance ends, you become fatigued until you rest for at least 10 minutes.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": -1,
       "traitLinks": []
     },
     "attributes": {

@@ -1,56 +1,5 @@
 [
   {
-    "id": "A755264F-45A6-5C12-A737-047D46A59508",
-    "kind": "Ritual",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Asmodean Wager",
-    "slug": "asmodean-wager-impossible-magic-ritual-ritual-244",
-    "descr": "**Cast** 1 hour\n\n**Cost** parchment, ink, and an item of value from each bettor worth at least 50 gp\n\n**Secondary Casters** 1 to 9\n\n**Primary Check** Occultism (expert)\n\n**Secondary Checks** Society\n\n**Duration** until the wager’s completion\n\n---\n\nYou facilitate a magically binding agreement between yourself and one or more secondary casters, wherein each participant (hereafter referred to as the bettors) stakes something of value on the outcome of an event that has yet to be determined. The nature of the event is up to the bettors: a test of skill, a game of chance, or even something occurring in the distant future. While named for Asmodeus and invented by those with a diabolical bent, the ritual has no particular connection to Hell and instead relies on the occult connections between the bettors. The stakes can be either of the following:\n\n- A promise or possession. The losers of the bet are placed under the effects of a 9th-rank [_geas_](/ritual/geas-player-core) ritual to uphold the promise or turn over a single item they own, as stated at the time of the ritual's casting. Once ownership has been transferred or the promise fulfilled, nothing prevents the bettors from trying to reclaim a former possession.\n- The bettors' life. As soon as the outcome has been decided, the losers die instantly with no saving throw; this is a death effect. The next time the winner would die, they instead remain alive and unconscious at 0 Hit Points with a [dying](/condition/dying-player-core) condition 1 lower than would kill them. Until this protection has been exhausted, the loser of the bet can't be returned to life through any means, even powerful magic such as wish. A creature already in possession of an additional life as a result of winning an _Asmodean wager_ can't enter into a new wager with a life as collateral.\nIf any participant knowingly and willingly makes any attempt to cheat at or avoid fulfilling the terms of the wager, the spell automatically determines them the loser and resolves accordingly. The spell doesn't function if any participant is acting against their will or being mentally controlled or coerced by any means, or if any participant is immune to or otherwise unaffected by their wager (such as if a construct, undead, or other creature immune to death effects tried to bet its life). At the GM's discretion, if it ever becomes permanently impossible for the bet's outcome to be determined, the spell ends without any further result.\n\n**Success** The ritual is successful.\n\n**Failure** The ritual has no effect.\n\n**Critical Failure** The wording of the ritual is imperfect and subverts the bet, causing all bettors to be considered losers regardless of the actual result of the wager.",
-    "data": {
-      "rank": 6,
-      "rarity": "rare",
-      "traits": [
-        "linguistic"
-      ],
-      "cost": "parchment, ink, and an item of value from each bettor worth at least 50 gp",
-      "cast": "1 hour",
-      "secondaryCasters": "1 to 9",
-      "primaryChecks": "Occultism (expert)",
-      "secondaryChecks": "Society",
-      "range": "",
-      "targets": "",
-      "duration": "until the wager’s completion",
-      "traitLinks": [
-        {
-          "label": "linguistic",
-          "slug": "linguistic"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "impossible-magic",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "impossible-magic",
-      "linguistic",
-      "remaster",
-      "ritual"
-    ],
-    "sources": [
-      {
-        "name": "Impossible Magic",
-        "url": "https://2e.aonprd.com/Rituals.aspx?ID=244",
-        "page": 188
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "0C6CBCAB-785F-54B0-8966-37125295221D",
     "kind": "Ritual",
     "system": "pf2e",
@@ -108,7 +57,7 @@
     "systemVersion": "1.2.10",
     "name": "Bathe In Blood",
     "slug": "bathe-in-blood-impossible-magic-ritual-ritual-246",
-    "descr": "**Cast** 1 day\n\n**Cost** alchemical herbs and components worth a total of 1,000 gp × the target’s level\n\n**Secondary Casters** 2\n\n**Primary Check** Occultism (expert)\n\n**Secondary Checks** Religion, Society\n\n**Range** 20 feet\n\n**Target(s)** 1 living creature of a level no greater than double the bathe in blood ritual's rank\n\n---\n\nThis old ritual is illegal in nearly every corner of Golarion and requires that you submerge yourself in a bath of alchemically treated blood, attended by silent servants. The blood must have been spilled within the last 6 hours; a spell such as _peaceful rest_ can extend this time, but using such preserved blood applies a –4 circumstance penalty to the primary and secondary checks. If you're Medium, you require 30 gallons of blood to immerse yourself, and a typical Medium creature holds about 1-1/2 gallons of blood in its body. This ritual doesn't strictly require that the blood donors be killed and drained dry, but the logistical challenges of gathering enough blood without murder are beyond all but the most well-resourced casters.\n\n Each time you enact this ritual, regardless of its success or failure, you take a penalty to the primary check for all subsequent castings. This penalty starts at –1 and increases by –1 during each casting (so if you were casting this ritual on yourself for the fifth time, you would take a –4 penalty on your Occultism check).\n\n**Critical Success** You emerge rejuvenated and revived. You become up to 40 years younger, returning to the prime of youth and life. If you're already at your desired age, your aging instead stops for the next 40 years. While remaining recognizably yourself, you also become preternaturally charismatic, gaining a +1 circumstance bonus to [Make an Impression](/action/make-an-impression-player-core).\n\n**Success** You become 20 years younger or pause your aging for 20 years.\n\n**Failure** The ritual has no effect.\n\n**Critical Failure** You die. Casters killed this way frequently return as undead, often as ghosts or vampires.",
+    "descr": "**Cast** 1 day\n\n**Cost** alchemical herbs and components worth a total of 1,000 gp × the target’s level\n\n**Secondary Casters** 2\n\n**Primary Check** Occultism (expert)\n\n**Secondary Checks** Religion, Society\n\n**Range** 20 feet\n\n**Target(s)** 1 living creature of a level no greater than double the bathe in blood ritual's rank\n\n---\n\nThis old ritual requires that you submerge yourself in a bath of alchemically treated blood, attended by silent servants. The blood must have been spilled within the last 6 hours; a spell such as _peaceful rest_ can extend this time, but using such preserved blood applies a –4 circumstance penalty to the primary and secondary checks. If you're Medium, you require 30 gallons of blood to immerse yourself, and a typical Medium creature holds about 1-1/2 gallons of blood in its body. This ritual doesn't strictly require that the blood donors be killed and drained dry, but the logistical challenges of gathering enough blood without murder are beyond all but the most well-resourced casters.\n\n Each time you enact this ritual, regardless of its success or failure, you take a penalty to the primary check for all subsequent castings. This penalty starts at –1 and increases by –1 during each casting (so if you were casting this ritual on yourself for the fifth time, you would take a –4 penalty on your Occultism check).\n\n**Critical Success** You emerge rejuvenated and revived. You become up to 40 years younger, returning to the prime of youth and life. If you're already at your desired age, your aging instead stops for the next 40 years. While remaining recognizably yourself, you also become preternaturally charismatic, gaining a +1 circumstance bonus to [Make an Impression](/action/make-an-impression-player-core).\n\n**Success** You become 20 years younger or pause your aging for 20 years.\n\n**Failure** The ritual has no effect.\n\n**Critical Failure** You die. Casters killed this way frequently return as undead, often as ghosts or vampires.",
     "data": {
       "rank": 8,
       "rarity": "rare",
@@ -525,49 +474,6 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "05C314E2-2DA4-5BE1-839A-12FE01954DE9",
-    "kind": "Ritual",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Glance of the Divine",
-    "slug": "glance-of-the-divine-impossible-magic-ritual-ritual-254",
-    "descr": "**Cast** 1 day\n\n**Cost** an offering of great personal value from each caster\n\n**Secondary Casters** 1 or more\n\n**Primary Check** Religion (trained)\n\n**Secondary Checks** Diplomacy or Religion\n\n**Range** 20 feet\n\n**Target(s)** you and all secondary casters\n\n**Duration** varies\n\n---\n\nYou ask that a divine being look upon you, calling their attention through offerings and supplication. While you ask for aid, you also appeal to divinity based on your goal (such as killing the wizard threatening your country or discovering the location of an artifact). You can beseech any deity or other being that grants spells for their aid.\n\n Capturing the eye of the divine results in a transformation. The change reflects the experience, such as flaming hair for those that Sarenrae smiles upon or newly grown horns for Gozreh's favored. The GM decides on the appropriate change for the targets.\n\n**Critical Success** Each target becomes sanctified until the goal is fulfilled, choosing a sanctification offered by the beseeched deity. Any spirit damage a target deals gains the holy or [unholy](/trait/unholy) trait as appropriate, not just spirit damage from actions and spells with the [sanctified](/trait/sanctified) trait. During the ritual's duration, all targets are bound by the edicts and anathema of the beseeched deity. If a target was already sanctified by that deity or the beseeched deity offers no sanctification, a target gains the [Domain Initiate](/feat/domain-initiate-player-core) feat for the ritual's duration, choosing a domain of the beseeched deity; this feat can't be used as a prerequisite.\n\n**Success** As success, but the duration is 1 week.\n\n**Failure** You fail to catch the glance of the divine, leaving your prayers unanswered.\n\n**Critical Failure** Your request for help captures the interest of a different deity than the one that you intended, as decided by the GM.",
-    "data": {
-      "rank": 2,
-      "rarity": "uncommon",
-      "traits": [],
-      "cost": "an offering of great personal value from each caster",
-      "cast": "1 day",
-      "secondaryCasters": "1 or more",
-      "primaryChecks": "Religion (trained)",
-      "secondaryChecks": "Diplomacy or Religion",
-      "range": "20 feet",
-      "targets": "you and all secondary casters",
-      "duration": "varies",
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "impossible-magic",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "impossible-magic",
-      "remaster",
-      "ritual"
-    ],
-    "sources": [
-      {
-        "name": "Impossible Magic",
-        "url": "https://2e.aonprd.com/Rituals.aspx?ID=254",
-        "page": 192
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "6364AECA-CD6D-5909-AD68-099EA50D1565",
     "kind": "Ritual",
     "system": "pf2e",
@@ -603,64 +509,6 @@
       {
         "name": "Impossible Magic",
         "url": "https://2e.aonprd.com/Rituals.aspx?ID=255",
-        "page": 193
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "6A22746A-325C-58AC-BB8A-39444968BF71",
-    "kind": "Ritual",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Haven in the Ether",
-    "slug": "haven-in-the-ether-impossible-magic-ritual-ritual-256",
-    "descr": "**Cast** 1 week\n\n**Cost** building materials worth 25,000 gp\n\n**Secondary Casters** 3\n\n**Primary Check** Arcana (legendary) or Occultism (legendary)\n\n**Secondary Checks** Arcana or Occultism, or Crafting or Survival\n\n**Area** 20-foot burst\n\n**Range** 120 feet\n\n**Duration** varies\n\n---\n\nYou create an extradimensional haven that pierces through the overlapping planes (Creation's Forge, the Ethereal Plane, First World, the Universe, the Netherworld, and the Void). The haven's entrance is accessible on all the overlapping planes, in the same location on each. Your haven takes on the appearance that you choose, such as a cottage, a tree, a tower, or a cave. You and any attuned creature (see below) can enter the haven from any of the above planes; the haven is invisible and inaccessible to all other creatures. A creature inside the haven can select which overlapping plane they appear in when they exit it. If a creature is in the haven when the ritual's duration ends, they appear in an overlapping plane of their choice.\n\n You and the secondary casters become attuned to the haven at the successful conclusion of the ritual. You can attune additional creatures to your haven as a 10-minute activity while within 15 feet of an entrance. Once attuned, a creature constantly senses the haven's location, including its direction and distance, while they share a plane with one of its entrances. You can [Dismiss](/action/dismiss-player-core) this attunement for any number of creatures while you are within the haven.\n\n**Critical Success** The duration is 1 month.\n\n**Success** The duration is 1 week.\n\n**Failure** The haven fails to pierce through planes.\n\n**Critical Failure** Your haven attracts pests from the Ethereal Plane, which sap its resonant energy. These creatures swarm it until they've fully consumed the ritual's magic, likely attacking the casters in the process.",
-    "data": {
-      "rank": 9,
-      "rarity": "rare",
-      "traits": [
-        "extradimensional",
-        "teleportation"
-      ],
-      "cost": "building materials worth 25,000 gp",
-      "cast": "1 week",
-      "secondaryCasters": "3",
-      "primaryChecks": "Arcana (legendary) or Occultism (legendary)",
-      "secondaryChecks": "Arcana or Occultism, or Crafting or Survival",
-      "range": "120 feet",
-      "targets": "",
-      "duration": "varies",
-      "area": "20-foot burst",
-      "traitLinks": [
-        {
-          "label": "extradimensional",
-          "slug": "extradimensional"
-        },
-        {
-          "label": "teleportation",
-          "slug": "teleportation"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "impossible-magic",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "extradimensional",
-      "impossible-magic",
-      "remaster",
-      "ritual",
-      "teleportation"
-    ],
-    "sources": [
-      {
-        "name": "Impossible Magic",
-        "url": "https://2e.aonprd.com/Rituals.aspx?ID=256",
         "page": 193
       }
     ],

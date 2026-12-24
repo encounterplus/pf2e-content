@@ -1,59 +1,25 @@
-# Public rules compendium
+# Reviewing content changes
 
-This directory contains Encounter+ modules made from game mechanics and
-functional rules text that Paizo released under the Open RPG Creative (ORC)
-License. It intentionally does not contain source PDFs, extracted page text,
-watermarks, book art, maps, setting chapters, adventures, or creature lore.
+Each directory in [packs](packs/) represents a book in [sources.json](sources.json).
+Its collection files contain the entries that ship. The builder sets the
+system version, formats source labels and adds structured attack damage.
+It combines and sorts the collections without removing entries or text.
 
-The generated modules live in `packs/`. Each pack carries its own ORC and
-Community Use notices so those terms and credits travel with an individual
-`.module` file. The aggregate ORC notice is in
-[ORC-NOTICE.md](ORC-NOTICE.md), and the upstream source and license review is
-recorded in [sources.json](sources.json).
+1. Review the source, citation, license, wording and required references
+   before adding or restoring an entry. Keep raw imports, source extracts,
+   discarded text, private audit notes and converter caches outside the
+   public repository, including tests and intermediate commits.
+2. Submit only the reviewed changes. Preserve stable IDs and slugs. Check
+   repeated editor and display fields, prerequisites and links. Update
+   the book's `source.json` and [summary.json](summary.json) for count changes.
+3. Review each changed file in the diff. From the repository root, use
+   `shasum -a 256 <path>` or `sha256sum <path>` and update only its entry
+   in [reviewed-content.json](../reviewed-content.json). Add or remove paths
+   for reviewed file additions or deletions. The inventory covers the full
+   compendium, Operations Center pages and groups, GM tools and license notices.
+4. Run the [build and checks](../README.md#building) and review the source
+   and installer together. A checksum change records a review decision.
+   Do not refresh the inventory just to clear a failing check.
 
-*Rage of Elements* is OGL 1.0a content and is not part of this repository.
-It is maintained and distributed separately as its own module. Some ORC
-records link to its spells and creatures; the validator reports those links
-instead of failing on them.
-
-## What is included
-
-- actions, rules, traits, conditions, and afflictions
-- ancestries, heritages, backgrounds, classes, archetypes, and feats
-- spells and rituals
-- equipment and other items
-- mechanical creature, NPC, hazard, and vehicle statistics
-- functional text required to use those game elements
-
-## What is excluded
-
-- all source-book art, maps, page images, fonts, and trade dress
-- creature and ancestry lore, class introductions, setting prose, and
-  background story prompts
-- deity narrative and intercession lore (mechanical cleric fields are retained)
-- private PDF extraction fields and source-site implementation identifiers
-- OGL-only material inside the ORC packs
-
-Names that identify Paizo game elements are descriptive references only and
-remain Paizo property. See [COMMUNITY-USE-NOTICE.md](COMMUNITY-USE-NOTICE.md).
-
-## Rebuilding and validation
-
-The repository does not contain private source files. Given a separately
-prepared structured staging directory, rebuild and validate with:
-
-```sh
-python3 tools/sync_aon_core_traits.py --staging /path/to/private/structured-modules --reference /path/to/aon-remaster.json
-python3 tools/refresh_aon_rule_descriptions.py --staging /path/to/private/structured-modules --reference /path/to/aon-remaster.json
-python3 tools/link_compendium_references.py --staging /path/to/private/structured-modules --foundry /path/to/foundry-pf2e/packs/pf2e --aon-reference /path/to/aon-remaster.json --write
-python3 tools/build_public_orc_compendium.py --source /path/to/private/structured-modules
-python3 tools/validate_public_orc_compendium.py
-```
-
-The builder uses a fail-closed source allowlist. A new book is not included
-until its ORC status, required attribution, and record types are reviewed.
-The cross-link pass is read-only unless `--write`
-is supplied. It restores source-authored Foundry/AoN references, adds only
-context-disambiguated fallback links, and never processes Operations Center
-pages. Validation rejects missing destinations and repeated links to the same
-entry.
+The full import pipeline and original records stay in the separate audit
+workspace. Building the module from this repository requires neither.

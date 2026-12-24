@@ -957,39 +957,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "04C83882-8BAB-5A4A-ACCB-41B71738F328",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Embody the Storm",
-    "slug": "effect-embody-the-storm-war-of-immortals",
-    "descr": "Granted by [Final Scalecloak](/item/final-scalecloak-war-of-immortals)\n\nYou gain a +4 status bonus to AC against ranged projectiles that are at least partly made of metal.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "war-of-immortals",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "war-of-immortals"
-    ],
-    "sources": [
-      {
-        "name": "War of Immortals"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "4290EF86-8E3D-52B2-A4B2-1315A22AC91F",
     "kind": "StatusEffect",
     "system": "pf2e",
@@ -1299,39 +1266,6 @@
       "traits": [],
       "stage": 0,
       "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "war-of-immortals",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "war-of-immortals"
-    ],
-    "sources": [
-      {
-        "name": "War of Immortals"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "FEEB4969-E4C6-55F0-AB7A-1C234A1F4B46",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Living Epic",
-    "slug": "effect-living-epic-war-of-immortals",
-    "descr": "Granted by [Living Epic](/feat/living-epic-war-of-immortals)\n\nYou gain a +1 status bonus to attack rolls, Perception, saving throws, and skill checks.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 7,
       "traitLinks": []
     },
     "attributes": {
@@ -1887,7 +1821,7 @@
     "systemVersion": "1.2.10",
     "name": "Effect: Shadowpiercer",
     "slug": "effect-shadowpiercer-war-of-immortals",
-    "descr": "Granted by [Shadowpiercer](/item/shadowpiercer-war-of-immortals)\n\nYou gain a +2 status bonus to saving throws against darkness and shadow effects.",
+    "descr": "Granted by Shadowpiercer\n\nYou gain a +2 status bonus to saving throws against darkness and shadow effects.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1959,39 +1893,6 @@
       "traits": [],
       "stage": 0,
       "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "war-of-immortals",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "war-of-immortals"
-    ],
-    "sources": [
-      {
-        "name": "War of Immortals"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "012F02B9-6C0F-5D05-AF5B-A695B7DEB647",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Smoky Protections",
-    "slug": "effect-smoky-protections-war-of-immortals",
-    "descr": "Granted by\n\nYou gain a fly Speed equal to your land Speed.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 10,
       "traitLinks": []
     },
     "attributes": {

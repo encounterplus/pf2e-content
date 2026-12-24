@@ -303,7 +303,7 @@
     "systemVersion": "1.2.10",
     "name": "Buzzing Servants",
     "slug": "buzzing-servants-rival-academies",
-    "descr": "You summon a swarm of bees from the city of Axis that rapidly constructs geometric shapes from wax. The bees appear in an unoccupied square, building a structure of hexagons, squares, and decagons that fill the space. The wax shape has a Hardness of 10 and 40 Hit Points but also decays over 24 hours.\n\nWhen you Sustain the spell, you can choose another unoccupied square in range that the bees move to and fill with wax shapes. Any amount of area or splash damage to the square they're present in kills the bees, ending further construction.",
+    "descr": "You summon a swarm of bees that rapidly constructs geometric shapes from wax. The bees appear in an unoccupied square, building a structure of hexagons, squares, and decagons that fill the space. The wax shape has a Hardness of 10 and 40 Hit Points but also decays over 24 hours.\n\nWhen you Sustain the spell, you can choose another unoccupied square in range that the bees move to and fill with wax shapes. Any amount of area or splash damage to the square they're present in kills the bees, ending further construction.",
     "data": {
       "rank": 2,
       "rarity": "rare",
@@ -340,7 +340,7 @@
       ],
       "areaEffectShape": "square",
       "areaEffectSize": 5,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -372,7 +372,7 @@
     "systemVersion": "1.2.10",
     "name": "Call the Ten",
     "slug": "call-the-ten-rival-academies",
-    "descr": "The Ten Magic Warriors were the first of the Magaambya's students, and they come to your aid even now. An indistinct spirit appears near each target, each wearing a different mask of the Ten Magic Warriors. The spirits then either strike their designated targets with magical energy, dealing each one 4d6 spirit damage with a basic Fortitude save, or shield them, granting their target resistance 3 to physical and spirit damage until the beginning of your next turn. You designate which targets are attacked and which are shielded.\n\nSpell Effect: Call The Ten\n\n---\n\n**Heightened (+2)** The amount of damage increases by 1d6 and the amount of resistance increases by 2.",
+    "descr": "An indistinct spirit appears near each target, each wearing a different mask. The spirits then either strike their designated targets with magical energy, dealing each one 4d6 spirit damage with a basic Fortitude save, or shield them, granting their target resistance 3 to physical and spirit damage until the beginning of your next turn. You designate which targets are attacked and which are shielded.\n\nSpell Effect: Call The Ten\n\n---\n\n**Heightened (+2)** The amount of damage increases by 1d6 and the amount of resistance increases by 2.",
     "data": {
       "rank": 4,
       "rarity": "uncommon",
@@ -637,7 +637,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 30,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -873,7 +873,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 30,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -976,90 +976,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "7178D3AB-2C6E-5134-B22D-50BC7721CBCE",
-    "kind": "Spell",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Domora's Defense",
-    "slug": "domora-s-defense-rival-academies",
-    "descr": "Domora Hume is considered by most to be the first god caller, conjuring a god from the Plane of Water named Dyzad to protect his town from Mammoth Lord raiders. A lost story of this defense claims that Dyzad appeared to be in three places at once, blocking the raiders' spears, swords, and torches. The intended lesson is that Dyzad will overcome any barrier to protect the people of Sarkoris. This spell gives that intention physical form, allowing the caster to protect their people.\n\nWhen you Cast this Spell, a watery replica of the eidolon Dyzad appears in front of each of the targets, granting them a +1 circumstance bonus to AC and fire resistance 5.\n\nSpell Effect: Domora'S Defense\n\nWhile the replica persists, a target can use the Shield Block reaction with the replica. The replica has Hardness 15 (or Hardness 20 against fire damage). They can use this reaction to reduce damage from any spell or magical effect, even if it doesn't deal physical damage. After a target uses Shield Block, the replica dissipates. The spell ends when you no longer Sustain it or if all three replicas have dissipated, whichever happens first.",
-    "data": {
-      "rank": 5,
-      "rarity": "uncommon",
-      "traits": [
-        "auditory",
-        "concentrate",
-        "linguistic",
-        "manipulate",
-        "water"
-      ],
-      "cost": "",
-      "cast": "2",
-      "range": "120 feet",
-      "targets": "up to 3 creatures",
-      "requirements": "",
-      "traditions": [
-        "arcane",
-        "divine",
-        "primal"
-      ],
-      "traditionsText": "Arcane, Divine, Primal",
-      "type": "spell",
-      "castActions": [
-        "two"
-      ],
-      "actions": "two",
-      "traitLinks": [
-        {
-          "label": "auditory",
-          "slug": "auditory"
-        },
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        },
-        {
-          "label": "linguistic",
-          "slug": "linguistic"
-        },
-        {
-          "label": "manipulate",
-          "slug": "manipulate"
-        },
-        {
-          "label": "water",
-          "slug": "water"
-        }
-      ],
-      "durationText": "1 minute",
-      "duration": 1,
-      "durationType": "time",
-      "durationUnit": "minute"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "rival-academies",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "auditory",
-      "concentrate",
-      "linguistic",
-      "manipulate",
-      "remaster",
-      "rival-academies",
-      "water"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Rival Academies"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "A561FFCE-2B97-580D-B365-5DC84AC9E01B",
     "kind": "Spell",
     "system": "pf2e",
@@ -1117,7 +1033,7 @@
           "slug": "wood"
         }
       ],
-      "durationText": "1 minute (see text)",
+      "durationText": "sustained up to 1 minute (see text)",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -1304,86 +1220,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "024E549B-2511-57F5-844B-9307B58B8DE4",
-    "kind": "Spell",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Ibex's Harvest",
-    "slug": "ibex-s-harvest-rival-academies",
-    "descr": "In the tale \"Ibex's Harvest,\" Ibex turns from the path of a warrior to the path of a farmer, building up their community by working hard and sharing a bountiful harvest not just with their humanoid neighbors but also with their animal neighbors. Ibex initially focuses on distributing equally among the animals but learns that true equality requires knowing what each being needs. The number of actions you spend when Casting this Spell and telling the story determine its targets and effects.\n\n1 You give a brief description of Ibex's first bounty. One willing target you can touch gains 10 temporary Hit Points that last 1 minute.\n\n2 You tell the tale of how Ibex shared their harvest equally between Hippo and Ant. Two willing targets within 20 feet each gain 10 temporary Hit Points that last 1 minute.\n\n3 You impart Ibex's lesson about how to prevent others from taking advantage of generosity. All creatures within a 10-foot emanation are affected by the tale. Choose one creature in the emanation to take 2d8 mental (basic Will save), while each other creature in the emanation gains 5 temporary Hit Points that last 1 minute.\n\n---\n\n**Heightened (+1)** The temporary Hit Points increase by 3 and the mental damage for the 3-action version increases by 1d8.\n\nSpell Effect: Ibex'S Harvests",
-    "data": {
-      "rank": 3,
-      "rarity": "uncommon",
-      "traits": [
-        "auditory",
-        "concentrate",
-        "linguistic",
-        "manipulate"
-      ],
-      "cost": "",
-      "cast": "1 to 3",
-      "range": "varies",
-      "targets": "1 or more creature",
-      "requirements": "",
-      "area": "10-foot emanation",
-      "defense": "basicwill",
-      "traditions": [
-        "arcane",
-        "primal"
-      ],
-      "traditionsText": "Arcane, Primal",
-      "type": "spell",
-      "castActions": [
-        "one",
-        "two",
-        "three"
-      ],
-      "traitLinks": [
-        {
-          "label": "auditory",
-          "slug": "auditory"
-        },
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        },
-        {
-          "label": "linguistic",
-          "slug": "linguistic"
-        },
-        {
-          "label": "manipulate",
-          "slug": "manipulate"
-        }
-      ],
-      "areaEffectShape": "sphere",
-      "areaEffectSize": 10,
-      "durationText": "",
-      "durationUnit": "round"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "rival-academies",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "auditory",
-      "concentrate",
-      "linguistic",
-      "manipulate",
-      "remaster",
-      "rival-academies"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Rival Academies"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "447F70D0-1C7B-5050-9323-6B6ECD4643C2",
     "kind": "Spell",
     "system": "pf2e",
@@ -1477,7 +1313,7 @@
     "systemVersion": "1.2.10",
     "name": "Information Overload",
     "slug": "information-overload-rival-academies",
-    "descr": "You call on Cobyslarni to open the target's mind to knowledge—too much knowledge. The target's thoughts flood with irrelevant and confusing information, causing it to become [Stupefied 1](/condition/stupefied-player-core) if it fails a Will save (or Stupefied 2 on a critical failure).",
+    "descr": "The target's thoughts flood with irrelevant and confusing information, causing it to become [Stupefied 1](/condition/stupefied-player-core) if it fails a Will save (or Stupefied 2 on a critical failure).",
     "data": {
       "rank": 1,
       "rarity": "rare",
@@ -1523,7 +1359,7 @@
           "slug": "witch"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -1552,90 +1388,13 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "E5181E7E-396B-595C-B9AC-F53CC5053DF0",
-    "kind": "Spell",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Kgalaserke's Axes",
-    "slug": "kgalaserke-s-axes-rival-academies",
-    "descr": "The folklore and tales surrounding the legendary hero Kgalaserke are so widespread and well known that a hundred lifetimes would not be enough to have accomplished everything she is reputed to have done. Nevertheless, the stories all contain a unifying theme of her martial prowess despite the odds being stacked against her.\n\n1 You briefly describe Kgalaserke's signature axes and how she came to receive them. The target gains a +1 status bonus to attack rolls for the spell's duration.\n\n2 You revel in a tale of Kgalaserke striking down a foe after a struggle. For the spell's duration, when the target is damaged by a creature's attack, the target gains a +2 circumstance bonus to damage against that creature for 1 round.\n\nSpell Effect: Kgalaserke'S Axes",
-    "data": {
-      "rank": 2,
-      "rarity": "uncommon",
-      "traits": [
-        "auditory",
-        "concentrate",
-        "linguistic",
-        "manipulate"
-      ],
-      "cost": "",
-      "cast": "1 or 2",
-      "range": "30 feet",
-      "targets": "1 creature",
-      "requirements": "",
-      "traditions": [
-        "arcane",
-        "occult"
-      ],
-      "traditionsText": "Arcane, Occult",
-      "type": "spell",
-      "castActions": [
-        "one",
-        "two"
-      ],
-      "traitLinks": [
-        {
-          "label": "auditory",
-          "slug": "auditory"
-        },
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        },
-        {
-          "label": "linguistic",
-          "slug": "linguistic"
-        },
-        {
-          "label": "manipulate",
-          "slug": "manipulate"
-        }
-      ],
-      "durationText": "1 minute",
-      "duration": 1,
-      "durationType": "time",
-      "durationUnit": "minute"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "rival-academies",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "auditory",
-      "concentrate",
-      "linguistic",
-      "manipulate",
-      "remaster",
-      "rival-academies"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Rival Academies"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "938EC01C-8FAE-5E26-B60A-39E3FDF98073",
     "kind": "Spell",
     "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Love's Sacrifice",
     "slug": "love-s-sacrifice-rival-academies",
-    "descr": "You cry out for aid, and a creature near you feels compelled to throw itself in front of the threat as the ultimate expression of their love. A target that genuinely loves the caster without magical compulsion, at their player's or the GM's discretion, fails the save.\n\n---\n\n**Critical Success** The target is unaffected.\n\n**Success** The creature moves adjacent to you, moving further than its Speed if necessary as the magic compels it to exceed its limits. It takes half the damage you would have taken, while you take the rest. If you would be reduced to 0 Hit Points, you're reduced to 1 instead.\n\n**Failure** As success, except they take the full damage. If the damage reduces them to 0 Hit Points, they immediately die; this is a death effect.\n\n---\n\n*PFS Note:* This spell can only be cast on a friendly NPC with GM approval, and on a PC with their player's approval.",
+    "descr": "You cry out for aid, and a creature near you feels compelled to throw itself in front of the threat as the ultimate expression of their love. A target that genuinely loves the caster without magical compulsion, at their player's or the GM's discretion, fails the save.\n\n---\n\n**Critical Success** The target is unaffected.\n\n**Success** The creature moves adjacent to you, moving further than its Speed if necessary as the magic compels it to exceed its limits. It takes half the damage you would have taken, while you take the rest. If you would be reduced to 0 Hit Points, you're reduced to 1 instead.\n\n**Failure** As success, except they take the full damage. If the damage reduces them to 0 Hit Points, they immediately die; this is a death effect.",
     "data": {
       "rank": 7,
       "rarity": "uncommon",
@@ -1885,7 +1644,7 @@
           "slug": "mental"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -1919,7 +1678,7 @@
     "systemVersion": "1.2.10",
     "name": "Personal Runewell",
     "slug": "personal-runewell-rival-academies",
-    "descr": "**Area** (continued) 15-foot radius, 30-foot-tall cylinder\n\n---\n\nThe runelords of Thassilon pioneered the creation of *runewells*, magical artifacts that could extract and store the power of sin magic from mortal souls. A circle of light carves its way across the ground as you create your very own *runewell*, your personal rune flaring to life within it as you add your own sin to those seven revered in the past. Whenever any creature Casts a Spell within your *personal runewell*, the well resonates, with your choice of effects.\n\nThe runewell amplifies the power of your spells, as well as those of your allies. If the spell deals damage and doesn't have a duration, the well adds a status bonus to damage equal to the spell's rank.\n\nSpell Effect: Personal Runewell\n\nThe runewell punishes enemies foolish enough to attempt magic in your seat of power, firing arcane bolts at the spell's caster that deal 4d6 force damage, with a basic Reflex save.\n\nIf you cast *personal runewell* a second time, your previous *personal runewell* vanishes. You can Dismiss the spell.\n\n---\n\n**Heightened (+1)** The amount of damage dealt by the *runewell*'s bolts increases by 1d6.\n\n---\n\n*PFS Note:* Within the area of a *personal runewell* spell, the caster chooses the effect each time a spell is cast. This can be a different effect for different spells.",
+    "descr": "**Area** 15-foot radius, 30-foot-tall cylinder\n\n---\n\nA circle of light carves its way across the ground as you create your very own *runewell*, your personal rune flaring to life within it. Whenever any creature Casts a Spell within your *personal runewell*, the well resonates, with your choice of effects.\n\nThe runewell amplifies the power of your spells, as well as those of your allies. If the spell deals damage and doesn't have a duration, the well adds a status bonus to damage equal to the spell's rank.\n\nSpell Effect: Personal Runewell\n\nThe runewell punishes enemies foolish enough to attempt magic in your seat of power, firing arcane bolts at the spell's caster that deal 4d6 force damage, with a basic Reflex save.\n\nIf you cast *personal runewell* a second time, your previous *personal runewell* vanishes. You can Dismiss the spell.\n\n---\n\n**Heightened (+1)** The amount of damage dealt by the *runewell*'s bolts increases by 1d6.",
     "data": {
       "rank": 4,
       "rarity": "uncommon",
@@ -2131,100 +1890,6 @@
       "remaster",
       "rival-academies",
       "wizard"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Rival Academies"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "3A0BF3E8-B3AF-5D63-888B-46000FA5A78F",
-    "kind": "Spell",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Ranage's Circle",
-    "slug": "ranage-s-circle-rival-academies",
-    "descr": "Many stories tell of a clearing deep in the Mwangi jungle, surrounded by ancient cypress trees. At the center stands an ancient baobab tree growing around a large sphere of black basalt. Legends say that two spirit brothers, Ranage and Golokango, dwelled there long ago until Golokango's evil ways forced the virtuous Ranage to encase his brother in stone. Ranage then transformed himself into a tree to surround and protect the rock for all time. By telling this tale, you condemn an enemy to a stony fate similar to Golokango's and summon plants to surround them.\n\nWhen you Cast this Spell, every square adjacent to the target becomes difficult terrain from the sudden eruption of plant life for 1 minute. The target also attempts a Fortitude save.\n\n---\n\n**Critical Success** The target is unaffected.\n\n**Success** The target is [Clumsy 1](/condition/clumsy-player-core) as their feet are bound within stone. This condition lasts until they move from their current position.\n\n**Failure** The target is Clumsy 2 and [Immobilized](/condition/immobilized-player-core) as their legs are encased in rock. The clumsy condition lasts until they move from their current position, and they can [Escape](/action/escape-player-core) from being immobilized with a check against your spell DC.\n\n**Critical Failure** The target is clumsy 2 and [Restrained](/condition/restrained-player-core) as nearly their entire body is covered in basalt. The clumsy condition lasts until they move from their current position, and they can Escape from being restrained with a successful check against your spell DC.",
-    "data": {
-      "rank": 4,
-      "rarity": "uncommon",
-      "traits": [
-        "auditory",
-        "concentrate",
-        "earth",
-        "linguistic",
-        "manipulate",
-        "plant",
-        "wood"
-      ],
-      "cost": "",
-      "cast": "2",
-      "range": "30 feet",
-      "targets": "1 creature",
-      "requirements": "",
-      "defense": "fortitude",
-      "traditions": [
-        "arcane",
-        "primal"
-      ],
-      "traditionsText": "Arcane, Primal",
-      "type": "spell",
-      "castActions": [
-        "two"
-      ],
-      "actions": "two",
-      "traitLinks": [
-        {
-          "label": "auditory",
-          "slug": "auditory"
-        },
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        },
-        {
-          "label": "earth",
-          "slug": "earth"
-        },
-        {
-          "label": "linguistic",
-          "slug": "linguistic"
-        },
-        {
-          "label": "manipulate",
-          "slug": "manipulate"
-        },
-        {
-          "label": "plant",
-          "slug": "plant"
-        },
-        {
-          "label": "wood",
-          "slug": "wood"
-        }
-      ],
-      "durationText": "varies",
-      "durationUnit": "round"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "rival-academies",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "auditory",
-      "concentrate",
-      "earth",
-      "linguistic",
-      "manipulate",
-      "plant",
-      "remaster",
-      "rival-academies",
-      "wood"
     ],
     "sources": [
       {
@@ -3028,7 +2693,7 @@
           "slug": "witch"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"

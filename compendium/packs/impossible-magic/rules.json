@@ -1,42 +1,5 @@
 [
   {
-    "id": "9B5534C5-6BCE-58CC-A7D5-C8287706AB3D",
-    "kind": "Rule",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Aberrant",
-    "slug": "aberrant-impossible-magic-eidolon-eidolon-14",
-    "descr": "Your eidolon is a terrifying, incomprehensible nightmare patterned after the creatures who owe their existence to the Outer Gods and Great Old Ones. Aberrant eidolons come in a variety of forms, though their anatomies often appear twisted and impossible. Most people can't even look at any aberrant eidolon without developing a splitting headache or having a panic attack, but your studies of the occult have inured your mind to these dread terrors.\n\n**Tradition** Occult\n\n**Home Plane** Dimension of Dreams or the Universe\n\n---\n\n**Size** Medium or Small\n\n**Suggested Attacks** claw (slashing), jaws (piercing), tentacle (bludgeoning)\n\n- Str\n- Dex\n- Con 2\n- Int 1\n- Wis 1\n- Cha -1\n- AC ( Dex cap)\n\n**Skills** Athletics, Occultism\n\n**Senses** darkvision\n\n**Language** [Aklo](/language/aklo)\n\n**Speed** 25 feet\n\n---\n\n**Eidolon Abilities**\n\n- **Initial** Surprising Anatomy **Reaction**\n- **Symbiosis** Unfathomable Mind\n- **Transcendence** Maddening Whispers\n\n## Surprising Anatomy **Reaction**\n\n**Trigger** An enemy adjacent to your eidolon deals damage to your eidolon; **Effect** Your eidolon's form shifts horribly to retaliate against the attacker. Your eidolon makes a melee unarmed Strike against the triggering enemy.\n\n## Unfathomable Mind\n\nThose who try to touch your eidolon's mind find their own minds shattered. When your eidolon succeeds at a saving throw against a mental effect from a creature, that creature takes 4d6 mental damage with a basic Will save against your spell DC. A creature who fails this save is also [stupefied](/condition/stupefied-player-core) 1 (stupefied 2 on a critical failure). At 9th level and every 2 levels thereafter, the damage increases by 1d6.\n\n## Maddening Whispers\n\nYour aberrant eidolon utters terrible secrets about the true nature of the universe. They can cast [_unfathomable song_](/spell/unfathomable-song-player-core) once per day as an innate occult spell. Your eidolon can Sustain this spell as a free action if they spend at least one action Striding toward one of the targets.",
-    "data": {
-      "type": "other",
-      "category": "Summoner Eidolon",
-      "breadcrumbs": [],
-      "referenceUrl": "https://2e.aonprd.com/Eidolons.aspx?ID=14"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "impossible-magic",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "aberration",
-      "eidolon",
-      "impossible-magic",
-      "remaster",
-      "summoner-eidolon"
-    ],
-    "sources": [
-      {
-        "name": "Impossible Magic",
-        "url": "https://2e.aonprd.com/Eidolons.aspx?ID=14",
-        "page": 70
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "034A9301-A33B-5A77-A851-70ECD800496B",
     "kind": "Rule",
     "system": "pf2e",
@@ -82,7 +45,7 @@
     "systemVersion": "1.2.10",
     "name": "Angel",
     "slug": "angel-impossible-magic-eidolon-eidolon-15",
-    "descr": "Your eidolon is a celestial messenger, a member of the angelic host with a unique link to you, allowing them to carry a special message to the mortal world at your side. Most angel eidolons are roughly humanoid in form, with feathered wings, glowing eyes, halos, or similar angelic features. However, some take the form of smaller angelic servitors like the winged helmet cassisian angel instead. The two of you are destined for an important role in the plans of the celestial realms. Though a true angel, your angel eidolon's link to you as a mortal prevents them from casting the [_angelic messenger_](/ritual/angelic-messenger-monster-core) ritual, even if they somehow learn it.\n\n**Tradition** Divine\n\n**Home Plane** Elysium, Heaven, or Nirvana\n\n---\n\n**Size** Medium or Small\n\n**Suggested Attacks** fist (bludgeoning), wing (bludgeoning), unarmed attacks shaped like a weapon\n\n- Str\n- Dex\n- Con 1\n- Int -1\n- Wis 1\n- Cha 2\n- AC ( Dex cap)\n\n**Skills** Diplomacy, Religion\n\n**Senses** darkvision\n\n**Language** [Empyrean](/language/empyrean)\n\n**Speed** 25 feet\n\n---\n\n**Eidolon Abilities**\n\n- **Initial** Hallowed Strikes\n- **Symbiosis** Traveler's Aura\n- **Transcendence** Angelic Mercy\n\n## Hallowed Strikes\n\nYour eidolon's unarmed Strikes gain the [holy](/trait/holy) trait and deal 1 extra spirit damage to unholy creatures and creatures with weakness to holy. Additionally, your eidolon can make [nonlethal](/trait/nonlethal) attacks with their unarmed attacks without taking the usual –2 circumstance penalty.\n\n## Traveler's Aura\n\nYour eidolon emanates a powerful aura that protects creatures as they travel. Your eidolon and their allies (including you) within a 20-foot emanation are protected from severe heat and cold, and your eidolon is never [off-guard](/condition/off-guard-player-core) to creatures inside the aura that are of a lower level than you. When you gain the transcendence class feature, your eidolon and allies in the aura are protected from environmental damage from any plane, including severe and extreme heat and cold as well as more unusual dangers.\n\n## Angelic Mercy\n\nYour eidolon can cast [_cleanse affliction_](/spell/cleanse-affliction-player-core), [_clear mind_](/spell/clear-mind-player-core), and [_heal_](/spell/heal-player-core) once per day each as 9th-rank divine innate spells.",
+    "descr": "Though a true angel, your angel eidolon's link to you as a mortal prevents them from casting the [_angelic messenger_](/ritual/angelic-messenger-monster-core) ritual, even if they somehow learn it.\n\n**Tradition** Divine\n\n**Home Plane** Elysium, Heaven, or Nirvana\n\n---\n\n**Size** Medium or Small\n\n**Suggested Attacks** fist (bludgeoning), wing (bludgeoning), unarmed attacks shaped like a weapon\n\n- Str\n- Dex\n- Con 1\n- Int -1\n- Wis 1\n- Cha 2\n- AC ( Dex cap)\n\n**Skills** Diplomacy, Religion\n\n**Senses** darkvision\n\n**Language** [Empyrean](/language/empyrean)\n\n**Speed** 25 feet\n\n---\n\n**Eidolon Abilities**\n\n- **Initial** Hallowed Strikes\n- **Symbiosis** Traveler's Aura\n- **Transcendence** Angelic Mercy\n\n## Hallowed Strikes\n\nYour eidolon's unarmed Strikes gain the [holy](/trait/holy) trait and deal 1 extra spirit damage to unholy creatures and creatures with weakness to holy. Additionally, your eidolon can make [nonlethal](/trait/nonlethal) attacks with their unarmed attacks without taking the usual –2 circumstance penalty.\n\n## Traveler's Aura\n\nYour eidolon emanates a powerful aura that protects creatures as they travel. Your eidolon and their allies (including you) within a 20-foot emanation are protected from severe heat and cold, and your eidolon is never [off-guard](/condition/off-guard-player-core) to creatures inside the aura that are of a lower level than you. When you gain the transcendence class feature, your eidolon and allies in the aura are protected from environmental damage from any plane, including severe and extreme heat and cold as well as more unusual dangers.\n\n## Angelic Mercy\n\nYour eidolon can cast [_cleanse affliction_](/spell/cleanse-affliction-player-core), [_clear mind_](/spell/clear-mind-player-core), and [_heal_](/spell/heal-player-core) once per day each as 9th-rank divine innate spells.",
     "data": {
       "type": "other",
       "category": "Summoner Eidolon",
@@ -121,7 +84,7 @@
     "systemVersion": "1.2.10",
     "name": "Anger Phantom",
     "slug": "anger-phantom-impossible-magic-eidolon-eidolon-16",
-    "descr": "Your eidolon is a lost soul, bound to the mortal world by undying anger or a bitter grudge. Most phantom eidolons are humanoids with a spectral or ectoplasmic appearance, though some take far stranger forms. Your link with your eidolon prevents them from succumbing to corruption and undeath. Together, you will need to decide whether to work with your eidolon to control their anger or channel their wrath into power.\n\n**Tradition** Occult\n\n**Home Plane** Ethereal Plane\n\n---\n\n**Size** Medium or Small\n\n**Suggested Attacks** fist (bludgeoning), tendril (bludgeoning), unarmed attacks shaped like a weapon\n\n- Str\n- Dex\n- Con 3\n- Int 0\n- Wis -1\n- Cha 1\n- AC ( Dex cap)\n\n**Skills** Intimidation, Occultism\n\n**Senses** darkvision\n\n**Language** one common mortal language the eidolon spoke in life\n\n**Speed** 25 feet\n\n---\n\n**Eidolon Abilities**\n\n- **Initial** Furious Strike **Two Actions**\n- **Symbiosis** Seething Frenzy **Single Action**\n- **Transcendence** Anger Aura\n\n## Furious Strike **Two Actions**\n\nYour eidolon makes a melee Strike. This counts as two attacks when calculating your multiple attack penalty. If this Strike hits, your eidolon deals an extra die of weapon damage and gains a +1 circumstance bonus to the damage roll.\n\n## Seething Frenzy **Single Action**\n\nYour eidolon's fury boils over into a reckless, out-of-control frenzy. While frenzied, your eidolon is affected by [_boost eidolon_](/spell/boost-eidolon-impossible-magic-spell-spell-2913) and gains temporary Hit Points equal to your level, but takes a –1 penalty to AC. Your eidolon can't voluntarily end the frenzy or start another frenzy while in the frenzy. The frenzy and the accompanying temporary Hit Points last for 1 minute or until your eidolon is no longer manifested, whichever comes first, after which they can't start another frenzy for 1 minute.\n\n When your eidolon makes a Furious Strike while in a Seething Frenzy, the status bonus from _boost eidolon_ is 3 per damage die. The extra damage die from Furious Strike still doesn't count toward _boost eidolon's_ bonus, as normal for weapon dice added by abilities.\n\n## Anger Aura\n\nYour eidolon exudes wrath in an aura, rousing the ire of nearby creatures and causing their defenses to crack as they seethe with rage. Your eidolon gains an anger aura in a 20-foot emanation. The resistances of any creature in the aura, including you, your allies, your enemies, and your eidolon, are reduced by 10. Your eidolon can hold in their rage by spending a single action, which has the [concentrate](/trait/concentrate) trait. This reduces the aura's effect to affect only your eidolon. They can take this action again to reinstate the full effect of their aura. Creatures in a barbarian Rage, Seething Frenzy, or similar ability that allows them to channel their anger (such as Blood Frenzy) aren't affected by the anger aura.",
+    "descr": "Your link with your eidolon prevents them from succumbing to corruption and undeath. Together, you will need to decide whether to work with your eidolon to control their anger or channel their wrath into power.\n\n**Tradition** Occult\n\n**Home Plane** Ethereal Plane\n\n---\n\n**Size** Medium or Small\n\n**Suggested Attacks** fist (bludgeoning), tendril (bludgeoning), unarmed attacks shaped like a weapon\n\n- Str\n- Dex\n- Con 3\n- Int 0\n- Wis -1\n- Cha 1\n- AC ( Dex cap)\n\n**Skills** Intimidation, Occultism\n\n**Senses** darkvision\n\n**Language** one common mortal language the eidolon spoke in life\n\n**Speed** 25 feet\n\n---\n\n**Eidolon Abilities**\n\n- **Initial** Furious Strike **Two Actions**\n- **Symbiosis** Seething Frenzy **Single Action**\n- **Transcendence** Anger Aura\n\n## Furious Strike **Two Actions**\n\nYour eidolon makes a melee Strike. This counts as two attacks when calculating your multiple attack penalty. If this Strike hits, your eidolon deals an extra die of weapon damage and gains a +1 circumstance bonus to the damage roll.\n\n## Seething Frenzy **Single Action**\n\nYour eidolon's fury boils over into a reckless, out-of-control frenzy. While frenzied, your eidolon is affected by [_boost eidolon_](/spell/boost-eidolon-impossible-magic-spell-spell-2913) and gains temporary Hit Points equal to your level, but takes a –1 penalty to AC. Your eidolon can't voluntarily end the frenzy or start another frenzy while in the frenzy. The frenzy and the accompanying temporary Hit Points last for 1 minute or until your eidolon is no longer manifested, whichever comes first, after which they can't start another frenzy for 1 minute.\n\n When your eidolon makes a Furious Strike while in a Seething Frenzy, the status bonus from _boost eidolon_ is 3 per damage die. The extra damage die from Furious Strike still doesn't count toward _boost eidolon's_ bonus, as normal for weapon dice added by abilities.\n\n## Anger Aura\n\nYour eidolon exudes wrath in an aura, rousing the ire of nearby creatures and causing their defenses to crack as they seethe with rage. Your eidolon gains an anger aura in a 20-foot emanation. The resistances of any creature in the aura, including you, your allies, your enemies, and your eidolon, are reduced by 10. Your eidolon can hold in their rage by spending a single action, which has the [concentrate](/trait/concentrate) trait. This reduces the aura's effect to affect only your eidolon. They can take this action again to reinstate the full effect of their aura. Creatures in a barbarian Rage, Seething Frenzy, or similar ability that allows them to channel their anger (such as Blood Frenzy) aren't affected by the anger aura.",
     "data": {
       "type": "other",
       "category": "Summoner Eidolon",
@@ -353,7 +316,7 @@
     "systemVersion": "1.2.10",
     "name": "Beast",
     "slug": "beast-impossible-magic-eidolon-eidolon-17",
-    "descr": "Your eidolon is a manifestation of the life force of nature in the form of a powerful magical beast that often has animal features, possibly even several from different species. You might have learned the way to connect with the world's life force via a specific philosophy or practice, such as the beliefs of the god callers of Sarkoris, or formed a bond on your own. Regardless, your link to your eidolon allows you both to grow in power and influence to keep your home safe from those who would despoil it.\n\n**Tradition** Primal\n\n**Home Plane** The Universe\n\n---\n\n**Size** Medium\n\n**Suggested Attacks** claw (slashing), fangs (piercing), hoof (bludgeoning), horn (piercing), jaws (piercing)\n\n- Str\n- Dex\n- Con 3\n- Int -1\n- Wis 1\n- Cha 0\n- AC ( Dex cap)\n\n**Skills** Intimidation, Nature\n\n**Senses** low-light vision\n\n**Language** [Fey](/language/fey)\n\n**Speed** 25 feet\n\n---\n\n**Eidolon Abilities**\n\n- **Initial** Beast's Charge **Two Actions**\n- **Symbiosis** Primal Roar **Two Actions**\n- **Transcendence** Whirlwind Maul **Two Actions**\n\n## Beast's Charge **Two Actions**\n\nYour eidolon rushes forward, using their momentum to increase the power of their attack. Your eidolon Strides twice and then Strikes. If the eidolon moved at least 20 feet away from their starting position and moved entirely in a straight line, they gain a +1 circumstance bonus to this attack roll.\n\n## Primal Roar **Two Actions**\n\nYour eidolon unleashes a primal roar or other terrifying noise that fits your eidolon's form. Your eidolon attempts to [Demoralize](/action/demoralize-player-core) each enemy that can hear the roar, comparing the result of a single Intimidation check to the Will DC of each target; this check doesn't take any penalty for not sharing a language.\n\n## Whirlwind Maul **Two Actions**\n\nYour eidolon lashes out in all directions. They make a melee unarmed Strike against up to four enemies within reach. They can choose different unarmed attacks for each enemy. Each attack counts toward your multiple attack penalty, but you don't increase your penalty until the eidolon has made all their attacks.",
+    "descr": "Your eidolon is a manifestation of the life force of nature in the form of a powerful magical beast that often has animal features, possibly even several from different species. You might have learned the way to connect with the world's life force via a specific philosophy or practice or formed a bond on your own. Regardless, your link to your eidolon allows you both to grow in power and influence to keep your home safe from those who would despoil it.\n\n**Tradition** Primal\n\n**Home Plane** The Universe\n\n---\n\n**Size** Medium\n\n**Suggested Attacks** claw (slashing), fangs (piercing), hoof (bludgeoning), horn (piercing), jaws (piercing)\n\n- Str\n- Dex\n- Con 3\n- Int -1\n- Wis 1\n- Cha 0\n- AC ( Dex cap)\n\n**Skills** Intimidation, Nature\n\n**Senses** low-light vision\n\n**Language** [Fey](/language/fey)\n\n**Speed** 25 feet\n\n---\n\n**Eidolon Abilities**\n\n- **Initial** Beast's Charge **Two Actions**\n- **Symbiosis** Primal Roar **Two Actions**\n- **Transcendence** Whirlwind Maul **Two Actions**\n\n## Beast's Charge **Two Actions**\n\nYour eidolon rushes forward, using their momentum to increase the power of their attack. Your eidolon Strides twice and then Strikes. If the eidolon moved at least 20 feet away from their starting position and moved entirely in a straight line, they gain a +1 circumstance bonus to this attack roll.\n\n## Primal Roar **Two Actions**\n\nYour eidolon unleashes a primal roar or other terrifying noise that fits your eidolon's form. Your eidolon attempts to [Demoralize](/action/demoralize-player-core) each enemy that can hear the roar, comparing the result of a single Intimidation check to the Will DC of each target; this check doesn't take any penalty for not sharing a language.\n\n## Whirlwind Maul **Two Actions**\n\nYour eidolon lashes out in all directions. They make a melee unarmed Strike against up to four enemies within reach. They can choose different unarmed attacks for each enemy. Each attack counts toward your multiple attack penalty, but you don't increase your penalty until the eidolon has made all their attacks.",
     "data": {
       "type": "other",
       "category": "Summoner Eidolon",
@@ -573,7 +536,7 @@
     "systemVersion": "1.2.10",
     "name": "Construct",
     "slug": "construct-impossible-magic-eidolon-eidolon-18",
-    "descr": "Your eidolon is a mental construct based on an astral thoughtform and given physical presence and life by their connection to you, their shape limited only by your imagination. Your eidolon's appearance and physical form vary based on your shared vision for their construction, from clockworks to stuffed dolls and everything between, and it's not uncommon for that appearance to change greatly as your construct gains evolutions. Because they arise from an astral entity, your construct is no mindless servitor, but a fully thinking being with their own ideas, goals, and even emotions. These entities are extremely diverse; while many construct eidolons come from a powerful symbiotic connection with astral denizens, just as many arise from the forgotten memories of ancient empires and craftworks drifting across the Silver Sea of the Astral Plane.\n\n**Tradition** Arcane\n\n**Home Plane** Astral Plane\n\n---\n\n**Size** Medium\n\n**Suggested Attacks** fist (bludgeoning)\n\n- Str\n- Dex\n- Con 3\n- Int 1\n- Wis 0\n- Cha -1\n- AC ( Dex cap)\n\n**Skills** Arcana, Crafting\n\n**Senses** darkvision\n\n**Language** one common mortal language\n\n**Speed** 25 feet\n\n---\n\n**Eidolon Abilities**\n\n- **Initial** Construct Heart\n- **Symbiosis** Reconfigured Evolution\n- **Transcendence** Ultimate Reconfiguration\n\n## Construct Heart\n\nYour construct eidolon has a link directly to your life force, which renders them a living creature and therefore susceptible to many ailments that bother only the living, though they do possess some resistances to these effects. They don't have a construct's normal immunities, but they do gain a +2 circumstance bonus to saving throws against [death](/trait/death) effects, [disease](/trait/disease), [poison](/trait/poison), and [spirit](/trait/spirit) effects, as well as effects causing the [fatigued](/condition/fatigued-player-core) or [sickened](/condition/sickened-player-core) conditions. Additionally, their astral essence bleeds off slowly. The flat check to remove [persistent bleed damage](/condition/persistent-damage-player-core) from the eidolon is DC 10 (or DC 5 after receiving particularly effective aid).\n\n## Reconfigured Evolution\n\nYour construct eidolon is particularly easy to reconfigure, gaining an additional evolution that suits both of your whims. Choose one additional evolution feat of 6th level or lower. Your eidolon gains that feat. You can Retrain this feat for any other evolution feat of 6th level or lower with only a single day of downtime if you succeed at a Crafting check with a standard DC of your eidolon's level. If you fail, you can try again on a later day. Many summoners choose [Eidolon's Wrath](/feat/eidolon-s-wrath-impossible-magic-feat-feat-9246) for this ability.\n\n## Ultimate Reconfiguration\n\nYour construct eidolon becomes even more customizable. Choose an evolution feat of 16th level or lower. Your eidolon gains that feat. You can spend downtime to adjust it using Crafting, just like the feat from reconfigured evolution. Many summoners select [Ever-Vigilant Senses](/feat/ever-vigilant-senses-impossible-magic-feat-feat-9277) for this ability.",
+    "descr": "Your eidolon is a mental construct based on an astral thoughtform and given physical presence and life by their connection to you, their shape limited only by your imagination. Your eidolon's appearance and physical form vary based on your shared vision for their construction, from clockworks to stuffed dolls and everything between, and it's not uncommon for that appearance to change greatly as your construct gains evolutions. Because they arise from an astral entity, your construct is no mindless servitor, but a fully thinking being with their own ideas, goals, and even emotions. These entities are extremely diverse; while many construct eidolons come from a powerful symbiotic connection with astral denizens, just as many arise from the forgotten memories of ancient empires and craftworks drifting across the Astral Plane.\n\n**Tradition** Arcane\n\n**Home Plane** Astral Plane\n\n---\n\n**Size** Medium\n\n**Suggested Attacks** fist (bludgeoning)\n\n- Str\n- Dex\n- Con 3\n- Int 1\n- Wis 0\n- Cha -1\n- AC ( Dex cap)\n\n**Skills** Arcana, Crafting\n\n**Senses** darkvision\n\n**Language** one common mortal language\n\n**Speed** 25 feet\n\n---\n\n**Eidolon Abilities**\n\n- **Initial** Construct Heart\n- **Symbiosis** Reconfigured Evolution\n- **Transcendence** Ultimate Reconfiguration\n\n## Construct Heart\n\nYour construct eidolon has a link directly to your life force, which renders them a living creature and therefore susceptible to many ailments that bother only the living, though they do possess some resistances to these effects. They don't have a construct's normal immunities, but they do gain a +2 circumstance bonus to saving throws against [death](/trait/death) effects, [disease](/trait/disease), [poison](/trait/poison), and [spirit](/trait/spirit) effects, as well as effects causing the [fatigued](/condition/fatigued-player-core) or [sickened](/condition/sickened-player-core) conditions. Additionally, their astral essence bleeds off slowly. The flat check to remove [persistent bleed damage](/condition/persistent-damage-player-core) from the eidolon is DC 10 (or DC 5 after receiving particularly effective aid).\n\n## Reconfigured Evolution\n\nYour construct eidolon is particularly easy to reconfigure, gaining an additional evolution that suits both of your whims. Choose one additional evolution feat of 6th level or lower. Your eidolon gains that feat. You can Retrain this feat for any other evolution feat of 6th level or lower with only a single day of downtime if you succeed at a Crafting check with a standard DC of your eidolon's level. If you fail, you can try again on a later day. Many summoners choose [Eidolon's Wrath](/feat/eidolon-s-wrath-impossible-magic-feat-feat-9246) for this ability.\n\n## Ultimate Reconfiguration\n\nYour construct eidolon becomes even more customizable. Choose an evolution feat of 16th level or lower. Your eidolon gains that feat. You can spend downtime to adjust it using Crafting, just like the feat from reconfigured evolution. Many summoners select [Ever-Vigilant Senses](/feat/ever-vigilant-senses-impossible-magic-feat-feat-9277) for this ability.",
     "data": {
       "type": "other",
       "category": "Summoner Eidolon",
@@ -683,52 +646,13 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "1975ED55-18A0-5303-9DDF-7A5A3EAA1300",
-    "kind": "Rule",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Demon",
-    "slug": "demon-impossible-magic-eidolon-eidolon-19",
-    "descr": "Your eidolon is a demon, born of mortal sin congealed amid the chaos and evil of the Outer Rifts, using their link to you to spread chaos at your side. Choose an associated sin for your demon. Demon eidolons have appearances as varied as the infinite Outer Rifts. While demons are inherently untrustworthy, your demon eidolon has reached an accord with you and generally keeps it, though that doesn't mean your eidolon isn't actively working to bring your life deeper into their associated sin. Though a true demon, your demon eidolon's link to you as a mortal prevents them from casting the [_demonic pact_](/ritual/demonic-pact-monster-core) ritual, even if they somehow learn it.\n\n**Tradition** Divine\n\n**Home Plane** The Outer Rifts\n\n---\n\n**Size** Medium or Small\n\n**Suggested Attacks** claw (slashing), horn (piercing), jaws (piercing), tail (bludgeoning), tentacle (bludgeoning), wing (bludgeoning)\n\n- Str\n- Dex\n- Con 3\n- Int 0\n- Wis -1\n- Cha 1\n- AC ( Dex cap)\n\n**Skills** Intimidation, Religion\n\n**Senses** darkvision\n\n**Language** [Chthonian](/language/chthonian)\n\n**Speed** 25 feet\n\n---\n\n**Eidolon Abilities**\n\n- **Initial** Demonic Strikes\n- **Symbiosis** Visions of Sin **Two Actions**\n- **Transcendence** Blasphemous Decree\n\n## Demonic Strikes\n\nYour eidolon's attacks are corrupted by the Outer Rifts and imbued with pure malice and shifting chaos. Your eidolon's unarmed Strikes gain the [unholy](/trait/unholy) trait and deal an additional 1 spirit damage to holy creatures and creatures with weakness to unholy. Additionally, choose one of your eidolon's unarmed attacks that deals physical damage; it gains your choice of [versatile](/trait/versatile) B, versatile P, or versatile S.\n\n## Visions of Sin **Two Actions**\n\n**Frequency** once per 10 minutes; **Effect** Your eidolon summons images of their sin into the mind of a target creature within 30 feet, tormenting and confusing the target. The target must attempt a Will save against your spell DC with the following effects. The effects last until the end of your next turn, but your eidolon can Sustain the effects to a maximum duration of 1 minute. If the target is unholy, it takes a –2 circumstance penalty to its save. Regardless of whether it succeeds, the target becomes temporarily immune for 1 day.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target can't use reactions.\n\n**Failure** The target is slowed 1 and can't use reactions.\n\n**Critical Failure** As failure, and the target is also confused for 1 round. The confusion can't be extended, but the other effects can.\n\n## Blasphemous Decree\n\nYour demon utters indescribable words writhing with their associated sin. They can cast [_divine decree_](/spell/divine-decree-player-core) once per day as a 9th-rank spell. You are unaffected by this decree. At 19th level, this becomes a 10th-rank _divine decree_ instead.",
-    "data": {
-      "type": "other",
-      "category": "Summoner Eidolon",
-      "breadcrumbs": [],
-      "referenceUrl": "https://2e.aonprd.com/Eidolons.aspx?ID=19"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "impossible-magic",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "demon",
-      "eidolon",
-      "fiend",
-      "impossible-magic",
-      "remaster",
-      "summoner-eidolon",
-      "unholy"
-    ],
-    "sources": [
-      {
-        "name": "Impossible Magic",
-        "url": "https://2e.aonprd.com/Eidolons.aspx?ID=19",
-        "page": 74
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "5DC4F233-3834-5BDA-A5A0-2814222A530D",
     "kind": "Rule",
     "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Devotion Phantom",
     "slug": "devotion-phantom-impossible-magic-eidolon-eidolon-20",
-    "descr": "Your eidolon is a lost soul, unable to escape the mortal world due to a strong sense of duty, an undying devotion, or a need to complete a task that was of vital importance to the soul during their life. Most phantom eidolons are humanoid with a spectral or ectoplasmic appearance, though some take far stranger forms. Your link with your eidolon prevents them from succumbing to corruption and undeath, and together, you will grow in strength and fulfill your phantom's devotion.\n\n**Tradition** Occult\n\n**Home Plane** Ethereal Plane\n\n---\n\n**Size** Medium or Small\n\n**Suggested Attacks** fist (bludgeoning), tendril (bludgeoning), unarmed attacks shaped like a weapon\n\n- Str\n- Dex\n- Con 3\n- Int 0\n- Wis 0\n- Cha 0\n- AC ( Dex cap)\n\n**Skills** Medicine, Occultism\n\n**Senses** darkvision\n\n**Language** one common mortal language the eidolon spoke in life\n\n**Speed** 25 feet\n\n---\n\n**Eidolon Abilities**\n\n- **Initial** Dutiful Retaliation **Reaction**\n- **Symbiosis** Steadfast Devotion\n- **Transcendence** Devotion Aura\n\n## Dutiful Retaliation **Reaction**\n\n**Trigger** An enemy within 15 feet of you hits you with a Strike and deals damage to you; **Requirements** Your eidolon is within 15 feet of you; **Effect** Your eidolon instinctively flashes with ectoplasmic energy, allowing them to strike back against an enemy who dares to harm you. Your eidolon makes a melee unarmed Strike against the triggering enemy, even if that enemy isn't within your eidolon's reach.\n\n## Steadfast Devotion\n\nYour eidolon's dedication makes it extremely challenging for your foes to bend their mind. Your eidolon gains a +2 circumstance bonus to saving throws against [mental](/trait/mental) effects, and if they roll a success against such an effect, they get a critical success instead. If you have the shared resolve class feature and your eidolon rolls a critical failure against a mental effect, they get a failure instead.\n\n## Devotion Aura\n\nAfter fighting at your side for so long, your eidolon has become as devoted to protecting you and your allies as they are to their original cause. Your eidolon gains a 20-foot devotion aura. Whenever one of your eidolon's allies (including you) within the aura takes damage, you can reduce the damage by 6. You lose a number of Hit Points equal to half the amount by which the eidolon reduced the damage, rounded down. If the damage was lower than 6, base the damage you take on the actual amount of damage prevented. For instance, if the eidolon prevented 5 damage, you would lose 2 HP.",
+    "descr": "Your link with your eidolon prevents them from succumbing to corruption and undeath, and together, you will grow in strength and fulfill your phantom's devotion.\n\n**Tradition** Occult\n\n**Home Plane** Ethereal Plane\n\n---\n\n**Size** Medium or Small\n\n**Suggested Attacks** fist (bludgeoning), tendril (bludgeoning), unarmed attacks shaped like a weapon\n\n- Str\n- Dex\n- Con 3\n- Int 0\n- Wis 0\n- Cha 0\n- AC ( Dex cap)\n\n**Skills** Medicine, Occultism\n\n**Senses** darkvision\n\n**Language** one common mortal language the eidolon spoke in life\n\n**Speed** 25 feet\n\n---\n\n**Eidolon Abilities**\n\n- **Initial** Dutiful Retaliation **Reaction**\n- **Symbiosis** Steadfast Devotion\n- **Transcendence** Devotion Aura\n\n## Dutiful Retaliation **Reaction**\n\n**Trigger** An enemy within 15 feet of you hits you with a Strike and deals damage to you; **Requirements** Your eidolon is within 15 feet of you; **Effect** Your eidolon instinctively flashes with ectoplasmic energy, allowing them to strike back against an enemy who dares to harm you. Your eidolon makes a melee unarmed Strike against the triggering enemy, even if that enemy isn't within your eidolon's reach.\n\n## Steadfast Devotion\n\nYour eidolon's dedication makes it extremely challenging for your foes to bend their mind. Your eidolon gains a +2 circumstance bonus to saving throws against [mental](/trait/mental) effects, and if they roll a success against such an effect, they get a critical success instead. If you have the shared resolve class feature and your eidolon rolls a critical failure against a mental effect, they get a failure instead.\n\n## Devotion Aura\n\nAfter fighting at your side for so long, your eidolon has become as devoted to protecting you and your allies as they are to their original cause. Your eidolon gains a 20-foot devotion aura. Whenever one of your eidolon's allies (including you) within the aura takes damage, you can reduce the damage by 6. You lose a number of Hit Points equal to half the amount by which the eidolon reduced the damage, rounded down. If the damage was lower than 6, base the damage you take on the actual amount of damage prevented. For instance, if the eidolon prevented 5 damage, you would lose 2 HP.",
     "data": {
       "type": "other",
       "category": "Summoner Eidolon",
@@ -766,7 +690,7 @@
     "systemVersion": "1.2.10",
     "name": "Dragon",
     "slug": "dragon-impossible-magic-eidolon-eidolon-21",
-    "descr": "Because dragons have a strong connection to magic, their minds can often leave an echo floating in the Astral Plane. Such an entity is extremely powerful but unable to interact with the outside world on their own. Dragon eidolons manifest in the powerful, scaled forms they had in life; most take the form of great dragons (albeit smaller), but some manifest as drakes or other draconic beings. You have forged a connection with such a dragon eidolon and together, you seek to grow as powerful as an archdragon.\n\n**Tradition**\n\n**Traits** (Variable)** The trait matching the eidolon’s tradition\n\n**Home Plane** Astral Plane\n\n---\n\n**Size** Medium\n\n**Suggested Attacks** claw (slashing), horn (piercing), jaws (piercing), tail (bludgeoning), wing (bludgeoning)\n\n- Str\n- Dex\n- Con 1\n- Int 1\n- Wis 0\n- Cha 1\n- AC ( Dex cap)\n\n**Skills**\n\n**Senses** darkvision\n\n**Language** [Draconic](/language/draconic)\n\n**Speed** 25 feet\n\n---\n\n**Eidolon Abilities**\n\n- **Initial** Dragon Breath **Two Actions**\n- **Symbiosis** Draconic Frenzy **Two Actions**\n- **Transcendence** Empower Breath **Free Action**\n\n## Dragon Breath **Two Actions**\n\nYour eidolon exhales a blast of destructive energy that deals 1d6 damage to all creatures in an area with a basic Reflex save against your spell DC. Your eidolon then can't use Dragon Breath again for the next 1d4 rounds. At 3rd level and every 2 levels thereafter, the damage increases by 1d6.\n\n When the eidolon gains this ability, you choose the area—a 60-foot line or a 30-foot cone—as well as the damage type—acid, cold, electricity, fire, piercing, poison, or void. You can instead choose force if your eidolon has the [arcane](/trait/arcane) trait, [spirit](/trait/spirit) if they have the [divine](/trait/divine) trait, or mental if they have the [occult](/trait/occult) trait. If you model your eidolon after a specific type of dragon, your GM might allow you to choose from additional damage types.\n\n Dragon Breath has the tradition trait of your eidolon and the trait matching the damage type chosen (unless you choose piercing damage).\n\n## Draconic Frenzy **Two Actions**\n\nYour eidolon makes one Strike with their primary unarmed attack and two Strikes with their secondary unarmed attack (in any order). If any of these attacks critically hits an enemy, your eidolon instantly recovers the use of their Dragon Breath.\n\n## Empower Breath **Free Action**\n\n**Frequency** once per minute; **Effect** Your eidolon gathers the power of the mightiest archdragons to make their magical breath even more spectacular. If your eidolon's next action is to use Dragon Breath, both the number of damage dice and area of Dragon Breath are doubled.",
+    "descr": "**Tradition**\n\n**Traits** (Variable)** The trait matching the eidolon’s tradition\n\n**Home Plane** Astral Plane\n\n---\n\n**Size** Medium\n\n**Suggested Attacks** claw (slashing), horn (piercing), jaws (piercing), tail (bludgeoning), wing (bludgeoning)\n\n- Str\n- Dex\n- Con 1\n- Int 1\n- Wis 0\n- Cha 1\n- AC ( Dex cap)\n\n**Skills**\n\n**Senses** darkvision\n\n**Language** [Draconic](/language/draconic)\n\n**Speed** 25 feet\n\n---\n\n**Eidolon Abilities**\n\n- **Initial** Dragon Breath **Two Actions**\n- **Symbiosis** Draconic Frenzy **Two Actions**\n- **Transcendence** Empower Breath **Free Action**\n\n## Dragon Breath **Two Actions**\n\nYour eidolon exhales a blast of destructive energy that deals 1d6 damage to all creatures in an area with a basic Reflex save against your spell DC. Your eidolon then can't use Dragon Breath again for the next 1d4 rounds. At 3rd level and every 2 levels thereafter, the damage increases by 1d6.\n\n When the eidolon gains this ability, you choose the area—a 60-foot line or a 30-foot cone—as well as the damage type—acid, cold, electricity, fire, piercing, poison, or void. You can instead choose force if your eidolon has the [arcane](/trait/arcane) trait, [spirit](/trait/spirit) if they have the [divine](/trait/divine) trait, or mental if they have the [occult](/trait/occult) trait. If you model your eidolon after a specific type of dragon, your GM might allow you to choose from additional damage types.\n\n Dragon Breath has the tradition trait of your eidolon and the trait matching the damage type chosen (unless you choose piercing damage).\n\n## Draconic Frenzy **Two Actions**\n\nYour eidolon makes one Strike with their primary unarmed attack and two Strikes with their secondary unarmed attack (in any order). If any of these attacks critically hits an enemy, your eidolon instantly recovers the use of their Dragon Breath.\n\n## Empower Breath **Free Action**\n\n**Frequency** once per minute; **Effect** Your eidolon gathers the power of the mightiest archdragons to make their magical breath even more spectacular. If your eidolon's next action is to use Dragon Breath, both the number of damage dice and area of Dragon Breath are doubled.",
     "data": {
       "type": "other",
       "category": "Summoner Eidolon",
@@ -1054,43 +978,6 @@
         "name": "Impossible Magic",
         "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=27",
         "page": 59
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "3593EADE-E5F2-5D28-8854-CD9748A09235",
-    "kind": "Rule",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Fey",
-    "slug": "fey-impossible-magic-eidolon-eidolon-22",
-    "descr": "Your eidolon is a fey, a capricious being of the mysterious First World. Many fey appear similar to mortal humanoids, with unusual features such as pointed ears, wings, or bodies composed of natural elements, but the full variety of fey is endless, and many others appear completely inhuman. Fey from the First World never truly die, instead eventually forming into a new creature after being destroyed. Fey eidolons usually come about when a summoner helps stabilize a difficult reincarnation. This means your fey eidolon likely lived a different life just before meeting you and might remember fragments of their old memories. Together, you might have to unravel a memory from your eidolon's past life among the fey.\n\n**Tradition** Primal\n\n**Home Plane** First World\n\n---\n\n**Size** Small or Medium\n\n**Suggested Attacks** fist (bludgeoning), wing (bludgeoning), attacks shaped like a weapon\n\n- Str\n- Dex\n- Con 0\n- Int 1\n- Wis -1\n- Cha 3\n- AC ( Dex cap)\n\n**Skills** Deception, Nature\n\n**Senses** low-light vision\n\n**Language** [Fey](/language/fey)\n\n**Speed** 25 feet\n\n---\n\n**Eidolon Abilities**\n\n- **Initial** Fey Gift Spells\n- **Symbiosis** Fey Mischief\n- **Transcendence** Fey Chicanery\n\n## Fey Gift Spells\n\nYour eidolon expands your primal magic with illusion and mental magic, allowing both of you to wield the power of fey glamour. When you add spells to your repertoire, you can choose from the primal list as well as from spells that have the [illusion](/trait/illusion) or [mental](/trait/mental) traits that appear on the arcane spell list. As usual for when you add spells of a different tradition to your spell list, you're still a primal spellcaster, so all your spells are primal spells. Your eidolon gains the [Magical Understudy](/feat/magical-understudy-impossible-magic-feat-feat-9231) summoner feat, despite not meeting the prerequisite level, and can choose fey gift cantrips in addition to primal cantrips. As normal for a feat you are granted by name, you can't retrain Magical Understudy into another feat.\n\n## Fey Mischief\n\nYour eidolon's fey magic becomes more powerful and mischievous. Your eidolon gains the [Magical Adept](/feat/magical-adept-impossible-magic-feat-feat-9255) feat, despite not meeting the prerequisite level, and can choose from fey gift spells in addition to primal spells.\n\n## Fey Chicanery\n\nEver full of tricks, your fey eidolon twists magical protections into your shared life force, granting them a [_contingency_](/spell/contingency-player-core) in their back pocket for desperate situations. During your daily preparations, your eidolon can cast a _contingency_ spell. The 4th-rank spell they choose must come from the primal or fey gift list, and must either be common or be another spell you have access to.",
-    "data": {
-      "type": "other",
-      "category": "Summoner Eidolon",
-      "breadcrumbs": [],
-      "referenceUrl": "https://2e.aonprd.com/Eidolons.aspx?ID=22"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "impossible-magic",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "eidolon",
-      "fey",
-      "impossible-magic",
-      "remaster",
-      "summoner-eidolon"
-    ],
-    "sources": [
-      {
-        "name": "Impossible Magic",
-        "url": "https://2e.aonprd.com/Eidolons.aspx?ID=22",
-        "page": 75
       }
     ],
     "modifiers": [],
@@ -1674,7 +1561,7 @@
     "systemVersion": "1.2.10",
     "name": "Ochygholl, The Poisoned Star",
     "slug": "ochygholl-the-poisoned-star-impossible-magic-runesmith-rune-runesmith-rune-42",
-    "descr": "**Usage** drawn on a creature\n\n---\n\nThis awe-inspiring rune of pointed curves is rumored to have been part of the magic that alghollthus used to call down the meteoroids of the Earthfall cataclysm. The rune-bearer senses a foreboding shadow overhead and that something terrible is about to happen. This dread is contagious. The rune-bearer becomes [doomed 1](/condition/doomed-player-core), and its allies that begin their turn adjacent to the rune-bearer also become doomed 1 for 1 round. Each creature doomed this way takes 10 mental damage the first time each round it attempts an attack roll or skill check.\n\n**Invocation**\n([fire](/trait/fire)) The rune calls a meteorite down on the rune-bearer, fulfilling its terrible promise. Each creature in a 10-foot [burst](/rule/burst-rules-2385) centered on a corner in the rune-bearer's space takes 3d10 bludgeoning damage with a [basic](/rule/basic-saving-throws-rules-2297) Reflex save. Then, each creature within a 40-foot burst centered on that same corner takes 8d6 fire damage, also with a basic Reflex save. This invocation has the [death](/trait/death) trait for doomed creatures.",
+    "descr": "**Usage** drawn on a creature\n\n---\n\nThe rune-bearer senses a foreboding shadow overhead and that something terrible is about to happen. This dread is contagious. The rune-bearer becomes [doomed 1](/condition/doomed-player-core), and its allies that begin their turn adjacent to the rune-bearer also become doomed 1 for 1 round. Each creature doomed this way takes 10 mental damage the first time each round it attempts an attack roll or skill check.\n\n**Invocation**\n([fire](/trait/fire)) The rune calls a meteorite down on the rune-bearer, fulfilling its terrible promise. Each creature in a 10-foot [burst](/rule/burst-rules-2385) centered on a corner in the rune-bearer's space takes 3d10 bludgeoning damage with a [basic](/rule/basic-saving-throws-rules-2297) Reflex save. Then, each creature within a 40-foot burst centered on that same corner takes 8d6 fire damage, also with a basic Reflex save. This invocation has the [death](/trait/death) trait for doomed creatures.",
     "data": {
       "type": "other",
       "category": "Runesmith Rune",
@@ -2010,44 +1897,6 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "AF56A1D3-9563-5A8C-A379-4CD1682CC547",
-    "kind": "Rule",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Psychopomp",
-    "slug": "psychopomp-impossible-magic-eidolon-eidolon-25",
-    "descr": "Your eidolon is a psychopomp, a creature whose sworn duty is to usher souls safely to the afterlife and maintain the courts of the dead. Psychopomp eidolons have a variety of appearances, but since they often traffic with mortals, their form typically includes an elaborate mask. You and your psychopomp eidolon share an important fate together, whether it relates directly to your own soul or to a mission that will somehow protect the souls of others.\n\n**Tradition** Divine\n\n**Home Plane** The Boneyard\n\n---\n\n**Size** Medium\n\n**Suggested Attacks** beak (piercing), claw (slashing), fist (bludgeoning), jaws (piercing), unarmed attacks shaped like a weapon\n\n- Str\n- Dex\n- Con 3\n- Int 0\n- Wis 1\n- Cha -1\n- AC ( Dex cap)\n\n**Skills** Intimidation, Religion\n\n**Senses** darkvision\n\n**Language** [Requian](/language/requian)\n\n**Speed** 25 feet\n\n---\n\n**Eidolon Abilities**\n\n- **Initial** Shepherd’s Touch\n- **Symbiosis** Hidden Watcher\n- **Transcendence** Spirit Taker\n\n## Shepherd’s Touch\n\nYour eidolon's attacks possess a psychopomp's ability to harm the living and the dead. Your eidolon's unarmed Strikes affect incorporeal creatures as though etched with a _[ghost touch](/item/ghost-touch-gm-core)_ property rune and deal an extra 1 void damage to living creatures and an extra 1 vitality damage to undead.\n\n## Hidden Watcher\n\nYour eidolon can render both of you unseen. Once per hour, they can cast [_invisibility_](/spell/invisibility-player-core) as a divine innate spell targeting you, them, or both of you at once. If the spell targeted both of you, the spell ends for both of you if either of you uses a hostile action.\n\n## Spirit Taker\n\nYour eidolon is particularly capable when it comes to handling bodiless spirits and putting undead to their final rest. Your eidolon can see incorporeal creatures inside of solid objects and can attack them with Strikes without penalty; an incorporeal creature in a solid object that takes damage from your eidolon's Strike is expelled from the object to the nearest available space, moving closer to your eidolon if possible.\n\n Additionally, your eidolon can target or affect a creature projecting its consciousness (such as via project image) or possessing another creature, even if its body is elsewhere, though your eidolon must know about the possession or projection and choose to do so.\n\n Finally, the spirit of an undead destroyed by your eidolon's Strikes is sent directly to the Boneyard for judgment; an undead with an ability to avoid such a fate automatically, such as a ghost's rejuvenation, can attempt a [counteract](/rule/counteracting-rules-3280) check against your spell DC to return via that ability as normal. In that case, the enemy uses its Will save modifier as its counteract modifier. When your eidolon destroys an undead (even if the undead later returns), they gain temporary Hit Points equal to your level that last for 1 minute.",
-    "data": {
-      "type": "other",
-      "category": "Summoner Eidolon",
-      "breadcrumbs": [],
-      "referenceUrl": "https://2e.aonprd.com/Eidolons.aspx?ID=25"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "impossible-magic",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "eidolon",
-      "impossible-magic",
-      "monitor",
-      "psychopomp",
-      "remaster",
-      "summoner-eidolon"
-    ],
-    "sources": [
-      {
-        "name": "Impossible Magic",
-        "url": "https://2e.aonprd.com/Eidolons.aspx?ID=25",
-        "page": 77
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "B74E7D9A-C4BE-57D4-B5D6-F8A6FE288A4C",
     "kind": "Rule",
     "system": "pf2e",
@@ -2273,45 +2122,6 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "3EC121C3-8F93-5EE4-AE2A-FFE78BA0E800",
-    "kind": "Rule",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Rovan, Seal of the Dead Vault",
-    "slug": "rovan-seal-of-the-dead-vault-impossible-magic-runesmith-rune-runesmith-rune-43",
-    "descr": "**Usage** drawn on a creature\n\n---\n\nThis mighty, jagged rune is just one of several that keeps the Destroyer sealed in his prison, deep in Golarion's core. The creature takes a –20-foot status penalty to its land Speed and a –40-foot status penalty to all other Speeds as the rune attempts to bind the creature. If a creature's [fly Speed](/rule/fly-speed-rules-2350) is reduced to 0 this way, it can't take the [Fly](/action/fly-player-core) or [Arrest a Fall](/action/arrest-a-fall-player-core) actions.\n\n**Invocation**\n([incapacitation](/trait/incapacitation)) The ground in the rune-bearer's space and in a 10-foot [emanation](/rule/emanation-rules-2387) becomes [difficult terrain](/rule/difficult-terrain-rules-2366) permanently, and the rune-bearer must attempt a Fortitude saving throw as the earth around it attempts to surround and imprison it. The rune-bearer is then immune to your _rovan, seal of the Dead Vault_ runes for 24 hours.\n\n**Critical Success** The bearer is unaffected.\n\n**Success** The rune-bearer becomes slowed 1 for 1 round.\n\n**Failure** The rune-bearer becomes slowed 2 for 1 round.\n\n**Critical Failure** The bearer becomes restrained and blinded as it is trapped in a massive, compressed sphere of earth. While restrained, the bearer is also slowed 2. If the bearer is unable to escape the sphere within 3 rounds, it becomes petrified. Over the course of a year, the sphere forms a small hill around it, hiding its buried prisoner. At the top of the hill, a stone with the image of this rune remains. Counteracting the stone frees the prisoner.",
-    "data": {
-      "type": "other",
-      "category": "Runesmith Rune",
-      "breadcrumbs": [],
-      "referenceUrl": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=43"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "impossible-magic",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "divine",
-      "earth",
-      "impossible-magic",
-      "remaster",
-      "rune",
-      "runesmith",
-      "runesmith-rune"
-    ],
-    "sources": [
-      {
-        "name": "Impossible Magic",
-        "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=43",
-        "page": 61
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "97509CB5-F163-5659-8F84-1C7416382335",
     "kind": "Rule",
     "system": "pf2e",
@@ -2358,7 +2168,7 @@
     "systemVersion": "1.2.10",
     "name": "School of Breathtaking Influence",
     "slug": "school-of-breathtaking-influence-impossible-magic-arcane-school-arcane-school-31",
-    "descr": "You have sway in powerful social circles and pride yourself on being able to predict and manipulate opponents. Less scrupulous academies openly teach this curriculum to aspiring politicians, while other colleges frame it as the study of countering mental manipulation. These spells are staples in Quantium, where ambition and ruthlessness are measures of success.\n\n**Curriculum**\n- Cantrips:\n[Daze](/spell/daze-player-core), [Infectious Enthusiasm](/spell/infectious-enthusiasm-impossible-magic-spell-spell-2748)\n- 1st:\n[Command](/spell/command-player-core), [Fear](/spell/fear-player-core), [Sleep](/spell/sleep-player-core)\n- 2nd:\n[Blood Vendetta](/spell/blood-vendetta-player-core), [Phantom Crowd](/spell/phantom-crowd-impossible-magic-spell-spell-2787)\n- 3rd:\n[Enthrall](/spell/enthrall-player-core), [Mind of Menace](/spell/mind-of-menace-impossible-magic-spell-spell-2769)\n- 4th:\n[Confusion](/spell/confusion-player-core), [Outcast's Curse](/spell/outcast-s-curse-player-core)\n- 5th:\n[Subconscious Suggestion](/spell/subconscious-suggestion-player-core), [Wave of Despair](/spell/wave-of-despair-player-core)\n- 6th:\n[Dominate](/spell/dominate-player-core), [Never Mind](/spell/never-mind-player-core)\n- 7th:\n[Contingency](/spell/contingency-player-core), [Puppet Strings](/spell/puppet-strings-impossible-magic-spell-spell-2796)\n- 8th:\n[Dream Council](/spell/dream-council-player-core-2), [Hidden Mind](/spell/hidden-mind-gm-core)\n- 9th:\n[Telepathic Demand](/spell/telepathic-demand-player-core-2)\n\n**School Spells**\n- Initial: [Appeal to Authority](/spell/appeal-to-authority-impossible-magic-spell-spell-2920)\n- Advanced: [Hot Air](/spell/hot-air-impossible-magic-spell-spell-2921)",
+    "descr": "You have sway in powerful social circles and pride yourself on being able to predict and manipulate opponents. Less scrupulous academies openly teach this curriculum to aspiring politicians, while other colleges frame it as the study of countering mental manipulation.\n\n**Curriculum**\n- Cantrips:\n[Daze](/spell/daze-player-core), [Infectious Enthusiasm](/spell/infectious-enthusiasm-impossible-magic-spell-spell-2748)\n- 1st:\n[Command](/spell/command-player-core), [Fear](/spell/fear-player-core), [Sleep](/spell/sleep-player-core)\n- 2nd:\n[Blood Vendetta](/spell/blood-vendetta-player-core), [Phantom Crowd](/spell/phantom-crowd-impossible-magic-spell-spell-2787)\n- 3rd:\n[Enthrall](/spell/enthrall-player-core), [Mind of Menace](/spell/mind-of-menace-impossible-magic-spell-spell-2769)\n- 4th:\n[Confusion](/spell/confusion-player-core), [Outcast's Curse](/spell/outcast-s-curse-player-core)\n- 5th:\n[Subconscious Suggestion](/spell/subconscious-suggestion-player-core), [Wave of Despair](/spell/wave-of-despair-player-core)\n- 6th:\n[Dominate](/spell/dominate-player-core), [Never Mind](/spell/never-mind-player-core)\n- 7th:\n[Contingency](/spell/contingency-player-core), [Puppet Strings](/spell/puppet-strings-impossible-magic-spell-spell-2796)\n- 8th:\n[Dream Council](/spell/dream-council-player-core-2), [Hidden Mind](/spell/hidden-mind-gm-core)\n- 9th:\n[Telepathic Demand](/spell/telepathic-demand-player-core-2)\n\n**School Spells**\n- Initial: [Appeal to Authority](/spell/appeal-to-authority-impossible-magic-spell-spell-2920)\n- Advanced: [Hot Air](/spell/hot-air-impossible-magic-spell-spell-2921)",
     "data": {
       "type": "other",
       "category": "Wizard Arcane School",
@@ -2394,7 +2204,7 @@
     "systemVersion": "1.2.10",
     "name": "School of Keen Inquiry",
     "slug": "school-of-keen-inquiry-impossible-magic-arcane-school-arcane-school-32",
-    "descr": "You’re a scholar of truth, seeking knowledge about the nature of existence and events past, present, and future. Whether you share or obfuscate that truth—best reserve judgment until you know what you’re working with. Quantium’s elite claim agents of Her Most Keen Eye, Nex’s network of spies, developed this curriculum, but it’s a staple in many politically oriented colleges.\n\n**Curriculum**\n- Cantrips:\n[Detect Magic](/spell/detect-magic-player-core), [Sigil](/spell/sigil-player-core)\n- 1st:\n[Disguise Magic](/spell/disguise-magic-player-core), [Illusory Disguise](/spell/illusory-disguise-player-core), [Mindlink](/spell/mindlink-player-core)\n- 2nd:\n[Knock](/spell/knock-player-core), [See the Unseen](/spell/see-the-unseen-player-core)\n- 3rd:\n[Clairaudience](/spell/clairaudience-player-core), [Locate](/spell/locate-player-core)\n- 4th:\n[Clairvoyance](/spell/clairvoyance-player-core), [Detect Scrying](/spell/detect-scrying-player-core)\n- 5th:\n[Mind Probe](/spell/mind-probe-player-core), [Scouting Eye](/spell/scouting-eye-player-core)\n- 6th:\n[Scrying](/spell/scrying-player-core), [Truesight](/spell/truesight-player-core)\n- 7th:\n[Retrocognition](/spell/retrocognition-player-core), [True Target](/spell/true-target-player-core)\n- 8th:\n[Disappearance](/spell/disappearance-player-core), [Pinpoint](/spell/pinpoint-player-core)\n- 9th:\n[Foresight](/spell/foresight-player-core)\n\n**School Spells**\n- Initial: [Fact Check](/spell/fact-check-impossible-magic-spell-spell-2922)\n- Advanced: [Unsettling Perspective](/spell/unsettling-perspective-impossible-magic-spell-spell-2923)",
+    "descr": "You’re a scholar of truth, seeking knowledge about the nature of existence and events past, present, and future. Whether you share or obfuscate that truth—best reserve judgment until you know what you’re working with.\n\n**Curriculum**\n- Cantrips:\n[Detect Magic](/spell/detect-magic-player-core), [Sigil](/spell/sigil-player-core)\n- 1st:\n[Disguise Magic](/spell/disguise-magic-player-core), [Illusory Disguise](/spell/illusory-disguise-player-core), [Mindlink](/spell/mindlink-player-core)\n- 2nd:\n[Knock](/spell/knock-player-core), [See the Unseen](/spell/see-the-unseen-player-core)\n- 3rd:\n[Clairaudience](/spell/clairaudience-player-core), [Locate](/spell/locate-player-core)\n- 4th:\n[Clairvoyance](/spell/clairvoyance-player-core), [Detect Scrying](/spell/detect-scrying-player-core)\n- 5th:\n[Mind Probe](/spell/mind-probe-player-core), [Scouting Eye](/spell/scouting-eye-player-core)\n- 6th:\n[Scrying](/spell/scrying-player-core), [Truesight](/spell/truesight-player-core)\n- 7th:\n[Retrocognition](/spell/retrocognition-player-core), [True Target](/spell/true-target-player-core)\n- 8th:\n[Disappearance](/spell/disappearance-player-core), [Pinpoint](/spell/pinpoint-player-core)\n- 9th:\n[Foresight](/spell/foresight-player-core)\n\n**School Spells**\n- Initial: [Fact Check](/spell/fact-check-impossible-magic-spell-spell-2922)\n- Advanced: [Unsettling Perspective](/spell/unsettling-perspective-impossible-magic-spell-spell-2923)",
     "data": {
       "type": "other",
       "category": "Wizard Arcane School",
@@ -2424,49 +2234,13 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "6F0FC089-1FD8-56E4-A13B-9E6011E1D5C9",
-    "kind": "Rule",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "School of Nexian Spaces",
-    "slug": "school-of-nexian-spaces-impossible-magic-arcane-school-arcane-school-33",
-    "descr": "Whether your goal is immortality or creating a world with every detail tailored to your liking, retracing Nex’s experiments with demiplanes is the road to achieving your desires. Your formal learning starts with reshaping your current reality and drawing power from other planes of existence. You graduate to creating extraplanar spaces and traveling between planes, making time and space yours to mold like clay.\n\n**Curriculum**\n- Cantrips:\n[Phase Bolt](/spell/phase-bolt-dark-archive), [Warp Step](/spell/warp-step-dark-archive)\n- 1st:\n[Alarm](/spell/alarm-player-core), [Pet Cache](/spell/pet-cache-player-core), [Thoughtful Gift](/spell/thoughtful-gift-player-core-2)\n- 2nd:\n[Dimensional Drop](/spell/dimensional-drop-impossible-magic-spell-spell-2676), [Vanish Weapon](/spell/vanish-weapon-impossible-magic-spell-spell-2857)\n- 3rd:\n[Cozy Cabin](/spell/cozy-cabin-player-core), [Far Reach](/spell/far-reach-impossible-magic-spell-spell-2698)\n- 4th:\n[Flicker](/spell/flicker-player-core), [Liminal Doorway](/spell/liminal-doorway-player-core)\n- 5th:\n[Banishment](/spell/banishment-player-core), [Space Fold Gate](/spell/space-fold-gate-impossible-magic-spell-spell-2822)\n- 6th:\n[Collective Transposition](/spell/collective-transposition-player-core-2), [Proximal Shift](/spell/proximal-shift-impossible-magic-spell-spell-2794)\n- 7th:\n[Interplanar Teleport](/spell/interplanar-teleport-player-core), [Planar Palace](/spell/planar-palace-player-core)\n- 8th:\n[Quandary](/spell/quandary-player-core), [Stars of Another Sky](/spell/stars-of-another-sky-impossible-magic-spell-spell-2828)\n- 9th:\n[Resplendent Mansion](/spell/resplendent-mansion-player-core-2)\n\n**School Spells**\n- Initial: [Extradimensional Cover](/spell/extradimensional-cover-impossible-magic-spell-spell-2924)\n- Advanced: [Unbounded Sphere](/spell/unbounded-sphere-impossible-magic-spell-spell-2925)",
-    "data": {
-      "type": "other",
-      "category": "Wizard Arcane School",
-      "breadcrumbs": [],
-      "referenceUrl": "https://2e.aonprd.com/ArcaneSchools.aspx?ID=33"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "impossible-magic",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "arcane-school",
-      "impossible-magic",
-      "remaster",
-      "wizard-arcane-school"
-    ],
-    "sources": [
-      {
-        "name": "Impossible Magic",
-        "url": "https://2e.aonprd.com/ArcaneSchools.aspx?ID=33",
-        "page": 108
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "48EC4B85-ABCC-58D9-BC32-82F5ED15152C",
     "kind": "Rule",
     "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "School of Quantic Control",
     "slug": "school-of-quantic-control-impossible-magic-arcane-school-arcane-school-34",
-    "descr": "You’re an architect, but not merely of buildings. You call upon elemental forces to control the building blocks of reality itself, reshaping the environment and moving creatures like the world is a diorama for you to perfect. Your curriculum draws heavily upon the experience of the geniekin of Quantium’s Wish, who maintain the infrastructure of Nex’s capital in seeming defiance of physics itself.\n\n**Curriculum**\n- Cantrips:\n[Gale Blast](/spell/gale-blast-player-core-2), [Scatter Scree](/spell/scatter-scree-player-core-2)\n- 1st:\n[Cradle Aloft](/spell/cradle-aloft-impossible-magic-spell-spell-2663), [Gentle Landing](/spell/gentle-landing-player-core), [Pummeling Rubble](/spell/pummeling-rubble-player-core)\n- 2nd:\n[Dismantle](/spell/dismantle-player-core-2), [Unrelenting Gravity](/spell/unrelenting-gravity-impossible-magic-spell-spell-2855)\n- 3rd:\n[Chosen Gravity](/spell/chosen-gravity-impossible-magic-spell-spell-2654), [Inertia Lock](/spell/inertia-lock-impossible-magic-spell-spell-2746)\n- 4th:\n[Containment](/spell/containment-player-core-2), [Living Terrain](/spell/living-terrain-impossible-magic-spell-spell-2758)\n- 5th:\n[Control Water](/spell/control-water-player-core), [Wall of Stone](/spell/wall-of-stone-player-core)\n- 6th:\n[Repulsion](/spell/repulsion-player-core), [Wall of Force](/spell/wall-of-force-player-core)\n- 7th:\n[Infinitesimal Collapse Field](/spell/infinitesimal-collapse-field-impossible-magic-spell-spell-2750), [Planar Seal](/spell/planar-seal-player-core)\n- 8th:\n[Arctic Rift](/spell/arctic-rift-player-core), [Earthbreaker Stride](/spell/earthbreaker-stride-impossible-magic-spell-spell-2684)\n- 9th:\n[Implosion](/spell/implosion-player-core)\n\n**School Spells**\n- Initial: [Circle of Weakness](/spell/circle-of-weakness-impossible-magic-spell-spell-2926)\n- Advanced: [Quantic Dampening](/spell/quantic-dampening-impossible-magic-spell-spell-2927)",
+    "descr": "You’re an architect, but not merely of buildings. You call upon elemental forces to control the building blocks of reality itself, reshaping the environment and moving creatures like the world is a diorama for you to perfect.\n\n**Curriculum**\n- Cantrips:\n[Gale Blast](/spell/gale-blast-player-core-2), [Scatter Scree](/spell/scatter-scree-player-core-2)\n- 1st:\n[Cradle Aloft](/spell/cradle-aloft-impossible-magic-spell-spell-2663), [Gentle Landing](/spell/gentle-landing-player-core), [Pummeling Rubble](/spell/pummeling-rubble-player-core)\n- 2nd:\n[Dismantle](/spell/dismantle-player-core-2), [Unrelenting Gravity](/spell/unrelenting-gravity-impossible-magic-spell-spell-2855)\n- 3rd:\n[Chosen Gravity](/spell/chosen-gravity-impossible-magic-spell-spell-2654), [Inertia Lock](/spell/inertia-lock-impossible-magic-spell-spell-2746)\n- 4th:\n[Containment](/spell/containment-player-core-2), [Living Terrain](/spell/living-terrain-impossible-magic-spell-spell-2758)\n- 5th:\n[Control Water](/spell/control-water-player-core), [Wall of Stone](/spell/wall-of-stone-player-core)\n- 6th:\n[Repulsion](/spell/repulsion-player-core), [Wall of Force](/spell/wall-of-force-player-core)\n- 7th:\n[Infinitesimal Collapse Field](/spell/infinitesimal-collapse-field-impossible-magic-spell-spell-2750), [Planar Seal](/spell/planar-seal-player-core)\n- 8th:\n[Arctic Rift](/spell/arctic-rift-player-core), [Earthbreaker Stride](/spell/earthbreaker-stride-impossible-magic-spell-spell-2684)\n- 9th:\n[Implosion](/spell/implosion-player-core)\n\n**School Spells**\n- Initial: [Circle of Weakness](/spell/circle-of-weakness-impossible-magic-spell-spell-2926)\n- Advanced: [Quantic Dampening](/spell/quantic-dampening-impossible-magic-spell-spell-2927)",
     "data": {
       "type": "other",
       "category": "Wizard Arcane School",
@@ -3200,44 +2974,6 @@
         "name": "Impossible Magic",
         "url": "https://2e.aonprd.com/HybridStudies.aspx?ID=16",
         "page": 14
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "3EF8D926-C6DE-5A48-93F5-5D005DCD7037",
-    "kind": "Rule",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Xinsala, The Well of Virtues",
-    "slug": "xinsala-the-well-of-virtues-impossible-magic-runesmith-rune-runesmith-rune-44",
-    "descr": "**Usage** drawn on an unoccupied square\n\n---\n\nThis complex rune comprises many different ligatures from the ancient Thassilonian runes representing the seven virtues of rule, before they were corrupted by the runelords. When drawn, it creates a well of glowing energy that occupies the square it's drawn on and creates an aura of swirling, virtuous runes in a 30-foot [emanation](/rule/emanation-rules-2387). While in the aura, you or any of your allies gain a +1 status bonus to AC against magic, a +1 status bonus to saving throws against magic, and [resistance](/rule/resistance-rules-2318) 10 to damage from magical effects.\n\n**Invocation**\n([healing](/trait/healing), [vitality](/trait/vitality)) The well explodes outward with invigorating force. The well heals any number of creatures in its area for a total of 70 Hit Points divided as you choose, and you and each of your allies in the area gain a +20-foot status bonus to your Speeds and are [quickened](/condition/quickened-player-core) for 1 round. The extra action from quickened can be used only to [Stride](/action/stride-player-core) or [Strike](/action/strike-player-core).",
-    "data": {
-      "type": "other",
-      "category": "Runesmith Rune",
-      "breadcrumbs": [],
-      "referenceUrl": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=44"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "impossible-magic",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "impossible-magic",
-      "magical",
-      "remaster",
-      "rune",
-      "runesmith",
-      "runesmith-rune"
-    ],
-    "sources": [
-      {
-        "name": "Impossible Magic",
-        "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=44",
-        "page": 61
       }
     ],
     "modifiers": [],

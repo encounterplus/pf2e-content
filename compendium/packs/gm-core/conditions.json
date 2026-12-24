@@ -600,7 +600,7 @@
     "systemVersion": "1.2.10",
     "name": "Effect: Call Upon the Ancient Life",
     "slug": "effect-call-upon-the-ancient-life-gm-core",
-    "descr": "Granted by [Belt Of Long Life](/item/belt-of-long-life-gm-core)\n\nYou recover 15 Hit Points at the start of your turn.\n\n*Note: Adjust duration based on roll results.*",
+    "descr": "Granted by [Belt Of Long Life](/item/belt-of-long-life-gm-core)\n\nYou recover 15 Hit Points at the start of your turn.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1062,7 +1062,7 @@
     "systemVersion": "1.2.10",
     "name": "Effect: Forge Warden",
     "slug": "effect-forge-warden-gm-core",
-    "descr": "Granted by [Forge Warden](/item/forge-warden-gm-core)\n\nYou and any adjacent allies have fire resistance 5 while you have the shield raised.",
+    "descr": "Granted by Forge Warden\n\nYou and any adjacent allies have fire resistance 5 while you have the shield raised.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1095,7 +1095,7 @@
     "systemVersion": "1.2.10",
     "name": "Effect: Forgefather's Seal",
     "slug": "effect-forgefather-s-seal-gm-core",
-    "descr": "Granted by [Forgefather'S Seal](/item/forgefather-s-seal-gm-core)\n\nYou gain fire resistance 40. You ignore the armor's check penalty and Speed penalty (if any); if the armor is light or medium, increase its item bonus to AC by 1.",
+    "descr": "Granted by Forgefather'S Seal\n\nYou gain fire resistance 40. You ignore the armor's check penalty and Speed penalty (if any); if the armor is light or medium, increase its item bonus to AC by 1.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1128,7 +1128,7 @@
     "systemVersion": "1.2.10",
     "name": "Effect: Forgefather's Seal (Stalwart Sacrifice)",
     "slug": "effect-forgefather-s-seal-stalwart-sacrifice-gm-core",
-    "descr": "Granted by [Forgefather'S Seal](/item/forgefather-s-seal-gm-core)\n\nThe chosen creatures also gain a +4 status bonus to AC and saving throws, and fast healing 15.",
+    "descr": "Granted by Forgefather'S Seal\n\nThe chosen creatures also gain a +4 status bonus to AC and saving throws, and fast healing 15.",
     "data": {
       "rarity": "common",
       "traits": [],

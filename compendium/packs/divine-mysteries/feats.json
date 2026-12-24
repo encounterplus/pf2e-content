@@ -1,53 +1,5 @@
 [
   {
-    "id": "0D60D059-32D8-53DE-B3F1-20835C5EBFF2",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Advanced Domain Spirit",
-    "slug": "advanced-domain-spirit-divine-mysteries-feat-feat-7576",
-    "descr": "**Archetype** [Rivethun Emissary](/archetype/rivethun-emissary-divine-mysteries-archetype-archetype-308)\n\n**Prerequisites**\n[Domain Spirit](/feat/domain-spirit-divine-mysteries-feat-feat-7573)\n\n---\n\nYour connection with your domain spirit has deepened. You gain the advanced domain spell from the domain granted by your domain spirit.",
-    "data": {
-      "level": 10,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Domain Spirit",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "**Archetype** Rivethun Emissary\n\n**Prerequisites**\nDomain Spirit\n\n---\n\nYour connection with your domain spirit has deepened. You gain the advanced domain spell from the domain granted by your domain spirit.",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "divine-mysteries",
-      "feat",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7576",
-        "page": 293
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "1B56F350-4FF3-56CD-A1DE-04E868057152",
     "kind": "Feat",
     "system": "pf2e",
@@ -145,54 +97,6 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "60D6F065-6C76-56F0-BE65-418274F27E1B",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Basic Rivethun Spellcasting",
-    "slug": "basic-rivethun-spellcasting-divine-mysteries-feat-feat-7589",
-    "descr": "**Archetype** [Rivethun Involutionist](/archetype/rivethun-involutionist-divine-mysteries-archetype-archetype-310)\n\n**Prerequisites**\n[Rivethun Involutionist Dedication](/feat/rivethun-involutionist-dedication-divine-mysteries-feat-feat-7588)\n\n---\n\nYou gain the [basic spellcasting](/rule/spellcasting-archetypes-rules-2132) benefits. Each time you gain a spell slot of a new rank from the Rivethun involutionist archetype, add a common [divine](/trait/divine) spell of the appropriate rank, another appropriate divine spell you learned or discovered, or any other divine spell to which you have access, to your repertoire.\n\n## Basic Rivethun Spellcasting leads to...\n\n[Expert Rivethun Spellcasting](/feat/expert-rivethun-spellcasting-divine-mysteries-feat-feat-7591)",
-    "data": {
-      "level": 4,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Rivethun Involutionist Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "**Archetype** Rivethun Involutionist\n\n**Prerequisites**\nRivethun Involutionist Dedication\n\n---\n\nYou gain the basic spellcasting benefits. Each time you gain a spell slot of a new rank from the Rivethun involutionist archetype, add a common divine spell of the appropriate rank, another appropriate divine spell you learned or discovered, or any other divine spell to which you have access, to your repertoire.\n\n## Basic Rivethun Spellcasting leads to...\n\nExpert Rivethun Spellcasting",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "divine-mysteries",
-      "feat",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7589",
-        "page": 295
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "BFFAF723-F48B-5215-9CF4-A96062CB1A64",
     "kind": "Feat",
     "system": "pf2e",
@@ -259,7 +163,7 @@
     "systemVersion": "1.2.10",
     "name": "Celestial Form",
     "slug": "celestial-form-divine-mysteries-feat-feat-7525",
-    "descr": "**Prerequisites**\n[[Champion](/class/champion-player-core-2)] [holy](/trait/holy)\n\n---\n\nYou take on a [celestial](/trait/celestial) countenance, gaining the features of a type of celestial who serves your deity; for example, as an angel, you gain a halo and feathery wings. You gain a [fly Speed](/rule/fly-speed-rules-2350) equal to your Speed. You gain [darkvision](/rule/darkvision-and-greater-darkvision-rules-2410) if you don’t already have it, and you gain the celestial trait and the trait appropriate to the type of servitor you’ve become (archon, angel, or azata, for example).",
+    "descr": "**Prerequisites**\n[[Champion](/class/champion-player-core-2)] [holy](/trait/holy)\n\n---\n\nYou take on a celestial countenance, gaining the features of a type of celestial who serves your deity; for example, as an angel, you gain a halo and feathery wings. You gain a [fly Speed](/rule/fly-speed-rules-2350) equal to your Speed. You gain [darkvision](/rule/darkvision-and-greater-darkvision-rules-2410) if you don’t already have it, and you gain the celestial trait and the trait appropriate to the type of servitor you’ve become (archon, angel, or azata, for example).",
     "data": {
       "level": 18,
       "rarity": "common",
@@ -307,7 +211,7 @@
     "systemVersion": "1.2.10",
     "name": "Challenge Insight",
     "slug": "challenge-insight-divine-mysteries-feat-feat-7562",
-    "descr": "**Archetype** [Palatine Detective](/archetype/palatine-detective-divine-mysteries-archetype-archetype-306)\n\n**Frequency**\nonce per day\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n**Trigger**\nA creature you can see [Casts a Spell](/action/cast-a-spell-player-core) that is from the divine or occult tradition.\n\n**Requirements**\nThe triggering caster must be able to hear and understand you.\n\n---\n\nYour deep grasp of the mystical lets you know exactly what to say to make others doubt how well they understand the source of their own power. Attempt a [counteract](/rule/counteracting-rules-3280) check against the triggering spell. Your counteract rank is half your level rounded up. You use your Occultism modifier as your counteract modifier if the triggering spell is from the occult tradition, or your Religion modifier if the triggering spell is from the divine tradition. If you successfully counteract the spell, the caster becomes [stupefied](/condition/stupefied-player-core) 1 until the end of their next turn.",
+    "descr": "**Archetype** Palatine Detective\n\n**Frequency**\nonce per day\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n**Trigger**\nA creature you can see [Casts a Spell](/action/cast-a-spell-player-core) that is from the divine or occult tradition.\n\n**Requirements**\nThe triggering caster must be able to hear and understand you.\n\n---\n\nYour deep grasp of the mystical lets you know exactly what to say to make others doubt how well they understand the source of their own power. Attempt a [counteract](/rule/counteracting-rules-3280) check against the triggering spell. Your counteract rank is half your level rounded up. You use your Occultism modifier as your counteract modifier if the triggering spell is from the occult tradition, or your Religion modifier if the triggering spell is from the divine tradition. If you successfully counteract the spell, the caster becomes [stupefied](/condition/stupefied-player-core) 1 until the end of their next turn.",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -417,60 +321,6 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "6318E682-96B8-550E-984C-00741039AAEB",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Consult the Spirits (Rivethun Emissary)",
-    "slug": "consult-the-spirits-rivethun-emissary-divine-mysteries-feat-feat-7577",
-    "descr": "**Archetype** [Rivethun Emissary](/archetype/rivethun-emissary-divine-mysteries-archetype-archetype-308)\n\n**Frequency**\nonce per day\n\n**Prerequisites**\n[Rivethun Emissary Dedication](/feat/rivethun-emissary-dedication-divine-mysteries-feat-feat-7571)\n\n---\n\nYou spend 1 hour communing with powerful spirits of the world to gain insight, information, or advice. Select advice or answers.\n\nIf you selected advice, choose a particular goal or activity you plan to engage in today, or an event you might expect to happen today. The spirits share with you a cryptic clue or piece of advice that could help with the chosen event, often in the form of a rhyme or omen.\n\nIf you selected answers, ask two clear and concise questions. The spirits answer your questions. If the question is easy for the spirits to answer accurately, they answer clearly. Otherwise, they answer cryptically, often in the form of a rhyme or omen.\n\nRegardless of your choice, the spirits additionally bless you, granting you a +1 status bonus with a skill that the spirits believe will be of use to you today. The GM selects this skill on behalf of the spirits. This bonus lasts until the end of the day.\n\n## Consult the Spirits (Rivethun Emissary) leads to...\n\n[Embolded With Glorious Purpose](/feat/embolded-with-glorious-purpose-divine-mysteries-feat-feat-7580)",
-    "data": {
-      "level": 12,
-      "rarity": "common",
-      "traits": [
-        "archetype",
-        "exploration"
-      ],
-      "prerequisites": "Rivethun Emissary Dedication",
-      "frequency": "once per day",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "**Archetype** Rivethun Emissary\n\n**Frequency**\nonce per day\n\n**Prerequisites**\nRivethun Emissary Dedication\n\n---\n\nYou spend 1 hour communing with powerful spirits of the world to gain insight, information, or advice. Select advice or answers.\n\nIf you selected advice, choose a particular goal or activity you plan to engage in today, or an event you might expect to happen today. The spirits share with you a cryptic clue or piece of advice that could help with the chosen event, often in the form of a rhyme or omen.\n\nIf you selected answers, ask two clear and concise questions. The spirits answer your questions. If the question is easy for the spirits to answer accurately, they answer clearly. Otherwise, they answer cryptically, often in the form of a rhyme or omen.\n\nRegardless of your choice, the spirits additionally bless you, granting you a +1 status bonus with a skill that the spirits believe will be of use to you today. The GM selects this skill on behalf of the spirits. This bonus lasts until the end of the day.\n\n## Consult the Spirits (Rivethun Emissary) leads to...\n\nEmbolded With Glorious Purpose",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "exploration",
-          "slug": "exploration"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "divine-mysteries",
-      "exploration",
-      "feat",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7577",
-        "page": 293
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "BC339C1B-B4E2-5985-BE56-F008973AF93F",
     "kind": "Feat",
     "system": "pf2e",
@@ -525,7 +375,7 @@
     "systemVersion": "1.2.10",
     "name": "Cursebreaker",
     "slug": "cursebreaker-divine-mysteries-feat-feat-7563",
-    "descr": "**Archetype** [Palatine Detective](/archetype/palatine-detective-divine-mysteries-archetype-archetype-306)\n\n**Frequency**\nonce per day\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n---\n\nUsing various implements and esoteric methods, you can attempt to remove a curse from an unfortunate victim. It takes 10 minutes to perform these rites on a willing creature, who must remain within your reach the entire time. Attempt to [counteract](/rule/counteracting-rules-3280) one [curse](/trait/curse) afflicting the creature; your counteract rank is half your level rounded up, and you use either your Occultism or Religion modifier as your counteract modifier. If the afflicted creature or the individual who placed the curse on the afflicted creature is the target of your active investigation through [Pursue a Lead](/action/pursue-a-lead-player-core-2), you gain a +1 circumstance bonus to this counteract check. If the curse comes from a cursed item or other external source, a success indicates that the target creature can rid itself of the cursed item, but it doesn’t remove the curse from the item.",
+    "descr": "**Archetype** Palatine Detective\n\n**Frequency**\nonce per day\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n---\n\nUsing various implements and esoteric methods, you can attempt to remove a curse from an unfortunate victim. It takes 10 minutes to perform these rites on a willing creature, who must remain within your reach the entire time. Attempt to [counteract](/rule/counteracting-rules-3280) one [curse](/trait/curse) afflicting the creature; your counteract rank is half your level rounded up, and you use either your Occultism or Religion modifier as your counteract modifier. If the afflicted creature or the individual who placed the curse on the afflicted creature is the target of your active investigation through [Pursue a Lead](/action/pursue-a-lead-player-core-2), you gain a +1 circumstance bonus to this counteract check. If the curse comes from a cursed item or other external source, a success indicates that the target creature can rid itself of the cursed item, but it doesn’t remove the curse from the item.",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -639,55 +489,6 @@
         "name": "Divine Mysteries",
         "url": "https://2e.aonprd.com/Feats.aspx?ID=7536",
         "page": 280
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "C5E0FAAF-F6A6-5E47-8C2A-570F8F3CCB48",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Defy Sorrow",
-    "slug": "defy-sorrow-divine-mysteries-feat-feat-7585",
-    "descr": "**Archetype** [Rivethun Invoker](/archetype/rivethun-invoker-divine-mysteries-archetype-archetype-309)\n\n**Prerequisites**\n[Rivethun Invoker Dedication](/feat/rivethun-invoker-dedication-divine-mysteries-feat-feat-7581)\n\n**Trigger**\nYou’re dealt [mental](/trait/mental) damage or [spirit](/trait/spirit) damage or you fail or critically fail a saving throw against a mental effect.\n\n---\n\nYou draw on this spiritual pain to push your body to greater heights. You gain the [quickened](/condition/quickened-player-core) condition until the end of your next turn. You can use the extra action only to [Step](/action/step-player-core) or [Stride](/action/stride-player-core).",
-    "data": {
-      "level": 10,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Rivethun Invoker Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "You’re dealt mental damage or spirit damage or you fail or critically fail a saving throw against a mental effect.",
-      "benefits": "**Archetype** Rivethun Invoker\n\n**Prerequisites**\nRivethun Invoker Dedication\n\n**Trigger**\nYou’re dealt mental damage or spirit damage or you fail or critically fail a saving throw against a mental effect.\n\n---\n\nYou draw on this spiritual pain to push your body to greater heights. You gain the quickened condition until the end of your next turn. You can use the extra action only to Step or Stride.",
-      "actions": "reaction",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "divine-mysteries",
-      "feat",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7585",
-        "page": 294
       }
     ],
     "modifiers": [],
@@ -926,66 +727,6 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "C27B838C-7B6E-5F11-946D-4461077D20CC",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Domain Spirit",
-    "slug": "domain-spirit-divine-mysteries-feat-feat-7573",
-    "descr": "**Archetype** [Rivethun Emissary](/archetype/rivethun-emissary-divine-mysteries-archetype-archetype-308)\n\n**Prerequisites**\n[Rivethun Emissary Dedication](/feat/rivethun-emissary-dedication-divine-mysteries-feat-feat-7571)\n\n---\n\nYou forge an intense spiritual bond of mutual trust and appreciation with a single spirit that you have already bonded with using Bond with Spirit. Forming this bond takes 24 hours of communion, during which time you must remain within 30 feet of the creature or within that terrain. If the creature is intelligent, this also requires that creature’s consent, and that intelligent creature can choose to sever this bond with you at any time as a free action, which has the [concentrate](/trait/concentrate) trait. This spirit is your domain spirit. The bond between you and your domain spirit is not weakened by time or distance, but you can only maintain one such bond at a time, regardless of how many bonded spirits you can maintain.\n\nSelect one domain related to your domain spirit. You always have the option to select the [healing](/domain/healing) or [soul](/domain/soul-divine-mysteries-domain-domain-118) domain. If your spirit is a creature, select your domain from the following: [ambition](/domain/ambition), [confidence](/domain/confidence), [family](/domain/family), [might](/domain/might), [protection](/domain/protection), or [trickery](/domain/trickery). If your spirit is a terrain, select your domain from the following: [air](/domain/air), [cities](/domain/cities), [darkness](/domain/darkness), [earth](/domain/earth), [nature](/domain/nature), [travel](/domain/travel), [water](/domain/water), or [wood](/domain/wood-divine-mysteries-domain-domain-124). If your spirit has a trait that shares a name with a domain, you can add that domain to your list of available options. Your GM can choose to add domains to your list of available options, to represent your domain spirit’s unique interests. The domain you select from among your available options must have a clear connection to your domain spirit. For example, if you bond with a fire elemental, you add the [fire](/domain/fire) domain to the list of options available to you, but if you bond with a deserted tropical island, you can’t select the cities domain, even though it’s among the options usually available to terrain spirits. Your GM is the final arbiter of which domains you can select from. You gain the initial domain spell for that domain. This domain spell is a Rivethun focus spell.\n\nYou can choose to bond with a new domain spirit, ending your bond with your current domain spirit and bonding with a different one, to change your selected domain. This process takes 24 hours and follows all the same requirements for forming a bond with your initial domain spirit. During this time of communion, you do not have access to your domain spells granted by your domain spirit. When this bond is formed with your new domain spirit, select one domain related to your new spirit, following the above rules for selecting a domain.\n\n## Domain Spirit leads to...\n\n[Advanced Domain Spirit](/feat/advanced-domain-spirit-divine-mysteries-feat-feat-7576)",
-    "data": {
-      "level": 6,
-      "rarity": "common",
-      "traits": [
-        "archetype",
-        "concentrate",
-        "exploration"
-      ],
-      "prerequisites": "Rivethun Emissary Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "**Archetype** Rivethun Emissary\n\n**Prerequisites**\nRivethun Emissary Dedication\n\n---\n\nYou forge an intense spiritual bond of mutual trust and appreciation with a single spirit that you have already bonded with using Bond with Spirit. Forming this bond takes 24 hours of communion, during which time you must remain within 30 feet of the creature or within that terrain. If the creature is intelligent, this also requires that creature’s consent, and that intelligent creature can choose to sever this bond with you at any time as a free action, which has the concentrate trait. This spirit is your domain spirit. The bond between you and your domain spirit is not weakened by time or distance, but you can only maintain one such bond at a time, regardless of how many bonded spirits you can maintain.\n\nSelect one domain related to your domain spirit. You always have the option to select the healing or soul domain. If your spirit is a creature, select your domain from the following: ambition, confidence, family, might, protection, or trickery. If your spirit is a terrain, select your domain from the following: air, cities, darkness, earth, nature, travel, water, or wood. If your spirit has a trait that shares a name with a domain, you can add that domain to your list of available options. Your GM can choose to add domains to your list of available options, to represent your domain spirit’s unique interests. The domain you select from among your available options must have a clear connection to your domain spirit. For example, if you bond with a fire elemental, you add the fire domain to the list of options available to you, but if you bond with a deserted tropical island, you can’t select the cities domain, even though it’s among the options usually available to terrain spirits. Your GM is the final arbiter of which domains you can select from. You gain the initial domain spell for that domain. This domain spell is a Rivethun focus spell.\n\nYou can choose to bond with a new domain spirit, ending your bond with your current domain spirit and bonding with a different one, to change your selected domain. This process takes 24 hours and follows all the same requirements for forming a bond with your initial domain spirit. During this time of communion, you do not have access to your domain spells granted by your domain spirit. When this bond is formed with your new domain spirit, select one domain related to your new spirit, following the above rules for selecting a domain.\n\n## Domain Spirit leads to...\n\nAdvanced Domain Spirit",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        },
-        {
-          "label": "exploration",
-          "slug": "exploration"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "concentrate",
-      "divine-mysteries",
-      "exploration",
-      "feat",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7573",
-        "page": 292
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "98181878-CAA1-5FB8-9EC8-BED8CEE7EC15",
     "kind": "Feat",
     "system": "pf2e",
@@ -1034,114 +775,6 @@
         "name": "Divine Mysteries",
         "url": "https://2e.aonprd.com/Feats.aspx?ID=7551",
         "page": 283
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "174BB393-0F1F-5F1B-A619-B6E14D04E04C",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Embolded With Glorious Purpose",
-    "slug": "embolded-with-glorious-purpose-divine-mysteries-feat-feat-7580",
-    "descr": "**Archetype** [Rivethun Emissary](/archetype/rivethun-emissary-divine-mysteries-archetype-archetype-308)\n\n**Prerequisites**\n[Consult the Spirits (Rivethun Emissary)](/feat/consult-the-spirits-rivethun-emissary-divine-mysteries-feat-feat-7577)\n\n---\n\nCommuning with powerful spirits of the world and other powers far greater than yourself fills your heart with purpose and inspires you to strive for greater accomplishments. Whenever you Consult the Spirits, you gain a +1 status bonus to Will saving throws until the next time you make your [daily preparations](/rule/daily-preparations-rules-2575). This bonus increases to +2 against emotion and fear effects. In addition, until the next time you make your daily preparations, you can do each of the following once.\n\n- Roll a Will save twice and use the better result.\n- Roll an attack roll twice and use the better result.\n- Roll a skill check twice and use the better result; this skill check must be made with the skill that the spirits blessed during Consult the Spirits.",
-    "data": {
-      "level": 18,
-      "rarity": "common",
-      "traits": [
-        "archetype",
-        "fortune",
-        "mental"
-      ],
-      "prerequisites": "Consult the Spirits (Rivethun Emissary)",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "**Archetype** Rivethun Emissary\n\n**Prerequisites**\nConsult the Spirits (Rivethun Emissary)\n\n---\n\nCommuning with powerful spirits of the world and other powers far greater than yourself fills your heart with purpose and inspires you to strive for greater accomplishments. Whenever you Consult the Spirits, you gain a +1 status bonus to Will saving throws until the next time you make your daily preparations. This bonus increases to +2 against emotion and fear effects. In addition, until the next time you make your daily preparations, you can do each of the following once.\n\n- Roll a Will save twice and use the better result.\n- Roll an attack roll twice and use the better result.\n- Roll a skill check twice and use the better result; this skill check must be made with the skill that the spirits blessed during Consult the Spirits.",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "fortune",
-          "slug": "fortune"
-        },
-        {
-          "label": "mental",
-          "slug": "mental"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "divine-mysteries",
-      "feat",
-      "fortune",
-      "mental",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7580",
-        "page": 294
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "9DA7AD21-32E5-5CD6-89BB-B13CF1933BBC",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Emissary Familiar",
-    "slug": "emissary-familiar-divine-mysteries-feat-feat-7572",
-    "descr": "**Archetype** [Rivethun Emissary](/archetype/rivethun-emissary-divine-mysteries-archetype-archetype-308)\n\n**Prerequisites**\n[Rivethun Emissary Dedication](/feat/rivethun-emissary-dedication-divine-mysteries-feat-feat-7571)\n\n---\n\nYou forge a mystical bond with a spirit or create a spirit from a fragment of your own soul. You gain a familiar. If you already have a familiar, you gain the [Enhanced Familiar](/feat/enhanced-familiar-player-core) feat.\n\nYour familiar gains two additional [familiar abilities](/rule/familiar-abilities-rules-2125) each day, one of which must be used to select the following master ability.\n\n**Synchronize Spirit** You can synchronize your spiritual energy with that of your familiar to temporarily become part spirit yourself. Once per round, you can [Sustain](/action/sustain-player-core) to synchronize your spirit with that of your familiar. You remain synchronized with your spirit until the beginning of your next turn. While synchronized, whenever you [Strike](/action/strike-player-core) or [Cast a Spell](/action/cast-a-spell-player-core) without a duration that deals damage, you deal spirit damage instead of your normal damage.",
-    "data": {
-      "level": 4,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Rivethun Emissary Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "**Archetype** Rivethun Emissary\n\n**Prerequisites**\nRivethun Emissary Dedication\n\n---\n\nYou forge a mystical bond with a spirit or create a spirit from a fragment of your own soul. You gain a familiar. If you already have a familiar, you gain the Enhanced Familiar feat.\n\nYour familiar gains two additional familiar abilities each day, one of which must be used to select the following master ability.\n\n**Synchronize Spirit** You can synchronize your spiritual energy with that of your familiar to temporarily become part spirit yourself. Once per round, you can Sustain to synchronize your spirit with that of your familiar. You remain synchronized with your spirit until the beginning of your next turn. While synchronized, whenever you Strike or Cast a Spell without a duration that deals damage, you deal spirit damage instead of your normal damage.",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "divine-mysteries",
-      "feat",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7572",
-        "page": 292
       }
     ],
     "modifiers": [],
@@ -1301,7 +934,7 @@
     "systemVersion": "1.2.10",
     "name": "Esoteric Spellcasting",
     "slug": "esoteric-spellcasting-divine-mysteries-feat-feat-7558",
-    "descr": "**Archetype** [Palatine Detective](/archetype/palatine-detective-divine-mysteries-archetype-archetype-306)\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n---\n\nYour study of a variety of esoteric texts and supernatural matters has broadened your mind and improved your spellcasting. Choose a 1st-rank occult or divine spell. You can cast this spell once per day as an innate spell. At 6th level, you gain a 2nd-rank spell of the same tradition you chose, and at 8th level, you gain a 3rd-rank spell, also of that tradition.\n\n**Special** You can take this feat a second time, choosing spells from the other available tradition.\n\n## Esoteric Spellcasting leads to...\n\n[Greater Esoteric Spellcasting](/feat/greater-esoteric-spellcasting-divine-mysteries-feat-feat-7564)",
+    "descr": "**Archetype** Palatine Detective\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n---\n\nYour study of a variety of esoteric texts and supernatural matters has broadened your mind and improved your spellcasting. Choose a 1st-rank occult or divine spell. You can cast this spell once per day as an innate spell. At 6th level, you gain a 2nd-rank spell of the same tradition you chose, and at 8th level, you gain a 3rd-rank spell, also of that tradition.\n\n**Special** You can take this feat a second time, choosing spells from the other available tradition.\n\n## Esoteric Spellcasting leads to...\n\n[Greater Esoteric Spellcasting](/feat/greater-esoteric-spellcasting-divine-mysteries-feat-feat-7564)",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -1487,54 +1120,6 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "F5E4182D-F52A-5798-90D4-0C56FEE5B79B",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Expert Rivethun Spellcasting",
-    "slug": "expert-rivethun-spellcasting-divine-mysteries-feat-feat-7591",
-    "descr": "**Archetype** [Rivethun Involutionist](/archetype/rivethun-involutionist-divine-mysteries-archetype-archetype-310)\n\n**Prerequisites**\n[Basic Rivethun Spellcasting](/feat/basic-rivethun-spellcasting-divine-mysteries-feat-feat-7589); Master in Religion\n\n---\n\nYou gain the [expert spellcasting](/rule/spellcasting-archetypes-rules-2132) benefits.\n\n## Expert Rivethun Spellcasting leads to...\n\n[Master Rivethun Spellcasting](/feat/master-rivethun-spellcasting-divine-mysteries-feat-feat-7593)",
-    "data": {
-      "level": 12,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Basic Rivethun Spellcasting; Master in Religion",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "**Archetype** Rivethun Involutionist\n\n**Prerequisites**\nBasic Rivethun Spellcasting; Master in Religion\n\n---\n\nYou gain the expert spellcasting benefits.\n\n## Expert Rivethun Spellcasting leads to...\n\nMaster Rivethun Spellcasting",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "divine-mysteries",
-      "feat",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7591",
-        "page": 295
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "CB87ABEF-AF1D-523A-ACE0-24A01FED7245",
     "kind": "Feat",
     "system": "pf2e",
@@ -1650,7 +1235,7 @@
     "systemVersion": "1.2.10",
     "name": "Fiendish Form",
     "slug": "fiendish-form-divine-mysteries-feat-feat-7526",
-    "descr": "**Prerequisites**\n[[Champion](/class/champion-player-core-2)] [unholy](/trait/unholy)\n\n---\n\nYour features reshape into those of a type of [fiend](/trait/fiend) who serves your [deity](/rule/deity-rules-2048); for example, as a demon you might have putrid scales, twisted horns, and red eyes. You gain a [fly Speed](/rule/fly-speed-rules-2350) equal to your Speed. You gain [darkvision](/rule/darkvision-and-greater-darkvision-rules-2410) if you don’t already have it, and you gain the fiend trait and the trait appropriate to the type of servitor you’ve become (such as daemon, demon, or devil).",
+    "descr": "**Prerequisites**\n[[Champion](/class/champion-player-core-2)] [unholy](/trait/unholy)\n\n---\n\nYour features reshape into those of a type of fiend who serves your [deity](/rule/deity-rules-2048); for example, as a demon you might have putrid scales, twisted horns, and red eyes. You gain a [fly Speed](/rule/fly-speed-rules-2350) equal to your Speed. You gain [darkvision](/rule/darkvision-and-greater-darkvision-rules-2410) if you don’t already have it, and you gain the fiend trait and the trait appropriate to the type of servitor you’ve become (such as daemon, demon, or devil).",
     "data": {
       "level": 18,
       "rarity": "uncommon",
@@ -2099,7 +1684,7 @@
     "systemVersion": "1.2.10",
     "name": "Greater Esoteric Spellcasting",
     "slug": "greater-esoteric-spellcasting-divine-mysteries-feat-feat-7564",
-    "descr": "**Archetype** [Palatine Detective](/archetype/palatine-detective-divine-mysteries-archetype-archetype-306)\n\n**Prerequisites**\n[Esoteric Spellcasting](/feat/esoteric-spellcasting-divine-mysteries-feat-feat-7558)\n\n---\n\nYour understanding of magic has evolved, and so has your spellcasting. You become an expert in the spell attack modifier and spell DC statistics. Also, choose a tradition from which you can cast innate spells due to the Esoteric Spellcasting feat. You also gain a 4th-rank spell of that tradition as an innate spell you can cast once a day. At 12th level, you gain a 5th-rank spell, and at 14th level, you gain a 6th-rank spell, both of the same tradition.\n\n**Special** You can take this feat a second time, choosing a different eligible tradition.",
+    "descr": "**Archetype** Palatine Detective\n\n**Prerequisites**\n[Esoteric Spellcasting](/feat/esoteric-spellcasting-divine-mysteries-feat-feat-7558)\n\n---\n\nYour understanding of magic has evolved, and so has your spellcasting. You become an expert in the spell attack modifier and spell DC statistics. Also, choose a tradition from which you can cast innate spells due to the Esoteric Spellcasting feat. You also gain a 4th-rank spell of that tradition as an innate spell you can cast once a day. At 12th level, you gain a 5th-rank spell, and at 14th level, you gain a 6th-rank spell, both of the same tradition.\n\n**Special** You can take this feat a second time, choosing a different eligible tradition.",
     "data": {
       "level": 12,
       "rarity": "common",
@@ -2625,299 +2210,6 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "6F29A9A3-2528-572F-A4F6-1A43A57D07D8",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Invoke Defense",
-    "slug": "invoke-defense-divine-mysteries-feat-feat-7584",
-    "descr": "**Archetype** [Rivethun Invoker](/archetype/rivethun-invoker-divine-mysteries-archetype-archetype-309)\n\n**Prerequisites**\n[Rivethun Invoker Dedication](/feat/rivethun-invoker-dedication-divine-mysteries-feat-feat-7581)\n\n**Requirements**\nYou’re under the effects of Enter Spirit Trance.\n\n---\n\nYou manifest a defensive quality of spirits all around, such as the thick hide of an animal spirit or the sturdy bark of a nature spirit. Choose bludgeoning, piercing, or slashing. You gain [resistance](/rule/immunity-weakness-and-resistance-rules-2312) equal to half your level to that damage type for the duration of your spirit trance. If you use Invoke Defense again, you can choose a different type of damage, but you lose the previous resistance.",
-    "data": {
-      "level": 8,
-      "rarity": "common",
-      "traits": [
-        "archetype",
-        "morph"
-      ],
-      "prerequisites": "Rivethun Invoker Dedication",
-      "frequency": "",
-      "requirements": "You’re under the effects of Enter Spirit Trance.",
-      "trigger": "",
-      "benefits": "**Archetype** Rivethun Invoker\n\n**Prerequisites**\nRivethun Invoker Dedication\n\n**Requirements**\nYou’re under the effects of Enter Spirit Trance.\n\n---\n\nYou manifest a defensive quality of spirits all around, such as the thick hide of an animal spirit or the sturdy bark of a nature spirit. Choose bludgeoning, piercing, or slashing. You gain resistance equal to half your level to that damage type for the duration of your spirit trance. If you use Invoke Defense again, you can choose a different type of damage, but you lose the previous resistance.",
-      "actions": "one",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "morph",
-          "slug": "morph"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "divine-mysteries",
-      "feat",
-      "morph",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7584",
-        "page": 294
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "01A3FBC7-F6D4-5552-BD54-48EB5F8C6061",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Invoke Movement",
-    "slug": "invoke-movement-divine-mysteries-feat-feat-7586",
-    "descr": "**Archetype** [Rivethun Invoker](/archetype/rivethun-invoker-divine-mysteries-archetype-archetype-309)\n\n**Prerequisites**\n[Rivethun Invoker Dedication](/feat/rivethun-invoker-dedication-divine-mysteries-feat-feat-7581)\n\n**Requirements**\nYou’re under the effects of Enter Spirit Trance.\n\n---\n\nYou manifest a form of locomotion of the spirits all around, such as the wings of an animal spirit or the watery flow of a nature spirit. Choose a movement type: [burrow](/action/burrow-player-core), [climb](/action/climb-player-core), [fly](/action/fly-player-core), or [swim](/action/swim-player-core). You gain a Speed in the chosen movement type equal to your base Speed (or half your Speed if you selected burrow) for the duration of your spirit trance. If you use Invoke Movement again, you can choose a different movement type, but you lose the previous form of movement.",
-    "data": {
-      "level": 12,
-      "rarity": "common",
-      "traits": [
-        "archetype",
-        "morph"
-      ],
-      "prerequisites": "Rivethun Invoker Dedication",
-      "frequency": "",
-      "requirements": "You’re under the effects of Enter Spirit Trance.",
-      "trigger": "",
-      "benefits": "**Archetype** Rivethun Invoker\n\n**Prerequisites**\nRivethun Invoker Dedication\n\n**Requirements**\nYou’re under the effects of Enter Spirit Trance.\n\n---\n\nYou manifest a form of locomotion of the spirits all around, such as the wings of an animal spirit or the watery flow of a nature spirit. Choose a movement type: burrow, climb, fly, or swim. You gain a Speed in the chosen movement type equal to your base Speed (or half your Speed if you selected burrow) for the duration of your spirit trance. If you use Invoke Movement again, you can choose a different movement type, but you lose the previous form of movement.",
-      "actions": "one",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "morph",
-          "slug": "morph"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "divine-mysteries",
-      "feat",
-      "morph",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7586",
-        "page": 294
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "DB5D5295-9184-59DB-9BF3-0C1D50F69AFD",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Invoke Offense",
-    "slug": "invoke-offense-divine-mysteries-feat-feat-7582",
-    "descr": "**Archetype** [Rivethun Invoker](/archetype/rivethun-invoker-divine-mysteries-archetype-archetype-309)\n\n**Prerequisites**\n[Rivethun Invoker Dedication](/feat/rivethun-invoker-dedication-divine-mysteries-feat-feat-7581)\n\n**Requirements**\nYou’re under the effects of Enter Spirit Trance.\n\n---\n\nYou manifest a physical attack of the spirits all around you, such as the claw of an animal spirit or the whipping vine of a nature spirit. You gain an [unarmed](/trait/unarmed) attack that deals 1d8 [spirit](/trait/spirit) damage for the duration of your spirit trance. This unarmed attack is in the brawling weapon group and has the [agile](/trait/agile), [finesse](/trait/finesse), and [magical](/trait/magical) traits. At 5th level, this unarmed attack gains the benefits of a [_striking_](/item/striking-gm-core) rune. At 12th level, this unarmed attack gains the benefits of a _greater striking_ rune. At 20th level, this unarmed attack gains the benefits of a _major striking_ rune.",
-    "data": {
-      "level": 4,
-      "rarity": "common",
-      "traits": [
-        "archetype",
-        "morph",
-        "spirit"
-      ],
-      "prerequisites": "Rivethun Invoker Dedication",
-      "frequency": "",
-      "requirements": "You’re under the effects of Enter Spirit Trance.",
-      "trigger": "",
-      "benefits": "**Archetype** Rivethun Invoker\n\n**Prerequisites**\nRivethun Invoker Dedication\n\n**Requirements**\nYou’re under the effects of Enter Spirit Trance.\n\n---\n\nYou manifest a physical attack of the spirits all around you, such as the claw of an animal spirit or the whipping vine of a nature spirit. You gain an unarmed attack that deals 1d8 spirit damage for the duration of your spirit trance. This unarmed attack is in the brawling weapon group and has the agile, finesse, and magical traits. At 5th level, this unarmed attack gains the benefits of a _striking_ rune. At 12th level, this unarmed attack gains the benefits of a _greater striking_ rune. At 20th level, this unarmed attack gains the benefits of a _major striking_ rune.",
-      "actions": "one",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "morph",
-          "slug": "morph"
-        },
-        {
-          "label": "spirit",
-          "slug": "spirit"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "divine-mysteries",
-      "feat",
-      "morph",
-      "remaster",
-      "spirit"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7582",
-        "page": 294
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "7E3E1B9D-F326-51ED-B20F-DE03293874EA",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Kaleidoscopic Entreaty",
-    "slug": "kaleidoscopic-entreaty-divine-mysteries-feat-feat-7574",
-    "descr": "**Archetype** [Rivethun Emissary](/archetype/rivethun-emissary-divine-mysteries-archetype-archetype-308)\n\n**Prerequisites**\n[Rivethun Emissary Dedication](/feat/rivethun-emissary-dedication-divine-mysteries-feat-feat-7571)\n\n---\n\nIf your next action is to cast entreat spirit, you can cause that spirit to unleash a brilliant display of color, light, and sound in a 10-foot [emanation](/rule/emanation-rules-2387) centered on you. Each creature in the area must attempt a Fortitude save against your class DC or spell DC with the following results.\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is [dazzled](/condition/dazzled-player-core) for 1 round.\n\n**Failure** The creature is dazzled for 1 minute.\n\n**Critical Failure** The creature is [blinded](/condition/blinded-player-core) for 1 round and dazzled for 1 minute.",
-    "data": {
-      "level": 8,
-      "rarity": "common",
-      "traits": [
-        "archetype",
-        "concentrate",
-        "spellshape",
-        "visual"
-      ],
-      "prerequisites": "Rivethun Emissary Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "**Archetype** Rivethun Emissary\n\n**Prerequisites**\nRivethun Emissary Dedication\n\n---\n\nIf your next action is to cast entreat spirit, you can cause that spirit to unleash a brilliant display of color, light, and sound in a 10-foot emanation centered on you. Each creature in the area must attempt a Fortitude save against your class DC or spell DC with the following results.\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is dazzled for 1 round.\n\n**Failure** The creature is dazzled for 1 minute.\n\n**Critical Failure** The creature is blinded for 1 round and dazzled for 1 minute.",
-      "actions": "one",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        },
-        {
-          "label": "spellshape",
-          "slug": "spellshape"
-        },
-        {
-          "label": "visual",
-          "slug": "visual"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "concentrate",
-      "divine-mysteries",
-      "feat",
-      "spellshape",
-      "remaster",
-      "visual"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7574",
-        "page": 293
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "392E7DBA-818B-50B5-A4B5-89EF5BC89798",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Leverage Anguish",
-    "slug": "leverage-anguish-divine-mysteries-feat-feat-7583",
-    "descr": "**Archetype** [Rivethun Invoker](/archetype/rivethun-invoker-divine-mysteries-archetype-archetype-309)\n\n**Frequency**\nonce per day\n\n**Prerequisites**\n[Rivethun Invoker Dedication](/feat/rivethun-invoker-dedication-divine-mysteries-feat-feat-7581)\n\n**Trigger**\nYou fail or critically fail a saving throw against a [curse](/trait/curse), [death](/trait/death), [emotion](/trait/emotion), or [fear](/trait/fear) effect.\n\n---\n\nYou leverage your emotional turmoil to mend your physical form. You regain 2d8 Hit Points. If you’re a master in Athletics, you regain 4d8 Hit Points instead. If you’re legendary in Athletics, you regain 6d8 Hit Points instead.",
-    "data": {
-      "level": 6,
-      "rarity": "common",
-      "traits": [
-        "archetype",
-        "healing"
-      ],
-      "prerequisites": "Rivethun Invoker Dedication",
-      "frequency": "once per day",
-      "requirements": "",
-      "trigger": "You fail or critically fail a saving throw against a curse, death, emotion, or fear effect.",
-      "benefits": "**Archetype** Rivethun Invoker\n\n**Frequency**\nonce per day\n\n**Prerequisites**\nRivethun Invoker Dedication\n\n**Trigger**\nYou fail or critically fail a saving throw against a curse, death, emotion, or fear effect.\n\n---\n\nYou leverage your emotional turmoil to mend your physical form. You regain 2d8 Hit Points. If you’re a master in Athletics, you regain 4d8 Hit Points instead. If you’re legendary in Athletics, you regain 6d8 Hit Points instead.",
-      "actions": "reaction",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "healing",
-          "slug": "healing"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "divine-mysteries",
-      "feat",
-      "healing",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7583",
-        "page": 294
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "60AA211A-0590-5F29-96E1-FE71C19D61AE",
     "kind": "Feat",
     "system": "pf2e",
@@ -2960,103 +2252,6 @@
         "name": "Divine Mysteries",
         "url": "https://2e.aonprd.com/Feats.aspx?ID=7516",
         "page": 275
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "25291493-8909-5594-AB81-912E7E433023",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Living God",
-    "slug": "living-god-divine-mysteries-feat-feat-7570",
-    "descr": "**Archetype** [Razmiran Priest](/archetype/razmiran-priest-divine-mysteries-archetype-archetype-307)\n\n**Prerequisites**\n[Razmiran Priest Dedication](/feat/razmiran-priest-dedication-divine-mysteries-feat-feat-7566); Legendary in Crafting\n\n---\n\nYou have reached heights of power equaling [Razmir’s](/deity/razmir-the-living-god-divine-mysteries-deity-deity-357) himself. You can [Craft](/rule/craft-rules-2634) your [Razmiri mask](/item/razmiri-mask-divine-mysteries-equipment-equipment-3593) out of porcelain laced with precious metals, or upgrade your existing mask to a porcelain one in the same time it takes to Craft one made of iron. A porcelain Razmiri mask grants a +4 item bonus to Deception checks to [Lie](/action/lie-player-core) or [Feint](/action/feint-player-core), is an 18th-level item, and is an apex item that increases your Charisma modifier by 1 or increases it to +4, whichever would give you a higher score. It also gives you the following activation in addition to those granted by the standard, silver, and gold masks.\n\n**Activate—Power of the Living God** **Three Actions** ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate), [occult](/trait/occult)) **Frequency** once per day; **Effect** You demand power from the world, using your mask as a locus to force reality to bend to your will. You cast [_manifestation_](/spell/manifestation-player-core) as a 10th-rank occult spell, but no matter what spell you emulate with it, that spell has the [incapacitation](/trait/incapacitation) trait.",
-    "data": {
-      "level": 20,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Razmiran Priest Dedication; Legendary in Crafting",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "**Archetype** Razmiran Priest\n\n**Prerequisites**\nRazmiran Priest Dedication; Legendary in Crafting\n\n---\n\nYou have reached heights of power equaling Razmir’s himself. You can Craft your Razmiri mask out of porcelain laced with precious metals, or upgrade your existing mask to a porcelain one in the same time it takes to Craft one made of iron. A porcelain Razmiri mask grants a +4 item bonus to Deception checks to Lie or Feint, is an 18th-level item, and is an apex item that increases your Charisma modifier by 1 or increases it to +4, whichever would give you a higher score. It also gives you the following activation in addition to those granted by the standard, silver, and gold masks.\n\n**Activate—Power of the Living God** **Three Actions** (concentrate, manipulate, occult) **Frequency** once per day; **Effect** You demand power from the world, using your mask as a locus to force reality to bend to your will. You cast _manifestation_ as a 10th-rank occult spell, but no matter what spell you emulate with it, that spell has the incapacitation trait.",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "divine-mysteries",
-      "feat",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7570",
-        "page": 291
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "A6BC220A-DEDC-5D8B-A670-013731B4F634",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Manifold Conduit",
-    "slug": "manifold-conduit-divine-mysteries-feat-feat-7578",
-    "descr": "**Archetype** [Rivethun Emissary](/archetype/rivethun-emissary-divine-mysteries-archetype-archetype-308)\n\n**Prerequisites**\n[Rivethun Emissary Dedication](/feat/rivethun-emissary-dedication-divine-mysteries-feat-feat-7571)\n\n---\n\nYou can manifest multiple spirits at once in a cyclone around you. You gain the [_entreat the many_](/spell/entreat-the-many-divine-mysteries-spell-spell-2433) focus spell.",
-    "data": {
-      "level": 12,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Rivethun Emissary Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "**Archetype** Rivethun Emissary\n\n**Prerequisites**\nRivethun Emissary Dedication\n\n---\n\nYou can manifest multiple spirits at once in a cyclone around you. You gain the _entreat the many_ focus spell.",
-      "actions": "one",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "divine-mysteries",
-      "feat",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7578",
-        "page": 293
       }
     ],
     "modifiers": [],
@@ -3119,157 +2314,13 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "63E91C1C-F65E-5F94-96E9-AFBABB08FC20",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Mask of The 12th Step",
-    "slug": "mask-of-the-12th-step-divine-mysteries-feat-feat-7568",
-    "descr": "**Archetype** [Razmiran Priest](/archetype/razmiran-priest-divine-mysteries-archetype-archetype-307)\n\n**Prerequisites**\n[Razmiran Priest Dedication](/feat/razmiran-priest-dedication-divine-mysteries-feat-feat-7566); Expert in Crafting\n\n---\n\nYou have reached the 12th Step and been instructed in greater secrets of [Razmir’s](/deity/razmir-the-living-god-divine-mysteries-deity-deity-357) doctrine. You can [Craft](/rule/craft-rules-2634) your [Razmiri mask](/item/razmiri-mask-divine-mysteries-equipment-equipment-3593) out of silver or upgrade your existing mask to a silver one in the same time it takes to Craft one made of iron . A silver Razmiri mask grants a +2 item bonus to Deception checks to [Lie](/action/lie-player-core) or [Feint](/action/feint-player-core), is a 10th-level item, and gains the following activation in addition to that possessed by the standard mask.\n\n**Activate—Call Upon Razmir’s Mercy** **Two Actions** ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate), [occult](/trait/occult)) **Frequency** three times per day; **Effect** Exhorting Razmir to purge impurities from your target, you lay hands on a creature within reach and cast [_cleanse affliction_](/spell/cleanse-affliction-player-core) as an occult spell with a spell rank equal to half your level. Unlike a normal _cleanse affliction_ spell, this doesn’t reduce the stage of the affliction; instead, if the counteract check is successful, the [affliction’s](/rule/afflictions-rules-2389) stage is temporarily reduced by 1 and its effects are suppressed for 24 hours, after which the affliction resumes in full force. If the target would have been required to attempt additional saves against the affliction during the 24 hours it was suppressed, they must attempt all of those saving throws as soon as the 24-hour duration ends. This could mean that the target saves successfully and it is as if the affliction were truly healed, or it could mean that the affliction returns and advances multiple stages all at once.",
-    "data": {
-      "level": 10,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Razmiran Priest Dedication; Expert in Crafting",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "**Archetype** Razmiran Priest\n\n**Prerequisites**\nRazmiran Priest Dedication; Expert in Crafting\n\n---\n\nYou have reached the 12th Step and been instructed in greater secrets of Razmir’s doctrine. You can Craft your Razmiri mask out of silver or upgrade your existing mask to a silver one in the same time it takes to Craft one made of iron . A silver Razmiri mask grants a +2 item bonus to Deception checks to Lie or Feint, is a 10th-level item, and gains the following activation in addition to that possessed by the standard mask.\n\n**Activate—Call Upon Razmir’s Mercy** **Two Actions** (concentrate, manipulate, occult) **Frequency** three times per day; **Effect** Exhorting Razmir to purge impurities from your target, you lay hands on a creature within reach and cast _cleanse affliction_ as an occult spell with a spell rank equal to half your level. Unlike a normal _cleanse affliction_ spell, this doesn’t reduce the stage of the affliction; instead, if the counteract check is successful, the affliction’s stage is temporarily reduced by 1 and its effects are suppressed for 24 hours, after which the affliction resumes in full force. If the target would have been required to attempt additional saves against the affliction during the 24 hours it was suppressed, they must attempt all of those saving throws as soon as the 24-hour duration ends. This could mean that the target saves successfully and it is as if the affliction were truly healed, or it could mean that the affliction returns and advances multiple stages all at once.",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "divine-mysteries",
-      "feat",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7568",
-        "page": 291
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "21A6E3C0-E708-50F0-9272-B915202A713A",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Mask of The 15th Step",
-    "slug": "mask-of-the-15th-step-divine-mysteries-feat-feat-7569",
-    "descr": "**Archetype** [Razmiran Priest](/archetype/razmiran-priest-divine-mysteries-archetype-archetype-307)\n\n**Prerequisites**\n[Razmiran Priest Dedication](/feat/razmiran-priest-dedication-divine-mysteries-feat-feat-7566); Master in Crafting\n\n---\n\nYou have ascended to the 15th Step and stand among the greatest of [Razmir’s](/deity/razmir-the-living-god-divine-mysteries-deity-deity-357) priests. You can [Craft](/rule/craft-rules-2634) your [Razmiri mask](/item/razmiri-mask-divine-mysteries-equipment-equipment-3593) out of gold or upgrade your existing mask to a gold one in the same time it takes to Craft one made of iron. A gold Razmiri mask grants a +3 item bonus to Deception checks to [Lie](/action/lie-player-core) or [Feint](/action/feint-player-core), is a 14th-level item, and gains the following activation in addition to those possessed by the standard and silver masks.\n\n**Activate—Call Upon Razmir’s Wrath** **Two Actions** ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate), [occult](/trait/occult)) **Frequency** once per day; **Effect** You cry out to Razmir to reveal his fiery wrath, as he did upon the unbelievers at Melcat. You cast [_sunburst_](/spell/sunburst-player-core) as an 8th-rank occult spell, but for undead targets the spell has the [incapacitation](/trait/incapacitation) trait.",
-    "data": {
-      "level": 14,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Razmiran Priest Dedication; Master in Crafting",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "**Archetype** Razmiran Priest\n\n**Prerequisites**\nRazmiran Priest Dedication; Master in Crafting\n\n---\n\nYou have ascended to the 15th Step and stand among the greatest of Razmir’s priests. You can Craft your Razmiri mask out of gold or upgrade your existing mask to a gold one in the same time it takes to Craft one made of iron. A gold Razmiri mask grants a +3 item bonus to Deception checks to Lie or Feint, is a 14th-level item, and gains the following activation in addition to those possessed by the standard and silver masks.\n\n**Activate—Call Upon Razmir’s Wrath** **Two Actions** (concentrate, manipulate, occult) **Frequency** once per day; **Effect** You cry out to Razmir to reveal his fiery wrath, as he did upon the unbelievers at Melcat. You cast _sunburst_ as an 8th-rank occult spell, but for undead targets the spell has the incapacitation trait.",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "divine-mysteries",
-      "feat",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7569",
-        "page": 291
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "A082F109-7A35-5443-AACE-D2301A9122AE",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Master Rivethun Spellcasting",
-    "slug": "master-rivethun-spellcasting-divine-mysteries-feat-feat-7593",
-    "descr": "**Archetype** [Rivethun Involutionist](/archetype/rivethun-involutionist-divine-mysteries-archetype-archetype-310)\n\n**Prerequisites**\n[Expert Rivethun Spellcasting](/feat/expert-rivethun-spellcasting-divine-mysteries-feat-feat-7591); Legendary in Religion\n\n---\n\nYou gain the [master spellcasting](/rule/spellcasting-archetypes-rules-2132) benefits.",
-    "data": {
-      "level": 18,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Expert Rivethun Spellcasting; Legendary in Religion",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "**Archetype** Rivethun Involutionist\n\n**Prerequisites**\nExpert Rivethun Spellcasting; Legendary in Religion\n\n---\n\nYou gain the master spellcasting benefits.",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "divine-mysteries",
-      "feat",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7593",
-        "page": 295
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "D4F8982C-6317-5A6E-ACB2-C8DAE4CA1BB4",
     "kind": "Feat",
     "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Moment of Apotheosis",
     "slug": "moment-of-apotheosis-divine-mysteries-feat-feat-7555",
-    "descr": "**Archetype** [Mortal Herald](/archetype/mortal-herald-divine-mysteries-archetype-archetype-305)\n\n**Prerequisites**\n[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528)\n\n---\n\nFor a small moment, you can assume the form of your god. You can cast [_avatar_](/spell/avatar-player-core) once per day as an innate divine spell.",
+    "descr": "**Archetype** [Mortal Herald](/archetype/mortal-herald-divine-mysteries-archetype-archetype-305)\n\n**Prerequisites**\n[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528)\n\n---\n\nFor a small moment, you can assume the form of your god. You can cast _avatar_ once per day as an innate divine spell.",
     "data": {
       "level": 20,
       "rarity": "common",
@@ -3473,7 +2524,7 @@
     "systemVersion": "1.2.10",
     "name": "Oath of The Defender",
     "slug": "oath-of-the-defender-divine-mysteries-feat-feat-7518",
-    "descr": "---\n\nDuring your [daily preparations](/rule/daily-preparations-rules-2575), you can swear an oath to defend against a certain kind of enemy during your deeds that day. Choose [aberrations](/trait/aberration), [celestials](/trait/celestial), [dragons](/trait/dragon), [fiends](/trait/fiend), or [undead](/trait/undead). You can’t choose celestials if you’re [holy](/trait/holy), nor can you choose fiends if you’re [unholy](/trait/unholy). You gain an edict to defend against creatures of that kind.\n\nAllies in your champion’s aura, not including you, get [resistance](/rule/immunity-weakness-and-resistance-rules-2312) 2 to damage dealt by creatures with the chosen trait. If such a creature deals more than one damage type at once, apply this resistance only to the highest amount of damage. The resistance increases to 3 at 7th level, 4 at 12th level, and 5 at 17th level. If a creature with the chosen trait triggers your champion’s reaction and your champion’s reaction grants resistance against the triggering damage, the resistance increases by 5.",
+    "descr": "---\n\nDuring your [daily preparations](/rule/daily-preparations-rules-2575), you can swear an oath to defend against a certain kind of enemy during your deeds that day. Choose [aberrations](/trait/aberration), celestials, [dragons](/trait/dragon), fiends, or [undead](/trait/undead). You can’t choose celestials if you’re [holy](/trait/holy), nor can you choose fiends if you’re [unholy](/trait/unholy). You gain an edict to defend against creatures of that kind.\n\nAllies in your champion’s aura, not including you, get [resistance](/rule/immunity-weakness-and-resistance-rules-2312) 2 to damage dealt by creatures with the chosen trait. If such a creature deals more than one damage type at once, apply this resistance only to the highest amount of damage. The resistance increases to 3 at 7th level, 4 at 12th level, and 5 at 17th level. If a creature with the chosen trait triggers your champion’s reaction and your champion’s reaction grants resistance against the triggering damage, the resistance increases by 5.",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -3527,7 +2578,7 @@
     "systemVersion": "1.2.10",
     "name": "Oath of The Slayer",
     "slug": "oath-of-the-slayer-divine-mysteries-feat-feat-7519",
-    "descr": "---\n\nDuring your [daily preparations](/rule/daily-preparations-rules-2575), you can swear an oath to defeat, topple, or destroy a certain kind of enemy during your deeds that day. Choose [aberrations](/trait/aberration), [celestials](/trait/celestial), [dragons](/trait/dragon), [fiends](/trait/fiend), or [undead](/trait/undead). You can’t choose celestials if you’re [holy](/trait/holy), nor can you choose fiends if you’re [unholy](/trait/unholy). You gain an edict to banish or slay creatures of that kind.\n\nYour [Strikes](/action/strike-player-core) and devotion spells that deal damage do an additional 1 [spirit](/trait/spirit) damage against a creature with the chosen trait. This damage increases to 2 at 7th level and 3 at 14th level. If a creature with the chosen trait triggers your champion’s reaction, this additional damage doubles until the end of your next turn.",
+    "descr": "---\n\nDuring your [daily preparations](/rule/daily-preparations-rules-2575), you can swear an oath to defeat, topple, or destroy a certain kind of enemy during your deeds that day. Choose [aberrations](/trait/aberration), celestials, [dragons](/trait/dragon), fiends, or [undead](/trait/undead). You can’t choose celestials if you’re [holy](/trait/holy), nor can you choose fiends if you’re [unholy](/trait/unholy). You gain an edict to banish or slay creatures of that kind.\n\nYour [Strikes](/action/strike-player-core) and devotion spells that deal damage do an additional 1 [spirit](/trait/spirit) damage against a creature with the chosen trait. This damage increases to 2 at 7th level and 3 at 14th level. If a creature with the chosen trait triggers your champion’s reaction, this additional damage doubles until the end of your next turn.",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -3575,62 +2626,13 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "3E7CF661-2E4E-5F04-BCD2-BD0DDE73EC76",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "One with the Spirits",
-    "slug": "one-with-the-spirits-divine-mysteries-feat-feat-7587",
-    "descr": "**Archetype** [Rivethun Invoker](/archetype/rivethun-invoker-divine-mysteries-archetype-archetype-309)\n\n**Frequency**\nonce per hour\n\n**Prerequisites**\n[Rivethun Invoker Dedication](/feat/rivethun-invoker-dedication-divine-mysteries-feat-feat-7581)\n\n**Requirements**\nYou’re under the effects of Enter Spirit Trance.\n\n---\n\nThe spirits you’ve invoked throughout your life have left behind echoes and spiritual fragments, which you can manifest across your own flesh, temporarily transforming you into something more akin to spirit than mortal. For 1 minute, you gain fast healing 5 and you become [concealed](/condition/concealed-player-core). You can’t use this concealment to [Hide](/action/hide-player-core). Your [Strikes](/action/strike-player-core) gain the benefits of a [_ghost touch_](/item/ghost-touch-gm-core) property rune. Whenever you deal damage with a Strike, you can choose to have that Strike deal [spirit](/trait/spirit) damage, rather than its usual damage type.\n\nIf you would be knocked [unconscious](/condition/unconscious-player-core) or your [dying](/condition/dying-player-core) value would increase while One with the Spirits is active, the spirits revive you at the beginning of your next turn, restoring you to 30 Hit Points. One with the Spirits then immediately ends.",
-    "data": {
-      "level": 16,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Rivethun Invoker Dedication",
-      "frequency": "once per hour",
-      "requirements": "You’re under the effects of Enter Spirit Trance.",
-      "trigger": "",
-      "benefits": "**Archetype** Rivethun Invoker\n\n**Frequency**\nonce per hour\n\n**Prerequisites**\nRivethun Invoker Dedication\n\n**Requirements**\nYou’re under the effects of Enter Spirit Trance.\n\n---\n\nThe spirits you’ve invoked throughout your life have left behind echoes and spiritual fragments, which you can manifest across your own flesh, temporarily transforming you into something more akin to spirit than mortal. For 1 minute, you gain fast healing 5 and you become concealed. You can’t use this concealment to Hide. Your Strikes gain the benefits of a _ghost touch_ property rune. Whenever you deal damage with a Strike, you can choose to have that Strike deal spirit damage, rather than its usual damage type.\n\nIf you would be knocked unconscious or your dying value would increase while One with the Spirits is active, the spirits revive you at the beginning of your next turn, restoring you to 30 Hit Points. One with the Spirits then immediately ends.",
-      "actions": "one",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "divine-mysteries",
-      "feat",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7587",
-        "page": 294
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "8FDE0676-A670-5EA2-A165-F87EAFDE14E9",
     "kind": "Feat",
     "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Open the Blazing Eye",
     "slug": "open-the-blazing-eye-divine-mysteries-feat-feat-7565",
-    "descr": "**Archetype** [Palatine Detective](/archetype/palatine-detective-divine-mysteries-archetype-archetype-306)\n\n**Frequency**\nonce per day\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n---\n\nThanks to your diligence in the study of divine and occult mysteries, you can focus to temporarily attain a perception beyond the ordinary. A lightless flame appears in the center of your forehead. For 1 minute, you gain the benefits of a [_see the unseen_](/spell/see-the-unseen-player-core) spell. In addition, when you attempt a [Strike](/action/strike-player-core) during this time against a creature about which you could [Recall Knowledge](/rule/recall-knowledge-rules-2638) using Occultism or Religion, the attack ignores circumstance penalties to the attack roll and any [flat check](/rule/checks-rules-2278) required due to the target being [concealed](/condition/concealed-player-core) or [hidden](/condition/hidden-player-core).",
+    "descr": "**Archetype** Palatine Detective\n\n**Frequency**\nonce per day\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n---\n\nThanks to your diligence in the study of divine and occult mysteries, you can focus to temporarily attain a perception beyond the ordinary. A lightless flame appears in the center of your forehead. For 1 minute, you gain the benefits of a [_see the unseen_](/spell/see-the-unseen-player-core) spell. In addition, when you attempt a [Strike](/action/strike-player-core) during this time against a creature about which you could [Recall Knowledge](/rule/recall-knowledge-rules-2638) using Occultism or Religion, the attack ignores circumstance penalties to the attack roll and any [flat check](/rule/checks-rules-2278) required due to the target being [concealed](/condition/concealed-player-core) or [hidden](/condition/hidden-player-core).",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -3679,7 +2681,7 @@
     "systemVersion": "1.2.10",
     "name": "Palatine Detective Dedication",
     "slug": "palatine-detective-dedication-divine-mysteries-feat-feat-7557",
-    "descr": "**Archetype** [Palatine Detective](/archetype/palatine-detective-divine-mysteries-archetype-archetype-306)\n\n**Prerequisites**\n[investigator](/class/investigator-player-core-2)\n\n---\n\nYou have delved into the study of the occult and divine, becoming exceptionally skilled at identifying when such forces are at work. Using this esoteric knowledge and your own ingenuity, you have crafted a small charm that soothes your mind and protects you against harm. This charm usually takes the form of a silver chain, a golden scarab, or a withered hand. While you wear this charm, you gain a +1 status bonus to saving throws against mental effects. In addition, you gain the Mystic Aegis reaction.\n\n **Mystic Aegis** **Reaction** ([concentrate](/trait/concentrate), [magical](/trait/magical)) **Trigger** A creature you have successfully Recalled Knowledge about would damage you; **Requirements** You have a free hand; **Effect** You brandish your charm, channeling and shaping the forces within it to protect you against harm. You gain [resistance](/rule/resistance-rules-2318) to all damage equal to 2 + half your level rounded up against the triggering effect.\n\n## Palatine Detective Dedication leads to...\n\n[Challenge Insight](/feat/challenge-insight-divine-mysteries-feat-feat-7562), [Cursebreaker](/feat/cursebreaker-divine-mysteries-feat-feat-7563), [Esoteric Spellcasting](/feat/esoteric-spellcasting-divine-mysteries-feat-feat-7558), [Open the Blazing Eye](/feat/open-the-blazing-eye-divine-mysteries-feat-feat-7565), [Palatine Enchantment](/feat/palatine-enchantment-divine-mysteries-feat-feat-7560), [Palatine Strike](/feat/palatine-strike-divine-mysteries-feat-feat-7561), [Text Decoder](/feat/text-decoder-divine-mysteries-feat-feat-7559)",
+    "descr": "**Archetype** Palatine Detective\n\n**Prerequisites**\n[investigator](/class/investigator-player-core-2)\n\n---\n\nYou have delved into the study of the occult and divine, becoming exceptionally skilled at identifying when such forces are at work. Using this esoteric knowledge and your own ingenuity, you have crafted a small charm that soothes your mind and protects you against harm. This charm usually takes the form of a silver chain, a golden scarab, or a withered hand. While you wear this charm, you gain a +1 status bonus to saving throws against mental effects. In addition, you gain the Mystic Aegis reaction.\n\n **Mystic Aegis** **Reaction** ([concentrate](/trait/concentrate), [magical](/trait/magical)) **Trigger** A creature you have successfully Recalled Knowledge about would damage you; **Requirements** You have a free hand; **Effect** You brandish your charm, channeling and shaping the forces within it to protect you against harm. You gain [resistance](/rule/resistance-rules-2318) to all damage equal to 2 + half your level rounded up against the triggering effect.\n\n## Palatine Detective Dedication leads to...\n\n[Challenge Insight](/feat/challenge-insight-divine-mysteries-feat-feat-7562), [Cursebreaker](/feat/cursebreaker-divine-mysteries-feat-feat-7563), [Esoteric Spellcasting](/feat/esoteric-spellcasting-divine-mysteries-feat-feat-7558), [Open the Blazing Eye](/feat/open-the-blazing-eye-divine-mysteries-feat-feat-7565), [Palatine Enchantment](/feat/palatine-enchantment-divine-mysteries-feat-feat-7560), [Palatine Strike](/feat/palatine-strike-divine-mysteries-feat-feat-7561), [Text Decoder](/feat/text-decoder-divine-mysteries-feat-feat-7559)",
     "data": {
       "level": 2,
       "rarity": "uncommon",
@@ -3739,7 +2741,7 @@
     "systemVersion": "1.2.10",
     "name": "Palatine Enchantment",
     "slug": "palatine-enchantment-divine-mysteries-feat-feat-7560",
-    "descr": "**Archetype** [Palatine Detective](/archetype/palatine-detective-divine-mysteries-archetype-archetype-306)\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n---\n\nYou have found yourself facing supernatural beings often and have learned how to combat them. Whenever you [Devise a Stratagem](/action/devise-a-stratagem-player-core-2) against a creature about which you could Recall Knowledge using Occultism or Religion, you can make the subsequent [Strike](/action/strike-player-core) against that creature as if the weapon has either a [ghost touch](/item/ghost-touch-gm-core) or [vitalizing](/item/vitalizing-gm-core) property rune.",
+    "descr": "**Archetype** Palatine Detective\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n---\n\nYou have found yourself facing supernatural beings often and have learned how to combat them. Whenever you [Devise a Stratagem](/action/devise-a-stratagem-player-core-2) against a creature about which you could Recall Knowledge using Occultism or Religion, you can make the subsequent [Strike](/action/strike-player-core) against that creature as if the weapon has either a [ghost touch](/item/ghost-touch-gm-core) or [vitalizing](/item/vitalizing-gm-core) property rune.",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -3787,7 +2789,7 @@
     "systemVersion": "1.2.10",
     "name": "Palatine Strike",
     "slug": "palatine-strike-divine-mysteries-feat-feat-7561",
-    "descr": "**Archetype** [Palatine Detective](/archetype/palatine-detective-divine-mysteries-archetype-archetype-306)\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n---\n\nYour strikes are particularly deadly against supernatural creatures. Whenever you deal precision damage with strategic strike to a creature about which you have successfully used Occultism or Religion to [Recall Knowledge](/action/recall-knowledge-player-core), you deal an additional 2d6 precision damage with your strategic strike.",
+    "descr": "**Archetype** Palatine Detective\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n---\n\nYour strikes are particularly deadly against supernatural creatures. Whenever you deal precision damage with strategic strike to a creature about which you have successfully used Occultism or Religion to [Recall Knowledge](/action/recall-knowledge-player-core), you deal an additional 2d6 precision damage with your strategic strike.",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -3877,108 +2879,6 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "1DED07F6-CEC1-508C-B103-70E3A8E2D2E5",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Perfect Truths",
-    "slug": "perfect-truths-divine-mysteries-feat-feat-7567",
-    "descr": "**Archetype** [Razmiran Priest](/archetype/razmiran-priest-divine-mysteries-archetype-archetype-307)\n\n**Prerequisites**\n[Razmiran Priest Dedication](/feat/razmiran-priest-dedication-divine-mysteries-feat-feat-7566)\n\n---\n\nYour knowledge of Razmir’s faith and doctrines has grown. You excel in debating priests of rival faiths, wielding truths as subtly and deftly as any charlatan might wield a lie. When you use Deception to [Lie](/action/lie-player-core), you can carefully structure your deceits so that each individual statement you make is the truth, from a certain perspective. As long as you are wearing your [Razmiri mask](/item/razmiri-mask-divine-mysteries-equipment-equipment-3593), you don’t take a penalty to Deception checks while subject to the [_ring of truth_](/spell/ring-of-truth-player-core) spell or similar effects. Whenever you are subject to _ring of truth_ or a similar effect, you can attempt a Deception check when you first begin speaking to [counteract](/rule/counteracting-rules-2250) the spell’s effects, with a counteract rank equal to half your level (rounded up); succeeding at this check doesn’t end the spell or effect, but it does cause it to indicate that you are speaking the truth, even when you are actually lying, as you weave a web of words so delicate that even you can’t be certain where the truth ends and deception begins.",
-    "data": {
-      "level": 6,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Razmiran Priest Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "**Archetype** Razmiran Priest\n\n**Prerequisites**\nRazmiran Priest Dedication\n\n---\n\nYour knowledge of Razmir’s faith and doctrines has grown. You excel in debating priests of rival faiths, wielding truths as subtly and deftly as any charlatan might wield a lie. When you use Deception to Lie, you can carefully structure your deceits so that each individual statement you make is the truth, from a certain perspective. As long as you are wearing your Razmiri mask, you don’t take a penalty to Deception checks while subject to the _ring of truth_ spell or similar effects. Whenever you are subject to _ring of truth_ or a similar effect, you can attempt a Deception check when you first begin speaking to counteract the spell’s effects, with a counteract rank equal to half your level (rounded up); succeeding at this check doesn’t end the spell or effect, but it does cause it to indicate that you are speaking the truth, even when you are actually lying, as you weave a web of words so delicate that even you can’t be certain where the truth ends and deception begins.",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "divine-mysteries",
-      "feat",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7567",
-        "page": 290
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "B9B4D801-8576-5305-BFB2-1D27CD7FD51E",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Razmiran Priest Dedication",
-    "slug": "razmiran-priest-dedication-divine-mysteries-feat-feat-7566",
-    "descr": "**Archetype** [Razmiran Priest](/archetype/razmiran-priest-divine-mysteries-archetype-archetype-307)\n\n**Prerequisites**\nTrained in Crafting; Trained in Deception\n\n---\n\nYou have earned entry to the priesthood of Razmir, either at the Exalted Lodge or another temple where Razmir’s holy masks are forged. You gain a [Razmiri mask](/item/razmiri-mask-divine-mysteries-equipment-equipment-3593) and can [Craft](/action/craft-player-core) a replacement in 4 hours if yours is ever damaged or lost. There is no value in selling your Razmiri mask, and only you gain its benefits. The abilities of your Razmiri mask use the higher of your class DC or spell DC.\n\nYou can take the [Cleric Dedication](/feat/cleric-dedication-player-core) feat without needing to meet its prerequisites and before you take two other feats from the Razmiran priest archetype, but you must choose [Razmir](/deity/razmir-the-living-god-divine-mysteries-deity-deity-357) as your deity. All spells granted by the [cleric](/archetype/cleric-player-core) archetype when gained in this way are occult spells instead of divine spells, and cleric feats that normally have the [divine](/trait/divine) trait instead have the [occult](/trait/occult) trait. Your key spellcasting attribute for these spells is Charisma, rather than Wisdom.\n\n## Razmiran Priest Dedication leads to...\n\n[Living God](/feat/living-god-divine-mysteries-feat-feat-7570), [Mask of The 12th Step](/feat/mask-of-the-12th-step-divine-mysteries-feat-feat-7568), [Mask of The 15th Step](/feat/mask-of-the-15th-step-divine-mysteries-feat-feat-7569), [Perfect Truths](/feat/perfect-truths-divine-mysteries-feat-feat-7567)",
-    "data": {
-      "level": 2,
-      "rarity": "uncommon",
-      "traits": [
-        "archetype",
-        "dedication"
-      ],
-      "prerequisites": "Trained in Crafting; Trained in Deception",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "**Archetype** Razmiran Priest\n\n**Prerequisites**\nTrained in Crafting; Trained in Deception\n\n---\n\nYou have earned entry to the priesthood of Razmir, either at the Exalted Lodge or another temple where Razmir’s holy masks are forged. You gain a Razmiri mask and can Craft a replacement in 4 hours if yours is ever damaged or lost. There is no value in selling your Razmiri mask, and only you gain its benefits. The abilities of your Razmiri mask use the higher of your class DC or spell DC.\n\nYou can take the Cleric Dedication feat without needing to meet its prerequisites and before you take two other feats from the Razmiran priest archetype, but you must choose Razmir as your deity. All spells granted by the cleric archetype when gained in this way are occult spells instead of divine spells, and cleric feats that normally have the divine trait instead have the occult trait. Your key spellcasting attribute for these spells is Charisma, rather than Wisdom.\n\n## Razmiran Priest Dedication leads to...\n\nLiving God, Mask of The 12th Step, Mask of The 15th Step, Perfect Truths",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "dedication",
-          "slug": "dedication"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "dedication",
-      "divine-mysteries",
-      "feat",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7566",
-        "page": 290
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "1753DC52-506D-575A-BEB0-C8343D8FA081",
     "kind": "Feat",
     "system": "pf2e",
@@ -4021,264 +2921,6 @@
         "name": "Divine Mysteries",
         "url": "https://2e.aonprd.com/Feats.aspx?ID=7527",
         "page": 277
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "99FF9A70-EC62-51CC-8135-B5DC244B33AB",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Rivethun Adept",
-    "slug": "rivethun-adept-divine-mysteries-feat-feat-7579",
-    "descr": "**Archetype** [Rivethun Emissary](/archetype/rivethun-emissary-divine-mysteries-archetype-archetype-308)\n\n**Prerequisites**\n[Rivethun Devotion](/feat/rivethun-devotion-divine-mysteries-feat-feat-7575)\n\n---\n\nYour ability to wield spirit magic has increased. You can cast [_speak with stones_](/spell/speak-with-stones-player-core) and [_spiritual guardian_](/spell/spiritual-guardian-player-core) as a 5th-rank divine innate spells. You can cast each of these spells once per day. If you’re legendary in Religion, _spiritual guardian_ is heightened to 7th rank.",
-    "data": {
-      "level": 16,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Rivethun Devotion",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "**Archetype** Rivethun Emissary\n\n**Prerequisites**\nRivethun Devotion\n\n---\n\nYour ability to wield spirit magic has increased. You can cast _speak with stones_ and _spiritual guardian_ as a 5th-rank divine innate spells. You can cast each of these spells once per day. If you’re legendary in Religion, _spiritual guardian_ is heightened to 7th rank.",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "divine-mysteries",
-      "feat",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7579",
-        "page": 293
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "692C08FD-E1ED-5FEE-BA25-5CE6F447829E",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Rivethun Devotion",
-    "slug": "rivethun-devotion-divine-mysteries-feat-feat-7575",
-    "descr": "**Archetype** [Rivethun Emissary](/archetype/rivethun-emissary-divine-mysteries-archetype-archetype-308)\n\n**Prerequisites**\n[Rivethun Emissary Dedication](/feat/rivethun-emissary-dedication-divine-mysteries-feat-feat-7571)\n\n**Access**\nFollowers of Rivethun have access to this feat.\n\n---\n\nThrough study, dedication, and introspection, you've learned to wield magic that affects the spirit. You gain [_see the unseen_](/spell/see-the-unseen-player-core) and [_spirit link_](/spell/spirit-link-player-core) as 2nd-rank divine innate spells. You can cast each of these spells once per day. If you're a master in Religion, _spirit link_ is heightened to 3rd rank. If you're legendary in Religion, _spirit link_ is heightened to 4th rank.\n\n## Rivethun Devotion leads to...\n\n[Rivethun Adept](/feat/rivethun-adept-divine-mysteries-feat-feat-7579)",
-    "data": {
-      "level": 8,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Rivethun Emissary Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "**Archetype** Rivethun Emissary\n\n**Prerequisites**\nRivethun Emissary Dedication\n\n**Access**\nFollowers of Rivethun have access to this feat.\n\n---\n\nThrough study, dedication, and introspection, you've learned to wield magic that affects the spirit. You gain _see the unseen_ and _spirit link_ as 2nd-rank divine innate spells. You can cast each of these spells once per day. If you're a master in Religion, _spirit link_ is heightened to 3rd rank. If you're legendary in Religion, _spirit link_ is heightened to 4th rank.\n\n## Rivethun Devotion leads to...\n\nRivethun Adept",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "divine-mysteries",
-      "feat",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7575",
-        "page": 293
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "E0012279-823B-5664-9EF7-B1A5C7F4E0A3",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Rivethun Emissary Dedication",
-    "slug": "rivethun-emissary-dedication-divine-mysteries-feat-feat-7571",
-    "descr": "_**PFS Note** [Rivethun](/deity/rivethun-divine-mysteries-deity-deity-388) is a philosophy which characters may choose as their religion. Doing so fulfills the “follower of Rivethun” access condition._\n\n**Archetype** [Rivethun Emissary](/archetype/rivethun-emissary-divine-mysteries-archetype-archetype-308)\n\n**Prerequisites**\nTrained in Diplomacy; Trained in Religion\n\n**Access**\nFollowers of Rivethun have access to this feat.\n\n---\n\nYou’re a practicing Rivethun emissary, skilled at interacting and bonding with the spirits of living creatures. You become an expert in Diplomacy and Religion. You also gain the Bond with Spirit activity and the [_entreat spirit_](/spell/entreat-spirit-divine-mysteries-spell-spell-2432) focus spell. If you don’t already have one, you gain a focus pool, which you can regain using the [Refocus](/action/refocus-player-core) activity to nurture your personal well of spiritual power. Your Rivethun focus spells are divine spells; when you gain this feat, you become trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for Rivethun focus spells is Wisdom.\n\nBond with Spirit ([concentrate](/trait/concentrate), [exploration](/trait/exploration)) You can forge a spiritual bond with a creature that is at least friendly toward you or with a terrain that you’re currently in. Forming this bond takes 10 minutes, during which time you must remain adjacent to the creature or within that terrain. If the creature is intelligent, this also requires that creature’s consent, and that intelligent creature can choose to sever this bond with you at any time as a free action, which has the concentrate trait. This bond lasts as long as you are within a mile of the creature or terrain, until you use Bond with Spirit again, or until you make your daily preparations. You must be Bonded with a Spirit to cast the entreat spirit focus spell.\n\n## Rivethun Emissary Dedication leads to...\n\n[Consult the Spirits (Rivethun Emissary)](/feat/consult-the-spirits-rivethun-emissary-divine-mysteries-feat-feat-7577), [Domain Spirit](/feat/domain-spirit-divine-mysteries-feat-feat-7573), [Emissary Familiar](/feat/emissary-familiar-divine-mysteries-feat-feat-7572), [Kaleidoscopic Entreaty](/feat/kaleidoscopic-entreaty-divine-mysteries-feat-feat-7574), [Manifold Conduit](/feat/manifold-conduit-divine-mysteries-feat-feat-7578), [Rivethun Devotion](/feat/rivethun-devotion-divine-mysteries-feat-feat-7575)",
-    "data": {
-      "level": 2,
-      "rarity": "uncommon",
-      "traits": [
-        "archetype",
-        "dedication"
-      ],
-      "prerequisites": "Trained in Diplomacy; Trained in Religion",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "_**PFS Note** Rivethun is a philosophy which characters may choose as their religion. Doing so fulfills the “follower of Rivethun” access condition._\n\n**Archetype** Rivethun Emissary\n\n**Prerequisites**\nTrained in Diplomacy; Trained in Religion\n\n**Access**\nFollowers of Rivethun have access to this feat.\n\n---\n\nYou’re a practicing Rivethun emissary, skilled at interacting and bonding with the spirits of living creatures. You become an expert in Diplomacy and Religion. You also gain the Bond with Spirit activity and the _entreat spirit_ focus spell. If you don’t already have one, you gain a focus pool, which you can regain using the Refocus activity to nurture your personal well of spiritual power. Your Rivethun focus spells are divine spells; when you gain this feat, you become trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for Rivethun focus spells is Wisdom.\n\nBond with Spirit (concentrate, exploration) You can forge a spiritual bond with a creature that is at least friendly toward you or with a terrain that you’re currently in. Forming this bond takes 10 minutes, during which time you must remain adjacent to the creature or within that terrain. If the creature is intelligent, this also requires that creature’s consent, and that intelligent creature can choose to sever this bond with you at any time as a free action, which has the concentrate trait. This bond lasts as long as you are within a mile of the creature or terrain, until you use Bond with Spirit again, or until you make your daily preparations. You must be Bonded with a Spirit to cast the entreat spirit focus spell.\n\n## Rivethun Emissary Dedication leads to...\n\nConsult the Spirits (Rivethun Emissary), Domain Spirit, Emissary Familiar, Kaleidoscopic Entreaty, Manifold Conduit, Rivethun Devotion",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "dedication",
-          "slug": "dedication"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "dedication",
-      "divine-mysteries",
-      "feat",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7571",
-        "page": 292
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "7CB973FA-7AC2-59D3-BE88-735C6FC7387B",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Rivethun Invoker Dedication",
-    "slug": "rivethun-invoker-dedication-divine-mysteries-feat-feat-7581",
-    "descr": "_**PFS Note** [Rivethun](/deity/rivethun-divine-mysteries-deity-deity-388) is a philosophy which characters may choose as their religion. Doing so fulfills the “follower of Rivethun” access condition._\n\n**Archetype** [Rivethun Invoker](/archetype/rivethun-invoker-divine-mysteries-archetype-archetype-309)\n\n**Prerequisites**\nTrained in Athletics; Trained in Religion\n\n**Access**\nFollowers of Rivethun have access to this feat.\n\n---\n\nYou’re a practicing Rivethun invoker, able to enter a trance that connects you physically and mentally to surrounding spirits. You become an expert in Athletics and Religion. You also gain the [Diehard](/feat/diehard-player-core) general feat and the Enter Spirit Trance ability.\n\n**Enter Spirit Trance** **Single Action** ([concentrate](/trait/concentrate), [divine](/trait/divine), [mental](/trait/mental)) You enter a self-imposed trance that helps you push the physical limits of your body. You gain a number of temporary Hit Points equal to your level plus your Constitution modifier. The trance lasts for 1 minute, until you fall [unconscious](/condition/unconscious-player-core), or until you [Dismiss](/action/dismiss-player-core) it, whichever comes first. While in this trance, you gain a +1 status bonus to Fortitude and Will saving throws and your melee [Strikes](/action/strike-player-core) deal 1 additional [spirit](/trait/spirit) damage. Other abilities may require you to be in a spirit trance. When the trace ends, you lose any remaining [temporary Hit Points](/rule/temporary-hit-points-rules-2321) from Enter Spirit Trance, and you can’t Enter a Spirit Trance for 1 minute.\n\n## Rivethun Invoker Dedication leads to...\n\n[Defy Sorrow](/feat/defy-sorrow-divine-mysteries-feat-feat-7585), [Invoke Defense](/feat/invoke-defense-divine-mysteries-feat-feat-7584), [Invoke Movement](/feat/invoke-movement-divine-mysteries-feat-feat-7586), [Invoke Offense](/feat/invoke-offense-divine-mysteries-feat-feat-7582), [Leverage Anguish](/feat/leverage-anguish-divine-mysteries-feat-feat-7583), [One with the Spirits](/feat/one-with-the-spirits-divine-mysteries-feat-feat-7587)",
-    "data": {
-      "level": 2,
-      "rarity": "uncommon",
-      "traits": [
-        "archetype",
-        "dedication"
-      ],
-      "prerequisites": "Trained in Athletics; Trained in Religion",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "_**PFS Note** Rivethun is a philosophy which characters may choose as their religion. Doing so fulfills the “follower of Rivethun” access condition._\n\n**Archetype** Rivethun Invoker\n\n**Prerequisites**\nTrained in Athletics; Trained in Religion\n\n**Access**\nFollowers of Rivethun have access to this feat.\n\n---\n\nYou’re a practicing Rivethun invoker, able to enter a trance that connects you physically and mentally to surrounding spirits. You become an expert in Athletics and Religion. You also gain the Diehard general feat and the Enter Spirit Trance ability.\n\n**Enter Spirit Trance** **Single Action** (concentrate, divine, mental) You enter a self-imposed trance that helps you push the physical limits of your body. You gain a number of temporary Hit Points equal to your level plus your Constitution modifier. The trance lasts for 1 minute, until you fall unconscious, or until you Dismiss it, whichever comes first. While in this trance, you gain a +1 status bonus to Fortitude and Will saving throws and your melee Strikes deal 1 additional spirit damage. Other abilities may require you to be in a spirit trance. When the trace ends, you lose any remaining temporary Hit Points from Enter Spirit Trance, and you can’t Enter a Spirit Trance for 1 minute.\n\n## Rivethun Invoker Dedication leads to...\n\nDefy Sorrow, Invoke Defense, Invoke Movement, Invoke Offense, Leverage Anguish, One with the Spirits",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "dedication",
-          "slug": "dedication"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "dedication",
-      "divine-mysteries",
-      "feat",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7581",
-        "page": 294
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "6813BDF5-A946-54D8-8685-322325E8DDC0",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Rivethun Involutionist Dedication",
-    "slug": "rivethun-involutionist-dedication-divine-mysteries-feat-feat-7588",
-    "descr": "_**PFS Note** [Rivethun](/deity/rivethun-divine-mysteries-deity-deity-388) is a philosophy which characters may choose as their religion. Doing so fulfills the “follower of Rivethun” access condition._\n\n**Archetype** [Rivethun Involutionist](/archetype/rivethun-involutionist-divine-mysteries-archetype-archetype-310)\n\n**Prerequisites**\nTrained in Nature; Trained in Religion\n\n**Access**\nFollowers of Rivethun have access to this feat.\n\n---\n\nYou're a practicing Rivethun involutionist, with a deep well of inner power. You become an expert in Nature and Religion. You cast spells and gain the Cast a Spell activity. You gain a spell repertoire with two common cantrips from the divine spell list or any other divine cantrips you've learned or discovered. You're trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for Rivethun involutionist archetype spells is Wisdom.\n\n## Rivethun Involutionist Dedication leads to...\n\n[Basic Rivethun Spellcasting](/feat/basic-rivethun-spellcasting-divine-mysteries-feat-feat-7589), [Spirit Companion](/feat/spirit-companion-divine-mysteries-feat-feat-7590)",
-    "data": {
-      "level": 2,
-      "rarity": "uncommon",
-      "traits": [
-        "archetype",
-        "dedication"
-      ],
-      "prerequisites": "Trained in Nature; Trained in Religion",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "_**PFS Note** Rivethun is a philosophy which characters may choose as their religion. Doing so fulfills the “follower of Rivethun” access condition._\n\n**Archetype** Rivethun Involutionist\n\n**Prerequisites**\nTrained in Nature; Trained in Religion\n\n**Access**\nFollowers of Rivethun have access to this feat.\n\n---\n\nYou're a practicing Rivethun involutionist, with a deep well of inner power. You become an expert in Nature and Religion. You cast spells and gain the Cast a Spell activity. You gain a spell repertoire with two common cantrips from the divine spell list or any other divine cantrips you've learned or discovered. You're trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for Rivethun involutionist archetype spells is Wisdom.\n\n## Rivethun Involutionist Dedication leads to...\n\nBasic Rivethun Spellcasting, Spirit Companion",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "dedication",
-          "slug": "dedication"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "dedication",
-      "divine-mysteries",
-      "feat",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7588",
-        "page": 295
       }
     ],
     "modifiers": [],
@@ -4503,102 +3145,6 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "B0A0D0A3-A71C-51A8-BEE9-880B17303332",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Specialized Spirit Companion",
-    "slug": "specialized-spirit-companion-divine-mysteries-feat-feat-7592",
-    "descr": "**Archetype** [Rivethun Involutionist](/archetype/rivethun-involutionist-divine-mysteries-archetype-archetype-310)\n\n**Prerequisites**\n[Spirit Companion](/feat/spirit-companion-divine-mysteries-feat-feat-7590); [Incredible Companion (Druid)](/feat/incredible-companion-druid-player-core)\n\n---\n\nYour animal companion gains a unique specialization, spirit-blessed. Thanks to the blessing bestowed upon it by the spirits of this world. If your animal companion already has the spirit-blessed specialization, it gains one additional specialization of your choice.\n\n**Spirit-blessed:** Your companion is capable of harming wayward spirits, ghosts, and other incorporeal creatures as easy as if they were made of flesh and bone. Your companion’s Strikes all gain the effects of the [_ghost touch_](/item/ghost-touch-gm-core) property rune.\n\n**Special** You can select this feat up to three times. Each time, add a different specialization to your companion. It’s first specialization must be spirit-blessed.",
-    "data": {
-      "level": 14,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Spirit Companion; Incredible Companion (Druid)",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "**Archetype** Rivethun Involutionist\n\n**Prerequisites**\nSpirit Companion; Incredible Companion (Druid)\n\n---\n\nYour animal companion gains a unique specialization, spirit-blessed. Thanks to the blessing bestowed upon it by the spirits of this world. If your animal companion already has the spirit-blessed specialization, it gains one additional specialization of your choice.\n\n**Spirit-blessed:** Your companion is capable of harming wayward spirits, ghosts, and other incorporeal creatures as easy as if they were made of flesh and bone. Your companion’s Strikes all gain the effects of the _ghost touch_ property rune.\n\n**Special** You can select this feat up to three times. Each time, add a different specialization to your companion. It’s first specialization must be spirit-blessed.",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "divine-mysteries",
-      "feat",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7592",
-        "page": 295
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "FBF6D5C5-6F58-5A30-B352-F09B49D4CE94",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Spirit Companion",
-    "slug": "spirit-companion-divine-mysteries-feat-feat-7590",
-    "descr": "**Archetype** [Rivethun Involutionist](/archetype/rivethun-involutionist-divine-mysteries-archetype-archetype-310)\n\n**Prerequisites**\n[Rivethun Involutionist Dedication](/feat/rivethun-involutionist-dedication-divine-mysteries-feat-feat-7588)\n\n---\n\nYou gain the service of a [young animal companion](/rule/young-animal-companions-rules-2114), which has been blessed by the spirits of this world. If you already have an animal companion, your current animal companion becomes blessed by the spirits instead. This animal companion follows all the usual rules for animal companions. You can [Sustain](/action/sustain-player-core) to activate your companion’s latent blessing, as long as your animal companion is within 60 feet of you. When you activate this blessing, all damage dealt by your animal companion’s Strikes deal [spirit](/trait/spirit) damage, rather than the usual damage those Strikes would deal. This blessing remains active until the beginning of your next turn.\n\n## Spirit Companion leads to...\n\n[Specialized Spirit Companion](/feat/specialized-spirit-companion-divine-mysteries-feat-feat-7592)",
-    "data": {
-      "level": 4,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Rivethun Involutionist Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "**Archetype** Rivethun Involutionist\n\n**Prerequisites**\nRivethun Involutionist Dedication\n\n---\n\nYou gain the service of a young animal companion, which has been blessed by the spirits of this world. If you already have an animal companion, your current animal companion becomes blessed by the spirits instead. This animal companion follows all the usual rules for animal companions. You can Sustain to activate your companion’s latent blessing, as long as your animal companion is within 60 feet of you. When you activate this blessing, all damage dealt by your animal companion’s Strikes deal spirit damage, rather than the usual damage those Strikes would deal. This blessing remains active until the beginning of your next turn.\n\n## Spirit Companion leads to...\n\nSpecialized Spirit Companion",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "divine-mysteries",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "divine-mysteries",
-      "feat",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Divine Mysteries",
-        "url": "https://2e.aonprd.com/Feats.aspx?ID=7590",
-        "page": 295
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "27FFBF8D-0F96-5008-9847-9B6D460330B6",
     "kind": "Feat",
     "system": "pf2e",
@@ -4816,7 +3362,7 @@
     "systemVersion": "1.2.10",
     "name": "Text Decoder",
     "slug": "text-decoder-divine-mysteries-feat-feat-7559",
-    "descr": "**Archetype** [Palatine Detective](/archetype/palatine-detective-divine-mysteries-archetype-archetype-306)\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n---\n\nThanks to your constant involvement with cryptic texts, you have attained an almost-supernatural ability to decipher complex codes and understand ancient writings. You can always use Occultism or Religion when you [Decipher Writing](/action/decipher-writing-player-core), no matter the subject matter. In addition, you can ignore language constraints when Deciphering Writing, and when you critically fail to Decipher Writing, you get a failure instead.",
+    "descr": "**Archetype** Palatine Detective\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n---\n\nThanks to your constant involvement with cryptic texts, you have attained an almost-supernatural ability to decipher complex codes and understand ancient writings. You can always use Occultism or Religion when you [Decipher Writing](/action/decipher-writing-player-core), no matter the subject matter. In addition, you can ignore language constraints when Deciphering Writing, and when you critically fail to Decipher Writing, you get a failure instead.",
     "data": {
       "level": 4,
       "rarity": "common",

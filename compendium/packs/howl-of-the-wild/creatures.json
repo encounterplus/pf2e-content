@@ -186,7 +186,7 @@
         },
         {
           "label": "fey",
-          "slug": "fey"
+          "slug": ""
         },
         {
           "label": "holy",
@@ -300,7 +300,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 192
+        "page": 191
       }
     ],
     "modifiers": [],
@@ -687,7 +687,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 126
+        "page": 125
       }
     ],
     "modifiers": [],
@@ -903,7 +903,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 158
+        "page": 157
       }
     ],
     "modifiers": [],
@@ -1204,7 +1204,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 174
+        "page": 173
       }
     ],
     "modifiers": [],
@@ -1643,7 +1643,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 138
+        "page": 137
       }
     ],
     "modifiers": [],
@@ -1895,7 +1895,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 144
+        "page": 143
       }
     ],
     "modifiers": [],
@@ -2053,7 +2053,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 152
+        "page": 151
       }
     ],
     "modifiers": [],
@@ -2479,7 +2479,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 136
+        "page": 135
       }
     ],
     "modifiers": [],
@@ -2917,7 +2917,8 @@
     ],
     "sources": [
       {
-        "name": "Howl of the Wild"
+        "name": "Howl of the Wild",
+        "page": 140
       }
     ],
     "modifiers": [],
@@ -3131,7 +3132,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 150
+        "page": 149
       }
     ],
     "modifiers": [],
@@ -3502,7 +3503,8 @@
     ],
     "sources": [
       {
-        "name": "Howl of the Wild"
+        "name": "Howl of the Wild",
+        "page": 146
       }
     ],
     "modifiers": [],
@@ -3874,7 +3876,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 150
+        "page": 149
       }
     ],
     "modifiers": [],
@@ -4061,7 +4063,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 188
+        "page": 187
       }
     ],
     "modifiers": [],
@@ -4241,7 +4243,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 180
+        "page": 179
       }
     ],
     "modifiers": [],
@@ -4407,7 +4409,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 134
+        "page": 133
       }
     ],
     "modifiers": [],
@@ -4579,7 +4581,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 179
+        "page": 178
       }
     ],
     "modifiers": [],
@@ -4923,7 +4925,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 180
+        "page": 179
       }
     ],
     "modifiers": [],
@@ -5113,7 +5115,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 160
+        "page": 159
       }
     ],
     "modifiers": [],
@@ -5285,7 +5287,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 160
+        "page": 159
       }
     ],
     "modifiers": [],
@@ -5662,7 +5664,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 162
+        "page": 161
       }
     ],
     "modifiers": [],
@@ -5826,7 +5828,7 @@
         },
         {
           "label": "fey",
-          "slug": "fey"
+          "slug": ""
         },
         {
           "label": "holy",
@@ -5921,7 +5923,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 191
+        "page": 190
       }
     ],
     "modifiers": [],
@@ -6302,7 +6304,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 154
+        "page": 153
       }
     ],
     "modifiers": [],
@@ -6567,10 +6569,10 @@
         "offensive": [
           {
             "name": "Launch Metal",
-            "text": "The gecko repulses the metal attached to its body in all directions, dealing 1d4 rounds.",
+            "text": "The gecko repulses the metal attached to its body in all directions, dealing 2d6 bludgeoning damage (DC 17 [basic Reflex save](/rule/basic-saving-throws-rules-2297)) to all creatures in a 10-foot [emanation](/rule/emanation-rules-2387). The gecko can't use Launch Metal again for 1d4 rounds.",
             "traits": [],
             "actions": "two",
-            "description": "The gecko repulses the metal attached to its body in all directions, dealing 1d4 rounds."
+            "description": "The gecko repulses the metal attached to its body in all directions, dealing 2d6 bludgeoning damage (DC 17 [basic Reflex save](/rule/basic-saving-throws-rules-2297)) to all creatures in a 10-foot [emanation](/rule/emanation-rules-2387). The gecko can't use Launch Metal again for 1d4 rounds."
           },
           {
             "name": "Repel",
@@ -6650,7 +6652,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 153
+        "page": 152
       }
     ],
     "modifiers": [],
@@ -6830,7 +6832,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 138
+        "page": 137
       }
     ],
     "modifiers": [],
@@ -7077,7 +7079,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 170
+        "page": 169
       }
     ],
     "modifiers": [],
@@ -7435,7 +7437,7 @@
           "slug": "beast"
         }
       ],
-      "languagesDetails": "truespeech",
+      "languagesDetails": "[Truespeech](/spell/truespeech-player-core)",
       "spellcasting": [
         {
           "name": "Primal Innate Spells",
@@ -7527,7 +7529,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 184
+        "page": 183
       }
     ],
     "modifiers": [],
@@ -7725,7 +7727,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 148
+        "page": 147
       }
     ],
     "modifiers": [],
@@ -7918,7 +7920,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 176
+        "page": 175
       }
     ],
     "modifiers": [],
@@ -8134,7 +8136,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 168
+        "page": 167
       }
     ],
     "modifiers": [],
@@ -8336,7 +8338,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 141
+        "page": 140
       }
     ],
     "modifiers": [],
@@ -8836,7 +8838,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 156
+        "page": 155
       }
     ],
     "modifiers": [],
@@ -9450,7 +9452,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 147
+        "page": 146
       }
     ],
     "modifiers": [],
@@ -9717,7 +9719,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 128
+        "page": 127
       }
     ],
     "modifiers": [],
@@ -10142,7 +10144,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 178
+        "page": 177
       }
     ],
     "modifiers": [],
@@ -10527,7 +10529,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 182
+        "page": 181
       }
     ],
     "modifiers": [],
@@ -10756,7 +10758,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 142
+        "page": 141
       }
     ],
     "modifiers": [],
@@ -10936,7 +10938,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 152
+        "page": 151
       }
     ],
     "modifiers": [],
@@ -11293,7 +11295,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 149
+        "page": 148
       }
     ],
     "modifiers": [],
@@ -12049,7 +12051,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 186
+        "page": 185
       }
     ],
     "modifiers": [],
@@ -12256,7 +12258,7 @@
           "slug": "beast"
         }
       ],
-      "languagesDetails": "truespeech",
+      "languagesDetails": "[Truespeech](/spell/truespeech-player-core)",
       "spellcasting": [
         {
           "name": "Primal Innate Spells",
@@ -12488,230 +12490,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 150
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "0EAC6FCD-B12E-5E60-AC0D-6FC20CB08C34",
-    "kind": "Creature",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Taldan Cave Squirrel",
-    "slug": "taldan-cave-squirrel-howl-of-the-wild",
-    "descr": "",
-    "data": {
-      "level": 5,
-      "rarity": "common",
-      "size": "medium",
-      "traits": [
-        "animal"
-      ],
-      "attributes": {
-        "str": 4,
-        "dex": 4,
-        "con": 5,
-        "int": -4,
-        "wis": 1,
-        "cha": 2
-      },
-      "perception": 15,
-      "ac": {
-        "value": 21,
-        "details": ""
-      },
-      "hp": {
-        "value": 95,
-        "details": ""
-      },
-      "saves": {
-        "fortitude": 13,
-        "reflex": 15,
-        "will": 9
-      },
-      "skills": {
-        "acrobatics": 11,
-        "athletics": 12,
-        "survival": 13
-      },
-      "languages": [],
-      "senses": "[Low-Light Vision](/action/low-light-vision-monster-core), [Scent](/action/scent-monster-core) ([imprecise](/rule/imprecise-senses-rules-2407)) 60 feet, [Tremorsense](/action/tremorsense-monster-core) ([imprecise](/rule/imprecise-senses-rules-2407)) 40 feet",
-      "immunities": [],
-      "weaknesses": {},
-      "resistances": {},
-      "movement": {
-        "walk": 30,
-        "burrow": 40
-      },
-      "attacks": [
-        {
-          "name": "Jaws",
-          "type": "melee",
-          "actions": "one",
-          "attack": 15,
-          "traits": [
-            "agile"
-          ],
-          "damage": "2d6+4 piercing",
-          "effects": [
-            {
-              "name": "Grab",
-              "reference": "/action/grab-monster-core"
-            }
-          ]
-        },
-        {
-          "name": "Claw",
-          "type": "melee",
-          "actions": "one",
-          "attack": 13,
-          "traits": [
-            "agile"
-          ],
-          "damage": "2d8+4 slashing"
-        },
-        {
-          "name": "Gem Spit",
-          "type": "ranged",
-          "actions": "one",
-          "attack": 15,
-          "traits": [
-            "range-20-feet"
-          ],
-          "damage": "2d8+6 bludgeoning",
-          "effects": [
-            {
-              "name": "Concussive Gem"
-            }
-          ]
-        }
-      ],
-      "abilities": {
-        "interaction": [
-          {
-            "name": "Studded Cheeks",
-            "text": "The cave squirrel can store up to six gems in its cheeks. It typically begins combat with all six, and it loses a gem each time it uses gem spit.",
-            "traits": [],
-            "description": "The cave squirrel can store up to six gems in its cheeks. It typically begins combat with all six, and it loses a gem each time it uses gem spit."
-          }
-        ],
-        "defensive": [
-          {
-            "name": "Defensive Scream",
-            "text": "**Trigger** The cave squirrel rolls initiative or has taken damage before initiative; **Effect** The cave squirrel lets out an ear-piercing shriek, alerting any other cave squirrels in the area to its plight. It uses Screaming Force.",
-            "traits": [
-              "auditory"
-            ],
-            "actions": "reaction",
-            "effect": "The cave squirrel lets out an ear-piercing shriek, alerting any other cave squirrels in the area to its plight. It uses Screaming Force.",
-            "trigger": "The cave squirrel rolls initiative or has taken damage before initiative",
-            "triggerBeforeDescription": true,
-            "description": ""
-          }
-        ],
-        "offensive": [
-          {
-            "name": "Concussive Gem",
-            "text": "On a critical hit on a gem spit [Strike](/action/strike-player-core), the target must succeed at a Fortitude DC 22 save or become [Stunned 1](/condition/stunned-player-core).",
-            "traits": [],
-            "description": "On a critical hit on a gem spit [Strike](/action/strike-player-core), the target must succeed at a Fortitude DC 22 save or become [Stunned 1](/condition/stunned-player-core)."
-          },
-          {
-            "name": "Forage for Gems",
-            "text": "The cave squirrel dives underground in search of gems. The cave squirrel Burrows up to its Speed. It must end its movement back on the surface. During its burrow, it happens upon 1d4 cheap gems (such as salt or quartz), which it stuffs in its cheeks, up to its maximum of 6.",
-            "traits": [],
-            "actions": "two",
-            "description": "The cave squirrel dives underground in search of gems. The cave squirrel Burrows up to its Speed. It must end its movement back on the surface. During its burrow, it happens upon 1d4 cheap gems (such as salt or quartz), which it stuffs in its cheeks, up to its maximum of 6."
-          },
-          {
-            "name": "Natural Speed",
-            "text": "A cave squirrel isn't affected by difficult terrain from [earth](/trait/earth) or stone.",
-            "traits": [],
-            "description": "A cave squirrel isn't affected by difficult terrain from [earth](/trait/earth) or stone."
-          },
-          {
-            "name": "Screaming Force",
-            "text": "The cave squirrel lets out a terrible scream. Non–cave squirrel creatures within 30 feet must succeed at a Fortitude DC 22 save or take 1d4 rounds.",
-            "traits": [
-              "auditory",
-              "sonic"
-            ],
-            "actions": "one",
-            "description": "The cave squirrel lets out a terrible scream. Non–cave squirrel creatures within 30 feet must succeed at a Fortitude DC 22 save or take 1d4 rounds."
-          }
-        ]
-      },
-      "recallKnowledge": {
-        "dc": 20,
-        "skills": [
-          "nature"
-        ],
-        "subjects": [
-          "animal"
-        ],
-        "entries": [
-          {
-            "subject": "animal",
-            "skills": [
-              "nature"
-            ]
-          }
-        ]
-      },
-      "languagesText": "",
-      "recallKnowledgeText": "DC 20 (Nature)",
-      "traitLinks": [
-        {
-          "label": "animal",
-          "slug": "animal"
-        }
-      ],
-      "senseEntries": [
-        {
-          "name": "Low-Light Vision",
-          "reference": "/action/low-light-vision-monster-core"
-        },
-        {
-          "name": "Scent",
-          "reference": "/action/scent-monster-core",
-          "acuity": "imprecise",
-          "acuityReference": "/rule/imprecise-senses-rules-2407",
-          "details": "60 feet"
-        },
-        {
-          "name": "Tremorsense",
-          "reference": "/action/tremorsense-monster-core",
-          "acuity": "imprecise",
-          "acuityReference": "/rule/imprecise-senses-rules-2407",
-          "details": "40 feet"
-        }
-      ],
-      "skillsEditor": {
-        "skills": {
-          "acrobatics": 11,
-          "athletics": 12,
-          "survival": 13
-        },
-        "loreSkills": []
-      }
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "howl-of-the-wild",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "animal",
-      "howl-of-the-wild",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Howl of the Wild",
-        "page": 186
+        "page": 149
       }
     ],
     "modifiers": [],
@@ -12878,7 +12657,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 188
+        "page": 187
       }
     ],
     "modifiers": [],
@@ -12903,7 +12682,7 @@
       ],
       "attributes": {
         "str": 7,
-        "dex": 0,
+        "dex": 1,
         "con": 6,
         "int": -4,
         "wis": 3,
@@ -13042,7 +12821,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 139
+        "page": 138
       }
     ],
     "modifiers": [],
@@ -13298,7 +13077,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 140
+        "page": 139
       }
     ],
     "modifiers": [],
@@ -13655,7 +13434,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 137
+        "page": 136
       }
     ],
     "modifiers": [],
@@ -13826,7 +13605,7 @@
         },
         {
           "label": "fey",
-          "slug": "fey"
+          "slug": ""
         }
       ],
       "senseEntries": [
@@ -13875,7 +13654,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 166
+        "page": 165
       }
     ],
     "modifiers": [],
@@ -13973,13 +13752,13 @@
         "offensive": [
           {
             "name": "Focused Reflection",
-            "text": "**Requirements** The vibrant pup swarm is in bright light; **Effect** The swarm simultaneously turns to focus the light in an arcing beam, dealing 1d4 rounds.",
+            "text": "**Requirements** The vibrant pup swarm is in bright light; **Effect** The swarm simultaneously turns to focus the light in an arcing beam, dealing 6d12 fire damage to all creatures in a 30-foot [cone](/rule/cone-rules-2386) (DC 30 [basic Reflex save](/rule/basic-saving-throws-rules-2297)). A creature that fails its save is also [Blinded](/condition/blinded-player-core) for 1 round (or 1 minute on a critical failure). The swarm can't use Focused Reflection again for 1d4 rounds.",
             "traits": [
               "fire",
               "light"
             ],
             "actions": "two",
-            "effect": "The swarm simultaneously turns to focus the light in an arcing beam, dealing 1d4 rounds.",
+            "effect": "The swarm simultaneously turns to focus the light in an arcing beam, dealing 6d12 fire damage to all creatures in a 30-foot [cone](/rule/cone-rules-2386) (DC 30 [basic Reflex save](/rule/basic-saving-throws-rules-2297)). A creature that fails its save is also [Blinded](/condition/blinded-player-core) for 1 round (or 1 minute on a critical failure). The swarm can't use Focused Reflection again for 1d4 rounds.",
             "description": "**Requirements** The vibrant pup swarm is in bright light"
           },
           {
@@ -14359,7 +14138,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 194
+        "page": 193
       }
     ],
     "modifiers": [],
@@ -14665,7 +14444,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 204
+        "page": 203
       }
     ],
     "modifiers": [],
@@ -15014,7 +14793,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 206
+        "page": 205
       }
     ],
     "modifiers": [],
@@ -15171,13 +14950,13 @@
           },
           {
             "name": "I Am The Tide",
-            "text": "The warden creates three lines of rushing water, each 10 feet wide and 120 feet long. Creatures in the area take 1d4 rounds.",
+            "text": "The warden creates three lines of rushing water, each 10 feet wide and 120 feet long. Creatures in the area take 18d8 bludgeoning damage (DC 45 [basic Fortitude save](/rule/basic-saving-throws-rules-2297)). The warden can either push or pull, and all creatures that fail this save move up to 40 feet in the direction chosen. The warden can't use I Am The Tide again for 1d4 rounds.",
             "traits": [
               "primal",
               "water"
             ],
             "actions": "two",
-            "description": "The warden creates three lines of rushing water, each 10 feet wide and 120 feet long. Creatures in the area take 1d4 rounds."
+            "description": "The warden creates three lines of rushing water, each 10 feet wide and 120 feet long. Creatures in the area take 18d8 bludgeoning damage (DC 45 [basic Fortitude save](/rule/basic-saving-throws-rules-2297)). The warden can either push or pull, and all creatures that fail this save move up to 40 feet in the direction chosen. The warden can't use I Am The Tide again for 1d4 rounds."
           },
           {
             "name": "What Lurks Beneath",
@@ -15300,7 +15079,8 @@
     ],
     "sources": [
       {
-        "name": "Howl of the Wild"
+        "name": "Howl of the Wild",
+        "page": 207
       }
     ],
     "modifiers": [],
@@ -15631,7 +15411,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 210
+        "page": 209
       }
     ],
     "modifiers": [],
@@ -16159,7 +15939,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 198
+        "page": 197
       }
     ],
     "modifiers": [],

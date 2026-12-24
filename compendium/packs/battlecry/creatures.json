@@ -149,11 +149,11 @@
       "traitLinks": [
         {
           "label": "angel",
-          "slug": "angel"
+          "slug": ""
         },
         {
           "label": "celestial",
-          "slug": "celestial"
+          "slug": ""
         },
         {
           "label": "holy",
@@ -164,7 +164,7 @@
           "slug": "troop"
         }
       ],
-      "languagesDetails": "Truespeech",
+      "languagesDetails": "[Truespeech](/spell/truespeech-player-core)",
       "spellcasting": [
         {
           "name": "Divine Innate Spells",
@@ -619,7 +619,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 174
+        "page": 173
       }
     ],
     "modifiers": [],
@@ -899,7 +899,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 174
+        "page": 173
       }
     ],
     "modifiers": [],
@@ -1113,7 +1113,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 174
+        "page": 173
       }
     ],
     "modifiers": [],
@@ -1289,7 +1289,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 175
+        "page": 174
       }
     ],
     "modifiers": [],
@@ -1450,7 +1450,7 @@
         },
         {
           "label": "celestial",
-          "slug": "celestial"
+          "slug": ""
         },
         {
           "label": "holy",
@@ -1461,7 +1461,7 @@
           "slug": "troop"
         }
       ],
-      "languagesDetails": "Truespeech",
+      "languagesDetails": "[Truespeech](/spell/truespeech-player-core)",
       "spellcasting": [
         {
           "name": "Divine Innate Spells",
@@ -1787,7 +1787,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 176
+        "page": 175
       }
     ],
     "modifiers": [],
@@ -1996,200 +1996,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 176
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "7BED0547-509C-57B6-A5E6-002ABC2429C1",
-    "kind": "Creature",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Charau-ka Shrieker Crew",
-    "slug": "charau-ka-shrieker-crew-battlecry",
-    "descr": "",
-    "data": {
-      "level": 8,
-      "rarity": "common",
-      "size": "gargantuan",
-      "traits": [
-        "charau-ka",
-        "humanoid",
-        "troop"
-      ],
-      "attributes": {
-        "str": 4,
-        "dex": 6,
-        "con": 3,
-        "int": 0,
-        "wis": 3,
-        "cha": 1
-      },
-      "perception": 16,
-      "ac": {
-        "value": 26,
-        "details": ""
-      },
-      "hp": {
-        "value": 135,
-        "details": "135 (4 segments); Thresholds 90 (3 segments), 45 (2 segments)"
-      },
-      "saves": {
-        "fortitude": 15,
-        "reflex": 19,
-        "will": 15
-      },
-      "skills": {
-        "athletics": 18,
-        "intimidation": 16,
-        "stealth": 14
-      },
-      "languages": [
-        "draconic",
-        "mwangi"
-      ],
-      "senses": "[Darkvision](/action/darkvision-monster-core), [Scent](/action/scent-monster-core) ([imprecise](/rule/imprecise-senses-rules-2407)) 30 feet",
-      "immunities": [],
-      "weaknesses": {
-        "area-damage": 8,
-        "splash-damage": 8
-      },
-      "resistances": {},
-      "movement": {
-        "walk": 25,
-        "climb": 25,
-        "other": "troop movement"
-      },
-      "attacks": [],
-      "abilities": {
-        "interaction": [],
-        "defensive": [
-          {
-            "name": "Troop Defenses",
-            "text": "**HP** 135 (4 segments); **Thresholds** 90 (3 segments), 45 (2 segments)",
-            "traits": [],
-            "reference": "/action/troop-defenses-npc-core",
-            "description": "**HP** 135 (4 segments); **Thresholds** 90 (3 segments), 45 (2 segments)"
-          },
-          {
-            "name": "Troop Movement",
-            "text": "",
-            "traits": [],
-            "reference": "/action/troop-movement-npc-core",
-            "description": ""
-          }
-        ],
-        "offensive": [
-          {
-            "name": "Frenzied Hatchets",
-            "text": "1 to 3\n\n**Frequency** once per round; **Effect** The charau-ka engage in a coordinated melee attack against each enemy in a 5-foot emanation (basic Reflex DC 23 save). The damage depends on the number of actions.\n\n1 1d6+2 slashing damage\n\n2 2d6+10 slashing damage\n\n3 3d6+13 slashing damage",
-            "traits": [],
-            "actions": "one",
-            "effect": "The charau-ka engage in a coordinated melee attack against each enemy in a 5-foot emanation (basic Reflex DC 23 save). The damage depends on the number of actions.\n\n1 1d6+2 slashing damage\n\n2 2d6+10 slashing damage\n\n3 3d6+13 slashing damage",
-            "description": "1 to 3\n\n**Frequency** once per round"
-          },
-          {
-            "name": "Shrieking Charge",
-            "text": "With raucous shrieks, the shrieker crew charges forward. The troop Strides twice. If they move at least 10 feet, the crew deals 3d6+13 slashing damage (basic Reflex DC 23 save) to each enemy in a 5-foot emanation at the end of the crew's movement. Each target who fails this save is also [Deafened](/condition/deafened-player-core) for 1 round.",
-            "traits": [
-              "auditory"
-            ],
-            "actions": "two",
-            "description": "With raucous shrieks, the shrieker crew charges forward. The troop Strides twice. If they move at least 10 feet, the crew deals 3d6+13 slashing damage (basic Reflex DC 23 save) to each enemy in a 5-foot emanation at the end of the crew's movement. Each target who fails this save is also [Deafened](/condition/deafened-player-core) for 1 round."
-          },
-          {
-            "name": "Storm of Daggers",
-            "text": "The charau-ka hurl daggers as a ranged attack in the form of a barrage. This barrage is a 10-foot burst within 30 feet that deals 5d4 piercing damage (basic Reflex DC 23 save). The range increases by 15 feet if the charau-ka are above their targets. When the shrieker crew is reduced to 2 segments, this area decreases to a 5-foot burst.",
-            "traits": [],
-            "actions": "two",
-            "description": "The charau-ka hurl daggers as a ranged attack in the form of a barrage. This barrage is a 10-foot burst within 30 feet that deals 5d4 piercing damage (basic Reflex DC 23 save). The range increases by 15 feet if the charau-ka are above their targets. When the shrieker crew is reduced to 2 segments, this area decreases to a 5-foot burst."
-          }
-        ]
-      },
-      "recallKnowledge": {
-        "dc": 24,
-        "skills": [
-          "society"
-        ],
-        "subjects": [
-          "humanoid"
-        ],
-        "entries": [
-          {
-            "subject": "humanoid",
-            "skills": [
-              "society"
-            ]
-          }
-        ]
-      },
-      "languagesText": "Draconic, Mwangi",
-      "recallKnowledgeText": "DC 24 (Society)",
-      "traitLinks": [
-        {
-          "label": "charau-ka",
-          "slug": "charau-ka"
-        },
-        {
-          "label": "humanoid",
-          "slug": "humanoid"
-        },
-        {
-          "label": "troop",
-          "slug": "troop"
-        }
-      ],
-      "senseEntries": [
-        {
-          "name": "Darkvision",
-          "reference": "/action/darkvision-monster-core"
-        },
-        {
-          "name": "Scent",
-          "reference": "/action/scent-monster-core",
-          "acuity": "imprecise",
-          "acuityReference": "/rule/imprecise-senses-rules-2407",
-          "details": "30 feet"
-        }
-      ],
-      "skillsEditor": {
-        "skills": {
-          "athletics": 18,
-          "intimidation": 16,
-          "stealth": 14
-        },
-        "loreSkills": []
-      },
-      "weaknessEntries": [
-        {
-          "type": "area-damage",
-          "value": 8
-        },
-        {
-          "type": "splash-damage",
-          "value": 8
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "battlecry",
-      "charau-ka",
-      "humanoid",
-      "remaster",
-      "troop"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 176
+        "page": 175
       }
     ],
     "modifiers": [],
@@ -2486,7 +2293,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 177
+        "page": 176
       }
     ],
     "modifiers": [],
@@ -2962,7 +2769,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 178
+        "page": 177
       }
     ],
     "modifiers": [],
@@ -3000,7 +2807,7 @@
       },
       "hp": {
         "value": 270,
-        "details": "(4 segments); Thresholds 180 (3 segments), 90 (2 segments)"
+        "details": "(4 segments), regeneration 30 (deactivated by fire); Thresholds 180 (3 segments), 90 (2 segments)"
       },
       "saves": {
         "fortitude": 24,
@@ -3186,7 +2993,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 178
+        "page": 177
       }
     ],
     "modifiers": [],
@@ -3412,7 +3219,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 179
+        "page": 178
       }
     ],
     "modifiers": [],
@@ -3890,7 +3697,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 180
+        "page": 179
       }
     ],
     "modifiers": [],
@@ -4071,7 +3878,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 180
+        "page": 179
       }
     ],
     "modifiers": [],
@@ -4251,7 +4058,8 @@
     ],
     "sources": [
       {
-        "name": "Battlecry!"
+        "name": "Battlecry!",
+        "page": 179
       }
     ],
     "modifiers": [],
@@ -4448,7 +4256,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 181
+        "page": 180
       }
     ],
     "modifiers": [],
@@ -4863,7 +4671,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 182
+        "page": 181
       }
     ],
     "modifiers": [],
@@ -5058,7 +4866,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 182
+        "page": 181
       }
     ],
     "modifiers": [],
@@ -5245,7 +5053,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 183
+        "page": 182
       }
     ],
     "modifiers": [],
@@ -5429,7 +5237,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 183
+        "page": 182
       }
     ],
     "modifiers": [],
@@ -5682,7 +5490,8 @@
     ],
     "sources": [
       {
-        "name": "Battlecry!"
+        "name": "Battlecry!",
+        "page": 182
       }
     ],
     "modifiers": [],
@@ -5782,14 +5591,14 @@
           },
           {
             "name": "Hellfire Breath",
-            "text": "The hell hounds in the pack combine their efforts to bathe the battlefield in hellish flame, dealing 1d4 rounds. If the pack would take fire damage or be targeted by a fire effect, its Hellfire Breath recharges.",
+            "text": "The hell hounds in the pack combine their efforts to bathe the battlefield in hellish flame, dealing 2d10 fire damage to all creatures in two 15-foot [cones](/rule/cone-rules-2386) (DC 25 [basic Reflex save](/rule/basic-saving-throws-rules-2297)) that can't overlap. The hell hound pack can't use Hellfire Breath again for 1d4 rounds. If the pack would take fire damage or be targeted by a fire effect, its Hellfire Breath recharges.",
             "traits": [
               "divine",
               "fire",
               "unholy"
             ],
             "actions": "one",
-            "description": "The hell hounds in the pack combine their efforts to bathe the battlefield in hellish flame, dealing 1d4 rounds. If the pack would take fire damage or be targeted by a fire effect, its Hellfire Breath recharges."
+            "description": "The hell hounds in the pack combine their efforts to bathe the battlefield in hellish flame, dealing 2d10 fire damage to all creatures in two 15-foot [cones](/rule/cone-rules-2386) (DC 25 [basic Reflex save](/rule/basic-saving-throws-rules-2297)) that can't overlap. The hell hound pack can't use Hellfire Breath again for 1d4 rounds. If the pack would take fire damage or be targeted by a fire effect, its Hellfire Breath recharges."
           }
         ],
         "offensive": [
@@ -5843,7 +5652,7 @@
         },
         {
           "label": "fiend",
-          "slug": "fiend"
+          "slug": ""
         },
         {
           "label": "fire",
@@ -5920,7 +5729,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 184
+        "page": 183
       }
     ],
     "modifiers": [],
@@ -6114,7 +5923,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 184
+        "page": 183
       }
     ],
     "modifiers": [],
@@ -6307,7 +6116,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 185
+        "page": 184
       }
     ],
     "modifiers": [],
@@ -6478,11 +6287,11 @@
       "traitLinks": [
         {
           "label": "daemon",
-          "slug": "daemon"
+          "slug": ""
         },
         {
           "label": "fiend",
-          "slug": "fiend"
+          "slug": ""
         },
         {
           "label": "troop",
@@ -7087,7 +6896,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 186
+        "page": 185
       }
     ],
     "modifiers": [],
@@ -7241,7 +7050,7 @@
         },
         {
           "label": "fey",
-          "slug": "fey"
+          "slug": ""
         },
         {
           "label": "gremlin",
@@ -7338,7 +7147,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 186
+        "page": 185
       }
     ],
     "modifiers": [],
@@ -7518,7 +7327,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 187
+        "page": 186
       }
     ],
     "modifiers": [],
@@ -7906,11 +7715,11 @@
       "traitLinks": [
         {
           "label": "demon",
-          "slug": "demon"
+          "slug": ""
         },
         {
           "label": "fiend",
-          "slug": "fiend"
+          "slug": ""
         },
         {
           "label": "ooze",
@@ -8071,7 +7880,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 188
+        "page": 187
       }
     ],
     "modifiers": [],
@@ -8255,7 +8064,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 188
+        "page": 187
       }
     ],
     "modifiers": [],
@@ -8434,7 +8243,7 @@
       "traitLinks": [
         {
           "label": "monitor",
-          "slug": "monitor"
+          "slug": ""
         },
         {
           "label": "protean",
@@ -8522,219 +8331,6 @@
       {
         "name": "Battlecry!",
         "page": 188
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "56A9311D-EE7D-5794-A86A-57E2AE4285B5",
-    "kind": "Creature",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Qadiran Camel Corps",
-    "slug": "qadiran-camel-corps-battlecry",
-    "descr": "",
-    "data": {
-      "level": 6,
-      "rarity": "common",
-      "size": "gargantuan",
-      "traits": [
-        "animal",
-        "human",
-        "humanoid",
-        "troop"
-      ],
-      "attributes": {
-        "str": 5,
-        "dex": 3,
-        "con": 2,
-        "int": 0,
-        "wis": 1,
-        "cha": 2
-      },
-      "perception": 14,
-      "ac": {
-        "value": 23,
-        "details": ""
-      },
-      "hp": {
-        "value": 90,
-        "details": "(4 segments); Thresholds 60 (3 segments), 30 (2 segments)"
-      },
-      "saves": {
-        "fortitude": 17,
-        "reflex": 14,
-        "will": 11
-      },
-      "skills": {
-        "athletics": 15,
-        "diplomacy": 11,
-        "nature": 13,
-        "survival": 13
-      },
-      "languages": [
-        "common",
-        "kelish"
-      ],
-      "senses": "",
-      "immunities": [],
-      "weaknesses": {
-        "area-damage": 5,
-        "splash-damage": 5
-      },
-      "resistances": {},
-      "movement": {
-        "walk": 35,
-        "other": "troop movement"
-      },
-      "attacks": [],
-      "abilities": {
-        "interaction": [
-          {
-            "name": "Desert-Adapted Troop",
-            "text": "A camel corps is well-adapted to heat and deserts. They treat environmental heat as if it was one step less severe, and if the camel mounts have eaten and drank their fill, the corps can Subsist for 1 week without needing to attempt Survival checks.",
-            "traits": [],
-            "description": "A camel corps is well-adapted to heat and deserts. They treat environmental heat as if it was one step less severe, and if the camel mounts have eaten and drank their fill, the corps can Subsist for 1 week without needing to attempt Survival checks."
-          }
-        ],
-        "defensive": [
-          {
-            "name": "Troop Defenses",
-            "text": "**HP** 90 (4 segments); **Thresholds** 60 (3 segments), 30 (2 segments)",
-            "traits": [],
-            "reference": "/action/troop-defenses-npc-core",
-            "description": "**HP** 90 (4 segments); **Thresholds** 60 (3 segments), 30 (2 segments)"
-          },
-          {
-            "name": "Troop Movement",
-            "text": "",
-            "traits": [],
-            "reference": "/action/troop-movement-npc-core",
-            "description": ""
-          }
-        ],
-        "offensive": [
-          {
-            "name": "Dust Storm",
-            "text": "**Requirements** The camel corps is in a desert or similar region; **Effect** The camel corps Steps, whipping up sand into a short-lived storm that obscures the surrounding region. Until the end of their next turn, the camel corps is [Concealed](/condition/concealed-player-core) from all creatures more than 15 feet away, and all creatures more than 15 feet away are concealed to the camel corps.",
-            "traits": [],
-            "actions": "one",
-            "effect": "The camel corps Steps, whipping up sand into a short-lived storm that obscures the surrounding region. Until the end of their next turn, the camel corps is [Concealed](/condition/concealed-player-core) from all creatures more than 15 feet away, and all creatures more than 15 feet away are concealed to the camel corps.",
-            "description": "**Requirements** The camel corps is in a desert or similar region"
-          },
-          {
-            "name": "Mounted Troop",
-            "text": "Effects that target only animals or only humanoids may not work on the valkyrie tempest, subject to the GM's discretion.",
-            "traits": [],
-            "description": "Effects that target only animals or only humanoids may not work on the valkyrie tempest, subject to the GM's discretion."
-          },
-          {
-            "name": "Reflective Arrows",
-            "text": "Adjusting to the angle of the sun, the camel riders draw their shortbows, then launch a ranged attack in the form of an arcing volley. This volley is a 10-foot burst within 60 feet that deals 3d6 piercing damage (basic Reflex DC 21 save). In areas of bright light, such as outside during the day, the targets take a –1 circumstance penalty to the save. When the camel corps is reduced to 2 segments, this area decreases to a 5-foot burst.\n\nEffect: Reflective Arrows (Penalty)",
-            "traits": [],
-            "actions": "two",
-            "description": "Adjusting to the angle of the sun, the camel riders draw their shortbows, then launch a ranged attack in the form of an arcing volley. This volley is a 10-foot burst within 60 feet that deals 3d6 piercing damage (basic Reflex DC 21 save). In areas of bright light, such as outside during the day, the targets take a –1 circumstance penalty to the save. When the camel corps is reduced to 2 segments, this area decreases to a 5-foot burst.\n\nEffect: Reflective Arrows (Penalty)"
-          },
-          {
-            "name": "Scimitar Assault",
-            "text": "1 to 3\n\n**Frequency** once per round; **Effect** The camel corps engages in a coordinated melee attack against each enemy in a 5-foot emanation (basic Reflex DC 21 save). The damage depends on the number of actions.\n\n1 1d6+1 slashing damage\n\n2 2d6+7 slashing damage\n\n3 2d6+11 slashing damage",
-            "traits": [],
-            "actions": "one",
-            "effect": "The camel corps engages in a coordinated melee attack against each enemy in a 5-foot emanation (basic Reflex DC 21 save). The damage depends on the number of actions.\n\n1 1d6+1 slashing damage\n\n2 2d6+7 slashing damage\n\n3 2d6+11 slashing damage",
-            "description": "1 to 3\n\n**Frequency** once per round"
-          },
-          {
-            "name": "Trailblazing Stride",
-            "text": "While moving on land, the Qadiran camel corps ignores the effects of non-magical difficult terrain.",
-            "traits": [],
-            "description": "While moving on land, the Qadiran camel corps ignores the effects of non-magical difficult terrain."
-          }
-        ]
-      },
-      "recallKnowledge": {
-        "dc": 22,
-        "skills": [
-          "nature",
-          "society"
-        ],
-        "subjects": [
-          "animal",
-          "humanoid"
-        ],
-        "entries": [
-          {
-            "subject": "animal",
-            "skills": [
-              "nature"
-            ]
-          },
-          {
-            "subject": "humanoid",
-            "skills": [
-              "society"
-            ]
-          }
-        ]
-      },
-      "languagesText": "Common, Kelish",
-      "recallKnowledgeText": "DC 22 (Nature, Society)",
-      "traitLinks": [
-        {
-          "label": "animal",
-          "slug": "animal"
-        },
-        {
-          "label": "human",
-          "slug": "human"
-        },
-        {
-          "label": "humanoid",
-          "slug": "humanoid"
-        },
-        {
-          "label": "troop",
-          "slug": "troop"
-        }
-      ],
-      "skillsEditor": {
-        "skills": {
-          "athletics": 15,
-          "diplomacy": 11,
-          "nature": 13,
-          "survival": 13
-        },
-        "loreSkills": []
-      },
-      "weaknessEntries": [
-        {
-          "type": "area-damage",
-          "value": 5
-        },
-        {
-          "type": "splash-damage",
-          "value": 5
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "animal",
-      "battlecry",
-      "human",
-      "humanoid",
-      "remaster",
-      "troop"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 190
       }
     ],
     "modifiers": [],
@@ -8918,7 +8514,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 190
+        "page": 189
       }
     ],
     "modifiers": [],
@@ -8956,7 +8552,7 @@
       },
       "hp": {
         "value": 165,
-        "details": "(4 segments); Thresholds 110 (3 segments), 55 (2 segments)"
+        "details": "(4 segments), fast healing 20; Thresholds 110 (3 segments), 55 (2 segments)"
       },
       "saves": {
         "fortitude": 18,
@@ -9080,7 +8676,7 @@
       "traitLinks": [
         {
           "label": "fey",
-          "slug": "fey"
+          "slug": ""
         },
         {
           "label": "troop",
@@ -9126,7 +8722,8 @@
     ],
     "sources": [
       {
-        "name": "Battlecry!"
+        "name": "Battlecry!",
+        "page": 189
       }
     ],
     "modifiers": [],
@@ -9374,7 +8971,8 @@
     ],
     "sources": [
       {
-        "name": "Battlecry!"
+        "name": "Battlecry!",
+        "page": 190
       }
     ],
     "modifiers": [],
@@ -9625,7 +9223,12 @@
     ],
     "sources": [
       {
-        "name": "Battlecry!"
+        "name": "Battlecry!",
+        "page": 190
+      },
+      {
+        "name": "Battlecry!",
+        "page": 191
       }
     ],
     "modifiers": [],
@@ -10133,7 +9736,12 @@
     ],
     "sources": [
       {
-        "name": "Battlecry!"
+        "name": "Battlecry!",
+        "page": 190
+      },
+      {
+        "name": "Battlecry!",
+        "page": 191
       }
     ],
     "modifiers": [],
@@ -10381,7 +9989,12 @@
     ],
     "sources": [
       {
-        "name": "Battlecry!"
+        "name": "Battlecry!",
+        "page": 190
+      },
+      {
+        "name": "Battlecry!",
+        "page": 191
       }
     ],
     "modifiers": [],
@@ -10624,7 +10237,12 @@
     ],
     "sources": [
       {
-        "name": "Battlecry!"
+        "name": "Battlecry!",
+        "page": 190
+      },
+      {
+        "name": "Battlecry!",
+        "page": 191
       }
     ],
     "modifiers": [],
@@ -10834,7 +10452,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 192
+        "page": 191
       }
     ],
     "modifiers": [],
@@ -11089,327 +10707,8 @@
     ],
     "sources": [
       {
-        "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "643CB898-D4C5-59AA-9B4F-361EDC636C15",
-    "kind": "Creature",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Vanth Guardian Flock",
-    "slug": "vanth-guardian-flock-battlecry",
-    "descr": "",
-    "data": {
-      "level": 13,
-      "rarity": "common",
-      "size": "gargantuan",
-      "traits": [
-        "monitor",
-        "psychopomp",
-        "troop"
-      ],
-      "attributes": {
-        "str": 8,
-        "dex": 5,
-        "con": 3,
-        "int": 3,
-        "wis": 4,
-        "cha": 3
-      },
-      "perception": 23,
-      "ac": {
-        "value": 33,
-        "details": ""
-      },
-      "hp": {
-        "value": 240,
-        "details": "(4 segments); Thresholds 160 (3 segments), 80 (2 segments)"
-      },
-      "saves": {
-        "fortitude": 23,
-        "reflex": 21,
-        "will": 25
-      },
-      "skills": {
-        "acrobatics": 27,
-        "athletics": 27,
-        "intimidation": 24,
-        "occultism": 22,
-        "religion": 22,
-        "stealth": 27
-      },
-      "languages": [
-        "chthonian",
-        "diabolic",
-        "empyrean",
-        "requian"
-      ],
-      "senses": "[Lifesense](/action/lifesense-monster-core) ([imprecise](/rule/imprecise-senses-rules-2407)) 60 feet",
-      "immunities": [
-        "[Death Effects](/rule/death-effects-rules-2331)",
-        "[Disease](/trait/disease)"
-      ],
-      "weaknesses": {
-        "area-damage": 12,
-        "splash-damage": 12
-      },
-      "resistances": {
-        "poison": 15,
-        "void": 15
-      },
-      "movement": {
-        "walk": 25,
-        "fly": 40,
-        "other": "troop movement"
-      },
-      "attacks": [],
-      "abilities": {
-        "interaction": [],
-        "defensive": [
-          {
-            "name": "Frightful Presence",
-            "text": "20 feet. Will DC 30",
-            "traits": [
-              "aura",
-              "emotion",
-              "fear",
-              "mental"
-            ],
-            "reference": "/action/frightful-presence-monster-core",
-            "description": "20 feet. Will DC 30"
-          },
-          {
-            "name": "Reactive Relocation",
-            "text": "**Trigger** A creature hits the guardian flock with an attack roll; **Effect** After the attack roll is resolved, the troop pools dimensional magic to rapidly change their position. They cast 4th-rank [Translocate](/spell/translocate-player-core), except their range is limited to 40 feet.",
-            "traits": [
-              "teleportation"
-            ],
-            "actions": "reaction",
-            "effect": "After the attack roll is resolved, the troop pools dimensional magic to rapidly change their position. They cast 4th-rank [Translocate](/spell/translocate-player-core), except their range is limited to 40 feet.",
-            "trigger": "A creature hits the guardian flock with an attack roll",
-            "triggerBeforeDescription": true,
-            "description": ""
-          },
-          {
-            "name": "Troop Defenses",
-            "text": "**HP** 240 (4 segments); **Thresholds** 160 (3 segments), 80 (2 segments)",
-            "traits": [],
-            "reference": "/action/troop-defenses-npc-core",
-            "description": "**HP** 240 (4 segments); **Thresholds** 160 (3 segments), 80 (2 segments)"
-          },
-          {
-            "name": "Troop Movement",
-            "text": "",
-            "traits": [],
-            "reference": "/action/troop-movement-npc-core",
-            "description": ""
-          }
-        ],
-        "offensive": [
-          {
-            "name": "Guardians' Curse",
-            "text": "**Frequency** three times per day; **Effect** The guardian flock bestows a curse upon all enemies in a 5-foot emanation by touching them with their scythes. Each affected creature must attempt a Will DC 33 save.\n **Critical Success** The target is unaffected and is temporarily immune to Guardians' Curse for 24 hours.\n **Success** The target feels a momentary shudder of doom and is [Stupefied 1](/condition/stupefied-player-core) for 1 minute by the distracting sensation.\n **Failure** The target becomes morose and glum as it accepts its own inevitable fate. For 1 hour, the target is Stupefied 2. Each time the target gains the [dying](/condition/dying-player-core) condition, the stupefied condition value increases by 1, to a maximum value of Stupefied 4.\n **Critical Failure** As failure, but the effect is permanent.",
-            "traits": [
-              "curse",
-              "divine",
-              "misfortune"
-            ],
-            "actions": "two",
-            "effect": "The guardian flock bestows a curse upon all enemies in a 5-foot emanation by touching them with their scythes. Each affected creature must attempt a Will DC 33 save.\n **Critical Success** The target is unaffected and is temporarily immune to Guardians' Curse for 24 hours.\n **Success** The target feels a momentary shudder of doom and is [Stupefied 1](/condition/stupefied-player-core) for 1 minute by the distracting sensation.\n **Failure** The target becomes morose and glum as it accepts its own inevitable fate. For 1 hour, the target is Stupefied 2. Each time the target gains the [dying](/condition/dying-player-core) condition, the stupefied condition value increases by 1, to a maximum value of Stupefied 4.\n **Critical Failure** As failure, but the effect is permanent.",
-            "description": "**Frequency** three times per day"
-          },
-          {
-            "name": "Harvest the Wicked",
-            "text": "1 to 3\n\n**Frequency** once per round; **Effect** The vanths swing their scythes in a coordinated melee attack. Each enemy in a 5-foot emanation must attempt a basic Reflex DC 30 save. The damage depends on the number of actions. The slashing damage is treated as adamantine, cold iron, and silver.\n\n1 1d10+1 slashing damage plus 1d6 shepherd's touch\n\n2 2d10+3 slashing damage plus 3d6 shepherd's touch\n\n3 2d10+7 slashing damage plus 4d6 shepherd's touch",
-            "traits": [],
-            "actions": "one",
-            "effect": "The vanths swing their scythes in a coordinated melee attack. Each enemy in a 5-foot emanation must attempt a basic Reflex DC 30 save. The damage depends on the number of actions. The slashing damage is treated as adamantine, cold iron, and silver.\n\n1 1d10+1 slashing damage plus 1d6 shepherd's touch\n\n2 2d10+3 slashing damage plus 3d6 shepherd's touch\n\n3 2d10+7 slashing damage plus 4d6 shepherd's touch",
-            "description": "1 to 3\n\n**Frequency** once per round"
-          },
-          {
-            "name": "Shepherd's Touch",
-            "text": "The physical damage dealt by the guardian flock's Harvest the Wicked ability is treated as coming from a weapon with a ghost touch property rune. In addition, the vanths deal the listed damage as void damage to living creatures or vitality damage to undead.",
-            "traits": [],
-            "description": "The physical damage dealt by the guardian flock's Harvest the Wicked ability is treated as coming from a weapon with a ghost touch property rune. In addition, the vanths deal the listed damage as void damage to living creatures or vitality damage to undead."
-          }
-        ]
-      },
-      "recallKnowledge": {
-        "dc": 31,
-        "skills": [
-          "religion"
-        ],
-        "subjects": [
-          "monitor"
-        ],
-        "entries": [
-          {
-            "subject": "monitor",
-            "skills": [
-              "religion"
-            ]
-          }
-        ]
-      },
-      "languagesText": "Chthonian, Diabolic, Empyrean, Requian",
-      "recallKnowledgeText": "DC 31 (Religion)",
-      "traitLinks": [
-        {
-          "label": "monitor",
-          "slug": "monitor"
-        },
-        {
-          "label": "psychopomp",
-          "slug": "psychopomp"
-        },
-        {
-          "label": "troop",
-          "slug": "troop"
-        }
-      ],
-      "loreSkills": [
-        {
-          "name": "Boneyard Lore",
-          "value": 24
-        }
-      ],
-      "spellcasting": [
-        {
-          "name": "Divine Innate Spells",
-          "spellGroups": [
-            {
-              "label": "6th",
-              "spells": [
-                {
-                  "name": "Holy Light",
-                  "rank": 6,
-                  "reference": "/spell/holy-light-player-core",
-                  "details": "×3"
-                }
-              ]
-            },
-            {
-              "label": "5th",
-              "spells": [
-                {
-                  "name": "Translocate",
-                  "rank": 5,
-                  "reference": "/spell/translocate-player-core"
-                },
-                {
-                  "name": "Locate",
-                  "rank": 5,
-                  "reference": "/spell/locate-player-core",
-                  "details": "×3"
-                }
-              ]
-            },
-            {
-              "label": "4th",
-              "spells": [
-                {
-                  "name": "Translocate",
-                  "rank": 4,
-                  "reference": "/spell/translocate-player-core",
-                  "atWill": true
-                }
-              ]
-            },
-            {
-              "label": "2nd",
-              "spells": [
-                {
-                  "name": "Invisibility",
-                  "rank": 2,
-                  "reference": "/spell/invisibility-player-core",
-                  "atWill": true
-                }
-              ]
-            }
-          ],
-          "spellDC": 33,
-          "spellAttack": 26
-        }
-      ],
-      "senseEntries": [
-        {
-          "name": "Lifesense",
-          "reference": "/action/lifesense-monster-core",
-          "acuity": "imprecise",
-          "acuityReference": "/rule/imprecise-senses-rules-2407",
-          "details": "60 feet"
-        }
-      ],
-      "immunityEditor": {
-        "entries": [
-          {
-            "name": "Death Effects",
-            "reference": "/rule/death-effects-rules-2331"
-          },
-          {
-            "name": "Disease",
-            "reference": "/trait/disease"
-          }
-        ]
-      },
-      "skillsEditor": {
-        "skills": {
-          "acrobatics": 27,
-          "athletics": 27,
-          "intimidation": 24,
-          "occultism": 22,
-          "religion": 22,
-          "stealth": 27
-        },
-        "loreSkills": [
-          {
-            "name": "Boneyard Lore",
-            "value": 24
-          }
-        ]
-      },
-      "weaknessEntries": [
-        {
-          "type": "area-damage",
-          "value": 12
-        },
-        {
-          "type": "splash-damage",
-          "value": 12
-        }
-      ],
-      "resistanceEntries": [
-        {
-          "type": "poison",
-          "value": 15
-        },
-        {
-          "type": "void",
-          "value": 15
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "battlecry",
-      "monitor",
-      "psychopomp",
-      "remaster",
-      "troop"
-    ],
-    "sources": [
-      {
         "name": "Battlecry!",
-        "page": 192
+        "page": 191
       }
     ],
     "modifiers": [],
@@ -11594,7 +10893,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 194
+        "page": 193
       }
     ],
     "modifiers": [],
@@ -11760,7 +11059,7 @@
         },
         {
           "label": "fiend",
-          "slug": "fiend"
+          "slug": ""
         },
         {
           "label": "troop",
@@ -11867,7 +11166,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 194
+        "page": 193
       }
     ],
     "modifiers": [],
@@ -12084,7 +11383,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 195
+        "page": 194
       }
     ],
     "modifiers": [],
@@ -12259,7 +11558,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 195
+        "page": 194
       }
     ],
     "modifiers": [],
@@ -12686,7 +11985,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 196
+        "page": 195
       }
     ],
     "modifiers": [],
@@ -12880,7 +12179,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 196
+        "page": 195
       }
     ],
     "modifiers": [],

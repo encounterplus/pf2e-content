@@ -1,15 +1,16 @@
 # ORC Notice
 
-This module is licensed under the ORC License located at the Library of
-Congress at TX 9-307-067 and available online at various locations including
-https://paizo.com/orclicense and https://azoralaw.com/orclicense. All
+This product is licensed under the ORC License located at the Library of
+Congress at TX 9-307-067 and available online at various locations. All
 warranties are disclaimed as set forth therein.
+
+[ORC License text](https://downloads.paizo.com/ORC_LicenseFINAL.pdf)
 
 ## Attribution
 
 This module is based on the following Licensed Material:
 
-- Pathfinder Lost Omens Draconic Codex © 2025 Paizo Inc. Authors: Joshua Birdsong, Chris Bissette, Jeremy Blum, Alyx Bui, Hiromi Cota, Katina Davis, Caryn DiMarco, Dana Ebert, Sen H.H.S., Laura Lynn Horst, Michelle Y. Kim, Letterio Mammoliti, Jonathan “Ryomasa” Mendoza, Jacob W. Michaels, Matt Morris, Collette Quach, Mikhail Rekun, Erin Roberts, Simone D. Sallé, Rodney Sloan, Kendra Leigh Speedling, Isabelle Thorne, Ruvaid Virk, Andrew White, Shan Wolf, and Brian Yaksha.
+- Pathfinder Lost Omens Draconic Codex © 2025 Paizo Inc. Authors: Joshua Birdsong, Chris Bissette, Jeremy Blum, Alyx Bui, Hiromi Cota, Katina Davis, Caryn DiMarco, Dana Ebert, Sen H.H.S., Kent Hamilton, Laura Lynn Horst, Michelle Y. Kim, Letterio Mammoliti, Jonathan “Ryomasa” Mendoza, Matt Morris, Collette Quach, Mikhail Rekun, Erin Roberts, Simone D. Sallé, Rodney Sloan, Kendra Leigh Speedling, Isabelle Thorne, Ruvaid Virk, Jacob W. Michaels, Andrew White, Shan Wolf, and Brian Yaksha.
 
 If you use the Adapted Licensed Material in this module in your own published
 work, please credit it as follows:

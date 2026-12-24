@@ -7,9 +7,9 @@ you to use or access this content. Pathfinder 2E Remaster Content for
 Encounter+ is not published, endorsed, or specifically approved by Paizo.
 For more information about Paizo Inc. and Paizo products, visit paizo.com.
 
-Contact: [Encounter+ Dev Team on GitHub](https://github.com/encounterplus).
+For help with this package, contact [Encounter+ support](https://www.encounter.plus/support/).
 
 This notice applies to descriptive references to Paizo-owned names and marks.
 The game mechanics and functional rules text supplied with this module are
-separately licensed under the ORC License; see the accompanying
+separately licensed under the ORC License. See the accompanying
 `ORC-NOTICE.md`.

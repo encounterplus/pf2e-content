@@ -425,7 +425,7 @@
     "systemVersion": "1.2.10",
     "name": "Duskwalker",
     "slug": "duskwalker-player-core-2",
-    "descr": "Thanks to an ancient bargain, your soul has been reborn as a duskwalker, a planar scion with a connection to psychopomps and the Boneyard. You gain the [duskwalker](/trait/duskwalker) trait. You also gain low-light vision, or you gain darkvision if your ancestry already has low-light vision. Neither your body nor your spirit can ever become undead. You can select from duskwalker feats and feats from your ancestry whenever you gain an ancestry feat.",
+    "descr": "Your soul has been reborn as a duskwalker, a planar scion with a connection to psychopomps. You gain the [duskwalker](/trait/duskwalker) trait. You also gain low-light vision, or you gain darkvision if your ancestry already has low-light vision. Neither your body nor your spirit can ever become undead. You can select from duskwalker feats and feats from your ancestry whenever you gain an ancestry feat.",
     "data": {
       "rarity": "uncommon",
       "traits": [
@@ -450,7 +450,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 48
       }
     ],
     "modifiers": [],
@@ -495,7 +496,7 @@
     "systemVersion": "1.2.10",
     "name": "Elfbane Hobgoblin",
     "slug": "elfbane-hobgoblin-player-core-2",
-    "descr": "Hobgoblins were engineered long ago from the unreliable and fecund goblins to be used as an army against the elves. Although the elves ultimately freed the hobgoblins from their bondage, some hobgoblins retain ancestral resistance to magic, which they refer to as \"elf magic.\" You gain the [Resist Elf Magic](/action/resist-elf-magic-player-core-2) reaction.",
+    "descr": "You gain the [Resist Elf Magic](/action/resist-elf-magic-player-core-2) reaction.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -512,7 +513,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 13
       }
     ],
     "modifiers": [],
@@ -743,7 +745,7 @@
     "systemVersion": "1.2.10",
     "name": "Mountainkeeper Tengu",
     "slug": "mountainkeeper-tengu-player-core-2",
-    "descr": "You come from a line of tengu ascetics, leaving you with a link to the spirits of the world and the Great Beyond. You can cast the [Vitality Lash](/spell/vitality-lash-player-core) cantrip as a primal innate spell at will. A cantrip is heightened to a spell rank equal to half your level rounded up. Each time you cast a spell from a tengu heritage or ancestry feat, you can decide whether it's a divine or primal spell.",
+    "descr": "You can cast the [Vitality Lash](/spell/vitality-lash-player-core) cantrip as a primal innate spell at will. A cantrip is heightened to a spell rank equal to half your level rounded up. Each time you cast a spell from a tengu heritage or ancestry feat, you can decide whether it's a divine or primal spell.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -760,7 +762,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 33
       }
     ],
     "modifiers": [],
@@ -1233,37 +1236,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "E59393E4-4683-5FCE-8C78-CAA11A320CCE",
-    "kind": "Heritage",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Stormtossed Tengu",
-    "slug": "stormtossed-tengu-player-core-2",
-    "descr": "Whether due to a blessing from Hei Feng or hatching from your egg during a squall, you are resistant to storms. You gain electricity resistance equal to half your level (minimum 1). You automatically succeed at the flat check to target a [Concealed](/condition/concealed-player-core) creature if that creature is concealed only by rain or fog.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core-2",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "player-core-2",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core 2"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "416CEFAB-71D2-51D3-8E23-3DE911FB1468",
     "kind": "Heritage",
     "system": "pf2e",
@@ -1535,7 +1507,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 13
       }
     ],
     "modifiers": [],

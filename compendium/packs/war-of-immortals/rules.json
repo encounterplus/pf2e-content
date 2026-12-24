@@ -490,47 +490,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "84C9F82B-BDC1-57D0-BACB-B83A64CFD930",
-    "kind": "Rule",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Mythic Callings",
-    "slug": "mythic-callings-rules-3330",
-    "type": "other",
-    "descr": "Mythic power rarely takes root in a being without being accompanied by a specific purpose. This purpose may be bestowed by a god or goddess, as it was when the goddess Iomedae charged a group of heroes with closing the Worldwound, or it may be derived from some other internal or external impetus determined via the method by which you gained mythic power, such as when Nahoa experienced his Calling immediately after the Godsrain.\n\n You work with your GM to determine which Calling matches your character based on the circumstances by which you attained it, your character’s nature, and the destiny they’re meant for. You can have only one mythic Calling. Just because a group of characters all received their Calling from the same source, doesn’t mean that they’ll all have the same Calling. The heroes chosen to close the Worldwound likely all had the same ultimate goal,but they would’ve found that it manifested in particular ways: a cleric Called to help seal the Worldwound might have felt the caretaker’s Calling, a drive to heal injuries so powerful that their ultimate destiny was to heal Golarion itself. A noble paladin crusader, however, might have answered the guardian’s Calling, protecting his allies as they fought their way into the heart of the Outer Rifts and ultimately becoming one of the Universe’s greatest protectors.",
-    "data": {
-      "type": "other",
-      "breadcrumbs": [
-        "Mythic Rules",
-        "Mythic Progression"
-      ],
-      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=3330"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "war-of-immortals",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "mythic-progression",
-      "mythic-rules",
-      "other",
-      "remaster",
-      "rule",
-      "war-of-immortals"
-    ],
-    "sources": [
-      {
-        "name": "War of Immortals",
-        "page": 78,
-        "url": "https://2e.aonprd.com/Rules.aspx?ID=3330"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "78775300-226C-547C-B3CF-4D3BB839A457",
     "kind": "Rule",
     "system": "pf2e",
@@ -663,7 +622,7 @@
     "name": "Mythic Monster Templates",
     "slug": "mythic-monster-templates-rules-3340",
     "type": "other",
-    "descr": "Mythic power is seeded across the entirety of Golarion, waiting to be claimed by monsters big and small, powerful and weak. In this section you’ll find the rules to transform any monster into a mythic threat!",
+    "descr": "In this section you’ll find the rules to transform any monster into a mythic threat!",
     "data": {
       "type": "other",
       "breadcrumbs": [

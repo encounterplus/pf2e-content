@@ -3,14 +3,12 @@
   "name": "Lost Omens: Divine Mysteries",
   "system": "pf2e",
   "license": "ORC-1.0a",
-  "verification": "The source publication and Paizo's official web supplement contain ORC notices registered at TX 9-307-067.",
+  "verification": "ORC notice and author list verified on printed page 327. The notice reserves proper names and derived terms and designates no additional Licensed Material. The separately credited web supplement has its own ORC notice on page 23.",
   "counts": {
-    "Archetype": 7,
-    "Deity": 407,
+    "Archetype": 2,
     "Domain": 24,
-    "Feat": 91,
-    "Item": 1,
-    "Rule": 15,
+    "Feat": 63,
+    "Rule": 14,
     "Spell": 100
   },
   "excludedReservedMaterialRecords": 0

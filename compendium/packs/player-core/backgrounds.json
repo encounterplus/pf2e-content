@@ -992,37 +992,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "40DF8E15-4A70-51D3-8EC6-736C00BE2955",
-    "kind": "Background",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Raised by Belief",
-    "slug": "raised-by-belief-player-core",
-    "descr": "Choose two attribute boosts. One must be to an attribute specified in your deity's **Divine Attribute**, and the other is a free attribute boost.\n\nYou're trained in the deity's listed Divine Skill and gain the [Assurance](/feat/assurance-player-core) feat with that skill. You gain a Lore skill related to your deity (Abadar Lore, for example).",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "DFFD5928-A8BC-545F-B8F4-CFBC3DC09D83",
     "kind": "Background",
     "system": "pf2e",
@@ -1122,7 +1091,7 @@
     "systemVersion": "1.2.10",
     "name": "Street Urchin",
     "slug": "street-urchin-player-core",
-    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Constitution**, and one is a free attribute boost.\n\nYou're trained in the Thievery skill and a Lore skill for the city you lived in as a street urchin (such as Absalom Lore or Magnimar Lore). You gain the [Pickpocket](/feat/pickpocket-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Constitution**, and one is a free attribute boost.\n\nYou're trained in the Thievery skill and a Lore skill for the city you lived in as a street urchin. You gain the [Pickpocket](/feat/pickpocket-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],

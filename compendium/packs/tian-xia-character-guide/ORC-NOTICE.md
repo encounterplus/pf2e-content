@@ -1,15 +1,16 @@
 # ORC Notice
 
-This module is licensed under the ORC License located at the Library of
-Congress at TX 9-307-067 and available online at various locations including
-https://paizo.com/orclicense and https://azoralaw.com/orclicense. All
+This product is licensed under the ORC License located at the Library of
+Congress at TX 9-307-067 and available online at various locations. All
 warranties are disclaimed as set forth therein.
+
+[ORC License text](https://downloads.paizo.com/ORC_LicenseFINAL.pdf)
 
 ## Attribution
 
 This module is based on the following Licensed Material:
 
-- Pathfinder Lost Omens Tian Xia Character Guide © 2024 Paizo Inc. Authors: Eren Ahn, Jeremy Blum, Logan Bonner, Alyx Bui, James Case, Banana Chan, Rick Chia, Hiromi Cota, Dana Ebert, Eleanor Ferron, Basheer Ghouse, John Godek III, Sen H.H.S., Joan Hong, Daniel Kwan, Jacky Leung, Jesse J. Leung, Monte Lin, Jessie “Aki” Lo, Adam Ma, Ashley Moni, Collette Quach, Christopher Rondeau, Joaquin Kyle “Makapatag” Saavedra, Michael Sayre, Shahreena Shahrani, Kienna Shaw, Philip Shen, Tan Shao Han, Mari Tokuda, Ruvaid Virk, Viditya Voleti, Grady Wang, and Jay Zhang.
+- Pathfinder Lost Omens Tian Xia Character Guide © 2024, Paizo Inc.; Authors: Eren Ahn, Jeremy Blum, Logan Bonner, Alyx Bui, James Case, Banana Chan, Rick Chia, Hiromi Cota, Dana Ebert, Eleanor Ferron, Basheer Ghouse, John Godek III, Sen H.H.S., Joan Hong, Daniel Kwan, Jacky Leung, Jesse J. Leung, Monte Lin, Jessie “Aki” Lo, Adam Ma, Ashley Moni, Collette Quach, Christopher Rondeau, Joaquin Kyle “Makapatag” Saavedra, Michael Sayre, Shahreena Shahrani, Kienna Shaw, Philip Shen, Tan Shao Han, Mari Tokuda, Ruvaid Virk, Viditya Voleti, Grady Wang, and Jay Zhang.
 
 If you use the Adapted Licensed Material in this module in your own published
 work, please credit it as follows:

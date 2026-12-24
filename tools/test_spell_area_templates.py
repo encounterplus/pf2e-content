@@ -24,9 +24,9 @@ from eplus_dev import validate_form_definition  # noqa: E402
 
 
 REPO = Path(__file__).resolve().parents[1]
-EXPECTED_AREA_SPELLS = 292
-EXPECTED_CONFIGURED = 267
-EXPECTED_SKIPPED = 25
+EXPECTED_AREA_SPELLS = 286
+EXPECTED_CONFIGURED = 263
+EXPECTED_SKIPPED = 23
 
 PILOT_SPELLS = {
     "breathe-fire-player-core": ("15-foot cone", "cone", 15),
@@ -111,6 +111,10 @@ def main() -> None:
         f"manual spell count changed: expected {EXPECTED_SKIPPED}, got {skipped}"
     )
 
+    adjacent = records["redistribute-potential-dark-archive"]["data"]
+    assert adjacent["area"] == "2 adjacent 5-foot squares"
+    assert "areaEffectShape" not in adjacent and "areaEffectSize" not in adjacent
+
     for slug, (area, shape, size) in PILOT_SPELLS.items():
         data = records[slug]["data"]
         assert data["area"] == area, f"{slug}: source-book area text changed"
@@ -192,7 +196,7 @@ process.stdout.write(JSON.stringify(fixtures));
         cwd=SYSTEM, text=True, capture_output=True, check=True,
     )
     assert json.loads(migrated.stdout) == converted, "native migration and builder disagree"
-    assert manual_reminders == 549, f"unexpected manual reminder count: {manual_reminders}"
+    assert manual_reminders == 544, f"unexpected manual reminder count: {manual_reminders}"
     # A missing or empty expiry type cannot turn a manual marker into a timer,
     # even when switching a GM-authored timed spell to manual leaves an amount.
     for original, result in zip(fixtures, converted):

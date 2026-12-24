@@ -9,10 +9,7 @@ from pathlib import Path
 
 import json5
 
-from build_public_orc_compendium import parameterized_trait_family
-from build_creature_metadata import PUBLISHED_OVERRIDES
-from creature_ability_glossary import GLOSSARY, GLOSSARY_ROUTES
-from creature_metadata import CREATURE_IDENTIFICATION_SKILLS
+from trait_links import parameterized_trait_family
 from creature_senses import SENSE_ROUTES, link_shared_senses
 from system_path import SYSTEM
 from creature_editor_data import (
@@ -28,6 +25,82 @@ from creature_editor_data import (
     render_sense_entries,
 )
 
+
+TRUNCATED_DAMAGE = re.compile(r"\b(?:deal(?:s|ing)?|takes?)\s+\d+d\d+\s+rounds(?=[.,;]|$)", re.I)
+
+CREATURE_IDENTIFICATION_SKILLS = {
+    "aberration": ("occultism",),
+    "animal": ("nature",),
+    "astral": ("occultism",),
+    "beast": ("arcana", "nature"),
+    "celestial": ("religion",),
+    "construct": ("arcana", "crafting"),
+    "dragon": ("arcana",),
+    "dream": ("occultism",),
+    "elemental": ("arcana", "nature"),
+    "ethereal": ("occultism",),
+    "fey": ("nature",),
+    "fiend": ("religion",),
+    "fungus": ("nature",),
+    "humanoid": ("society",),
+    "monitor": ("religion",),
+    "ooze": ("occultism",),
+    "plant": ("nature",),
+    "shade": ("religion",),
+    "spirit": ("occultism",),
+    "time": ("occultism",),
+    "undead": ("religion",),
+}
+
+GLOSSARY_ROUTES = {
+    "AllAroundVision": "/action/all-around-vision-monster-core",
+    "AquaticAmbush": "/action/aquatic-ambush-monster-core",
+    "AtWillSpells": "/action/at-will-spells-monster-core",
+    "AttackOfOpportunity": "/action/reactive-strike-monster-core",
+    "Aura": "/action/aura-monster-core",
+    "Buck": "/action/buck-monster-core",
+    "ChangeFormation": "/action/change-formation-npc-core",
+    "ChangeShape": "/action/change-shape-monster-core",
+    "ConstantSpells": "/action/constant-spells-monster-core",
+    "Constrict": "/action/constrict-monster-core",
+    "Coven": "/action/coven-monster-core",
+    "Darkvision": "/action/darkvision-monster-core",
+    "Disease": "/action/disease-monster-core",
+    "Engulf": "/action/engulf-monster-core",
+    "FastHealing": "/action/fast-healing-monster-core",
+    "Ferocity": "/action/ferocity-monster-core",
+    "FrightfulPresence": "/action/frightful-presence-monster-core",
+    "Grab": "/action/grab-monster-core",
+    "GreaterConstrict": "/action/greater-constrict-monster-core",
+    "GreaterDarkvision": "/action/greater-darkvision-monster-core",
+    "ImprovedGrab": "/action/improved-grab-monster-core",
+    "ImprovedKnockdown": "/action/improved-knockdown-monster-core",
+    "ImprovedPush": "/action/improved-push-monster-core",
+    "Knockdown": "/action/knockdown-monster-core",
+    "Lifesense": "/action/lifesense-monster-core",
+    "LightBlindness": "/action/light-blindness-monster-core",
+    "LowLightVision": "/action/low-light-vision-monster-core",
+    "NegativeHealing": "/action/void-healing-monster-core",
+    "Poison": "/action/poison-monster-core",
+    "Pull": "/action/pull-monster-core",
+    "Push": "/action/push-monster-core",
+    "ReactiveStrike": "/action/reactive-strike-monster-core",
+    "Regeneration": "/action/regeneration-monster-core",
+    "Rend": "/action/rend-monster-core",
+    "RetributiveStrike": "/action/retributive-strike-player-core-2",
+    "Scent": "/action/scent-monster-core",
+    "ShieldBlock": "/action/shield-block-monster-core",
+    "Stench": "/action/stench-monster-core",
+    "SwallowWhole": "/action/swallow-whole-monster-core",
+    "SwarmMind": "/action/swarm-mind-monster-core",
+    "Telepathy": "/action/telepathy-monster-core",
+    "ThrowRock": "/action/throw-rock-monster-core",
+    "Trample": "/action/trample-monster-core",
+    "Tremorsense": "/action/tremorsense-monster-core",
+    "TroopDefenses": "/action/troop-defenses-npc-core",
+    "TroopMovement": "/action/troop-movement-npc-core",
+    "Wavesense": "/action/wavesense-monster-core",
+}
 
 REPO = Path(__file__).resolve().parents[1]
 SEPARATOR = re.compile(r"\n\s*---\s*\n")
@@ -131,15 +204,16 @@ def validate_form_refresh_bindings() -> None:
 
 def main() -> int:
     validate_form_refresh_bindings()
-    source_generation_examples = {
-        "adult-executor-dragon-draconic-codex-creature-creature-4139",
+    actions = {record["slug"]: record for record in records("actions.json")}
+    glossary = {
+        code: actions[path.rsplit("/", 1)[-1]]["descr"]
+        for code, path in GLOSSARY_ROUTES.items()
     }
-    if source_generation_examples.intersection(PUBLISHED_OVERRIDES):
-        raise SystemExit("audited creatures must be generated from source, not patched by slug")
-    if len(GLOSSARY) != 55:
-        raise SystemExit("shared monster ability glossary is incomplete")
-    glossary_keys = {normalize(code) for code in GLOSSARY}
+    glossary_keys = {normalize(code) for code in glossary}
+    # Some action entries contain just a save name, which also occurs in ordinary text.
+    definitions = {code: text for code, text in glossary.items() if len(text.split()) > 1}
 
+    language_slugs = {r["slug"] for r in records("languages.json")}
     creatures = records("creatures.json")
     by_slug = {record["slug"]: record for record in creatures}
     ability_count = 0
@@ -151,6 +225,10 @@ def main() -> int:
     trigger_action_counts: dict[str, int] = {}
     for creature in creatures:
         data = creature.get("data", {})
+        # The stat block turns every language code into a local route.
+        missing = set(data.get("languages", [])) - language_slugs
+        if missing:
+            raise SystemExit(f"unresolved creature languages on {creature['slug']}: {sorted(missing)}")
         senses = str(data.get("senses") or "")
         if re.search(r"(?:^|;\s*)(?:Recall Knowledge|Languages)\b", senses, re.I):
             raise SystemExit(f"creature metadata remains embedded in senses: {creature['slug']}")
@@ -210,6 +288,8 @@ def main() -> int:
             for ability in entries or []:
                 ability_count += 1
                 text = str(ability.get("text") or "")
+                if TRUNCATED_DAMAGE.search(text):
+                    raise SystemExit(f"Missing damage before a duration: {creature['slug']}: {ability['name']}")
                 expected_editor_fields = parse_ability_editor_fields(text)
                 actual_editor_fields = {
                     key: ability[key]
@@ -229,6 +309,10 @@ def main() -> int:
                     trigger_action_counts[action] = trigger_action_counts.get(action, 0) + 1
                 shared_reference_count += int(bool(ability.get("reference")))
                 name = str(ability.get("name") or "")
+                if name in {"Regeneration", "Fast Healing"} and not text:
+                    details = str(data.get("hp", {}).get("details") or "")
+                    if not re.search(rf"{name}\s+\d+", details, re.I):
+                        raise SystemExit(f"Missing {name} amount: {creature['slug']}")
                 if SEPARATOR.search(text):
                     raise SystemExit(f"creature ability retains artificial divider: {creature['slug']}: {name}")
                 if normalize(text) in glossary_keys:
@@ -236,8 +320,8 @@ def main() -> int:
                 tail = text.split("\n\n")[-1]
                 if normalize(tail) in {normalize(name), normalize("Effect " + name)}:
                     raise SystemExit(f"creature ability retains a duplicate reference label: {creature['slug']}: {name}")
-                for code in GLOSSARY_ROUTES:
-                    if GLOSSARY[code] and GLOSSARY[code] in text:
+                for code, definition in definitions.items():
+                    if definition in text:
                         raise SystemExit(
                             f"creature repeats linked shared rule {code}: {creature['slug']}: {name}"
                         )
@@ -347,11 +431,11 @@ def main() -> int:
     ):
         raise SystemExit("Army Ant Swarm is missing explicit or swarm immunities")
 
-    bone_prophet = by_slug["bone-prophet-monster-core"]
-    if "([imprecise](/rule/imprecise-senses-rules-2407)) 30 feet" not in bone_prophet["data"].get("senses", ""):
-        raise SystemExit("Bone Prophet is missing its scent acuity")
-    if bone_prophet["data"].get("languagesDetails") != "[Telepathy](/action/telepathy-monster-core) 100 feet":
-        raise SystemExit("Bone Prophet is missing its language details")
+    augnagar = by_slug["augnagar-monster-core"]
+    if "([imprecise](/rule/imprecise-senses-rules-2407)) 30 feet" not in augnagar["data"].get("senses", ""):
+        raise SystemExit("Augnagar is missing its scent acuity")
+    if augnagar["data"].get("languagesDetails") != "[Telepathy](/action/telepathy-monster-core) 100 feet":
+        raise SystemExit("Augnagar is missing its language details")
 
     adamantine_dragon = by_slug["adamantine-dragon-young-monster-core"]
     dragon_data = adamantine_dragon["data"]
@@ -451,16 +535,10 @@ def main() -> int:
     if "Thoughtsense allows" in thoughtsense["text"]:
         raise SystemExit("creature-specific Thoughtsense repeats its glossary definition")
 
-    actions = {record["slug"]: record for record in records("actions.json")}
     for slug in ("at-will-spells-monster-core", "ferocity-monster-core", "rend-monster-core"):
         description = str(actions.get(slug, {}).get("descr") or "")
         if not description or normalize(description) in glossary_keys:
             raise SystemExit(f"shared monster action is incomplete: {slug}")
-
-    action_slugs = {record["slug"] for record in actions.values()}
-    for route in GLOSSARY_ROUTES.values():
-        if route.rsplit("/", 1)[-1] not in action_slugs:
-            raise SystemExit(f"shared monster ability link is missing: {route}")
 
     ability_form = form("partials/ability.json")
     if field_attributes(ability_form) != {
@@ -868,13 +946,9 @@ def main() -> int:
     for route in skill_routes.values():
         if route not in published_rules:
             raise SystemExit(f"divine skill link is missing from the package: {route}")
-    if not any(row["slug"] == "raised-by-belief-player-core" for row in records("backgrounds.json")):
-        raise SystemExit("Divine Attribute heading points to an unpublished background")
     for preview in (deity_html, deity_stats):
         if "valueMap: 'SkillReference'" not in preview:
             raise SystemExit("deity preview is missing live skill-value links")
-        if "/background/raised-by-belief-player-core" not in preview:
-            raise SystemExit("Divine Attribute must link to Raised by Belief")
         if "attributeRoute" in preview or "DeityAttributeReference" in preview or "/rule/skills-rules-2276" in preview:
             raise SystemExit("deity attribute values and Divine Skill heading must stay unlinked")
     for cell in re.findall(r"<td>(.*?)</td>", deity_html, re.S):
@@ -1046,7 +1120,7 @@ def main() -> int:
 
     print(
         f"Validated {ability_count} editable creature abilities, "
-        f"{shared_reference_count} shared-rule links, {len(GLOSSARY)} shared rules, "
+        f"{shared_reference_count} shared-rule links, {len(glossary)} shared rules, "
         f"{sense_reference_count} linked senses, {item_editor_count} item editors, "
         f"{immunity_editor_count} immunity editors, {ritual_editor_count} ritual editors, "
         "and spell/ritual editor previews"

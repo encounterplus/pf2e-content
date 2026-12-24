@@ -1458,7 +1458,7 @@
         },
         {
           "name": "Electrical Absorption",
-          "text": "**Trigger** The titanic stomper is targeted by, or in the area of, an effect that deals electricity damage\n\n---\n\n**Effect** The pilot uses their reaction to activate the Stasian coils, which funnels the electricity into the titanic stomper's electrical engine. The next time Bolt Blast is used within the next minute, the damage it deals increases to 7d12 electricity damage.",
+          "text": "**Trigger** The titanic stomper is targeted by, or in the area of, an effect that deals electricity damage\n\n---\n\n**Effect** The pilot uses their reaction to activate the coils, which funnels the electricity into the titanic stomper's electrical engine. The next time Bolt Blast is used within the next minute, the damage it deals increases to 7d12 electricity damage.",
           "traits": [],
           "actions": "reaction"
         },
@@ -1488,99 +1488,8 @@
     ],
     "sources": [
       {
-        "name": "Guns & Gears (Remastered)"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "254A80E5-5584-5A7A-BEB4-EEA17001C70B",
-    "kind": "Vehicle",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Vonthos's Golden Bridge",
-    "slug": "vonthos-s-golden-bridge-guns-and-gears-remastered",
-    "descr": "",
-    "data": {
-      "level": 17,
-      "rarity": "unique",
-      "traits": [],
-      "size": "large",
-      "price": "50,000 gp",
-      "space": {
-        "high": 9,
-        "long": 9,
-        "wide": 9
-      },
-      "crew": "1 pilot",
-      "passengers": "",
-      "pilotingCheck": "Driving Lore (DC 36) or Arcana (DC 38)",
-      "speed": "fly 40 feet (clockwork, magical)",
-      "ac": {
-        "value": 39,
-        "details": ""
-      },
-      "hp": {
-        "value": 310,
-        "details": "",
-        "bt": 155
-      },
-      "hardness": 20,
-      "fortitude": 29,
-      "collisionDC": 36,
-      "collisionDamage": "11d10",
-      "abilities": [
-        {
-          "name": "Captivating Wealth",
-          "text": "40 feet. The gold, gems, and other embellishments that adorn this flying sphere emit a sparkling resplendence capable of enthralling creatures. Each creature that begins its turn within the aura must attempt a Will DC 36; on a failure, the creature is [Fascinated](/condition/fascinated-player-core) and [Stupefied 2](/condition/stupefied-player-core) for as long as it remains within the aura. A creature that succeeds is temporarily immune for 1 hour. Each time Prismatic Defense is activated, the area of Captivating Wealth is reduced by 10 feet for 1 hour, to a minimum of 0 feet.",
-          "traits": [
-            "aura",
-            "magical",
-            "mental",
-            "visual"
-          ]
-        },
-        {
-          "name": "Protective Barrier",
-          "text": "While the swirling rings of the vehicle don't fully cover the pilot, they offer incredible protection, magically maintaining the temperature within and ablating physical attacks. The pilot is protected from severe cold, severe heat, extreme cold, and extreme heat. The pilot also gains resistance 10 to all physical damage (except adamantine).\n\nEffect: Protective Barrier",
-          "traits": []
-        },
-        {
-          "name": "Prismatic Defense",
-          "text": "The pilot harnesses power from the magical gemstones hidden among this vehicle's extravagant embellishments to grant the vehicle additional defenses. This vehicle gains resistance 20 to one of the following energy damage types: acid, cold, electricity, fire, force, or sonic. This immunity lasts until Prismatic Defense is next activated.",
-          "traits": [
-            "magical"
-          ],
-          "actions": "one"
-        },
-        {
-          "name": "Wind-Up",
-          "text": "10 minutes of wind-up, 1 hour of operational time, DC 37, standby",
-          "traits": []
-        }
-      ],
-      "traitLinks": [],
-      "immunities": [
-        "critical hits",
-        "object immunities",
-        "precision damage"
-      ],
-      "description": "A clockwork vessel that flies with magical assistance."
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "guns-and-gears-remastered",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "guns-and-gears-remastered",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Guns & Gears (Remastered)"
+        "name": "Guns & Gears (Remastered)",
+        "page": 98
       }
     ],
     "modifiers": [],

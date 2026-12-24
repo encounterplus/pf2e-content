@@ -1,16 +1,17 @@
 # ORC Notice
 
-This module is licensed under the ORC License located at the Library of
-Congress at TX 9-307-067 and available online at various locations including
-https://paizo.com/orclicense and https://azoralaw.com/orclicense. All
+This product is licensed under the ORC License located at the Library of
+Congress at TX 9-307-067 and available online at various locations. All
 warranties are disclaimed as set forth therein.
+
+[ORC License text](https://downloads.paizo.com/ORC_LicenseFINAL.pdf)
 
 ## Attribution
 
 This module is based on the following Licensed Material:
 
 - Pathfinder War of Immortals © 2024 Paizo Inc., Authors: James Case, Liane Merciel, and Michael Sayre. Additional writing by Jessica Catalan, Matt Chapmond, Steven Hammond, Steven T. Helt, Brent Holtsberry, Jason Keeley, Michelle Y. Kim, Luis Loza, Erik Mona, AJ Neuro, Joaquin Kyle “Makapatag” Saavedra, Tony Saunders, Andrew Stoeckle, Greg A. Vaughan, and Ruvaid Virk.
-- Pathfinder War of Immortals Mythic Variant Rules © 2024 Paizo Inc., Author: Michael Sayre.
+- Pathfinder War of Immortals Mythic Variant Rules © 2024 Paizo Inc., Authors: Michael Sayre.
 
 If you use the Adapted Licensed Material in this module in your own published
 work, please credit it as follows:

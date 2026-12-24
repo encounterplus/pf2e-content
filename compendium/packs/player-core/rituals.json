@@ -358,56 +358,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "112FD139-2751-5869-8AB6-9F198379C98B",
-    "kind": "Ritual",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Consecrate",
-    "slug": "consecrate-player-core",
-    "descr": "**Area** 40-foot-radius burst around an immobile altar, shrine, or fixture of your deity\n\n**Secondary Casters** 2, must be worshippers of your religion\n\n---\n\nYou consecrate a site to your deity, chanting praises and creating a sacred space. While within the area, worshippers of your deity gain a +1 status bonus to attack rolls, skill checks, saving throws, and Perception checks, and creatures anathema to your deity (such as undead for Pharasma or Sarenrae) take a -1 status penalty to those rolls. If your deity's divine sanctification allows you to choose holy or unholy, you can choose to make the consecrated site holy or unholy as well. If the deity's sanctification *must* be holy or unholy, you must make the site match that sanctification. Strikes made by worshippers of your deity within the area gain the site's sanctification trait, if any.\n\n---\n\n**Critical Success** The consecration succeeds, and it either lasts for 10 years instead of 1 or covers an area with twice the radius. Occasionally, with your deity's favor, this might produce an even more amazing effect, such as a permanently consecrated area or the effect covering an entire cathedral.\n\n**Success** The consecration succeeds.\n\n**Failure** The consecration fails.\n\n**Critical Failure** The consecration fails spectacularly and angers your deity, who sends a sign of displeasure. For at least 1 year, further attempts to consecrate the site fail.\n\n---\n\n**Heightened (7th)** The consecrated area also gains the effects of the *[planar seal](/spell/planar-seal-player-core)* spell, but the effect doesn't attempt to counteract teleportation by worshippers of your deity. The cost increases to 200 gp × the spell rank.",
-    "data": {
-      "rank": 2,
-      "rarity": "uncommon",
-      "traits": [
-        "consecration"
-      ],
-      "cost": "rare incense and offerings worth a total value of 20 gp × the spell rank",
-      "cast": "3 days",
-      "range": "40 feet",
-      "targets": "",
-      "duration": "1 year",
-      "requirements": "",
-      "area": "40-foot burst",
-      "secondaryCasters": 2,
-      "primaryChecks": "Religion",
-      "secondaryChecks": "Crafting, Performance",
-      "traitLinks": [
-        {
-          "label": "consecration",
-          "slug": "consecration"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "consecration",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "425ADF08-03C7-5429-B377-BF1BCDA1D357",
     "kind": "Ritual",
     "system": "pf2e",
@@ -595,7 +545,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 393
       }
     ],
     "modifiers": [],
@@ -733,55 +684,6 @@
       "license": "ORC-1.0a"
     },
     "tags": [
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "3591DA88-DBC5-5099-AAEF-3B03EFFF8F43",
-    "kind": "Ritual",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Resurrect",
-    "slug": "resurrect-player-core",
-    "descr": "You attempt to call forth the target's soul and return it to its body. This requires the target's body to be present and relatively intact. The target must have died within the past year. If Pharasma has decided that the target's time has come or the target doesn't wish to return, this ritual automatically fails, but you discover this after the successful Religion check and can end the ritual without paying the cost.\n\n---\n\n**Critical Success** You resurrect the target. They return to life with full Hit Points and the same spells prepared and points in their pools they had when they died, and still suffering from any long-term debilitations of the old body. The target meets an agent of their deity during the resurrection who inspires them, granting them a +1 status bonus to attack rolls, Perception, saving throws, and skill checks for 1 week. The target is also permanently changed in some way by their time in the afterlife, such as gaining a slight personality shift, a streak of white in the hair, or a strange new birthmark.\n\n**Success** As critical success, except the target returns to life with 1 Hit Point and no spells prepared or points in any pools, and still is affected by any long-term debilitations of the old body. Instead of inspiring them, the character's time in the Boneyard has left them temporarily debilitated. The target is [Clumsy 1](/condition/clumsy-player-core), [Drained 1](/condition/drained-player-core), and [Enfeebled 1](/condition/enfeebled-player-core) for 1 week; these conditions can't be removed or reduced by any means until the week has passed.\n\n**Failure** Your attempt is unsuccessful.\n\n**Critical Failure** Something goes horribly wrong-an evil spirit possesses the body, the body transforms into a special kind of undead, or some worse fate befalls the target.\n\n---\n\n**Heightened (6th)** You can resurrect a target of up to 12th level, and the base cost is 125 gp.\n\n**Heightened (7th)** You can use *resurrect* even with only a small portion of the body; the ritual creates a new body on a success or critical success. The target must have died within the past decade. The ritual requires four secondary casters, each of whom must be at least half the target's level. The target can be up to 14th level, and the base cost is 200 gp.\n\n**Heightened (8th)** As 7th rank, but the target can be up to 16th level and the base cost is 300 gp.\n\n**Heightened (9th)** You can use *resurrect* even without the body as long as you know the target's name and have touched a portion of its body at any time. The target must have died within the past century, and it doesn't gain the negative conditions on a success. The ritual requires eight secondary casters, each of whom must be at least half the target's level. The target can be up to 18th level, and the base cost is 600 gp.\n\n**Heightened (10th)** As 9th rank, except it doesn't matter how long ago the target died. The ritual requires 16 secondary casters, each of whom must be at least half the target's level. The target can be up to 20th level, and the ritual's base cost is 1,000 gp.",
-    "data": {
-      "rank": 5,
-      "rarity": "uncommon",
-      "traits": [
-        "healing"
-      ],
-      "cost": "gemstones worth a total value of 75 gp × the target's level",
-      "cast": "1 day",
-      "range": "10 feet",
-      "targets": "1 dead creature of up to 10th level",
-      "duration": "",
-      "requirements": "",
-      "secondaryCasters": 2,
-      "primaryChecks": "Religion (expert)",
-      "secondaryChecks": "Medicine, Society",
-      "traitLinks": [
-        {
-          "label": "healing",
-          "slug": "healing"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "healing",
       "player-core",
       "remaster"
     ],

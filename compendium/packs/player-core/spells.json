@@ -760,7 +760,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 5,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -781,7 +781,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 381
       }
     ],
     "modifiers": [],
@@ -834,7 +835,7 @@
           "slug": "water"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -853,7 +854,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 315
       }
     ],
     "modifiers": [],
@@ -1129,76 +1131,6 @@
       "manipulate",
       "player-core",
       "prediction",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "6BAFCC1F-C853-5A35-B660-FDD6248F8762",
-    "kind": "Spell",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Avatar",
-    "slug": "avatar-player-core",
-    "descr": "You transform into an avatar of your deity, assuming a Huge battle form. You have hands in this battle form and can take manipulate actions. You can Dismiss this spell. You gain the following statistics and abilities regardless of which deity's battle form you assume:\n\nAC = 25 + your level. Ignore your armor's check penalty and Speed reduction.\n30 temporary Hit Points.\nDarkvision.\nOne or more attacks specific to your deity's battle form, which are the only attacks you can [Strike](/action/strike-player-core) with. You're trained with them. Your attack modifier is +33, and you use the listed damage. Melee attacks are Strength based (for the purposes of the [Enfeebled](/condition/enfeebled-player-core) condition, for example) unless they have the [finesse](/trait/finesse) trait, and all ranged attacks are Dexterity based.\nAthletics modifier of +35, unless your own is higher.\n\n---\n\nYou also gain the specific abilities listed for your deity below:\n\n**Abadar**\n\nSpeed 50 feet, burrow Speed 30 feet, immune to [Immobilized](/condition/immobilized-player-core);\n**Ranged** a crossbow (range increment 120 feet, reload 1), **Damage** 6d10+3 piercing.\n\n**Achaekek**\n\nSpeed 70 feet, climb Speed 50 feet, ignore difficult terrain and greater difficult terrain;\n**Melee** a mantis claw (agile, backswing, finesse, reach 15 feet, versatile P), **Damage** 6d8+6 slashing;\n**Ranged** a spine volley (range 60 feet), **Damage** 6d6+3 piercing\n\n**Asmodeus**\n\nSpeed 70 feet, fly;\n**Melee** a mace (reach 15 feet), **Damage** 6d10+6 bludgeoning;\n**Ranged** a hell fire (range 120 feet), **Damage** 6d6+3 fire.\n\n**Calistria**\n\nSpeed 30 feet, fly Speed 70 feet;\n**Melee** a whip (disarm, finesse, nonlethal, reach 20 feet), **Damage** 6d4+6 slashing;\n**Ranged** a savored sting (range 60 feet), **Damage** 6d6+3 poison.\n\n**Cayden Cailean**\n\nSpeed 70 feet, fly, ignore difficult terrain and greater difficult terrain;\n**Melee** a rapier (deadly 3d8, reach 15 feet), **Damage** 6d6+6 piercing;\n**Ranged** a ale splash (range 120 feet), **Damage** 6d6+3 poison.\n\n**Desna**\n\nSpeed 30 feet, fly Speed 70 feet;\n**Melee** a starknife (agile, deadly 3d4, finesse, reach 15 feet, silver, thrown 60 feet), **Damage** 6d4+6 piercing;\n**Ranged** a moonbeam (range 120 feet, silver), **Damage** 6d6+3 fire.\n\n**Erastil**\n\nSpeed 70 feet, fly, ignore difficult terrain and greater difficult terrain;\n**Ranged** a longbow (deadly 3d8, range increment 150 feet), **Damage** 6d8+3 piercing.\n\n**Gorum**\n\nSpeed 70 feet, immune to Immobilized;\n**Melee** a greatsword (versatile P, reach 15 feet), **Damage** 6d12+6 slashing.\n\n**Gozreh**\n\nno land Speed, fly Speed 70 feet, swim Speed 70 feet, ignore difficult terrain and greater difficult terrain;\n**Melee** a waves (reach 15 feet, shove, thrown 20 feet), **Damage** 6d8+6 bludgeoning;\n**Ranged** a wind (versatile electricity, range 120 feet), **Damage** 6d6+3 bludgeoning.\n\n**Iomedae**\n\nSpeed 70 feet, fly; shield (15 Hardness, can't be damaged);\n**Melee** a longsword (versatile P, reach 15 feet), **Damage** 6d8+6 slashing.\n\n**Irori**\n\nSpeed 80 feet, fly;\n**Melee** a unfettered strike (agile, versatile P or S, finesse, reach 15 feet), **Damage** 6d8+6 bludgeoning;\n**Ranged** a wind strike (range 60 feet), **Damage** 6d4+6 bludgeoning.\n\n**Lamashtu**\n\nSpeed 30 feet, fly Speed 70 feet;\n**Melee** a falchion (forceful, reach 15 feet), **Damage** 6d10+6 slashing;\n**Ranged** a waters of Lamashtu (range 120 feet), **Damage** 6d6+3 poison.\n\n**Nethys**\n\nSpeed 70 feet, fly;\n**Ranged** a raw magic (range 120 feet; versatile cold, electricity, or fire), **Damage** 6d6 force.\n\n**Norgorber**\n\nSpeed 70 feet, fly, ignore difficult terrain and greater difficult terrain;\n**Melee** a shortsword (agile, finesse, versatile S, reach 15 feet), **Damage** 6d6+6 piercing;\n**Ranged** a blackfinger toss (range 120 feet), **Damage** 6d6+3 poison.\n\n**Pharasma**\n\nSpeed 70 feet, fly;\n**Melee** a dagger (agile, finesse, reach 15 feet, thrown 40 feet), **Damage** 6d6+6 slashing;\n**Ranged** a spiral blast (range 120 feet, damages only undead), **Damage** 6d8+3 vitality.\n\n**Rovagug**\n\nSpeed 50 feet, burrow Speed 30 feet, immune to Immobilized;\n**Melee** a jaws (reach 15 feet), **Damage** 6d12+6 piercing;\n**Melee** a leg (agile, versatile P, reach 15 feet), **Damage** 6d8+6 bludgeoning.\n\n**Sarenrae**\n\nSpeed 30 feet, fly Speed 70 feet;\n**Melee** a scimitar (forceful, nonlethal, reach 15 feet), **Damage** 6d6+6 slashing;\n**Ranged** a everflame (nonlethal, range 120 feet), **Damage** 6d6+3 fire.\n\n**Shelyn**\n\nSpeed 70 feet, fly, ignore difficult terrain and greater difficult terrain;\n**Melee** a glaive (deadly 3d8, nonlethal, reach 20 feet), **Damage** 6d8+6 slashing;\n**Ranged** a melody of inner beauty, (nonlethal, range 120 feet), **Damage** 6d6+3 sonic.\n\n**Torag**\n\nSpeed 50 feet, burrow Speed 30 feet, immune to Immobilized; shield (15 Hardness, can't be damaged);\n**Melee** a warhammer (reach 15 feet, shove), **Damage** 6d8+6 bludgeoning.\n\n**Urgathoa**\n\nSpeed 70 feet, fly;\n**Melee** a scythe (deadly 3d10, trip, reach 15 feet), **Damage** 6d10+6 slashing;\n**Ranged** a pallid plague (range 120 feet), **Damage** 6d6+3 void.\n\n**Zon-Kuthon**\n\nSpeed 70 feet, fly, ignore difficult terrain and greater difficult terrain;\n**Melee** a spiked chain (disarm, trip, reach 15 feet), **Damage** 6d8+6 slashing;\n**Ranged** a midnight pain (mental, nonlethal, range 120 feet), **Damage** 6d6+3 mental.",
-    "data": {
-      "rank": 10,
-      "rarity": "common",
-      "traits": [
-        "concentrate",
-        "manipulate",
-        "polymorph"
-      ],
-      "cost": "",
-      "cast": "2",
-      "range": "",
-      "targets": "",
-      "requirements": "",
-      "traditions": [
-        "divine"
-      ],
-      "traditionsText": "Divine",
-      "type": "spell",
-      "castActions": [
-        "two"
-      ],
-      "actions": "two",
-      "traitLinks": [
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        },
-        {
-          "label": "manipulate",
-          "slug": "manipulate"
-        },
-        {
-          "label": "polymorph",
-          "slug": "polymorph"
-        }
-      ],
-      "durationText": "1 minute",
-      "duration": 1,
-      "durationType": "time",
-      "durationUnit": "minute"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "concentrate",
-      "manipulate",
-      "player-core",
-      "polymorph",
       "remaster"
     ],
     "sources": [
@@ -1924,7 +1856,7 @@
           "slug": "witch"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -1944,7 +1876,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 384
       }
     ],
     "modifiers": [],
@@ -2301,7 +2234,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 10,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -2322,7 +2255,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 319
       }
     ],
     "modifiers": [],
@@ -3530,7 +3464,7 @@
           "slug": "witch"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -3551,7 +3485,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 386
       }
     ],
     "modifiers": [],
@@ -3612,7 +3547,7 @@
         },
         {
           "label": "shadow",
-          "slug": "shadow"
+          "slug": ""
         }
       ],
       "durationText": "1 minute",
@@ -3941,7 +3876,7 @@
           "slug": "mental"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -3962,7 +3897,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 372
       }
     ],
     "modifiers": [],
@@ -5017,7 +4953,7 @@
           "slug": "witch"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -5041,7 +4977,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 384
       }
     ],
     "modifiers": [],
@@ -6557,7 +6494,7 @@
           "slug": "witch"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -6577,7 +6514,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 386
       }
     ],
     "modifiers": [],
@@ -7909,7 +7847,7 @@
           "slug": "manipulate"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -7927,7 +7865,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 327
       }
     ],
     "modifiers": [],
@@ -8369,7 +8308,7 @@
           "slug": "witch"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -8389,7 +8328,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 385
       }
     ],
     "modifiers": [],
@@ -9073,7 +9013,7 @@
           "slug": "manipulate"
         }
       ],
-      "durationText": "",
+      "durationText": "sustained",
       "durationUnit": "round"
     },
     "attributes": {
@@ -9091,7 +9031,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 329
       }
     ],
     "modifiers": [],
@@ -9438,7 +9379,7 @@
           "slug": "witch"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -9459,7 +9400,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 386
       }
     ],
     "modifiers": [],
@@ -10186,7 +10128,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 20,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -10206,7 +10148,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 331
       }
     ],
     "modifiers": [],
@@ -10345,7 +10288,7 @@
           "slug": "subtle"
         }
       ],
-      "durationText": "",
+      "durationText": "sustained",
       "durationUnit": "round"
     },
     "attributes": {
@@ -10364,7 +10307,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 331
       }
     ],
     "modifiers": [],
@@ -10853,7 +10797,7 @@
       ],
       "areaEffectShape": "square",
       "areaEffectSize": 5,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -10872,7 +10816,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 332
       }
     ],
     "modifiers": [],
@@ -10991,7 +10936,7 @@
           "slug": "manipulate"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -11010,7 +10955,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 332
       }
     ],
     "modifiers": [],
@@ -11560,7 +11506,7 @@
           "slug": "teleportation"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -11579,7 +11525,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 333
       }
     ],
     "modifiers": [],
@@ -13886,7 +13833,7 @@
           "slug": "vitality"
         }
       ],
-      "durationText": "4 rounds",
+      "durationText": "sustained up to 4 rounds",
       "duration": 4,
       "durationType": "time",
       "durationUnit": "round"
@@ -13908,7 +13855,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 370
       }
     ],
     "modifiers": [],
@@ -14025,7 +13973,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 10,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -14045,7 +13993,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 336
       }
     ],
     "modifiers": [],
@@ -14356,7 +14305,7 @@
           "slug": "visual"
         }
       ],
-      "durationText": "",
+      "durationText": "sustained",
       "durationUnit": "round"
     },
     "attributes": {
@@ -14376,7 +14325,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 336
       }
     ],
     "modifiers": [],
@@ -14689,7 +14639,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 100,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -14711,7 +14661,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 382
       }
     ],
     "modifiers": [],
@@ -14831,7 +14782,7 @@
           "slug": "manipulate"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -14849,7 +14800,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 338
       }
     ],
     "modifiers": [],
@@ -15139,7 +15091,7 @@
     "systemVersion": "1.2.10",
     "name": "Interplanar Teleport",
     "slug": "interplanar-teleport-player-core",
-    "descr": "You and your allies traverse the barriers between planes of existence. The targets move to another plane, such as the Plane of Fire, the Netherworld, or the Outer Rifts. You must know the destination plane exists and use a magic planar key created from material from that plane as a locus for the spell. While the planar keys for most prominent planes are uncommon, just like the spell *interplanar teleport*, more obscure planes and demiplanes often have rare or possibly even unique planar keys.\n\nThe spell is highly imprecise, and you appear 1d20×25 miles from the last place one of the targets (of your choice) was located the last time that target traveled to the plane. If it's the first time traveling to a particular plane for all targets, you appear at a random location on the plane. *Interplanar teleport* doesn't provide a means of return travel, though casting *interplanar teleport* again allows you to return to your previous plane unless there are extenuating circumstances.",
+    "descr": "You and your allies traverse the barriers between planes of existence. The targets move to another plane. You must know the destination plane exists and use a magic planar key created from material from that plane as a locus for the spell. While the planar keys for most prominent planes are uncommon, just like the spell *interplanar teleport*, more obscure planes and demiplanes often have rare or possibly even unique planar keys.\n\nThe spell is highly imprecise, and you appear 1d20×25 miles from the last place one of the targets (of your choice) was located the last time that target traveled to the plane. If it's the first time traveling to a particular plane for all targets, you appear at a random location on the plane. *Interplanar teleport* doesn't provide a means of return travel, though casting *interplanar teleport* again allows you to return to your previous plane unless there are extenuating circumstances.",
     "data": {
       "rank": 7,
       "rarity": "uncommon",
@@ -15409,7 +15361,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 10,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -15431,7 +15383,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 340
       }
     ],
     "modifiers": [],
@@ -15785,7 +15738,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 340
       }
     ],
     "modifiers": [],
@@ -15843,7 +15797,7 @@
           "slug": "mental"
         }
       ],
-      "durationText": "",
+      "durationText": "sustained",
       "durationUnit": "round"
     },
     "attributes": {
@@ -15861,7 +15815,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 340
       }
     ],
     "modifiers": [],
@@ -16429,7 +16384,7 @@
           "slug": "manipulate"
         }
       ],
-      "durationText": "",
+      "durationText": "sustained",
       "durationUnit": "round"
     },
     "attributes": {
@@ -16446,7 +16401,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 341
       }
     ],
     "modifiers": [],
@@ -16711,7 +16667,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 5,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -16729,7 +16685,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 341
       }
     ],
     "modifiers": [],
@@ -16917,7 +16874,7 @@
           "slug": "manipulate"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -16936,7 +16893,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 376
       }
     ],
     "modifiers": [],
@@ -16998,14 +16956,14 @@
         },
         {
           "label": "shadow",
-          "slug": "shadow"
+          "slug": ""
         },
         {
           "label": "witch",
           "slug": "witch"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -17028,7 +16986,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 385
       }
     ],
     "modifiers": [],
@@ -17830,7 +17789,7 @@
           "slug": "mental"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -17850,7 +17809,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 343
       }
     ],
     "modifiers": [],
@@ -18116,7 +18076,7 @@
           "slug": "manipulate"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -18135,7 +18095,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 344
       }
     ],
     "modifiers": [],
@@ -18997,7 +18958,7 @@
           "slug": "witch"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -19018,7 +18979,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 385
       }
     ],
     "modifiers": [],
@@ -20172,7 +20134,7 @@
     "systemVersion": "1.2.10",
     "name": "Peaceful Rest",
     "slug": "peaceful-rest-player-core",
-    "descr": "The targeted corpse doesn't decay, nor can it be transformed into an undead. If the corpse is subject to a spell that requires the corpse to have died within a certain amount of time (for example, [Raise Dead](/spell/raise-dead-player-core)), do not count the duration of *peaceful rest* against that time. This spell also prevents ordinary bugs and pests (such as maggots) from consuming the body.\n\n---\n\n**Heightened (5th)** The spell's duration is unlimited, but the spell takes one more action to cast and requires a cost (embalming fluid worth 6 gp).",
+    "descr": "The targeted corpse doesn't decay, nor can it be transformed into an undead. If the corpse is subject to a spell that requires the corpse to have died within a certain amount of time (for example, Raise Dead), do not count the duration of *peaceful rest* against that time. This spell also prevents ordinary bugs and pests (such as maggots) from consuming the body.\n\n---\n\n**Heightened (5th)** The spell's duration is unlimited, but the spell takes one more action to cast and requires a cost (embalming fluid worth 6 gp).",
     "data": {
       "rank": 2,
       "rarity": "common",
@@ -20411,7 +20373,7 @@
           "slug": "witch"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -20431,7 +20393,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 385
       }
     ],
     "modifiers": [],
@@ -20852,7 +20815,7 @@
           "slug": "summon"
         }
       ],
-      "durationText": "",
+      "durationText": "sustained",
       "durationUnit": "round"
     },
     "attributes": {
@@ -20869,7 +20832,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 349
       }
     ],
     "modifiers": [],
@@ -21674,7 +21638,7 @@
           "slug": "manipulate"
         }
       ],
-      "durationText": "",
+      "durationText": "sustained",
       "durationUnit": "round"
     },
     "attributes": {
@@ -21691,7 +21655,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 351
       }
     ],
     "modifiers": [],
@@ -21814,7 +21779,7 @@
           "slug": "mental"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -21834,7 +21799,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 351
       }
     ],
     "modifiers": [],
@@ -21956,7 +21922,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 5,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -21976,7 +21942,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 387
       }
     ],
     "modifiers": [],
@@ -22105,7 +22072,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 15,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -22126,7 +22093,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 379
       }
     ],
     "modifiers": [],
@@ -22140,7 +22108,7 @@
     "systemVersion": "1.2.10",
     "name": "Pulse of Civilization",
     "slug": "pulse-of-civilization-player-core",
-    "descr": "You tap into the zeitgeist of any settlements in range. You learn the names of the settlements. On all Lore checks to Recall Knowledge about those settlements or to Gather Information in or about those settlements, you gain a +2 status bonus and use your level as your proficiency bonus even if you're untrained. When you Cast the Spell, you can immediately Recall Knowledge about one of the settlements using its Lore skill (such as Absalom Lore), which benefits from the bonus. If you cast pulse of civilization again, any previous casting ends.\n\n---\n\n**Heightened (5th)** The range is 100 miles.\n\n**Heightened (7th)** The range is 500 miles and the bonus is +3",
+    "descr": "You tap into the zeitgeist of any settlements in range. You learn the names of the settlements. On all Lore checks to Recall Knowledge about those settlements or to Gather Information in or about those settlements, you gain a +2 status bonus and use your level as your proficiency bonus even if you're untrained. When you Cast the Spell, you can immediately Recall Knowledge about one of the settlements using its Lore skill, which benefits from the bonus. If you cast pulse of civilization again, any previous casting ends.\n\n---\n\n**Heightened (5th)** The range is 100 miles.\n\n**Heightened (7th)** The range is 500 miles and the bonus is +3",
     "data": {
       "rank": 4,
       "rarity": "uncommon",
@@ -22333,7 +22301,7 @@
       ],
       "areaEffectShape": "cylinder",
       "areaEffectSize": 30,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -22352,7 +22320,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 351
       }
     ],
     "modifiers": [],
@@ -22488,7 +22457,7 @@
           "slug": "teleportation"
         }
       ],
-      "durationText": "",
+      "durationText": "sustained",
       "durationUnit": "round"
     },
     "attributes": {
@@ -22506,71 +22475,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "C2894651-B4FB-565C-BB9F-AA20269E961A",
-    "kind": "Spell",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Raise Dead",
-    "slug": "raise-dead-player-core",
-    "descr": "You attempt to call forth the dead creature's soul, requiring the creature's body to be present and relatively intact. The creature must have died within the past 3 days. If Pharasma has decided that the creature's time has come (at the GM's discretion), or if the creature doesn't wish to return to life, this spell automatically fails, but the cost isn't consumed in the casting.\n\nIf the spell is successful, the creature returns to life with 1 Hit Point, no spells prepared or spell slots available, no points in any pools or any other daily resources, and still with any long-term debilitations of the old body. The time spent in the Boneyard leaves the target temporarily debilitated, making it [Clumsy 2](/condition/clumsy-player-core), [Drained 2](/condition/drained-player-core), and [Enfeebled 2](/condition/enfeebled-player-core) for 1 week; these conditions can't be removed or reduced by any means until the week has passed. The creature is also permanently changed by its time in the afterlife, such as a slight personality shift, a streak of white in the hair, or a strange new birthmark.\n\n---\n\n**Heightened (7th)** The maximum level of the target increases to 15. The cost increases to the target's level (minimum 1) × 400 gp.\n\n**Heightened (8th)** The maximum level of the target increases to 17. The cost increases to the target's level (minimum 1) × 800 gp.\n\n**Heightened (9th)** The maximum level of the target increases to 19. The cost increases to the target's level (minimum 1) × 1,600 gp.\n\n**Heightened (10th)** The maximum level of the target increases to 21. The cost increases to the target's level (minimum 1) × 3,200 gp.",
-    "data": {
-      "rank": 6,
-      "rarity": "uncommon",
-      "traits": [
-        "concentrate",
-        "healing",
-        "manipulate"
-      ],
-      "cost": "gemstones worth a total value of the target's level (minimum 1) × 200 gp",
-      "cast": "10 minutes",
-      "range": "10 feet",
-      "targets": "1 dead creature of 13th level or lower",
-      "requirements": "",
-      "traditions": [
-        "divine"
-      ],
-      "traditionsText": "Divine",
-      "type": "spell",
-      "traitLinks": [
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        },
-        {
-          "label": "healing",
-          "slug": "healing"
-        },
-        {
-          "label": "manipulate",
-          "slug": "manipulate"
-        }
-      ],
-      "durationText": "",
-      "durationUnit": "round"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "concentrate",
-      "healing",
-      "manipulate",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 351
       }
     ],
     "modifiers": [],
@@ -23526,7 +23432,7 @@
           "slug": "manipulate"
         }
       ],
-      "durationText": "",
+      "durationText": "sustained",
       "durationUnit": "round"
     },
     "attributes": {
@@ -23542,7 +23448,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 353
       }
     ],
     "modifiers": [],
@@ -23631,7 +23538,7 @@
     "systemVersion": "1.2.10",
     "name": "Revival",
     "slug": "revival-player-core",
-    "descr": "A burst of healing energy soothes living creatures and temporarily rouses those recently slain. All living targets regain 10d8+40 Hit Points.\n\nIn addition, you return any number of dead targets to life temporarily, with the same effects and limitations as [Raise Dead](/spell/raise-dead-player-core). The raised creatures have a number of temporary Hit Points equal to the Hit Points you gave living creatures, but no normal Hit Points. The raised creatures can't regain Hit Points or gain temporary Hit Points in other ways, and once *revival*'s duration ends, they lose all temporary Hit Points and die.\n\n*Revival* can't resurrect creatures killed by [Disintegrate](/spell/disintegrate-player-core) or a death effect. It has no effect on undead.",
+    "descr": "A burst of healing energy soothes living creatures and temporarily rouses those recently slain. All living targets regain 10d8+40 Hit Points.\n\nIn addition, you return any number of dead targets to life temporarily, with the same effects and limitations as Raise Dead. The raised creatures have a number of temporary Hit Points equal to the Hit Points you gave living creatures, but no normal Hit Points. The raised creatures can't regain Hit Points or gain temporary Hit Points in other ways, and once *revival*'s duration ends, they lose all temporary Hit Points and die.\n\n*Revival* can't resurrect creatures killed by [Disintegrate](/spell/disintegrate-player-core) or a death effect. It has no effect on undead.",
     "data": {
       "rank": 10,
       "rarity": "common",
@@ -23674,7 +23581,7 @@
           "slug": "vitality"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -23694,7 +23601,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 353
       }
     ],
     "modifiers": [],
@@ -24094,7 +24002,7 @@
           "slug": "manipulate"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -24112,7 +24020,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 355
       }
     ],
     "modifiers": [],
@@ -24458,7 +24367,7 @@
           "slug": "scrying"
         }
       ],
-      "durationText": "",
+      "durationText": "sustained",
       "durationUnit": "round"
     },
     "attributes": {
@@ -24475,7 +24384,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 355
       }
     ],
     "modifiers": [],
@@ -24597,7 +24507,7 @@
           "slug": "scrying"
         }
       ],
-      "durationText": "10 minutes",
+      "durationText": "sustained up to 10 minutes",
       "duration": 10,
       "durationType": "time",
       "durationUnit": "minute"
@@ -24616,7 +24526,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 355
       }
     ],
     "modifiers": [],
@@ -24841,7 +24752,7 @@
     "systemVersion": "1.2.10",
     "name": "Shadow Blast",
     "slug": "shadow-blast-player-core",
-    "descr": "**Area** varies\n\n**Defense** basic Reflex or basic Will (target's choice)\n\n---\n\nYou shape the shadow substance of the Netherworld into a blast. Choose (spell rank+1)d8 acid, (spell rank+1)d8 bludgeoning, (spell rank+1)d8 cold, (spell rank+1)d8 electricity, (spell rank+1)d8 fire, (spell rank+1)d8 force, (spell rank+1)d8 piercing, (spell rank+1)d8 slashing, (spell rank+1)d8 sonic, or (spell rank+1)d8 spirit damage, and choose a 30-foot cone, a 15-foot burst within 120 feet, or a 50-foot line. The blast deals 6d8 damage of the type you chose to each creature in the area.\n\n---\n\n**Heightened (+1)** The damage increases by 1d8.",
+    "descr": "**Area** varies\n\n**Defense** basic Reflex or basic Will (target's choice)\n\n---\n\nYou shape the shadow substance into a blast. Choose acid, bludgeoning, cold, electricity, fire, force, piercing, slashing, sonic, or spirit damage, and choose a 30-foot cone, a 15-foot burst within 120 feet, or a 50-foot line. The blast deals 6d8 damage of the type you chose to each creature in the area.\n\n---\n\n**Heightened (+1)** The damage increases by 1d8.",
     "data": {
       "rank": 5,
       "rarity": "common",
@@ -24876,7 +24787,7 @@
         },
         {
           "label": "shadow",
-          "slug": "shadow"
+          "slug": ""
         }
       ],
       "durationText": "",
@@ -24896,7 +24807,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 356
       }
     ],
     "modifiers": [],
@@ -25542,7 +25454,7 @@
           "slug": "witch"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -25563,7 +25475,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 387
       }
     ],
     "modifiers": [],
@@ -25841,7 +25754,7 @@
         },
         {
           "label": "shadow",
-          "slug": "shadow"
+          "slug": ""
         }
       ],
       "areaEffectShape": "sphere",
@@ -25994,7 +25907,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 60,
-      "durationText": "1 hour",
+      "durationText": "sustained up to 1 hour",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "hour"
@@ -26015,7 +25928,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 371
       }
     ],
     "modifiers": [],
@@ -26961,7 +26875,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 30,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -26985,7 +26899,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 388
       }
     ],
     "modifiers": [],
@@ -27194,7 +27109,7 @@
           "slug": "spirit"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -27215,7 +27130,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 359
       }
     ],
     "modifiers": [],
@@ -27271,7 +27187,7 @@
           "slug": "spirit"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -27291,7 +27207,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 359
       }
     ],
     "modifiers": [],
@@ -27501,7 +27418,7 @@
           "slug": "witch"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -27522,7 +27439,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 387
       }
     ],
     "modifiers": [],
@@ -27590,7 +27508,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 100,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -27612,7 +27530,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 382
       }
     ],
     "modifiers": [],
@@ -28059,7 +27978,7 @@
           "slug": "summon"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -28078,7 +27997,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 360
       }
     ],
     "modifiers": [],
@@ -28092,7 +28012,7 @@
     "systemVersion": "1.2.10",
     "name": "Summon Celestial",
     "slug": "summon-celestial-player-core",
-    "descr": "You summon a creature that has the [celestial](/trait/celestial) trait and whose level is 5 or lower to fight for you. The GM might determine your deity restricts the specific types of celestials you can summon in certain cases. For instance, Calistria doesn't typically allow her followers to summon aeons.\n\n---\n\n**Heightened** As listed in the [summon](/trait/summon) trait.",
+    "descr": "You summon a creature that has the celestial trait and whose level is 5 or lower to fight for you. The GM might determine your deity restricts the specific types of celestials you can summon in certain cases.\n\n---\n\n**Heightened** As listed in the [summon](/trait/summon) trait.",
     "data": {
       "rank": 5,
       "rarity": "common",
@@ -28129,7 +28049,7 @@
           "slug": "summon"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -28148,7 +28068,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 360
       }
     ],
     "modifiers": [],
@@ -28199,7 +28120,7 @@
           "slug": "summon"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -28218,7 +28139,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 360
       }
     ],
     "modifiers": [],
@@ -28272,7 +28194,7 @@
           "slug": "summon"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -28291,7 +28213,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 360
       }
     ],
     "modifiers": [],
@@ -28343,7 +28266,7 @@
           "slug": "summon"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -28362,7 +28285,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 360
       }
     ],
     "modifiers": [],
@@ -28413,7 +28337,7 @@
           "slug": "summon"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -28432,7 +28356,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 360
       }
     ],
     "modifiers": [],
@@ -28446,7 +28371,7 @@
     "systemVersion": "1.2.10",
     "name": "Summon Fey",
     "slug": "summon-fey-player-core",
-    "descr": "You summon a creature that has the [fey](/trait/fey) trait and whose level is –1 to fight for you.\n\n---\n\n**Heightened** As listed in the [summon](/trait/summon) trait.",
+    "descr": "You summon a creature that has the fey trait and whose level is –1 to fight for you.\n\n---\n\n**Heightened** As listed in the [summon](/trait/summon) trait.",
     "data": {
       "rank": 1,
       "rarity": "common",
@@ -28484,7 +28409,7 @@
           "slug": "summon"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -28503,7 +28428,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 360
       }
     ],
     "modifiers": [],
@@ -28517,7 +28443,7 @@
     "systemVersion": "1.2.10",
     "name": "Summon Fiend",
     "slug": "summon-fiend-player-core",
-    "descr": "You summon a creature that has the [fiend](/trait/fiend) trait and whose level is 5 or lower to fight for you. The GM might determine your deity restricts the specific types of fiends you can summon in certain cases. For instance, archdevils typically allow their followers to summon devils, but not other fiends.\n\n---\n\n**Heightened** As listed in the [summon](/trait/summon) trait.",
+    "descr": "You summon a creature that has the fiend trait and whose level is 5 or lower to fight for you. The GM might determine your deity restricts the specific types of fiends you can summon in certain cases. For instance, archdevils typically allow their followers to summon devils, but not other fiends.\n\n---\n\n**Heightened** As listed in the [summon](/trait/summon) trait.",
     "data": {
       "rank": 5,
       "rarity": "common",
@@ -28559,7 +28485,7 @@
           "slug": "unholy"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -28579,7 +28505,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 361
       }
     ],
     "modifiers": [],
@@ -28630,7 +28557,7 @@
           "slug": "summon"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -28649,7 +28576,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 361
       }
     ],
     "modifiers": [],
@@ -28735,7 +28663,7 @@
     "systemVersion": "1.2.10",
     "name": "Summon Monitor",
     "slug": "summon-monitor-player-core",
-    "descr": "You summon a creature that has the [monitor](/trait/monitor) trait and whose level is 5 or lower to fight for you. The GM might determine your deity restricts the specific types of monitors you can summon in certain cases. For instance, Urgathoa typically doesn't allow her followers to summon psychopomps.\n\n---\n\n**Heightened** As listed in the [summon](/trait/summon) trait.",
+    "descr": "You summon a creature that has the monitor trait and whose level is 5 or lower to fight for you. The GM might determine your deity restricts the specific types of monitors you can summon in certain cases.\n\n---\n\n**Heightened** As listed in the [summon](/trait/summon) trait.",
     "data": {
       "rank": 5,
       "rarity": "common",
@@ -28772,7 +28700,7 @@
           "slug": "summon"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -28791,7 +28719,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 361
       }
     ],
     "modifiers": [],
@@ -28842,7 +28771,7 @@
           "slug": "summon"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -28861,7 +28790,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 361
       }
     ],
     "modifiers": [],
@@ -28914,7 +28844,7 @@
           "slug": "summon"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -28933,7 +28863,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 361
       }
     ],
     "modifiers": [],
@@ -29832,7 +29763,7 @@
           "slug": "manipulate"
         }
       ],
-      "durationText": "",
+      "durationText": "sustained",
       "durationUnit": "round"
     },
     "attributes": {
@@ -29849,7 +29780,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 362
       }
     ],
     "modifiers": [],
@@ -29896,7 +29828,7 @@
           "slug": "manipulate"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -29914,7 +29846,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 362
       }
     ],
     "modifiers": [],
@@ -31572,79 +31505,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "8FF3FB95-08B0-5302-AC33-FDC73DBF5AFC",
-    "kind": "Spell",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Umbral Journey",
-    "slug": "umbral-journey-player-core",
-    "descr": "You move partially into the Netherworld, using its warped nature to speed your travels. Each hour, you cover roughly as much ground as you normally would in 3 days. The landmarks are vague and symbolic rather than concrete, leaving you within a mile of your intended destination when you Dismiss the spell or its duration ends.",
-    "data": {
-      "rank": 5,
-      "rarity": "uncommon",
-      "traits": [
-        "concentrate",
-        "manipulate",
-        "shadow",
-        "teleportation"
-      ],
-      "cost": "",
-      "cast": "1 minute",
-      "range": "touch",
-      "targets": "you and up to 10 willing creatures touched",
-      "requirements": "",
-      "traditions": [
-        "arcane",
-        "occult"
-      ],
-      "traditionsText": "Arcane, Occult",
-      "type": "spell",
-      "traitLinks": [
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        },
-        {
-          "label": "manipulate",
-          "slug": "manipulate"
-        },
-        {
-          "label": "shadow",
-          "slug": "shadow"
-        },
-        {
-          "label": "teleportation",
-          "slug": "teleportation"
-        }
-      ],
-      "durationText": "8 hours",
-      "duration": 8,
-      "durationType": "time",
-      "durationUnit": "hour"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "concentrate",
-      "manipulate",
-      "player-core",
-      "remaster",
-      "shadow",
-      "teleportation"
-    ],
-    "sources": [
-      {
-        "name": "Player Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "4CE3499E-13CE-50D0-AB73-A094FC144F60",
     "kind": "Spell",
     "system": "pf2e",
@@ -31785,7 +31645,7 @@
           "slug": "mental"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -31808,7 +31668,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 364
       }
     ],
     "modifiers": [],
@@ -32826,7 +32687,7 @@
           "slug": "witch"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -32847,7 +32708,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 386
       }
     ],
     "modifiers": [],
@@ -33054,7 +32916,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 10,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -33075,7 +32937,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 366
       }
     ],
     "modifiers": [],
@@ -33334,7 +33197,7 @@
     "systemVersion": "1.2.10",
     "name": "Vitality Lash",
     "slug": "vitality-lash-player-core",
-    "descr": "You demolish the target's corrupted essence with energy from Creation's Forge. You deal 2d6 vitality damage with a basic Fortitude save. If the creature critically fails the save, it is also [Enfeebled 1](/condition/enfeebled-player-core) until the start of your next turn.\n\n---\n\n**Heightened (+1)** The damage increases by 1d6.",
+    "descr": "You deal 2d6 vitality damage with a basic Fortitude save. If the creature critically fails the save, it is also [Enfeebled 1](/condition/enfeebled-player-core) until the start of your next turn.\n\n---\n\n**Heightened (+1)** The damage increases by 1d6.",
     "data": {
       "rank": 1,
       "rarity": "common",
@@ -33396,7 +33259,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 366
       }
     ],
     "modifiers": [],
@@ -34727,7 +34591,7 @@
           "slug": "witch"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -34747,7 +34611,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 387
       }
     ],
     "modifiers": [],
@@ -34870,7 +34735,7 @@
           "slug": "focus"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -34889,7 +34754,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 380
       }
     ],
     "modifiers": [],
@@ -34953,7 +34819,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 400,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -34974,7 +34840,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 369
       }
     ],
     "modifiers": [],

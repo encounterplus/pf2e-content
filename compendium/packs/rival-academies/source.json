@@ -3,16 +3,16 @@
   "name": "Lost Omens: Rival Academies",
   "system": "pf2e",
   "license": "ORC-1.0a",
-  "verification": "The source publication contains an ORC notice registered at TX 9-307-067.",
+  "verification": "ORC notice and author list verified on printed page 127. The notice reserves proper names and derived terms and designates no additional Licensed Material.",
   "counts": {
-    "Action": 5,
-    "Archetype": 4,
+    "Action": 4,
+    "Archetype": 1,
     "Background": 9,
-    "StatusEffect": 30,
-    "Feat": 87,
-    "Item": 67,
+    "StatusEffect": 21,
+    "Feat": 43,
+    "Item": 64,
     "Ritual": 1,
-    "Spell": 42
+    "Spell": 38
   },
   "excludedReservedMaterialRecords": 0
 }

@@ -1,15 +1,16 @@
 # ORC Notice
 
-This module is licensed under the ORC License located at the Library of
-Congress at TX 9-307-067 and available online at various locations including
-https://paizo.com/orclicense and https://azoralaw.com/orclicense. All
+This product is licensed under the ORC License located at the Library of
+Congress at TX 9-307-067 and available online at various locations. All
 warranties are disclaimed as set forth therein.
+
+[ORC License text](https://downloads.paizo.com/ORC_LicenseFINAL.pdf)
 
 ## Attribution
 
 This module is based on the following Licensed Material:
 
-- Pathfinder Lost Omens Hellfire Dispatches © 2026 Paizo Inc. Authors: Rigby Bendele, Caryn DiMarco, Stephanie Lundeen, Liane Merciel, Matt Morris, Erin Roberts, Kendra Leigh Speedling, Tan Shao Han, Landon Winkler, and Andrew White.
+- Pathfinder Lost Omens Hellfire Dispatches © 2026 Paizo Inc. Authors: Rigby Bendele, Caryn DiMarco, Jason Keeley, Stephanie Lundeen, Liane Merciel, Matt Morris, Erin Roberts, Kendra Leigh Speedling, Tan Shao Han, Andrew White, and Landon Winkler.
 
 If you use the Adapted Licensed Material in this module in your own published
 work, please credit it as follows:

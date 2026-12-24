@@ -1,62 +1,5 @@
 [
   {
-    "id": "7035E605-B370-5408-84E8-78C72EEF02A8",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Asp Coil",
-    "slug": "asp-coil-hellfire-dispatches-weapon-weapon-233",
-    "descr": "**Access** You’re from Isger or an agent of the Aspis Consortium.\n\n**Price** 10 gp\n\n**Damage** 1d6 S\n\n**Bulk** 1\n\n**Hands** 1\n\n**Type** Melee\n\n**Category** Martial\n\n**Group** Sword\n\n---\n\nThe asp coil, named both for its slithering striking style and its usage among Aspis Consortium agents, has two forms. In sword form, it resembles an elegant, oddly balanced sword. However, with a twist of the pommel, the blade splits into a series of segments connected by elaborate metal cables.\n\n## Critical Specialization Effects\n\nCertain feats, class features, weapon runes, and other effects can grant you additional benefits when you make a Strike with certain weapons and get a critical success. This is called a critical specialization effect. The exact effect depends on which weapon group your weapon belongs to, as listed below. You can always decide not to add the critical specialization effect of your weapon.\n\n[Click here for the full rules on Critical Specialization Effects](/rule/critical-specialization-rules-2203).\n\n## Specific Magic Weapons\n\nCrimson Thorn",
-    "data": {
-      "level": 0,
-      "rarity": "uncommon",
-      "traits": [
-        "reach",
-        "versatile"
-      ],
-      "category": "weapon",
-      "price": "10 gp",
-      "bulk": "1",
-      "damage": "1d6 S ['Piercing', 'Slashing']",
-      "hands": "1",
-      "weaponType": "melee",
-      "weaponCategory": "martial",
-      "weaponGroup": "sword",
-      "traitLinks": [
-        {
-          "label": "reach",
-          "slug": "reach"
-        },
-        {
-          "label": "versatile",
-          "slug": "versatile"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "hellfire-dispatches",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "hellfire-dispatches",
-      "reach",
-      "remaster",
-      "versatile",
-      "weapon"
-    ],
-    "sources": [
-      {
-        "name": "Hellfire Dispatches",
-        "url": "https://2e.aonprd.com/Weapons.aspx?ID=233",
-        "page": 109
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "57B3C8BB-97E5-52CF-8B85-648F7B00FD46",
     "kind": "Item",
     "system": "pf2e",
@@ -133,7 +76,7 @@
     "systemVersion": "1.2.10",
     "name": "Glittering Lights Snare",
     "slug": "glittering-lights-snare-hellfire-dispatches-equipment-equipment-4341",
-    "descr": "**Price** 25 gp\n\n---\n\nSome of Brastlewark's youth craft lesser versions of this snare to prank their friends. A creature that enters the square's square is subjected to a rapid series of flashing lights that overstimulate the senses. They must attempt a DC 22 Reflex save.\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is [dazzled](/condition/dazzled-player-core) for 2 rounds.\n\n**Failure** The creature is dazzled for 1 minute.\n\n**Critical Failure** The creature is [blinded](/condition/blinded-player-core) for 1 round and then dazzled for 1 minute.",
+    "descr": "**Price** 25 gp\n\n---\n\nA creature that enters the square is subjected to a rapid series of flashing lights that overstimulate the senses. They must attempt a DC 22 Reflex save.\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is [dazzled](/condition/dazzled-player-core) for 2 rounds.\n\n**Failure** The creature is dazzled for 1 minute.\n\n**Critical Failure** The creature is [blinded](/condition/blinded-player-core) for 1 round and then dazzled for 1 minute.",
     "data": {
       "level": 5,
       "rarity": "uncommon",

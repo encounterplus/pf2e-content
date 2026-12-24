@@ -503,7 +503,7 @@ def home_page() -> Page:
     <div class="ops-grid">{categories}</div>
   </section>
   <footer class="ops-footer">PF2E Remaster • Internal quick guides</footer>"""
-    return Page("PF2E Operations Center", HOME, "pf2e-operations-center", 0, shell("PF2E Operations Center", "Fast, table-focused Pathfinder Second Edition Remaster guidance for the GM.", body, page_class="ops-home"))
+    return Page("PF2E Operations Center", HOME, "pf2e-operations-center", 0, shell("PF2E Operations Center", "Find a rule, check a DC, or plan an encounter.", body, page_class="ops-home"))
 
 
 def encounter_landing() -> Page:

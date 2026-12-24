@@ -481,7 +481,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive (Remastered)"
+        "name": "Dark Archive (Remastered)",
+        "page": 214
       }
     ],
     "modifiers": [],
@@ -554,7 +555,7 @@
             "magical",
             "versatile-s"
           ],
-          "damage": "2d4+7 piercing; 1d6 mental; 1d6 bleed"
+          "damage": "2d4+7 piercing; 1d6 mental; 1d6 persistent bleed"
         },
         {
           "name": "Dagger",
@@ -567,7 +568,7 @@
             "thrown-10",
             "versatile-s"
           ],
-          "damage": "2d4+7 piercing; 1d6 mental; 1d6 bleed"
+          "damage": "2d4+7 piercing; 1d6 mental; 1d6 persistent bleed"
         }
       ],
       "abilities": {
@@ -755,7 +756,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
+        "name": "Dark Archive (Remastered)",
         "page": 152
       }
     ],
@@ -1168,9 +1169,9 @@
           },
           {
             "name": "Endless",
-            "text": "If reduced to 0 Hit Points or incapacitated for more than a few rounds, the morrowkin vanishes. In 1 minute, it reappears refreshed completely as if the previous battle never happened, with full HP, with all effects on it cleared, and with its Swallow Future ability ready to use again.",
+            "text": "If reduced to 0 Hit Points or incapacitated for more than 3 rounds, the morrowkin vanishes. In 1 minute, it reappears refreshed completely as if the previous battle never happened, with full HP, with all effects on it cleared, and with its Swallow Future ability ready to use again.",
             "traits": [],
-            "description": "If reduced to 0 Hit Points or incapacitated for more than a few rounds, the morrowkin vanishes. In 1 minute, it reappears refreshed completely as if the previous battle never happened, with full HP, with all effects on it cleared, and with its Swallow Future ability ready to use again."
+            "description": "If reduced to 0 Hit Points or incapacitated for more than 3 rounds, the morrowkin vanishes. In 1 minute, it reappears refreshed completely as if the previous battle never happened, with full HP, with all effects on it cleared, and with its Swallow Future ability ready to use again."
           }
         ],
         "defensive": [],
@@ -1237,7 +1238,7 @@
         },
         {
           "label": "time",
-          "slug": "time"
+          "slug": ""
         }
       ],
       "skillsEditor": {
@@ -1264,7 +1265,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
+        "name": "Dark Archive (Remastered)",
         "page": 192
       }
     ],

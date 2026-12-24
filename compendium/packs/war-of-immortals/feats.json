@@ -353,7 +353,7 @@
     "systemVersion": "1.2.10",
     "name": "Aeonbound",
     "slug": "aeonbound-war-of-immortals",
-    "descr": "Your lineage is influenced or directly tied to the supernatural inhabitants of the Perfect City of Axis, a realm of pure and absolute order. This energy suffuses your body and helps it maintain coherency, resisting effects that would undermine your function or mar your otherwise orderly form. You and your allies can Treat your Wounds without a healer's toolkit. Once per day, when someone rolls a failure or a critical failure on a check to Treat your Wounds, you can focus on your internal cohesion to increase the degree of success by one step.",
+    "descr": "You and your allies can Treat your Wounds without a healer's toolkit. Once per day, when someone rolls a failure or a critical failure on a check to Treat your Wounds, you can focus on your internal cohesion to increase the degree of success by one step.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -365,7 +365,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Your lineage is influenced or directly tied to the supernatural inhabitants of the Perfect City of Axis, a realm of pure and absolute order. This energy suffuses your body and helps it maintain coherency, resisting effects that would undermine your function or mar your otherwise orderly form. You and your allies can Treat your Wounds without a healer's toolkit. Once per day, when someone rolls a failure or a critical failure on a check to Treat your Wounds, you can focus on your internal cohesion to increase the degree of success by one step.",
+      "benefits": "You and your allies can Treat your Wounds without a healer's toolkit. Once per day, when someone rolls a failure or a critical failure on a check to Treat your Wounds, you can focus on your internal cohesion to increase the degree of success by one step.",
       "traitLinks": [
         {
           "label": "lineage",
@@ -3732,7 +3732,7 @@
     "systemVersion": "1.2.10",
     "name": "Celestial Rebirth",
     "slug": "celestial-rebirth-war-of-immortals",
-    "descr": "Through your diligence and commitment to heroics, you finally complete your apotheosis into a true celestial. Your appearance changes as desired, becoming a perfect expression of your true self. You cease aging, and you can't die from old age. You become immune to poison and disease. You gain the celestial and [holy](/trait/holy) traits, as well as the agathion, angel, archon, or [azata](/trait/azata) trait, depending on whose ranks you are joining.\n\nYou become a vessel of vitality. You can cast [Breath Of Life](/spell/breath-of-life-player-core) once per day as a 5th-rank innate divine spell and [Heal](/spell/heal-player-core) twice per day as a 7th-rank innate divine spell. When you cast a spell with the [healing](/trait/healing) trait that doesn't target you, you channel this healing energy through your own body before releasing it. You regain 1d6 Hit Points per rank of the spell. In addition, you can cast [Raise Dead](/spell/raise-dead-player-core) as a 10th-rank innate divine spell. When you do, the cost to cast this spell changes to \"spend 1 Mythic Point.\"\n\nIf you die, you're immediately reborn as a [Nephilim](/heritage/nephilim-player-core) of an ancestry of your choosing or decided in conjunction with your GM. You are descended from the celestials whose trait you bear—agathion, angel, archon, or azata. This might be represented by a lineage feat. You can choose if you will be reborn on the Universe, Elysium, Heaven, or Nirvana. Regardless of where you're reborn, celestials watch over you, keeping you safe throughout your life. When you reach the age of maturity, you regain your previous powers and memories, becoming an ascended celestial once again. These memories are faint and dreamlike, as if they happened to another person, giving you perspective and history, but not supplanting your current personality or emotional connections.",
+    "descr": "Through your diligence and commitment to heroics, you finally complete your apotheosis into a true celestial. Your appearance changes as desired, becoming a perfect expression of your true self. You cease aging, and you can't die from old age. You become immune to poison and disease. You gain the celestial and [holy](/trait/holy) traits, as well as the agathion, angel, archon, or azata trait, depending on whose ranks you are joining.\n\nYou become a vessel of vitality. You can cast [Breath Of Life](/spell/breath-of-life-player-core) once per day as a 5th-rank innate divine spell and [Heal](/spell/heal-player-core) twice per day as a 7th-rank innate divine spell. When you cast a spell with the [healing](/trait/healing) trait that doesn't target you, you channel this healing energy through your own body before releasing it. You regain 1d6 Hit Points per rank of the spell. In addition, you can cast Raise Dead as a 10th-rank innate divine spell. When you do, the cost to cast this spell changes to \"spend 1 Mythic Point.\"\n\nIf you die, you're immediately reborn as a [Nephilim](/heritage/nephilim-player-core) of an ancestry of your choosing or decided in conjunction with your GM. You are descended from the celestials whose trait you bear—agathion, angel, archon, or azata. This might be represented by a lineage feat. You can choose if you will be reborn on the Universe, Elysium, Heaven, or Nirvana. Regardless of where you're reborn, celestials watch over you, keeping you safe throughout your life. When you reach the age of maturity, you regain your previous powers and memories, becoming an ascended celestial once again. These memories are faint and dreamlike, as if they happened to another person, giving you perspective and history, but not supplanting your current personality or emotional connections.",
     "data": {
       "level": 20,
       "rarity": "uncommon",
@@ -3764,7 +3764,7 @@
     "sources": [
       {
         "name": "War of Immortals",
-        "page": 118
+        "page": 117
       }
     ],
     "modifiers": [],
@@ -4719,7 +4719,7 @@
     "systemVersion": "1.2.10",
     "name": "Custodian of Groves and Gardens",
     "slug": "custodian-of-groves-and-gardens-war-of-immortals",
-    "descr": "Custodians of groves and gardens frequent tended greenery and farmlands cared for by loving stewards, and other places of reflection and restoration where green things grow. Some of these apparitions linger in the mortal realms not because they have lost their way, but because they believe they have already found Elysium. Others are the cultivated spiritual essence of the location itself. Custodians of groves and gardens are peaceful, quiet, and averse to conflict.\n\n---\n\n**Apparition Skills** Farming Lore, Herbalism Lore\n\n**Apparition Spells**\n\n**Cantrip** [Tangle Vine](/spell/tangle-vine-player-core)**1st** [Protector Tree](/spell/protector-tree-player-core-2)**2nd** [Gentle Breeze](/spell/gentle-breeze-rage-of-elements)**3rd** [Safe Passage](/spell/safe-passage-player-core)**4th** [Peaceful Bubble](/spell/peaceful-bubble-player-core)**5th** [Truespeech](/spell/truespeech-player-core)**6th** [Field Of Life](/spell/field-of-life-player-core)**7th** [Lifewood Cage](/spell/lifewood-cage-player-core-2)**8th** [Moment Of Renewal](/spell/moment-of-renewal-player-core)**9th** [Nature'S Enmity](/spell/nature-s-enmity-player-core-2)\n\n**Vessel Spell** [Garden Of Healing](/spell/garden-of-healing-war-of-immortals)\n\n**Avatar** *Peaceful Reaches* Speed 60 feet, ignore difficult terrain and greater difficult terrain\n\n**Melee** 1 garden's cradle (agile, nonlethal, reach 10 feet, trip), **Damage** 6d6+6 bludgeoning plus Grab\n\n**Ranged** 1 impose peace (nonlethal, range 120 feet), **Damage** 6d6+6 mental",
+    "descr": "**Apparition Skills** Farming Lore, Herbalism Lore\n\n**Apparition Spells**\n\n**Cantrip** [Tangle Vine](/spell/tangle-vine-player-core)\n\n**1st** [Protector Tree](/spell/protector-tree-player-core-2)\n\n**2nd** [Gentle Breeze](/spell/gentle-breeze-rage-of-elements)\n\n**3rd** [Safe Passage](/spell/safe-passage-player-core)\n\n**4th** [Peaceful Bubble](/spell/peaceful-bubble-player-core)\n\n**5th** [Truespeech](/spell/truespeech-player-core)\n\n**6th** [Field Of Life](/spell/field-of-life-player-core)\n\n**7th** [Lifewood Cage](/spell/lifewood-cage-player-core-2)\n\n**8th** [Moment Of Renewal](/spell/moment-of-renewal-player-core)\n\n**9th** [Nature'S Enmity](/spell/nature-s-enmity-player-core-2)\n\n**Vessel Spell** [Garden Of Healing](/spell/garden-of-healing-war-of-immortals)\n\n**Avatar** *Peaceful Reaches* Speed 60 feet, ignore difficult terrain and greater difficult terrain\n\n**Melee** 1 garden's cradle (agile, nonlethal, reach 10 feet, trip), **Damage** 6d6+6 bludgeoning plus Grab\n\n**Ranged** 1 impose peace (nonlethal, range 120 feet), **Damage** 6d6+6 mental",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -4730,7 +4730,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Custodians of groves and gardens frequent tended greenery and farmlands cared for by loving stewards, and other places of reflection and restoration where green things grow. Some of these apparitions linger in the mortal realms not because they have lost their way, but because they believe they have already found Elysium. Others are the cultivated spiritual essence of the location itself. Custodians of groves and gardens are peaceful, quiet, and averse to conflict.\n\n---\n\n**Apparition Skills** Farming Lore, Herbalism Lore\n\n**Apparition Spells**\n\n**Cantrip** [Tangle Vine](/spell/tangle-vine-player-core)**1st** [Protector Tree](/spell/protector-tree-player-core-2)**2nd** [Gentle Breeze](/spell/gentle-breeze-rage-of-elements)**3rd** [Safe Passage](/spell/safe-passage-player-core)**4th** [Peaceful Bubble](/spell/peaceful-bubble-player-core)**5th** [Truespeech](/spell/truespeech-player-core)**6th** [Field Of Life](/spell/field-of-life-player-core)**7th** [Lifewood Cage](/spell/lifewood-cage-player-core-2)**8th** [Moment Of Renewal](/spell/moment-of-renewal-player-core)**9th** [Nature'S Enmity](/spell/nature-s-enmity-player-core-2)\n\n**Vessel Spell** [Garden Of Healing](/spell/garden-of-healing-war-of-immortals)\n\n**Avatar** *Peaceful Reaches* Speed 60 feet, ignore difficult terrain and greater difficult terrain\n\n**Melee** 1 garden's cradle (agile, nonlethal, reach 10 feet, trip), **Damage** 6d6+6 bludgeoning plus Grab\n\n**Ranged** 1 impose peace (nonlethal, range 120 feet), **Damage** 6d6+6 mental",
+      "benefits": "**Apparition Skills** Farming Lore, Herbalism Lore\n\n**Apparition Spells**\n\n**Cantrip** [Tangle Vine](/spell/tangle-vine-player-core)\n\n**1st** [Protector Tree](/spell/protector-tree-player-core-2)\n\n**2nd** [Gentle Breeze](/spell/gentle-breeze-rage-of-elements)\n\n**3rd** [Safe Passage](/spell/safe-passage-player-core)\n\n**4th** [Peaceful Bubble](/spell/peaceful-bubble-player-core)\n\n**5th** [Truespeech](/spell/truespeech-player-core)\n\n**6th** [Field Of Life](/spell/field-of-life-player-core)\n\n**7th** [Lifewood Cage](/spell/lifewood-cage-player-core-2)\n\n**8th** [Moment Of Renewal](/spell/moment-of-renewal-player-core)\n\n**9th** [Nature'S Enmity](/spell/nature-s-enmity-player-core-2)\n\n**Vessel Spell** [Garden Of Healing](/spell/garden-of-healing-war-of-immortals)\n\n**Avatar** *Peaceful Reaches* Speed 60 feet, ignore difficult terrain and greater difficult terrain\n\n**Melee** 1 garden's cradle (agile, nonlethal, reach 10 feet, trip), **Damage** 6d6+6 bludgeoning plus Grab\n\n**Ranged** 1 impose peace (nonlethal, range 120 feet), **Damage** 6d6+6 mental",
       "traitLinks": [
         {
           "label": "animist",
@@ -4750,7 +4750,8 @@
     ],
     "sources": [
       {
-        "name": "War of Immortals"
+        "name": "War of Immortals",
+        "page": 18
       }
     ],
     "modifiers": [],
@@ -4810,7 +4811,7 @@
     "systemVersion": "1.2.10",
     "name": "Cutting Without Blade",
     "slug": "cutting-without-blade-war-of-immortals",
-    "descr": "While tales of your divine ikons have spread far and wide, you've realized that, as they are all manifestations of your soul, the object itself is unnecessary. Your ikons disintegrate into golden light. Any ikon feats you've taken now apply to any applicable ikon you have, not just one, and you can immediately retrain any ikon feats you selected more than once.\n\nEach day during your daily preparations, you can select one ikon feat of 16th level or lower and gain it temporarily for that day. You can place your divine spark into any object in your possession, even a nonthreatening object like a single strand of grass, to transform it into a fully functional copy of your ikon made out of pure divine radiance. You can do this as a free action immediately before or after Striking with or otherwise using the ikon.",
+    "descr": "Your ikons disintegrate into golden light. Any ikon feats you've taken now apply to any applicable ikon you have, not just one, and you can immediately retrain any ikon feats you selected more than once.\n\nEach day during your daily preparations, you can select one ikon feat of 16th level or lower and gain it temporarily for that day. You can place your divine spark into any object in your possession, even a nonthreatening object like a single strand of grass, to transform it into a fully functional copy of your ikon made out of pure divine radiance. You can do this as a free action immediately before or after Striking with or otherwise using the ikon.",
     "data": {
       "level": 20,
       "rarity": "common",
@@ -4821,7 +4822,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "While tales of your divine ikons have spread far and wide, you've realized that, as they are all manifestations of your soul, the object itself is unnecessary. Your ikons disintegrate into golden light. Any ikon feats you've taken now apply to any applicable ikon you have, not just one, and you can immediately retrain any ikon feats you selected more than once.\n\nEach day during your daily preparations, you can select one ikon feat of 16th level or lower and gain it temporarily for that day. You can place your divine spark into any object in your possession, even a nonthreatening object like a single strand of grass, to transform it into a fully functional copy of your ikon made out of pure divine radiance. You can do this as a free action immediately before or after Striking with or otherwise using the ikon.",
+      "benefits": "Your ikons disintegrate into golden light. Any ikon feats you've taken now apply to any applicable ikon you have, not just one, and you can immediately retrain any ikon feats you selected more than once.\n\nEach day during your daily preparations, you can select one ikon feat of 16th level or lower and gain it temporarily for that day. You can place your divine spark into any object in your possession, even a nonthreatening object like a single strand of grass, to transform it into a fully functional copy of your ikon made out of pure divine radiance. You can do this as a free action immediately before or after Striking with or otherwise using the ikon.",
       "traitLinks": [
         {
           "label": "exemplar",
@@ -4842,7 +4843,7 @@
     "sources": [
       {
         "name": "War of Immortals",
-        "page": 44
+        "page": 43
       }
     ],
     "modifiers": [],
@@ -7235,51 +7236,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "C842516B-9CF7-56E9-9CDA-AF369858B21B",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Fiend Eternal",
-    "slug": "fiend-eternal-war-of-immortals",
-    "descr": "Through all your machinations and accumulation of power, you have completed your apotheosis and become a true archfiend. You gain the fiend and [unholy](/trait/unholy) traits and are immune to your realm's damage type. You don't age. Your planned realm becomes a complete reality, forming within a section of Hell, the Outer Rifts, the Netherworld, its own fiendish demiplane, or some other planar space of your choosing. If you have the [Seat Of Power](/feat/seat-of-power-war-of-immortals) feat, that seat of power is grafted onto your realm and the [Enter Seat Of Power](/action/enter-seat-of-power-war-of-immortals) activity transports you to any place within your realm; otherwise, you can enter and exit your realm in a similar fashion with a brief ritual that takes 10 minutes (though you can't bring anyone with you).\n\nWhenever you would die, you are instead reduced to 0 Hit Points, become [Unconscious](/condition/unconscious-player-core), and are immediately transported to your seat of power within your realm. After 1 hour (or 1 round if you have the Seat of Power feat), you regain 5 Hit Points and reawaken. You can't leave your realm until you're fully healed or 1 week passes (whichever comes first).\n\nIn addition, you gain a small group of fiendish followers who reside in your realm. They never leave your realm (though one might occasionally come to your aid if you have the [Marshall Fiendish Forces](/feat/marshall-fiendish-forces-war-of-immortals) feat), but they constantly spy on the mortal world to keep you informed. You are telepathically linked to these followers and can choose to speak with the group, or a specific fiend, as a three-action activity that has the [concentrate](/trait/concentrate) trait. In doing so, you can avail yourself of the fiends' surveillance to learn about the world or current events. You can either [Recall Knowledge](/action/recall-knowledge-player-core) on any topic or [Gather Information](/action/gather-information-player-core). If you critically fail to do either, you get a failure instead.",
-    "data": {
-      "level": 20,
-      "rarity": "common",
-      "traits": [
-        "mythic"
-      ],
-      "prerequisites": "Archfiend Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "Through all your machinations and accumulation of power, you have completed your apotheosis and become a true archfiend. You gain the fiend and unholy traits and are immune to your realm's damage type. You don't age. Your planned realm becomes a complete reality, forming within a section of Hell, the Outer Rifts, the Netherworld, its own fiendish demiplane, or some other planar space of your choosing. If you have the Seat Of Power feat, that seat of power is grafted onto your realm and the Enter Seat Of Power activity transports you to any place within your realm; otherwise, you can enter and exit your realm in a similar fashion with a brief ritual that takes 10 minutes (though you can't bring anyone with you).\n\nWhenever you would die, you are instead reduced to 0 Hit Points, become Unconscious, and are immediately transported to your seat of power within your realm. After 1 hour (or 1 round if you have the Seat of Power feat), you regain 5 Hit Points and reawaken. You can't leave your realm until you're fully healed or 1 week passes (whichever comes first).\n\nIn addition, you gain a small group of fiendish followers who reside in your realm. They never leave your realm (though one might occasionally come to your aid if you have the Marshall Fiendish Forces feat), but they constantly spy on the mortal world to keep you informed. You are telepathically linked to these followers and can choose to speak with the group, or a specific fiend, as a three-action activity that has the concentrate trait. In doing so, you can avail yourself of the fiends' surveillance to learn about the world or current events. You can either Recall Knowledge on any topic or Gather Information. If you critically fail to do either, you get a failure instead.",
-      "traitLinks": [
-        {
-          "label": "mythic",
-          "slug": "mythic"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "war-of-immortals",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "mythic",
-      "remaster",
-      "war-of-immortals"
-    ],
-    "sources": [
-      {
-        "name": "War of Immortals"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "2E5E53E0-CCC0-55A7-A987-EE27CF531914",
     "kind": "Feat",
     "system": "pf2e",
@@ -7378,7 +7334,7 @@
     "systemVersion": "1.2.10",
     "name": "Fish From the Falls' Edge",
     "slug": "fish-from-the-falls-edge-war-of-immortals",
-    "descr": "**Frequency** once per day\n\n**Trigger** A living creature within 30 feet would die.\n\n**Requirements** Your divine spark is empowering one of your ikons.\n\n---\n\nSeeing your ally fall, you let out a cry, sending your divine spark to them temporarily to keep them from tumbling down the River of Souls. You prevent the triggering creature from dying and restore 5d8 vitality,healing|shortLabel] Hit Points to them. The ally is invigorated by the touch of your divine power, gaining a +1 status bonus to their saving throws and AC for 1 round.\n\nEffect: Fish From The Falls' Edge\n\nYour divine spark remains with your ally, preventing you from gaining any of your ikons' immanence effects until the start of your next turn, when it returns to an ikon of your choice.",
+    "descr": "**Frequency** once per day\n\n**Trigger** A living creature within 30 feet would die.\n\n**Requirements** Your divine spark is empowering one of your ikons.\n\n---\n\nSeeing your ally fall, you let out a cry, sending your divine spark to them temporarily. You prevent the triggering creature from dying and restore 5d8 vitality,healing|shortLabel] Hit Points to them. The ally is invigorated by the touch of your divine power, gaining a +1 status bonus to their saving throws and AC for 1 round.\n\nEffect: Fish From The Falls' Edge\n\nYour divine spark remains with your ally, preventing you from gaining any of your ikons' immanence effects until the start of your next turn, when it returns to an ikon of your choice.",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -7392,7 +7348,7 @@
       "frequency": "once per day",
       "requirements": "Your divine spark is empowering one of your ikons",
       "trigger": "A living creature within 30 feet would die",
-      "benefits": "**Frequency** once per day\n\n**Trigger** A living creature within 30 feet would die.\n\n**Requirements** Your divine spark is empowering one of your ikons.\n\n---\n\nSeeing your ally fall, you let out a cry, sending your divine spark to them temporarily to keep them from tumbling down the River of Souls. You prevent the triggering creature from dying and restore 5d8 vitality,healing|shortLabel] Hit Points to them. The ally is invigorated by the touch of your divine power, gaining a +1 status bonus to their saving throws and AC for 1 round.\n\nEffect: Fish From The Falls' Edge\n\nYour divine spark remains with your ally, preventing you from gaining any of your ikons' immanence effects until the start of your next turn, when it returns to an ikon of your choice.",
+      "benefits": "**Frequency** once per day\n\n**Trigger** A living creature within 30 feet would die.\n\n**Requirements** Your divine spark is empowering one of your ikons.\n\n---\n\nSeeing your ally fall, you let out a cry, sending your divine spark to them temporarily. You prevent the triggering creature from dying and restore 5d8 vitality,healing|shortLabel] Hit Points to them. The ally is invigorated by the touch of your divine power, gaining a +1 status bonus to their saving throws and AC for 1 round.\n\nEffect: Fish From The Falls' Edge\n\nYour divine spark remains with your ally, preventing you from gaining any of your ikons' immanence effects until the start of your next turn, when it returns to an ikon of your choice.",
       "actions": "reaction",
       "traitLinks": [
         {
@@ -9725,7 +9681,7 @@
     "systemVersion": "1.2.10",
     "name": "Intuitive Crafting",
     "slug": "intuitive-crafting-war-of-immortals",
-    "descr": "Your affinity with process and order makes you a natural artisan. You are trained in Crafting. If you were already trained in Crafting, you instead gain the [Specialty Crafting](/feat/specialty-crafting-player-core) skill feat in a specialty of your choice; if you have both, you instead become trained in a skill of your choice. In addition, when you critically fail to Repair an item, you get a failure instead.\n\n---\n\n*Note: If you were already trained in Crafting, you need to manually add the Specialty Crafting feat or select an alternative skill.*",
+    "descr": "Your affinity with process and order makes you a natural artisan. You are trained in Crafting. If you were already trained in Crafting, you instead gain the [Specialty Crafting](/feat/specialty-crafting-player-core) skill feat in a specialty of your choice; if you have both, you instead become trained in a skill of your choice. In addition, when you critically fail to Repair an item, you get a failure instead.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -9736,7 +9692,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Your affinity with process and order makes you a natural artisan. You are trained in Crafting. If you were already trained in Crafting, you instead gain the Specialty Crafting skill feat in a specialty of your choice; if you have both, you instead become trained in a skill of your choice. In addition, when you critically fail to Repair an item, you get a failure instead.\n\n---\n\n*Note: If you were already trained in Crafting, you need to manually add the Specialty Crafting feat or select an alternative skill.*",
+      "benefits": "Your affinity with process and order makes you a natural artisan. You are trained in Crafting. If you were already trained in Crafting, you instead gain the Specialty Crafting skill feat in a specialty of your choice; if you have both, you instead become trained in a skill of your choice. In addition, when you critically fail to Repair an item, you get a failure instead.",
       "traitLinks": [
         {
           "label": "nephilim",
@@ -10496,52 +10452,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "89DA42C4-11B7-5D2C-8FDE-5890C7D792B6",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Living Epic",
-    "slug": "living-epic-war-of-immortals",
-    "descr": "You are a living legend, a being who cannot be claimed by death, as death has already passed you. You are beyond whatever they wish to make you. When you would be killed, you instead disappear. You reappear anywhere where your name is spoken in the next week. Your name must be said in the context of recounting one of your exploits, including your death. If the person speaking your name is a close ally (such as another PC), you return to life with only 1 Hit Point. However, if a stranger speaks your name, you return to life with full Hit Points and you gain a +1 status bonus to attack rolls, Perception, saving throws, and skill checks for 1 week.\n\nEffect: Living Epic\n\nIf no one speaks your name within a week of your death, your soul enters the River of Souls, and you can be brought back to life using other means.",
-    "data": {
-      "level": 20,
-      "rarity": "common",
-      "traits": [
-        "mythic"
-      ],
-      "prerequisites": "Eternal Legend Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "You are a living legend, a being who cannot be claimed by death, as death has already passed you. You are beyond whatever they wish to make you. When you would be killed, you instead disappear. You reappear anywhere where your name is spoken in the next week. Your name must be said in the context of recounting one of your exploits, including your death. If the person speaking your name is a close ally (such as another PC), you return to life with only 1 Hit Point. However, if a stranger speaks your name, you return to life with full Hit Points and you gain a +1 status bonus to attack rolls, Perception, saving throws, and skill checks for 1 week.\n\nEffect: Living Epic\n\nIf no one speaks your name within a week of your death, your soul enters the River of Souls, and you can be brought back to life using other means.",
-      "traitLinks": [
-        {
-          "label": "mythic",
-          "slug": "mythic"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "war-of-immortals",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "mythic",
-      "remaster",
-      "war-of-immortals"
-    ],
-    "sources": [
-      {
-        "name": "War of Immortals",
-        "page": 130
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "4450CBE0-703B-5B17-9B93-3D005F805B41",
     "kind": "Feat",
     "system": "pf2e",
@@ -10641,51 +10551,6 @@
       {
         "name": "War of Immortals",
         "page": 125
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "F4231890-C7F0-5111-A963-54D748E8166E",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Lurker in Devouring Dark",
-    "slug": "lurker-in-devouring-dark-war-of-immortals",
-    "descr": "Lurkers in devouring dark are most often near old shipwrecks, deadly icebergs, and other places where ice and deep water are most prevalent. In places where the Dark Tapestry intrudes upon the world, there can be found variant lurkers in devouring dark who offer Dark Tapestry Lore in place of Sailing Lore and whose spells of water and ice instead deal void damage.\n\n---\n\n**Apparition Skills** Ocean Lore, Sailing Lore\n\n**Apparition Spells**\n\n**Cantrip** [Caustic Blast](/spell/caustic-blast-player-core)**1st** [Grim Tendrils](/spell/grim-tendrils-player-core)**2nd** [Acid Grip](/spell/acid-grip-player-core)**3rd** [Aqueous Orb](/spell/aqueous-orb-player-core)**4th** [Grasp Of The Deep](/spell/grasp-of-the-deep-rage-of-elements)**5th** [Wall Of Ice](/spell/wall-of-ice-player-core)**6th** [Frost Pillar](/spell/frost-pillar-rage-of-elements)**7th** [Hungry Depths](/spell/hungry-depths-rage-of-elements)**8th** [Arctic Rift](/spell/arctic-rift-player-core)**9th** [Implosion](/spell/implosion-player-core)\n\n**Vessel Spell** [Devouring Dark Form](/spell/devouring-dark-form-war-of-immortals)\n\n**Avatar** *Tentacles from the Dark* Speed 70 feet, swim Speed 70 feet\n\n**Melee** 1 grasping tentacles (reach 30 feet), **Damage** 6d10+6 bludgeoning plus Grab",
-    "data": {
-      "level": 1,
-      "rarity": "common",
-      "traits": [
-        "animist"
-      ],
-      "prerequisites": "",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "Lurkers in devouring dark are most often near old shipwrecks, deadly icebergs, and other places where ice and deep water are most prevalent. In places where the Dark Tapestry intrudes upon the world, there can be found variant lurkers in devouring dark who offer Dark Tapestry Lore in place of Sailing Lore and whose spells of water and ice instead deal void damage.\n\n---\n\n**Apparition Skills** Ocean Lore, Sailing Lore\n\n**Apparition Spells**\n\n**Cantrip** [Caustic Blast](/spell/caustic-blast-player-core)**1st** [Grim Tendrils](/spell/grim-tendrils-player-core)**2nd** [Acid Grip](/spell/acid-grip-player-core)**3rd** [Aqueous Orb](/spell/aqueous-orb-player-core)**4th** [Grasp Of The Deep](/spell/grasp-of-the-deep-rage-of-elements)**5th** [Wall Of Ice](/spell/wall-of-ice-player-core)**6th** [Frost Pillar](/spell/frost-pillar-rage-of-elements)**7th** [Hungry Depths](/spell/hungry-depths-rage-of-elements)**8th** [Arctic Rift](/spell/arctic-rift-player-core)**9th** [Implosion](/spell/implosion-player-core)\n\n**Vessel Spell** [Devouring Dark Form](/spell/devouring-dark-form-war-of-immortals)\n\n**Avatar** *Tentacles from the Dark* Speed 70 feet, swim Speed 70 feet\n\n**Melee** 1 grasping tentacles (reach 30 feet), **Damage** 6d10+6 bludgeoning plus Grab",
-      "traitLinks": [
-        {
-          "label": "animist",
-          "slug": "animist"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "war-of-immortals",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "animist",
-      "remaster",
-      "war-of-immortals"
-    ],
-    "sources": [
-      {
-        "name": "War of Immortals"
       }
     ],
     "modifiers": [],
@@ -11030,7 +10895,7 @@
     "systemVersion": "1.2.10",
     "name": "Medium",
     "slug": "medium-war-of-immortals",
-    "descr": "You are particularly good at acting as a conduit for spiritual energy and tend to associate more freely with a wide array of apparitions, though you tend not to form the deep bond with a single apparition that other animists often develop.\n\n**Invocation of Unity (1st):** The lines between your body and your apparition are blurry. You gain the [Relinquish Control](/feat/relinquish-control-war-of-immortals) feat.\n\n**Dual Invocation (9th):** You can build powerful bonds with multiple apparitions. You can select two of your attuned apparitions to be your primary apparitions. If you have the [Supreme Incarnation](/feat/supreme-incarnation-war-of-immortals) class feature, you choose which apparition's avatar form you manifest each time you cast the [Avatar](/spell/avatar-player-core) spell. The number of Focus Points in your focus pool is equal to the number of focus spells you have or the number of primary apparitions you are attuned to, whichever is higher (maximum 3).\n\n**Invocation of Synchronization (17th):** The line between your intentions and those of the apparition possessing you blurs, leaving you better able to support each other in the throes of combat. While you have Relinquished Control to an apparition, you gain the following additional benefits:\n\nOnce per round, you can attempt a Recall Knowledge check as a free action.All Strikes you make with a weapon or unarmed attack deal an additional 2 points of spirit damage.You gain resistance equal to half your level against all physical damage, but have weakness equal to your level to spirit damage.",
+    "descr": "You are particularly good at acting as a conduit for spiritual energy and tend to associate more freely with a wide array of apparitions, though you tend not to form the deep bond with a single apparition that other animists often develop.\n\n**Invocation of Unity (1st):** The lines between your body and your apparition are blurry. You gain the [Relinquish Control](/feat/relinquish-control-war-of-immortals) feat.\n\n**Dual Invocation (9th):** You can build powerful bonds with multiple apparitions. You can select two of your attuned apparitions to be your primary apparitions. If you have the [Supreme Incarnation](/feat/supreme-incarnation-war-of-immortals) class feature, you choose which apparition's avatar form you manifest each time you cast the Avatar spell. The number of Focus Points in your focus pool is equal to the number of focus spells you have or the number of primary apparitions you are attuned to, whichever is higher (maximum 3).\n\n**Invocation of Synchronization (17th):** The line between your intentions and those of the apparition possessing you blurs, leaving you better able to support each other in the throes of combat. While you have Relinquished Control to an apparition, you gain the following additional benefits:\n\nOnce per round, you can attempt a Recall Knowledge check as a free action.All Strikes you make with a weapon or unarmed attack deal an additional 2 points of spirit damage.You gain resistance equal to half your level against all physical damage, but have weakness equal to your level to spirit damage.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -11341,7 +11206,7 @@
     "systemVersion": "1.2.10",
     "name": "Monarch of the Fey Courts",
     "slug": "monarch-of-the-fey-courts-war-of-immortals",
-    "descr": "Monarchs of the fey courts make their homes near places with strong ties to the First World, or in places where nymphs once held sway. They are drawn to animists who blend an appreciation for art and nature's beauty with a ruler's ambition. Monarchs of fey courts are vain, capricious, and do not easily forgive slights or poor manners.\n\n---\n\n**Apparition Skills** Art Lore, Fey Lore\n\n**Apparition Spells**\n\n**Cantrip** [Tangle Vine](/spell/tangle-vine-player-core)**1st** [Charm](/spell/charm-player-core)**2nd** [Create Food](/spell/create-food-player-core)**3rd** [Enthrall](/spell/enthrall-player-core)**4th** [Suggestion](/spell/suggestion-player-core)**5th** [Hallucination](/spell/hallucination-player-core)**6th** [Dominate](/spell/dominate-player-core)**7th** [Mask Of Terror](/spell/mask-of-terror-player-core)**8th** [Uncontrollable Dance](/spell/uncontrollable-dance-player-core)**9th** [Unfathomable Song](/spell/unfathomable-song-player-core)\n\n**Vessel Spell** [Nymph'S Grace](/spell/nymph-s-grace-war-of-immortals)\n\n**Avatar** *Queen of the Winter Court* Speed 50 feet, fly Speed 50 feet, swim Speed 50 feet\n\n**Melee** 1 queen's caress (reach 15 feet, agile), **Damage** 6d10+6 mental\n\n**Ranged** 1 monarch's spite (mental, range 120 feet, versatile cold), **Damage** 6d6+6 mental",
+    "descr": "**Apparition Skills** Art Lore, Fey Lore\n\n**Apparition Spells**\n\n**Cantrip** [Tangle Vine](/spell/tangle-vine-player-core)\n\n**1st** [Charm](/spell/charm-player-core)\n\n**2nd** [Create Food](/spell/create-food-player-core)\n\n**3rd** [Enthrall](/spell/enthrall-player-core)\n\n**4th** [Suggestion](/spell/suggestion-player-core)\n\n**5th** [Hallucination](/spell/hallucination-player-core)\n\n**6th** [Dominate](/spell/dominate-player-core)\n\n**7th** [Mask Of Terror](/spell/mask-of-terror-player-core)\n\n**8th** [Uncontrollable Dance](/spell/uncontrollable-dance-player-core)\n\n**9th** [Unfathomable Song](/spell/unfathomable-song-player-core)\n\n**Vessel Spell** [Nymph'S Grace](/spell/nymph-s-grace-war-of-immortals)\n\n**Avatar** *Queen of the Winter Court* Speed 50 feet, fly Speed 50 feet, swim Speed 50 feet\n\n**Melee** 1 queen's caress (reach 15 feet, agile), **Damage** 6d10+6 mental\n\n**Ranged** 1 monarch's spite (mental, range 120 feet, versatile cold), **Damage** 6d6+6 mental",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -11352,7 +11217,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Monarchs of the fey courts make their homes near places with strong ties to the First World, or in places where nymphs once held sway. They are drawn to animists who blend an appreciation for art and nature's beauty with a ruler's ambition. Monarchs of fey courts are vain, capricious, and do not easily forgive slights or poor manners.\n\n---\n\n**Apparition Skills** Art Lore, Fey Lore\n\n**Apparition Spells**\n\n**Cantrip** [Tangle Vine](/spell/tangle-vine-player-core)**1st** [Charm](/spell/charm-player-core)**2nd** [Create Food](/spell/create-food-player-core)**3rd** [Enthrall](/spell/enthrall-player-core)**4th** [Suggestion](/spell/suggestion-player-core)**5th** [Hallucination](/spell/hallucination-player-core)**6th** [Dominate](/spell/dominate-player-core)**7th** [Mask Of Terror](/spell/mask-of-terror-player-core)**8th** [Uncontrollable Dance](/spell/uncontrollable-dance-player-core)**9th** [Unfathomable Song](/spell/unfathomable-song-player-core)\n\n**Vessel Spell** [Nymph'S Grace](/spell/nymph-s-grace-war-of-immortals)\n\n**Avatar** *Queen of the Winter Court* Speed 50 feet, fly Speed 50 feet, swim Speed 50 feet\n\n**Melee** 1 queen's caress (reach 15 feet, agile), **Damage** 6d10+6 mental\n\n**Ranged** 1 monarch's spite (mental, range 120 feet, versatile cold), **Damage** 6d6+6 mental",
+      "benefits": "**Apparition Skills** Art Lore, Fey Lore\n\n**Apparition Spells**\n\n**Cantrip** [Tangle Vine](/spell/tangle-vine-player-core)\n\n**1st** [Charm](/spell/charm-player-core)\n\n**2nd** [Create Food](/spell/create-food-player-core)\n\n**3rd** [Enthrall](/spell/enthrall-player-core)\n\n**4th** [Suggestion](/spell/suggestion-player-core)\n\n**5th** [Hallucination](/spell/hallucination-player-core)\n\n**6th** [Dominate](/spell/dominate-player-core)\n\n**7th** [Mask Of Terror](/spell/mask-of-terror-player-core)\n\n**8th** [Uncontrollable Dance](/spell/uncontrollable-dance-player-core)\n\n**9th** [Unfathomable Song](/spell/unfathomable-song-player-core)\n\n**Vessel Spell** [Nymph'S Grace](/spell/nymph-s-grace-war-of-immortals)\n\n**Avatar** *Queen of the Winter Court* Speed 50 feet, fly Speed 50 feet, swim Speed 50 feet\n\n**Melee** 1 queen's caress (reach 15 feet, agile), **Damage** 6d10+6 mental\n\n**Ranged** 1 monarch's spite (mental, range 120 feet, versatile cold), **Damage** 6d6+6 mental",
       "traitLinks": [
         {
           "label": "animist",
@@ -11372,7 +11237,8 @@
     ],
     "sources": [
       {
-        "name": "War of Immortals"
+        "name": "War of Immortals",
+        "page": 19
       }
     ],
     "modifiers": [],
@@ -11844,7 +11710,7 @@
     "systemVersion": "1.2.10",
     "name": "Mythic Casting",
     "slug": "mythic-casting-war-of-immortals",
-    "descr": "You can infuse mythic power directly into your spells to make them exceptionally potent. Spend a Mythic Point; if the next action you use is to Cast a Spell, use mythic proficiency to determine your spell attack rolls and save DC for that spell.\n\n---\n\n*Note:* PFS 6-09 allows for the action you use next to be a kineticist impulse, using your mythic proficiency instead of impulse attack rolls and save DC.",
+    "descr": "You can infuse mythic power directly into your spells to make them exceptionally potent. Spend a Mythic Point; if the next action you use is to Cast a Spell, use mythic proficiency to determine your spell attack rolls and save DC for that spell.",
     "data": {
       "level": 10,
       "rarity": "uncommon",
@@ -11856,7 +11722,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "You can infuse mythic power directly into your spells to make them exceptionally potent. Spend a Mythic Point; if the next action you use is to Cast a Spell, use mythic proficiency to determine your spell attack rolls and save DC for that spell.\n\n---\n\n*Note:* PFS 6-09 allows for the action you use next to be a kineticist impulse, using your mythic proficiency instead of impulse attack rolls and save DC.",
+      "benefits": "You can infuse mythic power directly into your spells to make them exceptionally potent. Spend a Mythic Point; if the next action you use is to Cast a Spell, use mythic proficiency to determine your spell attack rolls and save DC for that spell.",
       "actions": "one",
       "traitLinks": [
         {
@@ -12503,52 +12369,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "BBAF9349-3085-5EB9-883F-5EB2796291DF",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Once and Future",
-    "slug": "once-and-future-war-of-immortals",
-    "descr": "Though foul treachery might lay you low or dark magic still your heart, when the people cry out for you in desperate need, you shall rise to protect them. You can't die except due to old age as long as one of your knights is alive and within 30 feet; if your dying or [doomed](/condition/doomed-player-core) condition would increase to a high enough value to kill you, it doesn't increase, and any effect that would instantly kill you instead just reduces you to 0 Hit Points. The first time each year you would die for any reason other than old age, you instead return to life and consciousness with a number of Hit Points equal to twice your level and gain a Mythic Point. If you ever truly die and aren't returned to life within 1 year, you're reborn as a child into a new mortal body somewhere in the world where stories of your accomplishments are still told. You don't complete your journey along the River of Souls until all mortal memory of you has vanished.",
-    "data": {
-      "level": 20,
-      "rarity": "common",
-      "traits": [
-        "mythic"
-      ],
-      "prerequisites": "Prophesied Monarch Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "Though foul treachery might lay you low or dark magic still your heart, when the people cry out for you in desperate need, you shall rise to protect them. You can't die except due to old age as long as one of your knights is alive and within 30 feet; if your dying or doomed condition would increase to a high enough value to kill you, it doesn't increase, and any effect that would instantly kill you instead just reduces you to 0 Hit Points. The first time each year you would die for any reason other than old age, you instead return to life and consciousness with a number of Hit Points equal to twice your level and gain a Mythic Point. If you ever truly die and aren't returned to life within 1 year, you're reborn as a child into a new mortal body somewhere in the world where stories of your accomplishments are still told. You don't complete your journey along the River of Souls until all mortal memory of you has vanished.",
-      "traitLinks": [
-        {
-          "label": "mythic",
-          "slug": "mythic"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "war-of-immortals",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "mythic",
-      "remaster",
-      "war-of-immortals"
-    ],
-    "sources": [
-      {
-        "name": "War of Immortals",
-        "page": 138
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "1FC2495A-7E3A-5F2E-A15E-30A7CFC02B8D",
     "kind": "Feat",
     "system": "pf2e",
@@ -12588,51 +12408,6 @@
       {
         "name": "War of Immortals",
         "page": 108
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "D8A4D6D3-3914-5210-BB47-1B7163633632",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "One Life, Two Vessels",
-    "slug": "one-life-two-vessels-war-of-immortals",
-    "descr": "The minds of you and your companion are so intertwined that, so long as one of you lives, the other continues to exist in the living one's mind. If your united companion ever dies or is destroyed and it is within 30 feet of you, its consciousness is drawn into your mind, where it can communicate with you normally and remains there until your next daily preparations. During your next daily preparations, you can call upon your union to restore your companion to life again in a ritual that takes 1 hour. Your restored united companion returns whole-bodied, at their maximum Hit Point total, and cured of any afflictions that may have been afflicting it when it died.\n\nIf you would ever die or be destroyed and you are within 30 feet of your united companion, you consciousness flows into your companion for 3 days. During this time, you can [perform](/action/perform-player-core) actions as if you are your united companion using its abilities and characteristics for any actions you perform. After spending 3 days in this state, you are returned to life with a number of Hit Points equal to twice your level and regain a Mythic Point.\n\nIf you or your united companion die while sharing your body with the other's consciousness, you truly die, but if you are not returned to life within 1 year, you are both reincarnated as children (or in a similarly immature state) in a location near where you first became companions. Neither you nor your companion complete your journeys along the River of Souls, nor do you possess any knowledge of the other's reincarnated form. However, you both feel an inkling of your former connection, should you ever meet. If either of you are killed before you are together again as companions, the cycle of reincarnation is broken, and you can both die as normal.",
-    "data": {
-      "level": 20,
-      "rarity": "common",
-      "traits": [
-        "mythic"
-      ],
-      "prerequisites": "Beast Lord Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "The minds of you and your companion are so intertwined that, so long as one of you lives, the other continues to exist in the living one's mind. If your united companion ever dies or is destroyed and it is within 30 feet of you, its consciousness is drawn into your mind, where it can communicate with you normally and remains there until your next daily preparations. During your next daily preparations, you can call upon your union to restore your companion to life again in a ritual that takes 1 hour. Your restored united companion returns whole-bodied, at their maximum Hit Point total, and cured of any afflictions that may have been afflicting it when it died.\n\nIf you would ever die or be destroyed and you are within 30 feet of your united companion, you consciousness flows into your companion for 3 days. During this time, you can perform actions as if you are your united companion using its abilities and characteristics for any actions you perform. After spending 3 days in this state, you are returned to life with a number of Hit Points equal to twice your level and regain a Mythic Point.\n\nIf you or your united companion die while sharing your body with the other's consciousness, you truly die, but if you are not returned to life within 1 year, you are both reincarnated as children (or in a similarly immature state) in a location near where you first became companions. Neither you nor your companion complete your journeys along the River of Souls, nor do you possess any knowledge of the other's reincarnated form. However, you both feel an inkling of your former connection, should you ever meet. If either of you are killed before you are together again as companions, the cycle of reincarnation is broken, and you can both die as normal.",
-      "traitLinks": [
-        {
-          "label": "mythic",
-          "slug": "mythic"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "war-of-immortals",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "mythic",
-      "remaster",
-      "war-of-immortals"
-    ],
-    "sources": [
-      {
-        "name": "War of Immortals"
       }
     ],
     "modifiers": [],
@@ -12850,7 +12625,7 @@
     "systemVersion": "1.2.10",
     "name": "Pass Vengeful Judgment",
     "slug": "pass-vengeful-judgment-war-of-immortals",
-    "descr": "**Frequency** once per day\n\n**Requirements** Your hierophant invoked your judgment on their previous turn\n\n---\n\nTo prevent yourself from frivolously calling down the terrible power of divine wrath, you have vowed to do so only with the assent of your mortal hierophant. If your hierophant successfully Strikes a target, they can spend a single action to invoke your wrath. On your turn, you can then Pass Vengeful Judgment on the target, calling down a scouring pillar of divine energy that deals 20d10 spirit damage with a basic Fortitude save. You do not need to have line of effect to the target and it functions at any range. If one of your current domain spells can deal a type of damage other than spirit, you can choose to match this damage type (for instance, calling down a flaming pillar that deals fire damage if you have the [fire](/domain/fire) domain).\n\nIf you spend a Mythic Point as part of Passing your Vengeful Judgment, the blast extends into the heavens, scattering the clouds in a detonation visible to all creatures within a 10-mile radius as a show of wrath and a warning to those who would dare harm your followers or question your commandments. For the next month, you and your hierophant gain a +2 status bonus to Intimidation checks against creatures in the area.\n\nEffect: Pass Vengeful Judgment\n\n---\n\n**Special** If you have Font of Life or Death, you can choose for the damage type to be vitality (if you chose heal) or void (if you chose harm) when you use this ability.\n\n---\n\n*Note: A DC was not provided for this ability by Paizo. The button above uses the better of your class or spell DC.*",
+    "descr": "**Frequency** once per day\n\n**Requirements** Your hierophant invoked your judgment on their previous turn\n\n---\n\nTo prevent yourself from frivolously calling down the terrible power of divine wrath, you have vowed to do so only with the assent of your mortal hierophant. If your hierophant successfully Strikes a target, they can spend a single action to invoke your wrath. On your turn, you can then Pass Vengeful Judgment on the target, calling down a scouring pillar of divine energy that deals 20d10 spirit damage with a basic Fortitude save. You do not need to have line of effect to the target and it functions at any range. If one of your current domain spells can deal a type of damage other than spirit, you can choose to match this damage type (for instance, calling down a flaming pillar that deals fire damage if you have the [fire](/domain/fire) domain).\n\nIf you spend a Mythic Point as part of Passing your Vengeful Judgment, the blast extends into the heavens, scattering the clouds in a detonation visible to all creatures within a 10-mile radius as a show of wrath and a warning to those who would dare harm your followers or question your commandments. For the next month, you and your hierophant gain a +2 status bonus to Intimidation checks against creatures in the area.\n\n---\n\n**Special** If you have Font of Life or Death, you can choose for the damage type to be vitality (if you chose heal) or void (if you chose harm) when you use this ability.",
     "data": {
       "level": 18,
       "rarity": "rare",
@@ -12862,7 +12637,7 @@
       "frequency": "once per day",
       "requirements": "Your hierophant invoked your judgment on their previous turn",
       "trigger": "",
-      "benefits": "**Frequency** once per day\n\n**Requirements** Your hierophant invoked your judgment on their previous turn\n\n---\n\nTo prevent yourself from frivolously calling down the terrible power of divine wrath, you have vowed to do so only with the assent of your mortal hierophant. If your hierophant successfully Strikes a target, they can spend a single action to invoke your wrath. On your turn, you can then Pass Vengeful Judgment on the target, calling down a scouring pillar of divine energy that deals 20d10 spirit damage with a basic Fortitude save. You do not need to have line of effect to the target and it functions at any range. If one of your current domain spells can deal a type of damage other than spirit, you can choose to match this damage type (for instance, calling down a flaming pillar that deals fire damage if you have the [fire](/domain/fire) domain).\n\nIf you spend a Mythic Point as part of Passing your Vengeful Judgment, the blast extends into the heavens, scattering the clouds in a detonation visible to all creatures within a 10-mile radius as a show of wrath and a warning to those who would dare harm your followers or question your commandments. For the next month, you and your hierophant gain a +2 status bonus to Intimidation checks against creatures in the area.\n\nEffect: Pass Vengeful Judgment\n\n---\n\n**Special** If you have Font of Life or Death, you can choose for the damage type to be vitality (if you chose heal) or void (if you chose harm) when you use this ability.\n\n---\n\n*Note: A DC was not provided for this ability by Paizo. The button above uses the better of your class or spell DC.*",
+      "benefits": "**Frequency** once per day\n\n**Requirements** Your hierophant invoked your judgment on their previous turn\n\n---\n\nTo prevent yourself from frivolously calling down the terrible power of divine wrath, you have vowed to do so only with the assent of your mortal hierophant. If your hierophant successfully Strikes a target, they can spend a single action to invoke your wrath. On your turn, you can then Pass Vengeful Judgment on the target, calling down a scouring pillar of divine energy that deals 20d10 spirit damage with a basic Fortitude save. You do not need to have line of effect to the target and it functions at any range. If one of your current domain spells can deal a type of damage other than spirit, you can choose to match this damage type (for instance, calling down a flaming pillar that deals fire damage if you have the [fire](/domain/fire) domain).\n\nIf you spend a Mythic Point as part of Passing your Vengeful Judgment, the blast extends into the heavens, scattering the clouds in a detonation visible to all creatures within a 10-mile radius as a show of wrath and a warning to those who would dare harm your followers or question your commandments. For the next month, you and your hierophant gain a +2 status bonus to Intimidation checks against creatures in the area.\n\n---\n\n**Special** If you have Font of Life or Death, you can choose for the damage type to be vitality (if you chose heal) or void (if you chose harm) when you use this ability.",
       "actions": "one",
       "traitLinks": [
         {
@@ -12889,7 +12664,7 @@
     "sources": [
       {
         "name": "War of Immortals",
-        "page": 133
+        "page": 132
       }
     ],
     "modifiers": [],
@@ -13398,7 +13173,7 @@
     "systemVersion": "1.2.10",
     "name": "Proteankin",
     "slug": "proteankin-war-of-immortals",
-    "descr": "Your blood bubbles with the roiling quintessence of the Maelstrom, the infinite sea of primal chaos that long ago spawned the other Outer Planes. You gain resistance to a single damage type equal to half your level; at the beginning of each day, determine randomly whether this resistance applies to acid, electricity, or sonic damage. You also gain a +1 circumstance bonus to saving throws against effects that would cause you to gain the [controlled](/condition/controlled-player-core) condition.",
+    "descr": "You gain resistance to a single damage type equal to half your level; at the beginning of each day, determine randomly whether this resistance applies to acid, electricity, or sonic damage. You also gain a +1 circumstance bonus to saving throws against effects that would cause you to gain the [controlled](/condition/controlled-player-core) condition.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -13410,7 +13185,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Your blood bubbles with the roiling quintessence of the Maelstrom, the infinite sea of primal chaos that long ago spawned the other Outer Planes. You gain resistance to a single damage type equal to half your level; at the beginning of each day, determine randomly whether this resistance applies to acid, electricity, or sonic damage. You also gain a +1 circumstance bonus to saving throws against effects that would cause you to gain the controlled condition.",
+      "benefits": "You gain resistance to a single damage type equal to half your level; at the beginning of each day, determine randomly whether this resistance applies to acid, electricity, or sonic damage. You also gain a +1 circumstance bonus to saving throws against effects that would cause you to gain the controlled condition.",
       "traitLinks": [
         {
           "label": "lineage",
@@ -13436,7 +13211,7 @@
     "sources": [
       {
         "name": "War of Immortals",
-        "page": 54
+        "page": 53
       }
     ],
     "modifiers": [],
@@ -13885,7 +13660,7 @@
     "systemVersion": "1.2.10",
     "name": "Rebellious Existence",
     "slug": "rebellious-existence-war-of-immortals",
-    "descr": "You have tied yourself so absolutely to the cause of liberty that your very existence is an act of rebellion. You ignore any mental effects without the [fear](/trait/fear) trait that would rob you of your agency (for example, on a failed save against [Charm](/spell/charm-player-core) you would still be able to take hostile actions, and against [Laughing Fit](/spell/laughing-fit-player-core) you would still be able to take reactions but would remain [Slowed](/condition/slowed-player-core), but on a critical failure against [Fear](/spell/fear-player-core) you would still be [Fleeing](/condition/fleeing-player-core) because it's a fear effect).\n\nAdditionally, you are immune to effects that would imprison your soul (such as [Seize Soul](/spell/seize-soul-player-core), or a Final Blade).",
+    "descr": "You have tied yourself so absolutely to the cause of liberty that your very existence is an act of rebellion. You ignore any mental effects without the [fear](/trait/fear) trait that would rob you of your agency (for example, on a failed save against [Charm](/spell/charm-player-core) you would still be able to take hostile actions, and against [Laughing Fit](/spell/laughing-fit-player-core) you would still be able to take reactions but would remain [Slowed](/condition/slowed-player-core), but on a critical failure against [Fear](/spell/fear-player-core) you would still be [Fleeing](/condition/fleeing-player-core) because it's a fear effect).\n\nAdditionally, you are immune to effects that would imprison your soul (such as [Seize Soul](/spell/seize-soul-player-core)).",
     "data": {
       "level": 18,
       "rarity": "common",
@@ -13896,7 +13671,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "You have tied yourself so absolutely to the cause of liberty that your very existence is an act of rebellion. You ignore any mental effects without the fear trait that would rob you of your agency (for example, on a failed save against Charm you would still be able to take hostile actions, and against Laughing Fit you would still be able to take reactions but would remain Slowed, but on a critical failure against Fear you would still be Fleeing because it's a fear effect).\n\nAdditionally, you are immune to effects that would imprison your soul (such as Seize Soul, or a Final Blade).",
+      "benefits": "You have tied yourself so absolutely to the cause of liberty that your very existence is an act of rebellion. You ignore any mental effects without the fear trait that would rob you of your agency (for example, on a failed save against Charm you would still be able to take hostile actions, and against Laughing Fit you would still be able to take reactions but would remain Slowed, but on a critical failure against Fear you would still be Fleeing because it's a fear effect).\n\nAdditionally, you are immune to effects that would imprison your soul (such as Seize Soul).",
       "traitLinks": [
         {
           "label": "mythic",
@@ -13917,7 +13692,7 @@
     "sources": [
       {
         "name": "War of Immortals",
-        "page": 126
+        "page": 125
       }
     ],
     "modifiers": [],
@@ -16588,7 +16363,7 @@
     "systemVersion": "1.2.10",
     "name": "Spiritual Expansion Spell",
     "slug": "spiritual-expansion-spell-war-of-immortals",
-    "descr": "Your apparitions manifest to scatter the energy of your spell. If the next action you use is to Cast a Spell that has an area of a burst, cone, or line and does not have a duration, increase the area of that spell. Add 5 feet to the radius of a burst that normally has a radius of at least 10 feet (a burst with a smaller radius is not affected). Add 5 feet to the length of a cone or line that is normally 15 feet long or smaller, and add 10 feet to the length of a larger cone or line.\n\nYou can also use this feat to increase the radius of an emanation spell with a duration by 5 feet by dedicating your primary apparition to maintaining the spellshape; dedicating the apparition to the spell prevents you from using the apparition's vessel spell, apparition skills, or [Avatar](/spell/avatar-player-core) form for the duration of the modified spell.",
+    "descr": "Your apparitions manifest to scatter the energy of your spell. If the next action you use is to Cast a Spell that has an area of a burst, cone, or line and does not have a duration, increase the area of that spell. Add 5 feet to the radius of a burst that normally has a radius of at least 10 feet (a burst with a smaller radius is not affected). Add 5 feet to the length of a cone or line that is normally 15 feet long or smaller, and add 10 feet to the length of a larger cone or line.\n\nYou can also use this feat to increase the radius of an emanation spell with a duration by 5 feet by dedicating your primary apparition to maintaining the spellshape; dedicating the apparition to the spell prevents you from using the apparition's vessel spell, apparition skills, or Avatar form for the duration of the modified spell.",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -17409,7 +17184,7 @@
     "systemVersion": "1.2.10",
     "name": "Supreme Incarnation",
     "slug": "supreme-incarnation-war-of-immortals",
-    "descr": "You become a nexus between the mortal and spiritual realms through which your apparition can embody its full might. You gain a 10th-rank apparition spell slot. In addition to heightened versions of your apparition spells, you can use this slot to cast [Avatar](/spell/avatar-player-core). When you cast *avatar* in this way, you do not become an avatar of a deity; rather, your primary attuned apparition incarnates itself using your body, transforming you into the avatar described in your primary attuned apparition's entry.",
+    "descr": "You become a nexus between the mortal and spiritual realms through which your apparition can embody its full might. You gain a 10th-rank apparition spell slot. In addition to heightened versions of your apparition spells, you can use this slot to cast Avatar. When you cast *avatar* in this way, you do not become an avatar of a deity; rather, your primary attuned apparition incarnates itself using your body, transforming you into the avatar described in your primary attuned apparition's entry.",
     "data": {
       "level": 19,
       "rarity": "common",

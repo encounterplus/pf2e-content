@@ -66,72 +66,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "2D0A652C-E55B-5684-B329-9C3DFCD0451C",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: In Lightning, Life",
-    "slug": "effect-in-lightning-life-rival-academies",
-    "descr": "Granted by [In Lightning, Life](/feat/in-lightning-life-rival-academies)\n\nYou gain temporary Hit Points.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "rival-academies",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "rival-academies"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Rival Academies"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "71F431AD-3E9E-5B7F-8EC3-DBC8B9F901AE",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Lepidstadt Surgeon Dedication (Stop Bleeding)",
-    "slug": "effect-lepidstadt-surgeon-dedication-stop-bleeding-rival-academies",
-    "descr": "Granted by [Lepidstadt Surgeon Dedication](/feat/lepidstadt-surgeon-dedication-rival-academies)\n\nYou roll your flat check to recover from persistent bleed damage twice and take the better result.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": -1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "rival-academies",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "rival-academies"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Rival Academies"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "DF1E820F-0C69-53C0-8C24-B080FA584250",
     "kind": "StatusEffect",
     "system": "pf2e",
@@ -139,105 +73,6 @@
     "name": "Effect: Offer Story",
     "slug": "effect-offer-story-rival-academies",
     "descr": "Granted by [Offer Story](/action/offer-story-rival-academies)\n\nYou gain a +1 status bonus to AC and Will saves.\n\nIf the origin has [Illuminating Stories](/feat/illuminating-stories-rival-academies), then you can choose to gain a status bonus on skill checks to Recall Knowledge instead.\n\nIf the origin has [Raging Stories](/feat/raging-stories-rival-academies), you can choose to deal additional fire damage with your melee Strikes instead.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "rival-academies",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "rival-academies"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Rival Academies"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "FED6472D-A6CC-5D3B-B989-88C4C48B64A9",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Rod of Rule",
-    "slug": "effect-rod-of-rule-rival-academies",
-    "descr": "Granted by [Rod Of Rule](/feat/rod-of-rule-rival-academies)\n\nYou take –2 circumstance penalty to saves against any of the origin's curriculum or sin spells.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "rival-academies",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "rival-academies"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Rival Academies"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "60522758-2712-50CA-A78C-652DB09A3E18",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Ruthless Orator",
-    "slug": "effect-ruthless-orator-rival-academies",
-    "descr": "Granted by [Ruthless Orator](/feat/ruthless-orator-rival-academies)\n\nAny [hostile](/condition/hostile-player-core) creatures within 20 feet take a –2 circumstance penalty to attack rolls and spell attack rolls that target you.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "rival-academies",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "rival-academies"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Rival Academies"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "40D3373F-28D4-5780-B3C3-439965BDFA24",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Ruthless Orator (Enemy)",
-    "slug": "effect-ruthless-orator-enemy-rival-academies",
-    "descr": "Granted by [Ruthless Orator](/feat/ruthless-orator-rival-academies)\n\nYou take a -2 circumstance penalty to attack rolls and spell attack rolls against the origin.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -495,39 +330,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "1B07330D-7CAE-5E4F-8EC9-45054BE1AF6C",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Spell Effect: Domora's Defense",
-    "slug": "spell-effect-domora-s-defense-rival-academies",
-    "descr": "Granted by [Domora'S Defense](/spell/domora-s-defense-rival-academies)\n\nYou gain a +1 circumstance bonus to AC and fire resistance 5.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "rival-academies",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "rival-academies"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Rival Academies"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "5843C43A-A28A-5696-8849-665AF19E45CB",
     "kind": "StatusEffect",
     "system": "pf2e",
@@ -535,72 +337,6 @@
     "name": "Spell Effect: Halcyon Mists",
     "slug": "spell-effect-halcyon-mists-rival-academies",
     "descr": "Granted by [Halcyon Mists](/spell/halcyon-mists-rival-academies)\n\nYou gain temporary Hit Points and become concealed.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "rival-academies",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "rival-academies"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Rival Academies"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "86B08BE8-F6D5-5BDD-BD3F-57245C3BDEBE",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Spell Effect: Ibex's Harvests",
-    "slug": "spell-effect-ibex-s-harvests-rival-academies",
-    "descr": "Granted by [Ibex'S Harvest](/spell/ibex-s-harvest-rival-academies)\n\nYou gain temporary Hit Points.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "rival-academies",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "rival-academies"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Rival Academies"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "61106848-D9F1-56BA-9809-001237D0E3E6",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Spell Effect: Kgalaserke's Axes",
-    "slug": "spell-effect-kgalaserke-s-axes-rival-academies",
-    "descr": "Granted by [Kgalaserke'S Axes](/spell/kgalaserke-s-axes-rival-academies)\n\nYou gain a +1 status bonus to attack rolls or a +2 circumstance bonus to damage against a creature that damaged you.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -898,39 +634,6 @@
     "name": "Stance: Reflective Ripple Stance",
     "slug": "stance-reflective-ripple-stance-rival-academies",
     "descr": "You can make flowing wave attacks that deal 1d6 bludgeoning damage. They are in the brawling group and have the agile, disarm, finesse, nonlethal, trip, unarmed, and [water](/trait/water) traits.\n\nWhile in Reflective Ripple Stance, you gain a +1 circumstance bonus to Athletics checks to [Disarm](/action/disarm-player-core), [Swim](/action/swim-player-core), or [Trip](/action/trip-player-core), and you gain a +2 circumstance bonus to your Reflex DC to avoid being Disarmed and Tripped.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": -1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "rival-academies",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "rival-academies"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Rival Academies"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "CA1431B6-2A34-59A1-BB7F-218373B27025",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Stance: Stunt Performer Stance",
-    "slug": "stance-stunt-performer-stance-rival-academies",
-    "descr": "Granted by [Stunt Performer Stance](/feat/stunt-performer-stance-rival-academies)\n\nYou gain a +2 circumstance bonus to Reflex saving throws and skill checks to Escape, as well as resistance 2 to all physical damage.",
     "data": {
       "rarity": "common",
       "traits": [],

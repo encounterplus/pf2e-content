@@ -178,7 +178,7 @@
     "systemVersion": "1.2.10",
     "name": "Adjustment",
     "slug": "adjustment",
-    "descr": "Items with this trait are intended to alter existing pieces of equipment, typically armors, shields, and weapons. The given item will note which type of equipment it modifies. An adjustment that modifies armor can't modify [explorer's clothing](/item/explorer-s-clothing-player-core). A piece of equipment can only be affected by a single adjustment at a time. Unless otherwise noted, adding or removing an adjustment requires using a 10-minute activity and a repair kit.",
+    "descr": "Items with this trait are intended to alter existing pieces of equipment: typically armor, shields, and weapons. The item's description notes which type of equipment it modifies. An adjustment that modifies armor can modify unarmored defense attire only if specified in its description. A piece of equipment can have one adjustment at a time unless noted otherwise. Adding or removing an adjustment normally requires using a 10-minute activity and a [repair toolkit](/item/repair-toolkit-player-core).",
     "data": {
       "type": "equipment",
       "rarity": "common",
@@ -204,9 +204,8 @@
     ],
     "sources": [
       {
-        "name": "The Mwangi Expanse",
-        "page": 308,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=380"
+        "name": "Treasure Vault (Remastered)",
+        "page": 216
       }
     ],
     "modifiers": [],
@@ -330,7 +329,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archives (Remastered)",
+        "name": "Dark Archive (Remastered)",
         "page": 218,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=896"
       }
@@ -346,7 +345,7 @@
     "systemVersion": "1.2.10",
     "name": "Agathion",
     "slug": "agathion",
-    "descr": "This family of animal-featured celestials is native to the plane of Nirvana. Most agathions are [holy](/trait/holy), have darkvision, and have a [weakness](/rule/weakness-rules-2317) to [unholy](/trait/unholy).",
+    "descr": "Most agathions are [holy](/trait/holy), have darkvision, and have a [weakness](/rule/weakness-rules-2317) to [unholy](/trait/unholy).",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -465,6 +464,10 @@
         "name": "Player Core",
         "page": 452,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=527"
+      },
+      {
+        "name": "GM Core",
+        "page": 173
       }
     ],
     "modifiers": [],
@@ -613,7 +616,7 @@
     "systemVersion": "1.2.10",
     "name": "Amp",
     "slug": "amp",
-    "descr": "An amp is a special thoughtform that modifies the properties of your psi cantrips. Psi cantrips each have their own amp, and feats with the amp trait provide different amps you can apply to psi cantrips in place of their normal amps.",
+    "descr": "Amps are special thoughtforms that modify the properties of your [psi cantrips](/feat/psi-cantrips-and-amps-dark-archive). You can apply an amp only to a psi cantrip, spending 1 [Focus Point](/rule/focus-spells-rules-2228) as a [free action](/rule/free-actions-rules-2024). If the next action you take is to cast a psi cantrip, you gain its amped effects. The singular focus required to amp a psi cantrip means that unless otherwise noted, you can apply only one amp to a given psi cantrip, and you can't apply both an amp and a [spellshape](/trait/spellshape) ability to a cantrip at the same time. If both an amp and the amped cantrip deal damage of the same type, combine their damage for the purpose of [resistances](/rule/resistance-rules-2318) and [weaknesses](/rule/weakness-rules-2317). Feats with the amp trait provide different amps you can apply to psi cantrips in place of their normal amps. If an amp has its own effect, its rank is the same as the amped cantrip's.\n\n**Amp Heightened** Many amps have [heightened](/rule/heightened-spells-rules-2225) entries similar to spells. Add the amp's heightened effects when you cast the cantrip at that rank or higher. These are in addition to any heightened effects of the cantrip, though some adjust the cantrip's normal heightened entry (typically in the case of damage increases).",
     "data": {
       "type": "class-specific",
       "rarity": "common",
@@ -639,9 +642,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archives (Remastered)",
-        "page": 218,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=897"
+        "name": "Dark Archive (Remastered)",
+        "page": 13
       }
     ],
     "modifiers": [],
@@ -684,48 +686,6 @@
         "name": "Player Core",
         "page": 452,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=529"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "58241853-8B84-568E-8510-29A2C4EBA480",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Angel",
-    "slug": "angel",
-    "descr": "This family of celestials is native to the plane of Nirvana.",
-    "data": {
-      "type": "monster",
-      "rarity": "common",
-      "traits": [],
-      "code": "angel",
-      "aonGroups": [
-        "Monster"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Monster"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "monster",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core",
-        "page": 452,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=530"
       }
     ],
     "modifiers": [],
@@ -1108,48 +1068,6 @@
         "name": "Player Core",
         "page": 452,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=536"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "90D804C0-B225-5686-BEB7-7EFB3915457F",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Ardande",
-    "slug": "ardande",
-    "descr": "Ardandes are planar scions descended from kizidhar and other beings of elemental wood.",
-    "data": {
-      "type": "ancestry",
-      "rarity": "common",
-      "traits": [],
-      "code": "ardande",
-      "aonGroups": [
-        "Ancestry"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Ancestry"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "ancestry",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Rage of Elements",
-        "page": 235,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=498"
       }
     ],
     "modifiers": [],
@@ -1621,48 +1539,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "EF3D9E99-423F-57C3-84DE-2146F384FC45",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Azata",
-    "slug": "azata",
-    "descr": "This family of celestials is native to Elysium.",
-    "data": {
-      "type": "monster",
-      "rarity": "common",
-      "traits": [],
-      "code": "azata",
-      "aonGroups": [
-        "Monster"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Monster"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "monster",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core",
-        "page": 453,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=543"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "0B845261-1A9D-5EDE-B633-4B9D57A111EE",
     "kind": "Trait",
     "system": "pf2e",
@@ -1996,48 +1872,6 @@
         "name": "Player Core",
         "page": 453,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=548"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "7533AAFC-0101-5689-8E58-66D8C8BAA6E6",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Bottled Breath",
-    "slug": "bottled-breath",
-    "descr": "Bottles of breath are enchanted bottles of cloud and mist, first developed by the denizens of the Plane of Air. You can Activate an item with the bottled breath trait as you inhale it or cause another creature to inhale it. You can make another creature inhale bottled breath only if that creature is within reach and willing or so helpless that it can't resist. You usually need only one hand to consume a bottled breath or make another creature inhale it.\n\n The bottled breath is held in a user's lungs, and its effects last as long as the user holds its breath. This is typically a maximum number of rounds equal to 5 + its Constitution modifier, but this time can be reduced due to the creature's actions or it taking damage, or extended by abilities that increase the amount of time a creature can hold its breath.\n\n Some bottled breath consumables have a special effect when you exhale them. Since you're exhaling the breath, doing this expends the item.",
-    "data": {
-      "type": "equipment",
-      "rarity": "common",
-      "traits": [],
-      "code": "bottled-breath",
-      "aonGroups": [
-        "Equipment"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Equipment"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "equipment",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Rage of Elements",
-        "page": 75,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=499"
       }
     ],
     "modifiers": [],
@@ -2513,91 +2347,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "6B141EF5-D008-57AC-82FE-C5D4690B8744",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Celestial",
-    "slug": "celestial",
-    "descr": "Creatures that hail from or have a strong connection to the holy planes are called celestials. Celestials can survive the basic environmental effects of planes in the Outer Sphere.",
-    "data": {
-      "type": "creature",
-      "rarity": "common",
-      "traits": [],
-      "code": "celestial",
-      "aonGroups": [
-        "Creature Type"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Creature Type"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "creature",
-      "creature-type",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core",
-        "page": 453,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=551"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "6636683B-9F33-582E-B547-6A398F989153",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Censer",
-    "slug": "censer",
-    "descr": "An item with the censer trait must be filled with incense to Activate it, which ignites the incense and causes the censer to exude a cloud of smoke. The smoke creates an aura in an emanation from the censer's square. The smoke lasts for 1 minute but is immediately dispersed by a strong wind (ending the activation) or if you Dismiss the activation to snuff out the incense. Unless specifically noted otherwise, the smoke from a censer isn't thick enough to make creatures [concealed](/condition/concealed-player-core), and you can choose to be immune to the smoke of any censer you Activate. You must be holding a censer to Activate it, but if you Release the censer, the incense continues to burn from the censer's location.\n\n A magical censer requires incense, as noted in its activation, which can be purchased in most settlements. You can use an alchemical or magical incense item for this purpose, but the magic of the censer overwhelms the incense and negates any other magical or alchemical properties it has. You can typically use the censer without activating it to burn incense as though it were a mundane censer.",
-    "data": {
-      "type": "equipment",
-      "rarity": "common",
-      "traits": [],
-      "code": "censer",
-      "aonGroups": [
-        "Equipment"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Equipment"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "equipment",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Rage of Elements",
-        "page": 123,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=500"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "9D1B57C4-D49B-54A5-B0F9-7A762D239716",
     "kind": "Trait",
     "system": "pf2e",
@@ -2730,55 +2479,13 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "24B0E5D9-5C4A-5AC7-9552-BEB495824D7F",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Charau-ka",
-    "slug": "charau-ka",
-    "descr": "Mandrill-like humanoids that are brutal warriors. Many charau-ka live in Usaro.",
-    "data": {
-      "type": "monster",
-      "rarity": "common",
-      "traits": [],
-      "code": "charau-ka",
-      "aonGroups": [
-        "Monster"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Monster"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "monster",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "The Mwangi Expanse",
-        "page": 308,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=263"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "31D6536D-AD5A-53D4-842A-7C8D6BE81C09",
     "kind": "Trait",
     "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Class",
     "slug": "class",
-    "descr": "Archetypes with the class trait fundamentally diverge from your class's specialties but still fit within the theme of your class.\n\n You can select a class archetype only if your class meets the criteria listed in the archetype's prerequisites. Class archetypes always alter or replace some of a class's static class features in addition to any new feats they offer.\n\n It might be possible to take a class archetype at 1st level if it alters or replaces some of the class's initial class features. The 1st-level ability is presented much like a class feature and includes the class archetype's prerequisites and rules on how it changes your class. If you select this ability, you must take that archetype's dedication feat at 2nd level, and you proceed normally afterward. You can never have more than one class archetype.",
+    "descr": "[Class archetypes](/rule/special-archetypes-rules-2133) modify your class's abilities as soon as 1st level but require that you take their [dedication feat](/rule/dedication-details-rules-2128) at 2nd level. You can never have more than one class archetype.",
     "data": {
       "type": "feat",
       "rarity": "common",
@@ -2804,9 +2511,8 @@
     ],
     "sources": [
       {
-        "name": "Secrets of Magic",
-        "page": 193,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=397"
+        "name": "Battlecry!",
+        "page": 51
       }
     ],
     "modifiers": [],
@@ -3081,7 +2787,7 @@
     "systemVersion": "1.2.10",
     "name": "Combination",
     "slug": "combination",
-    "descr": "Combination weapons combine the functionality of melee weapons and ranged weapons in unique or unusual ways. A combination weapon has a ranged form or usage and a melee weapon form or usage. The combination weapons table lists the ranged weapon statistics first and the melee weapon statistics indented beneath, just above the ammunition. Switching between the melee weapon usage and the ranged weapon usage requires an [Interact](/action/interact-player-core) action. However, if your last action was a successful melee Strike against a foe using a combination weapon, you can make a ranged Strike with the combination weapon against that foe without fully switching to the ranged weapon usage, firing the ranged weapon just as you hit with the melee attack. In this case, the combination weapon returns to its melee usage after the ranged weapon Strike.\n\n Since a combination weapon is one weapon with two usages, both usages share any fundamental runes. You can put a property rune on a combination weapon as long as it's appropriate for either of the two usages, but if only one of the usages meets the property rune's requirements, the effects of the property rune only apply for that usage. For instance, a _[vorpal](/item/vorpal-gm-core) [axe musket](/item/axe-musket-guns-and-gears-remastered)_ only applies the _vorpal_ property rune when you're using it as an axe. Due to their complexity, combination weapons can't have another weapon, such as a [bayonet](/item/bayonet-guns-and-gears-remastered) or [reinforced stock](/item/reinforced-stock-guns-and-gears-remastered), attached to them.",
+    "descr": "Combination weapons combine the functionality of melee weapons and ranged weapons in unique or unusual ways. A combination weapon has a ranged form or usage and a melee weapon form or usage. The combination weapons table lists the ranged weapon statistics first and the melee weapon statistics indented beneath, just above the ammunition. Switching between the melee weapon usage and the ranged weapon usage requires an [Interact](/action/interact-player-core) action. However, if your last action was a successful melee Strike against a foe using a combination weapon, you can make a ranged Strike with the combination weapon against that foe without fully switching to the ranged weapon usage, firing the ranged weapon just as you hit with the melee attack. In this case, the combination weapon returns to its melee usage after the ranged weapon Strike.\n\n Since a combination weapon is one weapon with two usages, both usages share any fundamental runes. You can put a property rune on a combination weapon as long as it's appropriate for either of the two usages, but if only one of the usages meets the property rune's requirements, the effects of the property rune only apply for that usage. For instance, a _[vorpal](/item/vorpal-gm-core) axe musket_ only applies the _vorpal_ property rune when you're using it as an axe. Due to their complexity, combination weapons can't have another weapon, such as a [bayonet](/item/bayonet-guns-and-gears-remastered) or [reinforced stock](/item/reinforced-stock-guns-and-gears-remastered), attached to them.",
     "data": {
       "type": "weapon",
       "rarity": "common",
@@ -3285,48 +2991,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "A55B979A-23F0-597D-9170-107615374CCD",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Composite",
-    "slug": "composite",
-    "descr": "A composite impulse combines multiple elements. You can gain an impulse with the composite trait only if your kinetic elements include all the elements listed in the impulse's traits.",
-    "data": {
-      "type": "class-specific",
-      "rarity": "common",
-      "traits": [],
-      "code": "composite",
-      "aonGroups": [
-        "Class-Specific"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Class-Specific"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "class-specific",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Rage of Elements",
-        "page": 15,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=501"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "CB135741-9B7E-57C7-9A60-A269EA77C3F1",
     "kind": "Trait",
     "system": "pf2e",
@@ -3501,7 +3165,7 @@
     "systemVersion": "1.2.10",
     "name": "Conrasu",
     "slug": "conrasu",
-    "descr": "A people that are made of cosmic force given consciousness and housed within unique exoskeletons. Conrasus craft and use these weapons.",
+    "descr": "A people that are made of cosmic force given consciousness and housed within unique exoskeletons.\n\nA weapon with this trait is created and used by conrasu.",
     "data": {
       "type": "ancestry",
       "rarity": "common",
@@ -3530,9 +3194,12 @@
     ],
     "sources": [
       {
-        "name": "Ancestry Guide",
-        "page": 138,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=343"
+        "name": "Dark Archive (Remastered)",
+        "page": 219
+      },
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 217
       }
     ],
     "modifiers": [],
@@ -3741,9 +3408,8 @@
     ],
     "sources": [
       {
-        "name": "Secrets of Magic",
-        "page": 252,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=385"
+        "name": "Impossible Magic",
+        "page": 251
       }
     ],
     "modifiers": [],
@@ -3783,9 +3449,8 @@
     ],
     "sources": [
       {
-        "name": "Legends",
-        "page": 10,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=329"
+        "name": "Dark Archive (Remastered)",
+        "page": 219
       }
     ],
     "modifiers": [],
@@ -3919,48 +3584,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "E489DF4F-C61F-5296-A7EC-551ED2C4356F",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Daemon",
-    "slug": "daemon",
-    "descr": "A family of fiends from Abaddon.",
-    "data": {
-      "type": "monster",
-      "rarity": "common",
-      "traits": [],
-      "code": "daemon",
-      "aonGroups": [
-        "Monster"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Monster"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "monster",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core",
-        "page": 454,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=568"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "395A7527-B502-54FF-BD3D-DB99EDE792DF",
     "kind": "Trait",
     "system": "pf2e",
@@ -3996,48 +3619,6 @@
         "name": "Player Core",
         "page": 454,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=569"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "FC88C9E2-977B-5888-BA81-47700813C32A",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Darvakka",
-    "slug": "darvakka",
-    "descr": "Entropic undead creatures twisted by the Netherworld and the Void.",
-    "data": {
-      "type": "monster",
-      "rarity": "common",
-      "traits": [],
-      "code": "darvakka",
-      "aonGroups": [
-        "Monster"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Monster"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "monster",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Monster Core 2",
-        "page": 364,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=875"
       }
     ],
     "modifiers": [],
@@ -4205,55 +3786,13 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "7679B48A-BE79-59BF-BCE6-1142012AEBCC",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Demon",
-    "slug": "demon",
-    "descr": "A family of sinful fiends from the Outer Rifts.",
-    "data": {
-      "type": "monster",
-      "rarity": "common",
-      "traits": [],
-      "code": "demon",
-      "aonGroups": [
-        "Monster"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Monster"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "monster",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core",
-        "page": 455,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=573"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "55D42CED-02E5-5DF4-9D24-7E12D88B0F1E",
     "kind": "Trait",
     "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Dero",
     "slug": "dero",
-    "descr": "This family of humanoids are the descendants of fey creatures that fell into darkness and confusion after being abandoned in the Darklands. They are immune to confusion and vulnerable to sunlight.",
+    "descr": "This family of humanoids are the descendants of fey creatures. They are immune to confusion and vulnerable to sunlight.",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -4405,7 +3944,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archives (Remastered)",
+        "name": "Dark Archive (Remastered)",
         "page": 219,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=898"
       }
@@ -4634,7 +4173,7 @@
     "systemVersion": "1.2.10",
     "name": "Div",
     "slug": "div",
-    "descr": "Divs are a family of fiends spawned from the spirits of evil genies within the desolation of Abaddon. Most divs are neutral evil. They typically have greater darkvision and weakness to cold iron and good damage.",
+    "descr": "**Creatures by Level** [Doru](/creature/doru-monster-core-2), [Aghash](/creature/aghash-monster-core-2), [Pairaka](/creature/pairaka-monster-core-2), [Sepid](/creature/sepid-monster-core-2)",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -4660,9 +4199,20 @@
     ],
     "sources": [
       {
-        "name": "Bestiary 3",
-        "page": 308,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=351"
+        "name": "Monster Core 2",
+        "page": 110
+      },
+      {
+        "name": "Monster Core 2",
+        "page": 111
+      },
+      {
+        "name": "Monster Core 2",
+        "page": 112
+      },
+      {
+        "name": "Monster Core 2",
+        "page": 113
       }
     ],
     "modifiers": [],
@@ -4877,49 +4427,6 @@
         "name": "Player Core 2",
         "page": 317,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=794"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "D81BEEEC-24BE-588C-A744-06819B795947",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Dream",
-    "slug": "dream",
-    "descr": "Creatures native to the Dimension of Dreams can possess a diverse array of abilities, although those associated with the nightmare realm of Leng are almost always unholy and immune to that realm’s freezing temperatures.",
-    "data": {
-      "type": "creature",
-      "rarity": "common",
-      "traits": [],
-      "code": "dream",
-      "aonGroups": [
-        "Creature Type"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Creature Type"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "creature",
-      "creature-type",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "GM Core",
-        "page": 328,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=582"
       }
     ],
     "modifiers": [],
@@ -5145,6 +4652,10 @@
         "name": "Player Core",
         "page": 455,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=585"
+      },
+      {
+        "name": "GM Core",
+        "page": 173
       }
     ],
     "modifiers": [],
@@ -5491,7 +5002,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archives (Remastered)",
+        "name": "Dark Archive (Remastered)",
         "page": 219,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=899"
       }
@@ -5839,7 +5350,7 @@
     "systemVersion": "1.2.10",
     "name": "Fetchling",
     "slug": "fetchling",
-    "descr": "A creature with this trait is a member of the fetchling ancestry. Fetchlings were once [human](/ancestry/human-player-core), but generations of life in the Netherworld have transformed them.",
+    "descr": "A creature with this trait is a member of the fetchling ancestry.",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -5871,92 +5382,6 @@
         "name": "Monster Core 2",
         "page": 364,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=876"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "E954141E-2CD2-5CD1-B24A-593ECE37E9B0",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Fey",
-    "slug": "fey",
-    "descr": "Creatures of the First World are called the fey",
-    "data": {
-      "type": "creature",
-      "rarity": "common",
-      "traits": [],
-      "code": "fey",
-      "aonGroups": [
-        "Creature Type"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Creature Type"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "creature",
-      "creature-type",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core",
-        "page": 456,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=599"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "C1CE6926-77BB-599E-9556-C550EE567ED9",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Fiend",
-    "slug": "fiend",
-    "descr": "Creatures that hail from or have a strong connection to the unholy planes are called fiends. Fiends can survive the basic environmental effects of planes in the Outer Sphere.",
-    "data": {
-      "type": "creature",
-      "rarity": "common",
-      "traits": [],
-      "code": "fiend",
-      "aonGroups": [
-        "Creature Type"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Creature Type"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "creature",
-      "creature-type",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core",
-        "page": 456,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=600"
       }
     ],
     "modifiers": [],
@@ -5999,48 +5424,6 @@
         "name": "Player Core",
         "page": 456,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=601"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "91B0F064-BD5A-5A79-8569-4E871E546BDC",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Figurehead",
-    "slug": "figurehead",
-    "descr": "While many ships are adorned with decorative carvings, daring crews sometimes procure magical figureheads for their vessels. Installing an item with the figurehead trait takes 1 hour. The item then shifts slightly to match the vessel's purpose or crew as determined by the attuned creature, such as gaining avian features on a [tengu](/ancestry/tengu-player-core-2) vessel. A ship can have only one figurehead attached to it at a time; attaching another one suppresses all the figureheads.\n\n A figurehead can be activated only by a creature that's attuned to it, a process that takes 1 hour and can be performed while the creature is installing the figurehead. Only one creature can be attuned to the figurehead at a time unless otherwise noted. The attuned creature can activate the figurehead from anywhere aboard the vessel. Typically, the owner or captain of the vessel attunes to their vessel's figurehead.\n\n The figureheads presented here assume the vehicles they attach to are sailing ships or similar aquatic vessels, but figureheads might be modified or crafted to function on other vehicles instead.",
-    "data": {
-      "type": "equipment",
-      "rarity": "common",
-      "traits": [],
-      "code": "figurehead",
-      "aonGroups": [
-        "Equipment"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Equipment"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "equipment",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Rage of Elements",
-        "page": 177,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=512"
       }
     ],
     "modifiers": [],
@@ -6176,6 +5559,10 @@
         "name": "Player Core",
         "page": 456,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=604"
+      },
+      {
+        "name": "GM Core",
+        "page": 173
       }
     ],
     "modifiers": [],
@@ -6567,7 +5954,7 @@
     "systemVersion": "1.2.10",
     "name": "Fulu",
     "slug": "fulu",
-    "descr": "Fulus are small paper charms that can be affixed to a suit of armor, a shield, a weapon, a creature, or even a structure. Some fulus are composed of multiple such charms, taking effect only once all have been affixed. Normal fulus have effects immediately once affixed, while fulu talismans have an effect only once activated. Once a fulu has been activated, it lasts for the given duration and then burns out. Unless otherwise noted, fulus expire one year after being created, reverting to mundane paper.\n\n All fulus have the fulu and [consumable](/trait/consumable) traits. Fulus also have a tradition trait—either [arcane](/trait/arcane), [divine](/trait/divine), [occult](/trait/occult) or [primal](/trait/primal)—determined by the magical tradition of its creator. For example, a fulu created by a priest would have the divine trait, whereas a witch who dabbles in fate might create a fulu with the occult trait. Some fulus also have the [talisman](/trait/talisman) trait, if they work similarly to talismans (such as being affixed to a suit of armor, a shield, or a weapon.\n\n Each fulu's stat block indicates the type of item or creature it can be affixed to. Affixing or removing a fulu requires using the Affix a Fulu activity, or the [Affix a Talisman](/action/affix-a-talisman-gm-core) action instead if the fulu is also a talisman.",
+    "descr": "Fulus are small paper charms that can be affixed to a suit of armor, a shield, a weapon, a creature, or even a structure. Some fulus are composed of multiple such charms, taking effect only once all have been affixed. Normal fulus have effects immediately once affixed, while fulu talismans have an effect only once activated. Once a fulu has been activated, it lasts for the given duration and then burns out. Unless otherwise noted, fulus expire one year after being created, reverting to mundane paper.\n\n All fulus have the fulu and [consumable](/trait/consumable) traits. Fulus also have a tradition trait—either [arcane](/trait/arcane), [divine](/trait/divine), [occult](/trait/occult) or [primal](/trait/primal)—determined by the magical tradition of its creator. For example, a fulu created by a priest would have the divine trait, whereas a witch who dabbles in fate might create a fulu with the occult trait. Some fulus also have the [talisman](/trait/talisman) trait, if they work similarly to talismans (such as being affixed to a suit of armor, a shield, or a weapon).\n\n Each fulu's stat block indicates the type of item or creature it can be affixed to. Affixing or removing a fulu requires using the Affix a Fulu activity, or the [Affix a Talisman](/action/affix-a-talisman-gm-core) action instead if the fulu is also a talisman.",
     "data": {
       "type": "equipment",
       "rarity": "common",
@@ -6593,9 +5980,8 @@
     ],
     "sources": [
       {
-        "name": "Secrets of Magic",
-        "page": 158,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=378"
+        "name": "Impossible Magic",
+        "page": 218
       }
     ],
     "modifiers": [],
@@ -6765,54 +6151,6 @@
         "name": "Monster Core",
         "page": 362,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=752"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "D1BC768D-81F9-583C-ACEB-0BF7899C58F3",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Ghoran",
-    "slug": "ghoran",
-    "descr": "Ghorans are sapient plants grown in the shape of humanoids with floral faces.",
-    "data": {
-      "type": "monster",
-      "rarity": "common",
-      "traits": [],
-      "code": "ghoran",
-      "aonGroups": [
-        "Monster",
-        "Ancestry",
-        "Weapon"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Monster",
-        "Ancestry",
-        "Weapon"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "ancestry",
-      "monster",
-      "player-core",
-      "remaster",
-      "weapon"
-    ],
-    "sources": [
-      {
-        "name": "Bestiary 3",
-        "page": 309,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=352"
       }
     ],
     "modifiers": [],
@@ -7169,7 +6507,7 @@
     "systemVersion": "1.2.10",
     "name": "Graveknight",
     "slug": "graveknight",
-    "descr": "_Nethys Note: no description was provided for this trait._",
+    "descr": "Graveknights are [undead](/trait/undead) warriors granted unlife by a cursed suit of armor.",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -7196,8 +6534,7 @@
     "sources": [
       {
         "name": "Monster Core",
-        "page": 362,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=755"
+        "page": 178
       }
     ],
     "modifiers": [],
@@ -8093,9 +7430,8 @@
     ],
     "sources": [
       {
-        "name": "Rage of Elements",
-        "page": 15,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=502"
+        "name": "NPC Core",
+        "page": 236
       }
     ],
     "modifiers": [],
@@ -8264,48 +7600,6 @@
         "name": "Player Core 2",
         "page": 61,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=797"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "82FDF68D-75AF-56D6-A97E-EBFAF0D57D01",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Infusion",
-    "slug": "infusion",
-    "descr": "Actions with the infusion trait tweak your kineticist impulses. You must use an infusion action directly before the impulse action you want to alter. If you use any action (including free actions and reactions) other than an impulse action directly after, you waste the benefits of the infusion action. Any additional effects added by an infusion action are part of the impulse's effect, not of the infusion action itself.",
-    "data": {
-      "type": "class-specific",
-      "rarity": "common",
-      "traits": [],
-      "code": "infusion",
-      "aonGroups": [
-        "Class-Specific"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Class-Specific"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "class-specific",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Rage of Elements",
-        "page": 15,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=503"
       }
     ],
     "modifiers": [],
@@ -8818,7 +8112,7 @@
     "systemVersion": "1.2.10",
     "name": "Kaiju",
     "slug": "kaiju",
-    "descr": "_Note from Nethys: no description was provided for this trait_",
+    "descr": "A massive, rampaging monster with a unique name and legendary reputation.\n\nIncarnate Kaiju",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -8844,9 +8138,8 @@
     ],
     "sources": [
       {
-        "name": "Pathfinder #167: Ready? Fight!",
-        "page": 89,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=383"
+        "name": "Impossible Magic",
+        "page": 146
       }
     ],
     "modifiers": [],
@@ -8976,48 +8269,6 @@
         "name": "NPC Core",
         "page": 50,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=847"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "0E4AEA13-C1DA-510A-B69E-90D3E6321870",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Kineticist",
-    "slug": "kineticist",
-    "descr": "This indicates abilities from the [kineticist](/class/kineticist-rage-of-elements) class.",
-    "data": {
-      "type": "class",
-      "rarity": "common",
-      "traits": [],
-      "code": "kineticist",
-      "aonGroups": [
-        "Class"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Class"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "class",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Rage of Elements",
-        "page": 237,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=504"
       }
     ],
     "modifiers": [],
@@ -9753,6 +9004,10 @@
         "name": "Player Core",
         "page": 458,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=505"
+      },
+      {
+        "name": "GM Core",
+        "page": 173
       }
     ],
     "modifiers": [],
@@ -9834,7 +9089,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archives (Remastered)",
+        "name": "Dark Archive (Remastered)",
         "page": 221,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=900"
       }
@@ -10088,49 +9343,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "8434E944-BBD9-52E5-AFF7-C529B01CFFE5",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Monitor",
-    "slug": "monitor",
-    "descr": "Creatures that hail from or have a strong connection to Axis, the Boneyard, or the Maelstrom are called monitors. Monitors can survive the basic environmental effects of planes in the Outer Sphere.",
-    "data": {
-      "type": "creature",
-      "rarity": "common",
-      "traits": [],
-      "code": "monitor",
-      "aonGroups": [
-        "Creature Type"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Creature Type"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "creature",
-      "creature-type",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core",
-        "page": 458,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=655"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "270BE5A3-30EA-5984-AE52-E1B9080C8EBE",
     "kind": "Trait",
     "system": "pf2e",
@@ -10350,7 +9562,7 @@
     "systemVersion": "1.2.10",
     "name": "Munavri",
     "slug": "munavri",
-    "descr": "Amicable humanoids living in the Darklands, munavris have powerful telekinetic and psychic abilities.",
+    "descr": "Amicable humanoids, munavris have powerful telekinetic and psychic abilities.",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -10547,51 +9759,6 @@
         "name": "Monster Core 2",
         "page": 365,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=870"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "B93CA420-E53E-5FFF-909A-55121BFEE7EC",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Nagaji",
-    "slug": "nagaji",
-    "descr": "Nagaji are brawny humanoids with scaled skin and serpentine heads, many of whom serve or respect nagas.",
-    "data": {
-      "type": "monster",
-      "rarity": "common",
-      "traits": [],
-      "code": "nagaji",
-      "aonGroups": [
-        "Monster",
-        "Ancestry"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Monster",
-        "Ancestry"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "ancestry",
-      "monster",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Monster Core 2",
-        "page": 365,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=881"
       }
     ],
     "modifiers": [],
@@ -11125,7 +10292,7 @@
     "systemVersion": "1.2.10",
     "name": "Overflow",
     "slug": "overflow",
-    "descr": "Powerful impulses temporarily overdraw the energy of your kinetic gate. When you use an impulse that has the overflow trait, your kinetic aura deactivates until you revitalize it (typically with [Channel Elements](/action/channel-elements-rage-of-elements)). Extinguishing your element this severely is taxing, and consequently, you can use only one overflow impulse per round, even if you reactivate your kinetic gate.",
+    "descr": "Powerful impulses temporarily overdraw the energy of a kineticist's kinetic gate. When you use an impulse that has the overflow trait, your kinetic aura deactivates until you revitalize it (typically with [Channel Elements](/action/channel-elements-rage-of-elements)). Extinguishing your element this severely is taxing, and consequently, you can use only one overflow impulse per round, even if you reactivate your kinetic gate.",
     "data": {
       "type": "class-specific",
       "rarity": "common",
@@ -11151,9 +10318,8 @@
     ],
     "sources": [
       {
-        "name": "Rage of Elements",
-        "page": 15,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=506"
+        "name": "NPC Core",
+        "page": 237
       }
     ],
     "modifiers": [],
@@ -11196,48 +10362,6 @@
         "name": "Player Core",
         "page": 282,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=667"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "CB0FFF37-09AD-52CF-A4F9-C5CB06099E85",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Phantom",
-    "slug": "phantom",
-    "descr": "A phantom is soul that has diverged from the River of Souls on the Ethereal Plane before being judged. They typically retain memories of their life before death but are not undead.",
-    "data": {
-      "type": "monster",
-      "rarity": "common",
-      "traits": [],
-      "code": "phantom",
-      "aonGroups": [
-        "Monster"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Monster"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "monster",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Monster Core",
-        "page": 363,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=766"
       }
     ],
     "modifiers": [],
@@ -11762,7 +10886,7 @@
     "systemVersion": "1.2.10",
     "name": "Protean",
     "slug": "protean",
-    "descr": "A family of monitors spawned within the Maelstrom, these creatures are guardians of disorder. They typically have darkvision, an amorphous anatomy.",
+    "descr": "A family of monitors, these creatures are guardians of disorder. They typically have darkvision, an amorphous anatomy.",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -11830,7 +10954,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archives (Remastered)",
+        "name": "Dark Archive (Remastered)",
         "page": 221,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=901"
       }
@@ -11872,7 +10996,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archives (Remastered)",
+        "name": "Dark Archive (Remastered)",
         "page": 221,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=894"
       }
@@ -11888,7 +11012,7 @@
     "systemVersion": "1.2.10",
     "name": "Psychopomp",
     "slug": "psychopomp",
-    "descr": "A family of monitors spawned within the Boneyard to convey souls to the Outer Planes, most psychopomps are true neutral. They typically have darkvision, lifesense, and spirit touch, and they’re immune to death effects.",
+    "descr": "A family of monitors, most psychopomps are true neutral. They typically have darkvision, lifesense, and spirit touch, and they’re immune to death effects.",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -11930,7 +11054,7 @@
     "systemVersion": "1.2.10",
     "name": "Qlippoth",
     "slug": "qlippoth",
-    "descr": "A family of fiends hailing from the Outer Rifts, most qlippoth are unholy. Their appearance affects the minds of non-qlippoth that view them.",
+    "descr": "A family of fiends, most qlippoth are unholy. Their appearance affects the minds of non-qlippoth that view them.",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -12421,7 +11545,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archives (Remastered)",
+        "name": "Dark Archive (Remastered)",
         "page": 221,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=902"
       }
@@ -12437,7 +11561,7 @@
     "systemVersion": "1.2.10",
     "name": "Relic",
     "slug": "relic",
-    "descr": "_Nethys note: this trait has not been defined, but has been used for relic seeds and [set relics](/rule/set-relics-rules-1970)._",
+    "descr": "[Relics](/rule/relics-rules-3248) begin as a simple item, called a [relic seed](/rule/making-relic-seeds-rules-3255), which is little more than a functional item with a minor magical effect associated with it. As the owner of the relic grows in power, so does the relic.\n\n[Set Relics](/rule/set-relics-rules-1970)",
     "data": {
       "type": "equipment",
       "rarity": "common",
@@ -12463,9 +11587,12 @@
     ],
     "sources": [
       {
+        "name": "GM Core",
+        "page": 308
+      },
+      {
         "name": "Treasure Vault (Remastered)",
-        "page": 201,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=494"
+        "page": 200
       }
     ],
     "modifiers": [],
@@ -12978,48 +12105,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "1CEE246A-C9DE-540A-B81C-3C920472F437",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Shadow",
-    "slug": "shadow",
-    "descr": "Magic with this trait involves shadows or the energy of the Netherworld.\n\n Planes with this trait are umbral with murky light. In the Netherworld, the radius of all light from light sources and the areas of [light](/spell/light-player-core) spells are halved.",
-    "data": {
-      "type": "planar",
-      "rarity": "common",
-      "traits": [],
-      "code": "shadow",
-      "aonGroups": [
-        "Planar"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Planar"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "planar",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core",
-        "page": 460,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=693"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "A4F67598-4464-5892-A577-858ED2CB18FC",
     "kind": "Trait",
     "system": "pf2e",
@@ -13317,48 +12402,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "E76BF75B-5680-5829-9FA2-E2DEF46C404F",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Social",
-    "slug": "social",
-    "descr": "Actions and abilities with the social trait can be used only while a [vigilante](/archetype/vigilante-player-core-2) is in their social identity.",
-    "data": {
-      "type": "class-specific",
-      "rarity": "common",
-      "traits": [],
-      "code": "social",
-      "aonGroups": [
-        "Class-Specific"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Class-Specific"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "class-specific",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Advanced Player's Guide",
-        "page": 270,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=325"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "792DDF55-A8CD-568B-B55D-300CD1263FD8",
     "kind": "Trait",
     "system": "pf2e",
@@ -13536,7 +12579,7 @@
     "systemVersion": "1.2.10",
     "name": "Spellheart",
     "slug": "spellheart",
-    "descr": "Spellhearts are permanent items that work similarly to talismans. You affix a spellheart using the Affix a Spellheart activity, which is otherwise identical to [Affix a Talisman](/action/affix-a-talisman-gm-core). The limit of one talisman per item remains—an item can have one spellheart or one talisman, not both. When casting a cantrip from a spellheart, you can use your own spell attack roll or spell DC if it's higher. Crafting a spellheart requires the spells the spellheart can cast. For example, a [_major five-feather wreath_](/item/major-five-feather-wreath-impossible-magic-equipment-equipment-5152-4633) requires _air walk_, [_gale blast_](/spell/gale-blast-player-core-2), and [_wall of wind_](/spell/wall-of-wind-player-core).",
+    "descr": "Spellhearts are permanent items that work similarly to talismans. You affix a spellheart using the Affix a Spellheart activity, which is otherwise identical to [Affix a Talisman](/action/affix-a-talisman-gm-core). The limit of one talisman per item remains—an item can have one spellheart or one talisman, not both. When casting a cantrip from a spellheart, you can use your own spell attack modifier or spell DC if it's higher. Crafting a spellheart requires the spells the spellheart can cast.",
     "data": {
       "type": "equipment",
       "rarity": "common",
@@ -13562,9 +12605,8 @@
     ],
     "sources": [
       {
-        "name": "Secrets of Magic",
-        "page": 170,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=391"
+        "name": "Impossible Magic",
+        "page": 254
       }
     ],
     "modifiers": [],
@@ -13620,7 +12662,7 @@
     "systemVersion": "1.2.10",
     "name": "Spellshot",
     "slug": "spellshot",
-    "descr": "_Note from Nethys: no description was provided for this trait_",
+    "descr": "[Spellshot](/archetype/spellshot-guns-and-gears-remastered) (Class Archetype)\n\nInstead of choosing a way from the options listed in the [gunslinger](/class/gunslinger-guns-and-gears-remastered) class, you have the [way of the spellshot](/feat/way-of-the-spellshot-guns-and-gears-remastered).",
     "data": {
       "type": "class-specific",
       "rarity": "common",
@@ -13647,8 +12689,7 @@
     "sources": [
       {
         "name": "Guns & Gears (Remastered)",
-        "page": 140,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=414"
+        "page": 140
       }
     ],
     "modifiers": [],
@@ -14344,7 +13385,7 @@
     "systemVersion": "1.2.10",
     "name": "Sylph",
     "slug": "sylph",
-    "descr": "Sylphs are planar scions descended from djinn.",
+    "descr": "Sylphs are planar scions descended from jaathooms.",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -14373,9 +13414,8 @@
     ],
     "sources": [
       {
-        "name": "Bestiary 2",
-        "page": 310,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=311"
+        "name": "Monster Core 2",
+        "page": 365
       }
     ],
     "modifiers": [],
@@ -14467,55 +13507,13 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "6A95F90D-5A28-5FCD-9FC7-091984F9E06C",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Talos",
-    "slug": "talos",
-    "descr": "Taloses are planar scions descended from zuhras.",
-    "data": {
-      "type": "ancestry",
-      "rarity": "common",
-      "traits": [],
-      "code": "talos",
-      "aonGroups": [
-        "Ancestry"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Ancestry"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "ancestry",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Rage of Elements",
-        "page": 238,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=507"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "2B7E94A0-32AD-51A9-87F9-13F38CBD6EEF",
     "kind": "Trait",
     "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Tane",
     "slug": "tane",
-    "descr": "The Tane are powerful creatures created eons ago by the Eldest of the First World. All of the Tane treat whatever plane they happen to be on as their home plane.",
+    "descr": "All of the Tane treat whatever plane they happen to be on as their home plane.",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -14599,7 +13597,7 @@
     "systemVersion": "1.2.10",
     "name": "Tattoo",
     "slug": "tattoo",
-    "descr": "A magical tattoo has the tattoo trait. It's permanently a part of the subject's body, and reduces the number of items that creature can invest per day by 1. Each tattoo has the [invested](/trait/invested) trait to indicate this limitation—a magical tattoo is like an invested item that the tattooed creature has no choice but to invest. If the tattoo loses its magic or is destroyed, it no longer reduces your investiture.\n\n Just like a physical magic item, a magical tattoo can be counteracted by spells like [_dispel magic_](/spell/dispel-magic-player-core) or _disjunction_. If destroyed, the tattoo fades from the skin.\n\n If a creature gets a new magical tattoo when their limit on invested items has already been reduced to zero, the new tattoo's magic fails to take hold, and it becomes a non-magical tattoo instead. However, a tattooist can alter an existing tattoo when they Craft a tattoo, modifying the old one into a different magical tattoo and removing the old effect. Magical tattoos can usually be upgraded into their greater versions by having a tattooist add to or modify the existing tattoo.",
+    "descr": "A magical tattoo has the tattoo trait. It's permanently a part of the subject's body and reduces the number of items that creature can invest per day by 1. Each tattoo has the [invested](/trait/invested) trait to indicate this limitation—a magical tattoo is like an invested item that the tattooed creature has no choice but to invest. If the tattoo loses its magic or is destroyed, it no longer reduces your investiture.\n\n Just like a physical magic item, a magical tattoo can be counteracted by spells like [_dispel magic_](/spell/dispel-magic-player-core) or _[detonate magic](/spell/detonate-magic-player-core)_. If destroyed, the tattoo fades from the skin.\n\n If a creature gets a new magical tattoo when their limit on invested items has already been reduced to zero, the new tattoo's magic fails to take hold, and it becomes a non-magical tattoo instead. However, a tattooist can alter an existing tattoo when they Craft a tattoo, modifying the old one into a different magical tattoo and removing the old effect. Magical tattoos can usually be upgraded into their greater versions by having a tattooist add to or modify the existing tattoo.",
     "data": {
       "type": "equipment",
       "rarity": "common",
@@ -14625,9 +13623,8 @@
     ],
     "sources": [
       {
-        "name": "Secrets of Magic",
-        "page": 164,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=262"
+        "name": "Impossible Magic",
+        "page": 241
       }
     ],
     "modifiers": [],
@@ -14841,8 +13838,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archives (Remastered)",
-        "page": 221,
+        "name": "Dark Archive (Remastered)",
+        "page": 222,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=895"
       }
     ],
@@ -14857,7 +13854,7 @@
     "systemVersion": "1.2.10",
     "name": "Thrown",
     "slug": "thrown",
-    "descr": "You can throw this weapon as a ranged attack; it is a ranged weapon when thrown. You add your Strength modifier to damage as you would for a melee weapon. When this trait appears on a melee weapon, it also includes the range increment. Ranged weapons with this trait use the range increment in the weapon's Range entry._ Paizo ClarificationWhether you're wielding something can get complicated when you're using a thrown weapon with the [returning](/item/returning-gm-core) rune or another ability that returns a thrown weapon to your hand. Typically, you're no longer counted as wielding a weapon when you throw it.\n\nThe GM might allow you to still count as wielding the item for some purposes, like staying in a stance that requires you to be wielding a weapon, but this is very much based on the GM's judgment.\n\nWhen it comes to items built to share runes, the [thrower's bandolier](/item/thrower-s-bandolier-treasure-vault-remastered) is expressly built to duplicate runes on thrown weapons. [Doubling rings](/item/doubling-rings-gm-core) are meant for melee weapons and blazons of shared power are for a melee weapon and a one-handed firearm, crossbow, or the like. Again, your GM might make an exception based on the treasure available in your game.",
+    "descr": "You can throw this weapon as a ranged attack; it is a ranged weapon when thrown. You add your Strength modifier to damage as you would for a melee weapon. When this trait appears on a melee weapon, it also includes the range increment. Ranged weapons with this trait use the range increment in the weapon's Range entry.",
     "data": {
       "type": "weapon",
       "rarity": "common",
@@ -14886,49 +13883,6 @@
         "name": "Player Core",
         "page": 283,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=711"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "5A64B644-07E6-5658-ABAB-5F687FB1BC4C",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Time",
-    "slug": "time",
-    "descr": "Time creatures are natives of the Dimension of Time. They don’t age, and while some might be driven by supernatural hungers, they don’t need to eat or drink to survive. They can survive the basic environmental effects of the Dimension of Time.",
-    "data": {
-      "type": "creature",
-      "rarity": "common",
-      "traits": [],
-      "code": "time",
-      "aonGroups": [
-        "Creature Type"
-      ],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "aonGroups": [
-        "Creature Type"
-      ],
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "creature",
-      "creature-type",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "GM Core",
-        "page": 334,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=712"
       }
     ],
     "modifiers": [],
@@ -15323,7 +14277,7 @@
     "systemVersion": "1.2.10",
     "name": "Two-Hand",
     "slug": "two-hand",
-    "descr": "This weapon can be wielded with two hands to change its weapon damage die to the indicated value. This change applies to all the weapon’s damage dice._ Paizo ClarificationIf you have an ability that increases the die size of your weapon and your weapon has the two-hand trait, the ability also increases the two-handed die size. For example, if you were a cleric of Nethys with the [Deadly Simplicity](/feat/deadly-simplicity-player-core) feat, your staff (which has a d4 damage die and two-hand d8) would have a d6 damage die if you wielded it in one hand or d10 in two hands.",
+    "descr": "This weapon can be wielded with two hands to change its weapon damage die to the indicated value. This change applies to all the weapon’s damage dice.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -15484,7 +14438,7 @@
     "systemVersion": "1.2.10",
     "name": "Undine",
     "slug": "undine",
-    "descr": "Undines are planar scions descended from marids.",
+    "descr": "Undines are planar scions descended from faydhaans.",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -15513,9 +14467,8 @@
     ],
     "sources": [
       {
-        "name": "Bestiary 2",
-        "page": 310,
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=314"
+        "name": "Monster Core 2",
+        "page": 366
       }
     ],
     "modifiers": [],
@@ -15829,7 +14782,7 @@
     "systemVersion": "1.2.10",
     "name": "Velstrac",
     "slug": "velstrac",
-    "descr": "A family of fiends from the Netherworld that are associated with pain and agony. All velstracs possess some form of disturbing gaze.",
+    "descr": "A family of fiends that are associated with pain and agony. All velstracs possess some form of disturbing gaze.",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -16079,7 +15032,7 @@
     "systemVersion": "1.2.10",
     "name": "Vitality",
     "slug": "vitality",
-    "descr": "Effects with this trait heal living creatures with energy from the Forge of Creation, deal vitality energy damage to [undead](/trait/undead), or manipulate vitality energy.\n\nThese planes are awash with life energy. Colors are brighter, fires are hotter, noises are louder, and sensations are more intense. At the end of each round, an undead creature takes at least minor vitality environmental damage. In the strongest areas of a vitality plane, they could take moderate or even major vitality damage instead. While this might seem safe for living creatures, vitality planes present a different danger. Living creatures regain an amount of HP each round equal to the environmental damage undead take in the same area. If this would bring the living creature above their maximum HP, any excess becomes temporary HP. Unlike normal, these temporary HP combine with each other, and they last until the creature leaves the plane. If a creature’s temporary HP from a vitality plane ever exceeds its maximum HP, it explodes in a burst of overloaded vitality energy, spreading across the area to birth new souls.",
+    "descr": "Effects with this trait heal living creatures with energy, deal vitality energy damage to [undead](/trait/undead), or manipulate vitality energy.\n\nThese planes are awash with life energy. Colors are brighter, fires are hotter, noises are louder, and sensations are more intense. At the end of each round, an undead creature takes at least minor vitality environmental damage. In the strongest areas of a vitality plane, they could take moderate or even major vitality damage instead. While this might seem safe for living creatures, vitality planes present a different danger. Living creatures regain an amount of HP each round equal to the environmental damage undead take in the same area. If this would bring the living creature above their maximum HP, any excess becomes temporary HP. Unlike normal, these temporary HP combine with each other, and they last until the creature leaves the plane. If a creature’s temporary HP from a vitality plane ever exceeds its maximum HP, it explodes in a burst of overloaded vitality energy, spreading across the area to birth new souls.",
     "data": {
       "type": "energy",
       "rarity": "common",
@@ -16114,6 +15067,10 @@
         "name": "Player Core",
         "page": 463,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=509"
+      },
+      {
+        "name": "GM Core",
+        "page": 173
       }
     ],
     "modifiers": [],
@@ -16127,7 +15084,7 @@
     "systemVersion": "1.2.10",
     "name": "Void",
     "slug": "void",
-    "descr": "Effects with this trait heal [undead](/trait/undead) creatures with void energy, deal void damage to living creatures, or manipulate void energy.\n\nPlanes with this trait are vast, empty reaches that suck the life from the living. They tend to be lonely, haunted planes, drained of color and filled with winds carrying the moans of the dead At the end of each round, a living creature takes at least minor void environmental damage. In the strongest areas of a void plane, they could take moderate or even major void damage at the end of each round. This damage has the [death](/trait/death) trait, and if a living creature is reduced to 0 Hit Points by this void damage and killed, it crumbles into ash and can become a wraith (see Monster Core).",
+    "descr": "Effects with this trait heal [undead](/trait/undead) creatures with void energy, deal void damage to living creatures, or manipulate void energy.\n\nPlanes with this trait are vast, empty reaches that suck the life from the living. They tend to be lonely, haunted planes, drained of color and filled with winds carrying the moans of the dead. At the end of each round, a living creature takes at least minor void environmental damage. In the strongest areas of a void plane, they could take moderate or even major void damage at the end of each round. This damage has the [death](/trait/death) trait, and if a living creature is reduced to 0 Hit Points by this void damage and killed, it crumbles into ash and can become a [wraith](/creature/wraith-monster-core) (Monster Core 351).",
     "data": {
       "type": "energy",
       "rarity": "common",
@@ -16162,6 +15119,10 @@
         "name": "Player Core",
         "page": 463,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=510"
+      },
+      {
+        "name": "GM Core",
+        "page": 173
       }
     ],
     "modifiers": [],
@@ -16293,7 +15254,7 @@
     "systemVersion": "1.2.10",
     "name": "Water",
     "slug": "water",
-    "descr": "Effects with the water trait either manipulate or conjure water. Those that manipulate water have no effect in an area without water. Creatures with this trait consist primarily of water or have a connection to magical water.\n\nPlanes with this trait are mostly liquid. Visitors who can’t breathe water or reach an air pocket likely drown. The rules for aquatic combat [aquatic combat](/rule/aquatic-combat-rules-2438) usually apply, including the inability to cast fire spells or use actions with the [fire](/trait/fire) trait. Creatures with a weakness to water take damage equal to double their weakness at the end of each round.",
+    "descr": "Effects with the water trait either manipulate or conjure water. Those that manipulate water have no effect in an area without water. Creatures with this trait consist primarily of water or have a connection to magical water.\n\nPlanes with this trait are mostly liquid. Visitors who can’t breathe water or reach an air pocket likely drown. The rules for [aquatic combat](/rule/aquatic-combat-rules-2438) usually apply, including the inability to cast fire spells or use actions with the [fire](/trait/fire) trait. Creatures with a weakness to water take damage equal to double their weakness at the end of each round.",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -16328,6 +15289,10 @@
         "name": "Player Core",
         "page": 463,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=732"
+      },
+      {
+        "name": "GM Core",
+        "page": 173
       }
     ],
     "modifiers": [],
@@ -16383,7 +15348,7 @@
     "systemVersion": "1.2.10",
     "name": "Whetstone",
     "slug": "whetstone",
-    "descr": "Whetstones are magically enhanced items designed to increase a weapon’s effectiveness, sometimes taking the form of literal stones, but often instead constructed of materials with a metaphorical link to the whetstone’s effect. They’re similar to talismans, though unlike talismans, they don’t need to be Affixed ahead of time. Whetstones have the whetstone trait.\n\n[Click here for the full rules on Whetstones.](/rule/whetstones-rules-3420)",
+    "descr": "Whetstones are magically enhanced items designed to increase a weapon’s effectiveness, sometimes taking the form of literal stones, but often instead constructed of materials with a metaphorical link to the whetstone’s effect. They’re similar to talismans, though unlike talismans, they don’t need to be Affixed ahead of time. Whetstones have the whetstone trait.\n\n[Whetstones](/rule/whetstones-rules-3420)",
     "data": {
       "type": "equipment",
       "rarity": "common",
@@ -16580,6 +15545,10 @@
         "name": "Player Core",
         "page": 463,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=508"
+      },
+      {
+        "name": "GM Core",
+        "page": 173
       }
     ],
     "modifiers": [],

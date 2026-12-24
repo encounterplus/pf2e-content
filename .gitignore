@@ -45,3 +45,9 @@ Icon
 Network Trash Folder
 Temporary Items
 .apdisk
+
+# Local review material
+*.bundle
+*.zip
+*.csv
+graphify-out/

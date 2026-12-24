@@ -140,56 +140,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "6BB7A26A-DF42-5C2B-B9A7-F8ED2E315330",
-    "kind": "Ritual",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Halt Death",
-    "slug": "halt-death-battlecry",
-    "descr": "While death may be war's stock and trade, you attempt to momentarily delay the inevitable. Upon the successful completion of the ritual, the sands of the hourglass begin to slowly float upward into the upper bulb over the course of the next 24 hours. The hourglass shatters at the end of the ritual's duration, ending the protective magic.\n\n---\n\n**Critical Success** All living creatures within the area are guarded against death, gaining a +4 status bonus to saving throws against death effects. In addition, when a living creature in the area succeeds at a recovery check, they get a critical success instead. Finally, the first time during the duration that a living creature would be reduced to dying 2 or higher, that creature remains at dying 1 instead.\n\n**Success** All living creatures within the area are guarded against death, gaining a +2 status bonus to saving throws against death effects. In addition, the first time during the duration that a living creature would be reduced to dying 3 or higher, that creature remains at dying 2 instead.\n\n**Failure** The ritual has no effect.\n\n**Critical Failure** Attempting to stave off death earns Pharasma's ire. You and all the secondary casters become [Doomed 2](/condition/doomed-player-core). This condition can't be reduced or removed for 1 week.\n\nEffect: Halt Death",
-    "data": {
-      "rank": 10,
-      "rarity": "rare",
-      "traits": [
-        "vitality"
-      ],
-      "cost": "an hourglass filled with ebon sand, worth at least 10,000 gp",
-      "cast": "8 hours",
-      "range": "",
-      "targets": "all living creatures",
-      "duration": "1 day",
-      "requirements": "",
-      "area": "5280-foot emanation",
-      "secondaryCasters": 3,
-      "primaryChecks": "Warfare Lore (legendary)",
-      "secondaryChecks": "Medicine, Occultism, Pharasma Lore",
-      "traitLinks": [
-        {
-          "label": "vitality",
-          "slug": "vitality"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "battlecry",
-      "remaster",
-      "vitality"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "F81BD3FC-930A-54AC-8F10-6CF0D9815FDB",
     "kind": "Ritual",
     "system": "pf2e",

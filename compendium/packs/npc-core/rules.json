@@ -91,7 +91,7 @@
     "name": "Ancestry Adjustments",
     "slug": "ancestry-adjustments-rules-3369",
     "type": "other",
-    "descr": "Many kinds of people call Golarion home. While most are humans, many are not. For important NPCs, it is generally more effective to use the full creature creation rules if you have time. Sometimes, though, you need an NPC with a different ancestry in a hurry. Like the elite and weak adjustments detailed in Monster Core, the special adjustments found here can be used to quickly customize any human into one of many different ancestries.\n\n As with any adjustments, these are meant to be fast, not comprehensive. It's best to check whether the adjustment makes the creature too powerful or contradicts other cultural precedents set in place. For example, when adding the lizardfolk adjustment to iruxi adapted to a desert environment, adding a swim Speed may not make sense.\n\n These adjustments don't include ancestral weaponry, Hit Points, or attribute preferences. Additional adjustments to account for these should refer to the full [character creation](/rule/character-creation-rules-2027) rules to ensure changes stay within level expectations.",
+    "descr": "For important NPCs, it is generally more effective to use the full creature creation rules if you have time. Sometimes, though, you need an NPC with a different ancestry in a hurry. Like the elite and weak adjustments detailed in Monster Core, the special adjustments found here can be used to quickly customize any human into one of many different ancestries.\n\n As with any adjustments, these are meant to be fast, not comprehensive. It's best to check whether the adjustment makes the creature too powerful or contradicts other cultural precedents set in place. For example, when adding the lizardfolk adjustment to iruxi adapted to a desert environment, adding a swim Speed may not make sense.\n\n These adjustments don't include ancestral weaponry, Hit Points, or attribute preferences. Additional adjustments to account for these should refer to the full [character creation](/rule/character-creation-rules-2027) rules to ensure changes stay within level expectations.",
     "data": {
       "type": "other",
       "breadcrumbs": [
@@ -423,7 +423,7 @@
     "name": "Chapter 1: NPC Gallery",
     "slug": "chapter-1-npc-gallery-rules-3363",
     "type": "other",
-    "descr": "In this chapter, you'll find all kinds of NPCs across a variety of categories and roles. Each section includes stat blocks that fit a theme, sidebars with extra details, and a section of tidbits a GM can drop into a game using these NPCs. If you need to find an NPC by level, use the [search feature](Search.aspx?q=type%3Acreature+source%3A) and filter by the level range you need.\n\n Because humans make up the majority of the population in most areas of Golarion, the stat blocks in this chapter are all humans. If you want to change the ancestry of a stat block, use the ancestry adjustments found here!",
+    "descr": "In this chapter, you'll find all kinds of NPCs across a variety of categories and roles. Each section includes stat blocks that fit a theme, sidebars with extra details, and a section of tidbits a GM can drop into a game using these NPCs. If you need to find an NPC by level, head to page 232.\n\nThe stat blocks in this chapter are all humans. If you want to change the ancestry of a stat block, use the [ancestry adjustments](/rule/ancestry-adjustments-rules-3369) found on page 168!",
     "data": {
       "type": "other",
       "breadcrumbs": [],
@@ -459,7 +459,7 @@
     "name": "Chapter 2: Ancestry NPCs",
     "slug": "chapter-2-ancestry-npcs-rules-3367",
     "type": "other",
-    "descr": "This chapter presents entries for every ancestry appearing in _Pathfinder Player Core_ and _Pathfinder Player Core 2_. Each one includes several stat blocks and ideas to spice up your NPCs, come up with quick names, or evoke the ancestries' cultures. If an ancestry also has a section in _Pathfinder Monster Core_, that information is included in the entry's introductory text.",
+    "descr": "This chapter presents entries for every ancestry appearing in _Player Core_ and _Player Core 2_. Each one includes several stat blocks and ideas to spice up your NPCs, come up with quick names, or evoke the ancestries' cultures. If an ancestry also has a section in _Monster Core_, that information is included in the entry's introductory text.",
     "data": {
       "type": "other",
       "breadcrumbs": [],
@@ -495,7 +495,7 @@
     "name": "Combat Power",
     "slug": "combat-power-rules-3357",
     "type": "combat",
-    "descr": "In many cases, you can make relatively minor adjustments to a creature's statistics, called elite and weak adjustments, to raise or lower its level by 1. Elite and weak adjustments work best with creatures that focus on physical combat.\n\n These adjustments overstate the normal numerical gains the creature would make from increasing its level to make up for the lack of new special abilities. Creatures that cast spells or rely on noncombat abilities typically need specific adjustments. Applying the elite or weak more than once to a creature should be avoided. For major changes, see the Pathfinder GM Core guidance on building creatures.\n\n## Specialist Levels\n\nThe level on an NPC's stat block is their level for a combat encounter. But many of these NPCs are primarily noncombatants much more skilled in their occupation than in combat. Specialist NPCs' stat blocks include an entry noting that they have a higher level when the PCs have to compete against them in their area of expertise.",
+    "descr": "In many cases, you can make relatively minor adjustments to a creature's statistics, called elite and weak adjustments, to raise or lower its level by 1. Elite and weak adjustments work best with creatures that focus on physical combat.\n\n These adjustments overstate the normal numerical gains the creature would make from increasing its level to make up for the lack of new special abilities. Creatures that cast spells or rely on noncombat abilities typically need specific adjustments. Applying the elite or weak more than once to a creature should be avoided. For major changes, see the GM Core guidance on building creatures.\n\n## Specialist Levels\n\nThe level on an NPC's stat block is their level for a combat encounter. But many of these NPCs are primarily noncombatants much more skilled in their occupation than in combat. Specialist NPCs' stat blocks include an entry noting that they have a higher level when the PCs have to compete against them in their area of expertise.",
     "data": {
       "type": "combat",
       "breadcrumbs": [
@@ -1269,7 +1269,7 @@
     "name": "Hierophant",
     "slug": "hierophant-rules-3388",
     "type": "other",
-    "descr": "**Tradition** divine\n **10th** [_avatar_](/spell/avatar-player-core), [_revival_](/spell/revival-player-core); **9th** [_banishment_](/spell/banishment-player-core), [_foresight_](/spell/foresight-player-core), [_heal_](/spell/heal-player-core), [_overwhelming presence_](/spell/overwhelming-presence-player-core); **8th** [_divine inspiration_](/spell/divine-inspiration-player-core), _heal_, [_moment of renewal_](/spell/moment-of-renewal-player-core), [_sacred form_](/spell/sacred-form-player-core-2); **7th** [_divine decree_](/spell/divine-decree-player-core), _heal_, [_planar seal_](/spell/planar-seal-player-core), [_regenerate_](/spell/regenerate-player-core); **6th** [_field of life_](/spell/field-of-life-player-core), _heal_, [_raise dead_](/spell/raise-dead-player-core), _sacred form_; **5th** _banishment_, [_breath of life_](/spell/breath-of-life-player-core), _heal_, [_spiritual guardian_](/spell/spiritual-guardian-player-core); **4th** [_cleanse affliction_](/spell/cleanse-affliction-player-core), [_divine wrath_](/spell/divine-wrath-player-core), _heal_, [_vital beacon_](/spell/vital-beacon-player-core); **3rd** _cleanse affliction_, _heal_, [_protection_](/spell/protection-player-core), [_safe passage_](/spell/safe-passage-player-core); **2nd** [_calm_](/spell/calm-player-core), _cleanse affliction_, _heal_, [_share life_](/spell/share-life-player-core); **1st** [_bless_](/spell/bless-player-core), _heal_, _protection_, [_sanctuary_](/spell/sanctuary-player-core); **Cantrips** [_divine lance_](/spell/divine-lance-player-core), [_guidance_](/spell/guidance-player-core), [_forbidding ward_](/spell/forbidding-ward-player-core), [_stabilize_](/spell/stabilize-player-core), [_vitality lash_](/spell/vitality-lash-player-core)",
+    "descr": "**Tradition** divine\n **10th** _avatar_, [_revival_](/spell/revival-player-core); **9th** [_banishment_](/spell/banishment-player-core), [_foresight_](/spell/foresight-player-core), [_heal_](/spell/heal-player-core), [_overwhelming presence_](/spell/overwhelming-presence-player-core); **8th** [_divine inspiration_](/spell/divine-inspiration-player-core), _heal_, [_moment of renewal_](/spell/moment-of-renewal-player-core), [_sacred form_](/spell/sacred-form-player-core-2); **7th** [_divine decree_](/spell/divine-decree-player-core), _heal_, [_planar seal_](/spell/planar-seal-player-core), [_regenerate_](/spell/regenerate-player-core); **6th** [_field of life_](/spell/field-of-life-player-core), _heal_, _raise dead_, _sacred form_; **5th** _banishment_, [_breath of life_](/spell/breath-of-life-player-core), _heal_, [_spiritual guardian_](/spell/spiritual-guardian-player-core); **4th** [_cleanse affliction_](/spell/cleanse-affliction-player-core), [_divine wrath_](/spell/divine-wrath-player-core), _heal_, [_vital beacon_](/spell/vital-beacon-player-core); **3rd** _cleanse affliction_, _heal_, [_protection_](/spell/protection-player-core), [_safe passage_](/spell/safe-passage-player-core); **2nd** [_calm_](/spell/calm-player-core), _cleanse affliction_, _heal_, [_share life_](/spell/share-life-player-core); **1st** [_bless_](/spell/bless-player-core), _heal_, _protection_, [_sanctuary_](/spell/sanctuary-player-core); **Cantrips** [_divine lance_](/spell/divine-lance-player-core), [_guidance_](/spell/guidance-player-core), [_forbidding ward_](/spell/forbidding-ward-player-core), [_stabilize_](/spell/stabilize-player-core), [_vitality lash_](/spell/vitality-lash-player-core)",
     "data": {
       "type": "other",
       "breadcrumbs": [
@@ -1344,42 +1344,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "0F133ECD-510E-5B45-AC54-CA1BEFC5A11A",
-    "kind": "Rule",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Introduction",
-    "slug": "introduction-rules-3355",
-    "type": "other",
-    "descr": "Welcome to _Pathfinder NPC Core_! Here you'll find hundreds of characters to populate your towns, castles, guildhouses, slums, caravans, and even the wilds beyond. To use this book, you'll need the rules and guidance of _Pathfinder Player Core_ and _Pathfinder GM Core_.\n\n Each section of this book includes a group of related creatures, presenting their game statistics, illustrating their place within the game world, and providing details about their behavior or society. Chapter 1 includes broadly useful human NPCs, Chapter 2 covers a few iconic NPCs for non-[human](/ancestry/human-player-core) ancestries, and the appendix contains numerous tools, from pets to spell lists to a relationship subsystem.",
-    "data": {
-      "type": "other",
-      "breadcrumbs": [],
-      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=3355"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "npc-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "npc-core",
-      "other",
-      "remaster",
-      "rule"
-    ],
-    "sources": [
-      {
-        "name": "NPC Core",
-        "page": 5,
-        "url": "https://2e.aonprd.com/Rules.aspx?ID=3355"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "58C1934E-0BB4-558A-9550-B7735CF34167",
     "kind": "Rule",
     "system": "pf2e",
@@ -1387,7 +1351,7 @@
     "name": "Languages",
     "slug": "languages-rules-3360",
     "type": "other",
-    "descr": "You can freely add or remove languages from stat blocks! The main languages are listed can be found here.",
+    "descr": "You can freely add or remove languages from stat blocks!",
     "data": {
       "type": "other",
       "breadcrumbs": [
@@ -2392,7 +2356,7 @@
     "name": "Warrior of Faith",
     "slug": "warrior-of-faith-rules-3395",
     "type": "other",
-    "descr": "**Tradition** divine\n **10th** [_avatar_](/spell/avatar-player-core), [_weapon of judgment_](/spell/weapon-of-judgment-player-core-2) ; **9th** [_divine decree_](/spell/divine-decree-player-core), [_divine immolation_](/spell/divine-immolation-player-core), [_overwhelming presence_](/spell/overwhelming-presence-player-core), _weapon of judgment_ ; **8th** _divine immolation_, [_divine inspiration_](/spell/divine-inspiration-player-core), [_spiritual armament_](/spell/spiritual-armament-player-core), [_sacred form_](/spell/sacred-form-player-core-2) ; **7th** [_blessed boundary_](/spell/blessed-boundary-player-core), _divine decree_, _divine immolation_, [_harm_](/spell/harm-player-core); **6th** _blessed boundary_, _divine immolation_, _sacred form_ , _spiritual armament_; **5th** [_banishment_](/spell/banishment-player-core), _divine immolation_, [_divine wrath_](/spell/divine-wrath-player-core), _harm_; **4th** _divine wrath_, [_crisis of faith_](/spell/crisis-of-faith-player-core), _harm_, _spiritual armament_; **3rd** [_anointed ground_](/spell/anointed-ground-player-core-2) , _crisis of faith_, _harm_, [_heroism_](/spell/heroism-player-core); **2nd** _harm_, [_resist energy_](/spell/resist-energy-player-core), [_see the unseen_](/spell/see-the-unseen-player-core), _spiritual armament_; **1st** [_bless_](/spell/bless-player-core), _harm_, [_mystic armor_](/spell/mystic-armor-player-core), [_runic weapon_](/spell/runic-weapon-player-core); **Cantrips** [_divine lance_](/spell/divine-lance-player-core), [_forbidding ward_](/spell/forbidding-ward-player-core), [_guidance_](/spell/guidance-player-core), [_shield_](/spell/shield-player-core), [_vitality lash_](/spell/vitality-lash-player-core) or [_void warp_](/spell/void-warp-player-core)",
+    "descr": "**Tradition** divine\n **10th** _avatar_, [_weapon of judgment_](/spell/weapon-of-judgment-player-core-2) ; **9th** [_divine decree_](/spell/divine-decree-player-core), [_divine immolation_](/spell/divine-immolation-player-core), [_overwhelming presence_](/spell/overwhelming-presence-player-core), _weapon of judgment_ ; **8th** _divine immolation_, [_divine inspiration_](/spell/divine-inspiration-player-core), [_spiritual armament_](/spell/spiritual-armament-player-core), [_sacred form_](/spell/sacred-form-player-core-2) ; **7th** [_blessed boundary_](/spell/blessed-boundary-player-core), _divine decree_, _divine immolation_, [_harm_](/spell/harm-player-core); **6th** _blessed boundary_, _divine immolation_, _sacred form_ , _spiritual armament_; **5th** [_banishment_](/spell/banishment-player-core), _divine immolation_, [_divine wrath_](/spell/divine-wrath-player-core), _harm_; **4th** _divine wrath_, [_crisis of faith_](/spell/crisis-of-faith-player-core), _harm_, _spiritual armament_; **3rd** [_anointed ground_](/spell/anointed-ground-player-core-2) , _crisis of faith_, _harm_, [_heroism_](/spell/heroism-player-core); **2nd** _harm_, [_resist energy_](/spell/resist-energy-player-core), [_see the unseen_](/spell/see-the-unseen-player-core), _spiritual armament_; **1st** [_bless_](/spell/bless-player-core), _harm_, [_mystic armor_](/spell/mystic-armor-player-core), [_runic weapon_](/spell/runic-weapon-player-core); **Cantrips** [_divine lance_](/spell/divine-lance-player-core), [_forbidding ward_](/spell/forbidding-ward-player-core), [_guidance_](/spell/guidance-player-core), [_shield_](/spell/shield-player-core), [_vitality lash_](/spell/vitality-lash-player-core) or [_void warp_](/spell/void-warp-player-core)",
     "data": {
       "type": "other",
       "breadcrumbs": [

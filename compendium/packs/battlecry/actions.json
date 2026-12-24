@@ -1696,7 +1696,7 @@
     "systemVersion": "1.2.10",
     "name": "Passage of Lines",
     "slug": "passage-of-lines-battlecry",
-    "descr": "You command your allies to regroup, allowing endangered units to fall back while rested units press the advantage. Signal all squadmates within the aura of your commander's banner; each can swap positions with another willing ally adjacent to them. An ally can't swap into a space it can't fit into, and if one of the allies occupies more squares than the other, the smaller ally can move into any part of the larger ally's space as long as the two remain adjacent after the swap.\n\n*PFS Note:* This tactic can be used by [Prone](/condition/prone-player-core) PCs, but not PCs who are [Grabbed](/condition/grabbed-player-core), [Immobilized](/condition/immobilized-player-core), or otherwise unable to move of their own volition.",
+    "descr": "You command your allies to regroup, allowing endangered units to fall back while rested units press the advantage. Signal all squadmates within the aura of your commander's banner; each can swap positions with another willing ally adjacent to them. An ally can't swap into a space it can't fit into, and if one of the allies occupies more squares than the other, the smaller ally can move into any part of the larger ally's space as long as the two remain adjacent after the swap.",
     "data": {
       "rarity": "common",
       "traits": [

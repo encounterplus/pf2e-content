@@ -353,7 +353,7 @@
     "systemVersion": "1.2.10",
     "name": "Basic Crafter's Book",
     "slug": "basic-crafter-s-book-player-core",
-    "descr": "This book contains the formulas for Crafting the 0-level common items in Chapter 6 of the Pathfinder Player Core.",
+    "descr": "This book contains [formulas](/rule/formulas-rules-2214) for [Crafting](/rule/crafting-skill-player-core) the 0-level common items in [this chapter](/rule/chapter-6-equipment-rules-2143).",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -375,7 +375,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 287
       }
     ],
     "modifiers": [],
@@ -1687,7 +1688,7 @@
     "systemVersion": "1.2.10",
     "name": "Composite Longbow",
     "slug": "composite-longbow-player-core",
-    "descr": "This projectile weapon is made from horn, wood, and sinew laminated together to increase the power of its pull and the force of its projectile. Like all longbows, its great size also increases the bow's range and power. You must use two hands to fire it, and it cannot be used while mounted. Any time an ability is specifically restricted to a longbow, such as Erastil's favored weapon, it also applies to composite longbows unless otherwise stated.",
+    "descr": "This projectile weapon is made from horn, wood, and sinew laminated together to increase the power of its pull and the force of its projectile. Like all longbows, its great size also increases the bow's range and power. You must use two hands to fire it, and it cannot be used while mounted. Any time an ability is specifically restricted to a longbow, it also applies to composite longbows unless otherwise stated.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -2985,7 +2986,7 @@
     "systemVersion": "1.2.10",
     "name": "Formula Book (Blank)",
     "slug": "formula-book-blank-player-core",
-    "descr": "A formula book holds the formulas necessary to make items other than the common equipment from Pathfinder Player Core; characters of the [alchemist](/class/alchemist-player-core-2) class typically get one for free. Each formula book can hold the formulas for up to 100 different items. Formulas can also appear on parchment sheets, tablets, and almost any other medium; there's no need for you to copy them into a specific book as long as you can keep them on hand to reference them.",
+    "descr": "A formula book holds the [formulas](/rule/formulas-rules-2214) necessary to make items other than the common equipment from [this chapter](/rule/chapter-6-equipment-rules-2143); characters of the [alchemist](/class/alchemist-player-core-2) class typically get one for free. Each formula book can hold the formulas for up to 100 different items. Formulas can also appear on parchment sheets, tablets, and almost any other medium; there's no need for you to copy them into a specific book as long as you can keep them on hand to reference them.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -3007,7 +3008,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 288
       }
     ],
     "modifiers": [],
@@ -7358,7 +7360,7 @@
     "systemVersion": "1.2.10",
     "name": "Sawtooth Saber",
     "slug": "sawtooth-saber-player-core",
-    "descr": "The signature weapon of the Red Mantis assassins, this curved blade is serrated like a saw, hence the name.",
+    "descr": "This curved blade is serrated like a saw, hence the name.",
     "data": {
       "level": 0,
       "rarity": "uncommon",
@@ -7406,7 +7408,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 285
       }
     ],
     "modifiers": [],
@@ -7485,7 +7488,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 290
       }
     ],
     "modifiers": [],
@@ -7521,7 +7525,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 292
       }
     ],
     "modifiers": [],

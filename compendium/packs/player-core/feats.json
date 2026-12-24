@@ -1428,7 +1428,7 @@
     "systemVersion": "1.2.10",
     "name": "Anathema (Cleric)",
     "slug": "anathema-cleric-player-core",
-    "descr": "Acts fundamentally opposed to your deity's alignment or ideals are anathema to your faith. Learning or casting spells, committing acts, and using items that are anathema to your deity remove you from your deity's good graces.\n\nCasting spells with the evil trait is almost always anathema to good deities, and casting good spells is likewise anathema to evil deities; similarly, casting chaotic spells is anathema to lawful deities, and casting lawful spells is anathema to chaotic deities. A neutral cleric who worships a neutral deity isn't limited this way, but their alignment might change over time if they frequently cast spells or use abilities with a certain alignment. Similarly, casting spells that are anathema to the tenets or goals of your faith could interfere with your connection to your deity. For example, casting a spell to create undead would be anathema to Pharasma, the goddess of death. For borderline cases, you and your GM determine which acts are anathema.\n\nIf you perform enough acts that are anathema to your deity, or if your alignment changes to one not allowed by your deity, you lose the magical abilities that come from your connection to your deity. The class features that you lose are determined by the GM, but they likely include your divine font and all divine spellcasting. These abilities can be regained only if you demonstrate your repentance by conducting an [Atone](/ritual/atone-player-core) ritual.",
+    "descr": "Acts fundamentally opposed to your deity's ideals are anathema to your faith. Learning or casting spells, committing acts, and using items that are anathema to your deity remove you from your deity's good graces.\n\nCasting spells with the [unholy](/trait/unholy) trait is almost always anathema to deities who don't allow unholy sanctification, and casting [holy](/trait/holy) spells is likewise anathema to those who don't allow holy sanctification. Similarly, casting spells that are anathema to the tenets or goals of your faith could interfere with your connection to your deity. Many actions that are anathema don't appear in any deity's formal list. For borderline cases, you and your GM determine which acts are anathema.\n\nIf you perform enough acts that are anathema to your deity, you lose the magical abilities that come from your connection to your deity. The class features that you lose are determined by the GM, but they likely include your divine font and all cleric spellcasting. These abilities can be regained only if you repent by conducting an [atone](/ritual/atone-player-core) ritual.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -1439,7 +1439,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Acts fundamentally opposed to your deity's alignment or ideals are anathema to your faith. Learning or casting spells, committing acts, and using items that are anathema to your deity remove you from your deity's good graces.\n\nCasting spells with the evil trait is almost always anathema to good deities, and casting good spells is likewise anathema to evil deities; similarly, casting chaotic spells is anathema to lawful deities, and casting lawful spells is anathema to chaotic deities. A neutral cleric who worships a neutral deity isn't limited this way, but their alignment might change over time if they frequently cast spells or use abilities with a certain alignment. Similarly, casting spells that are anathema to the tenets or goals of your faith could interfere with your connection to your deity. For example, casting a spell to create undead would be anathema to Pharasma, the goddess of death. For borderline cases, you and your GM determine which acts are anathema.\n\nIf you perform enough acts that are anathema to your deity, or if your alignment changes to one not allowed by your deity, you lose the magical abilities that come from your connection to your deity. The class features that you lose are determined by the GM, but they likely include your divine font and all divine spellcasting. These abilities can be regained only if you demonstrate your repentance by conducting an Atone ritual.",
+      "benefits": "Acts fundamentally opposed to your deity's ideals are anathema to your faith. Learning or casting spells, committing acts, and using items that are anathema to your deity remove you from your deity's good graces.\n\nCasting spells with the unholy trait is almost always anathema to deities who don't allow unholy sanctification, and casting holy spells is likewise anathema to those who don't allow holy sanctification. Similarly, casting spells that are anathema to the tenets or goals of your faith could interfere with your connection to your deity. Many actions that are anathema don't appear in any deity's formal list. For borderline cases, you and your GM determine which acts are anathema.\n\nIf you perform enough acts that are anathema to your deity, you lose the magical abilities that come from your connection to your deity. The class features that you lose are determined by the GM, but they likely include your divine font and all cleric spellcasting. These abilities can be regained only if you repent by conducting an atone ritual.",
       "traitLinks": [
         {
           "label": "cleric",
@@ -1459,7 +1459,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 110
       }
     ],
     "modifiers": [],
@@ -1698,7 +1699,7 @@
     "systemVersion": "1.2.10",
     "name": "Angelkin",
     "slug": "angelkin-player-core",
-    "descr": "You descend from an angel, a winged messenger from Nirvana or one of the other celestial realms. You gain the trained proficiency rank in Society. If you would automatically become trained in Society (from your background or class, for example), you instead become trained in a skill of your choice. You know the [Empyrean](/language/empyrean) language, and you gain the [Multilingual](/feat/multilingual-player-core) skill feat.",
+    "descr": "You descend from an angel. You gain the trained proficiency rank in Society. If you would automatically become trained in Society (from your background or class, for example), you instead become trained in a skill of your choice. You know the [Empyrean](/language/empyrean) language, and you gain the [Multilingual](/feat/multilingual-player-core) skill feat.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -1710,7 +1711,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "You descend from an angel, a winged messenger from Nirvana or one of the other celestial realms. You gain the trained proficiency rank in Society. If you would automatically become trained in Society (from your background or class, for example), you instead become trained in a skill of your choice. You know the Empyrean language, and you gain the Multilingual skill feat.",
+      "benefits": "You descend from an angel. You gain the trained proficiency rank in Society. If you would automatically become trained in Society (from your background or class, for example), you instead become trained in a skill of your choice. You know the Empyrean language, and you gain the Multilingual skill feat.",
       "traitLinks": [
         {
           "label": "lineage",
@@ -1735,7 +1736,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 79
       }
     ],
     "modifiers": [],
@@ -2352,7 +2354,7 @@
     "systemVersion": "1.2.10",
     "name": "Arcane School",
     "slug": "arcane-school-player-core",
-    "descr": "Most wizards acquire their knowledge of spells from a formal educational institution, such as the Arcanamirium or the Magaambya. At 1st level, you choose your arcane school, which grants you magical abilities.\n\nYou gain additional spells and spell slots from the curriculum taught at the school you attended. Some wizards follow the school of unified magical theory, which attempts to forge a new school by studying independently and drawing information from a multitude of texts and tutors. Though a wizard with this approach lacks the focus of formal training, they have greater flexibility.",
+    "descr": "Most wizards acquire their knowledge of spells from a formal educational institution. At 1st level, you choose your arcane school, which grants you magical abilities.\n\nYou gain additional spells and spell slots from the curriculum taught at the school you attended. Some wizards follow the school of unified magical theory, which attempts to forge a new school by studying independently and drawing information from a multitude of texts and tutors. Though a wizard with this approach lacks the focus of formal training, they have greater flexibility.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -2363,7 +2365,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Most wizards acquire their knowledge of spells from a formal educational institution, such as the Arcanamirium or the Magaambya. At 1st level, you choose your arcane school, which grants you magical abilities.\n\nYou gain additional spells and spell slots from the curriculum taught at the school you attended. Some wizards follow the school of unified magical theory, which attempts to forge a new school by studying independently and drawing information from a multitude of texts and tutors. Though a wizard with this approach lacks the focus of formal training, they have greater flexibility.",
+      "benefits": "Most wizards acquire their knowledge of spells from a formal educational institution. At 1st level, you choose your arcane school, which grants you magical abilities.\n\nYou gain additional spells and spell slots from the curriculum taught at the school you attended. Some wizards follow the school of unified magical theory, which attempts to forge a new school by studying independently and drawing information from a multitude of texts and tutors. Though a wizard with this approach lacks the focus of formal training, they have greater flexibility.",
       "traitLinks": [
         {
           "label": "wizard",
@@ -3025,7 +3027,7 @@
     "systemVersion": "1.2.10",
     "name": "Avatar's Protection",
     "slug": "avatar-s-protection-player-core",
-    "descr": "**Trigger** You are critically hit by an enemy.\n\n**Requirements** You have an [Avatar](/spell/avatar-player-core) spell prepared.\n\n---\n\nIn moments of danger, you can call upon your god's form in an instant. You cast *avatar* from your spell slots. The triggering critical hit is reduced to a normal hit, and its damage is applied after gaining the *avatar* spell's temporary Hit Points.",
+    "descr": "**Trigger** You are critically hit by an enemy.\n\n**Requirements** You have an Avatar spell prepared.\n\n---\n\nIn moments of danger, you can call upon your god's form in an instant. You cast *avatar* from your spell slots. The triggering critical hit is reduced to a normal hit, and its damage is applied after gaining the *avatar* spell's temporary Hit Points.",
     "data": {
       "level": 20,
       "rarity": "common",
@@ -9125,7 +9127,7 @@
     "systemVersion": "1.2.10",
     "name": "Deadly Simplicity",
     "slug": "deadly-simplicity-player-core",
-    "descr": "When you are wielding your deity's favored weapon, increase the damage die size of that weapon by one step.\n\nIf your deity's favored weapon is an unarmed attack (such as a fist, if you worship Irori) and its damage die is smaller than d6, instead increase its damage die size to d6.",
+    "descr": "When you are wielding your deity's favored weapon, increase the damage die size of that weapon by one step.\n\nIf your deity's favored weapon is an unarmed attack and its damage die is smaller than d6, instead increase its damage die size to d6.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -9136,7 +9138,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "When you are wielding your deity's favored weapon, increase the damage die size of that weapon by one step.\n\nIf your deity's favored weapon is an unarmed attack (such as a fist, if you worship Irori) and its damage die is smaller than d6, instead increase its damage die size to d6.",
+      "benefits": "When you are wielding your deity's favored weapon, increase the damage die size of that weapon by one step.\n\nIf your deity's favored weapon is an unarmed attack and its damage die is smaller than d6, instead increase its damage die size to d6.",
       "traitLinks": [
         {
           "label": "cleric",
@@ -9543,7 +9545,7 @@
     "systemVersion": "1.2.10",
     "name": "Defy Death",
     "slug": "defy-death-player-core",
-    "descr": "You're exceptionally difficult to kill. The DC of your recovery checks is equal to 9 + your dying value, or 8 + your dying value if you have the [Toughness](/feat/toughness-player-core) general feat. In addition, whenever someone returns you to life using magic that would normally leave you debilitated for a week (such as [Raise Dead](/spell/raise-dead-player-core) or the [resurrect](/ritual/resurrect-player-core) ritual), you don't suffer that condition.",
+    "descr": "You're exceptionally difficult to kill. The DC of your recovery checks is equal to 9 + your dying value, or 8 + your dying value if you have the [Toughness](/feat/toughness-player-core) general feat. In addition, whenever someone returns you to life using magic that would normally leave you debilitated for a week (such as Raise Dead or the resurrect ritual), you don't suffer that condition.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -9679,7 +9681,7 @@
     "systemVersion": "1.2.10",
     "name": "Deity (Cleric)",
     "slug": "deity-cleric-player-core",
-    "descr": "As a cleric, you are a mortal servitor of a deity you revere above all others. Your deity grants you the trained proficiency rank in one skill and with the deity's favored weapon. If the favored weapon is uncommon, you also get access to that weapon.\n\nYour deity also adds spells to your spell list. You can prepare these just like you can any spell on the divine spell list once you can prepare spells of their rank as a cleric. Any of these spells that aren't normally on the divine list are still divine spells if you prepare them this way.\n\n## Sanctification\n\nDepending on your deity, their sanctification can make you holy or unholy. This gives you the holy or [unholy](/trait/unholy) trait, which commits you to one side of a struggle over the souls of the planes and may be referenced in other abilities. If you \"can be\" holy or unholy according to your deity, you make that choice, and if you \"must be\" holy or unholy you gain the trait automatically. If you gain the opposing trait in some way, you lose the previous trait until you complete an [atone](/ritual/atone-player-core) ritual.\n\n## Anathema\n\nActs fundamentally opposed to your deity's ideals are anathema to your faith. Learning or casting spells, committing acts, and using items that are anathema to your deity remove you from your deity's good graces.\n\nCasting spells with the unholy trait is almost always anathema to deities who don't allow unholy sanctification, and casting holy spells is likewise anathema to those who don't allow holy sanctification. Similarly, casting spells that are anathema to the tenets or goals of your faith could interfere with your connection to your deity. For example, casting a spell to create undead would be anathema to Pharasma, the goddess of death. Many actions that are anathema don't appear in any deity's formal list. For borderline cases, you and your GM determine which acts are anathema.\n\nIf you perform enough acts that are anathema to your deity, you lose the magical abilities that come from your connection to your deity. The class features that you lose are determined by the GM, but they likely include your divine font and all cleric spellcasting. These abilities can be regained only if you repent by conducting an atone ritual.",
+    "descr": "As a cleric, you are a mortal servitor of a deity you revere above all others. Your deity grants you the trained proficiency rank in one skill and with the deity's favored weapon. If the favored weapon is uncommon, you also get access to that weapon.\n\nYour deity also adds spells to your spell list. You can prepare these just like you can any spell on the divine spell list once you can prepare spells of their rank as a cleric. Any of these spells that aren't normally on the divine list are still divine spells if you prepare them this way.\n\n## Sanctification\n\nDepending on your deity, their sanctification can make you holy or unholy. This gives you the holy or [unholy](/trait/unholy) trait, which commits you to one side of a struggle over the souls of the planes and may be referenced in other abilities. If you \"can be\" holy or unholy according to your deity, you make that choice, and if you \"must be\" holy or unholy you gain the trait automatically. If you gain the opposing trait in some way, you lose the previous trait until you complete an [atone](/ritual/atone-player-core) ritual.\n\n## Anathema\n\nActs fundamentally opposed to your deity's ideals are anathema to your faith. Learning or casting spells, committing acts, and using items that are anathema to your deity remove you from your deity's good graces.\n\nCasting spells with the unholy trait is almost always anathema to deities who don't allow unholy sanctification, and casting holy spells is likewise anathema to those who don't allow holy sanctification. Similarly, casting spells that are anathema to the tenets or goals of your faith could interfere with your connection to your deity. Many actions that are anathema don't appear in any deity's formal list. For borderline cases, you and your GM determine which acts are anathema.\n\nIf you perform enough acts that are anathema to your deity, you lose the magical abilities that come from your connection to your deity. The class features that you lose are determined by the GM, but they likely include your divine font and all cleric spellcasting. These abilities can be regained only if you repent by conducting an atone ritual.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -9690,7 +9692,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "As a cleric, you are a mortal servitor of a deity you revere above all others. Your deity grants you the trained proficiency rank in one skill and with the deity's favored weapon. If the favored weapon is uncommon, you also get access to that weapon.\n\nYour deity also adds spells to your spell list. You can prepare these just like you can any spell on the divine spell list once you can prepare spells of their rank as a cleric. Any of these spells that aren't normally on the divine list are still divine spells if you prepare them this way.\n\n## Sanctification\n\nDepending on your deity, their sanctification can make you holy or unholy. This gives you the holy or unholy trait, which commits you to one side of a struggle over the souls of the planes and may be referenced in other abilities. If you \"can be\" holy or unholy according to your deity, you make that choice, and if you \"must be\" holy or unholy you gain the trait automatically. If you gain the opposing trait in some way, you lose the previous trait until you complete an atone ritual.\n\n## Anathema\n\nActs fundamentally opposed to your deity's ideals are anathema to your faith. Learning or casting spells, committing acts, and using items that are anathema to your deity remove you from your deity's good graces.\n\nCasting spells with the unholy trait is almost always anathema to deities who don't allow unholy sanctification, and casting holy spells is likewise anathema to those who don't allow holy sanctification. Similarly, casting spells that are anathema to the tenets or goals of your faith could interfere with your connection to your deity. For example, casting a spell to create undead would be anathema to Pharasma, the goddess of death. Many actions that are anathema don't appear in any deity's formal list. For borderline cases, you and your GM determine which acts are anathema.\n\nIf you perform enough acts that are anathema to your deity, you lose the magical abilities that come from your connection to your deity. The class features that you lose are determined by the GM, but they likely include your divine font and all cleric spellcasting. These abilities can be regained only if you repent by conducting an atone ritual.",
+      "benefits": "As a cleric, you are a mortal servitor of a deity you revere above all others. Your deity grants you the trained proficiency rank in one skill and with the deity's favored weapon. If the favored weapon is uncommon, you also get access to that weapon.\n\nYour deity also adds spells to your spell list. You can prepare these just like you can any spell on the divine spell list once you can prepare spells of their rank as a cleric. Any of these spells that aren't normally on the divine list are still divine spells if you prepare them this way.\n\n## Sanctification\n\nDepending on your deity, their sanctification can make you holy or unholy. This gives you the holy or unholy trait, which commits you to one side of a struggle over the souls of the planes and may be referenced in other abilities. If you \"can be\" holy or unholy according to your deity, you make that choice, and if you \"must be\" holy or unholy you gain the trait automatically. If you gain the opposing trait in some way, you lose the previous trait until you complete an atone ritual.\n\n## Anathema\n\nActs fundamentally opposed to your deity's ideals are anathema to your faith. Learning or casting spells, committing acts, and using items that are anathema to your deity remove you from your deity's good graces.\n\nCasting spells with the unholy trait is almost always anathema to deities who don't allow unholy sanctification, and casting holy spells is likewise anathema to those who don't allow holy sanctification. Similarly, casting spells that are anathema to the tenets or goals of your faith could interfere with your connection to your deity. Many actions that are anathema don't appear in any deity's formal list. For borderline cases, you and your GM determine which acts are anathema.\n\nIf you perform enough acts that are anathema to your deity, you lose the magical abilities that come from your connection to your deity. The class features that you lose are determined by the GM, but they likely include your divine font and all cleric spellcasting. These abilities can be regained only if you repent by conducting an atone ritual.",
       "traitLinks": [
         {
           "label": "cleric",
@@ -9710,7 +9712,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 110
       }
     ],
     "modifiers": [],
@@ -13513,7 +13516,7 @@
     "systemVersion": "1.2.10",
     "name": "Enigma",
     "slug": "enigma-player-core",
-    "descr": "Your muse is a mystery, driving you to uncover the hidden secrets of life and the multiverse. These muses can be people you cannot fully grasp, texts layered deeply with symbolism, or emotional paradoxes that underline a lifetime's work. If your muse is an otherworldly creature, it might be a mysterious aeon or an occult dragon; if a deity, it might be Irori or Nethys. Art inspired by an enigma muse could be cryptic, eerie, or laden with speculation and conspiracy. As a bard with the enigma muse, you support your allies by providing knowledge alongside inspiration and occult support.\n\n**Muse Feat** [Bardic Lore](/feat/bardic-lore-player-core)\n\n**Muse Spell** [Sure Strike](/spell/sure-strike-player-core)",
+    "descr": "Your muse is a mystery, driving you to uncover the hidden secrets of life and the multiverse. These muses can be people you cannot fully grasp, texts layered deeply with symbolism, or emotional paradoxes that underline a lifetime's work. Art inspired by an enigma muse could be cryptic, eerie, or laden with speculation and conspiracy. As a bard with the enigma muse, you support your allies by providing knowledge alongside inspiration and occult support.\n\n**Muse Feat** [Bardic Lore](/feat/bardic-lore-player-core)\n\n**Muse Spell** [Sure Strike](/spell/sure-strike-player-core)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -13524,7 +13527,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Your muse is a mystery, driving you to uncover the hidden secrets of life and the multiverse. These muses can be people you cannot fully grasp, texts layered deeply with symbolism, or emotional paradoxes that underline a lifetime's work. If your muse is an otherworldly creature, it might be a mysterious aeon or an occult dragon; if a deity, it might be Irori or Nethys. Art inspired by an enigma muse could be cryptic, eerie, or laden with speculation and conspiracy. As a bard with the enigma muse, you support your allies by providing knowledge alongside inspiration and occult support.\n\n**Muse Feat** Bardic Lore\n\n**Muse Spell** Sure Strike",
+      "benefits": "Your muse is a mystery, driving you to uncover the hidden secrets of life and the multiverse. These muses can be people you cannot fully grasp, texts layered deeply with symbolism, or emotional paradoxes that underline a lifetime's work. Art inspired by an enigma muse could be cryptic, eerie, or laden with speculation and conspiracy. As a bard with the enigma muse, you support your allies by providing knowledge alongside inspiration and occult support.\n\n**Muse Feat** Bardic Lore\n\n**Muse Spell** Sure Strike",
       "traitLinks": [
         {
           "label": "bard",
@@ -14066,7 +14069,7 @@
     "systemVersion": "1.2.10",
     "name": "Experienced Smuggler",
     "slug": "experienced-smuggler-player-core",
-    "descr": "You often smuggle things past the authorities. When the GM rolls your Stealth check to see if a passive observer notices a small item you've concealed, the GM uses the number rolled or 10—whichever is higher—as the result of your die roll, adding it to your Stealth modifier to determine your Stealth check result. If you're a master in Stealth, the GM uses the number rolled or 15, and if you're legendary in Stealth, you automatically succeed at hiding a small concealed item from passive observers. This provides no benefits when a creature attempts a Perception check while actively searching you for hidden items.\n\n---\n\n**PFS Note** This feat allows you to Earn Income with Underworld Lore with tasks of your level -1 (instead of the normal level -2).",
+    "descr": "You often smuggle things past the authorities. When the GM rolls your Stealth check to see if a passive observer notices a small item you've concealed, the GM uses the number rolled or 10—whichever is higher—as the result of your die roll, adding it to your Stealth modifier to determine your Stealth check result. If you're a master in Stealth, the GM uses the number rolled or 15, and if you're legendary in Stealth, you automatically succeed at hiding a small concealed item from passive observers. This provides no benefits when a creature attempts a Perception check while actively searching you for hidden items.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -14078,7 +14081,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "You often smuggle things past the authorities. When the GM rolls your Stealth check to see if a passive observer notices a small item you've concealed, the GM uses the number rolled or 10—whichever is higher—as the result of your die roll, adding it to your Stealth modifier to determine your Stealth check result. If you're a master in Stealth, the GM uses the number rolled or 15, and if you're legendary in Stealth, you automatically succeed at hiding a small concealed item from passive observers. This provides no benefits when a creature attempts a Perception check while actively searching you for hidden items.\n\n---\n\n**PFS Note** This feat allows you to Earn Income with Underworld Lore with tasks of your level -1 (instead of the normal level -2).",
+      "benefits": "You often smuggle things past the authorities. When the GM rolls your Stealth check to see if a passive observer notices a small item you've concealed, the GM uses the number rolled or 10—whichever is higher—as the result of your die roll, adding it to your Stealth modifier to determine your Stealth check result. If you're a master in Stealth, the GM uses the number rolled or 15, and if you're legendary in Stealth, you automatically succeed at hiding a small concealed item from passive observers. This provides no benefits when a creature attempts a Perception check while actively searching you for hidden items.",
       "traitLinks": [
         {
           "label": "general",
@@ -14168,7 +14171,7 @@
     "systemVersion": "1.2.10",
     "name": "Experimental Spellshaping",
     "slug": "experimental-spellshaping-player-core",
-    "descr": "Your thesis posits that the magical practice of spellshaping can be realized more efficiently by altering variables and parameters as you cast, imitating the wizards of long ago who had to work out their own spells themselves. This allows you efficient access to various spellshape effects.\n\nYou gain one 1st-level spellshape wizard feat of your choice. Starting at 4th level, during your daily preparations, you can gain a spellshape wizard feat of your choice that has a level requirement of no more than half your level, which you can use until your next daily preparations.",
+    "descr": "You gain one 1st-level spellshape wizard feat of your choice. Starting at 4th level, during your daily preparations, you can gain a spellshape wizard feat of your choice that has a level requirement of no more than half your level, which you can use until your next daily preparations.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -14179,7 +14182,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Your thesis posits that the magical practice of spellshaping can be realized more efficiently by altering variables and parameters as you cast, imitating the wizards of long ago who had to work out their own spells themselves. This allows you efficient access to various spellshape effects.\n\nYou gain one 1st-level spellshape wizard feat of your choice. Starting at 4th level, during your daily preparations, you can gain a spellshape wizard feat of your choice that has a level requirement of no more than half your level, which you can use until your next daily preparations.",
+      "benefits": "You gain one 1st-level spellshape wizard feat of your choice. Starting at 4th level, during your daily preparations, you can gain a spellshape wizard feat of your choice that has a level requirement of no more than half your level, which you can use until your next daily preparations.",
       "traitLinks": [
         {
           "label": "wizard",
@@ -14199,7 +14202,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 195
       }
     ],
     "modifiers": [],
@@ -15618,7 +15622,7 @@
     "systemVersion": "1.2.10",
     "name": "Fey Fellowship",
     "slug": "fey-fellowship-player-core",
-    "descr": "Your enhanced fey connection (either through your blood or via prolonged contact with their kind) affords you a warmer reception from creatures of the First World as well as tools to foil their tricks or withstand their magic. You gain a +2 circumstance bonus to both Perception checks and saving throws against fey.\n\nIn addition, whenever you meet a fey creature in a social situation, you can immediately attempt a Diplomacy check to [Make An Impression](/action/make-an-impression-player-core) on that creature rather than needing to converse for 1 minute. You take a –5 penalty to the check. If you fail, you can engage in 1 minute of conversation and attempt a new check at the end of that time rather than accepting the failure or critical failure result.",
+    "descr": "You gain a +2 circumstance bonus to both Perception checks and saving throws against fey.\n\nIn addition, whenever you meet a fey creature in a social situation, you can immediately attempt a Diplomacy check to [Make An Impression](/action/make-an-impression-player-core) on that creature rather than needing to converse for 1 minute. You take a –5 penalty to the check. If you fail, you can engage in 1 minute of conversation and attempt a new check at the end of that time rather than accepting the failure or critical failure result.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -15629,7 +15633,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Your enhanced fey connection (either through your blood or via prolonged contact with their kind) affords you a warmer reception from creatures of the First World as well as tools to foil their tricks or withstand their magic. You gain a +2 circumstance bonus to both Perception checks and saving throws against fey.\n\nIn addition, whenever you meet a fey creature in a social situation, you can immediately attempt a Diplomacy check to Make An Impression on that creature rather than needing to converse for 1 minute. You take a –5 penalty to the check. If you fail, you can engage in 1 minute of conversation and attempt a new check at the end of that time rather than accepting the failure or critical failure result.",
+      "benefits": "You gain a +2 circumstance bonus to both Perception checks and saving throws against fey.\n\nIn addition, whenever you meet a fey creature in a social situation, you can immediately attempt a Diplomacy check to Make An Impression on that creature rather than needing to converse for 1 minute. You take a –5 penalty to the check. If you fail, you can engage in 1 minute of conversation and attempt a new check at the end of that time rather than accepting the failure or critical failure result.",
       "traitLinks": [
         {
           "label": "gnome",
@@ -15649,7 +15653,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 52
       }
     ],
     "modifiers": [],
@@ -16286,96 +16291,6 @@
     },
     "tags": [
       "cleric",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "C31A7A83-C635-5E27-916E-499169EADBAF",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "First World Adept",
-    "slug": "first-world-adept-player-core",
-    "descr": "Over time your fey magic has grown stronger. You gain [Invisibility](/spell/invisibility-player-core) and [Revealing Light](/spell/revealing-light-player-core) as 2nd-rank primal innate spells. You can cast each of these primal innate spells once per day.",
-    "data": {
-      "level": 9,
-      "rarity": "common",
-      "traits": [
-        "gnome"
-      ],
-      "prerequisites": "at least one primal innate spell",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "Over time your fey magic has grown stronger. You gain Invisibility and Revealing Light as 2nd-rank primal innate spells. You can cast each of these primal innate spells once per day.",
-      "traitLinks": [
-        {
-          "label": "gnome",
-          "slug": "gnome"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "gnome",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "3CF066FE-4764-519D-AADD-972EC2C79F53",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "First World Magic",
-    "slug": "first-world-magic-player-core",
-    "descr": "Your connection to the First World grants you a primal innate spell, much like those of the fey. Choose one cantrip from the primal spell list. You can cast this spell as a primal innate spell at will. A cantrip is heightened to a spell rank equal to half your level rounded up.",
-    "data": {
-      "level": 1,
-      "rarity": "common",
-      "traits": [
-        "gnome"
-      ],
-      "prerequisites": "",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "Your connection to the First World grants you a primal innate spell, much like those of the fey. Choose one cantrip from the primal spell list. You can cast this spell as a primal innate spell at will. A cantrip is heightened to a spell rank equal to half your level rounded up.",
-      "traitLinks": [
-        {
-          "label": "gnome",
-          "slug": "gnome"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "gnome",
       "player-core",
       "remaster"
     ],
@@ -18382,7 +18297,7 @@
     "systemVersion": "1.2.10",
     "name": "Grimspawn",
     "slug": "grimspawn-player-core",
-    "descr": "Your lineage traces back to a daemon, one of the manifestations of horrific forms of death that devour souls within their foul home of Abaddon. As a result, you cling tenaciously to the last shreds of your own life force. You gain the [Diehard](/feat/diehard-player-core) general feat.",
+    "descr": "Your lineage traces back to a daemon, one of the manifestations of horrific forms of death that devour souls. As a result, you cling tenaciously to the last shreds of your own life force. You gain the [Diehard](/feat/diehard-player-core) general feat.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -18394,7 +18309,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Your lineage traces back to a daemon, one of the manifestations of horrific forms of death that devour souls within their foul home of Abaddon. As a result, you cling tenaciously to the last shreds of your own life force. You gain the Diehard general feat.",
+      "benefits": "Your lineage traces back to a daemon, one of the manifestations of horrific forms of death that devour souls. As a result, you cling tenaciously to the last shreds of your own life force. You gain the Diehard general feat.",
       "traitLinks": [
         {
           "label": "lineage",
@@ -18419,7 +18334,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 79
       }
     ],
     "modifiers": [],
@@ -20088,51 +20004,6 @@
     },
     "tags": [
       "orc",
-      "player-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "09E895A5-0959-5EFB-AF54-49448702DE43",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Homeward Bound",
-    "slug": "homeward-bound-player-core",
-    "descr": "**Frequency** twice per week\n\n---\n\nThe connection between you and the First World resonates within your body stronger than it does for most gnomes, allowing you to cross the threshold between the Universe and the First World. You gain [Interplanar Teleport](/spell/interplanar-teleport-player-core) as a primal innate spell. You can cast it twice per week. This can be used only to travel back and forth between the First World and the Universe. Due to your body's natural resonance, you can act as a locus for the spell, and you don't require a specially attuned planar key.",
-    "data": {
-      "level": 17,
-      "rarity": "uncommon",
-      "traits": [
-        "gnome"
-      ],
-      "prerequisites": "",
-      "frequency": "twice per week",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "**Frequency** twice per week\n\n---\n\nThe connection between you and the First World resonates within your body stronger than it does for most gnomes, allowing you to cross the threshold between the Universe and the First World. You gain Interplanar Teleport as a primal innate spell. You can cast it twice per week. This can be used only to travel back and forth between the First World and the Universe. Due to your body's natural resonance, you can act as a locus for the spell, and you don't require a specially attuned planar key.",
-      "traitLinks": [
-        {
-          "label": "gnome",
-          "slug": "gnome"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "gnome",
       "player-core",
       "remaster"
     ],
@@ -24051,7 +23922,7 @@
     "systemVersion": "1.2.10",
     "name": "Lesson of Death",
     "slug": "lesson-of-death-player-core",
-    "descr": "You gain the [Curse Of Death](/spell/curse-of-death-player-core) hex, and your familiar learns [Raise Dead](/spell/raise-dead-player-core).",
+    "descr": "You gain the [Curse Of Death](/spell/curse-of-death-player-core) hex, and your familiar learns Raise Dead.",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -24703,7 +24574,7 @@
         },
         {
           "label": "kineticist",
-          "slug": "kineticist"
+          "slug": ""
         },
         {
           "label": "necromancer",
@@ -24777,7 +24648,7 @@
         },
         {
           "label": "kineticist",
-          "slug": "kineticist"
+          "slug": ""
         },
         {
           "label": "rogue",
@@ -25250,7 +25121,7 @@
     "systemVersion": "1.2.10",
     "name": "Maestro",
     "slug": "maestro-player-core",
-    "descr": "Your muse constantly inspires you to greater heights of artistic prowess. For many bards, a teacher or rival fills this role, although some set their sights higher and attempt to surpass great composers of the past or blaze a new trail entirely. If your muse is a supernatural creature, it might be one who loves to perform, such as a choral angel or a lyrakien azata; if a deity, it might be Shelyn. Art inspired by a maestro muse is precise and inventive, a formalist achievement.\n\nAs a bard with a maestro muse, you are an inspiration to your allies and confident of your musical and oratorical abilities.\n\n**Muse Feat** [Lingering Composition](/feat/lingering-composition-player-core)\n\n**Muse Spell** [Soothe](/spell/soothe-player-core)",
+    "descr": "Your muse constantly inspires you to greater heights of artistic prowess. For many bards, a teacher or rival fills this role, although some set their sights higher and attempt to surpass great composers of the past or blaze a new trail entirely. Art inspired by a maestro muse is precise and inventive, a formalist achievement.\n\nAs a bard with a maestro muse, you are an inspiration to your allies and confident of your musical and oratorical abilities.\n\n**Muse Feat** [Lingering Composition](/feat/lingering-composition-player-core)\n\n**Muse Spell** [Soothe](/spell/soothe-player-core)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -25261,7 +25132,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Your muse constantly inspires you to greater heights of artistic prowess. For many bards, a teacher or rival fills this role, although some set their sights higher and attempt to surpass great composers of the past or blaze a new trail entirely. If your muse is a supernatural creature, it might be one who loves to perform, such as a choral angel or a lyrakien azata; if a deity, it might be Shelyn. Art inspired by a maestro muse is precise and inventive, a formalist achievement.\n\nAs a bard with a maestro muse, you are an inspiration to your allies and confident of your musical and oratorical abilities.\n\n**Muse Feat** Lingering Composition\n\n**Muse Spell** Soothe",
+      "benefits": "Your muse constantly inspires you to greater heights of artistic prowess. For many bards, a teacher or rival fills this role, although some set their sights higher and attempt to surpass great composers of the past or blaze a new trail entirely. Art inspired by a maestro muse is precise and inventive, a formalist achievement.\n\nAs a bard with a maestro muse, you are an inspiration to your allies and confident of your musical and oratorical abilities.\n\n**Muse Feat** Lingering Composition\n\n**Muse Spell** Soothe",
       "traitLinks": [
         {
           "label": "bard",
@@ -28210,7 +28081,7 @@
     "systemVersion": "1.2.10",
     "name": "Musetouched",
     "slug": "musetouched-player-core",
-    "descr": "Your blood sings with the liberating power of the azatas, living embodiments of freedom from the wild realm of Elysium. You gain a +1 circumstance bonus to [Escape](/action/escape-player-core). When you roll a critical failure on a check to Escape, you get a failure instead, and when you roll a success, you get a critical success instead.",
+    "descr": "Your blood sings with the liberating power of the azatas. You gain a +1 circumstance bonus to [Escape](/action/escape-player-core). When you roll a critical failure on a check to Escape, you get a failure instead, and when you roll a success, you get a critical success instead.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -28222,7 +28093,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Your blood sings with the liberating power of the azatas, living embodiments of freedom from the wild realm of Elysium. You gain a +1 circumstance bonus to Escape. When you roll a critical failure on a check to Escape, you get a failure instead, and when you roll a success, you get a critical success instead.",
+      "benefits": "Your blood sings with the liberating power of the azatas. You gain a +1 circumstance bonus to Escape. When you roll a critical failure on a check to Escape, you get a failure instead, and when you roll a success, you get a critical success instead.",
       "traitLinks": [
         {
           "label": "lineage",
@@ -28247,7 +28118,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 79
       }
     ],
     "modifiers": [],
@@ -29374,7 +29246,7 @@
     "systemVersion": "1.2.10",
     "name": "Orc Lore",
     "slug": "orc-lore-player-core",
-    "descr": "The hold elders taught you your people's histories, told tales of great athletic feats, and shared with you the hardships your ancestors endured so that you can pass this wisdom down to future generations. You become trained in Athletics and Survival. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Orc Lore.",
+    "descr": "You become trained in Athletics and Survival. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Orc Lore.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -29385,7 +29257,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "The hold elders taught you your people's histories, told tales of great athletic feats, and shared with you the hardships your ancestors endured so that you can pass this wisdom down to future generations. You become trained in Athletics and Survival. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the Additional Lore general feat for Orc Lore.",
+      "benefits": "You become trained in Athletics and Survival. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the Additional Lore general feat for Orc Lore.",
       "traitLinks": [
         {
           "label": "orc",
@@ -29405,7 +29277,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 72
       }
     ],
     "modifiers": [],
@@ -31132,7 +31005,7 @@
     "systemVersion": "1.2.10",
     "name": "Pitborn",
     "slug": "pitborn-player-core",
-    "descr": "Your blood bears the mark of a demon, a living embodiment of sin from the fetid depths of the Outer Rifts. Demonic power pulses through your veins and manifests in a different way for each pitborn, whether you have webbed fingers and thrive in the water, large hands capable of wrestling larger foes, or some other manifestation. You are trained in Athletics. If you were already trained in Athletics (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain any one common 1st-level skill feat with a prerequisite of trained in Athletics, as reflects the manifestation of your fiendish blood.",
+    "descr": "Your blood bears the mark of a demon. Demonic power pulses through your veins and manifests in a different way for each pitborn, whether you have webbed fingers and thrive in the water, large hands capable of wrestling larger foes, or some other manifestation. You are trained in Athletics. If you were already trained in Athletics (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain any one common 1st-level skill feat with a prerequisite of trained in Athletics, as reflects the manifestation of your fiendish blood.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -31144,7 +31017,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Your blood bears the mark of a demon, a living embodiment of sin from the fetid depths of the Outer Rifts. Demonic power pulses through your veins and manifests in a different way for each pitborn, whether you have webbed fingers and thrive in the water, large hands capable of wrestling larger foes, or some other manifestation. You are trained in Athletics. If you were already trained in Athletics (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain any one common 1st-level skill feat with a prerequisite of trained in Athletics, as reflects the manifestation of your fiendish blood.",
+      "benefits": "Your blood bears the mark of a demon. Demonic power pulses through your veins and manifests in a different way for each pitborn, whether you have webbed fingers and thrive in the water, large hands capable of wrestling larger foes, or some other manifestation. You are trained in Athletics. If you were already trained in Athletics (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain any one common 1st-level skill feat with a prerequisite of trained in Athletics, as reflects the manifestation of your fiendish blood.",
       "traitLinks": [
         {
           "label": "lineage",
@@ -31169,7 +31042,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 79
       }
     ],
     "modifiers": [],
@@ -31570,7 +31444,7 @@
     "systemVersion": "1.2.10",
     "name": "Polymath",
     "slug": "polymath-player-core",
-    "descr": "Your muse is a jack of all trades, flitting between skills and pursuits. Some bards are constantly moved by new muses or draw their inspiration from an idealized being, whether it's based on a real person or purely philosophical. If your muse is a single creature, it might be an eclectic creature like a fey or one who's learned a lot over a long lifespan; if a deity, it might be Desna or Calistria. Art inspired by a polymath muse is restless, with each composition exhibiting new techniques and an ever-evolving style.\n\nAs a bard with a polymath muse, you are interested in a wide array of topics but rarely dedicated to any one, and you rarely make up your mind—you want to try everything.\n\n**Muse Feat** [Versatile Performance](/feat/versatile-performance-player-core)\n\n**Muse Spell** [Phantasmal Minion](/spell/phantasmal-minion-player-core)",
+    "descr": "Your muse is a jack of all trades, flitting between skills and pursuits. Some bards are constantly moved by new muses or draw their inspiration from an idealized being, whether it's based on a real person or purely philosophical. Art inspired by a polymath muse is restless, with each composition exhibiting new techniques and an ever-evolving style.\n\nAs a bard with a polymath muse, you are interested in a wide array of topics but rarely dedicated to any one, and you rarely make up your mind—you want to try everything.\n\n**Muse Feat** [Versatile Performance](/feat/versatile-performance-player-core)\n\n**Muse Spell** [Phantasmal Minion](/spell/phantasmal-minion-player-core)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -31581,7 +31455,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Your muse is a jack of all trades, flitting between skills and pursuits. Some bards are constantly moved by new muses or draw their inspiration from an idealized being, whether it's based on a real person or purely philosophical. If your muse is a single creature, it might be an eclectic creature like a fey or one who's learned a lot over a long lifespan; if a deity, it might be Desna or Calistria. Art inspired by a polymath muse is restless, with each composition exhibiting new techniques and an ever-evolving style.\n\nAs a bard with a polymath muse, you are interested in a wide array of topics but rarely dedicated to any one, and you rarely make up your mind—you want to try everything.\n\n**Muse Feat** Versatile Performance\n\n**Muse Spell** Phantasmal Minion",
+      "benefits": "Your muse is a jack of all trades, flitting between skills and pursuits. Some bards are constantly moved by new muses or draw their inspiration from an idealized being, whether it's based on a real person or purely philosophical. Art inspired by a polymath muse is restless, with each composition exhibiting new techniques and an ever-evolving style.\n\nAs a bard with a polymath muse, you are interested in a wide array of topics but rarely dedicated to any one, and you rarely make up your mind—you want to try everything.\n\n**Muse Feat** Versatile Performance\n\n**Muse Spell** Phantasmal Minion",
       "traitLinks": [
         {
           "label": "bard",
@@ -36715,7 +36589,7 @@
     "systemVersion": "1.2.10",
     "name": "School of Ars Grammatica",
     "slug": "school-of-ars-grammatica-player-core",
-    "descr": "Runes and wards, numbers and letters—they underpin all magic, making them the logical subject for a wizard who studies fundamental forces. Perhaps you studied at the Pathfinder Society's School of Spells or a similar institution, but whether you're lacing your words with magic to compel others, casting wards around your workshop, or destabilizing the very structure of an opponent's spells, you know this unassuming school carries elegant power.\n\n**Curriculum**\n\n**cantrips:** [Message](/spell/message-player-core), [Sigil](/spell/sigil-player-core)\n**1st:** [Command](/spell/command-player-core), [Disguise Magic](/spell/disguise-magic-player-core), [Runic Body](/spell/runic-body-player-core), [Runic Weapon](/spell/runic-weapon-player-core)\n**2nd:** [Dispel Magic](/spell/dispel-magic-player-core), [Translate](/spell/translate-player-core)\n**3rd:** [Enthrall](/spell/enthrall-player-core), [Veil Of Privacy](/spell/veil-of-privacy-player-core)\n**4th:** [Dispelling Globe](/spell/dispelling-globe-player-core), [Suggestion](/spell/suggestion-player-core)\n**5th:** [Sending](/spell/sending-player-core), [Truespeech](/spell/truespeech-player-core)\n**6th:** [Repulsion](/spell/repulsion-player-core), [Spellwrack](/spell/spellwrack-player-core)\n**7th:** [Contingency](/spell/contingency-player-core), [Planar Seal](/spell/planar-seal-player-core)\n**8th:** [Quandary](/spell/quandary-player-core), [Unrelenting Observation](/spell/unrelenting-observation-player-core)\n**9th:** [Detonate Magic](/spell/detonate-magic-player-core)\n\n**School Spells** initial: [Protective Wards](/spell/protective-wards-player-core); advanced: [Rune Of Observation](/spell/rune-of-observation-player-core)",
+    "descr": "Runes and wards, numbers and letters—they underpin all magic, making them the logical subject for a wizard who studies fundamental forces. Whether you're lacing your words with magic to compel others, casting wards around your workshop, or destabilizing the very structure of an opponent's spells, you know this unassuming school carries elegant power.\n\n**Curriculum**\n\n**cantrips:** [Message](/spell/message-player-core), [Sigil](/spell/sigil-player-core)\n**1st:** [Command](/spell/command-player-core), [Disguise Magic](/spell/disguise-magic-player-core), [Runic Body](/spell/runic-body-player-core), [Runic Weapon](/spell/runic-weapon-player-core)\n**2nd:** [Dispel Magic](/spell/dispel-magic-player-core), [Translate](/spell/translate-player-core)\n**3rd:** [Enthrall](/spell/enthrall-player-core), [Veil Of Privacy](/spell/veil-of-privacy-player-core)\n**4th:** [Dispelling Globe](/spell/dispelling-globe-player-core), [Suggestion](/spell/suggestion-player-core)\n**5th:** [Sending](/spell/sending-player-core), [Truespeech](/spell/truespeech-player-core)\n**6th:** [Repulsion](/spell/repulsion-player-core), [Spellwrack](/spell/spellwrack-player-core)\n**7th:** [Contingency](/spell/contingency-player-core), [Planar Seal](/spell/planar-seal-player-core)\n**8th:** [Quandary](/spell/quandary-player-core), [Unrelenting Observation](/spell/unrelenting-observation-player-core)\n**9th:** [Detonate Magic](/spell/detonate-magic-player-core)\n\n**School Spells** initial: [Protective Wards](/spell/protective-wards-player-core); advanced: [Rune Of Observation](/spell/rune-of-observation-player-core)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -36726,7 +36600,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Runes and wards, numbers and letters—they underpin all magic, making them the logical subject for a wizard who studies fundamental forces. Perhaps you studied at the Pathfinder Society's School of Spells or a similar institution, but whether you're lacing your words with magic to compel others, casting wards around your workshop, or destabilizing the very structure of an opponent's spells, you know this unassuming school carries elegant power.\n\n**Curriculum**\n\n**cantrips:** Message, Sigil\n**1st:** Command, Disguise Magic, Runic Body, Runic Weapon\n**2nd:** Dispel Magic, Translate\n**3rd:** Enthrall, Veil Of Privacy\n**4th:** Dispelling Globe, Suggestion\n**5th:** Sending, Truespeech\n**6th:** Repulsion, Spellwrack\n**7th:** Contingency, Planar Seal\n**8th:** Quandary, Unrelenting Observation\n**9th:** Detonate Magic\n\n**School Spells** initial: Protective Wards; advanced: Rune Of Observation",
+      "benefits": "Runes and wards, numbers and letters—they underpin all magic, making them the logical subject for a wizard who studies fundamental forces. Whether you're lacing your words with magic to compel others, casting wards around your workshop, or destabilizing the very structure of an opponent's spells, you know this unassuming school carries elegant power.\n\n**Curriculum**\n\n**cantrips:** Message, Sigil\n**1st:** Command, Disguise Magic, Runic Body, Runic Weapon\n**2nd:** Dispel Magic, Translate\n**3rd:** Enthrall, Veil Of Privacy\n**4th:** Dispelling Globe, Suggestion\n**5th:** Sending, Truespeech\n**6th:** Repulsion, Spellwrack\n**7th:** Contingency, Planar Seal\n**8th:** Quandary, Unrelenting Observation\n**9th:** Detonate Magic\n\n**School Spells** initial: Protective Wards; advanced: Rune Of Observation",
       "traitLinks": [
         {
           "label": "wizard",
@@ -36760,7 +36634,7 @@
     "systemVersion": "1.2.10",
     "name": "School of Battle Magic",
     "slug": "school-of-battle-magic-player-core",
-    "descr": "Magic is power, and there are always those who will use power for the art of battle. You may have studied in the military of a nation of the brink of war—Cheliax and Andoran perhaps, or Geb and Nex. You summon whirling energies that can lay waste to both soldiers and armies, while being sure not to neglect arcane countermeasures for common tactical complications or the shields and defenses that keep combatants alive on the battlefield.\n\n**Curriculum**\n\n**cantrips:** [Shield](/spell/shield-player-core), [Telekinetic Projectile](/spell/telekinetic-projectile-player-core)\n**1st:** [Breathe Fire](/spell/breathe-fire-player-core), [Force Barrage](/spell/force-barrage-player-core), [Mystic Armor](/spell/mystic-armor-player-core)\n**2nd:** [Mist](/spell/mist-player-core), [Resist Energy](/spell/resist-energy-player-core)\n**3rd:** [Earthbind](/spell/earthbind-player-core), [Fireball](/spell/fireball-player-core)\n**4th:** [Wall Of Fire](/spell/wall-of-fire-player-core), [Weapon Storm](/spell/weapon-storm-player-core)\n**5th:** [Howling Blizzard](/spell/howling-blizzard-player-core), [Impaling Spike](/spell/impaling-spike-player-core)\n**6th:** [Chain Lightning](/spell/chain-lightning-player-core), [Disintegrate](/spell/disintegrate-player-core)\n**7th:** [Energy Aegis](/spell/energy-aegis-player-core), [True Target](/spell/true-target-player-core)\n**8th:** [Arctic Rift](/spell/arctic-rift-player-core), [Desiccate](/spell/desiccate-player-core)\n**9th:** [Falling Stars](/spell/falling-stars-player-core)\n\n**School Spells** initial: [Force Bolt](/spell/force-bolt-player-core); advanced: [Energy Absorption](/spell/energy-absorption-player-core)",
+    "descr": "Magic is power, and there are always those who will use power for the art of battle. You summon whirling energies that can lay waste to both soldiers and armies, while being sure not to neglect arcane countermeasures for common tactical complications or the shields and defenses that keep combatants alive on the battlefield.\n\n**Curriculum**\n\n**cantrips:** [Shield](/spell/shield-player-core), [Telekinetic Projectile](/spell/telekinetic-projectile-player-core)\n**1st:** [Breathe Fire](/spell/breathe-fire-player-core), [Force Barrage](/spell/force-barrage-player-core), [Mystic Armor](/spell/mystic-armor-player-core)\n**2nd:** [Mist](/spell/mist-player-core), [Resist Energy](/spell/resist-energy-player-core)\n**3rd:** [Earthbind](/spell/earthbind-player-core), [Fireball](/spell/fireball-player-core)\n**4th:** [Wall Of Fire](/spell/wall-of-fire-player-core), [Weapon Storm](/spell/weapon-storm-player-core)\n**5th:** [Howling Blizzard](/spell/howling-blizzard-player-core), [Impaling Spike](/spell/impaling-spike-player-core)\n**6th:** [Chain Lightning](/spell/chain-lightning-player-core), [Disintegrate](/spell/disintegrate-player-core)\n**7th:** [Energy Aegis](/spell/energy-aegis-player-core), [True Target](/spell/true-target-player-core)\n**8th:** [Arctic Rift](/spell/arctic-rift-player-core), [Desiccate](/spell/desiccate-player-core)\n**9th:** [Falling Stars](/spell/falling-stars-player-core)\n\n**School Spells** initial: [Force Bolt](/spell/force-bolt-player-core); advanced: [Energy Absorption](/spell/energy-absorption-player-core)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -36771,7 +36645,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Magic is power, and there are always those who will use power for the art of battle. You may have studied in the military of a nation of the brink of war—Cheliax and Andoran perhaps, or Geb and Nex. You summon whirling energies that can lay waste to both soldiers and armies, while being sure not to neglect arcane countermeasures for common tactical complications or the shields and defenses that keep combatants alive on the battlefield.\n\n**Curriculum**\n\n**cantrips:** Shield, Telekinetic Projectile\n**1st:** Breathe Fire, Force Barrage, Mystic Armor\n**2nd:** Mist, Resist Energy\n**3rd:** Earthbind, Fireball\n**4th:** Wall Of Fire, Weapon Storm\n**5th:** Howling Blizzard, Impaling Spike\n**6th:** Chain Lightning, Disintegrate\n**7th:** Energy Aegis, True Target\n**8th:** Arctic Rift, Desiccate\n**9th:** Falling Stars\n\n**School Spells** initial: Force Bolt; advanced: Energy Absorption",
+      "benefits": "Magic is power, and there are always those who will use power for the art of battle. You summon whirling energies that can lay waste to both soldiers and armies, while being sure not to neglect arcane countermeasures for common tactical complications or the shields and defenses that keep combatants alive on the battlefield.\n\n**Curriculum**\n\n**cantrips:** Shield, Telekinetic Projectile\n**1st:** Breathe Fire, Force Barrage, Mystic Armor\n**2nd:** Mist, Resist Energy\n**3rd:** Earthbind, Fireball\n**4th:** Wall Of Fire, Weapon Storm\n**5th:** Howling Blizzard, Impaling Spike\n**6th:** Chain Lightning, Disintegrate\n**7th:** Energy Aegis, True Target\n**8th:** Arctic Rift, Desiccate\n**9th:** Falling Stars\n\n**School Spells** initial: Force Bolt; advanced: Energy Absorption",
       "traitLinks": [
         {
           "label": "wizard",
@@ -36895,7 +36769,7 @@
     "systemVersion": "1.2.10",
     "name": "School of Protean Form",
     "slug": "school-of-protean-form-player-core",
-    "descr": "The uninitiated often think of wizards as cerebral, focused on their studies more than the body, yet your school of magic taught of the relationship between the two. Your magic, whether learned at a storied institution like Kintargo's Alabaster Academy or someplace more sinister, like the Fleshforges of Nex, focuses on the ways that living matter can be convinced into another shape for a time, allowing you to polymorph a seed into a vine, a human into a beast, or a harmless germ into a deadly toxin.\n\n**Curriculum**\n\n**cantrips:** [Gouging Claw](/spell/gouging-claw-player-core), [Tangle Vine](/spell/tangle-vine-player-core)\n**1st:** [Jump](/spell/jump-player-core), [Pest Form](/spell/pest-form-player-core), [Spider Sting](/spell/spider-sting-player-core)\n**2nd:** [Enlarge](/spell/enlarge-player-core), [Humanoid Form](/spell/humanoid-form-player-core)\n**3rd:** [Feet To Fins](/spell/feet-to-fins-player-core), [Vampiric Feast](/spell/vampiric-feast-player-core)\n**4th:** [Mountain Resilience](/spell/mountain-resilience-player-core), [Vapor Form](/spell/vapor-form-player-core)\n**5th:** [Elemental Form](/spell/elemental-form-player-core), [Toxic Cloud](/spell/toxic-cloud-player-core)\n**6th:** [Cursed Metamorphosis](/spell/cursed-metamorphosis-player-core), [Petrify](/spell/petrify-player-core)\n**7th:** [Duplicate Foe](/spell/duplicate-foe-player-core), [Fiery Body](/spell/fiery-body-player-core)\n**8th:** [Desiccate](/spell/desiccate-player-core), [Monstrosity Form](/spell/monstrosity-form-player-core)\n**9th:** [Metamorphosis](/spell/metamorphosis-player-core)\n\n**School Spells** initial: [Scramble Body](/spell/scramble-body-player-core); advanced: [Shifting Form](/spell/shifting-form-player-core)",
+    "descr": "The uninitiated often think of wizards as cerebral, focused on their studies more than the body, yet your school of magic taught of the relationship between the two. Your magic focuses on the ways that living matter can be convinced into another shape for a time, allowing you to polymorph a seed into a vine, a human into a beast, or a harmless germ into a deadly toxin.\n\n**Curriculum**\n\n**cantrips:** [Gouging Claw](/spell/gouging-claw-player-core), [Tangle Vine](/spell/tangle-vine-player-core)\n**1st:** [Jump](/spell/jump-player-core), [Pest Form](/spell/pest-form-player-core), [Spider Sting](/spell/spider-sting-player-core)\n**2nd:** [Enlarge](/spell/enlarge-player-core), [Humanoid Form](/spell/humanoid-form-player-core)\n**3rd:** [Feet To Fins](/spell/feet-to-fins-player-core), [Vampiric Feast](/spell/vampiric-feast-player-core)\n**4th:** [Mountain Resilience](/spell/mountain-resilience-player-core), [Vapor Form](/spell/vapor-form-player-core)\n**5th:** [Elemental Form](/spell/elemental-form-player-core), [Toxic Cloud](/spell/toxic-cloud-player-core)\n**6th:** [Cursed Metamorphosis](/spell/cursed-metamorphosis-player-core), [Petrify](/spell/petrify-player-core)\n**7th:** [Duplicate Foe](/spell/duplicate-foe-player-core), [Fiery Body](/spell/fiery-body-player-core)\n**8th:** [Desiccate](/spell/desiccate-player-core), [Monstrosity Form](/spell/monstrosity-form-player-core)\n**9th:** [Metamorphosis](/spell/metamorphosis-player-core)\n\n**School Spells** initial: [Scramble Body](/spell/scramble-body-player-core); advanced: [Shifting Form](/spell/shifting-form-player-core)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -36906,7 +36780,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "The uninitiated often think of wizards as cerebral, focused on their studies more than the body, yet your school of magic taught of the relationship between the two. Your magic, whether learned at a storied institution like Kintargo's Alabaster Academy or someplace more sinister, like the Fleshforges of Nex, focuses on the ways that living matter can be convinced into another shape for a time, allowing you to polymorph a seed into a vine, a human into a beast, or a harmless germ into a deadly toxin.\n\n**Curriculum**\n\n**cantrips:** Gouging Claw, Tangle Vine\n**1st:** Jump, Pest Form, Spider Sting\n**2nd:** Enlarge, Humanoid Form\n**3rd:** Feet To Fins, Vampiric Feast\n**4th:** Mountain Resilience, Vapor Form\n**5th:** Elemental Form, Toxic Cloud\n**6th:** Cursed Metamorphosis, Petrify\n**7th:** Duplicate Foe, Fiery Body\n**8th:** Desiccate, Monstrosity Form\n**9th:** Metamorphosis\n\n**School Spells** initial: Scramble Body; advanced: Shifting Form",
+      "benefits": "The uninitiated often think of wizards as cerebral, focused on their studies more than the body, yet your school of magic taught of the relationship between the two. Your magic focuses on the ways that living matter can be convinced into another shape for a time, allowing you to polymorph a seed into a vine, a human into a beast, or a harmless germ into a deadly toxin.\n\n**Curriculum**\n\n**cantrips:** Gouging Claw, Tangle Vine\n**1st:** Jump, Pest Form, Spider Sting\n**2nd:** Enlarge, Humanoid Form\n**3rd:** Feet To Fins, Vampiric Feast\n**4th:** Mountain Resilience, Vapor Form\n**5th:** Elemental Form, Toxic Cloud\n**6th:** Cursed Metamorphosis, Petrify\n**7th:** Duplicate Foe, Fiery Body\n**8th:** Desiccate, Monstrosity Form\n**9th:** Metamorphosis\n\n**School Spells** initial: Scramble Body; advanced: Shifting Form",
       "traitLinks": [
         {
           "label": "wizard",
@@ -36940,7 +36814,7 @@
     "systemVersion": "1.2.10",
     "name": "School of the Boundary",
     "slug": "school-of-the-boundary-player-core",
-    "descr": "Why use your magic to affect something as pedestrian as the physical world? Whether you studied at the College of Dimensional Studies in Katapesh or an underground school in haunted Ustalav, you've turned your magic past the Universe to the forces beyond, summoning spirits and shades, manipulating dimensions and planes, and treading in a place not meant for mortals.\n\n**Curriculum**\n\n**cantrips:** [Telekinetic Hand](/spell/telekinetic-hand-player-core), [Void Warp](/spell/void-warp-player-core)\n**1st:** [Grim Tendrils](/spell/grim-tendrils-player-core), [Phantasmal Minion](/spell/phantasmal-minion-player-core), [Summon Undead](/spell/summon-undead-player-core)\n**2nd:** [Darkness](/spell/darkness-player-core), [See The Unseen](/spell/see-the-unseen-player-core)\n**3rd:** [Bind Undead](/spell/bind-undead-player-core), [Ghostly Weapon](/spell/ghostly-weapon-player-core)\n**4th:** [Flicker](/spell/flicker-player-core), [Translocate](/spell/translocate-player-core)\n**5th:** [Banishment](/spell/banishment-player-core), [Invoke Spirits](/spell/invoke-spirits-player-core)\n**6th:** [Teleport](/spell/teleport-player-core), [Vampiric Exsanguination](/spell/vampiric-exsanguination-player-core)\n**7th:** [Eclipse Burst](/spell/eclipse-burst-player-core), [Interplanar Teleport](/spell/interplanar-teleport-player-core)\n**8th:** [Quandary](/spell/quandary-player-core), [Unrelenting Observation](/spell/unrelenting-observation-player-core)\n**9th:** [Massacre](/spell/massacre-player-core)\n\n**School Spells** initial: [Fortify Summoning](/spell/fortify-summoning-player-core); advanced: [Spiral Of Horrors](/spell/spiral-of-horrors-player-core)",
+    "descr": "Why use your magic to affect something as pedestrian as the physical world? You've turned your magic past the Universe to the forces beyond, summoning spirits and shades, manipulating dimensions and planes, and treading in a place not meant for mortals.\n\n**Curriculum**\n\n**cantrips:** [Telekinetic Hand](/spell/telekinetic-hand-player-core), [Void Warp](/spell/void-warp-player-core)\n**1st:** [Grim Tendrils](/spell/grim-tendrils-player-core), [Phantasmal Minion](/spell/phantasmal-minion-player-core), [Summon Undead](/spell/summon-undead-player-core)\n**2nd:** [Darkness](/spell/darkness-player-core), [See The Unseen](/spell/see-the-unseen-player-core)\n**3rd:** [Bind Undead](/spell/bind-undead-player-core), [Ghostly Weapon](/spell/ghostly-weapon-player-core)\n**4th:** [Flicker](/spell/flicker-player-core), [Translocate](/spell/translocate-player-core)\n**5th:** [Banishment](/spell/banishment-player-core), [Invoke Spirits](/spell/invoke-spirits-player-core)\n**6th:** [Teleport](/spell/teleport-player-core), [Vampiric Exsanguination](/spell/vampiric-exsanguination-player-core)\n**7th:** [Eclipse Burst](/spell/eclipse-burst-player-core), [Interplanar Teleport](/spell/interplanar-teleport-player-core)\n**8th:** [Quandary](/spell/quandary-player-core), [Unrelenting Observation](/spell/unrelenting-observation-player-core)\n**9th:** [Massacre](/spell/massacre-player-core)\n\n**School Spells** initial: [Fortify Summoning](/spell/fortify-summoning-player-core); advanced: [Spiral Of Horrors](/spell/spiral-of-horrors-player-core)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -36951,7 +36825,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Why use your magic to affect something as pedestrian as the physical world? Whether you studied at the College of Dimensional Studies in Katapesh or an underground school in haunted Ustalav, you've turned your magic past the Universe to the forces beyond, summoning spirits and shades, manipulating dimensions and planes, and treading in a place not meant for mortals.\n\n**Curriculum**\n\n**cantrips:** Telekinetic Hand, Void Warp\n**1st:** Grim Tendrils, Phantasmal Minion, Summon Undead\n**2nd:** Darkness, See The Unseen\n**3rd:** Bind Undead, Ghostly Weapon\n**4th:** Flicker, Translocate\n**5th:** Banishment, Invoke Spirits\n**6th:** Teleport, Vampiric Exsanguination\n**7th:** Eclipse Burst, Interplanar Teleport\n**8th:** Quandary, Unrelenting Observation\n**9th:** Massacre\n\n**School Spells** initial: Fortify Summoning; advanced: Spiral Of Horrors",
+      "benefits": "Why use your magic to affect something as pedestrian as the physical world? You've turned your magic past the Universe to the forces beyond, summoning spirits and shades, manipulating dimensions and planes, and treading in a place not meant for mortals.\n\n**Curriculum**\n\n**cantrips:** Telekinetic Hand, Void Warp\n**1st:** Grim Tendrils, Phantasmal Minion, Summon Undead\n**2nd:** Darkness, See The Unseen\n**3rd:** Bind Undead, Ghostly Weapon\n**4th:** Flicker, Translocate\n**5th:** Banishment, Invoke Spirits\n**6th:** Teleport, Vampiric Exsanguination\n**7th:** Eclipse Burst, Interplanar Teleport\n**8th:** Quandary, Unrelenting Observation\n**9th:** Massacre\n\n**School Spells** initial: Fortify Summoning; advanced: Spiral Of Horrors",
       "traitLinks": [
         {
           "label": "wizard",
@@ -39184,7 +39058,7 @@
       "traitLinks": [
         {
           "label": "ardande",
-          "slug": "ardande"
+          "slug": ""
         },
         {
           "label": "naari",
@@ -39208,7 +39082,7 @@
         },
         {
           "label": "talos",
-          "slug": "talos"
+          "slug": ""
         },
         {
           "label": "undine",
@@ -39538,7 +39412,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 81
       }
     ],
     "modifiers": [],
@@ -40073,24 +39948,19 @@
     "systemVersion": "1.2.10",
     "name": "Solar Rejuvenation",
     "slug": "solar-rejuvenation-player-core",
-    "descr": "**Ghoran** - The warmth and light of the sun gives you life. If you rest outdoors for 10 minutes during the day, you regain Hit Points equal to your Constitution modifier × half your level. You gain this benefit in addition to any healing from [Treat Wounds](/action/treat-wounds-player-core).\n\n**Leshy** - If you rest outdoors for 10 minutes during the day, you regain Hit Points equal to your Constitution modifier × half your level. You gain this benefit in addition to any healing from Treat Wounds. Leshies whose plant nourishment does not rely on photosynthesis require a similarly suitable environment. For example, fungus leshies need dark, damp environments and a pile of decaying plant matter.",
+    "descr": "If you rest outdoors for 10 minutes during the day, you regain Hit Points equal to your Constitution modifier × half your level. You gain this benefit in addition to any healing from [Treat Wounds](/action/treat-wounds-player-core). Leshies whose plant nourishment does not rely on photosynthesis require a similarly suitable environment. For example, [fungus leshies](/heritage/fungus-leshy-player-core) need dark, damp environments and a pile of decaying plant matter.",
     "data": {
       "level": 9,
       "rarity": "common",
       "traits": [
-        "ghoran",
         "leshy"
       ],
       "prerequisites": "",
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Ghoran** - The warmth and light of the sun gives you life. If you rest outdoors for 10 minutes during the day, you regain Hit Points equal to your Constitution modifier × half your level. You gain this benefit in addition to any healing from Treat Wounds.\n\n**Leshy** - If you rest outdoors for 10 minutes during the day, you regain Hit Points equal to your Constitution modifier × half your level. You gain this benefit in addition to any healing from Treat Wounds. Leshies whose plant nourishment does not rely on photosynthesis require a similarly suitable environment. For example, fungus leshies need dark, damp environments and a pile of decaying plant matter.",
+      "benefits": "If you rest outdoors for 10 minutes during the day, you regain Hit Points equal to your Constitution modifier × half your level. You gain this benefit in addition to any healing from Treat Wounds. Leshies whose plant nourishment does not rely on photosynthesis require a similarly suitable environment. For example, fungus leshies need dark, damp environments and a pile of decaying plant matter.",
       "traitLinks": [
-        {
-          "label": "ghoran",
-          "slug": "ghoran"
-        },
         {
           "label": "leshy",
           "slug": "leshy"
@@ -40103,14 +39973,14 @@
       "license": "ORC-1.0a"
     },
     "tags": [
-      "ghoran",
       "leshy",
       "player-core",
       "remaster"
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 69
       }
     ],
     "modifiers": [],
@@ -41043,51 +40913,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "486C417D-6A07-5E13-8628-B8780815BA7B",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Spinner of Threads",
-    "slug": "spinner-of-threads-player-core",
-    "descr": "You met your patron in a memory of an encounter yet to come or a premonition of something long since passed, as they untangled and re-spun the tapestry of time and fate. Was your patron a norn? A herald of a deity like Pharasma, Alseta, or Grandmother Spider? Could it even be a single individual appearing at three or more points in its timeline—multiple versions of the same being, parallel threads converging on a single moment?\n\n**Spell List** occult\n\n**Patron Skill** Occultism\n\n**Lesson of Fate's Vicissitudes** Your patron's harsh lesson is that fate spares no one, rising and falling in turn for all. You gain the [Nudge Fate](/spell/nudge-fate-player-core) hex cantrip and your familiar learns [Sure Strike](/spell/sure-strike-player-core).\n\n**Familiar of Balanced Luck** Your familiar has a spot on its body that looks like a good luck charm or a bad omen, depending on the angle. When you Cast or Sustain a hex, one creature within 15 feet of your familiar gets your choice of either a +1 status bonus to its AC or a –1 status penalty to its AC until the start of your next turn.",
-    "data": {
-      "level": 1,
-      "rarity": "common",
-      "traits": [
-        "witch"
-      ],
-      "prerequisites": "",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "You met your patron in a memory of an encounter yet to come or a premonition of something long since passed, as they untangled and re-spun the tapestry of time and fate. Was your patron a norn? A herald of a deity like Pharasma, Alseta, or Grandmother Spider? Could it even be a single individual appearing at three or more points in its timeline—multiple versions of the same being, parallel threads converging on a single moment?\n\n**Spell List** occult\n\n**Patron Skill** Occultism\n\n**Lesson of Fate's Vicissitudes** Your patron's harsh lesson is that fate spares no one, rising and falling in turn for all. You gain the Nudge Fate hex cantrip and your familiar learns Sure Strike.\n\n**Familiar of Balanced Luck** Your familiar has a spot on its body that looks like a good luck charm or a bad omen, depending on the angle. When you Cast or Sustain a hex, one creature within 15 feet of your familiar gets your choice of either a +1 status bonus to its AC or a –1 status penalty to its AC until the start of your next turn.",
-      "traitLinks": [
-        {
-          "label": "witch",
-          "slug": "witch"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "player-core",
-      "remaster",
-      "witch"
-    ],
-    "sources": [
-      {
-        "name": "Player Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "1CF97FC7-E119-5BD9-89E3-11A0D9FD6A8B",
     "kind": "Feat",
     "system": "pf2e",
@@ -41339,7 +41164,7 @@
     "systemVersion": "1.2.10",
     "name": "Starless Shadow",
     "slug": "starless-shadow-player-core",
-    "descr": "Your patron first contacted you at the witching hour, as your body lay paralyzed by sleep while your mind had yet to escape the waking world. Your patron might be a creature of the Netherworld or a long-forgotten spirit of twilight—all you remember of them are haunting eyes of moonlight, offering you power from the [darkness](/spell/darkness-player-core).\n\n**Spell List** occult\n\n**Patron Skill** Occultism\n\n**Lesson of Night's Terrors** Your patron taught you that the darkness can hide all manner of things best left unseen. You gain the [Shroud Of Night](/spell/shroud-of-night-player-core) hex cantrip, and your familiar learns [Fear](/spell/fear-player-core).\n\n**Familiar of Stalking Night** Your familiar is dark of fur or feather, and light seems to disappear into it. When you Cast or Sustain a hex, and your familiar is adjacent to an enemy to which it's [Concealed](/condition/concealed-player-core), [Hidden](/condition/hidden-player-core), or undetected, the enemy becomes [Frightened 1](/condition/frightened-player-core).",
+    "descr": "Your patron first contacted you at the witching hour, as your body lay paralyzed by sleep while your mind had yet to escape the waking world. All you remember of them are haunting eyes of moonlight, offering you power from the [darkness](/spell/darkness-player-core).\n\n**Spell List** occult\n\n**Patron Skill** Occultism\n\n**Lesson of Night's Terrors** Your patron taught you that the darkness can hide all manner of things best left unseen. You gain the [Shroud Of Night](/spell/shroud-of-night-player-core) hex cantrip, and your familiar learns [Fear](/spell/fear-player-core).\n\n**Familiar of Stalking Night** Your familiar is dark of fur or feather, and light seems to disappear into it. When you Cast or Sustain a hex, and your familiar is adjacent to an enemy to which it's [Concealed](/condition/concealed-player-core), [Hidden](/condition/hidden-player-core), or undetected, the enemy becomes [Frightened 1](/condition/frightened-player-core).",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -41350,7 +41175,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Your patron first contacted you at the witching hour, as your body lay paralyzed by sleep while your mind had yet to escape the waking world. Your patron might be a creature of the Netherworld or a long-forgotten spirit of twilight—all you remember of them are haunting eyes of moonlight, offering you power from the darkness.\n\n**Spell List** occult\n\n**Patron Skill** Occultism\n\n**Lesson of Night's Terrors** Your patron taught you that the darkness can hide all manner of things best left unseen. You gain the Shroud Of Night hex cantrip, and your familiar learns Fear.\n\n**Familiar of Stalking Night** Your familiar is dark of fur or feather, and light seems to disappear into it. When you Cast or Sustain a hex, and your familiar is adjacent to an enemy to which it's Concealed, Hidden, or undetected, the enemy becomes Frightened 1.",
+      "benefits": "Your patron first contacted you at the witching hour, as your body lay paralyzed by sleep while your mind had yet to escape the waking world. All you remember of them are haunting eyes of moonlight, offering you power from the darkness.\n\n**Spell List** occult\n\n**Patron Skill** Occultism\n\n**Lesson of Night's Terrors** Your patron taught you that the darkness can hide all manner of things best left unseen. You gain the Shroud Of Night hex cantrip, and your familiar learns Fear.\n\n**Familiar of Stalking Night** Your familiar is dark of fur or feather, and light seems to disappear into it. When you Cast or Sustain a hex, and your familiar is adjacent to an enemy to which it's Concealed, Hidden, or undetected, the enemy becomes Frightened 1.",
       "traitLinks": [
         {
           "label": "witch",
@@ -41370,7 +41195,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 185
       }
     ],
     "modifiers": [],
@@ -42489,7 +42315,7 @@
     "systemVersion": "1.2.10",
     "name": "Summon Nephilim Kin",
     "slug": "summon-nephilim-kin-player-core",
-    "descr": "You have a connection to the Outer Planes, allowing you to summon a divine ally. Choose either [Summon Celestial](/spell/summon-celestial-player-core), [Summon Fiend](/spell/summon-fiend-player-core), or another 5th-rank spell capable of summoning an extraplanar creature appropriate to your lineage. Once per day, you can cast the chosen spell as a 5th-rank divine innate spell, but the creature summoned must be from the same category as your own lineage, such as a creature with the [angel](/trait/angel) trait if you are an angelkin.",
+    "descr": "Choose either [Summon Celestial](/spell/summon-celestial-player-core), [Summon Fiend](/spell/summon-fiend-player-core), or another 5th-rank spell capable of summoning an extraplanar creature appropriate to your lineage. Once per day, you can cast the chosen spell as a 5th-rank divine innate spell, but the creature summoned must be from the same category as your own lineage, such as a creature with the angel trait if you are an angelkin.",
     "data": {
       "level": 13,
       "rarity": "common",
@@ -42500,7 +42326,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "You have a connection to the Outer Planes, allowing you to summon a divine ally. Choose either Summon Celestial, Summon Fiend, or another 5th-rank spell capable of summoning an extraplanar creature appropriate to your lineage. Once per day, you can cast the chosen spell as a 5th-rank divine innate spell, but the creature summoned must be from the same category as your own lineage, such as a creature with the angel trait if you are an angelkin.",
+      "benefits": "Choose either Summon Celestial, Summon Fiend, or another 5th-rank spell capable of summoning an extraplanar creature appropriate to your lineage. Once per day, you can cast the chosen spell as a 5th-rank divine innate spell, but the creature summoned must be from the same category as your own lineage, such as a creature with the angel trait if you are an angelkin.",
       "traitLinks": [
         {
           "label": "nephilim",
@@ -42520,7 +42346,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 81
       }
     ],
     "modifiers": [],
@@ -47228,7 +47055,7 @@
     "systemVersion": "1.2.10",
     "name": "Vivacious Conduit",
     "slug": "vivacious-conduit-player-core",
-    "descr": "Your connection to the First World has grown, and its vital energy flows into you rapidly. If you rest for 10 minutes, you regain Hit Points equal to your Constitution modifier × half your level. This is a healing vitality effect and is cumulative with any healing you receive from [Treat Wounds](/action/treat-wounds-player-core).",
+    "descr": "If you rest for 10 minutes, you regain Hit Points equal to your Constitution modifier × half your level. This is a healing vitality effect and is cumulative with any healing you receive from [Treat Wounds](/action/treat-wounds-player-core).",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -47239,7 +47066,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Your connection to the First World has grown, and its vital energy flows into you rapidly. If you rest for 10 minutes, you regain Hit Points equal to your Constitution modifier × half your level. This is a healing vitality effect and is cumulative with any healing you receive from Treat Wounds.",
+      "benefits": "If you rest for 10 minutes, you regain Hit Points equal to your Constitution modifier × half your level. This is a healing vitality effect and is cumulative with any healing you receive from Treat Wounds.",
       "traitLinks": [
         {
           "label": "gnome",
@@ -47259,7 +47086,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core"
+        "name": "Player Core",
+        "page": 53
       }
     ],
     "modifiers": [],
@@ -47917,7 +47745,7 @@
     "systemVersion": "1.2.10",
     "name": "Warrior",
     "slug": "warrior-player-core",
-    "descr": "The battlefield is your stage, the clang of steel, your song. Your muse has seen countless battles, whether reveling in combat or resigned to its necessity. An individual soldier or general might inspire you, but so might a battlefield or weapon with a particularly profound history. If your muse is a creature, it might be an otherworldly soldier, such as an archon or devil soldier. If it's a deity, it might be Gorum. Art inspired by a warrior muse is triumphant and strident, often detailing epic battles.\n\nAs a bard with a warrior muse, you train for battle in addition to performance, and you prepare your allies for the dangers of combat. You might even wade into the thick of things with them.\n\n**Muse Feat** [Martial Performance](/feat/martial-performance-player-core)\n\n**Muse Spell** [Fear](/spell/fear-player-core)",
+    "descr": "The battlefield is your stage, the clang of steel, your song. Your muse has seen countless battles, whether reveling in combat or resigned to its necessity. An individual soldier or general might inspire you, but so might a battlefield or weapon with a particularly profound history. If your muse is a creature, it might be an otherworldly soldier, such as an archon or devil soldier. Art inspired by a warrior muse is triumphant and strident, often detailing epic battles.\n\nAs a bard with a warrior muse, you train for battle in addition to performance, and you prepare your allies for the dangers of combat. You might even wade into the thick of things with them.\n\n**Muse Feat** [Martial Performance](/feat/martial-performance-player-core)\n\n**Muse Spell** [Fear](/spell/fear-player-core)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -47928,7 +47756,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "The battlefield is your stage, the clang of steel, your song. Your muse has seen countless battles, whether reveling in combat or resigned to its necessity. An individual soldier or general might inspire you, but so might a battlefield or weapon with a particularly profound history. If your muse is a creature, it might be an otherworldly soldier, such as an archon or devil soldier. If it's a deity, it might be Gorum. Art inspired by a warrior muse is triumphant and strident, often detailing epic battles.\n\nAs a bard with a warrior muse, you train for battle in addition to performance, and you prepare your allies for the dangers of combat. You might even wade into the thick of things with them.\n\n**Muse Feat** Martial Performance\n\n**Muse Spell** Fear",
+      "benefits": "The battlefield is your stage, the clang of steel, your song. Your muse has seen countless battles, whether reveling in combat or resigned to its necessity. An individual soldier or general might inspire you, but so might a battlefield or weapon with a particularly profound history. If your muse is a creature, it might be an otherworldly soldier, such as an archon or devil soldier. Art inspired by a warrior muse is triumphant and strident, often detailing epic battles.\n\nAs a bard with a warrior muse, you train for battle in addition to performance, and you prepare your allies for the dangers of combat. You might even wade into the thick of things with them.\n\n**Muse Feat** Martial Performance\n\n**Muse Spell** Fear",
       "traitLinks": [
         {
           "label": "bard",
@@ -48172,7 +48000,7 @@
         },
         {
           "label": "kineticist",
-          "slug": "kineticist"
+          "slug": ""
         },
         {
           "label": "magus",
@@ -48846,7 +48674,7 @@
     "systemVersion": "1.2.10",
     "name": "Witch Lessons",
     "slug": "witch-lessons-player-core",
-    "descr": "A witch's knowledge from their patron comes in the form of lessons, which you can learn by selecting feats like Basic Lesson. Each lesson grants you a hex and teaches your familiar a new spell, adding it to the spells you can prepare using your witch spellcasting. You gain this spell even if it's not on your tradition's spell list.\n\n#### **BASIC LESSONS**\n\nYou can select from these lessons when a feat or another effect grants you a basic lesson.\n\n**Lesson of Dreams** You gain the [Veil Of Dreams](/spell/veil-of-dreams-player-core) hex, and your familiar learns [Sleep](/spell/sleep-player-core).\n\n**Lesson of the Elements** You gain the [Elemental Betrayal](/spell/elemental-betrayal-player-core) hex. Your familiar learns your choice of [Breathe Fire](/spell/breathe-fire-player-core), [Air Bubble](/spell/air-bubble-player-core), [Hydraulic Push](/spell/hydraulic-push-player-core), or [Pummeling Rubble](/spell/pummeling-rubble-player-core).\n\n**Lesson of Life** You gain the [Life Boost](/spell/life-boost-player-core) hex, and your familiar learns [Spirit Link](/spell/spirit-link-player-core).\n\n**Lesson of Protection** You gain the [Blood Ward](/spell/blood-ward-player-core) hex; your familiar learns [Mystic Armor](/spell/mystic-armor-player-core).\n\n**Lesson of Vengeance** You gain the [Needle Of Vengeance](/spell/needle-of-vengeance-player-core) hex, and your familiar learns [Phantom Pain](/spell/phantom-pain-player-core).\n\nUncommon\n\n**Lesson of Calamity:** You gain the Stumbling Curse hex, and your familiar learns [Ill Omen](/spell/ill-omen-player-core).\n\n#### **GREATER LESSONS**\n\nYou can select from these lessons when a feat or other effect grants you a greater lesson.\n\n**Lesson of Mischief** You gain the [Deceiver'S Cloak](/spell/deceiver-s-cloak-player-core) hex, and your familiar learns [Mad Monkeys](/spell/mad-monkeys-player-core).\n\n**Lesson of Shadow** You gain the [Malicious Shadow](/spell/malicious-shadow-player-core) hex, and your familiar learns [Chilling Darkness](/spell/chilling-darkness-player-core).\n\n**Lesson of Snow** You gain the [Personal Blizzard](/spell/personal-blizzard-player-core) hex, and your familiar learns [Wall Of Wind](/spell/wall-of-wind-player-core).\n\n**Lesson of Favors** You gain the [Return The Favor](/spell/return-the-favor-dark-archive) hex, and your familiar learns [Mind Of Menace](/spell/mind-of-menace-impossible-magic-spell-spell-2769).\n\n**Lesson of Decay** All living things eventually decay, feeding fungus and insect. You gain the [Mycological Malady](/spell/mycological-malady-howl-of-the-wild) hex, and your familiar learns [Insect Form](/spell/insect-form-player-core).\n\n**Lesson of the Flock** Power flows when many work as one. You gain the [Sheltering Wings](/spell/sheltering-wings-howl-of-the-wild) hex, and your familiar learns [Levitate](/spell/levitate-player-core).\n\n**Lesson of the Shark** Learn the ways of this deadly oceanic predator. You gain the [Blood In The Water](/spell/blood-in-the-water-howl-of-the-wild) hex, and your familiar learns [Feet To Fins](/spell/feet-to-fins-player-core).\n\n#### **MAJOR LESSONS**\n\nYou can select from these lessons when a feat or other effect grants you a major lesson.\n\n**Lesson of Bargains** You gain the [Over The Coals](/spell/over-the-coals-dark-archive) hex, and your familiar learns [Subconscious Suggestion](/spell/subconscious-suggestion-player-core).\n\n**Lesson of Death** You gain the [Curse Of Death](/spell/curse-of-death-player-core) hex, and your familiar learns [Raise Dead](/spell/raise-dead-player-core).\n\n**Lesson of Renewal** You gain the [Restorative Moment](/spell/restorative-moment-player-core) hex, and your familiar learns [Field Of Life](/spell/field-of-life-player-core).\n\nRare\n\n**Lesson of Frozen Queen** You gain the Glacial Heart hex and your familiar learns [Wall Of Ice](/spell/wall-of-ice-player-core).",
+    "descr": "A witch's knowledge from their patron comes in the form of lessons, which you can learn by selecting feats like Basic Lesson. Each lesson grants you a hex and teaches your familiar a new spell, adding it to the spells you can prepare using your witch spellcasting. You gain this spell even if it's not on your tradition's spell list.\n\n#### **BASIC LESSONS**\n\nYou can select from these lessons when a feat or another effect grants you a basic lesson.\n\n**Lesson of Dreams** You gain the [Veil Of Dreams](/spell/veil-of-dreams-player-core) hex, and your familiar learns [Sleep](/spell/sleep-player-core).\n\n**Lesson of the Elements** You gain the [Elemental Betrayal](/spell/elemental-betrayal-player-core) hex. Your familiar learns your choice of [Breathe Fire](/spell/breathe-fire-player-core), [Air Bubble](/spell/air-bubble-player-core), [Hydraulic Push](/spell/hydraulic-push-player-core), or [Pummeling Rubble](/spell/pummeling-rubble-player-core).\n\n**Lesson of Life** You gain the [Life Boost](/spell/life-boost-player-core) hex, and your familiar learns [Spirit Link](/spell/spirit-link-player-core).\n\n**Lesson of Protection** You gain the [Blood Ward](/spell/blood-ward-player-core) hex; your familiar learns [Mystic Armor](/spell/mystic-armor-player-core).\n\n**Lesson of Vengeance** You gain the [Needle Of Vengeance](/spell/needle-of-vengeance-player-core) hex, and your familiar learns [Phantom Pain](/spell/phantom-pain-player-core).\n\nUncommon\n\n**Lesson of Calamity:** You gain the Stumbling Curse hex, and your familiar learns [Ill Omen](/spell/ill-omen-player-core).\n\n#### **GREATER LESSONS**\n\nYou can select from these lessons when a feat or other effect grants you a greater lesson.\n\n**Lesson of Mischief** You gain the [Deceiver'S Cloak](/spell/deceiver-s-cloak-player-core) hex, and your familiar learns [Mad Monkeys](/spell/mad-monkeys-player-core).\n\n**Lesson of Shadow** You gain the [Malicious Shadow](/spell/malicious-shadow-player-core) hex, and your familiar learns [Chilling Darkness](/spell/chilling-darkness-player-core).\n\n**Lesson of Snow** You gain the [Personal Blizzard](/spell/personal-blizzard-player-core) hex, and your familiar learns [Wall Of Wind](/spell/wall-of-wind-player-core).\n\n**Lesson of Favors** You gain the [Return The Favor](/spell/return-the-favor-dark-archive) hex, and your familiar learns [Mind Of Menace](/spell/mind-of-menace-impossible-magic-spell-spell-2769).\n\n**Lesson of Decay** All living things eventually decay, feeding fungus and insect. You gain the [Mycological Malady](/spell/mycological-malady-howl-of-the-wild) hex, and your familiar learns [Insect Form](/spell/insect-form-player-core).\n\n**Lesson of the Flock** Power flows when many work as one. You gain the [Sheltering Wings](/spell/sheltering-wings-howl-of-the-wild) hex, and your familiar learns [Levitate](/spell/levitate-player-core).\n\n**Lesson of the Shark** Learn the ways of this deadly oceanic predator. You gain the [Blood In The Water](/spell/blood-in-the-water-howl-of-the-wild) hex, and your familiar learns [Feet To Fins](/spell/feet-to-fins-player-core).\n\n#### **MAJOR LESSONS**\n\nYou can select from these lessons when a feat or other effect grants you a major lesson.\n\n**Lesson of Bargains** You gain the [Over The Coals](/spell/over-the-coals-dark-archive) hex, and your familiar learns [Subconscious Suggestion](/spell/subconscious-suggestion-player-core).\n\n**Lesson of Death** You gain the [Curse Of Death](/spell/curse-of-death-player-core) hex, and your familiar learns Raise Dead.\n\n**Lesson of Renewal** You gain the [Restorative Moment](/spell/restorative-moment-player-core) hex, and your familiar learns [Field Of Life](/spell/field-of-life-player-core).\n\nRare\n\n**Lesson of Frozen Queen** You gain the Glacial Heart hex and your familiar learns [Wall Of Ice](/spell/wall-of-ice-player-core).",
     "data": {
       "level": 1,
       "rarity": "common",
