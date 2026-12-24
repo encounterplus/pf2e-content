@@ -19,12 +19,12 @@ publication decisions.
 
 ## Source qualifications
 
-[Paizo’s listing](https://store.paizo.com/pathfinder-beginner-box-pdf/) identifies
-the Beginner Box Remaster PDF as ORC. All 25 included entries cite printed
-pages in its Game Master’s Guide. The five Kobold Mage variants share the
-entry on page 69. The two guides provide writer credits on PDF page 3.
+The PF2e lead confirmed the Beginner Box Remaster’s ORC status, consistent
+with [Paizo’s listing](https://store.paizo.com/pathfinder-beginner-box-pdf/).
+All 25 included entries cite printed pages in its Game Master’s Guide.
+The five Kobold Mage variants share the entry on page 69. The two guides provide writer credits on PDF page 3.
 The 17 supplied PDFs contain no separate ORC notice that we could locate.
-Confirm the applicable notice with the publisher. No additional grant or
+Retain the guides’ credits and page citations. No additional grant or
 publication year is assumed.
 
 The reviewed language references retain mechanical labels and source
