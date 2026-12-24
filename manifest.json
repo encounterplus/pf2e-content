@@ -3,9 +3,17 @@
   "name": "Pathfinder 2E Remaster Content",
   "type": "module",
   "version": "1.0.0",
-  "description": "ORC rules content for Pathfinder 2E Remaster from 22 books, with the GM Operations Center and the Encounter XP Planner.",
+  "description": "Free, unofficial community module with rules, creatures, spells, items, the GM Operations Center and XP Planner. Requires the separate Pathfinder 2E game system.",
   "download": "https://github.com/encounterplus/pf2e-content/releases/download/1.0.0/pf2e-content.module",
   "compatibility": {
     "minimum": "5.0.4"
-  }
+  },
+  "authors": [
+    {
+      "name": "Saharory and community contributors",
+      "url": "https://github.com/Saharory"
+    }
+  ],
+  "repository": "https://github.com/encounterplus/pf2e-content",
+  "website": "https://github.com/encounterplus/pf2e-content"
 }

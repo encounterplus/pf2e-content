@@ -2,6 +2,14 @@
 
 # Pathfinder 2E Remaster content for Encounter+
 
+Saharory and other community volunteers maintain this free, unofficial
+compendium independently of the Encounter+ app team. Paizo does not
+publish, sponsor or endorse it. [Report a content issue](https://github.com/encounterplus/pf2e-content/issues)
+or see the [Community Use notice](COMMUNITY-USE-NOTICE.md).
+
+The `pf2e-content.module` download has its own release and contains no
+game system installer or application binary. It requires the separately installed game system.
+
 This module brings rules from 22 Remaster books to the Pathfinder 2E game
 system in Encounter+. It includes actions, conditions, traits, ancestries,
 heritages, backgrounds, classes, archetypes, feats, spells, rituals, items,
@@ -28,7 +36,7 @@ example, lists the module's conditions.
 
 ## Source and license
 
-For help with this module, contact [Encounter+ support](https://www.encounter.plus/support/).
+For help with the app itself, contact [Encounter+ support](https://www.encounter.plus/support/).
 
 Review [distribution and attribution](LEGAL-REVIEW.md) before release.
 The checked-in packs and installer share the same content scope.

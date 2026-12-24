@@ -12,11 +12,26 @@ publication decisions.
   outside these packs.
 - The [catalog](compendium/sources.json) identifies the sources and credits.
   The alternate mythic rules supplement is included under *War of Immortals*.
-  The Beginner Box review found no separate printed notice in the bundle.
   See the source verification notes and [aggregate notice](compendium/ORC-NOTICE.md).
 - [CONTENT-LICENSES.md](CONTENT-LICENSES.md) distinguishes the rules,
   Operations Center and XP Planner. The [Community Use notice](COMMUNITY-USE-NOTICE.md)
   identifies the intended basis for descriptive references.
+
+## Source qualifications
+
+[Paizo’s listing](https://store.paizo.com/pathfinder-beginner-box-pdf/) identifies
+the Beginner Box Remaster PDF as ORC. All 25 included entries cite printed
+pages in its Game Master’s Guide. The five Kobold Mage variants share the
+entry on page 69. The two guides provide writer credits on PDF page 3.
+The 17 supplied PDFs contain no separate ORC notice that we could locate.
+Confirm the applicable notice with the publisher. No additional grant or
+publication year is assumed.
+
+The reviewed language references retain mechanical labels and source
+credits. Seven entries link to the regional language rule and six have
+no description. The two legacy editor choices have no entries in this
+module. See [CONTENT-LICENSES.md](CONTENT-LICENSES.md) for the distinction
+between adapted rules and descriptive names.
 
 ## Before release
 

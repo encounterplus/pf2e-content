@@ -7,7 +7,10 @@ you to use or access this content. Pathfinder 2E Remaster Content for
 Encounter+ is not published, endorsed, or specifically approved by Paizo.
 For more information about Paizo Inc. and Paizo products, visit paizo.com.
 
-For help with this package, contact [Encounter+ support](https://www.encounter.plus/support/).
+Saharory and community volunteers maintain this free module independently
+of the Encounter+ app team. It is released separately from the game system.
+[Contact the content maintainers](https://github.com/encounterplus/pf2e-content/issues).
+For app support, contact [Encounter+](https://www.encounter.plus/support/).
 
 This notice applies to descriptive references to Paizo-owned names and marks.
 The game mechanics and functional rules text are separately licensed under

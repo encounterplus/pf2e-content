@@ -1,6 +1,7 @@
 # Content license map
 
-**Review build.** Check individual sources before publication.
+This independently maintained module has its own installer, credits and
+release cycle. The game system is distributed separately.
 
 - Records whose `attributes.license` value is `ORC-1.0a` identify the intended
   licensing basis. See the accompanying `ORC-NOTICE.md`.
@@ -16,7 +17,13 @@
   records that credit this book directly. An ORC marker cannot relicense
   OGL material.
 
-The Community Use notice describes the intended basis for names and marks.
+All 25 Beginner Box citations refer to printed pages in the Remaster
+Game Master’s Guide. The source catalog records the publisher’s ORC
+listing and the absence of a separate notice in the supplied PDFs.
+
+The [Community Use notice](COMMUNITY-USE-NOTICE.md) describes the intended
+basis for descriptive names and marks, including language labels.
+The ORC marker on a record does not designate its proper names as open.
 Confirm the publisher's eligibility before relying on it. Record markers do
 not grant rights to artwork, trade dress, setting prose or other reserved
 material.

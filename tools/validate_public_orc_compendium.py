@@ -254,6 +254,11 @@ def main() -> int:
                     if record.get("system") != "pf2e":
                         errors.append(f"{path}: wrong entity system")
                     inspect_sources(record, str(path), errors)
+                    if source_id == "beginner-box-remaster" and not any(
+                        s.get("name") == "Beginner Box (Remaster)" and s.get("page")
+                        for s in record.get("sources", [])
+                    ):
+                        errors.append(f"{path}: missing Remaster guide page for {record.get('name')}")
                     if record.get("attributes", {}).get("license") != "ORC-1.0a":
                         errors.append(f"{path}: {record.get('name')} lacks its ORC marker")
                     if kind in STRIPPED_DESCRIPTION_KINDS and record.get("descr"):
@@ -282,6 +287,7 @@ def main() -> int:
     if not expected_community.startswith(root_notice.split("This notice applies", 1)[0]):
         errors.append("stale compendium Community Use notice")
     if ("expressly prohibited from charging" not in expected_community
+            or "https://github.com/encounterplus/pf2e-content/issues" not in expected_community
             or "https://www.encounter.plus/support/" not in expected_community):
         errors.append("incomplete Community Use notice or missing support contact")
     for source_id in sorted(pack_ids):
@@ -385,6 +391,13 @@ def main() -> int:
     labels = {entry["slug"] for entry in languages if not entry.get("descr")}
     if len(languages) < 71 or labels != {"azlanti", "erutaki", "nagaji", "shadowtongue", "thassilonian", "varki"}:
         errors.append("language catalog or access descriptions are incomplete")
+
+    regional = {"hallit", "kelish", "mwangi", "osiriani", "skald", "tien", "vudrani"}
+    access = "[Regional languages](/rule/regional-languages-rules-2096)"
+    if {r["slug"] for r in languages if r.get("descr") == access} != regional:
+        errors.append("review regional language access references")
+    if any(r["slug"] in {"orvian", "rasu"} for r in languages):
+        errors.append("legacy editor choices require a reviewed Remaster source")
 
     if collection_counts != json.loads((COMPENDIUM / "summary.json").read_text()):
         errors.append("compendium/summary.json differs from source packs")
