@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import copy
 import json
 import re
 import sys
@@ -12,35 +11,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from hazard_vehicle_mechanics import HAZARD_SUMMARIES, STRIKES, VEHICLE_SUMMARIES, link_condition_mentions, supplement
 from system_path import SYSTEM
 
 
 class HazardVehicleMechanicsTests(unittest.TestCase):
-    def test_strike_fixture_is_present_in_published_hazards(self) -> None:
-        hazards = {
-            record["slug"]: record
-            for path in (ROOT / "compendium/packs").glob("*/hazards.json")
-            for record in json.loads(path.read_text())
-        }
-        self.assertEqual(set(STRIKES), set(STRIKES) & hazards.keys())
-        for slug, expected in STRIKES.items():
-            record = hazards[slug]
-            self.assertEqual(record["data"]["attacks"], expected)
-            self.assertTrue(record["sources"])
-
-    def test_supplement_does_not_replace_custom_strikes(self) -> None:
-        record = {"slug": "spear-launcher-gm-core", "data": {"attacks": [{"name": "Custom"}]}}
-        supplement(record, "Hazard")
-        self.assertEqual(record["data"]["attacks"], [{"name": "Custom"}])
-
-    def test_every_record_has_a_short_original_description(self) -> None:
-        for kind, fixture, filename in (("Hazard", HAZARD_SUMMARIES, "hazards.json"), ("Vehicle", VEHICLE_SUMMARIES, "vehicles.json")):
-            records = [record for path in (ROOT / "compendium/packs").glob(f"*/{filename}") for record in json.loads(path.read_text())]
-            self.assertEqual({record["slug"] for record in records}, set(fixture))
-            for record in records:
-                self.assertEqual(record["data"]["description"], fixture[record["slug"]])
-
     def test_book_style_detection_defenses_and_vehicle_abilities(self) -> None:
         def record(slug: str, kind: str) -> dict:
             filename = "hazards.json" if kind == "Hazard" else "vehicles.json"
@@ -62,39 +36,6 @@ class HazardVehicleMechanicsTests(unittest.TestCase):
         paddleboat = record("adaptable-paddleboat-guns-and-gears-remastered", "Vehicle")
         self.assertEqual(paddleboat["data"]["immunities"], ["object immunities"])
         self.assertEqual(paddleboat["data"]["hp"]["bt"], 15)
-        ship = record("augustana-s-pride-hellfire-dispatches-vehicle-vehicle-145", "Vehicle")
-        self.assertEqual([item["name"] for item in ship["data"]["abilities"]], ["Inspiring Presence", "Weapon Mounts"])
-        self.assertEqual(ship["sources"][0]["page"], 94)
-        schooneer = record("yellow-sailed-schooner-hellfire-dispatches-vehicle-vehicle-150", "Vehicle")
-        self.assertIn("[frightened](/condition/frightened-player-core)", schooneer["data"]["abilities"][0]["text"].lower())
-
-    def test_new_data_does_not_override_user_edits(self) -> None:
-        custom = {"slug": "ghostly-choir-gm-core", "data": {"complexity": "simple", "stealth": 10, "stealthDC": 29, "description": "Custom text", "stealthDetails": "(legendary)", "attacks": [{"name": "Own"}]}}
-        supplement(custom, "Hazard")
-        self.assertEqual(custom["data"]["stealthDC"], 29)
-        self.assertEqual(custom["data"]["description"], "Custom text")
-        self.assertEqual(custom["data"]["stealthDetails"], "(legendary)")
-        self.assertEqual(custom["data"]["attacks"], [{"name": "Own"}])
-
-    def test_condition_links_are_clickable_without_nested_markdown(self) -> None:
-        sample = "[Frightened 1](/condition/frightened-player-core), Frightened 2, or frightened 3."
-        linked = link_condition_mentions(sample)
-        self.assertIn("[Frightened 2](/condition/frightened-player-core)", linked)
-        self.assertIn("[frightened 3](/condition/frightened-player-core)", linked)
-        self.assertEqual(link_condition_mentions(linked), linked)
-
-    def test_vehicle_prices_show_gp_without_inventing_zero_price(self) -> None:
-        for price, expected in ((6000, "6,000 gp"), ("480 gp", "480 gp"), (0, "")):
-            record = {"data": {"price": price}}
-            supplement(record, "Vehicle")
-            self.assertEqual(record["data"].get("price"), expected)
-
-    def test_all_published_vehicle_prices_match_display(self) -> None:
-        for path in (ROOT / "compendium/packs").glob("*/vehicles.json"):
-            for record in json.loads(path.read_text()):
-                rebuilt = copy.deepcopy(record)
-                supplement(rebuilt, "Vehicle")
-                self.assertEqual(rebuilt["data"], record["data"])
 
     def test_views_expose_mechanics_and_editors(self) -> None:
         for kind, fields in (

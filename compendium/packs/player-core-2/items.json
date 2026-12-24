@@ -9998,7 +9998,7 @@
     "systemVersion": "1.2.10",
     "name": "Nethershade",
     "slug": "nethershade-player-core-2",
-    "descr": "Distilled from the Netherworld, this oily substance imposes tenebrous effects. The enfeebled condition from nethershade lasts for 24 hours.\n\n---",
+    "descr": "This oily substance imposes tenebrous effects. The enfeebled condition from nethershade lasts for 24 hours.\n\n---",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -10059,7 +10059,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 294
       }
     ],
     "modifiers": [],
@@ -12950,170 +12951,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "C2A1583A-14BD-512E-8175-2002CA74AA6C",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Sash of Prowess",
-    "slug": "sash-of-prowess-player-core-2",
-    "descr": "This humble sash can be worn around the waist or across the chest. A sash of prowess often bears a coloration or a pattern that represents the monastery in which you trained but can also sport religious symbology, such as the open hand of Irori. You gain a +2 item bonus to Acrobatics and Athletics skill checks.\n\n---",
-    "data": {
-      "level": 10,
-      "rarity": "common",
-      "traits": [
-        "focused",
-        "invested",
-        "magical"
-      ],
-      "category": "worn",
-      "price": "1000 gp",
-      "usage": "worn",
-      "bulk": "—",
-      "traitLinks": [
-        {
-          "label": "focused",
-          "slug": "focused"
-        },
-        {
-          "label": "invested",
-          "slug": "invested"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "free",
-          "traits": [
-            "concentrate"
-          ],
-          "name": "Effortless Mastery",
-          "text": "**Frequency** once per day\n\n**Trigger** You succeed at an Acrobatics or Athletics skill check\n\n---\n\n**Effect** You critically succeed instead.\n\n---",
-          "effect": "You critically succeed instead.\n\n---",
-          "trigger": "You succeed at an Acrobatics or Athletics skill check",
-          "triggerBeforeDescription": false,
-          "triggerParagraphBreak": true,
-          "description": "**Frequency** once per day; ---"
-        },
-        {
-          "actions": "free",
-          "traits": [
-            "concentrate"
-          ],
-          "name": "Reserves of Inner Strength",
-          "text": "**Frequency** once per day\n\n---\n\n**Effect** You gain 1 Focus Point, which you can spend only to cast a qi spell. If you don't spend this Focus Point by the end of this turn, it's lost.\n\n---",
-          "effect": "You gain 1 Focus Point, which you can spend only to cast a qi spell. If you don't spend this Focus Point by the end of this turn, it's lost.\n\n---",
-          "description": "**Frequency** once per day\n\n---"
-        }
-      ],
-      "craftRequirements": "You're a monk who can cast qi spells."
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core-2",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "focused",
-      "invested",
-      "magical",
-      "player-core-2",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core 2"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "D2FA0421-F065-59E5-8C1E-FA4A5B924DEF",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Sash of Prowess (Greater)",
-    "slug": "sash-of-prowess-greater-player-core-2",
-    "descr": "This humble sash can be worn around the waist or across the chest. A sash of prowess often bears a coloration or a pattern that represents the monastery in which you trained but can also sport religious symbology, such as the open hand of Irori. You gain a +3 item bonus to Acrobatics and Athletics skill checks.\n\n---",
-    "data": {
-      "level": 17,
-      "rarity": "common",
-      "traits": [
-        "focused",
-        "invested",
-        "magical"
-      ],
-      "category": "worn",
-      "price": "13000 gp",
-      "usage": "worn",
-      "bulk": "—",
-      "traitLinks": [
-        {
-          "label": "focused",
-          "slug": "focused"
-        },
-        {
-          "label": "invested",
-          "slug": "invested"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "free",
-          "traits": [
-            "concentrate"
-          ],
-          "name": "Effortless Mastery",
-          "text": "**Frequency** once per day\n\n**Trigger** You succeed at an Acrobatics or Athletics skill check\n\n---\n\n**Effect** You critically succeed instead.",
-          "effect": "You critically succeed instead.",
-          "trigger": "You succeed at an Acrobatics or Athletics skill check",
-          "triggerBeforeDescription": false,
-          "triggerParagraphBreak": true,
-          "description": "**Frequency** once per day; ---"
-        },
-        {
-          "actions": "free",
-          "traits": [
-            "concentrate"
-          ],
-          "name": "Reserves of Inner Strength",
-          "text": "**Frequency** once per day\n\n---\n\n**Effect** You gain 1 Focus Point, which you can spend only to cast a qi spell. If you don't spend this Focus Point by the end of this turn, it's lost.\n\n---",
-          "effect": "You gain 1 Focus Point, which you can spend only to cast a qi spell. If you don't spend this Focus Point by the end of this turn, it's lost.\n\n---",
-          "description": "**Frequency** once per day\n\n---"
-        }
-      ],
-      "craftRequirements": "You're a monk who can cast qi spells."
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core-2",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "focused",
-      "invested",
-      "magical",
-      "player-core-2",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core 2"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "D5AA3A89-C881-51C7-9694-5F10954D8468",
     "kind": "Item",
     "system": "pf2e",
@@ -14532,13 +14369,12 @@
     "systemVersion": "1.2.10",
     "name": "Spiritsight Crossbow",
     "slug": "spiritsight-crossbow-player-core-2",
-    "descr": "This *+1 striking ghost touch crossbow* has an array of crystalline lenses and silver fittings along the stock and feels strangely light.",
+    "descr": "This *+1 [striking](/item/striking-gm-core) [ghost touch](/item/ghost-touch-gm-core) [crossbow](/item/crossbow-player-core)* has an array of crystalline lenses and silver fittings along the stock and feels strangely light.",
     "data": {
       "level": 8,
       "rarity": "uncommon",
       "traits": [
-        "magical",
-        "teleportation"
+        "magical"
       ],
       "category": "weapon",
       "price": "450 gp",
@@ -14555,10 +14391,6 @@
         {
           "label": "magical",
           "slug": "magical"
-        },
-        {
-          "label": "teleportation",
-          "slug": "teleportation"
         }
       ],
       "activations": [
@@ -14589,12 +14421,12 @@
     "tags": [
       "magical",
       "player-core-2",
-      "remaster",
-      "teleportation"
+      "remaster"
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 280
       }
     ],
     "modifiers": [],
@@ -16176,7 +16008,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 34
       }
     ],
     "modifiers": [],

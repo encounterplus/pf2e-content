@@ -97,41 +97,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "A39AAB40-8800-5952-A799-C97F81AB2378",
-    "kind": "Action",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "(Failed Prophet) Taboos",
-    "slug": "failed-prophet-taboos-shining-kingdoms",
-    "descr": "Despite the failed prophet's transformed body, a lifelong adherence to the strictures of the Prophecies of Kalistrade has ingrained the philosophical prohibitions into their soul. Whenever a failed prophet is critically hit by an unarmed attack, is critically hit by or critically fails a save against a touch spell, or is exposed to a disease or poison effect (even though immune), they take a –2 status penalty to their AC, attack bonuses, DCs, Perception, saving throws, and skill modifiers for 1 minute. Breaking other Kalistocratic taboos can also trigger this penalty at the GM's discretion.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "category": "defensive",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "shining-kingdoms",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "shining-kingdoms"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Shining Kingdoms"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "3890035B-A5FE-560B-9C66-C6FAC529FB6F",
     "kind": "Action",
     "system": "pf2e",

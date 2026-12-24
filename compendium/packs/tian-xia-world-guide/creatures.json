@@ -814,11 +814,15 @@
         "interaction": [
           {
             "name": "Bloodsense",
-            "text": "60 feet, low-light vision, scent (precise) 30 feet\n\n**Languages**\n\n**Skills**\nAthletics +21, Stealth +18, Survival +19\n\n**Str** +7\n\n**Dex** +4\n\n**Con** +6\n\n**Int** -4\n\n**Wis** +3\n\n**Cha** -2\n\n**Bloodsense** An aoyin can detect exposed blood as a precise sense at the listed range, including from creatures taking persistent bleed damage.",
-            "traits": [
-              "precise"
-            ],
-            "description": "60 feet, low-light vision, scent (precise) 30 feet\n\n**Languages**\n\n**Skills**\nAthletics +21, Stealth +18, Survival +19\n\n**Str** +7\n\n**Dex** +4\n\n**Con** +6\n\n**Int** -4\n\n**Wis** +3\n\n**Cha** -2\n\n**Bloodsense** An aoyin can detect exposed blood as a precise sense at the listed range, including from creatures taking persistent bleed damage."
+            "text": "An aoyin can detect exposed blood as a precise sense at the listed range, including from creatures taking persistent bleed damage.",
+            "traits": [],
+            "description": "An aoyin can detect exposed blood as a precise sense at the listed range, including from creatures taking persistent bleed damage."
+          },
+          {
+            "name": "Aoyin Horns",
+            "text": "The horns of an aoyin are a potent material for crafting magical items that induce a frenzied state or blood loss. Each horn, of which an aoyin normally has four, can be used as 60 gp worth of materials for items like a _wounding_ rune.",
+            "traits": [],
+            "description": "The horns of an aoyin are a potent material for crafting magical items that induce a frenzied state or blood loss. Each horn, of which an aoyin normally has four, can be used as 60 gp worth of materials for items like a _wounding_ rune."
           }
         ],
         "defensive": [],
@@ -838,11 +842,11 @@
           },
           {
             "name": "Trample",
-            "text": "Medium, hoof, DC 29\n\n## Adyin Horns\n\nThe horns of an aoyin are a potent material for crafting magical items that induce a frenzied state or blood loss, much like in tales about the beast's calls. Each horn, of which an aoyin normally has four, can be used as 60 gp worth of materials for items like a _wounding_ rune.",
+            "text": "Medium, hoof, DC 29",
             "traits": [],
             "actions": "three",
             "reference": "/action/trample-monster-core",
-            "description": "Medium, hoof, DC 29\n\n## Adyin Horns\n\nThe horns of an aoyin are a potent material for crafting magical items that induce a frenzied state or blood loss, much like in tales about the beast's calls. Each horn, of which an aoyin normally has four, can be used as 60 gp worth of materials for items like a _wounding_ rune."
+            "description": "Medium, hoof, DC 29"
           }
         ]
       },
@@ -969,9 +973,9 @@
       },
       "loreSkills": [],
       "languages": [
-        "celestial",
+        "empyrean",
         "petran",
-        "sylvan",
+        "fey",
         "tien"
       ],
       "senses": "[darkvision](/action/darkvision-monster-core), [scent](/action/scent-monster-core) ([imprecise](/rule/imprecise-senses-rules-2407)) 120 feet",
@@ -1023,7 +1027,18 @@
       ],
       "abilities": {
         "interaction": [],
-        "defensive": [],
+        "defensive": [
+          {
+            "name": "Watch Over Evil",
+            "text": "**Trigger** A creature within 30 feet of the aso berang [Casts a Spell](/action/cast-a-spell-player-core); **Effect** The aso berang makes a spectral flame [Strike](/action/strike-player-core) against the triggering creature. If the Strike hits a creature with the [tanggal](/trait/tanggal) trait or is a critical hit, the triggering action is disrupted.",
+            "traits": [],
+            "actions": "one",
+            "effect": "The aso berang makes a spectral flame [Strike](/action/strike-player-core) against the triggering creature. If the Strike hits a creature with the [tanggal](/trait/tanggal) trait or is a critical hit, the triggering action is disrupted.",
+            "trigger": "A creature within 30 feet of the aso berang [Casts a Spell](/action/cast-a-spell-player-core)",
+            "triggerBeforeDescription": true,
+            "description": ""
+          }
+        ],
         "offensive": [
           {
             "name": "Change Shape",
@@ -1048,9 +1063,9 @@
           },
           {
             "name": "Phantom Flames",
-            "text": "The aso berang's flames are as much spectral as physical. Whenever an aso berang deals fire damage, they can have that damage be spirit damage instead. The aso berang's flames never burn plants or objects unless the aso berang wishes it.\n\n## Enimty of Witches\n\nThe first aso berang and ancestor of all aso berangs, Ganas Buti Rajah, faced the witch armies of Rani Randa, the Queen of Witches and Tanggal. Now, Ganas Buti Rajah’s descendants uphold the tradition of stewardship: protecting the forests and cleansing the lands of magic they judge evil.",
+            "text": "The aso berang's flames are as much spectral as physical. Whenever an aso berang deals fire damage, they can have that damage be spirit damage instead. The aso berang's flames never burn plants or objects unless the aso berang wishes it.",
             "traits": [],
-            "description": "The aso berang's flames are as much spectral as physical. Whenever an aso berang deals fire damage, they can have that damage be spirit damage instead. The aso berang's flames never burn plants or objects unless the aso berang wishes it.\n\n## Enimty of Witches\n\nThe first aso berang and ancestor of all aso berangs, Ganas Buti Rajah, faced the witch armies of Rani Randa, the Queen of Witches and Tanggal. Now, Ganas Buti Rajah’s descendants uphold the tradition of stewardship: protecting the forests and cleansing the lands of magic they judge evil."
+            "description": "The aso berang's flames are as much spectral as physical. Whenever an aso berang deals fire damage, they can have that damage be spirit damage instead. The aso berang's flames never burn plants or objects unless the aso berang wishes it."
           }
         ]
       },
@@ -1072,7 +1087,7 @@
         ]
       },
       "recallKnowledgeText": "DC 35 (Occultism)",
-      "languagesText": "Celestial, Petran, Sylvan, Tien",
+      "languagesText": "Empyrean, Petran, Fey, Tien",
       "traitLinks": [
         {
           "label": "spirit",
@@ -1298,9 +1313,9 @@
           },
           {
             "name": "Thermal Mastery",
-            "text": "The bul-gae has total control over the powers of cold and fire. Each time it attacks with its jaws, it can choose to have the additional damage be either cold damage or fire damage.\n\n## Eclipsed Light\n\nBul-gaes bring with them the distorted light of an eclipse wherever they go. This distorted light favors blue hues and skews the spectrum of visible colors, giving the world an eerie, muted ambience.",
+            "text": "The bul-gae has total control over the powers of cold and fire. Each time it attacks with its jaws, it can choose to have the additional damage be either cold damage or fire damage.",
             "traits": [],
-            "description": "The bul-gae has total control over the powers of cold and fire. Each time it attacks with its jaws, it can choose to have the additional damage be either cold damage or fire damage.\n\n## Eclipsed Light\n\nBul-gaes bring with them the distorted light of an eclipse wherever they go. This distorted light favors blue hues and skews the spectrum of visible colors, giving the world an eerie, muted ambience."
+            "description": "The bul-gae has total control over the powers of cold and fire. Each time it attacks with its jaws, it can choose to have the additional damage be either cold damage or fire damage."
           }
         ]
       },
@@ -1668,9 +1683,9 @@
           },
           {
             "name": "Subsumed Traits",
-            "text": "After it finishes digesting a full meal, the gau cho rong will gain a trait from that creature until the next time it's full. Gau cho rongs that gain the animal trait have scent out to 60 feet as an imprecise sense, while those with the amphibious or aquatic trait gain a swim speed of 25 feet. Humanoid hollow bears gain the Reactive [Strike](/action/strike-player-core) reaction. Traits like fire add that damage type to a gau cho rong's resistances. Other traits have effects at the GM's discretion.",
+            "text": "After it finishes digesting a full meal, the gau cho rong will gain a trait from that creature until the next time it's full. Gau cho rongs that gain the animal trait have scent out to 60 feet as an imprecise sense, while those with the amphibious or aquatic trait gain a swim speed of 25 feet. Humanoid hollow bears gain the Reactive [Strike](/action/strike-player-core) reaction. Traits like fire add that damage type to a gau cho rong's resistances. Other traits have effects at the GM's discretion.\n\nIt's possible that unique, older, or more powerful gau cho rongs might gain permanent abilities from digesting certain creatures.",
             "traits": [],
-            "description": "After it finishes digesting a full meal, the gau cho rong will gain a trait from that creature until the next time it's full. Gau cho rongs that gain the animal trait have scent out to 60 feet as an imprecise sense, while those with the amphibious or aquatic trait gain a swim speed of 25 feet. Humanoid hollow bears gain the Reactive [Strike](/action/strike-player-core) reaction. Traits like fire add that damage type to a gau cho rong's resistances. Other traits have effects at the GM's discretion."
+            "description": "After it finishes digesting a full meal, the gau cho rong will gain a trait from that creature until the next time it's full. Gau cho rongs that gain the animal trait have scent out to 60 feet as an imprecise sense, while those with the amphibious or aquatic trait gain a swim speed of 25 feet. Humanoid hollow bears gain the Reactive [Strike](/action/strike-player-core) reaction. Traits like fire add that damage type to a gau cho rong's resistances. Other traits have effects at the GM's discretion.\n\nIt's possible that unique, older, or more powerful gau cho rongs might gain permanent abilities from digesting certain creatures."
           }
         ],
         "defensive": [],
@@ -1685,10 +1700,10 @@
           },
           {
             "name": "Devour",
-            "text": "**Requirements** The gau cho rong's last action was a successful jaws [Strike](/action/strike-player-core); **Effect** The target takes 1d6 persistent bleed damage. The gau cho rong gains some knowledge from the creature's blood, learning how to understand and speak all languages that creature knows for 1 minute, which it does in a distorted version of the target's voice. During that time, the gau cho rong also gains a +2 circumstance bonus to Intimidation checks to Demoralize that creature.\n\n## Subsumed Traits\n\nPhysical changes from creatures they've devoured are visible in markings on the gau cho rong's loose hide and even in the shape of its bony frame, granting different hollow bears slightly different abilities even among the same group. It's possible that unique, older, or more powerful gau cho rongs might gain permanent abilities from digesting certain creatures.",
+            "text": "**Requirements** The gau cho rong's last action was a successful jaws [Strike](/action/strike-player-core); **Effect** The target takes 1d6 persistent bleed damage. The gau cho rong gains some knowledge from the creature's blood, learning how to understand and speak all languages that creature knows for 1 minute, which it does in a distorted version of the target's voice. During that time, the gau cho rong also gains a +2 circumstance bonus to Intimidation checks to Demoralize that creature.",
             "traits": [],
             "actions": "one",
-            "effect": "The target takes 1d6 persistent bleed damage. The gau cho rong gains some knowledge from the creature's blood, learning how to understand and speak all languages that creature knows for 1 minute, which it does in a distorted version of the target's voice. During that time, the gau cho rong also gains a +2 circumstance bonus to Intimidation checks to Demoralize that creature.\n\n## Subsumed Traits\n\nPhysical changes from creatures they've devoured are visible in markings on the gau cho rong's loose hide and even in the shape of its bony frame, granting different hollow bears slightly different abilities even among the same group. It's possible that unique, older, or more powerful gau cho rongs might gain permanent abilities from digesting certain creatures.",
+            "effect": "The target takes 1d6 persistent bleed damage. The gau cho rong gains some knowledge from the creature's blood, learning how to understand and speak all languages that creature knows for 1 minute, which it does in a distorted version of the target's voice. During that time, the gau cho rong also gains a +2 circumstance bonus to Intimidation checks to Demoralize that creature.",
             "description": "**Requirements** The gau cho rong's last action was a successful jaws [Strike](/action/strike-player-core)"
           }
         ]
@@ -1990,7 +2005,6 @@
         "[drained](/condition/drained-player-core)",
         "[fatigued](/condition/fatigued-player-core)",
         "[healing](/trait/healing)",
-        "[Mental](/trait/mental)",
         "[nonlethal attacks](/rule/nonlethal-attacks-rules-2311)",
         "[paralyzed](/condition/paralyzed-player-core)",
         "[poison](/trait/poison)",
@@ -2108,10 +2122,6 @@
             "reference": "/trait/healing"
           },
           {
-            "name": "Mental",
-            "reference": "/trait/mental"
-          },
-          {
             "name": "nonlethal attacks",
             "reference": "/rule/nonlethal-attacks-rules-2311"
           },
@@ -2180,273 +2190,6 @@
         "name": "Tian Xia World Guide",
         "url": "https://2e.aonprd.com/Monsters.aspx?ID=2770",
         "page": 286
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "23D90742-5ED5-5022-A122-B02EE06DD1BC",
-    "kind": "Creature",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Ijhyeojin",
-    "slug": "ijhyeojin-tian-xia-world-guide-creature-creature-2783",
-    "descr": "",
-    "data": {
-      "level": 14,
-      "rarity": "common",
-      "size": "medium",
-      "traits": [
-        "fiend",
-        "sahkil",
-        "unholy"
-      ],
-      "attributes": {
-        "str": 6,
-        "dex": 5,
-        "con": 4,
-        "int": 4,
-        "wis": 8,
-        "cha": 8
-      },
-      "perception": 28,
-      "ac": {
-        "value": 35,
-        "details": ""
-      },
-      "hp": {
-        "value": 310,
-        "details": ""
-      },
-      "saves": {
-        "fortitude": 22,
-        "reflex": 25,
-        "will": 28,
-        "details": ""
-      },
-      "skills": {
-        "acrobatics": 25,
-        "deception": 28,
-        "intimidation": 28,
-        "religion": 28,
-        "stealth": 25
-      },
-      "loreSkills": [
-        {
-          "name": "Boneyard Lore",
-          "value": 28
-        }
-      ],
-      "languages": [
-        "celestial",
-        "chthonian",
-        "diabolic",
-        "requian",
-        "telepathy-100-feet-truespeech"
-      ],
-      "senses": "[darkvision](/action/darkvision-monster-core), [lifesense](/action/lifesense-monster-core) 60 feet",
-      "immunities": [
-        "fear"
-      ],
-      "weaknesses": {
-        "holy": 10
-      },
-      "resistances": {},
-      "movement": {
-        "walk": 30
-      },
-      "attacks": [
-        {
-          "name": "claw",
-          "type": "melee",
-          "actions": "one",
-          "attack": 28,
-          "traits": [
-            "agile"
-          ],
-          "damage": "3d8+14 slashing plus swipe countenance"
-        }
-      ],
-      "abilities": {
-        "interaction": [
-          {
-            "name": "Easy to Call",
-            "text": "An ijhyeojin's level is considered 2 lower for the purpose of being conjured by the _planar binding_ ritual (and potentially other rituals, at the GM's discretion), but they're always free to attack or leave instead of negotiate unless the primary caster's check is a critical success.",
-            "traits": [],
-            "description": "An ijhyeojin's level is considered 2 lower for the purpose of being conjured by the _planar binding_ ritual (and potentially other rituals, at the GM's discretion), but they're always free to attack or leave instead of negotiate unless the primary caster's check is a critical success."
-          }
-        ],
-        "defensive": [
-          {
-            "name": "Forgotten Presence",
-            "text": "**Trigger** The ijhyeojin critically succeeds at a saving throw against a spell **Effect** The ijhyeojin redirects the triggering spell to a new target other than its caster. If the ijhyeojin is wearing that target's face, the new target takes a –2 circumstance penalty to this saving throw.",
-            "traits": [],
-            "actions": "reaction",
-            "effect": "The ijhyeojin redirects the triggering spell to a new target other than its caster. If the ijhyeojin is wearing that target's face, the new target takes a –2 circumstance penalty to this saving throw.",
-            "trigger": "The ijhyeojin critically succeeds at a saving throw against a spell",
-            "triggerBeforeDescription": true,
-            "description": ""
-          }
-        ],
-        "offensive": [
-          {
-            "name": "Overwrite Memory",
-            "text": "The ijhyeojin alters the memories of a target within 30 feet, insinuating their faceless visage in the place of others. The target must attempt a DC 34 Will save.\n **Critical Success** The target is unaffected.\n **Success** The target is frightened 1 and treats no one as an ally for as long as it's frightened.\n **Failure** The target is frightened 2 and is confused for as long as it's frightened.\n **Critical Failure** The target is frightened 4 and confused for as long as it's frightened. If the target is a joseung saja, they instead realize the fear of being forgotten and become an ijhyeojin.",
-            "traits": [
-              "emotion",
-              "fear",
-              "mental"
-            ],
-            "actions": "two",
-            "description": "The ijhyeojin alters the memories of a target within 30 feet, insinuating their faceless visage in the place of others. The target must attempt a DC 34 Will save.\n **Critical Success** The target is unaffected.\n **Success** The target is frightened 1 and treats no one as an ally for as long as it's frightened.\n **Failure** The target is frightened 2 and is confused for as long as it's frightened.\n **Critical Failure** The target is frightened 4 and confused for as long as it's frightened. If the target is a joseung saja, they instead realize the fear of being forgotten and become an ijhyeojin."
-          },
-          {
-            "name": "Swipe Countenance",
-            "text": "**Requirements** The ijhyeojin's previous action was a successful claw [Strike](/action/strike-player-core) against the target; **Effect** The ijhyeojin copies the countenance of the target, imprinting it perfectly onto their own blank face. While only their face changes, creatures must [Seek](/action/seek-player-core) them and succeed at a DC 34 Will save to distinguish them visually from the original creature. The sakhil keeps the same visage for 24 hours or until they steal another.\n\n## Fatal Feud\n\nIjhyeojins regard all joseung sajas as brainwashed servants of the Boneyard who need to be “awakened” from their sense of duty through fear. Despite their perception of themselves as liberators, ijhyeojins delight in watching a joseung saja unravel completely as they become consumed and reborn as faceless sakhils by their own fear.",
-            "traits": [
-              "mental",
-              "visual"
-            ],
-            "actions": "one",
-            "effect": "The ijhyeojin copies the countenance of the target, imprinting it perfectly onto their own blank face. While only their face changes, creatures must [Seek](/action/seek-player-core) them and succeed at a DC 34 Will save to distinguish them visually from the original creature. The sakhil keeps the same visage for 24 hours or until they steal another.\n\n## Fatal Feud\n\nIjhyeojins regard all joseung sajas as brainwashed servants of the Boneyard who need to be “awakened” from their sense of duty through fear. Despite their perception of themselves as liberators, ijhyeojins delight in watching a joseung saja unravel completely as they become consumed and reborn as faceless sakhils by their own fear.",
-            "description": "**Requirements** The ijhyeojin's previous action was a successful claw [Strike](/action/strike-player-core) against the target"
-          }
-        ]
-      },
-      "recallKnowledge": {
-        "dc": 32,
-        "skills": [
-          "religion"
-        ],
-        "subjects": [
-          "fiend"
-        ],
-        "entries": [
-          {
-            "subject": "fiend",
-            "skills": [
-              "religion"
-            ]
-          }
-        ]
-      },
-      "recallKnowledgeText": "DC 32 (Religion)",
-      "languagesText": "Celestial, Chthonian, Diabolic, Requian, telepathy 100 feet, truespeech",
-      "traitLinks": [
-        {
-          "label": "fiend",
-          "slug": "fiend"
-        },
-        {
-          "label": "sahkil",
-          "slug": "sahkil"
-        },
-        {
-          "label": "unholy",
-          "slug": "unholy"
-        }
-      ],
-      "spellcasting": [
-        {
-          "name": "Divine Innate Spells",
-          "spellGroups": [
-            {
-              "label": "2nd",
-              "spells": [
-                {
-                  "name": "Invisibility",
-                  "rank": 2,
-                  "reference": "/spell/invisibility-player-core",
-                  "atWill": true,
-                  "details": "self only"
-                }
-              ]
-            },
-            {
-              "label": "4th",
-              "spells": [
-                {
-                  "name": "Rewrite Memory",
-                  "rank": 4,
-                  "reference": "/spell/rewrite-memory-player-core",
-                  "atWill": true
-                }
-              ]
-            },
-            {
-              "label": "Constant (5th)",
-              "spells": [
-                {
-                  "name": "Truespeech",
-                  "rank": 5,
-                  "reference": "/spell/truespeech-player-core"
-                }
-              ]
-            }
-          ],
-          "spellDC": 34
-        }
-      ],
-      "senseEntries": [
-        {
-          "name": "darkvision",
-          "reference": "/action/darkvision-monster-core"
-        },
-        {
-          "name": "lifesense",
-          "reference": "/action/lifesense-monster-core",
-          "details": "60 feet"
-        }
-      ],
-      "immunityEditor": {
-        "entries": [
-          {
-            "name": "fear"
-          }
-        ]
-      },
-      "skillsEditor": {
-        "skills": {
-          "acrobatics": 25,
-          "deception": 28,
-          "intimidation": 28,
-          "religion": 28,
-          "stealth": 25
-        },
-        "loreSkills": [
-          {
-            "name": "Boneyard Lore",
-            "value": 28
-          }
-        ]
-      },
-      "weaknessEntries": [
-        {
-          "type": "holy",
-          "value": 10
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "tian-xia-world-guide",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "creature",
-      "fiend",
-      "remaster",
-      "sahkil",
-      "tian-xia-world-guide",
-      "unholy"
-    ],
-    "sources": [
-      {
-        "name": "Tian Xia World Guide",
-        "url": "https://2e.aonprd.com/Monsters.aspx?ID=2783",
-        "page": 297
       }
     ],
     "modifiers": [],
@@ -2556,6 +2299,12 @@
             "text": "By coiling around a butterfly koi egg for 1 minute, the imugi designates it as their chosen heir, which grants the imugi the effects of a constant status spell on that egg. If the egg is destroyed or otherwise made nonviable, the imugi can choose a new koi egg with this ability after 1 week.",
             "traits": [],
             "description": "By coiling around a butterfly koi egg for 1 minute, the imugi designates it as their chosen heir, which grants the imugi the effects of a constant status spell on that egg. If the egg is destroyed or otherwise made nonviable, the imugi can choose a new koi egg with this ability after 1 week."
+          },
+          {
+            "name": "Imperial Ascension",
+            "text": "The ritual an imugi undergoes to become a true dragon releases a burst of overwhelming magic. Characters exposed to this burst might find their minds filled with lost techniques or abilities that the imugi has encountered over its long life, allowing them to gain access to uncommon or rare character options, suddenly understand formulas to craft items, or immediately retrain along a new path.",
+            "traits": [],
+            "description": "The ritual an imugi undergoes to become a true dragon releases a burst of overwhelming magic. Characters exposed to this burst might find their minds filled with lost techniques or abilities that the imugi has encountered over its long life, allowing them to gain access to uncommon or rare character options, suddenly understand formulas to craft items, or immediately retrain along a new path."
           }
         ],
         "defensive": [
@@ -2591,9 +2340,9 @@
           },
           {
             "name": "Storm Veil",
-            "text": "The imugi twists any nearby precipitation into a swirling veil of sleet and wind. They gain [concealment](/condition/concealed-player-core) when in any form of mist or rain.\n\n## Imperial Ascension\n\nThe ritual an imugi undergoes to become a true dragon releases a burst of overwhelming magic. Characters exposed to this burst might find their minds filled with lost techniques or abilities that the imugi has encountered over its long life, allowing them to gain access to uncommon or rare character options, suddenly understand formulas to craft items, or immediately retrain along a new path.",
+            "text": "The imugi twists any nearby precipitation into a swirling veil of sleet and wind. They gain [concealment](/condition/concealed-player-core) when in any form of mist or rain.",
             "traits": [],
-            "description": "The imugi twists any nearby precipitation into a swirling veil of sleet and wind. They gain [concealment](/condition/concealed-player-core) when in any form of mist or rain.\n\n## Imperial Ascension\n\nThe ritual an imugi undergoes to become a true dragon releases a burst of overwhelming magic. Characters exposed to this burst might find their minds filled with lost techniques or abilities that the imugi has encountered over its long life, allowing them to gain access to uncommon or rare character options, suddenly understand formulas to craft items, or immediately retrain along a new path."
+            "description": "The imugi twists any nearby precipitation into a swirling veil of sleet and wind. They gain [concealment](/condition/concealed-player-core) when in any form of mist or rain."
           }
         ]
       },
@@ -3042,7 +2791,7 @@
       },
       "loreSkills": [],
       "languages": [
-        "sylvan",
+        "fey",
         "tien"
       ],
       "senses": "[darkvision](/action/darkvision-monster-core)",
@@ -3066,7 +2815,14 @@
         }
       ],
       "abilities": {
-        "interaction": [],
+        "interaction": [
+          {
+            "name": "Playing a Jiidon",
+            "text": "While jiidons don't have ancestral rules in this book, a player interested in creating a jiidon character can use the beastkin versatile heritage to emulate a jiidon who has obtained a permanent humanoid form. The player should work with the GM to determine who the jiidon is imitating and what complications this might have.",
+            "traits": [],
+            "description": "While jiidons don't have ancestral rules in this book, a player interested in creating a jiidon character can use the beastkin versatile heritage to emulate a jiidon who has obtained a permanent humanoid form. The player should work with the GM to determine who the jiidon is imitating and what complications this might have."
+          }
+        ],
         "defensive": [
           {
             "name": "Scurrying Retreat",
@@ -3098,10 +2854,10 @@
           },
           {
             "name": "Tactical Gnaw",
-            "text": "The jiidon uses their nearly indestructible teeth to chew through even the toughest armor, leaving an opponent vulnerable. The jiidon makes a jaws [Strike](/action/strike-player-core). On a successful attack, if the target is wearing armor with Hardness 10 or lower, the armor becomes broken. This Strike doesn't further damage armor that's already broken.\n\n## Playing a Jiidon\n\nWhile jiidons don't have ancestral rules in this book, a player interested in creating a jiidon character can use the beastkin versatile heritage to emulate a jiidon who has obtained a permanent humanoid form. The player should work with the GM to determine who the jiidon is imitating and what complications this might have.",
+            "text": "The jiidon uses their nearly indestructible teeth to chew through even the toughest armor, leaving an opponent vulnerable. The jiidon makes a jaws [Strike](/action/strike-player-core). On a successful attack, if the target is wearing armor with Hardness 10 or lower, the armor becomes broken. This Strike doesn't further damage armor that's already broken.",
             "traits": [],
             "actions": "two",
-            "description": "The jiidon uses their nearly indestructible teeth to chew through even the toughest armor, leaving an opponent vulnerable. The jiidon makes a jaws [Strike](/action/strike-player-core). On a successful attack, if the target is wearing armor with Hardness 10 or lower, the armor becomes broken. This Strike doesn't further damage armor that's already broken.\n\n## Playing a Jiidon\n\nWhile jiidons don't have ancestral rules in this book, a player interested in creating a jiidon character can use the beastkin versatile heritage to emulate a jiidon who has obtained a permanent humanoid form. The player should work with the GM to determine who the jiidon is imitating and what complications this might have."
+            "description": "The jiidon uses their nearly indestructible teeth to chew through even the toughest armor, leaving an opponent vulnerable. The jiidon makes a jaws [Strike](/action/strike-player-core). On a successful attack, if the target is wearing armor with Hardness 10 or lower, the armor becomes broken. This Strike doesn't further damage armor that's already broken."
           }
         ]
       },
@@ -3125,7 +2881,7 @@
         ]
       },
       "recallKnowledgeText": "DC 20 (Nature)",
-      "languagesText": "Sylvan, Tien",
+      "languagesText": "Fey, Tien",
       "traitLinks": [
         {
           "label": "beast",
@@ -3163,282 +2919,6 @@
         "name": "Tian Xia World Guide",
         "url": "https://2e.aonprd.com/Monsters.aspx?ID=2773",
         "page": 288
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "05C0B819-0D06-555A-874D-0874A6B0172F",
-    "kind": "Creature",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Joseung Saja",
-    "slug": "joseung-saja-tian-xia-world-guide-creature-creature-2782",
-    "descr": "",
-    "data": {
-      "level": 14,
-      "rarity": "common",
-      "size": "medium",
-      "traits": [
-        "monitor",
-        "psychopomp"
-      ],
-      "attributes": {
-        "str": 5,
-        "dex": 4,
-        "con": 5,
-        "int": 4,
-        "wis": 8,
-        "cha": 8
-      },
-      "perception": 28,
-      "ac": {
-        "value": 35,
-        "details": ""
-      },
-      "hp": {
-        "value": 250,
-        "details": ""
-      },
-      "saves": {
-        "fortitude": 25,
-        "reflex": 25,
-        "will": 28,
-        "details": ""
-      },
-      "skills": {
-        "athletics": 25,
-        "diplomacy": 28,
-        "religion": 28,
-        "society": 24,
-        "stealth": 24
-      },
-      "loreSkills": [
-        {
-          "name": "Boneyard Lore",
-          "value": 26
-        }
-      ],
-      "languages": [
-        "celestial",
-        "chthonian",
-        "diabolic",
-        "requian",
-        "truespeech"
-      ],
-      "senses": "[darkvision](/action/darkvision-monster-core), [lifesense](/action/lifesense-monster-core) 60 feet",
-      "immunities": [
-        "[death effects](/rule/death-effects-rules-2331)",
-        "[disease](/trait/disease)"
-      ],
-      "weaknesses": {},
-      "resistances": {
-        "poison": 15,
-        "void": 15
-      },
-      "movement": {
-        "walk": 25
-      },
-      "attacks": [
-        {
-          "name": "longsword",
-          "type": "melee",
-          "actions": "one",
-          "attack": 29,
-          "traits": [
-            "versatile-p"
-          ],
-          "damage": "2d8+8 slashing plus reap souls and spirit touch"
-        }
-      ],
-      "abilities": {
-        "interaction": [],
-        "defensive": [],
-        "offensive": [
-          {
-            "name": "Reap Memory",
-            "text": "The joseung saja looks into the eyes of a creature within 30 feet and removes inconvenient or painful memories that are preventing it from moving on to death. The target is aware that the joseung saja attempted to alter its memory and can attempt a Will save to resist. Willing targets receive the effects of a critical failure.\n **Critical Success** The target is unaffected.\n **Success** The target takes 2d10 mental damage and is stupefied 2 for 1 round.\n **Failure** The target takes 4d10 mental damage and is stupefied 2 for 1 week.\n **Critical Failure** The target loses all painful emotions and memories, leaving an indistinct haze. If the target is an ijhyeojin, then all of their memories are reaped and they become a joseung saja.",
-            "traits": [
-              "incapacitation",
-              "mental"
-            ],
-            "actions": "two",
-            "description": "The joseung saja looks into the eyes of a creature within 30 feet and removes inconvenient or painful memories that are preventing it from moving on to death. The target is aware that the joseung saja attempted to alter its memory and can attempt a Will save to resist. Willing targets receive the effects of a critical failure.\n **Critical Success** The target is unaffected.\n **Success** The target takes 2d10 mental damage and is stupefied 2 for 1 round.\n **Failure** The target takes 4d10 mental damage and is stupefied 2 for 1 week.\n **Critical Failure** The target loses all painful emotions and memories, leaving an indistinct haze. If the target is an ijhyeojin, then all of their memories are reaped and they become a joseung saja."
-          },
-          {
-            "name": "Reap Souls",
-            "text": "**Trigger** The joseung saja brings a target to 0 Hit Points or successfully Strikes a target with the dying condition; **Effect** The target must succeed at a DC 34 Will save or immediately die. A reaped creature can't be return to life or become undead except by a 9th-rank or higher ritual.",
-            "traits": [
-              "death"
-            ],
-            "actions": "reaction",
-            "effect": "The target must succeed at a DC 34 Will save or immediately die. A reaped creature can't be return to life or become undead except by a 9th-rank or higher ritual.",
-            "trigger": "The joseung saja brings a target to 0 Hit Points or successfully Strikes a target with the dying condition",
-            "triggerBeforeDescription": true,
-            "description": ""
-          },
-          {
-            "name": "Shifting Form",
-            "text": "The joseung saja is incorporeal until the end of their next turn. While they're incorporeal, they have resistance 10 to all damage (except force, void, and ghost touch weapons).",
-            "traits": [],
-            "actions": "one",
-            "description": "The joseung saja is incorporeal until the end of their next turn. While they're incorporeal, they have resistance 10 to all damage (except force, void, and ghost touch weapons)."
-          },
-          {
-            "name": "Spirit Touch",
-            "text": "A joseung saja's Strikes all have the effects of a ghost touch property rune and deal an extra 3d6 void damage to living creatures and 3d6 vitality damage to undead.\n\n## Death-Long Career\n\nEven after atoning for their sins and regaining their memories, some souls choose to retain their titles as joseung sajas. These experienced reapers hunt ijhyeojin, former joseung sajas who have abandoned their posts. To joseung sajas, an ijhyeojin is no more than just another soul overstaying its welcome in the world of the living.",
-            "traits": [],
-            "description": "A joseung saja's Strikes all have the effects of a ghost touch property rune and deal an extra 3d6 void damage to living creatures and 3d6 vitality damage to undead.\n\n## Death-Long Career\n\nEven after atoning for their sins and regaining their memories, some souls choose to retain their titles as joseung sajas. These experienced reapers hunt ijhyeojin, former joseung sajas who have abandoned their posts. To joseung sajas, an ijhyeojin is no more than just another soul overstaying its welcome in the world of the living."
-          }
-        ]
-      },
-      "recallKnowledge": {
-        "dc": 32,
-        "skills": [
-          "religion"
-        ],
-        "subjects": [
-          "monitor"
-        ],
-        "entries": [
-          {
-            "subject": "monitor",
-            "skills": [
-              "religion"
-            ]
-          }
-        ]
-      },
-      "recallKnowledgeText": "DC 32 (Religion)",
-      "languagesText": "Celestial, Chthonian, Diabolic, Requian, truespeech",
-      "traitLinks": [
-        {
-          "label": "monitor",
-          "slug": "monitor"
-        },
-        {
-          "label": "psychopomp",
-          "slug": "psychopomp"
-        }
-      ],
-      "spellcasting": [
-        {
-          "name": "Divine Innate Spells",
-          "spellGroups": [
-            {
-              "label": "2nd",
-              "spells": [
-                {
-                  "name": "Invisibility",
-                  "rank": 2,
-                  "reference": "/spell/invisibility-player-core",
-                  "atWill": true,
-                  "details": "self only"
-                }
-              ]
-            },
-            {
-              "label": "4th",
-              "spells": [
-                {
-                  "name": "Talking Corpse",
-                  "rank": 4,
-                  "reference": "/spell/talking-corpse-player-core"
-                }
-              ]
-            },
-            {
-              "label": "5th",
-              "spells": [
-                {
-                  "name": "Translocate",
-                  "rank": 5,
-                  "reference": "/spell/translocate-player-core"
-                }
-              ]
-            },
-            {
-              "label": "Constant (5th)",
-              "spells": [
-                {
-                  "name": "Truespeech",
-                  "rank": 5,
-                  "reference": "/spell/truespeech-player-core"
-                }
-              ]
-            }
-          ],
-          "spellDC": 34
-        }
-      ],
-      "senseEntries": [
-        {
-          "name": "darkvision",
-          "reference": "/action/darkvision-monster-core"
-        },
-        {
-          "name": "lifesense",
-          "reference": "/action/lifesense-monster-core",
-          "details": "60 feet"
-        }
-      ],
-      "immunityEditor": {
-        "entries": [
-          {
-            "name": "death effects",
-            "reference": "/rule/death-effects-rules-2331"
-          },
-          {
-            "name": "disease",
-            "reference": "/trait/disease"
-          }
-        ]
-      },
-      "skillsEditor": {
-        "skills": {
-          "athletics": 25,
-          "diplomacy": 28,
-          "religion": 28,
-          "society": 24,
-          "stealth": 24
-        },
-        "loreSkills": [
-          {
-            "name": "Boneyard Lore",
-            "value": 26
-          }
-        ]
-      },
-      "resistanceEntries": [
-        {
-          "type": "poison",
-          "value": 15
-        },
-        {
-          "type": "void",
-          "value": 15
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "tian-xia-world-guide",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "creature",
-      "monitor",
-      "psychopomp",
-      "remaster",
-      "tian-xia-world-guide"
-    ],
-    "sources": [
-      {
-        "name": "Tian Xia World Guide",
-        "url": "https://2e.aonprd.com/Monsters.aspx?ID=2782",
-        "page": 296
       }
     ],
     "modifiers": [],
@@ -3494,8 +2974,7 @@
       },
       "loreSkills": [],
       "languages": [
-        "thalassic",
-        "can-t-speak-any-language"
+        "thalassic"
       ],
       "senses": "[darkvision](/action/darkvision-monster-core), light blindness, [wavesense](/action/wavesense-monster-core) 60 feet",
       "immunities": [],
@@ -3532,7 +3011,14 @@
         }
       ],
       "abilities": {
-        "interaction": [],
+        "interaction": [
+          {
+            "name": "Change of Heart",
+            "text": "In extremely rare circumstances, a kun might sacrifice some of their power to undergo a permanent, onetime transformation. In the process, the kun transforms from a hateful fish into a noble and curious bird called a peng",
+            "traits": [],
+            "description": "In extremely rare circumstances, a kun might sacrifice some of their power to undergo a permanent, onetime transformation. In the process, the kun transforms from a hateful fish into a noble and curious bird called a peng"
+          }
+        ],
         "defensive": [
           {
             "name": "Spite",
@@ -3565,13 +3051,13 @@
           },
           {
             "name": "Swallow Whole",
-            "text": "Huge, 3d12+7 bludgeoning, Rupture 30\n\n## Change of Heart\n\nIn extremely rare circumstances and for their own mysterious reasons, a kun might sacrifice some of their power to undergo a permanent, onetime transformation. In a final dramatic act, the kun flings themself up and out of the ocean, allowing the sun to fully wash over them. In the process, the kun transforms from a hateful fish into a noble and curious bird called a peng",
+            "text": "Huge, 3d12+7 bludgeoning, Rupture 30",
             "traits": [
               "attack"
             ],
             "actions": "one",
             "reference": "/action/swallow-whole-monster-core",
-            "description": "Huge, 3d12+7 bludgeoning, Rupture 30\n\n## Change of Heart\n\nIn extremely rare circumstances and for their own mysterious reasons, a kun might sacrifice some of their power to undergo a permanent, onetime transformation. In a final dramatic act, the kun flings themself up and out of the ocean, allowing the sun to fully wash over them. In the process, the kun transforms from a hateful fish into a noble and curious bird called a peng"
+            "description": "Huge, 3d12+7 bludgeoning, Rupture 30"
           }
         ]
       },
@@ -3595,7 +3081,7 @@
         ]
       },
       "recallKnowledgeText": "DC 34 (Nature)",
-      "languagesText": "Thalassic, (can't speak any language)",
+      "languagesText": "Thalassic",
       "traitLinks": [
         {
           "label": "aquatic",
@@ -3683,7 +3169,8 @@
           "type": "cold",
           "value": "10"
         }
-      ]
+      ],
+      "languagesDetails": "(can't speak any language)"
     },
     "attributes": {
       "remaster": true,
@@ -3806,9 +3293,9 @@
           },
           {
             "name": "Separated Body",
-            "text": "A manananggal typically resembles a living humanoid. They don't appear as an aberration at first glance and receive a +4 status bonus to their Deception DC when Impersonating a humanoid. At any time, but especially at night, a manananggal can, as a 3-action activity with the manipulate trait, rip their upper torso from their bottom half, leaving the lower torso limp and helpless but allowing the upper torso to fly free. A manananggal can separate their body at any time, but they risk further damage if they do so during the day. The manananggal's upper and lower halves share the same pool of HP. If its lower half is damaged, the manananggal is immediately aware of the attack. Each minute a manananggal remains separated after sunrise and before sunset, it takes 2d6 points of damage until it reattaches its upper and lower torsos or is destroyed, whichever comes first.\n\n## Grim Blades\n\nMinatan folktales have it that a forgotten demigod created the first manananggals by bisecting the torso of a human with a [divine](/trait/divine) knife. The demigod then cut into the human's shoulders and drove a pair of bat wings into their back, birthing the first manananggal. The divine power of the demigod's knife still resonates in every manananggal and makes each of the aberrations susceptible to cuts from similar weapons. Communities dealing with a manananggal's terror train with light blades and other slashing weapons to cut the monsters from the sky.",
+            "text": "A manananggal typically resembles a living humanoid. They don't appear as an aberration at first glance and receive a +4 status bonus to their Deception DC when Impersonating a humanoid. At any time, but especially at night, a manananggal can, as a 3-action activity with the manipulate trait, rip their upper torso from their bottom half, leaving the lower torso limp and helpless but allowing the upper torso to fly free. A manananggal can separate their body at any time, but they risk further damage if they do so during the day. The manananggal's upper and lower halves share the same pool of HP. If its lower half is damaged, the manananggal is immediately aware of the attack. Each minute a manananggal remains separated after sunrise and before sunset, it takes 2d6 points of damage until it reattaches its upper and lower torsos or is destroyed, whichever comes first.",
             "traits": [],
-            "description": "A manananggal typically resembles a living humanoid. They don't appear as an aberration at first glance and receive a +4 status bonus to their Deception DC when Impersonating a humanoid. At any time, but especially at night, a manananggal can, as a 3-action activity with the manipulate trait, rip their upper torso from their bottom half, leaving the lower torso limp and helpless but allowing the upper torso to fly free. A manananggal can separate their body at any time, but they risk further damage if they do so during the day. The manananggal's upper and lower halves share the same pool of HP. If its lower half is damaged, the manananggal is immediately aware of the attack. Each minute a manananggal remains separated after sunrise and before sunset, it takes 2d6 points of damage until it reattaches its upper and lower torsos or is destroyed, whichever comes first.\n\n## Grim Blades\n\nMinatan folktales have it that a forgotten demigod created the first manananggals by bisecting the torso of a human with a [divine](/trait/divine) knife. The demigod then cut into the human's shoulders and drove a pair of bat wings into their back, birthing the first manananggal. The divine power of the demigod's knife still resonates in every manananggal and makes each of the aberrations susceptible to cuts from similar weapons. Communities dealing with a manananggal's terror train with light blades and other slashing weapons to cut the monsters from the sky."
+            "description": "A manananggal typically resembles a living humanoid. They don't appear as an aberration at first glance and receive a +4 status bonus to their Deception DC when Impersonating a humanoid. At any time, but especially at night, a manananggal can, as a 3-action activity with the manipulate trait, rip their upper torso from their bottom half, leaving the lower torso limp and helpless but allowing the upper torso to fly free. A manananggal can separate their body at any time, but they risk further damage if they do so during the day. The manananggal's upper and lower halves share the same pool of HP. If its lower half is damaged, the manananggal is immediately aware of the attack. Each minute a manananggal remains separated after sunrise and before sunset, it takes 2d6 points of damage until it reattaches its upper and lower torsos or is destroyed, whichever comes first."
           }
         ]
       },
@@ -4055,14 +3542,10 @@
             "description": ""
           },
           {
-            "name": "Viper Tail",
-            "text": "**Trigger** A creature within 15 feet of the nue leaves a square during a [move](/trait/move) action it's using or moves into a square that would cause the nue to become flanked; **Effect** The nue whips around and attempts a tail [Strike](/action/strike-player-core) against the triggering creature. This Strike doesn't count toward the nue's multiple attack penalty, and its multiple attack penalty doesn't apply to this Strike.",
+            "name": "Curse of the Nue",
+            "text": "Even in death, a nue's spirit can bring disaster to those around it. One way to suppress the curse is to perform burial rites and build a mound over the nue's tomb. Another is to avoid the curse entirely by setting the corpse adrift down a river or burying it far away.",
             "traits": [],
-            "actions": "reaction",
-            "effect": "The nue whips around and attempts a tail [Strike](/action/strike-player-core) against the triggering creature. This Strike doesn't count toward the nue's multiple attack penalty, and its multiple attack penalty doesn't apply to this Strike.",
-            "trigger": "A creature within 15 feet of the nue leaves a square during a [move](/trait/move) action it's using or moves into a square that would cause the nue to become flanked",
-            "triggerBeforeDescription": true,
-            "description": ""
+            "description": "Even in death, a nue's spirit can bring disaster to those around it. One way to suppress the curse is to perform burial rites and build a mound over the nue's tomb. Another is to avoid the curse entirely by setting the corpse adrift down a river or burying it far away."
           }
         ],
         "defensive": [],
@@ -4090,12 +3573,12 @@
           },
           {
             "name": "Thundering Howl",
-            "text": "**Effect** The nue howls to the sky, calling down a bolt of lightning that strikes the creature closest to the nue, to a maximum range of 60 feet. The bolt deals 12d6 electricity damage (DC 27 [basic Reflex save](/rule/basic-saving-throws-rules-2297)). The nue then can't use Thundering Howl for 1d4 round\n\n## Curse of the Nue\n\nEven in death, a nue's spirit can bring disaster to those around it. One way to suppress the curse is to perform burial rites and build a mound over the nue's tomb. Another is to avoid the curse entirely by setting the corpse adrift down a river or burying it far away. The curse itself is said to enact its wrath through possession; some believe this is how a nue is created.",
+            "text": "**Effect** The nue howls to the sky, calling down a bolt of lightning that strikes the creature closest to the nue, to a maximum range of 60 feet. The bolt deals 12d6 electricity damage (DC 27 [basic Reflex save](/rule/basic-saving-throws-rules-2297)). The nue then can't use Thundering Howl for 1d4 round",
             "traits": [
               "electricity"
             ],
             "actions": "two",
-            "effect": "The nue howls to the sky, calling down a bolt of lightning that strikes the creature closest to the nue, to a maximum range of 60 feet. The bolt deals 12d6 electricity damage (DC 27 [basic Reflex save](/rule/basic-saving-throws-rules-2297)). The nue then can't use Thundering Howl for 1d4 round\n\n## Curse of the Nue\n\nEven in death, a nue's spirit can bring disaster to those around it. One way to suppress the curse is to perform burial rites and build a mound over the nue's tomb. Another is to avoid the curse entirely by setting the corpse adrift down a river or burying it far away. The curse itself is said to enact its wrath through possession; some believe this is how a nue is created.",
+            "effect": "The nue howls to the sky, calling down a bolt of lightning that strikes the creature closest to the nue, to a maximum range of 60 feet. The bolt deals 12d6 electricity damage (DC 27 [basic Reflex save](/rule/basic-saving-throws-rules-2297)). The nue then can't use Thundering Howl for 1d4 round",
             "description": ""
           }
         ]
@@ -4227,8 +3710,6 @@
         "swarm mind"
       ],
       "weaknesses": {
-        "area": 5,
-        "splash": 5,
         "area-damage": 5,
         "splash-damage": 5
       },
@@ -4337,14 +3818,6 @@
         "loreSkills": []
       },
       "weaknessEntries": [
-        {
-          "type": "area",
-          "value": 5
-        },
-        {
-          "type": "splash",
-          "value": 5
-        },
         {
           "type": "area-damage",
           "value": 5
@@ -4511,9 +3984,9 @@
           },
           {
             "name": "Windslice",
-            "text": "Pengs can move in any wind with easy grace. A peng ignores difficult terrain caused by wind and doesn't need to Maneuver in Flight in high winds.\n\n## Clear Direction\n\nMost pengs on Golarion are seen in the skies of southern Tian Xia. Pengs hardly ever roost or even stop to rest, and they're almost always spotted heading in a southerly trajectory. According to pengs themselves, they have no destination: they're headed south, and even they don't know why. Some whimsical pengs claim that they're in pursuit of a dream they once had in a life they lived long before this one.",
+            "text": "Pengs can move in any wind with easy grace. A peng ignores difficult terrain caused by wind and doesn't need to Maneuver in Flight in high winds.",
             "traits": [],
-            "description": "Pengs can move in any wind with easy grace. A peng ignores difficult terrain caused by wind and doesn't need to Maneuver in Flight in high winds.\n\n## Clear Direction\n\nMost pengs on Golarion are seen in the skies of southern Tian Xia. Pengs hardly ever roost or even stop to rest, and they're almost always spotted heading in a southerly trajectory. According to pengs themselves, they have no destination: they're headed south, and even they don't know why. Some whimsical pengs claim that they're in pursuit of a dream they once had in a life they lived long before this one."
+            "description": "Pengs can move in any wind with easy grace. A peng ignores difficult terrain caused by wind and doesn't need to Maneuver in Flight in high winds."
           }
         ]
       },
@@ -4726,11 +4199,9 @@
         "interaction": [
           {
             "name": "Goldsense",
-            "text": "120 feet\n\n**Languages**\nDraconic\n\n**Skills**\nAcrobatics +14, Athletics +18, Religion +16\n\n**Str** +6\n\n**Dex** +2\n\n**Con** +6\n\n**Int** -2\n\n**Wis** +4\n\n**Cha** +4\n\n**Goldsense** The pixiu can detect the presence, location, and approximate value of gold within 120 feet.",
-            "traits": [
-              "precise"
-            ],
-            "description": "120 feet\n\n**Languages**\nDraconic\n\n**Skills**\nAcrobatics +14, Athletics +18, Religion +16\n\n**Str** +6\n\n**Dex** +2\n\n**Con** +6\n\n**Int** -2\n\n**Wis** +4\n\n**Cha** +4\n\n**Goldsense** The pixiu can detect the presence, location, and approximate value of gold within 120 feet."
+            "text": "The pixiu can detect the presence, location, and approximate value of gold within 120 feet.",
+            "traits": [],
+            "description": "The pixiu can detect the presence, location, and approximate value of gold within 120 feet."
           }
         ],
         "defensive": [
@@ -4764,11 +4235,11 @@
           },
           {
             "name": "Trample",
-            "text": "Medium or smaller, claw, DC 26\n\n## Pixiu Dimorphism\n\nMale and female pixius have notable differences (though, just like natural animals, individuals with the traits of both exist). Males have a golden coat and mane, while females have a blue overcoat. While most pixius have one horn, females with two horns aren't uncommon; curiously, no male pixius with two horns have ever been documented.",
+            "text": "Medium or smaller, claw, DC 26",
             "traits": [],
             "actions": "three",
             "reference": "/action/trample-monster-core",
-            "description": "Medium or smaller, claw, DC 26\n\n## Pixiu Dimorphism\n\nMale and female pixius have notable differences (though, just like natural animals, individuals with the traits of both exist). Males have a golden coat and mane, while females have a blue overcoat. While most pixius have one horn, females with two horns aren't uncommon; curiously, no male pixius with two horns have ever been documented."
+            "description": "Medium or smaller, claw, DC 26"
           }
         ]
       },
@@ -4988,16 +4459,22 @@
             "text": "The shui gui is bound to the body of water in which it died. It's unable to move further than 120 feet from the edge of the water.",
             "traits": [],
             "description": "The shui gui is bound to the body of water in which it died. It's unable to move further than 120 feet from the edge of the water."
+          },
+          {
+            "name": "Soul Reservoir",
+            "text": "A site with a history of drownings can be the result of a single shui gui curse being passed down through the years, but particularly dangerous sites with repeated natural drownings can develop complex hauntings. In addition to the ghosts struggling to drown the next victim, other undead gather and haunts develop under the dark, still water.",
+            "traits": [],
+            "description": "A site with a history of drownings can be the result of a single shui gui curse being passed down through the years, but particularly dangerous sites with repeated natural drownings can develop complex hauntings. In addition to the ghosts struggling to drown the next victim, other undead gather and haunts develop under the dark, still water."
           }
         ],
         "defensive": [
           {
             "name": "Rejuvenation",
-            "text": "When the shui gui is destroyed, it reforms after 2d4 days within the body of water it's bound to, fully healing. It can be permanently destroyed if the body of the shui gui who originally died in the water can be found and laid to rest.\n**",
+            "text": "When the shui gui is destroyed, it reforms after 2d4 days within the body of water it's bound to, fully healing. It can be permanently destroyed if the body of the shui gui who originally died in the water can be found and laid to rest.",
             "traits": [
               "divine"
             ],
-            "description": "When the shui gui is destroyed, it reforms after 2d4 days within the body of water it's bound to, fully healing. It can be permanently destroyed if the body of the shui gui who originally died in the water can be found and laid to rest.\n**"
+            "description": "When the shui gui is destroyed, it reforms after 2d4 days within the body of water it's bound to, fully healing. It can be permanently destroyed if the body of the shui gui who originally died in the water can be found and laid to rest."
           },
           {
             "name": "Ti Sh-on",
@@ -5031,9 +4508,9 @@
           },
           {
             "name": "Ghostly Grasp",
-            "text": "A shui gui can [Grapple](/action/grapple-player-core) corporeal creatures despite being incorporeal. The shui gui uses its Athletics check to Grapple as normal but can't use Athletics for other actions that require corporeal contact, like Force Open or [Trip](/action/trip-player-core).\n\n## Soul Reservoir\n\nA site with a history of drownings can be the result of a single shui gui curse being passed down through the years, but particularly dangerous sites with repeated natural drownings can develop complex hauntings. In addition to the ghosts struggling to drown the next victim, other undead gather and haunts develop under the dark, still water.",
+            "text": "A shui gui can [Grapple](/action/grapple-player-core) corporeal creatures despite being incorporeal. The shui gui uses its Athletics check to Grapple as normal but can't use Athletics for other actions that require corporeal contact, like Force Open or [Trip](/action/trip-player-core).",
             "traits": [],
-            "description": "A shui gui can [Grapple](/action/grapple-player-core) corporeal creatures despite being incorporeal. The shui gui uses its Athletics check to Grapple as normal but can't use Athletics for other actions that require corporeal contact, like Force Open or [Trip](/action/trip-player-core).\n\n## Soul Reservoir\n\nA site with a history of drownings can be the result of a single shui gui curse being passed down through the years, but particularly dangerous sites with repeated natural drownings can develop complex hauntings. In addition to the ghosts struggling to drown the next victim, other undead gather and haunts develop under the dark, still water."
+            "description": "A shui gui can [Grapple](/action/grapple-player-core) corporeal creatures despite being incorporeal. The shui gui uses its Athletics check to Grapple as normal but can't use Athletics for other actions that require corporeal contact, like Force Open or [Trip](/action/trip-player-core)."
           }
         ]
       },
@@ -5689,7 +5166,20 @@
         }
       ],
       "abilities": {
-        "interaction": [],
+        "interaction": [
+          {
+            "name": "Influence the Flood",
+            "text": "Convincing the Great Flood to spare an area can be handled with the influence subsystem, treating the heads as individuals to be swayed. Many of the heads will follow each other's leads, although which and how is a good thing to learn with Discover.",
+            "traits": [],
+            "description": "Convincing the Great Flood to spare an area can be handled with the influence subsystem, treating the heads as individuals to be swayed. Many of the heads will follow each other's leads, although which and how is a good thing to learn with Discover."
+          },
+          {
+            "name": "Passing Judgment",
+            "text": "There are no exact criteria or written rules that drive the Great Flood’s decisions. It’s a matter of aesthetics, opinion, and which head ends up leading the discussion. Generally, however, settlements at odds with their natural surroundings will be treated more harshly.",
+            "traits": [],
+            "description": "There are no exact criteria or written rules that drive the Great Flood’s decisions. It’s a matter of aesthetics, opinion, and which head ends up leading the discussion. Generally, however, settlements at odds with their natural surroundings will be treated more harshly."
+          }
+        ],
         "defensive": [
           {
             "name": "Bitter Breath",
@@ -5736,10 +5226,10 @@
           },
           {
             "name": "Nine-Jawed Frenzy",
-            "text": "**Requirements** It's the Great Flood's second turn in the round (see Coordinated Actions); **Effect** The Great Flood Strides or Swims twice, moving through smaller creatures' spaces freely. Each creature they move through or are adjacent to takes 4d8+20 piercing damage (DC 42 [basic Reflex save](/rule/basic-saving-throws-rules-2297)). Creatures that fail the save are also exposed to flood breath.\n\n## A Terrible Sense of Humor\n\nA scholar who debated the Great Flood once recorded the following deadpan exchange, serving more as an example of the creature's infamous jokes than providing any actual knowledge.\n\n**Scholar:** “What lord or power do you answer to?”\n **The Great Flood:** “We don't have a lord.”\n **Scholar:** “Then which of your nine faces is your leader?”\n **The Great Flood:** “We don't have a leader.”\n **Scholar:** “Then how do you resolve your disputes?”\n **The Great Flood:** “We don't have disputes.”\n\n## Influence the Flood\n\nConvincing the Great Flood to spare an area can be handled with the influence subsystem, treating the heads as individuals to be swayed. Many of the heads will follow each other's leads, although which and how is a good thing to learn with Discover.\n\n## Passing Judgment\n\nThere are no exact criteria or written rules that drive the Great Flood’s decisions. It’s a matter of aesthetics, opinion, and which head ends up leading the discussion. Generally, however, settlements at odds with their natural surroundings will be treated more harshly.",
+            "text": "**Requirements** It's the Great Flood's second turn in the round (see Coordinated Actions); **Effect** The Great Flood Strides or Swims twice, moving through smaller creatures' spaces freely. Each creature they move through or are adjacent to takes 4d8+20 piercing damage (DC 42 [basic Reflex save](/rule/basic-saving-throws-rules-2297)). Creatures that fail the save are also exposed to flood breath.",
             "traits": [],
             "actions": "two",
-            "effect": "The Great Flood Strides or Swims twice, moving through smaller creatures' spaces freely. Each creature they move through or are adjacent to takes 4d8+20 piercing damage (DC 42 [basic Reflex save](/rule/basic-saving-throws-rules-2297)). Creatures that fail the save are also exposed to flood breath.\n\n## A Terrible Sense of Humor\n\nA scholar who debated the Great Flood once recorded the following deadpan exchange, serving more as an example of the creature's infamous jokes than providing any actual knowledge.\n\n**Scholar:** “What lord or power do you answer to?”\n **The Great Flood:** “We don't have a lord.”\n **Scholar:** “Then which of your nine faces is your leader?”\n **The Great Flood:** “We don't have a leader.”\n **Scholar:** “Then how do you resolve your disputes?”\n **The Great Flood:** “We don't have disputes.”\n\n## Influence the Flood\n\nConvincing the Great Flood to spare an area can be handled with the influence subsystem, treating the heads as individuals to be swayed. Many of the heads will follow each other's leads, although which and how is a good thing to learn with Discover.\n\n## Passing Judgment\n\nThere are no exact criteria or written rules that drive the Great Flood’s decisions. It’s a matter of aesthetics, opinion, and which head ends up leading the discussion. Generally, however, settlements at odds with their natural surroundings will be treated more harshly.",
+            "effect": "The Great Flood Strides or Swims twice, moving through smaller creatures' spaces freely. Each creature they move through or are adjacent to takes 4d8+20 piercing damage (DC 42 [basic Reflex save](/rule/basic-saving-throws-rules-2297)). Creatures that fail the save are also exposed to flood breath.",
             "description": "**Requirements** It's the Great Flood's second turn in the round (see Coordinated Actions)"
           }
         ]
@@ -5898,8 +5388,7 @@
         "diabolic",
         "draconic",
         "empyrean",
-        "tien",
-        "telepathy-100-feet"
+        "tien"
       ],
       "senses": "goldsense ([precise](/rule/precise-senses-rules-2406)) 120 feet",
       "immunities": [],
@@ -5934,11 +5423,9 @@
         "interaction": [
           {
             "name": "Goldsense",
-            "text": "120 feet\n\n**Languages**\nDiabolic, Draconic, Empyrean, Tien; telepathy 100 feet\n\n**Skills**\nAthletics +17, Diplomacy +15, Religion +15, Society +15, Stealth +13\n\n**Str** +6\n\n**Dex** +2\n\n**Con** +4\n\n**Int** +2\n\n**Wis** +6\n\n**Cha** +4\n\n**Goldsense** The yeongno can detect the presence, location, and approximate value of gold within 120 feet.\n\n**Items**\nwooden pipe",
-            "traits": [
-              "precise"
-            ],
-            "description": "120 feet\n\n**Languages**\nDiabolic, Draconic, Empyrean, Tien; telepathy 100 feet\n\n**Skills**\nAthletics +17, Diplomacy +15, Religion +15, Society +15, Stealth +13\n\n**Str** +6\n\n**Dex** +2\n\n**Con** +4\n\n**Int** +2\n\n**Wis** +6\n\n**Cha** +4\n\n**Goldsense** The yeongno can detect the presence, location, and approximate value of gold within 120 feet.\n\n**Items**\nwooden pipe"
+            "text": "The yeongno can detect the presence, location, and approximate value of gold within 120 feet.",
+            "traits": [],
+            "description": "The yeongno can detect the presence, location, and approximate value of gold within 120 feet."
           }
         ],
         "defensive": [],
@@ -5969,13 +5456,13 @@
           },
           {
             "name": "Swallow Whole",
-            "text": "Medium, 3d6+6 bludgeoning, Rupture 20\n\n## Gultton's Redemption\n\nYeongno eat the corrupt and wealthy as a symbolic means of consuming their own greed. While yeongno aspire to ascend from their current existence, they also actively sabotage other creatures hoping to do the same. They feel particularly threatened by imugi, whom the yeongno believe would take their spots in heaven.",
+            "text": "Medium, 3d6+6 bludgeoning, Rupture 20",
             "traits": [
               "attack"
             ],
             "actions": "one",
             "reference": "/action/swallow-whole-monster-core",
-            "description": "Medium, 3d6+6 bludgeoning, Rupture 20\n\n## Gultton's Redemption\n\nYeongno eat the corrupt and wealthy as a symbolic means of consuming their own greed. While yeongno aspire to ascend from their current existence, they also actively sabotage other creatures hoping to do the same. They feel particularly threatened by imugi, whom the yeongno believe would take their spots in heaven."
+            "description": "Medium, 3d6+6 bludgeoning, Rupture 20"
           }
         ]
       },
@@ -5997,11 +5484,11 @@
         ]
       },
       "recallKnowledgeText": "DC 23 (Religion)",
-      "languagesText": "Diabolic, Draconic, Empyrean, Tien, telepathy 100 feet",
+      "languagesText": "Diabolic, Draconic, Empyrean, Tien",
       "traitLinks": [
         {
           "label": "celestial",
-          "slug": "celestial"
+          "slug": ""
         }
       ],
       "senseEntries": [
@@ -6021,7 +5508,14 @@
           "stealth": 13
         },
         "loreSkills": []
-      }
+      },
+      "languagesDetails": "[Telepathy](/action/telepathy-monster-core) 100 feet",
+      "items": "wooden pipe",
+      "itemEntries": [
+        {
+          "name": "wooden pipe"
+        }
+      ]
     },
     "attributes": {
       "remaster": true,

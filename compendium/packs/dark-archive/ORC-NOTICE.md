@@ -1,15 +1,16 @@
 # ORC Notice
 
-This module is licensed under the ORC License located at the Library of
-Congress at TX 9-307-067 and available online at various locations including
-https://paizo.com/orclicense and https://azoralaw.com/orclicense. All
+This product is licensed under the ORC License located at the Library of
+Congress at TX 9-307-067 and available online at various locations. All
 warranties are disclaimed as set forth therein.
+
+[ORC License text](https://downloads.paizo.com/ORC_LicenseFINAL.pdf)
 
 ## Attribution
 
 This module is based on the following Licensed Material:
 
-- Pathfinder Dark Archive (Remastered) © 2026 Paizo Inc. Authors: James Case, Mikhail Rekun, and Mark Seifter, with Rigby Bendele, Logan Bonner, Dan Cascone, Jessica Catalan, Banana Chan, Ivis K. Flanagan, Sen H.H.S., Kay Hashimoto, Patrick Hurley, Jason Keeley, Joshua Kim, Avi Kool, Daniel Kwan, Luis Loza, Ron Lundeen, Liane Merciel, Jacob W. Michaels, Andrew Mullen, Quinn Murphy, K. Tessa Newton, Patrick Renie, Ember Rose, Solomon St. John, Michael Sayre, Shay Snow, Kendra Leigh Speedling, Alex Speidel, Ruvaid Virk, Jabari Weathers, and Isis Wozniakowska.
+- Pathfinder Dark Archive (Remastered) © 2026, Paizo Inc. Authors: James Case, Mikhail Rekun, and Mark Seifter, with Rigby Bendele, Logan Bonner, Dan Cascone, Jessica Catalan, Banana Chan, Ivis K. Flanagan, Sen H.H.S., Kay Hashimoto, Patrick Hurley, Jason Keeley, Joshua Kim, Avi Kool, Daniel Kwan, Luis Loza, Ron Lundeen, Liane Merciel, Jacob W. Michaels, Andrew Mullen, Quinn Murphy, K. Tessa Newton, Patrick Renie, Ember Rose, Solomon St. John, Michael Sayre, Shay Snow, Kendra Leigh Speedling, Alex Speidel, Ruvaid Virk, Jabari Weathers, and Isis Wozniakowska.
 
 If you use the Adapted Licensed Material in this module in your own published
 work, please credit it as follows:

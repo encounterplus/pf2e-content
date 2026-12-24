@@ -111,7 +111,7 @@
           "slug": "subtle"
         }
       ],
-      "durationText": "10 minutes",
+      "durationText": "sustained up to 10 minutes",
       "duration": 10,
       "durationType": "time",
       "durationUnit": "minute"
@@ -130,7 +130,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 26
       }
     ],
     "modifiers": [],
@@ -154,7 +155,7 @@
         "teleportation"
       ],
       "cost": "",
-      "cast": "2",
+      "cast": "1",
       "range": "60 feet",
       "targets": "1 unattended object of light Bulk or less",
       "requirements": "",
@@ -166,9 +167,9 @@
       "traditionsText": "Arcane, Divine, Occult",
       "type": "spell",
       "castActions": [
-        "two"
+        "one"
       ],
-      "actions": "two",
+      "actions": "one",
       "traitLinks": [
         {
           "label": "manipulate",
@@ -201,7 +202,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 27
+        "page": 26
       }
     ],
     "modifiers": [],

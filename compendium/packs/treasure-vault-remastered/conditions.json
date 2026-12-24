@@ -759,39 +759,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "F6BF71A0-8CDA-50E0-B218-88E153CA6ACA",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Cayden's Brew",
-    "slug": "effect-cayden-s-brew-treasure-vault-remastered",
-    "descr": "Granted by [Cayden'S Brew](/item/cayden-s-brew-treasure-vault-remastered), [Cayden'S Brew (Double)](/item/cayden-s-brew-double-treasure-vault-remastered), [Cayden'S Brew (Triple)](/item/cayden-s-brew-triple-treasure-vault-remastered)\n\nYou have a +1 item bonus to saving throws against fear effects.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "treasure-vault-remastered",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "treasure-vault-remastered"
-    ],
-    "sources": [
-      {
-        "name": "Treasure Vault (Remastered)"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "4232D74C-3C0E-58DB-8DA1-EB600F2F88D9",
     "kind": "StatusEffect",
     "system": "pf2e",
@@ -930,7 +897,7 @@
     "systemVersion": "1.2.10",
     "name": "Effect: Codex of Destruction and Renewal",
     "slug": "effect-codex-of-destruction-and-renewal-treasure-vault-remastered",
-    "descr": "Granted by [Codex Of Destruction And Renewal](/item/codex-of-destruction-and-renewal-treasure-vault-remastered)\n\nYou gain regeneration 20.",
+    "descr": "Granted by Codex Of Destruction And Renewal\n\nYou gain regeneration 20.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1260,7 +1227,7 @@
     "systemVersion": "1.2.10",
     "name": "Effect: Diplomat's Charcuterie",
     "slug": "effect-diplomat-s-charcuterie-treasure-vault-remastered",
-    "descr": "Granted by [Diplomat'S Charcuterie](/item/diplomat-s-charcuterie-treasure-vault-remastered)\n\nYou gain a +1 item bonus to Diplomacy checks to Make an Impression and Perception checks to Sense Motive.",
+    "descr": "Granted by [Diplomat's Charcuterie](/item/diplomat-s-charcuterie-treasure-vault-remastered)\n\nYou gain a +1 item bonus to Diplomacy checks to [Make an Impression](/action/make-an-impression-player-core) and Perception checks to [Sense Motive](/action/sense-motive-player-core). These bonuses last 24 hours or until you make your next daily preparations, whichever comes first.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1279,7 +1246,8 @@
     ],
     "sources": [
       {
-        "name": "Treasure Vault (Remastered)"
+        "name": "Treasure Vault (Remastered)",
+        "page": 48
       }
     ],
     "modifiers": [],
@@ -1926,39 +1894,6 @@
       "traits": [],
       "stage": 0,
       "duration": 0,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "treasure-vault-remastered",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "treasure-vault-remastered"
-    ],
-    "sources": [
-      {
-        "name": "Treasure Vault (Remastered)"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "69C97FD2-2E58-51E0-B952-C986316CC711",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Goz Mask (Major)",
-    "slug": "effect-goz-mask-major-treasure-vault-remastered",
-    "descr": "Granted by [Goz Mask (Major)](/item/goz-mask-major-treasure-vault-remastered)\n\nYou gain darkvision.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 1,
       "traitLinks": []
     },
     "attributes": {
@@ -2712,7 +2647,7 @@
     "systemVersion": "1.2.10",
     "name": "Effect: Ouroboros Buckles",
     "slug": "effect-ouroboros-buckles-treasure-vault-remastered",
-    "descr": "Granted by [Ouroboros Buckles](/item/ouroboros-buckles-treasure-vault-remastered)\n\nYou gain regeneration 15; fire damage deactivates this regeneration.",
+    "descr": "Granted by Ouroboros Buckles\n\nYou gain regeneration 15; fire damage deactivates this regeneration.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -2745,7 +2680,7 @@
     "systemVersion": "1.2.10",
     "name": "Effect: Ouroboros Buckles (Swarm of Snakes)",
     "slug": "effect-ouroboros-buckles-swarm-of-snakes-treasure-vault-remastered",
-    "descr": "Granted by [Ouroboros Buckles](/item/ouroboros-buckles-treasure-vault-remastered)\n\nYou gain low-light vision, imprecise scent (30 feet), a Speed of 20 feet, a climb Speed of 20 feet, and a swim Speed of 20 feet. You have an AC of 16 + your level and ignore your armor's check penalty and Speed reduction. Also, you gain resistance 5 to physical damage and weakness 5 to area damage and splash damage.",
+    "descr": "Granted by Ouroboros Buckles\n\nYou gain low-light vision, imprecise scent (30 feet), a Speed of 20 feet, a climb Speed of 20 feet, and a swim Speed of 20 feet. You have an AC of 16 + your level and ignore your armor's check penalty and Speed reduction. Also, you gain resistance 5 to physical damage and weakness 5 to area damage and splash damage.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -2977,39 +2912,6 @@
     "name": "Effect: Rime Crystal - Weapon",
     "slug": "effect-rime-crystal-weapon-treasure-vault-remastered",
     "descr": "Granted by [Rime Crystal](/item/rime-crystal-treasure-vault-remastered), [Rime Crystal (Greater)](/item/rime-crystal-greater-treasure-vault-remastered), [Rime Crystal (Major)](/item/rime-crystal-major-treasure-vault-remastered)\n\nYour Strikes with the weapon deal additional cold damage.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "treasure-vault-remastered",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "treasure-vault-remastered"
-    ],
-    "sources": [
-      {
-        "name": "Treasure Vault (Remastered)"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "12DA0E89-A22F-5098-A08B-9635CB0E4719",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Rovagug's Mud",
-    "slug": "effect-rovagug-s-mud-treasure-vault-remastered",
-    "descr": "Granted by [Rovagug'S Mud](/item/rovagug-s-mud-treasure-vault-remastered), [Rovagug'S Mud (Greater)](/item/rovagug-s-mud-greater-treasure-vault-remastered)\n\nYou have a +2 item bonus to saving throws against incapacitation effects.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -3498,39 +3400,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "63465801-78BC-5B41-B0E1-04B31272654B",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Sparkler",
-    "slug": "effect-sparkler-treasure-vault-remastered",
-    "descr": "Granted by [Sparkler](/item/sparkler-treasure-vault-remastered)\n\nThe sparkler emits bright light in a 10-foot radius (and dim light for the next 10 feet). While the sparkler burns, you can use it as an improvised weapon, dealing 1 fire damage on a hit. On a critical hit, you cause the target to become dazzled for 1 round.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "treasure-vault-remastered",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "treasure-vault-remastered"
-    ],
-    "sources": [
-      {
-        "name": "Treasure Vault (Remastered)"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "AE122B17-E891-52A5-AAA4-0449BBF75468",
     "kind": "StatusEffect",
     "system": "pf2e",
@@ -3834,7 +3703,7 @@
     "systemVersion": "1.2.10",
     "name": "Effect: Theatrical Mutagen (Greater)",
     "slug": "effect-theatrical-mutagen-greater-treasure-vault-remastered",
-    "descr": "Granted by [Theatrical Mutagen (Greater)](/item/theatrical-mutagen-greater-treasure-vault-remastered)\n\n**Benefit** You gain a +3 item bonus to Acrobatics checks, Crafting checks, and Performance checks. If you're untrained in any of these skills, your proficiency bonus is equal to your level instead of +0. You also gain a +10 feet status bonus to your Speed.\n\n**Drawback** You take a –1 penalty to Perception checks and Will saves. After any round where you don't spend at least 1 action to Interact with an object, Perform, Step, or Stride, you're [Off Guard](/condition/off-guard-player-core) until the start of your next turn.",
+    "descr": "Granted by [Theatrical Mutagen (Greater)](/item/theatrical-mutagen-greater-treasure-vault-remastered)\n\nThis lasts for 10 minutes.\n\n**Benefit** You gain a +3 item bonus to Acrobatics checks, Crafting checks, and Performance checks. If you're untrained in any of these skills, your proficiency bonus is equal to your level instead of +0. You also gain a +10 feet status bonus to your Speed.\n\n**Drawback** You take a –1 penalty to Perception checks and Will saves. After any round where you don't spend at least 1 action to [Interact](/action/interact-player-core) with an object, [Perform](/action/perform-player-core), [Step](/action/step-player-core), or [Stride](/action/stride-player-core), you're [Off Guard](/condition/off-guard-player-core) until the start of your next turn.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -3853,7 +3722,8 @@
     ],
     "sources": [
       {
-        "name": "Treasure Vault (Remastered)"
+        "name": "Treasure Vault (Remastered)",
+        "page": 61
       }
     ],
     "modifiers": [],
@@ -3867,7 +3737,7 @@
     "systemVersion": "1.2.10",
     "name": "Effect: Theatrical Mutagen (Lesser)",
     "slug": "effect-theatrical-mutagen-lesser-treasure-vault-remastered",
-    "descr": "Granted by [Theatrical Mutagen (Lesser)](/item/theatrical-mutagen-lesser-treasure-vault-remastered)\n\n**Benefit** You gain a +1 item bonus to Acrobatics checks, Crafting checks, and Performance checks. If you're untrained in any of these skills, your proficiency bonus is equal to your level instead of +0. You also gain a +5 feet status bonus to your Speed.\n\n**Drawback** You take a –1 penalty to Perception checks and Will saves. After any round where you don't spend at least 1 action to Interact with an object, Perform, Step, or Stride, you're [Off Guard](/condition/off-guard-player-core) until the start of your next turn.",
+    "descr": "Granted by [Theatrical Mutagen (Lesser)](/item/theatrical-mutagen-lesser-treasure-vault-remastered)\n\nThis lasts for 1 minute.\n\n**Benefit** You gain a +1 item bonus to Acrobatics checks, Crafting checks, and Performance checks. If you're untrained in any of these skills, your proficiency bonus is equal to your level instead of +0. You also gain a +5 feet status bonus to your Speed.\n\n**Drawback** You take a –1 penalty to Perception checks and Will saves. After any round where you don't spend at least 1 action to [Interact](/action/interact-player-core) with an object, [Perform](/action/perform-player-core), [Step](/action/step-player-core), or [Stride](/action/stride-player-core), you're [Off Guard](/condition/off-guard-player-core) until the start of your next turn.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -3886,7 +3756,8 @@
     ],
     "sources": [
       {
-        "name": "Treasure Vault (Remastered)"
+        "name": "Treasure Vault (Remastered)",
+        "page": 61
       }
     ],
     "modifiers": [],
@@ -3900,7 +3771,7 @@
     "systemVersion": "1.2.10",
     "name": "Effect: Theatrical Mutagen (Major)",
     "slug": "effect-theatrical-mutagen-major-treasure-vault-remastered",
-    "descr": "Granted by [Theatrical Mutagen (Major)](/item/theatrical-mutagen-major-treasure-vault-remastered)\n\n**Benefit** You gain a +4 item bonus to Acrobatics checks, Crafting checks, and Performance checks. If you're untrained in any of these skills, your proficiency bonus is equal to your level instead of +0. You also gain a +10 feet status bonus to your Speed.\n\n**Drawback** You take a –1 penalty to Perception checks and Will saves. After any round where you don't spend at least 1 action to Interact with an object, Perform, Step, or Stride, you're [Off Guard](/condition/off-guard-player-core) until the start of your next turn.",
+    "descr": "Granted by [Theatrical Mutagen (Major)](/item/theatrical-mutagen-major-treasure-vault-remastered)\n\nThis lasts for 1 hour.\n\n**Benefit** You gain a +4 item bonus to Acrobatics checks, Crafting checks, and Performance checks. If you're untrained in any of these skills, your proficiency bonus is equal to your level instead of +0. You also gain a +10 feet status bonus to your Speed.\n\n**Drawback** You take a –1 penalty to Perception checks and Will saves. After any round where you don't spend at least 1 action to [Interact](/action/interact-player-core) with an object, [Perform](/action/perform-player-core), [Step](/action/step-player-core), or [Stride](/action/stride-player-core), you're [Off Guard](/condition/off-guard-player-core) until the start of your next turn.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -3919,7 +3790,8 @@
     ],
     "sources": [
       {
-        "name": "Treasure Vault (Remastered)"
+        "name": "Treasure Vault (Remastered)",
+        "page": 61
       }
     ],
     "modifiers": [],
@@ -3933,7 +3805,7 @@
     "systemVersion": "1.2.10",
     "name": "Effect: Theatrical Mutagen (Moderate)",
     "slug": "effect-theatrical-mutagen-moderate-treasure-vault-remastered",
-    "descr": "Granted by [Theatrical Mutagen (Moderate)](/item/theatrical-mutagen-moderate-treasure-vault-remastered)\n\n**Benefit** You gain a +2 item bonus to Acrobatics checks, Crafting checks, and Performance checks. If you're untrained in any of these skills, your proficiency bonus is equal to your level instead of +0. You also gain a +5 feet status bonus to your Speed.\n\n**Drawback** You take a –1 penalty to Perception checks and Will saves. After any round where you don't spend at least 1 action to Interact with an object, Perform, Step, or Stride, you're [Off Guard](/condition/off-guard-player-core) until the start of your next turn.",
+    "descr": "Granted by [Theatrical Mutagen (Moderate)](/item/theatrical-mutagen-moderate-treasure-vault-remastered)\n\nThis lasts for 1 minute.\n\n**Benefit** You gain a +2 item bonus to Acrobatics checks, Crafting checks, and Performance checks. If you're untrained in any of these skills, your proficiency bonus is equal to your level instead of +0. You also gain a +5 feet status bonus to your Speed.\n\n**Drawback** You take a –1 penalty to Perception checks and Will saves. After any round where you don't spend at least 1 action to [Interact](/action/interact-player-core) with an object, [Perform](/action/perform-player-core), [Step](/action/step-player-core), or [Stride](/action/stride-player-core), you're [Off Guard](/condition/off-guard-player-core) until the start of your next turn.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -3952,7 +3824,8 @@
     ],
     "sources": [
       {
-        "name": "Treasure Vault (Remastered)"
+        "name": "Treasure Vault (Remastered)",
+        "page": 61
       }
     ],
     "modifiers": [],
@@ -4065,7 +3938,7 @@
     "systemVersion": "1.2.10",
     "name": "Effect: Triangular Teeth",
     "slug": "effect-triangular-teeth-treasure-vault-remastered",
-    "descr": "Granted by [Triangular Teeth](/item/triangular-teeth-treasure-vault-remastered)\n\nYou gain a +2 status bonus to damage with the next Strike you make against the marked creature.",
+    "descr": "Granted by [Triangular Teeth](/item/triangular-teeth-treasure-vault-remastered)\n\nYou gain a +1 circumstance bonus to AC against the attack, or a +2 circumstance bonus if the attacker is in water or has the amphibious, aquatic, or [water](/trait/water) trait. Whether the attack hits or misses, you gain a +2 status bonus to damage with the next [Strike](/action/strike-player-core) you make against the attacker before the end of your next turn.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -4084,7 +3957,8 @@
     ],
     "sources": [
       {
-        "name": "Treasure Vault (Remastered)"
+        "name": "Treasure Vault (Remastered)",
+        "page": 122
       }
     ],
     "modifiers": [],
@@ -4395,12 +4269,11 @@
     "systemVersion": "1.2.10",
     "name": "Effect: Wolfjaw Armor",
     "slug": "effect-wolfjaw-armor-treasure-vault-remastered",
-    "descr": "Granted by [Wolfjaw Armor](/item/wolfjaw-armor-treasure-vault-remastered)\n\nYou gain a jaws unarmed attack that you make using your hands. This attack deals 1d8 piecing damage plus 1 cold damage, is in the brawling group, and has the trip and [unarmed](/trait/unarmed) traits.",
+    "descr": "Granted by [Wolfjaw Armor](/item/wolfjaw-armor-treasure-vault-remastered)\n\nYou gain a jaws unarmed attack that you make using your hands. This attack deals 1d8 piercing damage plus 1 cold damage, is in the brawling group, and has the trip and [unarmed](/trait/unarmed) traits.",
     "data": {
       "rarity": "common",
       "traits": [],
       "stage": 0,
-      "duration": 1,
       "traitLinks": []
     },
     "attributes": {

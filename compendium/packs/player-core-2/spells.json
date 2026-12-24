@@ -284,7 +284,7 @@
           "slug": "oracle"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -304,7 +304,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 259
       }
     ],
     "modifiers": [],
@@ -736,7 +737,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 10,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -754,7 +755,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 240
       }
     ],
     "modifiers": [],
@@ -2082,7 +2084,7 @@
     "systemVersion": "1.2.10",
     "name": "Chthonian Wrath",
     "slug": "chthonian-wrath-player-core-2",
-    "descr": "You evoke the energy of a part of the Outer Rifts. The damage types of the spell (one energy and one physical) are based on the result of rolling on the table below. You deal 4d6 damage of each of the corresponding damage types to each creature in the cone (8d6 total damage).\n\n---\n\n**Heightened (+1)** The damage for each type increases by 1d6\n\n## Chthonian Wrath\n\n| 1D4 | Realm | Manifestation | Damage and type |\n| --- | --- | --- | --- |\n| 1 | Skies | Bolts and lightning and flying debris | Bludgeoning and electricity |\n| 2 | Depths | Acid and demonic shells | Acid and slashing |\n| 3 | Frozen | Frigid air and ice | Bludgeoning and cold |\n| 4 | Volcanic | Jagged volcanic rocks and magma | Fire and piercing |",
+    "descr": "The damage types of the spell (one energy and one physical) are based on the result of rolling on the table below. You deal 4d6 damage of each of the corresponding damage types to each creature in the cone (8d6 total damage).\n\n---\n\n**Heightened (+1)** The damage for each type increases by 1d6\n\n## Chthonian Wrath\n\n| 1d4 | Realm | Manifestation | Damage Type |\n| --- | --- | --- | --- |\n| 1 | Skies | Bolts of lightning and flying debris | Bludgeoning and electricity |\n| 2 | Depths | Acid and demonic shells | Acid and slashing |\n| 3 | Frozen | Frigid air and ice | Bludgeoning and cold |\n| 4 | Volcanic | Jagged volcanic rocks and magma | Fire and piercing |",
     "data": {
       "rank": 5,
       "rarity": "uncommon",
@@ -2144,7 +2146,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 263
       }
     ],
     "modifiers": [],
@@ -2277,7 +2280,7 @@
         },
         {
           "label": "shadow",
-          "slug": "shadow"
+          "slug": ""
         },
         {
           "label": "stance",
@@ -2578,7 +2581,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 20,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -2599,7 +2602,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 243
       }
     ],
     "modifiers": [],
@@ -3635,7 +3639,7 @@
           "slug": "visual"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute",
@@ -3656,7 +3660,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 244
       }
     ],
     "modifiers": [],
@@ -4395,7 +4400,7 @@
           "slug": "scrying"
         }
       ],
-      "durationText": "",
+      "durationText": "sustained",
       "durationUnit": "round"
     },
     "attributes": {
@@ -4412,7 +4417,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 245
       }
     ],
     "modifiers": [],
@@ -5954,7 +5960,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 20,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -5973,7 +5979,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 247
       }
     ],
     "modifiers": [],
@@ -6315,7 +6322,7 @@
           "slug": "oracle"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -6336,7 +6343,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 260
       }
     ],
     "modifiers": [],
@@ -6618,7 +6626,7 @@
           "slug": "morph"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -6638,7 +6646,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 247
       }
     ],
     "modifiers": [],
@@ -6824,7 +6833,7 @@
     "systemVersion": "1.2.10",
     "name": "Lifewood Cage",
     "slug": "lifewood-cage-player-core-2",
-    "descr": "You create an immobile, [Invisible](/condition/invisible-player-core) prison of hardened wood suffused with vital energy from the Forge of Creation. The cage is a 20-foot cube made of wooden branches, each a half inch thick and a half inch apart. Each creature in the area where you create the cage must attempt a Reflex save. If such a creature fails, it becomes trapped inside the cage. If it succeeds, it's pushed outside the cage into a space of its choice. If a creature in the area is too big to fit inside the prison, the spell automatically fails.\n\nThe cage has AC 10, Hardness 20, and 40 Hit Points, and it's immune to critical hits and precision damage, though it has weakness 5 to void damage. A creature capable of passing through the space between the bars (typically a Tiny creature) can leave; all others are confined within. The vitality energy suffusing the wood prevents incorporeal undead creatures from passing through the beams. Attacks with a weapon too large to fit between the bars can't pass through the cage, and the bars provide standard cover even against attacks that can pass through the gaps. Spells and most area effects (such as dragon breath) can pass through the cage uninhibited.",
+    "descr": "You create an immobile, [Invisible](/condition/invisible-player-core) prison of hardened wood suffused with vital energy. The cage is a 20-foot cube made of wooden branches, each a half inch thick and a half inch apart. Each creature in the area where you create the cage must attempt a Reflex save. If such a creature fails, it becomes trapped inside the cage. If it succeeds, it's pushed outside the cage into a space of its choice. If a creature in the area is too big to fit inside the prison, the spell automatically fails.\n\nThe cage has AC 10, Hardness 20, and 40 Hit Points, and it's immune to critical hits and precision damage, though it has weakness 5 to void damage. A creature capable of passing through the space between the bars (typically a Tiny creature) can leave; all others are confined within. The vitality energy suffusing the wood prevents incorporeal undead creatures from passing through the beams. Attacks with a weapon too large to fit between the bars can't pass through the cage, and the bars provide standard cover even against attacks that can pass through the gaps. Spells and most area effects (such as dragon breath) can pass through the cage uninhibited.",
     "data": {
       "rank": 7,
       "rarity": "common",
@@ -6871,7 +6880,7 @@
       ],
       "areaEffectShape": "cube",
       "areaEffectSize": 20,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -6891,7 +6900,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 247
       }
     ],
     "modifiers": [],
@@ -6946,7 +6956,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 20,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -6965,7 +6975,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 248
       }
     ],
     "modifiers": [],
@@ -8314,7 +8325,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 10,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -8332,7 +8343,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 250
       }
     ],
     "modifiers": [],
@@ -9822,76 +9834,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "7A8CD6DD-88EF-5632-83A2-F97833410538",
-    "kind": "Spell",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Summon Lesser Servitor",
-    "slug": "summon-lesser-servitor-player-core-2",
-    "descr": "While deities jealously guard their most powerful servants from the summoning spells of those who aren't steeped in the faith, this spell allows you to conjure an inhabitant of the Outer Sphere with or without the deity's permission. You summon a common celestial, fiend, or monitor of level –1. You can choose to instead summon a common animal of level –1 that hails from the Outer Sphere; you can choose for this animal to gain the celestial and [holy](/trait/holy) traits, the fiend and [unholy](/trait/unholy) traits, or the [monitor](/trait/monitor) trait. It's anathema to summon a servitor if it has a holy or unholy trait that isn't allowed for your deity's sanctification. For example, Sarenrae's sanctification is \"can choose holy,\" so you couldn't summon an unholy creature, and Pharasma's is \"none,\" so you couldn't summon a holy or unholy creature. The GM might determine that your deity restricts specific types of creatures further, making it anathema to summon them as well.\n\n---\n\n**Heightened (2nd)** The creature can be level 1 or lower.\n\n**Heightened (3rd)** The creature can be level 2 or lower.\n\n**Heightened (4th)** The creature can be level 3 or lower.",
-    "data": {
-      "rank": 1,
-      "rarity": "common",
-      "traits": [
-        "concentrate",
-        "manipulate",
-        "summon"
-      ],
-      "cost": "",
-      "cast": "3",
-      "range": "30 feet",
-      "targets": "",
-      "requirements": "",
-      "traditions": [
-        "divine"
-      ],
-      "traditionsText": "Divine",
-      "type": "spell",
-      "castActions": [
-        "three"
-      ],
-      "actions": "three",
-      "traitLinks": [
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        },
-        {
-          "label": "manipulate",
-          "slug": "manipulate"
-        },
-        {
-          "label": "summon",
-          "slug": "summon"
-        }
-      ],
-      "durationText": "1 minute",
-      "duration": 1,
-      "durationType": "time",
-      "durationUnit": "minute"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core-2",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "concentrate",
-      "manipulate",
-      "player-core-2",
-      "remaster",
-      "summon"
-    ],
-    "sources": [
-      {
-        "name": "Player Core 2"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "64757133-972F-56AF-B786-C0A25F66212E",
     "kind": "Spell",
     "system": "pf2e",
@@ -10177,7 +10119,7 @@
           "slug": "polymorph"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -10198,7 +10140,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 262
       }
     ],
     "modifiers": [],

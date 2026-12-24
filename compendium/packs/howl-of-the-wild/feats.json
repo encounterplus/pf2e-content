@@ -1487,7 +1487,7 @@
     "systemVersion": "1.2.10",
     "name": "Buzzing Death Cicadas",
     "slug": "buzzing-death-cicadas-howl-of-the-wild",
-    "descr": "Your swarm takes on characteristics of the death cicadas of the Mana Wastes, whose distinctive buzz is said to be a herald of imminent demise. The inclusion of these death cicadas grants your swarm a fly Speed of 20 feet. You also gain the [Death Drone](/action/death-drone-howl-of-the-wild) action.",
+    "descr": "Your swarm takes on characteristics of the death cicadas, whose distinctive buzz is said to be a herald of imminent demise. The inclusion of these death cicadas grants your swarm a fly Speed of 20 feet. You also gain the [Death Drone](/action/death-drone-howl-of-the-wild) action.",
     "data": {
       "level": 12,
       "rarity": "common",
@@ -1499,7 +1499,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Your swarm takes on characteristics of the death cicadas of the Mana Wastes, whose distinctive buzz is said to be a herald of imminent demise. The inclusion of these death cicadas grants your swarm a fly Speed of 20 feet. You also gain the Death Drone action.",
+      "benefits": "Your swarm takes on characteristics of the death cicadas, whose distinctive buzz is said to be a herald of imminent demise. The inclusion of these death cicadas grants your swarm a fly Speed of 20 feet. You also gain the Death Drone action.",
       "traitLinks": [
         {
           "label": "archetype",
@@ -6245,7 +6245,7 @@
     "systemVersion": "1.2.10",
     "name": "Magiphage",
     "slug": "magiphage-howl-of-the-wild",
-    "descr": "The various nodes throughout your body draw in latent magic from the world around you. You don't need to eat or drink unless you're in an especially magic-poor environment (such as the Mana Wastes). Choose what tradition of magic you most consumed as a larva; this type of magic has become so ingrained in your body that it changes the tradition of all surki spells and magical actions to that tradition.",
+    "descr": "The various nodes throughout your body draw in latent magic from the world around you. You don't need to eat or drink unless you're in an especially magic-poor environment. Choose what tradition of magic you most consumed as a larva; this type of magic has become so ingrained in your body that it changes the tradition of all surki spells and magical actions to that tradition.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -6254,7 +6254,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "The various nodes throughout your body draw in latent magic from the world around you. You don't need to eat or drink unless you're in an especially magic-poor environment (such as the Mana Wastes). Choose what tradition of magic you most consumed as a larva; this type of magic has become so ingrained in your body that it changes the tradition of all surki spells and magical actions to that tradition.",
+      "benefits": "The various nodes throughout your body draw in latent magic from the world around you. You don't need to eat or drink unless you're in an especially magic-poor environment. Choose what tradition of magic you most consumed as a larva; this type of magic has become so ingrained in your body that it changes the tradition of all surki spells and magical actions to that tradition.",
       "traitLinks": []
     },
     "attributes": {
@@ -8710,7 +8710,7 @@
     "systemVersion": "1.2.10",
     "name": "Pyre Ant Sting",
     "slug": "pyre-ant-sting-howl-of-the-wild",
-    "descr": "**Requirements** Your swarm is outside your body.\n\n---\n\nYour swarm's stings burn with agonizing pain, much like that caused by the bright red pyre ants that make their tunnels within the parched sands of deserts like Qadira. Each creature in your swarm's space must succeed at a Fortitude save against your class DC or spell DC, whichever is higher, or take 1d6 persistent poison damage. A creature that critically fails is also [Enfeebled 1](/condition/enfeebled-player-core) for as long as it's taking this persistent poison damage.\n\nAt 8th level and every 4 levels thereafter, the persistent poison damage increases by 1d6.",
+    "descr": "**Requirements** Your swarm is outside your body.\n\n---\n\nYour swarm's stings burn with agonizing pain, much like that caused by the bright red pyre ants that make their tunnels within the parched sands of deserts. Each creature in your swarm's space must succeed at a Fortitude save against your class DC or spell DC, whichever is higher, or take 1d6 persistent poison damage. A creature that critically fails is also [Enfeebled 1](/condition/enfeebled-player-core) for as long as it's taking this persistent poison damage.\n\nAt 8th level and every 4 levels thereafter, the persistent poison damage increases by 1d6.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -8722,7 +8722,7 @@
       "frequency": "",
       "requirements": "Your swarm is outside your body",
       "trigger": "",
-      "benefits": "**Requirements** Your swarm is outside your body.\n\n---\n\nYour swarm's stings burn with agonizing pain, much like that caused by the bright red pyre ants that make their tunnels within the parched sands of deserts like Qadira. Each creature in your swarm's space must succeed at a Fortitude save against your class DC or spell DC, whichever is higher, or take 1d6 persistent poison damage. A creature that critically fails is also [Enfeebled 1](/condition/enfeebled-player-core) for as long as it's taking this persistent poison damage.\n\nAt 8th level and every 4 levels thereafter, the persistent poison damage increases by 1d6.",
+      "benefits": "**Requirements** Your swarm is outside your body.\n\n---\n\nYour swarm's stings burn with agonizing pain, much like that caused by the bright red pyre ants that make their tunnels within the parched sands of deserts. Each creature in your swarm's space must succeed at a Fortitude save against your class DC or spell DC, whichever is higher, or take 1d6 persistent poison damage. A creature that critically fails is also [Enfeebled 1](/condition/enfeebled-player-core) for as long as it's taking this persistent poison damage.\n\nAt 8th level and every 4 levels thereafter, the persistent poison damage increases by 1d6.",
       "actions": "one",
       "traitLinks": [
         {
@@ -11494,7 +11494,7 @@
     "systemVersion": "1.2.10",
     "name": "Surki Lore",
     "slug": "surki-lore-howl-of-the-wild",
-    "descr": "Either through the tales of elders in your settlement or through the messages thumped by those who oversaw your generation dig, you hold the knowledge of many surkis before you. You become trained in Survival and the skill associated with the magical tradition from your magiphage ability (Arcana for arcane, Nature for primal, Occultism for occult, or Religion for divine). If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Surki Lore.",
+    "descr": "You become trained in Survival and the skill associated with the magical tradition from your magiphage ability (Arcana for arcane, Nature for primal, Occultism for occult, or Religion for divine). If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Surki Lore.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -11505,7 +11505,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Either through the tales of elders in your settlement or through the messages thumped by those who oversaw your generation dig, you hold the knowledge of many surkis before you. You become trained in Survival and the skill associated with the magical tradition from your magiphage ability (Arcana for arcane, Nature for primal, Occultism for occult, or Religion for divine). If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the Additional Lore general feat for Surki Lore.",
+      "benefits": "You become trained in Survival and the skill associated with the magical tradition from your magiphage ability (Arcana for arcane, Nature for primal, Occultism for occult, or Religion for divine). If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the Additional Lore general feat for Surki Lore.",
       "traitLinks": [
         {
           "label": "surki",
@@ -11526,7 +11526,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 51
+        "page": 50
       }
     ],
     "modifiers": [],
@@ -13197,7 +13197,7 @@
     "systemVersion": "1.2.10",
     "name": "Weaver's Web",
     "slug": "weaver-s-web-howl-of-the-wild",
-    "descr": "**Requirements** Your swarm is outside your body.\n\n---\n\nYour swarm can spin dense webs much like those left by stone-gray weaver spiders under eaves and in derelict city buildings, especially along the coasts of Varisia. When your swarm ends its turn, it fills all surfaces in its space with sticky webs that last for 1 minute. The webs are difficult terrain. A creature that ends its turn in the webs must succeed at a Reflex save or be [Immobilized](/condition/immobilized-player-core) until it [Escapes](/action/escape-player-core). The webs' save DC and Escape DC are equal to the higher of your class DC or spell DC. The swarm is immune to its webs.",
+    "descr": "**Requirements** Your swarm is outside your body.\n\n---\n\nYour swarm can spin dense webs much like those left by stone-gray weaver spiders under eaves and in derelict city buildings. When your swarm ends its turn, it fills all surfaces in its space with sticky webs that last for 1 minute. The webs are difficult terrain. A creature that ends its turn in the webs must succeed at a Reflex save or be [Immobilized](/condition/immobilized-player-core) until it [Escapes](/action/escape-player-core). The webs' save DC and Escape DC are equal to the higher of your class DC or spell DC. The swarm is immune to its webs.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -13209,7 +13209,7 @@
       "frequency": "",
       "requirements": "Your swarm is outside your body",
       "trigger": "",
-      "benefits": "**Requirements** Your swarm is outside your body.\n\n---\n\nYour swarm can spin dense webs much like those left by stone-gray weaver spiders under eaves and in derelict city buildings, especially along the coasts of Varisia. When your swarm ends its turn, it fills all surfaces in its space with sticky webs that last for 1 minute. The webs are difficult terrain. A creature that ends its turn in the webs must succeed at a Reflex save or be Immobilized until it Escapes. The webs' save DC and Escape DC are equal to the higher of your class DC or spell DC. The swarm is immune to its webs.",
+      "benefits": "**Requirements** Your swarm is outside your body.\n\n---\n\nYour swarm can spin dense webs much like those left by stone-gray weaver spiders under eaves and in derelict city buildings. When your swarm ends its turn, it fills all surfaces in its space with sticky webs that last for 1 minute. The webs are difficult terrain. A creature that ends its turn in the webs must succeed at a Reflex save or be Immobilized until it Escapes. The webs' save DC and Escape DC are equal to the higher of your class DC or spell DC. The swarm is immune to its webs.",
       "actions": "one",
       "traitLinks": [
         {
@@ -13930,7 +13930,7 @@
     "systemVersion": "1.2.10",
     "name": "Zoophonia",
     "slug": "zoophonia-howl-of-the-wild",
-    "descr": "Your muse is a master of birdsong, wolf howls, trumpeting elephants, and other animal communication, pushing you to new heights and encouraging your connections with nature. If your muse is a creature, it might be an enlightened animal or a spirit guide. If it's a deity, it might be one of the Wardens of the Wild, Gozreh, or another representative of nature.\n\n**Muse Feat** [Zoophonic Communication](/feat/zoophonic-communication-howl-of-the-wild)\n\n**Muse Spell** [Summon Animal](/spell/summon-animal-player-core)",
+    "descr": "Your muse is a master of birdsong, wolf howls, trumpeting elephants, and other animal communication, pushing you to new heights and encouraging your connections with nature. If your muse is a creature, it might be an enlightened animal or a spirit guide.\n\n**Muse Feat** [Zoophonic Communication](/feat/zoophonic-communication-howl-of-the-wild)\n\n**Muse Spell** [Summon Animal](/spell/summon-animal-player-core)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -13941,7 +13941,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Your muse is a master of birdsong, wolf howls, trumpeting elephants, and other animal communication, pushing you to new heights and encouraging your connections with nature. If your muse is a creature, it might be an enlightened animal or a spirit guide. If it's a deity, it might be one of the Wardens of the Wild, Gozreh, or another representative of nature.\n\n**Muse Feat** Zoophonic Communication\n\n**Muse Spell** Summon Animal",
+      "benefits": "Your muse is a master of birdsong, wolf howls, trumpeting elephants, and other animal communication, pushing you to new heights and encouraging your connections with nature. If your muse is a creature, it might be an enlightened animal or a spirit guide.\n\n**Muse Feat** Zoophonic Communication\n\n**Muse Spell** Summon Animal",
       "traitLinks": [
         {
           "label": "bard",

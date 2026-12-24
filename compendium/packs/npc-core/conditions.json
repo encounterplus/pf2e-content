@@ -297,39 +297,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "E4043471-3F2A-5E78-BF64-F79645629A4F",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Breach the Outer Rifts",
-    "slug": "effect-breach-the-outer-rifts-npc-core",
-    "descr": "The weapon deals an extra 2d6 damage. Roll 1d20 to determine the type: 1–7 acid, 8–9 cold, 10–11 electricity, 12–18 fire, 19–20 void.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "npc-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "npc-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "NPC Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "5C9CDE12-ACD3-59FB-8051-7A48523D12C4",
     "kind": "StatusEffect",
     "system": "pf2e",
@@ -408,39 +375,6 @@
       "traits": [],
       "stage": 0,
       "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "npc-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "npc-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "NPC Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "58A7E109-9414-5AB6-BE7F-B6C6FD7AC37A",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Champion's Aura (Champion of Rovagug)",
-    "slug": "effect-champion-s-aura-champion-of-rovagug-npc-core",
-    "descr": "You take a –1 circumstance penalty to saves against fear.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": -1,
       "traitLinks": []
     },
     "attributes": {
@@ -1683,39 +1617,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "DBB40E6A-737E-54B1-B39B-A0463625587A",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Mark of Fate",
-    "slug": "effect-mark-of-fate-npc-core",
-    "descr": "You gain weakness 10 to unholy and take a –2 circumstance penalty to Charisma-based skill checks against followers of Urgathoa.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": -1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "npc-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "npc-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "NPC Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "3ECE3664-B8D6-56F6-AA63-898A5646BCF0",
     "kind": "StatusEffect",
     "system": "pf2e",
@@ -2586,39 +2487,6 @@
       "traits": [],
       "stage": 0,
       "duration": 0,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "npc-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "npc-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "NPC Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "04B34992-9959-56D7-9AA5-F5E64EE8893D",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Steward of the Faithful",
-    "slug": "effect-steward-of-the-faithful-npc-core",
-    "descr": "Each ally in the aura who worships Pharasma gains resistance 5 to void and a +1 status bonus to Will saves, Diplomacy checks, and Medicine checks.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": -1,
       "traitLinks": []
     },
     "attributes": {

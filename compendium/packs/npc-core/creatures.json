@@ -1,198 +1,5 @@
 [
   {
-    "id": "0D595301-F04C-5897-A541-BD12B33F48B4",
-    "kind": "Creature",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Abbot of Abadar",
-    "slug": "abbot-of-abadar-npc-core",
-    "descr": "",
-    "data": {
-      "level": 1,
-      "rarity": "common",
-      "size": "medium",
-      "traits": [
-        "human",
-        "humanoid"
-      ],
-      "attributes": {
-        "str": 1,
-        "dex": 1,
-        "con": -2,
-        "int": 2,
-        "wis": 4,
-        "cha": 3
-      },
-      "perception": 7,
-      "ac": {
-        "value": 14,
-        "details": ""
-      },
-      "hp": {
-        "value": 15,
-        "details": ""
-      },
-      "saves": {
-        "fortitude": 3,
-        "reflex": 4,
-        "will": 11
-      },
-      "skills": {
-        "deception": 6,
-        "diplomacy": 8,
-        "religion": 21,
-        "society": 7
-      },
-      "languages": [
-        "common",
-        "empyrean",
-        "utopian"
-      ],
-      "senses": "",
-      "immunities": [],
-      "weaknesses": {},
-      "resistances": {},
-      "movement": {
-        "walk": 25
-      },
-      "attacks": [
-        {
-          "name": "Griffon Cane",
-          "type": "melee",
-          "actions": "one",
-          "attack": 6,
-          "traits": [
-            "two-hand-d8"
-          ],
-          "damage": "1d4+3 bludgeoning"
-        },
-        {
-          "name": "Fist",
-          "type": "melee",
-          "actions": "one",
-          "attack": 6,
-          "traits": [
-            "agile",
-            "finesse",
-            "nonlethal"
-          ],
-          "damage": "1d4+3 bludgeoning"
-        },
-        {
-          "name": "Crossbow",
-          "type": "ranged",
-          "actions": "one",
-          "attack": 6,
-          "traits": [
-            "range-increment-120",
-            "reload-1"
-          ],
-          "damage": "1d8+2 piercing"
-        }
-      ],
-      "abilities": {
-        "interaction": [
-          {
-            "name": "Religious Specialist",
-            "text": "For encounters involving religious debates or conflicts of doctrine, the abbot is a 9th-level challenge.",
-            "traits": [],
-            "description": "For encounters involving religious debates or conflicts of doctrine, the abbot is a 9th-level challenge."
-          },
-          {
-            "name": "True Faith",
-            "text": "The abbot uses lessons from scripture to foil others trying to deceive them. They can use their Religion modifier to Sense Motive instead of Perception, and their Religion DC instead of their Perception DC against attempts to Lie to them.",
-            "traits": [],
-            "description": "The abbot uses lessons from scripture to foil others trying to deceive them. They can use their Religion modifier to Sense Motive instead of Perception, and their Religion DC instead of their Perception DC against attempts to Lie to them."
-          }
-        ],
-        "defensive": [],
-        "offensive": [
-          {
-            "name": "Divine Protection",
-            "text": "**Frequency** once per day; **Effect** The abbot beseeches their deity to protect someone in their charge, attempting a Religion DC 25 check. If it succeeds, a [divine](/trait/divine) [Sanctuary](/spell/sanctuary-player-core) spell affects one of the abbot's allies within 60 feet. The Will DC is 17.",
-            "traits": [
-              "concentrate"
-            ],
-            "actions": "two",
-            "effect": "The abbot beseeches their deity to protect someone in their charge, attempting a Religion DC 25 check. If it succeeds, a [divine](/trait/divine) [Sanctuary](/spell/sanctuary-player-core) spell affects one of the abbot's allies within 60 feet. The Will DC is 17.",
-            "description": "**Frequency** once per day"
-          }
-        ]
-      },
-      "recallKnowledge": {
-        "dc": 15,
-        "skills": [
-          "society"
-        ],
-        "subjects": [
-          "humanoid"
-        ],
-        "entries": [
-          {
-            "subject": "humanoid",
-            "skills": [
-              "society"
-            ]
-          }
-        ]
-      },
-      "languagesText": "Common, Empyrean, Utopian",
-      "recallKnowledgeText": "DC 15 (Society)",
-      "items": "[Crossbow](/item/crossbow-player-core), Griffon Cane (Functions as a Staff), Religious Symbol of Abadar",
-      "traitLinks": [
-        {
-          "label": "human",
-          "slug": "human"
-        },
-        {
-          "label": "humanoid",
-          "slug": "humanoid"
-        }
-      ],
-      "itemEntries": [
-        {
-          "name": "Crossbow",
-          "reference": "/item/crossbow-player-core"
-        },
-        {
-          "name": "Griffon Cane (Functions as a Staff)"
-        },
-        {
-          "name": "Religious Symbol of Abadar"
-        }
-      ],
-      "skillsEditor": {
-        "skills": {
-          "deception": 6,
-          "diplomacy": 8,
-          "religion": 21,
-          "society": 7
-        },
-        "loreSkills": []
-      }
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "npc-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "human",
-      "humanoid",
-      "npc-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "NPC Core",
-        "page": 30
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "18C96A72-C3A9-5A20-A15A-9985606B8BFE",
     "kind": "Creature",
     "system": "pf2e",
@@ -427,256 +234,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "73CD80C2-B15C-5716-B4AD-3E68FAB22B07",
-    "kind": "Creature",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Acolyte of Iomedae",
-    "slug": "acolyte-of-iomedae-npc-core",
-    "descr": "",
-    "data": {
-      "level": 1,
-      "rarity": "common",
-      "size": "medium",
-      "traits": [
-        "human",
-        "humanoid"
-      ],
-      "attributes": {
-        "str": 1,
-        "dex": 2,
-        "con": -1,
-        "int": 1,
-        "wis": 4,
-        "cha": 2
-      },
-      "perception": 7,
-      "ac": {
-        "value": 15,
-        "details": ""
-      },
-      "hp": {
-        "value": 15,
-        "details": ""
-      },
-      "saves": {
-        "fortitude": 2,
-        "reflex": 5,
-        "will": 9
-      },
-      "skills": {
-        "diplomacy": 5,
-        "intimidation": 5,
-        "religion": 7,
-        "society": 4
-      },
-      "languages": [
-        "common"
-      ],
-      "senses": "",
-      "immunities": [],
-      "weaknesses": {},
-      "resistances": {},
-      "movement": {
-        "walk": 25
-      },
-      "attacks": [
-        {
-          "name": "Longsword",
-          "type": "melee",
-          "actions": "one",
-          "attack": 6,
-          "traits": [
-            "versatile-p"
-          ],
-          "damage": "1d8+1 slashing"
-        },
-        {
-          "name": "Fist",
-          "type": "melee",
-          "actions": "one",
-          "attack": 7,
-          "traits": [
-            "agile",
-            "finesse",
-            "nonlethal"
-          ],
-          "damage": "1d4+1 bludgeoning"
-        },
-        {
-          "name": "Crossbow",
-          "type": "ranged",
-          "actions": "one",
-          "attack": 7,
-          "traits": [
-            "range-increment-120",
-            "reload-1"
-          ],
-          "damage": "1d8 piercing"
-        }
-      ],
-      "abilities": {
-        "interaction": [],
-        "defensive": [],
-        "offensive": []
-      },
-      "recallKnowledge": {
-        "dc": 15,
-        "skills": [
-          "society"
-        ],
-        "subjects": [
-          "humanoid"
-        ],
-        "entries": [
-          {
-            "subject": "humanoid",
-            "skills": [
-              "society"
-            ]
-          }
-        ]
-      },
-      "languagesText": "Common",
-      "recallKnowledgeText": "DC 15 (Society)",
-      "items": "[Crossbow](/item/crossbow-player-core), [Longsword](/item/longsword-player-core), Religious Symbol of Iomedae, Religious Text of Iomedae",
-      "traitLinks": [
-        {
-          "label": "human",
-          "slug": "human"
-        },
-        {
-          "label": "humanoid",
-          "slug": "humanoid"
-        }
-      ],
-      "spellcasting": [
-        {
-          "name": "Divine Prepared Spells",
-          "spellGroups": [
-            {
-              "label": "1st (6 slots)",
-              "spells": [
-                {
-                  "name": "Heal",
-                  "rank": 1,
-                  "reference": "/spell/heal-player-core",
-                  "details": "×4"
-                },
-                {
-                  "name": "Sanctuary",
-                  "rank": 1,
-                  "reference": "/spell/sanctuary-player-core"
-                },
-                {
-                  "name": "Sure Strike",
-                  "rank": 1,
-                  "reference": "/spell/sure-strike-player-core"
-                }
-              ]
-            },
-            {
-              "label": "Cantrips (1st)",
-              "spells": [
-                {
-                  "name": "Detect Magic",
-                  "rank": 1,
-                  "reference": "/spell/detect-magic-player-core"
-                },
-                {
-                  "name": "Light",
-                  "rank": 1,
-                  "reference": "/spell/light-player-core"
-                },
-                {
-                  "name": "Read Aura",
-                  "rank": 1,
-                  "reference": "/spell/read-aura-player-core"
-                },
-                {
-                  "name": "Shield",
-                  "rank": 1,
-                  "reference": "/spell/shield-player-core"
-                },
-                {
-                  "name": "Void Warp",
-                  "rank": 1,
-                  "reference": "/spell/void-warp-player-core"
-                }
-              ]
-            }
-          ],
-          "spellDC": 17,
-          "spellAttack": 9
-        },
-        {
-          "name": "Cleric Domain Spells",
-          "spellGroups": [
-            {
-              "label": "Focus Spells (1st)",
-              "spells": [
-                {
-                  "name": "Weapon Surge",
-                  "rank": 1,
-                  "reference": "/spell/weapon-surge-player-core"
-                }
-              ]
-            }
-          ],
-          "spellDC": 17,
-          "spellAttack": 9,
-          "focusPoints": 1
-        }
-      ],
-      "itemEntries": [
-        {
-          "name": "Crossbow",
-          "reference": "/item/crossbow-player-core"
-        },
-        {
-          "name": "Longsword",
-          "reference": "/item/longsword-player-core"
-        },
-        {
-          "name": "Religious Symbol of Iomedae"
-        },
-        {
-          "name": "Religious Text of Iomedae"
-        }
-      ],
-      "skillsEditor": {
-        "skills": {
-          "diplomacy": 5,
-          "intimidation": 5,
-          "religion": 7,
-          "society": 4
-        },
-        "loreSkills": []
-      }
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "npc-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "human",
-      "humanoid",
-      "npc-core",
-      "remaster"
-    ],
-    "sources": [
-      {
         "name": "NPC Core",
-        "page": 30
+        "page": 118
       }
     ],
     "modifiers": [],
@@ -1114,7 +673,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 96
       }
     ],
     "modifiers": [],
@@ -1452,7 +1012,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 14
       }
     ],
     "modifiers": [],
@@ -1657,7 +1218,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 179
+        "page": 178
       }
     ],
     "modifiers": [],
@@ -1855,7 +1416,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 60
       }
     ],
     "modifiers": [],
@@ -2045,7 +1607,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 8
       }
     ],
     "modifiers": [],
@@ -2242,7 +1805,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 112
+        "page": 111
       }
     ],
     "modifiers": [],
@@ -2404,7 +1967,7 @@
       },
       "languagesText": "Common",
       "recallKnowledgeText": "DC 16 (Society)",
-      "items": "[Flintlock Musket](/item/flintlock-musket-guns-and-gears-remastered), [Hand Cannon](/item/hand-cannon-guns-and-gears-remastered), [Sword Cane](/item/sword-cane-player-core)",
+      "items": "Flintlock Musket, Hand Cannon, [Sword Cane](/item/sword-cane-player-core)",
       "traitLinks": [
         {
           "label": "human",
@@ -2432,12 +1995,10 @@
       ],
       "itemEntries": [
         {
-          "name": "Flintlock Musket",
-          "reference": "/item/flintlock-musket-guns-and-gears-remastered"
+          "name": "Flintlock Musket"
         },
         {
-          "name": "Hand Cannon",
-          "reference": "/item/hand-cannon-guns-and-gears-remastered"
+          "name": "Hand Cannon"
         },
         {
           "name": "Sword Cane",
@@ -2671,7 +2232,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 119
+        "page": 118
       }
     ],
     "modifiers": [],
@@ -2835,7 +2396,7 @@
       },
       "languagesText": "Common",
       "recallKnowledgeText": "DC 18 (Society)",
-      "items": "[Dueling Pistol](/item/dueling-pistol-guns-and-gears-remastered), [Light Hammer](/item/light-hammer-player-core), Artisan's Toolkit (Siege Weaponry), [Repair Toolkit](/item/repair-toolkit-player-core)",
+      "items": "Dueling Pistol, [Light Hammer](/item/light-hammer-player-core), Artisan's Toolkit (Siege Weaponry), [Repair Toolkit](/item/repair-toolkit-player-core)",
       "traitLinks": [
         {
           "label": "human",
@@ -2863,8 +2424,7 @@
       ],
       "itemEntries": [
         {
-          "name": "Dueling Pistol",
-          "reference": "/item/dueling-pistol-guns-and-gears-remastered"
+          "name": "Dueling Pistol"
         },
         {
           "name": "Light Hammer",
@@ -3180,7 +2740,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 24
+        "page": 23
       }
     ],
     "modifiers": [],
@@ -3425,7 +2985,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 140
+        "page": 139
       }
     ],
     "modifiers": [],
@@ -3732,7 +3292,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 140
       }
     ],
     "modifiers": [],
@@ -4348,7 +3909,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 108
       }
     ],
     "modifiers": [],
@@ -5003,7 +4565,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 40
       }
     ],
     "modifiers": [],
@@ -5427,7 +4990,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 190
       }
     ],
     "modifiers": [],
@@ -5656,194 +5220,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 74
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "24B16FCD-5A27-5C1D-A2EF-9706454D7803",
-    "kind": "Creature",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Blasphemer of Zon-Kuthon",
-    "slug": "blasphemer-of-zon-kuthon-npc-core",
-    "descr": "",
-    "data": {
-      "level": 2,
-      "rarity": "common",
-      "size": "medium",
-      "traits": [
-        "human",
-        "humanoid"
-      ],
-      "attributes": {
-        "str": 3,
-        "dex": 1,
-        "con": 0,
-        "int": 1,
-        "wis": 2,
-        "cha": 3
-      },
-      "perception": 8,
-      "ac": {
-        "value": 17,
-        "details": ""
-      },
-      "hp": {
-        "value": 35,
-        "details": ""
-      },
-      "saves": {
-        "fortitude": 6,
-        "reflex": 7,
-        "will": 10
-      },
-      "skills": {
-        "deception": 9,
-        "intimidation": 7,
-        "performance": 7,
-        "religion": 6,
-        "society": 7
-      },
-      "languages": [
-        "common",
-        "shadowtongue"
-      ],
-      "senses": "",
-      "immunities": [],
-      "weaknesses": {},
-      "resistances": {},
-      "movement": {
-        "walk": 25
-      },
-      "attacks": [
-        {
-          "name": "Spiked Chain",
-          "type": "melee",
-          "actions": "one",
-          "attack": 9,
-          "traits": [
-            "disarm",
-            "trip"
-          ],
-          "damage": "1d8+5 slashing"
-        },
-        {
-          "name": "Fist",
-          "type": "melee",
-          "actions": "one",
-          "attack": 9,
-          "traits": [
-            "agile",
-            "nonlethal"
-          ],
-          "damage": "1d4+6 bludgeoning"
-        },
-        {
-          "name": "Hand Crossbow",
-          "type": "ranged",
-          "actions": "one",
-          "attack": 7,
-          "traits": [
-            "reload-1",
-            "range-increment-60"
-          ],
-          "damage": "1d6+2 piercing"
-        }
-      ],
-      "abilities": {
-        "interaction": [
-          {
-            "name": "Twisted Faith",
-            "text": "When attempting a Religion skill check, the blasphemer can roll Deception instead, so long as they have an intelligent creature around as a witness. If the creature is a follower of the blasphemer's faith, the blasphemer receives a +2 circumstance bonus to the check.",
-            "traits": [],
-            "description": "When attempting a Religion skill check, the blasphemer can roll Deception instead, so long as they have an intelligent creature around as a witness. If the creature is a follower of the blasphemer's faith, the blasphemer receives a +2 circumstance bonus to the check."
-          }
-        ],
-        "defensive": [],
-        "offensive": [
-          {
-            "name": "False Blessing",
-            "text": "The blasphemer attempts a Religion DC 15 check to attempt to cast the 1st-rank spell their deity grants to clerics ([Phantom Pain](/spell/phantom-pain-player-core) for Zon-Kuthon). The spell must take 1, 2, or 3 actions to Cast. The blasphemer can use twisted faith to roll Deception DC 15 instead if they have a witness, as normal.\n **Critical Success** The blasphemer successfully Casts the Spell, then is [Stunned](/condition/stunned-player-core) with a value equal to the number of actions the spell takes – 1.\n **Success** As critical success, plus the blasphemer takes 1d6 mental damage.\n **Failure** The blasphemer fails to Cast the Spell and takes 1d6 mental damage.\n **Critical Failure** The blasphemer fails to Cast the Spell, takes 2d6 mental damage, and is Stunned 1.",
-            "traits": [
-              "manipulate"
-            ],
-            "actions": "one",
-            "description": "The blasphemer attempts a Religion DC 15 check to attempt to cast the 1st-rank spell their deity grants to clerics ([Phantom Pain](/spell/phantom-pain-player-core) for Zon-Kuthon). The spell must take 1, 2, or 3 actions to Cast. The blasphemer can use twisted faith to roll Deception DC 15 instead if they have a witness, as normal.\n **Critical Success** The blasphemer successfully Casts the Spell, then is [Stunned](/condition/stunned-player-core) with a value equal to the number of actions the spell takes – 1.\n **Success** As critical success, plus the blasphemer takes 1d6 mental damage.\n **Failure** The blasphemer fails to Cast the Spell and takes 1d6 mental damage.\n **Critical Failure** The blasphemer fails to Cast the Spell, takes 2d6 mental damage, and is Stunned 1."
-          }
-        ]
-      },
-      "recallKnowledge": {
-        "dc": 16,
-        "skills": [
-          "society"
-        ],
-        "subjects": [
-          "humanoid"
-        ],
-        "entries": [
-          {
-            "subject": "humanoid",
-            "skills": [
-              "society"
-            ]
-          }
-        ]
-      },
-      "languagesText": "Common, Shadowtongue",
-      "recallKnowledgeText": "DC 16 (Society)",
-      "items": "[Hand Crossbow](/item/hand-crossbow-player-core), [Spiked Chain](/item/spiked-chain-player-core), Religious Symbol of Zon-Kuthon",
-      "traitLinks": [
-        {
-          "label": "human",
-          "slug": "human"
-        },
-        {
-          "label": "humanoid",
-          "slug": "humanoid"
-        }
-      ],
-      "itemEntries": [
-        {
-          "name": "Hand Crossbow",
-          "reference": "/item/hand-crossbow-player-core"
-        },
-        {
-          "name": "Spiked Chain",
-          "reference": "/item/spiked-chain-player-core"
-        },
-        {
-          "name": "Religious Symbol of Zon-Kuthon"
-        }
-      ],
-      "skillsEditor": {
-        "skills": {
-          "deception": 9,
-          "intimidation": 7,
-          "performance": 7,
-          "religion": 6,
-          "society": 7
-        },
-        "loreSkills": []
-      }
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "npc-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "human",
-      "humanoid",
-      "npc-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "NPC Core"
+        "page": 73
       }
     ],
     "modifiers": [],
@@ -6057,7 +5434,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 182
       }
     ],
     "modifiers": [],
@@ -6259,7 +5637,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 83
+        "page": 82
       }
     ],
     "modifiers": [],
@@ -6586,7 +5964,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 212
+        "page": 211
       }
     ],
     "modifiers": [],
@@ -6775,7 +6153,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 197
+        "page": 196
       }
     ],
     "modifiers": [],
@@ -6979,7 +6357,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 148
+        "page": 147
       }
     ],
     "modifiers": [],
@@ -7174,7 +6552,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 84
+        "page": 83
       }
     ],
     "modifiers": [],
@@ -7654,7 +7032,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 115
       }
     ],
     "modifiers": [],
@@ -8162,491 +7541,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "C07268EC-B9E3-5BF4-989F-877039E3F35C",
-    "kind": "Creature",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Champion of Rovagug",
-    "slug": "champion-of-rovagug-npc-core",
-    "descr": "",
-    "data": {
-      "level": 5,
-      "rarity": "common",
-      "size": "medium",
-      "traits": [
-        "human",
-        "humanoid",
-        "unholy"
-      ],
-      "attributes": {
-        "str": 4,
-        "dex": 1,
-        "con": 3,
-        "int": 0,
-        "wis": 1,
-        "cha": 3
-      },
-      "perception": 10,
-      "ac": {
-        "value": 25,
-        "details": ""
-      },
-      "hp": {
-        "value": 70,
-        "details": ""
-      },
-      "saves": {
-        "fortitude": 12,
-        "reflex": 8,
-        "will": 10
-      },
-      "skills": {
-        "athletics": 13,
-        "deception": 10,
-        "intimidation": 12,
-        "religion": 8,
-        "survival": 8
-      },
-      "languages": [
-        "common"
-      ],
-      "senses": "",
-      "immunities": [],
-      "weaknesses": {},
-      "resistances": {},
-      "movement": {
-        "walk": 20
-      },
-      "attacks": [
-        {
-          "name": "Fearsome Greataxe",
-          "type": "melee",
-          "actions": "one",
-          "attack": 13,
-          "traits": [
-            "magical",
-            "sweep"
-          ],
-          "damage": "1d12+8 slashing"
-        },
-        {
-          "name": "Javelin",
-          "type": "ranged",
-          "actions": "one",
-          "attack": 10,
-          "traits": [
-            "thrown-30"
-          ],
-          "damage": "1d6+8 piercing"
-        },
-        {
-          "name": "Gauntlet",
-          "type": "melee",
-          "actions": "one",
-          "attack": 13,
-          "traits": [
-            "agile",
-            "free-hand"
-          ],
-          "damage": "1d4+8 bludgeoning"
-        }
-      ],
-      "abilities": {
-        "interaction": [],
-        "defensive": [
-          {
-            "name": "Champion's Aura",
-            "text": "15 feet. Any follower of Rovagug in the aura knows the champion is a champion of Rovagug. Enemies in the aura take a –1 circumstance penalty to saves against fear, and an enemy that ends its turn in the aura can't reduce the value of its [Frightened](/condition/frightened-player-core) condition below 1. The aura can be suppressed or resumed with a single action, which has the [concentrate](/trait/concentrate) trait, and ends if the champion falls [Unconscious](/condition/unconscious-player-core).",
-            "traits": [
-              "aura",
-              "divine"
-            ],
-            "description": "15 feet. Any follower of Rovagug in the aura knows the champion is a champion of Rovagug. Enemies in the aura take a –1 circumstance penalty to saves against fear, and an enemy that ends its turn in the aura can't reduce the value of its [Frightened](/condition/frightened-player-core) condition below 1. The aura can be suppressed or resumed with a single action, which has the [concentrate](/trait/concentrate) trait, and ends if the champion falls [Unconscious](/condition/unconscious-player-core)."
-          },
-          {
-            "name": "Destructive Vengeance",
-            "text": "**Trigger** An enemy in the champion's aura damages the champion; **Effect** The champion increases the amount of damage they take by 2d6 and deals 2d6 spirit damage to the triggering enemy. In addition, until the end of the champion's next turn, the champion's Strikes against the triggering creature deals 2 extra spirit damage.",
-            "traits": [
-              "divine"
-            ],
-            "actions": "reaction",
-            "effect": "The champion increases the amount of damage they take by 2d6 and deals 2d6 spirit damage to the triggering enemy. In addition, until the end of the champion's next turn, the champion's Strikes against the triggering creature deals 2 extra spirit damage.",
-            "trigger": "An enemy in the champion's aura damages the champion",
-            "triggerBeforeDescription": true,
-            "description": ""
-          }
-        ],
-        "offensive": [
-          {
-            "name": "Axe Swipe",
-            "text": "The champion makes a melee [Strike](/action/strike-player-core) with a +1 circumstance bonus to the attack roll and compares the roll to the AC of up to two foes that are in reach and adjacent to each other. The champion rolls damage only once and applies it to each creature they hit. This counts as two attacks toward their multiple attack penalty.",
-            "traits": [],
-            "actions": "two",
-            "description": "The champion makes a melee [Strike](/action/strike-player-core) with a +1 circumstance bonus to the attack roll and compares the roll to the AC of up to two foes that are in reach and adjacent to each other. The champion rolls damage only once and applies it to each creature they hit. This counts as two attacks toward their multiple attack penalty."
-          },
-          {
-            "name": "Fearsome Armament",
-            "text": "The champion grants their greataxe the [Fearsome](/item/fearsome-gm-core) rune while they wield it.",
-            "traits": [],
-            "description": "The champion grants their greataxe the [Fearsome](/item/fearsome-gm-core) rune while they wield it."
-          }
-        ]
-      },
-      "recallKnowledge": {
-        "dc": 20,
-        "skills": [
-          "society"
-        ],
-        "subjects": [
-          "humanoid"
-        ],
-        "entries": [
-          {
-            "subject": "humanoid",
-            "skills": [
-              "society"
-            ]
-          }
-        ]
-      },
-      "languagesText": "Common",
-      "recallKnowledgeText": "DC 20 (Society)",
-      "sanctification": "unholy",
-      "items": "[Greataxe](/item/greataxe-player-core), [Javelin](/item/javelin-player-core) (3), [Half Plate](/item/half-plate-player-core)",
-      "traitLinks": [
-        {
-          "label": "human",
-          "slug": "human"
-        },
-        {
-          "label": "humanoid",
-          "slug": "humanoid"
-        },
-        {
-          "label": "unholy",
-          "slug": "unholy"
-        }
-      ],
-      "spellcasting": [
-        {
-          "name": "Champion Devotion Spells",
-          "spellGroups": [
-            {
-              "label": "Focus Spells (3rd)",
-              "spells": [
-                {
-                  "name": "Touch of the Void",
-                  "rank": 3,
-                  "reference": "/spell/touch-of-the-void-player-core-2"
-                }
-              ]
-            }
-          ],
-          "spellDC": 20,
-          "spellAttack": 12,
-          "focusPoints": 1
-        }
-      ],
-      "itemEntries": [
-        {
-          "name": "Greataxe",
-          "reference": "/item/greataxe-player-core"
-        },
-        {
-          "name": "Javelin",
-          "reference": "/item/javelin-player-core",
-          "quantity": 3
-        },
-        {
-          "name": "Half Plate",
-          "reference": "/item/half-plate-player-core"
-        }
-      ],
-      "skillsEditor": {
-        "skills": {
-          "athletics": 13,
-          "deception": 10,
-          "intimidation": 12,
-          "religion": 8,
-          "survival": 8
-        },
-        "loreSkills": []
-      }
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "npc-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "human",
-      "humanoid",
-      "npc-core",
-      "remaster",
-      "unholy"
-    ],
-    "sources": [
-      {
-        "name": "NPC Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "E0153C32-D141-52D5-95D6-5EAA94DD4567",
-    "kind": "Creature",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Champion of Shelyn",
-    "slug": "champion-of-shelyn-npc-core",
-    "descr": "",
-    "data": {
-      "level": 7,
-      "rarity": "common",
-      "size": "medium",
-      "traits": [
-        "holy",
-        "human",
-        "humanoid"
-      ],
-      "attributes": {
-        "str": 4,
-        "dex": 1,
-        "con": 2,
-        "int": 1,
-        "wis": 2,
-        "cha": 3
-      },
-      "perception": 15,
-      "ac": {
-        "value": 25,
-        "details": ""
-      },
-      "hp": {
-        "value": 120,
-        "details": ""
-      },
-      "saves": {
-        "fortitude": 15,
-        "reflex": 12,
-        "will": 15
-      },
-      "skills": {
-        "athletics": 17,
-        "diplomacy": 16,
-        "performance": 14,
-        "religion": 15,
-        "society": 12
-      },
-      "languages": [
-        "common"
-      ],
-      "senses": "",
-      "immunities": [],
-      "weaknesses": {},
-      "resistances": {},
-      "movement": {
-        "walk": 20
-      },
-      "attacks": [
-        {
-          "name": "Glaive",
-          "type": "melee",
-          "actions": "one",
-          "attack": 18,
-          "traits": [
-            "deadly-d8",
-            "forceful",
-            "magical",
-            "reach"
-          ],
-          "damage": "1d8+10 slashing; 1d6 vitality"
-        },
-        {
-          "name": "Fist",
-          "type": "melee",
-          "actions": "one",
-          "attack": 17,
-          "traits": [
-            "agile",
-            "nonlethal"
-          ],
-          "damage": "1d4+10 bludgeoning"
-        },
-        {
-          "name": "Crossbow",
-          "type": "ranged",
-          "actions": "one",
-          "attack": 14,
-          "traits": [
-            "range-increment-120",
-            "reload-1"
-          ],
-          "damage": "1d8+6 piercing"
-        }
-      ],
-      "abilities": {
-        "interaction": [],
-        "defensive": [
-          {
-            "name": "Champion's Aura",
-            "text": "15 feet.\n\nAny follower of Shelyn in the aura knows the champion is a champion of Shelyn. At the end of the champion's turn, each ally in the aura reduces its [Frightened](/condition/frightened-player-core) value by 1. The aura can be suppressed or resumed with a single action, which has the [concentrate](/trait/concentrate) trait, and ends if the champion falls [Unconscious](/condition/unconscious-player-core).",
-            "traits": [
-              "aura",
-              "divine"
-            ],
-            "description": "15 feet.\n\nAny follower of Shelyn in the aura knows the champion is a champion of Shelyn. At the end of the champion's turn, each ally in the aura reduces its [Frightened](/condition/frightened-player-core) value by 1. The aura can be suppressed or resumed with a single action, which has the [concentrate](/trait/concentrate) trait, and ends if the champion falls [Unconscious](/condition/unconscious-player-core)."
-          },
-          {
-            "name": "Champion's Courage",
-            "text": "When the champion becomes [Frightened](/condition/frightened-player-core), they reduce the condition value by 1 (to a minimum of 0).",
-            "traits": [],
-            "description": "When the champion becomes [Frightened](/condition/frightened-player-core), they reduce the condition value by 1 (to a minimum of 0)."
-          },
-          {
-            "name": "Liberating Step",
-            "text": "**Trigger** An enemy damages, grabs, or restrains the champion's ally, and both are in the champion's aura; **Effect** The champion frees an ally from restraint. If the trigger was an ally taking damage, the ally gains resistance 10 to all damage against the triggering damage.\n\nEffect: Liberating [Step](/action/step-player-core)\n\nThe ally can attempt to break free of effects grabbing, [Restraining](/condition/restrained-player-core), [Immobilizing](/condition/immobilized-player-core), or [Paralyzing](/condition/paralyzed-player-core) them. They either attempt a new save against one such effect that allows a save or attempt to [Escape](/action/escape-player-core) from one effect as a free action. Whether or not it needed to escape, the ally can then Step as a free action if it's able to move.",
-            "traits": [
-              "divine"
-            ],
-            "actions": "reaction",
-            "effect": "The champion frees an ally from restraint. If the trigger was an ally taking damage, the ally gains resistance 10 to all damage against the triggering damage.\n\nEffect: Liberating [Step](/action/step-player-core)\n\nThe ally can attempt to break free of effects grabbing, [Restraining](/condition/restrained-player-core), [Immobilizing](/condition/immobilized-player-core), or [Paralyzing](/condition/paralyzed-player-core) them. They either attempt a new save against one such effect that allows a save or attempt to [Escape](/action/escape-player-core) from one effect as a free action. Whether or not it needed to escape, the ally can then Step as a free action if it's able to move.",
-            "trigger": "An enemy damages, grabs, or restrains the champion's ally, and both are in the champion's aura",
-            "triggerBeforeDescription": true,
-            "description": ""
-          }
-        ],
-        "offensive": [
-          {
-            "name": "Blessed Weapon",
-            "text": "If a champion's glaive [Strike](/action/strike-player-core) is a critical hit, the weapon deals an additional 1d6 persistent vitality damage, and they can force the target to move 5 feet in a direction of their choice.",
-            "traits": [],
-            "description": "If a champion's glaive [Strike](/action/strike-player-core) is a critical hit, the weapon deals an additional 1d6 persistent vitality damage, and they can force the target to move 5 feet in a direction of their choice."
-          },
-          {
-            "name": "Smite",
-            "text": "The champion chooses one enemy they can see. Their Strikes against that enemy gain a +4 status bonus to damage, or +8 if the target is [unholy](/trait/unholy).\n\nThis benefit lasts until the start of the champion's next turn, but if the target takes a hostile action against the champion or one of their allies, the duration is extended until the end of the target's next turn (this can be extended indefinitely if the target keeps taking hostile actions on subsequent rounds).",
-            "traits": [
-              "concentrate"
-            ],
-            "actions": "one",
-            "description": "The champion chooses one enemy they can see. Their Strikes against that enemy gain a +4 status bonus to damage, or +8 if the target is [unholy](/trait/unholy).\n\nThis benefit lasts until the start of the champion's next turn, but if the target takes a hostile action against the champion or one of their allies, the duration is extended until the end of the target's next turn (this can be extended indefinitely if the target keeps taking hostile actions on subsequent rounds)."
-          }
-        ]
-      },
-      "recallKnowledge": {
-        "dc": 23,
-        "skills": [
-          "society"
-        ],
-        "subjects": [
-          "humanoid"
-        ],
-        "entries": [
-          {
-            "subject": "humanoid",
-            "skills": [
-              "society"
-            ]
-          }
-        ]
-      },
-      "languagesText": "Common",
-      "recallKnowledgeText": "DC 23 (Society)",
-      "sanctification": "holy",
-      "items": "[Glaive](/item/glaive-player-core), [Crossbow](/item/crossbow-player-core), [Half Plate](/item/half-plate-player-core), Religious Symbol of Shelyn",
-      "traitLinks": [
-        {
-          "label": "holy",
-          "slug": "holy"
-        },
-        {
-          "label": "human",
-          "slug": "human"
-        },
-        {
-          "label": "humanoid",
-          "slug": "humanoid"
-        }
-      ],
-      "spellcasting": [
-        {
-          "name": "Champion Devotion Spells",
-          "spellGroups": [
-            {
-              "label": "Focus Spells (4th)",
-              "spells": [
-                {
-                  "name": "Lay on Hands",
-                  "rank": 4,
-                  "reference": "/spell/lay-on-hands-player-core-2"
-                },
-                {
-                  "name": "Protector's Sacrifice",
-                  "rank": 4,
-                  "reference": "/spell/protector-s-sacrifice-player-core"
-                }
-              ]
-            }
-          ],
-          "spellDC": 22,
-          "spellAttack": 14,
-          "focusPoints": 2
-        }
-      ],
-      "itemEntries": [
-        {
-          "name": "Glaive",
-          "reference": "/item/glaive-player-core"
-        },
-        {
-          "name": "Crossbow",
-          "reference": "/item/crossbow-player-core"
-        },
-        {
-          "name": "Half Plate",
-          "reference": "/item/half-plate-player-core"
-        },
-        {
-          "name": "Religious Symbol of Shelyn"
-        }
-      ],
-      "skillsEditor": {
-        "skills": {
-          "athletics": 17,
-          "diplomacy": 16,
-          "performance": 14,
-          "religion": 15,
-          "society": 12
-        },
-        "loreSkills": []
-      }
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "npc-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "holy",
-      "human",
-      "humanoid",
-      "npc-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "NPC Core",
-        "page": 34
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "52922774-5456-507C-9414-B37612268B6C",
     "kind": "Creature",
     "system": "pf2e",
@@ -8955,7 +7849,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 21
+        "page": 20
       }
     ],
     "modifiers": [],
@@ -9271,7 +8165,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 55
+        "page": 54
       }
     ],
     "modifiers": [],
@@ -9672,7 +8566,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 89
+        "page": 88
       }
     ],
     "modifiers": [],
@@ -9845,7 +8739,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 66
       }
     ],
     "modifiers": [],
@@ -10017,7 +8912,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 90
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -10216,7 +9111,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 153
+        "page": 152
       }
     ],
     "modifiers": [],
@@ -10422,7 +9317,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 72
+        "page": 71
       }
     ],
     "modifiers": [],
@@ -10611,7 +9506,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 202
+        "page": 201
       }
     ],
     "modifiers": [],
@@ -10824,7 +9719,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 12
       }
     ],
     "modifiers": [],
@@ -11026,7 +9922,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 129
       }
     ],
     "modifiers": [],
@@ -11250,7 +10147,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 14
+        "page": 13
       }
     ],
     "modifiers": [],
@@ -11534,7 +10431,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 98
+        "page": 97
       }
     ],
     "modifiers": [],
@@ -12155,7 +11052,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 101
+        "page": 100
       }
     ],
     "modifiers": [],
@@ -12353,7 +11250,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 98
+        "page": 97
       }
     ],
     "modifiers": [],
@@ -12736,7 +11633,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 105
+        "page": 104
       }
     ],
     "modifiers": [],
@@ -12933,7 +11830,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 125
+        "page": 124
       }
     ],
     "modifiers": [],
@@ -13274,709 +12171,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 135
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "E661F0F5-3524-57A3-A11F-B1D171D16008",
-    "kind": "Creature",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Deific Champion of Iomedae",
-    "slug": "deific-champion-of-iomedae-npc-core",
-    "descr": "",
-    "data": {
-      "level": 12,
-      "rarity": "rare",
-      "size": "medium",
-      "traits": [
-        "holy",
-        "human",
-        "humanoid"
-      ],
-      "attributes": {
-        "str": 5,
-        "dex": 2,
-        "con": 2,
-        "int": 0,
-        "wis": 3,
-        "cha": 4
-      },
-      "perception": 19,
-      "ac": {
-        "value": 33,
-        "details": ""
-      },
-      "hp": {
-        "value": 220,
-        "details": ""
-      },
-      "saves": {
-        "fortitude": 23,
-        "reflex": 19,
-        "will": 22
-      },
-      "skills": {
-        "athletics": 25,
-        "diplomacy": 22,
-        "intimidation": 26,
-        "religion": 23
-      },
-      "languages": [
-        "common",
-        "empyrean"
-      ],
-      "senses": "",
-      "immunities": [],
-      "weaknesses": {},
-      "resistances": {},
-      "movement": {
-        "walk": 20
-      },
-      "attacks": [
-        {
-          "name": "Longsword",
-          "type": "melee",
-          "actions": "one",
-          "attack": 26,
-          "traits": [
-            "magical",
-            "versatile-p"
-          ],
-          "damage": "2d8+13 slashing"
-        },
-        {
-          "name": "Fist",
-          "type": "melee",
-          "actions": "one",
-          "attack": 25,
-          "traits": [
-            "agile",
-            "nonlethal"
-          ],
-          "damage": "1d4+13 bludgeoning"
-        },
-        {
-          "name": "Crossbow",
-          "type": "ranged",
-          "actions": "one",
-          "attack": 23,
-          "traits": [
-            "magical",
-            "range-120-feet",
-            "reload-1"
-          ],
-          "damage": "2d8+5 piercing"
-        }
-      ],
-      "abilities": {
-        "interaction": [
-          {
-            "name": "Blessed Shield",
-            "text": "In the deific champion's hands, a shield gains the *[moderate reinforcing rune](/item/reinforcing-rune-moderate-gm-core)*, giving it Hardness 8, 84 HP, and BT 42.",
-            "traits": [],
-            "description": "In the deific champion's hands, a shield gains the *[moderate reinforcing rune](/item/reinforcing-rune-moderate-gm-core)*, giving it Hardness 8, 84 HP, and BT 42."
-          },
-          {
-            "name": "Deific Reactions",
-            "text": "At the start of each of their turns, the deific champion gains an additional reaction they can only use to make a Reactive [Strike](/action/strike-player-core) or to Shield Block.",
-            "traits": [],
-            "description": "At the start of each of their turns, the deific champion gains an additional reaction they can only use to make a Reactive [Strike](/action/strike-player-core) or to Shield Block."
-          }
-        ],
-        "defensive": [
-          {
-            "name": "Champion's Aura",
-            "text": "15 feet.\n\nAny follower of Iomedae in the aura knows the champion is a champion of Iomedae. At the end of the champion's turn, each ally in the aura reduces its [Frightened](/condition/frightened-player-core) value by 1. The aura can be suppressed or resumed with a single action, which has the [concentrate](/trait/concentrate) trait, and ends if the champion falls [Unconscious](/condition/unconscious-player-core).",
-            "traits": [
-              "aura",
-              "divine"
-            ],
-            "description": "15 feet.\n\nAny follower of Iomedae in the aura knows the champion is a champion of Iomedae. At the end of the champion's turn, each ally in the aura reduces its [Frightened](/condition/frightened-player-core) value by 1. The aura can be suppressed or resumed with a single action, which has the [concentrate](/trait/concentrate) trait, and ends if the champion falls [Unconscious](/condition/unconscious-player-core)."
-          },
-          {
-            "name": "Champion's Courage",
-            "text": "When the champion becomes [Frightened](/condition/frightened-player-core), they reduce the condition value by 1 (to a minimum of 0).",
-            "traits": [],
-            "description": "When the champion becomes [Frightened](/condition/frightened-player-core), they reduce the condition value by 1 (to a minimum of 0)."
-          },
-          {
-            "name": "Exalted Retributive Strike",
-            "text": "**Trigger** An enemy damages the deific champion's ally, and both are in the deific champion's aura; **Effect** The ally gains resistance 14 to all damage against the triggering damage. If the enemy is within reach, the deific champion makes a melee [Strike](/action/strike-player-core) against it. Each ally in the champion's aura can spend a reaction to Strike the target with a –5 penalty.",
-            "traits": [
-              "divine"
-            ],
-            "actions": "reaction",
-            "effect": "The ally gains resistance 14 to all damage against the triggering damage. If the enemy is within reach, the deific champion makes a melee [Strike](/action/strike-player-core) against it. Each ally in the champion's aura can spend a reaction to Strike the target with a –5 penalty.",
-            "trigger": "An enemy damages the deific champion's ally, and both are in the deific champion's aura",
-            "triggerBeforeDescription": true,
-            "description": ""
-          },
-          {
-            "name": "Reactive Strike",
-            "text": "",
-            "traits": [],
-            "actions": "reaction",
-            "reference": "/action/reactive-strike-monster-core",
-            "description": ""
-          },
-          {
-            "name": "Shield Block",
-            "text": "",
-            "traits": [],
-            "actions": "reaction",
-            "reference": "/action/shield-block-monster-core",
-            "description": ""
-          },
-          {
-            "name": "Will Not Fall",
-            "text": "**Trigger** The deific champion's Hit Points are reduced to 0 for the first time that day; **Effect** The champion presses on, refusing to fail their god. They remain standing with 25 Hit Points.",
-            "traits": [],
-            "actions": "free",
-            "effect": "The champion presses on, refusing to fail their god. They remain standing with 25 Hit Points.",
-            "trigger": "The deific champion's Hit Points are reduced to 0 for the first time that day",
-            "triggerBeforeDescription": true,
-            "description": ""
-          }
-        ],
-        "offensive": [
-          {
-            "name": "Will Not Falter",
-            "text": "**Effect** The deific champion declares their devotion to their deity and their cause. They [Stride](/action/stride-player-core), then make a melee [Strike](/action/strike-player-core). If the Strike hits an enemy, all allies within their champion's aura gain a +2 status bonus to attack rolls and saving throws against fear until the start of the deific champion's next turn.",
-            "traits": [],
-            "actions": "two",
-            "effect": "The deific champion declares their devotion to their deity and their cause. They [Stride](/action/stride-player-core), then make a melee [Strike](/action/strike-player-core). If the Strike hits an enemy, all allies within their champion's aura gain a +2 status bonus to attack rolls and saving throws against fear until the start of the deific champion's next turn.",
-            "description": ""
-          }
-        ]
-      },
-      "recallKnowledge": {
-        "dc": 35,
-        "skills": [
-          "society"
-        ],
-        "subjects": [
-          "humanoid"
-        ],
-        "entries": [
-          {
-            "subject": "humanoid",
-            "skills": [
-              "society"
-            ]
-          }
-        ]
-      },
-      "languagesText": "Common, Empyrean",
-      "recallKnowledgeText": "DC 35 (Society)",
-      "sanctification": "holy",
-      "items": "[Crossbow](/item/crossbow-player-core), [Longsword](/item/longsword-player-core), [Full Plate](/item/full-plate-player-core), Religious Symbol of Iomedae, [Potion of Flying (Standard)](/item/potion-of-flying-standard-gm-core)",
-      "traitLinks": [
-        {
-          "label": "holy",
-          "slug": "holy"
-        },
-        {
-          "label": "human",
-          "slug": "human"
-        },
-        {
-          "label": "humanoid",
-          "slug": "humanoid"
-        }
-      ],
-      "spellcasting": [
-        {
-          "name": "Divine Focus Spells",
-          "spellGroups": [
-            {
-              "label": "Focus Spells (6th)",
-              "spells": [
-                {
-                  "name": "Champion's Sacrifice",
-                  "rank": 6,
-                  "reference": "/spell/champion-s-sacrifice-player-core-2"
-                },
-                {
-                  "name": "Lay on Hands",
-                  "rank": 6,
-                  "reference": "/spell/lay-on-hands-player-core-2"
-                }
-              ]
-            }
-          ],
-          "spellDC": 30,
-          "spellAttack": 22,
-          "focusPoints": 2
-        }
-      ],
-      "itemEntries": [
-        {
-          "name": "Crossbow",
-          "reference": "/item/crossbow-player-core"
-        },
-        {
-          "name": "Longsword",
-          "reference": "/item/longsword-player-core"
-        },
-        {
-          "name": "Full Plate",
-          "reference": "/item/full-plate-player-core"
-        },
-        {
-          "name": "Religious Symbol of Iomedae"
-        },
-        {
-          "name": "Potion of Flying (Standard)",
-          "reference": "/item/potion-of-flying-standard-gm-core"
-        }
-      ],
-      "skillsEditor": {
-        "skills": {
-          "athletics": 25,
-          "diplomacy": 22,
-          "intimidation": 26,
-          "religion": 23
-        },
-        "loreSkills": []
-      }
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "npc-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "holy",
-      "human",
-      "humanoid",
-      "npc-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "NPC Core",
-        "page": 36
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "F9D95E2E-0288-5901-82BF-7055F0E71F22",
-    "kind": "Creature",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Deific Vessel of Urgathoa",
-    "slug": "deific-vessel-of-urgathoa-npc-core",
-    "descr": "",
-    "data": {
-      "level": 15,
-      "rarity": "rare",
-      "size": "medium",
-      "traits": [
-        "divine",
-        "human",
-        "humanoid",
-        "unholy"
-      ],
-      "attributes": {
-        "str": 5,
-        "dex": 4,
-        "con": 6,
-        "int": 2,
-        "wis": 4,
-        "cha": 6
-      },
-      "perception": 27,
-      "ac": {
-        "value": 35,
-        "details": ""
-      },
-      "hp": {
-        "value": 300,
-        "details": ""
-      },
-      "saves": {
-        "fortitude": 28,
-        "reflex": 24,
-        "will": 26
-      },
-      "skills": {
-        "athletics": 26,
-        "deception": 27,
-        "intimidation": 29,
-        "religion": 31
-      },
-      "languages": [
-        "common",
-        "necril"
-      ],
-      "senses": "[Lifesense](/action/lifesense-monster-core) ([precise](/rule/precise-senses-rules-2406)) 60 feet",
-      "immunities": [
-        "[Death Effects](/rule/death-effects-rules-2331)",
-        "[Disease](/trait/disease)",
-        "[Paralyzed](/condition/paralyzed-player-core)",
-        "[Unconscious](/condition/unconscious-player-core)"
-      ],
-      "weaknesses": {
-        "holy": 15
-      },
-      "resistances": {
-        "void": 15
-      },
-      "movement": {
-        "walk": 25,
-        "fly": 25
-      },
-      "attacks": [
-        {
-          "name": "Decaying Frost Scythe",
-          "type": "melee",
-          "actions": "one",
-          "attack": 28,
-          "traits": [
-            "deadly-d10",
-            "death",
-            "magical",
-            "trip",
-            "unholy"
-          ],
-          "damage": "3d10+11 slashing"
-        },
-        {
-          "name": "Decaying Frost Fist",
-          "type": "melee",
-          "actions": "one",
-          "attack": 28,
-          "traits": [
-            "agile",
-            "death",
-            "magical",
-            "unholy"
-          ],
-          "damage": "3d4+11 bludgeoning"
-        },
-        {
-          "name": "Grave Pulse",
-          "type": "ranged",
-          "actions": "one",
-          "attack": 27,
-          "traits": [
-            "cold",
-            "unholy",
-            "void"
-          ],
-          "damage": "3d6 cold; 2d8 void"
-        }
-      ],
-      "abilities": {
-        "interaction": [
-          {
-            "name": "Mark of Fate",
-            "text": "A creature that slays the deific vessel must succeed at a Will DC 35 save or be visibly marked as anathema to Urgathoa. It gains weakness 10 to [unholy](/trait/unholy) and takes a –2 circumstance penalty to Charisma-based skill checks against followers of Urgathoa. Creatures attempting to [Gather Information](/action/gather-information-player-core) about or [Track](/action/track-player-core) the marked creature gain a +2 circumstance bonus to their checks.\n\nThe mark can't be hidden and can be removed only by participating in an [atone](/ritual/atone-player-core) ritual led by a worshipper of Urgathoa who is 12th level or higher.",
-            "traits": [
-              "curse",
-              "divine"
-            ],
-            "description": "A creature that slays the deific vessel must succeed at a Will DC 35 save or be visibly marked as anathema to Urgathoa. It gains weakness 10 to [unholy](/trait/unholy) and takes a –2 circumstance penalty to Charisma-based skill checks against followers of Urgathoa. Creatures attempting to [Gather Information](/action/gather-information-player-core) about or [Track](/action/track-player-core) the marked creature gain a +2 circumstance bonus to their checks.\n\nThe mark can't be hidden and can be removed only by participating in an [atone](/ritual/atone-player-core) ritual led by a worshipper of Urgathoa who is 12th level or higher."
-          }
-        ],
-        "defensive": [
-          {
-            "name": "Limited Lifespan",
-            "text": "The deific vessel takes 25 untyped damage at the end of its turn if it Cast a Spell, used Borrow Time, or made a [Strike](/action/strike-player-core) that turn. This damage ignores resistance.",
-            "traits": [
-              "divine"
-            ],
-            "description": "The deific vessel takes 25 untyped damage at the end of its turn if it Cast a Spell, used Borrow Time, or made a [Strike](/action/strike-player-core) that turn. This damage ignores resistance."
-          },
-          {
-            "name": "Shattered Vessel",
-            "text": "When the deific vessel dies, the [divine](/trait/divine) power barely contained within their form explodes outward, dealing 6d8 spirit damage to each creature in a 30-foot emanation with a basic Reflex DC 33 save.",
-            "traits": [
-              "divine",
-              "unholy"
-            ],
-            "description": "When the deific vessel dies, the [divine](/trait/divine) power barely contained within their form explodes outward, dealing 6d8 spirit damage to each creature in a 30-foot emanation with a basic Reflex DC 33 save."
-          },
-          {
-            "name": "Void Tendrils",
-            "text": "30 feet.\n\nWhen a creature in the aura would be healed by a vitality effect, the healing is reduced by 15 and the deific vessel regains 15 healing Hit Points.",
-            "traits": [
-              "aura",
-              "divine",
-              "void"
-            ],
-            "description": "30 feet.\n\nWhen a creature in the aura would be healed by a vitality effect, the healing is reduced by 15 and the deific vessel regains 15 healing Hit Points."
-          }
-        ],
-        "offensive": [
-          {
-            "name": "Borrow Time",
-            "text": "The vessel chooses two different creatures in their void tendrils aura. Each one must be either undead or the vessel themself. One target loses 25 untyped HP and the other regains that many HP. If a target is unwilling, it can negate the transfer with a successful Fortitude DC 39 save.",
-            "traits": [
-              "divine",
-              "void"
-            ],
-            "actions": "one",
-            "description": "The vessel chooses two different creatures in their void tendrils aura. Each one must be either undead or the vessel themself. One target loses 25 untyped HP and the other regains that many HP. If a target is unwilling, it can negate the transfer with a successful Fortitude DC 39 save."
-          },
-          {
-            "name": "Grave Chill",
-            "text": "The vessel's unarmed attacks and scythe gain the *+2 [Decaying](/item/decaying-gm-core) [Frost](/item/frost-gm-core) greater [striking](/item/striking-gm-core)* runes when used by the vessel, and their Strikes gain the [death](/trait/death) trait.",
-            "traits": [
-              "divine"
-            ],
-            "description": "The vessel's unarmed attacks and scythe gain the *+2 [Decaying](/item/decaying-gm-core) [Frost](/item/frost-gm-core) greater [striking](/item/striking-gm-core)* runes when used by the vessel, and their Strikes gain the [death](/trait/death) trait."
-          }
-        ]
-      },
-      "recallKnowledge": {
-        "dc": 39,
-        "skills": [
-          "society"
-        ],
-        "subjects": [
-          "humanoid"
-        ],
-        "entries": [
-          {
-            "subject": "humanoid",
-            "skills": [
-              "society"
-            ]
-          }
-        ]
-      },
-      "languagesText": "Common, Necril",
-      "recallKnowledgeText": "DC 39 (Society)",
-      "sanctification": "unholy",
-      "items": "[Scythe](/item/scythe-player-core), [Explorer's Clothing](/item/explorer-s-clothing-player-core)",
-      "traitLinks": [
-        {
-          "label": "divine",
-          "slug": "divine"
-        },
-        {
-          "label": "human",
-          "slug": "human"
-        },
-        {
-          "label": "humanoid",
-          "slug": "humanoid"
-        },
-        {
-          "label": "unholy",
-          "slug": "unholy"
-        }
-      ],
-      "languagesDetails": "truespeech",
-      "loreSkills": [
-        {
-          "name": "Undead Lore",
-          "value": 33
-        }
-      ],
-      "spellcasting": [
-        {
-          "name": "Divine Innate Spells",
-          "spellGroups": [
-            {
-              "label": "8th",
-              "spells": [
-                {
-                  "name": "Mask of Terror",
-                  "rank": 8,
-                  "reference": "/spell/mask-of-terror-player-core"
-                },
-                {
-                  "name": "Dominate",
-                  "rank": 8,
-                  "reference": "/spell/dominate-player-core"
-                },
-                {
-                  "name": "Harm",
-                  "rank": 8,
-                  "reference": "/spell/harm-player-core",
-                  "details": "×4"
-                }
-              ]
-            },
-            {
-              "label": "7th",
-              "spells": [
-                {
-                  "name": "Divine Decree",
-                  "rank": 7,
-                  "reference": "/spell/divine-decree-player-core"
-                },
-                {
-                  "name": "Eclipse Burst",
-                  "rank": 7,
-                  "reference": "/spell/eclipse-burst-player-core"
-                },
-                {
-                  "name": "Execute",
-                  "rank": 7,
-                  "reference": "/spell/execute-player-core"
-                }
-              ]
-            },
-            {
-              "label": "6th",
-              "spells": [
-                {
-                  "name": "Truesight",
-                  "rank": 6,
-                  "reference": "/spell/truesight-player-core"
-                },
-                {
-                  "name": "Vampiric Exsanguination",
-                  "rank": 6,
-                  "reference": "/spell/vampiric-exsanguination-player-core"
-                },
-                {
-                  "name": "Zealous Conviction",
-                  "rank": 6,
-                  "reference": "/spell/zealous-conviction-player-core"
-                }
-              ]
-            },
-            {
-              "label": "4th",
-              "spells": [
-                {
-                  "name": "Harm",
-                  "rank": 4,
-                  "reference": "/spell/harm-player-core",
-                  "atWill": true
-                }
-              ]
-            },
-            {
-              "label": "Cantrips (8th)",
-              "spells": [
-                {
-                  "name": "Detect Magic",
-                  "rank": 8,
-                  "reference": "/spell/detect-magic-player-core"
-                },
-                {
-                  "name": "Divine Lance",
-                  "rank": 8,
-                  "reference": "/spell/divine-lance-player-core"
-                },
-                {
-                  "name": "Message",
-                  "rank": 8,
-                  "reference": "/spell/message-player-core"
-                }
-              ]
-            },
-            {
-              "label": "Constant (5th)",
-              "spells": [
-                {
-                  "name": "Truespeech",
-                  "rank": 5,
-                  "reference": "/spell/truespeech-player-core"
-                }
-              ]
-            }
-          ],
-          "spellDC": 39,
-          "spellAttack": 31
-        }
-      ],
-      "senseEntries": [
-        {
-          "name": "Lifesense",
-          "reference": "/action/lifesense-monster-core",
-          "acuity": "precise",
-          "acuityReference": "/rule/precise-senses-rules-2406",
-          "details": "60 feet"
-        }
-      ],
-      "itemEntries": [
-        {
-          "name": "Scythe",
-          "reference": "/item/scythe-player-core"
-        },
-        {
-          "name": "Explorer's Clothing",
-          "reference": "/item/explorer-s-clothing-player-core"
-        }
-      ],
-      "immunityEditor": {
-        "entries": [
-          {
-            "name": "Death Effects",
-            "reference": "/rule/death-effects-rules-2331"
-          },
-          {
-            "name": "Disease",
-            "reference": "/trait/disease"
-          },
-          {
-            "name": "Paralyzed",
-            "reference": "/condition/paralyzed-player-core"
-          },
-          {
-            "name": "Unconscious",
-            "reference": "/condition/unconscious-player-core"
-          }
-        ]
-      },
-      "skillsEditor": {
-        "skills": {
-          "athletics": 26,
-          "deception": 27,
-          "intimidation": 29,
-          "religion": 31
-        },
-        "loreSkills": [
-          {
-            "name": "Undead Lore",
-            "value": 33
-          }
-        ]
-      },
-      "weaknessEntries": [
-        {
-          "type": "holy",
-          "value": 15
-        }
-      ],
-      "resistanceEntries": [
-        {
-          "type": "void",
-          "value": 15
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "npc-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "divine",
-      "human",
-      "humanoid",
-      "npc-core",
-      "remaster",
-      "unholy"
-    ],
-    "sources": [
-      {
-        "name": "NPC Core",
-        "page": 38
+        "page": 134
       }
     ],
     "modifiers": [],
@@ -14174,7 +12369,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 156
+        "page": 155
       }
     ],
     "modifiers": [],
@@ -14408,7 +12603,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 45
       }
     ],
     "modifiers": [],
@@ -14623,335 +12819,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 180
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "777C2BE4-7F3E-5094-AF05-5741FE67D0F9",
-    "kind": "Creature",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Demonologist",
-    "slug": "demonologist-npc-core",
-    "descr": "",
-    "data": {
-      "level": 7,
-      "rarity": "common",
-      "size": "medium",
-      "traits": [
-        "human",
-        "humanoid"
-      ],
-      "attributes": {
-        "str": 3,
-        "dex": 1,
-        "con": 2,
-        "int": 4,
-        "wis": 4,
-        "cha": 0
-      },
-      "perception": 15,
-      "ac": {
-        "value": 22,
-        "details": ""
-      },
-      "hp": {
-        "value": 100,
-        "details": ""
-      },
-      "saves": {
-        "fortitude": 13,
-        "reflex": 12,
-        "will": 15
-      },
-      "skills": {
-        "arcana": 16,
-        "diplomacy": 11,
-        "religion": 15
-      },
-      "languages": [
-        "chthonian",
-        "common"
-      ],
-      "senses": "",
-      "immunities": [],
-      "weaknesses": {},
-      "resistances": {},
-      "movement": {
-        "walk": 25
-      },
-      "attacks": [
-        {
-          "name": "Longspear",
-          "type": "melee",
-          "actions": "one",
-          "attack": 17,
-          "traits": [
-            "magical",
-            "reach"
-          ],
-          "damage": "1d8+9 piercing"
-        },
-        {
-          "name": "Fist",
-          "type": "melee",
-          "actions": "one",
-          "attack": 16,
-          "traits": [
-            "agile",
-            "nonlethal"
-          ],
-          "damage": "1d4+9 bludgeoning"
-        }
-      ],
-      "abilities": {
-        "interaction": [
-          {
-            "name": "Demonic Temptation",
-            "text": "Demonic study has garnered the attention of at least one demon who is actively trying to possess the demonologist. When the demonologist publicly espouses the benefits of demonic power (whether they believe it a good thing or not), they gain a +1 status bonus to skill checks, AC, and saves for 1 day. These bonuses don't apply against demons. At the end of the day, the demonologist must attempt a Will DC 20 save, becoming possessed for 1 day on a failure (or permanently on a critical failure).",
-            "traits": [
-              "divine",
-              "mental"
-            ],
-            "description": "Demonic study has garnered the attention of at least one demon who is actively trying to possess the demonologist. When the demonologist publicly espouses the benefits of demonic power (whether they believe it a good thing or not), they gain a +1 status bonus to skill checks, AC, and saves for 1 day. These bonuses don't apply against demons. At the end of the day, the demonologist must attempt a Will DC 20 save, becoming possessed for 1 day on a failure (or permanently on a critical failure)."
-          }
-        ],
-        "defensive": [],
-        "offensive": [
-          {
-            "name": "Breach the Outer Rifts",
-            "text": "**Requirements** The demonologist's last action was to cast a non-cantrip spell; **Effect** The demonologist siphons energy drawn from the Outer Rifts into their weapon. Until the end of the turn, the weapon deals an extra 2d6 damage.\n\nRoll 1d20 to determine the type:\n\n1–7 acid8–9 cold10–11 electricity12–18 fire19–20 void.",
-            "traits": [],
-            "actions": "free",
-            "effect": "The demonologist siphons energy drawn from the Outer Rifts into their weapon. Until the end of the turn, the weapon deals an extra 2d6 damage.\n\nRoll 1d20 to determine the type:\n\n1–7 acid8–9 cold10–11 electricity12–18 fire19–20 void.",
-            "description": "**Requirements** The demonologist's last action was to cast a non-cantrip spell"
-          },
-          {
-            "name": "Demon Summoning",
-            "text": "The demonologist can cast a 5th-rank [Summon Fiend](/spell/summon-fiend-player-core) arcane spell to summon a demon. To do so, they must sacrifice two 4th-rank prepared spells and voluntarily take 4d12 mental damage that can't be reduced or prevented. If the demonologist is unable to Sustain the Spell, including if they're knocked out or killed, the spell continues, but the GM rolls a Flat DC 10 each round, ending the spell on a failure.",
-            "traits": [],
-            "description": "The demonologist can cast a 5th-rank [Summon Fiend](/spell/summon-fiend-player-core) arcane spell to summon a demon. To do so, they must sacrifice two 4th-rank prepared spells and voluntarily take 4d12 mental damage that can't be reduced or prevented. If the demonologist is unable to Sustain the Spell, including if they're knocked out or killed, the spell continues, but the GM rolls a Flat DC 10 each round, ending the spell on a failure."
-          }
-        ]
-      },
-      "recallKnowledge": {
-        "dc": 23,
-        "skills": [
-          "society"
-        ],
-        "subjects": [
-          "humanoid"
-        ],
-        "entries": [
-          {
-            "subject": "humanoid",
-            "skills": [
-              "society"
-            ]
-          }
-        ]
-      },
-      "languagesText": "Chthonian, Common",
-      "recallKnowledgeText": "DC 23 (Society)",
-      "items": "[Longspear](/item/longspear-player-core), Robes, Fiendish Hypotheses and Protections from Same (Spellbook)",
-      "traitLinks": [
-        {
-          "label": "human",
-          "slug": "human"
-        },
-        {
-          "label": "humanoid",
-          "slug": "humanoid"
-        }
-      ],
-      "loreSkills": [
-        {
-          "name": "Academia Lore",
-          "value": 14
-        },
-        {
-          "name": "Demon Lore",
-          "value": 18
-        }
-      ],
-      "spellcasting": [
-        {
-          "name": "Arcane Prepared Spells",
-          "spellGroups": [
-            {
-              "label": "4th (3 slots)",
-              "spells": [
-                {
-                  "name": "Clairvoyance",
-                  "rank": 4,
-                  "reference": "/spell/clairvoyance-player-core"
-                },
-                {
-                  "name": "Dispelling Globe",
-                  "rank": 4,
-                  "reference": "/spell/dispelling-globe-player-core"
-                },
-                {
-                  "name": "Wall of Fire",
-                  "rank": 4,
-                  "reference": "/spell/wall-of-fire-player-core"
-                }
-              ]
-            },
-            {
-              "label": "3rd (4 slots)",
-              "spells": [
-                {
-                  "name": "Acid Grip",
-                  "rank": 3,
-                  "reference": "/spell/acid-grip-player-core"
-                },
-                {
-                  "name": "Fireball",
-                  "rank": 3,
-                  "reference": "/spell/fireball-player-core"
-                },
-                {
-                  "name": "Grease",
-                  "rank": 3,
-                  "reference": "/spell/grease-player-core"
-                },
-                {
-                  "name": "Slow",
-                  "rank": 3,
-                  "reference": "/spell/slow-player-core"
-                }
-              ]
-            },
-            {
-              "label": "2nd (4 slots)",
-              "spells": [
-                {
-                  "name": "Blur",
-                  "rank": 2,
-                  "reference": "/spell/blur-player-core"
-                },
-                {
-                  "name": "Environmental Endurance",
-                  "rank": 2,
-                  "reference": "/spell/environmental-endurance-player-core"
-                },
-                {
-                  "name": "Laughing Fit",
-                  "rank": 2,
-                  "reference": "/spell/laughing-fit-player-core"
-                },
-                {
-                  "name": "See the Unseen",
-                  "rank": 2,
-                  "reference": "/spell/see-the-unseen-player-core"
-                }
-              ]
-            },
-            {
-              "label": "1st (4 slots)",
-              "spells": [
-                {
-                  "name": "Fear",
-                  "rank": 1,
-                  "reference": "/spell/fear-player-core",
-                  "details": "×2"
-                },
-                {
-                  "name": "Fleet Step",
-                  "rank": 1,
-                  "reference": "/spell/fleet-step-player-core"
-                },
-                {
-                  "name": "Mending",
-                  "rank": 1,
-                  "reference": "/spell/mending-player-core"
-                }
-              ]
-            },
-            {
-              "label": "Cantrips (4th)",
-              "spells": [
-                {
-                  "name": "Caustic Blast",
-                  "rank": 4,
-                  "reference": "/spell/caustic-blast-player-core"
-                },
-                {
-                  "name": "Daze",
-                  "rank": 4,
-                  "reference": "/spell/daze-player-core"
-                },
-                {
-                  "name": "Detect Magic",
-                  "rank": 4,
-                  "reference": "/spell/detect-magic-player-core"
-                },
-                {
-                  "name": "Light",
-                  "rank": 4,
-                  "reference": "/spell/light-player-core"
-                },
-                {
-                  "name": "Read Aura",
-                  "rank": 4,
-                  "reference": "/spell/read-aura-player-core"
-                }
-              ]
-            }
-          ],
-          "spellDC": 25,
-          "spellAttack": 17
-        }
-      ],
-      "itemEntries": [
-        {
-          "name": "Longspear",
-          "reference": "/item/longspear-player-core"
-        },
-        {
-          "name": "Robes"
-        },
-        {
-          "name": "Fiendish Hypotheses and Protections from Same (Spellbook)"
-        }
-      ],
-      "skillsEditor": {
-        "skills": {
-          "arcana": 16,
-          "diplomacy": 11,
-          "religion": 15
-        },
-        "loreSkills": [
-          {
-            "name": "Academia Lore",
-            "value": 14
-          },
-          {
-            "name": "Demon Lore",
-            "value": 18
-          }
-        ]
-      }
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "npc-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "human",
-      "humanoid",
-      "npc-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "NPC Core"
+        "page": 179
       }
     ],
     "modifiers": [],
@@ -15217,7 +13085,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 141
       }
     ],
     "modifiers": [],
@@ -15530,7 +13399,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 158
+        "page": 157
       }
     ],
     "modifiers": [],
@@ -15751,7 +13620,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 149
+        "page": 148
       }
     ],
     "modifiers": [],
@@ -15935,7 +13804,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 66
       }
     ],
     "modifiers": [],
@@ -16165,7 +14035,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 94
+        "page": 93
       }
     ],
     "modifiers": [],
@@ -16403,7 +14273,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 44
+        "page": 43
       }
     ],
     "modifiers": [],
@@ -16712,7 +14582,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 208
+        "page": 207
       }
     ],
     "modifiers": [],
@@ -16922,7 +14792,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 68
+        "page": 67
       }
     ],
     "modifiers": [],
@@ -17181,7 +15051,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 133
+        "page": 132
       }
     ],
     "modifiers": [],
@@ -17360,7 +15230,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 42
+        "page": 41
       }
     ],
     "modifiers": [],
@@ -17587,7 +15457,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 176
+        "page": 175
       }
     ],
     "modifiers": [],
@@ -18075,7 +15945,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 175
+        "page": 174
       }
     ],
     "modifiers": [],
@@ -18208,7 +16078,7 @@
       },
       "languagesText": "Common",
       "recallKnowledgeText": "DC 26 (Society)",
-      "items": "[Dragon Mouth Pistol](/item/dragon-mouth-pistol-guns-and-gears-remastered), Steel Plating (Functions as Half Plate), Artisan's Toolkit (Blacksmithing), [Repair Toolkit](/item/repair-toolkit-player-core)",
+      "items": "Dragon Mouth Pistol, Steel Plating (Functions as Half Plate), Artisan's Toolkit (Blacksmithing), [Repair Toolkit](/item/repair-toolkit-player-core)",
       "traitLinks": [
         {
           "label": "human",
@@ -18227,8 +16097,7 @@
       ],
       "itemEntries": [
         {
-          "name": "Dragon Mouth Pistol",
-          "reference": "/item/dragon-mouth-pistol-guns-and-gears-remastered"
+          "name": "Dragon Mouth Pistol"
         },
         {
           "name": "Steel Plating (Functions as Half Plate)"
@@ -18709,7 +16578,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 144
+        "page": 143
       }
     ],
     "modifiers": [],
@@ -19464,8 +17333,7 @@
               },
               {
                 "name": "Resurrect",
-                "rank": 5,
-                "reference": "/ritual/resurrect-player-core"
+                "rank": 5
               }
             ]
           },
@@ -19605,8 +17473,7 @@
                 },
                 {
                   "name": "Resurrect",
-                  "rank": 5,
-                  "reference": "/ritual/resurrect-player-core"
+                  "rank": 5
                 }
               ]
             },
@@ -19663,7 +17530,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 106
+        "page": 105
       }
     ],
     "modifiers": [],
@@ -19917,7 +17784,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 98
       }
     ],
     "modifiers": [],
@@ -20337,7 +18205,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 113
       }
     ],
     "modifiers": [],
@@ -20779,7 +18648,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 86
+        "page": 85
       }
     ],
     "modifiers": [],
@@ -21203,7 +19072,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 220
+        "page": 219
       }
     ],
     "modifiers": [],
@@ -21468,7 +19337,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 141
+        "page": 140
       }
     ],
     "modifiers": [],
@@ -21876,7 +19745,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 67
       }
     ],
     "modifiers": [],
@@ -22129,7 +19999,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 22
+        "page": 21
       }
     ],
     "modifiers": [],
@@ -22502,7 +20372,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 153
       }
     ],
     "modifiers": [],
@@ -22718,7 +20589,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 69
+        "page": 68
       }
     ],
     "modifiers": [],
@@ -23008,7 +20879,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 26
+        "page": 25
       }
     ],
     "modifiers": [],
@@ -23246,7 +21117,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 160
+        "page": 159
       }
     ],
     "modifiers": [],
@@ -24107,7 +21978,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 213
+        "page": 212
       }
     ],
     "modifiers": [],
@@ -24586,7 +22457,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 161
+        "page": 160
       }
     ],
     "modifiers": [],
@@ -24819,7 +22690,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 118
+        "page": 117
       }
     ],
     "modifiers": [],
@@ -24969,7 +22840,7 @@
       },
       "languagesText": "Common",
       "recallKnowledgeText": "DC 31 (Society)",
-      "items": "[Dagger](/item/dagger-player-core), [Flintlock Pistol](/item/flintlock-pistol-guns-and-gears-remastered), [Leather Armor](/item/leather-armor-player-core), [Climbing Kit](/item/climbing-kit-player-core), [Writing Set](/item/writing-set-player-core), Notebook Filled with Sketches of Wild Animals and Ancient Ruins",
+      "items": "[Dagger](/item/dagger-player-core), Flintlock Pistol, [Leather Armor](/item/leather-armor-player-core), [Climbing Kit](/item/climbing-kit-player-core), [Writing Set](/item/writing-set-player-core), Notebook Filled with Sketches of Wild Animals and Ancient Ruins",
       "traitLinks": [
         {
           "label": "human",
@@ -25066,8 +22937,7 @@
           "reference": "/item/dagger-player-core"
         },
         {
-          "name": "Flintlock Pistol",
-          "reference": "/item/flintlock-pistol-guns-and-gears-remastered"
+          "name": "Flintlock Pistol"
         },
         {
           "name": "Leather Armor",
@@ -25604,7 +23474,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 184
+        "page": 183
       }
     ],
     "modifiers": [],
@@ -25834,7 +23704,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 182
       }
     ],
     "modifiers": [],
@@ -26041,7 +23912,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 187
+        "page": 186
       }
     ],
     "modifiers": [],
@@ -26234,7 +24105,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 188
+        "page": 187
       }
     ],
     "modifiers": [],
@@ -26392,7 +24263,7 @@
       },
       "languagesText": "Common, Goblin",
       "recallKnowledgeText": "DC 19 (Society)",
-      "items": "[Big Boom Gun](/item/big-boom-gun-guns-and-gears-remastered), [Dogslicer](/item/dogslicer-player-core), [Leather Armor](/item/leather-armor-player-core), [Fireworks Display](/item/fireworks-display-guns-and-gears-remastered) (2)",
+      "items": "Big Boom Gun, [Dogslicer](/item/dogslicer-player-core), [Leather Armor](/item/leather-armor-player-core), [Fireworks Display](/item/fireworks-display-guns-and-gears-remastered) (2)",
       "traitLinks": [
         {
           "label": "goblin",
@@ -26411,8 +24282,7 @@
       ],
       "itemEntries": [
         {
-          "name": "Big Boom Gun",
-          "reference": "/item/big-boom-gun-guns-and-gears-remastered"
+          "name": "Big Boom Gun"
         },
         {
           "name": "Dogslicer",
@@ -26452,7 +24322,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 186
       }
     ],
     "modifiers": [],
@@ -27343,7 +25214,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 122
+        "page": 121
       }
     ],
     "modifiers": [],
@@ -27814,199 +25685,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 19
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "02725F5C-07CF-549D-B698-95989A81B38C",
-    "kind": "Creature",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Gravedigger",
-    "slug": "gravedigger-npc-core",
-    "descr": "",
-    "data": {
-      "level": 1,
-      "rarity": "common",
-      "size": "medium",
-      "traits": [
-        "human",
-        "humanoid"
-      ],
-      "attributes": {
-        "str": 4,
-        "dex": 1,
-        "con": 3,
-        "int": 0,
-        "wis": 2,
-        "cha": 0
-      },
-      "perception": 6,
-      "ac": {
-        "value": 15,
-        "details": ""
-      },
-      "hp": {
-        "value": 20,
-        "details": ""
-      },
-      "saves": {
-        "fortitude": 8,
-        "reflex": 4,
-        "will": 7
-      },
-      "skills": {
-        "athletics": 7,
-        "religion": 5,
-        "stealth": 4
-      },
-      "languages": [
-        "common"
-      ],
-      "senses": "",
-      "immunities": [],
-      "weaknesses": {},
-      "resistances": {
-        "void": 2
-      },
-      "movement": {
-        "walk": 25
-      },
-      "attacks": [
-        {
-          "name": "Shovel",
-          "type": "melee",
-          "actions": "one",
-          "attack": 9,
-          "traits": [],
-          "damage": "1d4+4 bludgeoning"
-        },
-        {
-          "name": "Fist",
-          "type": "melee",
-          "actions": "one",
-          "attack": 9,
-          "traits": [
-            "agile",
-            "nonlethal"
-          ],
-          "damage": "1d4+4 bludgeoning"
-        }
-      ],
-      "abilities": {
-        "interaction": [],
-        "defensive": [],
-        "offensive": [
-          {
-            "name": "Light in the Dark",
-            "text": "**Requirements** The gravedigger is holding a [bull's-eye lantern](/item/lantern-bull-s-eye-player-core) in one hand and their religious symbol in the other, and the lantern contains [oil](/item/oil-1-pint-player-core); **Effect** The gravedigger recites a brief chant to ignite their lantern with vital energy. Each undead creature in a 15-foot line takes 3d6 vitality damage with a basic Fortitude DC 14 save. This action uses all remaining oil in the bull's-eye lantern.",
-            "traits": [
-              "concentrate",
-              "divine",
-              "manipulate",
-              "vitality"
-            ],
-            "actions": "two",
-            "effect": "The gravedigger recites a brief chant to ignite their lantern with vital energy. Each undead creature in a 15-foot line takes 3d6 vitality damage with a basic Fortitude DC 14 save. This action uses all remaining oil in the bull's-eye lantern.",
-            "description": "**Requirements** The gravedigger is holding a [bull's-eye lantern](/item/lantern-bull-s-eye-player-core) in one hand and their religious symbol in the other, and the lantern contains [oil](/item/oil-1-pint-player-core)"
-          }
-        ]
-      },
-      "recallKnowledge": {
-        "dc": 15,
-        "skills": [
-          "society"
-        ],
-        "subjects": [
-          "humanoid"
-        ],
-        "entries": [
-          {
-            "subject": "humanoid",
-            "skills": [
-              "society"
-            ]
-          }
-        ]
-      },
-      "languagesText": "Common",
-      "recallKnowledgeText": "DC 15 (Society)",
-      "items": "Shovel, Gravedigger's Garb (Functions as Leather Armor), [Lantern (Bull's Eye)](/item/lantern-bull-s-eye-player-core), Religious Symbol (Wooden) of Pharasma, [Oil (1 pint)](/item/oil-1-pint-player-core) (2)",
-      "traitLinks": [
-        {
-          "label": "human",
-          "slug": "human"
-        },
-        {
-          "label": "humanoid",
-          "slug": "humanoid"
-        }
-      ],
-      "loreSkills": [
-        {
-          "name": "Graveyard Lore",
-          "value": 4
-        }
-      ],
-      "itemEntries": [
-        {
-          "name": "Shovel"
-        },
-        {
-          "name": "Gravedigger's Garb (Functions as Leather Armor)"
-        },
-        {
-          "name": "Lantern (Bull's Eye)",
-          "reference": "/item/lantern-bull-s-eye-player-core"
-        },
-        {
-          "name": "Religious Symbol (Wooden) of Pharasma"
-        },
-        {
-          "name": "Oil (1 pint)",
-          "reference": "/item/oil-1-pint-player-core",
-          "quantity": 2
-        }
-      ],
-      "skillsEditor": {
-        "skills": {
-          "athletics": 7,
-          "religion": 5,
-          "stealth": 4
-        },
-        "loreSkills": [
-          {
-            "name": "Graveyard Lore",
-            "value": 4
-          }
-        ]
-      },
-      "resistanceEntries": [
-        {
-          "type": "void",
-          "value": 2
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "npc-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "human",
-      "humanoid",
-      "npc-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "NPC Core",
-        "page": 70
+        "page": 18
       }
     ],
     "modifiers": [],
@@ -28404,7 +26083,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 56
+        "page": 55
       }
     ],
     "modifiers": [],
@@ -28625,7 +26304,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 10
+        "page": 9
       }
     ],
     "modifiers": [],
@@ -28767,7 +26446,7 @@
       },
       "languagesText": "Common",
       "recallKnowledgeText": "DC 15 (Society)",
-      "items": "[Dueling Pistol](/item/dueling-pistol-guns-and-gears-remastered) (2), Artisan's Toolkit (Gunsmithing)",
+      "items": "Dueling Pistol (2), Artisan's Toolkit (Gunsmithing)",
       "traitLinks": [
         {
           "label": "human",
@@ -28787,7 +26466,6 @@
       "itemEntries": [
         {
           "name": "Dueling Pistol",
-          "reference": "/item/dueling-pistol-guns-and-gears-remastered",
           "quantity": 2
         },
         {
@@ -28822,7 +26500,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 43
+        "page": 42
       }
     ],
     "modifiers": [],
@@ -29464,7 +27142,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 191
+        "page": 190
       }
     ],
     "modifiers": [],
@@ -29735,7 +27413,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 192
+        "page": 191
       }
     ],
     "modifiers": [],
@@ -30346,7 +28024,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 112
+        "page": 111
       }
     ],
     "modifiers": [],
@@ -30535,7 +28213,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 96
       }
     ],
     "modifiers": [],
@@ -30747,237 +28426,6 @@
       {
         "name": "NPC Core",
         "page": 92
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "45EA42BC-9DB8-5FB3-94C6-940B58220AE7",
-    "kind": "Creature",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Hellknight Cavalry Brigade",
-    "slug": "hellknight-cavalry-brigade-npc-core",
-    "descr": "",
-    "data": {
-      "level": 8,
-      "rarity": "common",
-      "size": "gargantuan",
-      "traits": [
-        "animal",
-        "human",
-        "humanoid",
-        "troop"
-      ],
-      "attributes": {
-        "str": 7,
-        "dex": 1,
-        "con": 4,
-        "int": 2,
-        "wis": 2,
-        "cha": 3
-      },
-      "perception": 16,
-      "ac": {
-        "value": 27,
-        "details": ""
-      },
-      "hp": {
-        "value": 135,
-        "details": "troop defenses"
-      },
-      "saves": {
-        "fortitude": 18,
-        "reflex": 13,
-        "will": 16
-      },
-      "skills": {
-        "acrobatics": 13,
-        "athletics": 18,
-        "intimidation": 17,
-        "religion": 12,
-        "society": 12
-      },
-      "languages": [
-        "common",
-        "diabolic"
-      ],
-      "senses": "",
-      "immunities": [],
-      "weaknesses": {
-        "area-damage": 8,
-        "splash-damage": 8
-      },
-      "resistances": {
-        "mental": 5,
-        "slashing": 5
-      },
-      "movement": {
-        "walk": 40,
-        "other": "trailblazing stride, troop movement"
-      },
-      "attacks": [],
-      "abilities": {
-        "interaction": [],
-        "defensive": [
-          {
-            "name": "Mounted Troop",
-            "text": "Effects that target only animals or only humanoids might not work on the Hellknight cavalry brigade, subject to the GM's discretion.",
-            "traits": [],
-            "description": "Effects that target only animals or only humanoids might not work on the Hellknight cavalry brigade, subject to the GM's discretion."
-          },
-          {
-            "name": "Troop Defenses",
-            "text": "**Thresholds** 90 (3 segments), 45 (2 segments)",
-            "traits": [],
-            "reference": "/action/troop-defenses-npc-core",
-            "description": "**Thresholds** 90 (3 segments), 45 (2 segments)"
-          },
-          {
-            "name": "Troop Movement",
-            "text": "",
-            "traits": [],
-            "reference": "/action/troop-movement-npc-core",
-            "description": ""
-          }
-        ],
-        "offensive": [
-          {
-            "name": "Arrow Volley",
-            "text": "The Hellknights draw or reload their longbows, then launch a ranged attack in the form of a volley. This volley is a 10-foot burst within 100 feet that deals 3d8 piercing damage (basic Reflex DC 23 save). When the troop is reduced to 2 or fewer segments, this area decreases to a 5-foot burst.",
-            "traits": [],
-            "actions": "two",
-            "description": "The Hellknights draw or reload their longbows, then launch a ranged attack in the form of a volley. This volley is a 10-foot burst within 100 feet that deals 3d8 piercing damage (basic Reflex DC 23 save). When the troop is reduced to 2 or fewer segments, this area decreases to a 5-foot burst."
-          },
-          {
-            "name": "Lance Charge",
-            "text": "The brigade Strides twice with a +10-foot circumstance bonus to its Speed. If it moves at least 10 feet, the brigade deals 3d8+14 piercing damage with a basic Reflex DC 26 save to each enemy in a 10-foot emanation at the end of its movement.",
-            "traits": [],
-            "actions": "three",
-            "description": "The brigade Strides twice with a +10-foot circumstance bonus to its Speed. If it moves at least 10 feet, the brigade deals 3d8+14 piercing damage with a basic Reflex DC 26 save to each enemy in a 10-foot emanation at the end of its movement."
-          },
-          {
-            "name": "Stab from the Saddle",
-            "text": "1 to 3\n\n**Frequency** once per round; **Effect** The brigade engages in a coordinated lance attack against each enemy in a 10-foot emanation with a basic Reflex DC 23 save. The damage depends on the number of actions.\n\n1 1d6+3 piercing damage\n\n2 2d6+10 piercing damage\n\n3 3d6+14 piercing damage",
-            "traits": [],
-            "actions": "one",
-            "effect": "The brigade engages in a coordinated lance attack against each enemy in a 10-foot emanation with a basic Reflex DC 23 save. The damage depends on the number of actions.\n\n1 1d6+3 piercing damage\n\n2 2d6+10 piercing damage\n\n3 3d6+14 piercing damage",
-            "description": "1 to 3\n\n**Frequency** once per round"
-          },
-          {
-            "name": "Trailblazing Stride",
-            "text": "While moving on land, the Hellknight cavalry brigade ignores difficult terrain.",
-            "traits": [],
-            "description": "While moving on land, the Hellknight cavalry brigade ignores difficult terrain."
-          }
-        ]
-      },
-      "recallKnowledge": {
-        "dc": 24,
-        "skills": [
-          "nature",
-          "society"
-        ],
-        "subjects": [
-          "animal",
-          "humanoid"
-        ],
-        "entries": [
-          {
-            "subject": "animal",
-            "skills": [
-              "nature"
-            ]
-          },
-          {
-            "subject": "humanoid",
-            "skills": [
-              "society"
-            ]
-          }
-        ]
-      },
-      "languagesText": "Common, Diabolic",
-      "recallKnowledgeText": "DC 24 (Nature, Society)",
-      "traitLinks": [
-        {
-          "label": "animal",
-          "slug": "animal"
-        },
-        {
-          "label": "human",
-          "slug": "human"
-        },
-        {
-          "label": "humanoid",
-          "slug": "humanoid"
-        },
-        {
-          "label": "troop",
-          "slug": "troop"
-        }
-      ],
-      "loreSkills": [
-        {
-          "name": "Hell Lore",
-          "value": 12
-        }
-      ],
-      "skillsEditor": {
-        "skills": {
-          "acrobatics": 13,
-          "athletics": 18,
-          "intimidation": 17,
-          "religion": 12,
-          "society": 12
-        },
-        "loreSkills": [
-          {
-            "name": "Hell Lore",
-            "value": 12
-          }
-        ]
-      },
-      "weaknessEntries": [
-        {
-          "type": "area-damage",
-          "value": 8
-        },
-        {
-          "type": "splash-damage",
-          "value": 8
-        }
-      ],
-      "resistanceEntries": [
-        {
-          "type": "mental",
-          "value": 5
-        },
-        {
-          "type": "slashing",
-          "value": 5
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "npc-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "animal",
-      "human",
-      "humanoid",
-      "npc-core",
-      "remaster",
-      "troop"
-    ],
-    "sources": [
-      {
-        "name": "NPC Core",
-        "page": 94
       }
     ],
     "modifiers": [],
@@ -31229,506 +28677,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "E7CAD75D-6C2D-50B9-B224-99060BE603DC",
-    "kind": "Creature",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "High Priest of Pharasma",
-    "slug": "high-priest-of-pharasma-npc-core",
-    "descr": "",
-    "data": {
-      "level": 9,
-      "rarity": "common",
-      "size": "medium",
-      "traits": [
-        "human",
-        "humanoid"
-      ],
-      "attributes": {
-        "str": 1,
-        "dex": 2,
-        "con": -1,
-        "int": 3,
-        "wis": 5,
-        "cha": 4
-      },
-      "perception": 20,
-      "ac": {
-        "value": 26,
-        "details": ""
-      },
-      "hp": {
-        "value": 150,
-        "details": ""
-      },
-      "saves": {
-        "fortitude": 16,
-        "reflex": 17,
-        "will": 21
-      },
-      "skills": {
-        "diplomacy": 25,
-        "intimidation": 17,
-        "medicine": 18,
-        "performance": 17,
-        "religion": 26
-      },
-      "languages": [
-        "common",
-        "requian"
-      ],
-      "senses": "",
-      "immunities": [],
-      "weaknesses": {},
-      "resistances": {},
-      "movement": {
-        "walk": 25
-      },
-      "attacks": [
-        {
-          "name": "Dagger",
-          "type": "melee",
-          "actions": "one",
-          "attack": 18,
-          "traits": [
-            "agile",
-            "finesse",
-            "magical",
-            "versatile-s"
-          ],
-          "damage": "2d4+7 piercing; 1d10 spirit"
-        },
-        {
-          "name": "Dagger",
-          "type": "ranged",
-          "actions": "one",
-          "attack": 17,
-          "traits": [
-            "agile",
-            "magical",
-            "thrown-10",
-            "versatile-s"
-          ],
-          "damage": "2d4+7 piercing; 1d10 spirit"
-        },
-        {
-          "name": "Fist",
-          "type": "melee",
-          "actions": "one",
-          "attack": 17,
-          "traits": [
-            "agile",
-            "finesse",
-            "nonlethal"
-          ],
-          "damage": "1d4+7 bludgeoning; 1d10 spirit"
-        },
-        {
-          "name": "Hand Crossbow",
-          "type": "ranged",
-          "actions": "one",
-          "attack": 17,
-          "traits": [
-            "reload-1",
-            "range-increment-60"
-          ],
-          "damage": "1d6+7 piercing; 1d10 spirit"
-        }
-      ],
-      "abilities": {
-        "interaction": [
-          {
-            "name": "Religious Specialist",
-            "text": "For encounters involving religious debates, church politics, and conflicts of doctrine, the high priest is a 13th-level challenge.",
-            "traits": [],
-            "description": "For encounters involving religious debates, church politics, and conflicts of doctrine, the high priest is a 13th-level challenge."
-          },
-          {
-            "name": "Steward of the Faithful",
-            "text": "30 feet.\n\nEach ally in the aura who worships Pharasma gains resistance 5 to void and a +1 status bonus to Will saves, Diplomacy checks, and Medicine checks.",
-            "traits": [
-              "aura",
-              "divine",
-              "vitality"
-            ],
-            "description": "30 feet.\n\nEach ally in the aura who worships Pharasma gains resistance 5 to void and a +1 status bonus to Will saves, Diplomacy checks, and Medicine checks."
-          }
-        ],
-        "defensive": [
-          {
-            "name": "Unshakable Faith",
-            "text": "During a religious debate, clash of church politics, or similar conflict, the high priest gains a +4 circumstance bonus to Perception check to [Sense Motive](/action/sense-motive-player-core) and to their Perception DC against attempt to [Lie](/action/lie-player-core) to them.",
-            "traits": [],
-            "description": "During a religious debate, clash of church politics, or similar conflict, the high priest gains a +4 circumstance bonus to Perception check to [Sense Motive](/action/sense-motive-player-core) and to their Perception DC against attempt to [Lie](/action/lie-player-core) to them."
-          }
-        ],
-        "offensive": [
-          {
-            "name": "Healing Hands",
-            "text": "When the high priest casts [Heal](/spell/heal-player-core), they roll d10s instead of d8s.",
-            "traits": [],
-            "description": "When the high priest casts [Heal](/spell/heal-player-core), they roll d10s instead of d8s."
-          },
-          {
-            "name": "Restorative Channel",
-            "text": "The high priest can sacrifice one prepared [Heal](/spell/heal-player-core) spell to instead cast [Cleanse Affliction](/spell/cleanse-affliction-player-core), [Clear Mind](/spell/clear-mind-player-core), [Sound Body](/spell/sound-body-player-core), or [Sure Footing](/spell/sure-footing-player-core) at the same spell rank.",
-            "traits": [],
-            "description": "The high priest can sacrifice one prepared [Heal](/spell/heal-player-core) spell to instead cast [Cleanse Affliction](/spell/cleanse-affliction-player-core), [Clear Mind](/spell/clear-mind-player-core), [Sound Body](/spell/sound-body-player-core), or [Sure Footing](/spell/sure-footing-player-core) at the same spell rank."
-          }
-        ]
-      },
-      "recallKnowledge": {
-        "dc": 26,
-        "skills": [
-          "society"
-        ],
-        "subjects": [
-          "humanoid"
-        ],
-        "entries": [
-          {
-            "subject": "humanoid",
-            "skills": [
-              "society"
-            ]
-          }
-        ]
-      },
-      "languagesText": "Common, Requian",
-      "recallKnowledgeText": "DC 26 (Society)",
-      "items": "[Dagger](/item/dagger-player-core), [Hand Crossbow](/item/hand-crossbow-player-core), [Holy Water](/item/holy-water-gm-core) (4), [Healer's Toolkit](/item/healer-s-toolkit-player-core), Religious Symbol of Pharasma, Religious Text of Pharasma, Scroll of Cleanse Affliction (Rank 4)",
-      "traitLinks": [
-        {
-          "label": "human",
-          "slug": "human"
-        },
-        {
-          "label": "humanoid",
-          "slug": "humanoid"
-        }
-      ],
-      "loreSkills": [
-        {
-          "name": "Boneyard Lore",
-          "value": 27
-        }
-      ],
-      "spellcasting": [
-        {
-          "name": "Divine Prepared Spells",
-          "spellGroups": [
-            {
-              "label": "5th (7 slots)",
-              "spells": [
-                {
-                  "name": "Breath of Life",
-                  "rank": 5,
-                  "reference": "/spell/breath-of-life-player-core"
-                },
-                {
-                  "name": "Heal",
-                  "rank": 5,
-                  "reference": "/spell/heal-player-core",
-                  "details": "×5"
-                },
-                {
-                  "name": "Vision of Death",
-                  "rank": 5,
-                  "reference": "/spell/vision-of-death-player-core"
-                }
-              ]
-            },
-            {
-              "label": "4th (3 slots)",
-              "spells": [
-                {
-                  "name": "Holy Light",
-                  "rank": 4,
-                  "reference": "/spell/holy-light-player-core",
-                  "details": "×2"
-                },
-                {
-                  "name": "Vital Beacon",
-                  "rank": 4,
-                  "reference": "/spell/vital-beacon-player-core"
-                }
-              ]
-            },
-            {
-              "label": "3rd (3 slots)",
-              "spells": [
-                {
-                  "name": "Fear",
-                  "rank": 3,
-                  "reference": "/spell/fear-player-core"
-                },
-                {
-                  "name": "Ghostly Weapon",
-                  "rank": 3,
-                  "reference": "/spell/ghostly-weapon-player-core"
-                },
-                {
-                  "name": "Heroism",
-                  "rank": 3,
-                  "reference": "/spell/heroism-player-core"
-                }
-              ]
-            },
-            {
-              "label": "2nd (3 slots)",
-              "spells": [
-                {
-                  "name": "Augury",
-                  "rank": 2,
-                  "reference": "/spell/augury-player-core"
-                },
-                {
-                  "name": "Darkvision",
-                  "rank": 2,
-                  "reference": "/spell/darkvision-player-core"
-                },
-                {
-                  "name": "Status",
-                  "rank": 2,
-                  "reference": "/spell/status-player-core"
-                }
-              ]
-            },
-            {
-              "label": "1st (3 slots)",
-              "spells": [
-                {
-                  "name": "Command",
-                  "rank": 1,
-                  "reference": "/spell/command-player-core"
-                },
-                {
-                  "name": "Mindlink",
-                  "rank": 1,
-                  "reference": "/spell/mindlink-player-core"
-                },
-                {
-                  "name": "Spirit Link",
-                  "rank": 1,
-                  "reference": "/spell/spirit-link-player-core"
-                }
-              ]
-            },
-            {
-              "label": "Cantrips (5th)",
-              "spells": [
-                {
-                  "name": "Daze",
-                  "rank": 5,
-                  "reference": "/spell/daze-player-core"
-                },
-                {
-                  "name": "Detect Magic",
-                  "rank": 5,
-                  "reference": "/spell/detect-magic-player-core"
-                },
-                {
-                  "name": "Message",
-                  "rank": 5,
-                  "reference": "/spell/message-player-core"
-                },
-                {
-                  "name": "Read Aura",
-                  "rank": 5,
-                  "reference": "/spell/read-aura-player-core"
-                },
-                {
-                  "name": "Vitality Lash",
-                  "rank": 5,
-                  "reference": "/spell/vitality-lash-player-core"
-                }
-              ]
-            }
-          ],
-          "spellDC": 28,
-          "spellAttack": 20
-        },
-        {
-          "name": "Cleric Domain Spells",
-          "spellGroups": [
-            {
-              "label": "Focus Spells (5th)",
-              "spells": [
-                {
-                  "name": "Eradicate Undeath",
-                  "rank": 5,
-                  "reference": "/spell/eradicate-undeath-player-core"
-                },
-                {
-                  "name": "Death's Call",
-                  "rank": 5,
-                  "reference": "/spell/death-s-call-player-core"
-                }
-              ]
-            }
-          ],
-          "spellDC": 28,
-          "spellAttack": 20,
-          "focusPoints": 2
-        }
-      ],
-      "rituals": {
-        "type": "Rituals",
-        "ritualGroups": [
-          {
-            "label": "5th",
-            "rituals": [
-              {
-                "name": "Resurrect",
-                "rank": 5,
-                "reference": "/ritual/resurrect-player-core"
-              }
-            ]
-          },
-          {
-            "label": "4th",
-            "rituals": [
-              {
-                "name": "Atone",
-                "rank": 4,
-                "reference": "/ritual/atone-player-core"
-              },
-              {
-                "name": "Rest Eternal",
-                "rank": 4,
-                "reference": "/ritual/rest-eternal-player-core-2"
-              }
-            ]
-          },
-          {
-            "label": "2nd",
-            "rituals": [
-              {
-                "name": "Consecrate",
-                "rank": 2,
-                "reference": "/ritual/consecrate-player-core"
-              },
-              {
-                "name": "Heartbond",
-                "rank": 2,
-                "reference": "/ritual/heartbond-player-core-2"
-              }
-            ]
-          }
-        ]
-      },
-      "itemEntries": [
-        {
-          "name": "Dagger",
-          "reference": "/item/dagger-player-core"
-        },
-        {
-          "name": "Hand Crossbow",
-          "reference": "/item/hand-crossbow-player-core"
-        },
-        {
-          "name": "Holy Water",
-          "reference": "/item/holy-water-gm-core",
-          "quantity": 4
-        },
-        {
-          "name": "Healer's Toolkit",
-          "reference": "/item/healer-s-toolkit-player-core"
-        },
-        {
-          "name": "Religious Symbol of Pharasma"
-        },
-        {
-          "name": "Religious Text of Pharasma"
-        },
-        {
-          "name": "Scroll of Cleanse Affliction (Rank 4)"
-        }
-      ],
-      "skillsEditor": {
-        "skills": {
-          "diplomacy": 25,
-          "intimidation": 17,
-          "medicine": 18,
-          "performance": 17,
-          "religion": 26
-        },
-        "loreSkills": [
-          {
-            "name": "Boneyard Lore",
-            "value": 27
-          }
-        ]
-      },
-      "ritualcasting": [
-        {
-          "type": "Rituals",
-          "ritualGroups": [
-            {
-              "label": "5th",
-              "rituals": [
-                {
-                  "name": "Resurrect",
-                  "rank": 5,
-                  "reference": "/ritual/resurrect-player-core"
-                }
-              ]
-            },
-            {
-              "label": "4th",
-              "rituals": [
-                {
-                  "name": "Atone",
-                  "rank": 4,
-                  "reference": "/ritual/atone-player-core"
-                },
-                {
-                  "name": "Rest Eternal",
-                  "rank": 4,
-                  "reference": "/ritual/rest-eternal-player-core-2"
-                }
-              ]
-            },
-            {
-              "label": "2nd",
-              "rituals": [
-                {
-                  "name": "Consecrate",
-                  "rank": 2,
-                  "reference": "/ritual/consecrate-player-core"
-                },
-                {
-                  "name": "Heartbond",
-                  "rank": 2,
-                  "reference": "/ritual/heartbond-player-core-2"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "npc-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "human",
-      "humanoid",
-      "npc-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "NPC Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "B2EC5A62-A988-585B-B60E-8CE10E48DA34",
     "kind": "Creature",
     "system": "pf2e",
@@ -31957,7 +28905,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 80
+        "page": 79
       }
     ],
     "modifiers": [],
@@ -32379,7 +29327,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 195
+        "page": 194
       }
     ],
     "modifiers": [],
@@ -32581,7 +29529,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 196
+        "page": 195
       }
     ],
     "modifiers": [],
@@ -32877,8 +29825,7 @@
             "rituals": [
               {
                 "name": "Reincarnate",
-                "rank": 3,
-                "reference": "/ritual/reincarnate-player-core-2"
+                "rank": 3
               }
             ]
           }
@@ -32921,8 +29868,7 @@
               "rituals": [
                 {
                   "name": "Reincarnate",
-                  "rank": 3,
-                  "reference": "/ritual/reincarnate-player-core-2"
+                  "rank": 3
                 }
               ]
             }
@@ -32944,7 +29890,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 64
+        "page": 63
       }
     ],
     "modifiers": [],
@@ -33168,7 +30114,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 58
+        "page": 57
       }
     ],
     "modifiers": [],
@@ -33700,7 +30646,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 120
+        "page": 119
       }
     ],
     "modifiers": [],
@@ -33918,7 +30864,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 69
       }
     ],
     "modifiers": [],
@@ -34117,7 +31064,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 113
+        "page": 112
       }
     ],
     "modifiers": [],
@@ -34327,7 +31274,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 159
+        "page": 158
       }
     ],
     "modifiers": [],
@@ -34550,7 +31497,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 206
+        "page": 205
       }
     ],
     "modifiers": [],
@@ -34986,7 +31933,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 212
       }
     ],
     "modifiers": [],
@@ -35190,7 +32138,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 108
       }
     ],
     "modifiers": [],
@@ -35278,9 +32227,9 @@
           },
           {
             "name": "Power Source",
-            "text": "Juggernaut armor requires a power source built into the armor—such as a steam boiler, Stasian coil, or alchemical reservoir. This determines a damage type—cold, electricity, fire, or poison—for certain abilities.",
+            "text": "Juggernaut armor requires a power source built into the armor—such as a steam boiler or alchemical reservoir. This determines a damage type—cold, electricity, fire, or poison—for certain abilities.",
             "traits": [],
-            "description": "Juggernaut armor requires a power source built into the armor—such as a steam boiler, Stasian coil, or alchemical reservoir. This determines a damage type—cold, electricity, fire, or poison—for certain abilities."
+            "description": "Juggernaut armor requires a power source built into the armor—such as a steam boiler or alchemical reservoir. This determines a damage type—cold, electricity, fire, or poison—for certain abilities."
           }
         ],
         "defensive": [
@@ -35412,7 +32361,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 50
+        "page": 49
       }
     ],
     "modifiers": [],
@@ -35649,7 +32598,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 126
+        "page": 125
       }
     ],
     "modifiers": [],
@@ -35871,7 +32820,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 198
+        "page": 197
       }
     ],
     "modifiers": [],
@@ -36077,7 +33026,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 196
       }
     ],
     "modifiers": [],
@@ -36530,7 +33480,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 200
+        "page": 199
       }
     ],
     "modifiers": [],
@@ -36935,7 +33885,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 199
+        "page": 198
       }
     ],
     "modifiers": [],
@@ -37136,7 +34086,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 173
+        "page": 172
       }
     ],
     "modifiers": [],
@@ -37320,7 +34270,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 21
       }
     ],
     "modifiers": [],
@@ -37523,7 +34474,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 138
       }
     ],
     "modifiers": [],
@@ -37713,7 +34665,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 92
+        "page": 91
       }
     ],
     "modifiers": [],
@@ -37916,7 +34868,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 20
+        "page": 19
       }
     ],
     "modifiers": [],
@@ -38118,7 +35070,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 62
+        "page": 61
       }
     ],
     "modifiers": [],
@@ -38379,7 +35331,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 174
+        "page": 173
       }
     ],
     "modifiers": [],
@@ -39246,7 +36198,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 85
+        "page": 84
       }
     ],
     "modifiers": [],
@@ -39769,7 +36721,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 73
+        "page": 72
       }
     ],
     "modifiers": [],
@@ -40008,7 +36960,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 24
+        "page": 23
       }
     ],
     "modifiers": [],
@@ -40345,7 +37297,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 157
+        "page": 156
       }
     ],
     "modifiers": [],
@@ -40532,7 +37484,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 110
+        "page": 109
       }
     ],
     "modifiers": [],
@@ -40732,7 +37684,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 42
       }
     ],
     "modifiers": [],
@@ -40923,7 +37876,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 84
       }
     ],
     "modifiers": [],
@@ -41107,7 +38061,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 8
       }
     ],
     "modifiers": [],
@@ -41695,7 +38650,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 68
       }
     ],
     "modifiers": [],
@@ -42081,7 +39037,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 102
+        "page": 101
       }
     ],
     "modifiers": [],
@@ -42254,7 +39210,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 74
+        "page": 73
       }
     ],
     "modifiers": [],
@@ -42483,7 +39439,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 84
+        "page": 83
       }
     ],
     "modifiers": [],
@@ -42731,7 +39687,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 134
+        "page": 133
       }
     ],
     "modifiers": [],
@@ -43007,7 +39963,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 56
+        "page": 55
       }
     ],
     "modifiers": [],
@@ -43156,7 +40112,7 @@
       },
       "languagesText": "Common",
       "recallKnowledgeText": "DC 18 (Society)",
-      "items": "[Flintlock Musket](/item/flintlock-musket-guns-and-gears-remastered), [Rapier](/item/rapier-player-core), [Leather Armor](/item/leather-armor-player-core)",
+      "items": "Flintlock Musket, [Rapier](/item/rapier-player-core), [Leather Armor](/item/leather-armor-player-core)",
       "traitLinks": [
         {
           "label": "human",
@@ -43169,8 +40125,7 @@
       ],
       "itemEntries": [
         {
-          "name": "Flintlock Musket",
-          "reference": "/item/flintlock-musket-guns-and-gears-remastered"
+          "name": "Flintlock Musket"
         },
         {
           "name": "Rapier",
@@ -43207,7 +40162,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 78
+        "page": 77
       }
     ],
     "modifiers": [],
@@ -43398,7 +40353,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 54
+        "page": 53
       }
     ],
     "modifiers": [],
@@ -43832,7 +40787,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 100
+        "page": 99
       }
     ],
     "modifiers": [],
@@ -44029,7 +40984,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 13
       }
     ],
     "modifiers": [],
@@ -44131,9 +41087,9 @@
         "defensive": [
           {
             "name": "Idée Fixe",
-            "text": "Nothing gets between the obsessive researcher and their subject. If the obsessive researcher is targeted by a spell or ability with a Will save that would prompt them to give up, ignore, or divert course from the subject of their Narrow Lore (for example, using a [Suggestion](/spell/suggestion-player-core) to get a specialist in Jistkan artificing to give up a construct part), then the obsessive researcher can use their Narrow Lore skill in place of their Will save.",
+            "text": "Nothing gets between the obsessive researcher and their subject. If the obsessive researcher is targeted by a spell or ability with a Will save that would prompt them to give up, ignore, or divert course from the subject of their Narrow Lore (for example, using a [Suggestion](/spell/suggestion-player-core) to get a specialist in artificing to give up a construct part), then the obsessive researcher can use their Narrow Lore skill in place of their Will save.",
             "traits": [],
-            "description": "Nothing gets between the obsessive researcher and their subject. If the obsessive researcher is targeted by a spell or ability with a Will save that would prompt them to give up, ignore, or divert course from the subject of their Narrow Lore (for example, using a [Suggestion](/spell/suggestion-player-core) to get a specialist in Jistkan artificing to give up a construct part), then the obsessive researcher can use their Narrow Lore skill in place of their Will save."
+            "description": "Nothing gets between the obsessive researcher and their subject. If the obsessive researcher is targeted by a spell or ability with a Will save that would prompt them to give up, ignore, or divert course from the subject of their Narrow Lore (for example, using a [Suggestion](/spell/suggestion-player-core) to get a specialist in artificing to give up a construct part), then the obsessive researcher can use their Narrow Lore skill in place of their Will save."
           }
         ],
         "offensive": [
@@ -44238,7 +41194,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 138
       }
     ],
     "modifiers": [],
@@ -44681,7 +41638,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 206
       }
     ],
     "modifiers": [],
@@ -45095,7 +42053,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 207
       }
     ],
     "modifiers": [],
@@ -45820,7 +42779,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 15
+        "page": 14
       }
     ],
     "modifiers": [],
@@ -45986,7 +42945,7 @@
       },
       "languagesText": "Common",
       "recallKnowledgeText": "DC 32 (Society)",
-      "items": "[Dueling Pistol](/item/dueling-pistol-guns-and-gears-remastered) (2), [Obsidian Goggles](/item/obsidian-goggles-gm-core)",
+      "items": "Dueling Pistol (2), [Obsidian Goggles](/item/obsidian-goggles-gm-core)",
       "traitLinks": [
         {
           "label": "human",
@@ -46018,7 +42977,6 @@
       "itemEntries": [
         {
           "name": "Dueling Pistol",
-          "reference": "/item/dueling-pistol-guns-and-gears-remastered",
           "quantity": 2
         },
         {
@@ -46461,8 +43419,7 @@
             "rituals": [
               {
                 "name": "Resurrect",
-                "rank": 5,
-                "reference": "/ritual/resurrect-player-core"
+                "rank": 5
               }
             ]
           }
@@ -46506,8 +43463,7 @@
               "rituals": [
                 {
                   "name": "Resurrect",
-                  "rank": 5,
-                  "reference": "/ritual/resurrect-player-core"
+                  "rank": 5
                 }
               ]
             }
@@ -46530,217 +43486,6 @@
       {
         "name": "NPC Core",
         "page": 64
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "9B66CA2B-1182-5DE6-967C-953924296CED",
-    "kind": "Creature",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Penitent of Calistria",
-    "slug": "penitent-of-calistria-npc-core",
-    "descr": "",
-    "data": {
-      "level": 0,
-      "rarity": "common",
-      "size": "medium",
-      "traits": [
-        "human",
-        "humanoid"
-      ],
-      "attributes": {
-        "str": 2,
-        "dex": 1,
-        "con": 2,
-        "int": 0,
-        "wis": 2,
-        "cha": 1
-      },
-      "perception": 4,
-      "ac": {
-        "value": 15,
-        "details": ""
-      },
-      "hp": {
-        "value": 18,
-        "details": ""
-      },
-      "saves": {
-        "fortitude": 6,
-        "reflex": 5,
-        "will": 6
-      },
-      "skills": {
-        "athletics": 6,
-        "deception": 5,
-        "intimidation": 3,
-        "religion": 4
-      },
-      "languages": [
-        "common"
-      ],
-      "senses": "",
-      "immunities": [],
-      "weaknesses": {},
-      "resistances": {},
-      "movement": {
-        "walk": 25
-      },
-      "attacks": [
-        {
-          "name": "Whip",
-          "type": "melee",
-          "actions": "one",
-          "attack": 6,
-          "traits": [
-            "disarm",
-            "nonlethal",
-            "reach",
-            "trip"
-          ],
-          "damage": "1d4+2 slashing"
-        },
-        {
-          "name": "Dagger",
-          "type": "melee",
-          "actions": "one",
-          "attack": 6,
-          "traits": [
-            "agile",
-            "versatile-s"
-          ],
-          "damage": "1d4+2 piercing"
-        },
-        {
-          "name": "Dagger",
-          "type": "ranged",
-          "actions": "one",
-          "attack": 5,
-          "traits": [
-            "agile",
-            "thrown-10",
-            "versatile-s"
-          ],
-          "damage": "1d4+2 piercing"
-        },
-        {
-          "name": "Fist",
-          "type": "melee",
-          "actions": "one",
-          "attack": 6,
-          "traits": [
-            "agile",
-            "nonlethal"
-          ],
-          "damage": "1d4+2 bludgeoning"
-        }
-      ],
-      "abilities": {
-        "interaction": [],
-        "defensive": [],
-        "offensive": [
-          {
-            "name": "Agonizing Drive",
-            "text": "The penitent ignores the penalty to attack rolls from being [Frightened](/condition/frightened-player-core) and gains a status bonus to damage rolls equal to their frightened value.",
-            "traits": [],
-            "description": "The penitent ignores the penalty to attack rolls from being [Frightened](/condition/frightened-player-core) and gains a status bonus to damage rolls equal to their frightened value."
-          },
-          {
-            "name": "Repentant Defiance",
-            "text": "The penitent Strikes, then increases their own [Frightened](/condition/frightened-player-core) value by 2 and deals 3 slashing damage to themselves, bypassing resistance. The penitent then gains resistance 3 to physical damage until the start of their next turn.",
-            "traits": [],
-            "actions": "two",
-            "description": "The penitent Strikes, then increases their own [Frightened](/condition/frightened-player-core) value by 2 and deals 3 slashing damage to themselves, bypassing resistance. The penitent then gains resistance 3 to physical damage until the start of their next turn."
-          }
-        ]
-      },
-      "recallKnowledge": {
-        "dc": 14,
-        "skills": [
-          "society"
-        ],
-        "subjects": [
-          "humanoid"
-        ],
-        "entries": [
-          {
-            "subject": "humanoid",
-            "skills": [
-              "society"
-            ]
-          }
-        ]
-      },
-      "languagesText": "Common",
-      "recallKnowledgeText": "DC 14 (Society)",
-      "items": "[Dagger](/item/dagger-player-core), [Whip](/item/whip-player-core), [Explorer's Clothing](/item/explorer-s-clothing-player-core), Religious Symbol of Calistria",
-      "traitLinks": [
-        {
-          "label": "human",
-          "slug": "human"
-        },
-        {
-          "label": "humanoid",
-          "slug": "humanoid"
-        }
-      ],
-      "loreSkills": [
-        {
-          "name": "Calistria Lore",
-          "value": 6
-        }
-      ],
-      "itemEntries": [
-        {
-          "name": "Dagger",
-          "reference": "/item/dagger-player-core"
-        },
-        {
-          "name": "Whip",
-          "reference": "/item/whip-player-core"
-        },
-        {
-          "name": "Explorer's Clothing",
-          "reference": "/item/explorer-s-clothing-player-core"
-        },
-        {
-          "name": "Religious Symbol of Calistria"
-        }
-      ],
-      "skillsEditor": {
-        "skills": {
-          "athletics": 6,
-          "deception": 5,
-          "intimidation": 3,
-          "religion": 4
-        },
-        "loreSkills": [
-          {
-            "name": "Calistria Lore",
-            "value": 6
-          }
-        ]
-      }
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "npc-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "human",
-      "humanoid",
-      "npc-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "NPC Core",
-        "page": 28
       }
     ],
     "modifiers": [],
@@ -46925,7 +43670,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 92
+        "page": 91
       }
     ],
     "modifiers": [],
@@ -47106,195 +43851,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "20C93ABB-2FB9-5582-A82D-09C1BEA44DDB",
-    "kind": "Creature",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Pilgrim of Irori",
-    "slug": "pilgrim-of-irori-npc-core",
-    "descr": "",
-    "data": {
-      "level": -1,
-      "rarity": "common",
-      "size": "medium",
-      "traits": [
-        "human",
-        "humanoid"
-      ],
-      "attributes": {
-        "str": 1,
-        "dex": 0,
-        "con": 2,
-        "int": 0,
-        "wis": 3,
-        "cha": 1
-      },
-      "perception": 5,
-      "ac": {
-        "value": 14,
-        "details": ""
-      },
-      "hp": {
-        "value": 9,
-        "details": ""
-      },
-      "saves": {
-        "fortitude": 4,
-        "reflex": 4,
-        "will": 7
-      },
-      "skills": {
-        "athletics": 5,
-        "religion": 5,
-        "society": 4,
-        "survival": 5
-      },
-      "languages": [
-        "common"
-      ],
-      "senses": "",
-      "immunities": [],
-      "weaknesses": {},
-      "resistances": {},
-      "movement": {
-        "walk": 25
-      },
-      "attacks": [
-        {
-          "name": "Staff",
-          "type": "melee",
-          "actions": "one",
-          "attack": 5,
-          "traits": [
-            "two-hand-d8"
-          ],
-          "damage": "1d4+1 bludgeoning"
-        },
-        {
-          "name": "Fist",
-          "type": "melee",
-          "actions": "one",
-          "attack": 5,
-          "traits": [
-            "agile",
-            "nonlethal"
-          ],
-          "damage": "1d6+1 bludgeoning"
-        },
-        {
-          "name": "Rock",
-          "type": "ranged",
-          "actions": "one",
-          "attack": 4,
-          "traits": [
-            "thrown-10"
-          ],
-          "damage": "1d4+1 bludgeoning"
-        }
-      ],
-      "abilities": {
-        "interaction": [
-          {
-            "name": "Ambulatory Oration",
-            "text": "Creatures that engage in conversation with the pilgrim gain a +1 circumstance bonus to all [Recall Knowledge](/action/recall-knowledge-player-core) checks and [Gather Information](/action/gather-information-player-core) checks for 4 hours related to any topics discussed with the pilgrim.",
-            "traits": [],
-            "description": "Creatures that engage in conversation with the pilgrim gain a +1 circumstance bonus to all [Recall Knowledge](/action/recall-knowledge-player-core) checks and [Gather Information](/action/gather-information-player-core) checks for 4 hours related to any topics discussed with the pilgrim."
-          },
-          {
-            "name": "Path of the Faithful",
-            "text": "The pilgrim can use their Religion modifier instead of their Diplomacy modifier to Gather Information or Make An Impression as long as the pilgrim includes their religious teachings.",
-            "traits": [],
-            "description": "The pilgrim can use their Religion modifier instead of their Diplomacy modifier to Gather Information or Make An Impression as long as the pilgrim includes their religious teachings."
-          }
-        ],
-        "defensive": [],
-        "offensive": []
-      },
-      "recallKnowledge": {
-        "dc": 13,
-        "skills": [
-          "society"
-        ],
-        "subjects": [
-          "humanoid"
-        ],
-        "entries": [
-          {
-            "subject": "humanoid",
-            "skills": [
-              "society"
-            ]
-          }
-        ]
-      },
-      "languagesText": "Common",
-      "recallKnowledgeText": "DC 13 (Society)",
-      "items": "Walking Stick (Functions as a Staff), [Explorer's Clothing](/item/explorer-s-clothing-player-core), Religious Symbol of Irori",
-      "traitLinks": [
-        {
-          "label": "human",
-          "slug": "human"
-        },
-        {
-          "label": "humanoid",
-          "slug": "humanoid"
-        }
-      ],
-      "loreSkills": [
-        {
-          "name": "Irori Lore",
-          "value": 6
-        }
-      ],
-      "itemEntries": [
-        {
-          "name": "Walking Stick (Functions as a Staff)"
-        },
-        {
-          "name": "Explorer's Clothing",
-          "reference": "/item/explorer-s-clothing-player-core"
-        },
-        {
-          "name": "Religious Symbol of Irori"
-        }
-      ],
-      "skillsEditor": {
-        "skills": {
-          "athletics": 5,
-          "religion": 5,
-          "society": 4,
-          "survival": 5
-        },
-        "loreSkills": [
-          {
-            "name": "Irori Lore",
-            "value": 6
-          }
-        ]
-      }
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "npc-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "human",
-      "humanoid",
-      "npc-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 60
       }
     ],
     "modifiers": [],
@@ -47510,7 +44068,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 148
+        "page": 147
       }
     ],
     "modifiers": [],
@@ -48014,7 +44572,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 54
+        "page": 53
       }
     ],
     "modifiers": [],
@@ -48222,334 +44780,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 77
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "0B50C7AD-D1BB-518D-AD5A-F672568D4D33",
-    "kind": "Creature",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Priest of Sarenrae",
-    "slug": "priest-of-sarenrae-npc-core",
-    "descr": "",
-    "data": {
-      "level": 6,
-      "rarity": "common",
-      "size": "medium",
-      "traits": [
-        "holy",
-        "human",
-        "humanoid"
-      ],
-      "attributes": {
-        "str": 3,
-        "dex": 3,
-        "con": 1,
-        "int": 0,
-        "wis": 4,
-        "cha": 2
-      },
-      "perception": 14,
-      "ac": {
-        "value": 21,
-        "details": ""
-      },
-      "hp": {
-        "value": 80,
-        "details": ""
-      },
-      "saves": {
-        "fortitude": 11,
-        "reflex": 13,
-        "will": 16
-      },
-      "skills": {
-        "diplomacy": 12,
-        "medicine": 14,
-        "religion": 14,
-        "society": 11,
-        "survival": 12
-      },
-      "languages": [
-        "common"
-      ],
-      "senses": "",
-      "immunities": [],
-      "weaknesses": {},
-      "resistances": {},
-      "movement": {
-        "walk": 25
-      },
-      "attacks": [
-        {
-          "name": "Scimitar",
-          "type": "melee",
-          "actions": "one",
-          "attack": 14,
-          "traits": [
-            "forceful",
-            "magical",
-            "sweep"
-          ],
-          "damage": "1d6+8 slashing"
-        },
-        {
-          "name": "Fist",
-          "type": "melee",
-          "actions": "one",
-          "attack": 13,
-          "traits": [
-            "agile",
-            "nonlethal"
-          ],
-          "damage": "1d4+8 bludgeoning"
-        }
-      ],
-      "abilities": {
-        "interaction": [],
-        "defensive": [],
-        "offensive": [
-          {
-            "name": "Healing Hands",
-            "text": "When the priest casts [Heal](/spell/heal-player-core), they roll d10s instead of d8s.",
-            "traits": [],
-            "description": "When the priest casts [Heal](/spell/heal-player-core), they roll d10s instead of d8s."
-          },
-          {
-            "name": "Steady Spellcasting",
-            "text": "If another creature's reaction disrupts the priest's [spellcasting](/action/spellcasting-player-core) action, the priest attempts a Flat DC 15. If the priest succeeds, their action isn't disrupted.",
-            "traits": [],
-            "description": "If another creature's reaction disrupts the priest's [spellcasting](/action/spellcasting-player-core) action, the priest attempts a Flat DC 15. If the priest succeeds, their action isn't disrupted."
-          }
-        ]
-      },
-      "recallKnowledge": {
-        "dc": 22,
-        "skills": [
-          "society"
-        ],
-        "subjects": [
-          "humanoid"
-        ],
-        "entries": [
-          {
-            "subject": "humanoid",
-            "skills": [
-              "society"
-            ]
-          }
-        ]
-      },
-      "languagesText": "Common",
-      "recallKnowledgeText": "DC 22 (Society)",
-      "sanctification": "holy",
-      "items": "[Scimitar](/item/scimitar-player-core), Religious Symbol of Sarenrae",
-      "traitLinks": [
-        {
-          "label": "holy",
-          "slug": "holy"
-        },
-        {
-          "label": "human",
-          "slug": "human"
-        },
-        {
-          "label": "humanoid",
-          "slug": "humanoid"
-        }
-      ],
-      "spellcasting": [
-        {
-          "name": "Divine Prepared Spells",
-          "spellGroups": [
-            {
-              "label": "3rd (8 slots)",
-              "spells": [
-                {
-                  "name": "Fireball",
-                  "rank": 3,
-                  "reference": "/spell/fireball-player-core"
-                },
-                {
-                  "name": "Heal",
-                  "rank": 3,
-                  "reference": "/spell/heal-player-core",
-                  "details": "×5"
-                },
-                {
-                  "name": "Holy Light",
-                  "rank": 3,
-                  "reference": "/spell/holy-light-player-core",
-                  "details": "×2"
-                }
-              ]
-            },
-            {
-              "label": "2nd (3 slots)",
-              "spells": [
-                {
-                  "name": "Resist Energy",
-                  "rank": 2,
-                  "reference": "/spell/resist-energy-player-core"
-                },
-                {
-                  "name": "Revealing Light",
-                  "rank": 2,
-                  "reference": "/spell/revealing-light-player-core"
-                },
-                {
-                  "name": "Spiritual Armament",
-                  "rank": 2,
-                  "reference": "/spell/spiritual-armament-player-core"
-                }
-              ]
-            },
-            {
-              "label": "1st (3 slots)",
-              "spells": [
-                {
-                  "name": "Breathe Fire",
-                  "rank": 1,
-                  "reference": "/spell/breathe-fire-player-core"
-                },
-                {
-                  "name": "Infuse Vitality",
-                  "rank": 1,
-                  "reference": "/spell/infuse-vitality-player-core"
-                },
-                {
-                  "name": "Spirit Link",
-                  "rank": 1,
-                  "reference": "/spell/spirit-link-player-core"
-                }
-              ]
-            },
-            {
-              "label": "Cantrips (3rd)",
-              "spells": [
-                {
-                  "name": "Detect Magic",
-                  "rank": 3,
-                  "reference": "/spell/detect-magic-player-core"
-                },
-                {
-                  "name": "Divine Lance",
-                  "rank": 3,
-                  "reference": "/spell/divine-lance-player-core"
-                },
-                {
-                  "name": "Light",
-                  "rank": 3,
-                  "reference": "/spell/light-player-core"
-                },
-                {
-                  "name": "Read Aura",
-                  "rank": 3,
-                  "reference": "/spell/read-aura-player-core"
-                },
-                {
-                  "name": "Vitality Lash",
-                  "rank": 3,
-                  "reference": "/spell/vitality-lash-player-core"
-                }
-              ]
-            }
-          ],
-          "spellDC": 24,
-          "spellAttack": 16
-        },
-        {
-          "name": "Cleric Domain Spells",
-          "spellGroups": [
-            {
-              "label": "Focus Spells (3rd)",
-              "spells": [
-                {
-                  "name": "Dazzling Flash",
-                  "rank": 3,
-                  "reference": "/spell/dazzling-flash-player-core"
-                }
-              ]
-            }
-          ],
-          "spellDC": 24,
-          "spellAttack": 16,
-          "focusPoints": 1
-        }
-      ],
-      "rituals": {
-        "type": "Rituals",
-        "ritualGroups": [
-          {
-            "label": "2nd",
-            "rituals": [
-              {
-                "name": "Consecrate",
-                "rank": 2,
-                "reference": "/ritual/consecrate-player-core"
-              }
-            ]
-          }
-        ]
-      },
-      "itemEntries": [
-        {
-          "name": "Scimitar",
-          "reference": "/item/scimitar-player-core"
-        },
-        {
-          "name": "Religious Symbol of Sarenrae"
-        }
-      ],
-      "skillsEditor": {
-        "skills": {
-          "diplomacy": 12,
-          "medicine": 14,
-          "religion": 14,
-          "society": 11,
-          "survival": 12
-        },
-        "loreSkills": []
-      },
-      "ritualcasting": [
-        {
-          "type": "Rituals",
-          "ritualGroups": [
-            {
-              "label": "2nd",
-              "rituals": [
-                {
-                  "name": "Consecrate",
-                  "rank": 2,
-                  "reference": "/ritual/consecrate-player-core"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "npc-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "holy",
-      "human",
-      "humanoid",
-      "npc-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "NPC Core",
-        "page": 32
+        "page": 76
       }
     ],
     "modifiers": [],
@@ -48750,7 +44981,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 111
+        "page": 110
       }
     ],
     "modifiers": [],
@@ -48927,7 +45158,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 42
+        "page": 41
       }
     ],
     "modifiers": [],
@@ -49262,7 +45493,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 155
+        "page": 154
       }
     ],
     "modifiers": [],
@@ -49603,7 +45834,8 @@
       "skillsEditor": {
         "skills": {},
         "loreSkills": []
-      }
+      },
+      "hardness": 5
     },
     "attributes": {
       "remaster": true,
@@ -49616,7 +45848,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 129
       }
     ],
     "modifiers": [],
@@ -49803,7 +46036,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 130
+        "page": 129
       }
     ],
     "modifiers": [],
@@ -50093,7 +46326,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 36
+        "page": 35
       }
     ],
     "modifiers": [],
@@ -50421,7 +46654,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 183
       }
     ],
     "modifiers": [],
@@ -50859,7 +47093,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 147
+        "page": 146
       }
     ],
     "modifiers": [],
@@ -51012,7 +47246,7 @@
       },
       "languagesText": "Common",
       "recallKnowledgeText": "DC 24 (Society)",
-      "items": "Heavy Wrench (Functions as a Mace), [Alchemist's Fire (Moderate)](/item/alchemist-s-fire-moderate-gm-core) (4), [Slide Pistol](/item/slide-pistol-guns-and-gears-remastered), Flight Suit (Functions as Leather Armor), Artisan's Toolkit (Rocketry)",
+      "items": "Heavy Wrench (Functions as a Mace), [Alchemist's Fire (Moderate)](/item/alchemist-s-fire-moderate-gm-core) (4), Slide Pistol, Flight Suit (Functions as Leather Armor), Artisan's Toolkit (Rocketry)",
       "traitLinks": [
         {
           "label": "human",
@@ -51039,8 +47273,7 @@
           "quantity": 4
         },
         {
-          "name": "Slide Pistol",
-          "reference": "/item/slide-pistol-guns-and-gears-remastered"
+          "name": "Slide Pistol"
         },
         {
           "name": "Flight Suit (Functions as Leather Armor)"
@@ -51077,7 +47310,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 48
+        "page": 47
       }
     ],
     "modifiers": [],
@@ -51297,7 +47530,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 200
       }
     ],
     "modifiers": [],
@@ -51502,7 +47736,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 20
+        "page": 19
       }
     ],
     "modifiers": [],
@@ -51641,7 +47875,7 @@
       },
       "languagesText": "Common",
       "recallKnowledgeText": "DC 20 (Society)",
-      "items": "[Dueling Pistol](/item/dueling-pistol-guns-and-gears-remastered), [Shortsword](/item/shortsword-player-core), [Clothing (Fine)](/item/clothing-fine-player-core), Signet Ring",
+      "items": "Dueling Pistol, [Shortsword](/item/shortsword-player-core), [Clothing (Fine)](/item/clothing-fine-player-core), Signet Ring",
       "traitLinks": [
         {
           "label": "human",
@@ -51660,8 +47894,7 @@
       ],
       "itemEntries": [
         {
-          "name": "Dueling Pistol",
-          "reference": "/item/dueling-pistol-guns-and-gears-remastered"
+          "name": "Dueling Pistol"
         },
         {
           "name": "Shortsword",
@@ -51703,7 +47936,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 78
+        "page": 77
       }
     ],
     "modifiers": [],
@@ -51948,7 +48181,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 154
+        "page": 153
       }
     ],
     "modifiers": [],
@@ -52136,7 +48369,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 142
+        "page": 141
       }
     ],
     "modifiers": [],
@@ -52335,7 +48568,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 66
       }
     ],
     "modifiers": [],
@@ -52566,7 +48800,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 149
       }
     ],
     "modifiers": [],
@@ -52876,7 +49111,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 32
+        "page": 31
       }
     ],
     "modifiers": [],
@@ -53329,7 +49564,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 134
       }
     ],
     "modifiers": [],
@@ -53531,7 +49767,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 10
+        "page": 9
       }
     ],
     "modifiers": [],
@@ -53703,7 +49939,7 @@
       },
       "languagesText": "Common",
       "recallKnowledgeText": "DC 20 (Society)",
-      "items": "[Dagger](/item/dagger-player-core), [Arquebus](/item/arquebus-guns-and-gears-remastered), [Silencer](/item/silencer-guns-and-gears-remastered) (4)",
+      "items": "[Dagger](/item/dagger-player-core), Arquebus, [Silencer](/item/silencer-guns-and-gears-remastered) (4)",
       "traitLinks": [
         {
           "label": "human",
@@ -53720,8 +49956,7 @@
           "reference": "/item/dagger-player-core"
         },
         {
-          "name": "Arquebus",
-          "reference": "/item/arquebus-guns-and-gears-remastered"
+          "name": "Arquebus"
         },
         {
           "name": "Silencer",
@@ -54122,7 +50357,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 104
+        "page": 103
       }
     ],
     "modifiers": [],
@@ -54422,7 +50657,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 174
       }
     ],
     "modifiers": [],
@@ -54659,7 +50895,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 16
+        "page": 15
       }
     ],
     "modifiers": [],
@@ -54877,7 +51113,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 90
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -55116,7 +51352,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 126
+        "page": 125
       }
     ],
     "modifiers": [],
@@ -55311,7 +51547,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 150
+        "page": 149
       }
     ],
     "modifiers": [],
@@ -55511,7 +51747,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 62
+        "page": 61
       }
     ],
     "modifiers": [],
@@ -55985,7 +52221,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 109
       }
     ],
     "modifiers": [],
@@ -56179,7 +52416,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 139
       }
     ],
     "modifiers": [],
@@ -56793,7 +53031,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 214
+        "page": 213
       }
     ],
     "modifiers": [],
@@ -57127,7 +53365,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 64
+        "page": 63
       }
     ],
     "modifiers": [],
@@ -57529,7 +53767,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 152
       }
     ],
     "modifiers": [],
@@ -57738,7 +53977,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 57
+        "page": 56
       }
     ],
     "modifiers": [],
@@ -57950,7 +54189,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 63
+        "page": 62
       }
     ],
     "modifiers": [],
@@ -58169,7 +54408,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 53
+        "page": 52
       }
     ],
     "modifiers": [],
@@ -58566,7 +54805,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 46
+        "page": 45
       }
     ],
     "modifiers": [],
@@ -58955,7 +55194,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 219
+        "page": 218
       }
     ],
     "modifiers": [],
@@ -59154,384 +55393,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 128
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "8E54BD30-B59B-586A-B510-1ED65A4BF9B1",
-    "kind": "Creature",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Traveling Priest of Desna",
-    "slug": "traveling-priest-of-desna-npc-core",
-    "descr": "",
-    "data": {
-      "level": 9,
-      "rarity": "common",
-      "size": "medium",
-      "traits": [
-        "human",
-        "humanoid"
-      ],
-      "attributes": {
-        "str": 2,
-        "dex": 4,
-        "con": 1,
-        "int": 1,
-        "wis": 4,
-        "cha": 2
-      },
-      "perception": 19,
-      "ac": {
-        "value": 27,
-        "details": ""
-      },
-      "hp": {
-        "value": 140,
-        "details": ""
-      },
-      "saves": {
-        "fortitude": 16,
-        "reflex": 19,
-        "will": 19
-      },
-      "skills": {
-        "acrobatics": 17,
-        "diplomacy": 17,
-        "religion": 21,
-        "society": 16,
-        "survival": 19
-      },
-      "languages": [
-        "common",
-        "elven",
-        "empyrean"
-      ],
-      "senses": "",
-      "immunities": [],
-      "weaknesses": {},
-      "resistances": {},
-      "movement": {
-        "walk": 30
-      },
-      "attacks": [
-        {
-          "name": "Starknife",
-          "type": "melee",
-          "actions": "one",
-          "attack": 20,
-          "traits": [
-            "agile",
-            "deadly-d6",
-            "finesse",
-            "magical",
-            "versatile-s"
-          ],
-          "damage": "2d4+8 piercing"
-        },
-        {
-          "name": "Starknife",
-          "type": "ranged",
-          "actions": "one",
-          "attack": 20,
-          "traits": [
-            "agile",
-            "deadly-d6",
-            "magical",
-            "thrown-20",
-            "versatile-s"
-          ],
-          "damage": "2d4+8 piercing"
-        },
-        {
-          "name": "Fist",
-          "type": "melee",
-          "actions": "one",
-          "attack": 19,
-          "traits": [
-            "agile",
-            "finesse",
-            "nonlethal"
-          ],
-          "damage": "1d4+8 bludgeoning"
-        }
-      ],
-      "abilities": {
-        "interaction": [
-          {
-            "name": "Path of the Faithful",
-            "text": "The pilgrim can evangelize their religious teachings to use their Religion modifier instead of Diplomacy to Gather Information or Make An Impression.",
-            "traits": [],
-            "description": "The pilgrim can evangelize their religious teachings to use their Religion modifier instead of Diplomacy to Gather Information or Make An Impression."
-          },
-          {
-            "name": "Traveler's Lesson",
-            "text": "Creatures that engage in conversation with the traveling priest gain a +2 circumstance bonus to all [Recall Knowledge](/action/recall-knowledge-player-core) checks and [Gather Information](/action/gather-information-player-core) checks for 4 hours related to any topics discussed with the traveling priest.",
-            "traits": [],
-            "description": "Creatures that engage in conversation with the traveling priest gain a +2 circumstance bonus to all [Recall Knowledge](/action/recall-knowledge-player-core) checks and [Gather Information](/action/gather-information-player-core) checks for 4 hours related to any topics discussed with the traveling priest."
-          }
-        ],
-        "defensive": [
-          {
-            "name": "Messenger's Amnesty",
-            "text": "A traveling priest with a message to deliver is continually protected by a DC 25 [Sanctuary](/spell/sanctuary-player-core) spell. If the traveling priest breaks the *sanctuary*, the effect returns if the traveling priest ceases hostility for 10 minutes.",
-            "traits": [
-              "divine"
-            ],
-            "description": "A traveling priest with a message to deliver is continually protected by a DC 25 [Sanctuary](/spell/sanctuary-player-core) spell. If the traveling priest breaks the *sanctuary*, the effect returns if the traveling priest ceases hostility for 10 minutes."
-          }
-        ],
-        "offensive": [
-          {
-            "name": "Blessing of Travel",
-            "text": "If the traveling priest takes an action with the [move](/trait/move) trait, their Strikes deal an extra 2d8 spirit damage until the end of their turn.",
-            "traits": [],
-            "description": "If the traveling priest takes an action with the [move](/trait/move) trait, their Strikes deal an extra 2d8 spirit damage until the end of their turn."
-          },
-          {
-            "name": "Zealous Rush",
-            "text": "**Trigger** The traveling priest casts a spell that takes 1 or more actions and affects only them; **Effect** The traveling priest Strides up to 10 feet, or up to their full Speed if the triggering spell took 2 actions or more to cast.",
-            "traits": [],
-            "actions": "reaction",
-            "effect": "The traveling priest Strides up to 10 feet, or up to their full Speed if the triggering spell took 2 actions or more to cast.",
-            "trigger": "The traveling priest casts a spell that takes 1 or more actions and affects only them",
-            "triggerBeforeDescription": true,
-            "description": ""
-          }
-        ]
-      },
-      "recallKnowledge": {
-        "dc": 26,
-        "skills": [
-          "society"
-        ],
-        "subjects": [
-          "humanoid"
-        ],
-        "entries": [
-          {
-            "subject": "humanoid",
-            "skills": [
-              "society"
-            ]
-          }
-        ]
-      },
-      "languagesText": "Common, Elven, Empyrean",
-      "recallKnowledgeText": "DC 26 (Society)",
-      "items": "[Starknife](/item/starknife-player-core), [Shining Symbol](/item/shining-symbol-gm-core)",
-      "traitLinks": [
-        {
-          "label": "human",
-          "slug": "human"
-        },
-        {
-          "label": "humanoid",
-          "slug": "humanoid"
-        }
-      ],
-      "spellcasting": [
-        {
-          "name": "Divine Prepared Spells",
-          "spellGroups": [
-            {
-              "label": "5th (7 slots)",
-              "spells": [
-                {
-                  "name": "Heal",
-                  "rank": 5,
-                  "reference": "/spell/heal-player-core",
-                  "details": "×5"
-                },
-                {
-                  "name": "Translocate",
-                  "rank": 5,
-                  "reference": "/spell/translocate-player-core"
-                },
-                {
-                  "name": "Sending",
-                  "rank": 5,
-                  "reference": "/spell/sending-player-core"
-                }
-              ]
-            },
-            {
-              "label": "4th (3 slots)",
-              "spells": [
-                {
-                  "name": "Sleep",
-                  "rank": 4,
-                  "reference": "/spell/sleep-player-core"
-                },
-                {
-                  "name": "Spiritual Armament",
-                  "rank": 4,
-                  "reference": "/spell/spiritual-armament-player-core"
-                },
-                {
-                  "name": "Unfettered Movement",
-                  "rank": 4,
-                  "reference": "/spell/unfettered-movement-player-core"
-                }
-              ]
-            },
-            {
-              "label": "3rd (3 slots)",
-              "spells": [
-                {
-                  "name": "Dream Message",
-                  "rank": 3,
-                  "reference": "/spell/dream-message-player-core"
-                },
-                {
-                  "name": "Holy Light",
-                  "rank": 3,
-                  "reference": "/spell/holy-light-player-core"
-                },
-                {
-                  "name": "Safe Passage",
-                  "rank": 3,
-                  "reference": "/spell/safe-passage-player-core"
-                }
-              ]
-            },
-            {
-              "label": "2nd (3 slots)",
-              "spells": [
-                {
-                  "name": "Create Food",
-                  "rank": 2,
-                  "reference": "/spell/create-food-player-core"
-                },
-                {
-                  "name": "Environmental Endurance",
-                  "rank": 2,
-                  "reference": "/spell/environmental-endurance-player-core"
-                },
-                {
-                  "name": "Silence",
-                  "rank": 2,
-                  "reference": "/spell/silence-player-core"
-                }
-              ]
-            },
-            {
-              "label": "1st (3 slots)",
-              "spells": [
-                {
-                  "name": "Alarm",
-                  "rank": 1,
-                  "reference": "/spell/alarm-player-core"
-                },
-                {
-                  "name": "Create Water",
-                  "rank": 1,
-                  "reference": "/spell/create-water-player-core"
-                },
-                {
-                  "name": "Ventriloquism",
-                  "rank": 1,
-                  "reference": "/spell/ventriloquism-player-core"
-                }
-              ]
-            },
-            {
-              "label": "Cantrips (5th)",
-              "spells": [
-                {
-                  "name": "Detect Magic",
-                  "rank": 5,
-                  "reference": "/spell/detect-magic-player-core"
-                },
-                {
-                  "name": "Divine Lance",
-                  "rank": 5,
-                  "reference": "/spell/divine-lance-player-core"
-                },
-                {
-                  "name": "Know the Way",
-                  "rank": 5,
-                  "reference": "/spell/know-the-way-player-core"
-                },
-                {
-                  "name": "Light",
-                  "rank": 5,
-                  "reference": "/spell/light-player-core"
-                },
-                {
-                  "name": "Read Aura",
-                  "rank": 5,
-                  "reference": "/spell/read-aura-player-core"
-                }
-              ]
-            }
-          ],
-          "spellDC": 27,
-          "spellAttack": 19
-        },
-        {
-          "name": "Cleric Domain Spells",
-          "spellGroups": [
-            {
-              "label": "Focus Spells (5th)",
-              "spells": [
-                {
-                  "name": "Traveler's Transit",
-                  "rank": 5,
-                  "reference": "/spell/traveler-s-transit-player-core"
-                },
-                {
-                  "name": "Agile Feet",
-                  "rank": 5,
-                  "reference": "/spell/agile-feet-player-core"
-                }
-              ]
-            }
-          ],
-          "spellDC": 27,
-          "spellAttack": 19,
-          "focusPoints": 2
-        }
-      ],
-      "itemEntries": [
-        {
-          "name": "Starknife",
-          "reference": "/item/starknife-player-core"
-        },
-        {
-          "name": "Shining Symbol",
-          "reference": "/item/shining-symbol-gm-core"
-        }
-      ],
-      "skillsEditor": {
-        "skills": {
-          "acrobatics": 17,
-          "diplomacy": 17,
-          "religion": 21,
-          "society": 16,
-          "survival": 19
-        },
-        "loreSkills": []
-      }
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "npc-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "human",
-      "humanoid",
-      "npc-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "NPC Core"
+        "page": 127
       }
     ],
     "modifiers": [],
@@ -59925,7 +55787,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 136
+        "page": 135
       }
     ],
     "modifiers": [],
@@ -60144,7 +56006,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 214
       }
     ],
     "modifiers": [],
@@ -60357,7 +56220,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 215
       }
     ],
     "modifiers": [],
@@ -60571,7 +56435,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 215
+        "page": 214
       }
     ],
     "modifiers": [],
@@ -60876,7 +56740,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 127
       }
     ],
     "modifiers": [],
@@ -61115,7 +56980,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 200
       }
     ],
     "modifiers": [],
@@ -61328,7 +57194,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 211
+        "page": 210
       }
     ],
     "modifiers": [],
@@ -61482,7 +57348,7 @@
       },
       "languagesText": "Common",
       "recallKnowledgeText": "DC 20 (Society)",
-      "items": "[Dueling Pistol](/item/dueling-pistol-guns-and-gears-remastered) (2), [Sap](/item/sap-player-core), [Scale Mail](/item/scale-mail-player-core), Badge",
+      "items": "Dueling Pistol (2), [Sap](/item/sap-player-core), [Scale Mail](/item/scale-mail-player-core), Badge",
       "traitLinks": [
         {
           "label": "human",
@@ -61501,7 +57367,6 @@
       "itemEntries": [
         {
           "name": "Dueling Pistol",
-          "reference": "/item/dueling-pistol-guns-and-gears-remastered",
           "quantity": 2
         },
         {
@@ -61541,7 +57406,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 79
+        "page": 78
       }
     ],
     "modifiers": [],
@@ -61715,7 +57580,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 40
       }
     ],
     "modifiers": [],
@@ -61910,7 +57776,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 72
+        "page": 71
       }
     ],
     "modifiers": [],
@@ -62147,7 +58013,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 15
       }
     ],
     "modifiers": [],
@@ -62517,7 +58384,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 118
+        "page": 117
       }
     ],
     "modifiers": [],
@@ -62768,7 +58635,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 162
+        "page": 161
       }
     ],
     "modifiers": [],
@@ -63002,7 +58869,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 114
+        "page": 113
       }
     ],
     "modifiers": [],
@@ -63298,7 +59165,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 116
+        "page": 115
       }
     ],
     "modifiers": [],
@@ -63741,7 +59608,7 @@
       },
       "languagesText": "Common",
       "recallKnowledgeText": "DC 29 (Society)",
-      "items": "[Flintlock Musket](/item/flintlock-musket-guns-and-gears-remastered), [Longsword](/item/longsword-player-core), [Studded Leather Armor](/item/studded-leather-armor-player-core), [Lifting Belt](/item/lifting-belt-gm-core), [Healing Potion (Moderate)](/item/healing-potion-moderate-gm-core), Fear Gem (Affixed), Emerald Grasshopper (Affixed), [Dragon Turtle Scale](/item/dragon-turtle-scale-gm-core), [Effervescent Ampoule](/item/effervescent-ampoule-gm-core), [Iron Cube](/item/iron-cube-gm-core), [Feather Step Stone](/item/feather-step-stone-gm-core), Crimefighting Pouches (Function as Sleeves of Storage)",
+      "items": "Flintlock Musket, [Longsword](/item/longsword-player-core), [Studded Leather Armor](/item/studded-leather-armor-player-core), [Lifting Belt](/item/lifting-belt-gm-core), [Healing Potion (Moderate)](/item/healing-potion-moderate-gm-core), Fear Gem (Affixed), Emerald Grasshopper (Affixed), [Dragon Turtle Scale](/item/dragon-turtle-scale-gm-core), [Effervescent Ampoule](/item/effervescent-ampoule-gm-core), [Iron Cube](/item/iron-cube-gm-core), [Feather Step Stone](/item/feather-step-stone-gm-core), Crimefighting Pouches (Function as Sleeves of Storage)",
       "traitLinks": [
         {
           "label": "human",
@@ -63754,8 +59621,7 @@
       ],
       "itemEntries": [
         {
-          "name": "Flintlock Musket",
-          "reference": "/item/flintlock-musket-guns-and-gears-remastered"
+          "name": "Flintlock Musket"
         },
         {
           "name": "Longsword",
@@ -63824,7 +59690,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 160
       }
     ],
     "modifiers": [],
@@ -64038,7 +59905,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 180
+        "page": 179
       }
     ],
     "modifiers": [],
@@ -64263,7 +60130,8 @@
     ],
     "sources": [
       {
-        "name": "NPC Core"
+        "name": "NPC Core",
+        "page": 57
       }
     ],
     "modifiers": [],
@@ -64662,306 +60530,7 @@
     "sources": [
       {
         "name": "NPC Core",
-        "page": 164
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "FD072BBE-661A-5961-8A7C-977CB0DD4F50",
-    "kind": "Creature",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Zealot of Asmodeus",
-    "slug": "zealot-of-asmodeus-npc-core",
-    "descr": "",
-    "data": {
-      "level": 4,
-      "rarity": "common",
-      "size": "medium",
-      "traits": [
-        "human",
-        "humanoid",
-        "unholy"
-      ],
-      "attributes": {
-        "str": 4,
-        "dex": 1,
-        "con": 1,
-        "int": 0,
-        "wis": 3,
-        "cha": 2
-      },
-      "perception": 9,
-      "ac": {
-        "value": 22,
-        "details": "(24 with shield raised)"
-      },
-      "hp": {
-        "value": 60,
-        "details": ""
-      },
-      "saves": {
-        "fortitude": 9,
-        "reflex": 7,
-        "will": 11
-      },
-      "skills": {
-        "athletics": 9,
-        "deception": 10,
-        "intimidation": 10,
-        "religion": 12,
-        "society": 7
-      },
-      "languages": [
-        "common"
-      ],
-      "senses": "",
-      "immunities": [],
-      "weaknesses": {},
-      "resistances": {},
-      "movement": {
-        "walk": 20
-      },
-      "attacks": [
-        {
-          "name": "Mace",
-          "type": "melee",
-          "actions": "one",
-          "attack": 12,
-          "traits": [
-            "shove"
-          ],
-          "damage": "1d6+4 bludgeoning"
-        },
-        {
-          "name": "Fist",
-          "type": "melee",
-          "actions": "one",
-          "attack": 12,
-          "traits": [
-            "agile",
-            "nonlethal"
-          ],
-          "damage": "1d4+4 bludgeoning"
-        },
-        {
-          "name": "Composite Shortbow",
-          "type": "ranged",
-          "actions": "one",
-          "attack": 9,
-          "traits": [
-            "deadly-d10",
-            "propulsive",
-            "reload-0",
-            "range-increment-60"
-          ],
-          "damage": "1d6+2 piercing"
-        }
-      ],
-      "abilities": {
-        "interaction": [],
-        "defensive": [
-          {
-            "name": "Shield Block",
-            "text": "",
-            "traits": [],
-            "actions": "reaction",
-            "reference": "/action/shield-block-monster-core",
-            "description": ""
-          },
-          {
-            "name": "Swear Vengeance",
-            "text": "**Trigger** A creature the zealot can see damages a follower of Asmodeus other than the zealot; **Effect** The zealot is affected by a [Sure Strike](/spell/sure-strike-player-core) spell. If the zealot makes an attack roll against anyone other than the triggering creature, the *sure strike* ends with no effect.",
-            "traits": [],
-            "actions": "reaction",
-            "effect": "The zealot is affected by a [Sure Strike](/spell/sure-strike-player-core) spell. If the zealot makes an attack roll against anyone other than the triggering creature, the *sure strike* ends with no effect.",
-            "trigger": "A creature the zealot can see damages a follower of Asmodeus other than the zealot",
-            "triggerBeforeDescription": true,
-            "description": ""
-          }
-        ],
-        "offensive": [
-          {
-            "name": "Channel Smite",
-            "text": "**Cost** the zealot expends a [Harm](/spell/harm-player-core) spell; **Effect** The zealot makes a melee [Strike](/action/strike-player-core). If it hits, they damage the target with a 1-action *harm* spell. The target automatically gets a failure (or a critical failure if the Strike was a critical hit). The spell doesn't have the [manipulate](/trait/manipulate) trait when cast this way.",
-            "traits": [
-              "divine"
-            ],
-            "actions": "two",
-            "effect": "The zealot makes a melee [Strike](/action/strike-player-core). If it hits, they damage the target with a 1-action *harm* spell. The target automatically gets a failure (or a critical failure if the Strike was a critical hit). The spell doesn't have the [manipulate](/trait/manipulate) trait when cast this way.",
-            "description": "**Cost** the zealot expends a [Harm](/spell/harm-player-core) spell"
-          },
-          {
-            "name": "Deadly Simplicity",
-            "text": "The zealot deals 1d8 damage with their mace instead of 1d6.",
-            "traits": [],
-            "description": "The zealot deals 1d8 damage with their mace instead of 1d6."
-          }
-        ]
-      },
-      "recallKnowledge": {
-        "dc": 19,
-        "skills": [
-          "society"
-        ],
-        "subjects": [
-          "humanoid"
-        ],
-        "entries": [
-          {
-            "subject": "humanoid",
-            "skills": [
-              "society"
-            ]
-          }
-        ]
-      },
-      "languagesText": "Common",
-      "recallKnowledgeText": "DC 19 (Society)",
-      "sanctification": "unholy",
-      "items": "[Composite Shortbow](/item/composite-shortbow-player-core), [Mace](/item/mace-player-core), [Half Plate](/item/half-plate-player-core)",
-      "traitLinks": [
-        {
-          "label": "human",
-          "slug": "human"
-        },
-        {
-          "label": "humanoid",
-          "slug": "humanoid"
-        },
-        {
-          "label": "unholy",
-          "slug": "unholy"
-        }
-      ],
-      "spellcasting": [
-        {
-          "name": "Divine Prepared Spells",
-          "spellGroups": [
-            {
-              "label": "2nd (7 slots)",
-              "spells": [
-                {
-                  "name": "Cleanse Affliction",
-                  "rank": 2,
-                  "reference": "/spell/cleanse-affliction-player-core"
-                },
-                {
-                  "name": "Harm",
-                  "rank": 2,
-                  "reference": "/spell/harm-player-core",
-                  "details": "×4"
-                },
-                {
-                  "name": "See the Unseen",
-                  "rank": 2,
-                  "reference": "/spell/see-the-unseen-player-core"
-                },
-                {
-                  "name": "Share Life",
-                  "rank": 2,
-                  "reference": "/spell/share-life-player-core"
-                }
-              ]
-            },
-            {
-              "label": "1st (3 slots)",
-              "spells": [
-                {
-                  "name": "Command",
-                  "rank": 1,
-                  "reference": "/spell/command-player-core"
-                },
-                {
-                  "name": "Runic Weapon",
-                  "rank": 1,
-                  "reference": "/spell/runic-weapon-player-core"
-                },
-                {
-                  "name": "Spirit Link",
-                  "rank": 1,
-                  "reference": "/spell/spirit-link-player-core"
-                }
-              ]
-            },
-            {
-              "label": "Cantrips (2nd)",
-              "spells": [
-                {
-                  "name": "Detect Magic",
-                  "rank": 2,
-                  "reference": "/spell/detect-magic-player-core"
-                },
-                {
-                  "name": "Divine Lance",
-                  "rank": 2,
-                  "reference": "/spell/divine-lance-player-core"
-                },
-                {
-                  "name": "Forbidding Ward",
-                  "rank": 2,
-                  "reference": "/spell/forbidding-ward-player-core"
-                },
-                {
-                  "name": "Read Aura",
-                  "rank": 2,
-                  "reference": "/spell/read-aura-player-core"
-                },
-                {
-                  "name": "Sigil",
-                  "rank": 2,
-                  "reference": "/spell/sigil-player-core"
-                }
-              ]
-            }
-          ],
-          "spellDC": 19,
-          "spellAttack": 11
-        }
-      ],
-      "itemEntries": [
-        {
-          "name": "Composite Shortbow",
-          "reference": "/item/composite-shortbow-player-core"
-        },
-        {
-          "name": "Mace",
-          "reference": "/item/mace-player-core"
-        },
-        {
-          "name": "Half Plate",
-          "reference": "/item/half-plate-player-core"
-        }
-      ],
-      "skillsEditor": {
-        "skills": {
-          "athletics": 9,
-          "deception": 10,
-          "intimidation": 10,
-          "religion": 12,
-          "society": 7
-        },
-        "loreSkills": []
-      }
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "npc-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "human",
-      "humanoid",
-      "npc-core",
-      "remaster",
-      "unholy"
-    ],
-    "sources": [
-      {
-        "name": "NPC Core"
+        "page": 163
       }
     ],
     "modifiers": [],

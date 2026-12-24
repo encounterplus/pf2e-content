@@ -488,7 +488,7 @@
     "slug": "adamantine-chunk-gm-core",
     "descr": "Mined from rocks that fell from the heavens, adamantine is one of the hardest metals known. It has a shiny, black appearance, and it is prized for its amazing resiliency and ability to hold an incredibly sharp edge.\n\n## Adamantine Items\n\n| Adamantine Items | Hardness | HP | BT |\n| --- | --- | --- | --- |\n| **Thin Items** | | | |\n| Standard-grade | 10 | 40 | 20 |\n| High-grade | 13 | 52 | 26 |\n| **Items** | | | |\n| Standard-grade | 14 | 56 | 28 |\n| High-grade | 17 | 68 | 34 |\n| **Structure** | | | |\n| Standard-grade | 28 | 112 | 56 |\n| High-grade | 34 | 136 | 68 |",
     "data": {
-      "level": 0,
+      "level": 8,
       "rarity": "uncommon",
       "traits": [
         "precious"
@@ -516,7 +516,8 @@
     ],
     "sources": [
       {
-        "name": "GM Core"
+        "name": "GM Core",
+        "page": 253
       }
     ],
     "modifiers": [],
@@ -532,7 +533,7 @@
     "slug": "adamantine-ingot-gm-core",
     "descr": "Mined from rocks that fell from the heavens, adamantine is one of the hardest metals known. It has a shiny, black appearance, and it is prized for its amazing resiliency and ability to hold an incredibly sharp edge.\n\n## Adamantine Items\n\n| Adamantine Items | Hardness | HP | BT |\n| --- | --- | --- | --- |\n| **Thin Items** | | | |\n| Standard-grade | 10 | 40 | 20 |\n| High-grade | 13 | 52 | 26 |\n| **Items** | | | |\n| Standard-grade | 14 | 56 | 28 |\n| High-grade | 17 | 68 | 34 |\n| **Structure** | | | |\n| Standard-grade | 28 | 112 | 56 |\n| High-grade | 34 | 136 | 68 |",
     "data": {
-      "level": 0,
+      "level": 8,
       "rarity": "uncommon",
       "traits": [
         "precious"
@@ -560,7 +561,8 @@
     ],
     "sources": [
       {
-        "name": "GM Core"
+        "name": "GM Core",
+        "page": 253
       }
     ],
     "modifiers": [],
@@ -3387,7 +3389,7 @@
     "systemVersion": "1.2.10",
     "name": "Astral",
     "slug": "astral-gm-core",
-    "descr": "*Astral* weapons command powerful spiritual energy from the Astral Plane. This rune has the same effects as a *[Ghost Touch](/item/ghost-touch-gm-core)* rune, plus Strikes with it deal an extra 1d6 spirit damage. If used to attack a creature that's possessing another creature, this weapon deals no damage to the possessed creature. On a critical hit against a creature possessing another creature, the possessing creature must succeed at a Will DC 26 save or be expelled and unable to possess a creature for 1d4 rounds.",
+    "descr": "*Astral* weapons command powerful spiritual energy. This rune has the same effects as a *[Ghost Touch](/item/ghost-touch-gm-core)* rune, plus Strikes with it deal an extra 1d6 spirit damage. If used to attack a creature that's possessing another creature, this weapon deals no damage to the possessed creature. On a critical hit against a creature possessing another creature, the possessing creature must succeed at a Will DC 26 save or be expelled and unable to possess a creature for 1d4 rounds.",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -3423,7 +3425,8 @@
     ],
     "sources": [
       {
-        "name": "GM Core"
+        "name": "GM Core",
+        "page": 236
       }
     ],
     "modifiers": [],
@@ -3437,7 +3440,7 @@
     "systemVersion": "1.2.10",
     "name": "Astral (Greater)",
     "slug": "astral-greater-gm-core",
-    "descr": "*[Astral](/item/astral-gm-core)* weapons command powerful spiritual energy from the Astral Plane. This rune has the same effects as a *[Ghost Touch](/item/ghost-touch-gm-core)* rune, plus Strikes with it deal an extra 1d6 spirit damage. If used to attack a creature that's possessing another creature, this weapon deals no damage to the possessed creature. On a critical hit against a creature possessing another creature, the possessing creature must succeed at a Will DC 36 save or be expelled and unable to possess a creature for 1d4 rounds.\n\nSpirit damage dealt by this weapon ignores the target's spirit resistance.",
+    "descr": "*[Astral](/item/astral-gm-core)* weapons command powerful spiritual energy. This rune has the same effects as a *[Ghost Touch](/item/ghost-touch-gm-core)* rune, plus Strikes with it deal an extra 1d6 spirit damage. If used to attack a creature that's possessing another creature, this weapon deals no damage to the possessed creature. On a critical hit against a creature possessing another creature, the possessing creature must succeed at a Will DC 36 save or be expelled and unable to possess a creature for 1d4 rounds.\n\nSpirit damage dealt by this weapon ignores the target's spirit resistance.",
     "data": {
       "level": 15,
       "rarity": "common",
@@ -3473,7 +3476,8 @@
     ],
     "sources": [
       {
-        "name": "GM Core"
+        "name": "GM Core",
+        "page": 236
       }
     ],
     "modifiers": [],
@@ -4574,79 +4578,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "4044F3E6-908E-5891-99EC-AED6C6494226",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Bounty's Light",
-    "slug": "bounty-s-light-gm-core",
-    "descr": "This magical torch that's made up of a bouquet of living summer flowers functions as a *[Staff Of Fire (Greater)](/item/staff-of-fire-greater-gm-core)*. Its light turns on and off with an [Interact](/action/interact-player-core) action.",
-    "data": {
-      "level": 8,
-      "rarity": "unique",
-      "traits": [
-        "fire",
-        "magical",
-        "relic",
-        "staff",
-        "two-hand-d8"
-      ],
-      "category": "weapon",
-      "price": "",
-      "usage": "held-in-one-hand",
-      "bulk": "1",
-      "damage": "1d4 bludgeoning",
-      "hands": "one",
-      "weaponType": "melee",
-      "weaponCategory": "simple",
-      "weaponGroup": "club",
-      "traitLinks": [
-        {
-          "label": "fire",
-          "slug": "fire"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        },
-        {
-          "label": "relic",
-          "slug": "relic"
-        },
-        {
-          "label": "staff",
-          "slug": "staff"
-        },
-        {
-          "label": "two-hand-d8",
-          "slug": "two-hand"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "fire",
-      "gm-core",
-      "magical",
-      "relic",
-      "remaster",
-      "staff",
-      "two-hand-d8"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "440EAEC7-AEC7-56CF-9A88-05BFAEF0D742",
     "kind": "Item",
     "system": "pf2e",
@@ -5325,42 +5256,6 @@
     "systemVersion": "1.2.10",
     "name": "Bronze bowl with wave imagery",
     "slug": "bronze-bowl-with-wave-imagery-gm-core",
-    "descr": "",
-    "data": {
-      "level": 0,
-      "rarity": "common",
-      "traits": [],
-      "category": "other",
-      "price": "4 gp",
-      "usage": "",
-      "bulk": "—",
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "gm-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "9697E1D2-3F9F-57A1-8097-180CCB3FB06E",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Bronze brazier with Asmodean artwork",
-    "slug": "bronze-brazier-with-asmodean-artwork-gm-core",
     "descr": "",
     "data": {
       "level": 0,
@@ -7287,7 +7182,7 @@
     "slug": "cold-iron-chunk-gm-core",
     "descr": "Weapons made from cold iron are deadly to demons and fey alike. Cold iron looks like normal iron but is mined from particularly pure sources and shaped with little or no heat. This process is extremely difficult, especially for high-grade cold iron items.\n\n## Cold Iron Items\n\n| Cold Iron Items | Hardness | HP | BT |\n| --- | --- | --- | --- |\n| **Thin Items** | | | |\n| Low-grade | 5 | 20 | 10 |\n| Standard-grade | 7 | 28 | 14 |\n| High-grade | 10 | 40 | 20 |\n| **Items** | | | |\n| Low-grade | 9 | 36 | 18 |\n| Standard-grade | 11 | 44 | 22 |\n| High-grade | 14 | 56 | 28 |\n| **Structure** | | | |\n| Low-grade | 18 | 72 | 36 |\n| Standard-grade | 22 | 88 | 44 |\n| High-grade | 28 | 112 | 56 |",
     "data": {
-      "level": 0,
+      "level": 2,
       "rarity": "common",
       "traits": [
         "precious"
@@ -7315,7 +7210,8 @@
     ],
     "sources": [
       {
-        "name": "GM Core"
+        "name": "GM Core",
+        "page": 253
       }
     ],
     "modifiers": [],
@@ -7331,7 +7227,7 @@
     "slug": "cold-iron-ingot-gm-core",
     "descr": "Weapons made from cold iron are deadly to demons and fey alike. Cold iron looks like normal iron but is mined from particularly pure sources and shaped with little or no heat. This process is extremely difficult, especially for high-grade cold iron items.\n\n## Cold Iron Items\n\n| Cold Iron Items | Hardness | HP | BT |\n| --- | --- | --- | --- |\n| **Thin Items** | | | |\n| Low-grade | 5 | 20 | 10 |\n| Standard-grade | 7 | 28 | 14 |\n| High-grade | 10 | 40 | 20 |\n| **Items** | | | |\n| Low-grade | 9 | 36 | 18 |\n| Standard-grade | 11 | 44 | 22 |\n| High-grade | 14 | 56 | 28 |\n| **Structure** | | | |\n| Low-grade | 18 | 72 | 36 |\n| Standard-grade | 22 | 88 | 44 |\n| High-grade | 28 | 112 | 56 |",
     "data": {
-      "level": 0,
+      "level": 2,
       "rarity": "common",
       "traits": [
         "precious"
@@ -7359,7 +7255,8 @@
     ],
     "sources": [
       {
-        "name": "GM Core"
+        "name": "GM Core",
+        "page": 253
       }
     ],
     "modifiers": [],
@@ -9325,7 +9222,7 @@
     "slug": "dawnsilver-chunk-gm-core",
     "descr": "Dawnsilver is renowned for its lightness, durability, and effectiveness against a range of creatures including devils and werecreatures. It has the same sheen as silver but a slightly lighter hue. Dawnsilver weapons and armor are treated as if they were silver for the purpose of damaging creatures with weakness to silver. A metal item made of dawnsilver is lighter than one made of iron or steel: the item's Bulk is reduced by 1 (reduced to light Bulk if its normal Bulk is 1, with no effect on an item that normally has light Bulk). The Price of an item made of this material is based on the item's normal Bulk, not its reduced Bulk for being made of dawnsilver, but reduce the Bulk before making any further Bulk adjustments for the size of the item.\n\n## Dawnsilver Items\n\n| Dawnsilver Items | Hardness | HP | BT |\n| --- | --- | --- | --- |\n| **Thin Items** | | | |\n| Standard-grade | 5 | 20 | 10 |\n| High-grade | 8 | 32 | 16 |\n| **Items** | | | |\n| Standard-grade | 9 | 36 | 18 |\n| High-grade | 12 | 48 | 24 |\n| **Structure** | | | |\n| Standard-grade | 18 | 72 | 36 |\n| High-grade | 24 | 96 | 48 |",
     "data": {
-      "level": 0,
+      "level": 8,
       "rarity": "uncommon",
       "traits": [
         "precious"
@@ -9353,7 +9250,8 @@
     ],
     "sources": [
       {
-        "name": "GM Core"
+        "name": "GM Core",
+        "page": 253
       }
     ],
     "modifiers": [],
@@ -9369,7 +9267,7 @@
     "slug": "dawnsilver-ingot-gm-core",
     "descr": "Dawnsilver is renowned for its lightness, durability, and effectiveness against a range of creatures including devils and werecreatures. It has the same sheen as silver but a slightly lighter hue. Dawnsilver weapons and armor are treated as if they were silver for the purpose of damaging creatures with weakness to silver. A metal item made of dawnsilver is lighter than one made of iron or steel: the item's Bulk is reduced by 1 (reduced to light Bulk if its normal Bulk is 1, with no effect on an item that normally has light Bulk). The Price of an item made of this material is based on the item's normal Bulk, not its reduced Bulk for being made of dawnsilver, but reduce the Bulk before making any further Bulk adjustments for the size of the item.\n\n## Dawnsilver Items\n\n| Dawnsilver Items | Hardness | HP | BT |\n| --- | --- | --- | --- |\n| **Thin Items** | | | |\n| Standard-grade | 5 | 20 | 10 |\n| High-grade | 8 | 32 | 16 |\n| **Items** | | | |\n| Standard-grade | 9 | 36 | 18 |\n| High-grade | 12 | 48 | 24 |\n| **Structure** | | | |\n| Standard-grade | 18 | 72 | 36 |\n| High-grade | 24 | 96 | 48 |",
     "data": {
-      "level": 0,
+      "level": 8,
       "rarity": "uncommon",
       "traits": [
         "precious"
@@ -9397,7 +9295,8 @@
     ],
     "sources": [
       {
-        "name": "GM Core"
+        "name": "GM Core",
+        "page": 253
       }
     ],
     "modifiers": [],
@@ -9983,42 +9882,6 @@
       "magical",
       "remaster",
       "talisman"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "5C7E7196-8020-5016-909F-666A8C9FBE4E",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Divine art piece created by Shelyn",
-    "slug": "divine-art-piece-created-by-shelyn-gm-core",
-    "descr": "",
-    "data": {
-      "level": 0,
-      "rarity": "common",
-      "traits": [],
-      "category": "other",
-      "price": "1000 gp",
-      "usage": "",
-      "bulk": "—",
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "gm-core",
-      "remaster"
     ],
     "sources": [
       {
@@ -10785,9 +10648,9 @@
     "systemVersion": "1.2.10",
     "name": "Duskwood Branch",
     "slug": "duskwood-branch-gm-core",
-    "descr": "Duskwood is a very lightweight wood found primarily in old-growth forests in south-central Avistan; it is dark as ebony but has a slight purple tint. A duskwood item's Bulk is reduced by 1 (or to light Bulk if its normal Bulk is 1, with no effect on an item that normally has light Bulk). The Price of an item made of duskwood is based on the item's normal Bulk, not its reduced Bulk for being made of duskwood, but reduce the Bulk before making any further Bulk adjustments for the size of the item.\n\n## Duskwood Items\n\n| Duskwood Items | Hardness | HP | BT |\n| --- | --- | --- | --- |\n| **Thin Items** | | | |\n| Standard-grade | 5 | 20 | 10 |\n| High-grade | 8 | 32 | 16 |\n| **Items** | | | |\n| Standard-grade | 7 | 28 | 14 |\n| High-grade | 10 | 40 | 20 |\n| **Structure** | | | |\n| Standard-grade | 14 | 56 | 28 |\n| High-grade | 20 | 80 | 40 |",
+    "descr": "Duskwood is a very lightweight wood; it is dark as ebony but has a slight purple tint. A duskwood item's Bulk is reduced by 1 (or to light Bulk if its normal Bulk is 1, with no effect on an item that normally has light Bulk). The Price of an item made of duskwood is based on the item's normal Bulk, not its reduced Bulk for being made of duskwood, but reduce the Bulk before making any further Bulk adjustments for the size of the item.\n\n## Duskwood Items\n\n| Duskwood Items | Hardness | HP | BT |\n| --- | --- | --- | --- |\n| **Thin Items** | | | |\n| Standard-grade | 5 | 20 | 10 |\n| High-grade | 8 | 32 | 16 |\n| **Items** | | | |\n| Standard-grade | 7 | 28 | 14 |\n| High-grade | 10 | 40 | 20 |\n| **Structure** | | | |\n| Standard-grade | 14 | 56 | 28 |\n| High-grade | 20 | 80 | 40 |",
     "data": {
-      "level": 0,
+      "level": 8,
       "rarity": "uncommon",
       "traits": [
         "precious"
@@ -10815,7 +10678,8 @@
     ],
     "sources": [
       {
-        "name": "GM Core"
+        "name": "GM Core",
+        "page": 254
       }
     ],
     "modifiers": [],
@@ -10829,9 +10693,9 @@
     "systemVersion": "1.2.10",
     "name": "Duskwood Lumber",
     "slug": "duskwood-lumber-gm-core",
-    "descr": "Duskwood is a very lightweight wood found primarily in old-growth forests in south-central Avistan; it is dark as ebony but has a slight purple tint. A duskwood item's Bulk is reduced by 1 (or to light Bulk if its normal Bulk is 1, with no effect on an item that normally has light Bulk). The Price of an item made of duskwood is based on the item's normal Bulk, not its reduced Bulk for being made of duskwood, but reduce the Bulk before making any further Bulk adjustments for the size of the item.\n\n## Duskwood Items\n\n| Duskwood Items | Hardness | HP | BT |\n| --- | --- | --- | --- |\n| **Thin Items** | | | |\n| Standard-grade | 5 | 20 | 10 |\n| High-grade | 8 | 32 | 16 |\n| **Items** | | | |\n| Standard-grade | 7 | 28 | 14 |\n| High-grade | 10 | 40 | 20 |\n| **Structure** | | | |\n| Standard-grade | 14 | 56 | 28 |\n| High-grade | 20 | 80 | 40 |",
+    "descr": "Duskwood is a very lightweight wood; it is dark as ebony but has a slight purple tint. A duskwood item's Bulk is reduced by 1 (or to light Bulk if its normal Bulk is 1, with no effect on an item that normally has light Bulk). The Price of an item made of duskwood is based on the item's normal Bulk, not its reduced Bulk for being made of duskwood, but reduce the Bulk before making any further Bulk adjustments for the size of the item.\n\n## Duskwood Items\n\n| Duskwood Items | Hardness | HP | BT |\n| --- | --- | --- | --- |\n| **Thin Items** | | | |\n| Standard-grade | 5 | 20 | 10 |\n| High-grade | 8 | 32 | 16 |\n| **Items** | | | |\n| Standard-grade | 7 | 28 | 14 |\n| High-grade | 10 | 40 | 20 |\n| **Structure** | | | |\n| Standard-grade | 14 | 56 | 28 |\n| High-grade | 20 | 80 | 40 |",
     "data": {
-      "level": 0,
+      "level": 8,
       "rarity": "uncommon",
       "traits": [
         "precious"
@@ -10859,7 +10723,8 @@
     ],
     "sources": [
       {
-        "name": "GM Core"
+        "name": "GM Core",
+        "page": 254
       }
     ],
     "modifiers": [],
@@ -13596,195 +13461,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "0A25D8F8-C127-57C0-96EA-157F12F48DE0",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Eternal Eruption of Barrowsiege",
-    "slug": "eternal-eruption-of-barrowsiege-gm-core",
-    "descr": "Resembling *frozen lava*, an eternal eruption is made with the same type of time magic, but is built to loop through time, reforming itself after it's used. Determining the difference between the two requires a close examination to see a faint, repeating pattern of red runes.",
-    "data": {
-      "level": 19,
-      "rarity": "common",
-      "traits": [
-        "fire",
-        "magical"
-      ],
-      "category": "held",
-      "price": "40000 gp",
-      "usage": "held-in-one-hand",
-      "bulk": "L",
-      "traitLinks": [
-        {
-          "label": "fire",
-          "slug": "fire"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "two",
-          "traits": [
-            "concentrate",
-            "manipulate"
-          ],
-          "name": "Lava Bomb",
-          "text": "---\n\n**Effect** You fling the *eternal eruption*, with the effect of *Frozen Lava Of Barrowsiege*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption of Barrowsiege* deals 19d6 fire on a basic Reflex DC 43.",
-          "effect": "You fling the *eternal eruption*, with the effect of *Frozen Lava Of Barrowsiege*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption of Barrowsiege* deals 19d6 fire on a basic Reflex DC 43.",
-          "description": "---"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "fire",
-      "gm-core",
-      "magical",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "1D49F607-BE5B-5C31-B9BC-DACB172F5F47",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Eternal Eruption of Blackpeak",
-    "slug": "eternal-eruption-of-blackpeak-gm-core",
-    "descr": "Resembling *frozen lava*, an eternal eruption is made with the same type of time magic, but is built to loop through time, reforming itself after it's used. Determining the difference between the two requires a close examination to see a faint, repeating pattern of red runes.",
-    "data": {
-      "level": 7,
-      "rarity": "common",
-      "traits": [
-        "fire",
-        "magical"
-      ],
-      "category": "held",
-      "price": "360 gp",
-      "usage": "held-in-one-hand",
-      "bulk": "L",
-      "traitLinks": [
-        {
-          "label": "fire",
-          "slug": "fire"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "two",
-          "traits": [
-            "concentrate",
-            "manipulate"
-          ],
-          "name": "Lava Bomb",
-          "text": "---\n\n**Effect** You fling the *eternal eruption*, with the effect of a *Frozen Lava Of Blackpeak*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption of Blackpeak* deals 7d6 fire on a basic Reflex DC 25.",
-          "effect": "You fling the *eternal eruption*, with the effect of a *Frozen Lava Of Blackpeak*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption of Blackpeak* deals 7d6 fire on a basic Reflex DC 25.",
-          "description": "---"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "fire",
-      "gm-core",
-      "magical",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "406AE18E-2E35-5B3B-B89C-EA8CE6DB2798",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Eternal Eruption of Droskar's Crag",
-    "slug": "eternal-eruption-of-droskar-s-crag-gm-core",
-    "descr": "Resembling *frozen lava*, an eternal eruption is made with the same type of time magic, but is built to loop through time, reforming itself after it's used. Determining the difference between the two requires a close examination to see a faint, repeating pattern of red runes.",
-    "data": {
-      "level": 13,
-      "rarity": "common",
-      "traits": [
-        "fire",
-        "magical"
-      ],
-      "category": "held",
-      "price": "3000 gp",
-      "usage": "held-in-one-hand",
-      "bulk": "L",
-      "traitLinks": [
-        {
-          "label": "fire",
-          "slug": "fire"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "two",
-          "traits": [
-            "concentrate",
-            "manipulate"
-          ],
-          "name": "Lava Bomb",
-          "text": "---\n\n**Effect** You fling the *eternal eruption*, with the effect of *Frozen Lava Of Droskar'S Crag*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption of Droskar's Crag* deals 13d6 fire on a basic Reflex DC 32.",
-          "effect": "You fling the *eternal eruption*, with the effect of *Frozen Lava Of Droskar'S Crag*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption of Droskar's Crag* deals 13d6 fire on a basic Reflex DC 32.",
-          "description": "---"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "fire",
-      "gm-core",
-      "magical",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "8683441C-3CAE-5F22-8BE8-AC1AE954CEE2",
     "kind": "Item",
     "system": "pf2e",
@@ -13823,195 +13499,6 @@
           "name": "Lava Bomb",
           "text": "---\n\n**Effect** You fling the *eternal eruption*, with the effect of *Frozen Lava Of Ka*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption of Ka* deals 15d6 fire on a basic Reflex DC 36.",
           "effect": "You fling the *eternal eruption*, with the effect of *Frozen Lava Of Ka*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption of Ka* deals 15d6 fire on a basic Reflex DC 36.",
-          "description": "---"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "fire",
-      "gm-core",
-      "magical",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "6771D184-F6CF-59A9-B713-4F48AE638737",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Eternal Eruption of Mhar Massif",
-    "slug": "eternal-eruption-of-mhar-massif-gm-core",
-    "descr": "Resembling *frozen lava*, an eternal eruption is made with the same type of time magic, but is built to loop through time, reforming itself after it's used. Determining the difference between the two requires a close examination to see a faint, repeating pattern of red runes.",
-    "data": {
-      "level": 11,
-      "rarity": "common",
-      "traits": [
-        "fire",
-        "magical"
-      ],
-      "category": "held",
-      "price": "1400 gp",
-      "usage": "held-in-one-hand",
-      "bulk": "L",
-      "traitLinks": [
-        {
-          "label": "fire",
-          "slug": "fire"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "two",
-          "traits": [
-            "concentrate",
-            "manipulate"
-          ],
-          "name": "Lava Bomb",
-          "text": "---\n\n**Effect** You fling the *eternal eruption*, with the effect of *Frozen Lava Of Mhar Massif*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption of Mhar Massif* deals 11d6 fire on a basic Reflex DC 30.",
-          "effect": "You fling the *eternal eruption*, with the effect of *Frozen Lava Of Mhar Massif*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption of Mhar Massif* deals 11d6 fire on a basic Reflex DC 30.",
-          "description": "---"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "fire",
-      "gm-core",
-      "magical",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "C07A5C36-7943-5E57-A50C-02995A5B33BF",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Eternal Eruption of Pale Mountain",
-    "slug": "eternal-eruption-of-pale-mountain-gm-core",
-    "descr": "Resembling *frozen lava*, an eternal eruption is made with the same type of time magic, but is built to loop through time, reforming itself after it's used. Determining the difference between the two requires a close examination to see a faint, repeating pattern of red runes.",
-    "data": {
-      "level": 9,
-      "rarity": "common",
-      "traits": [
-        "fire",
-        "magical"
-      ],
-      "category": "held",
-      "price": "700 gp",
-      "usage": "held-in-one-hand",
-      "bulk": "L",
-      "traitLinks": [
-        {
-          "label": "fire",
-          "slug": "fire"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "two",
-          "traits": [
-            "concentrate",
-            "manipulate"
-          ],
-          "name": "Lava Bomb",
-          "text": "---\n\n**Effect** You fling the *eternal eruption*, with the effect of *Frozen Lava Of Pale Mountain*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption of Pale Mountain* deals 9d6 fire on a basic Reflex DC 27.",
-          "effect": "You fling the *eternal eruption*, with the effect of *Frozen Lava Of Pale Mountain*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption of Pale Mountain* deals 9d6 fire on a basic Reflex DC 27.",
-          "description": "---"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "fire",
-      "gm-core",
-      "magical",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "26F59305-2483-59D5-BC6A-7FBAADA327AD",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Eternal Eruption of Sakalayo",
-    "slug": "eternal-eruption-of-sakalayo-gm-core",
-    "descr": "Resembling *frozen lava*, an eternal eruption is made with the same type of time magic, but is built to loop through time, reforming itself after it's used. Determining the difference between the two requires a close examination to see a faint, repeating pattern of red runes.",
-    "data": {
-      "level": 17,
-      "rarity": "common",
-      "traits": [
-        "fire",
-        "magical"
-      ],
-      "category": "held",
-      "price": "15000 gp",
-      "usage": "held-in-one-hand",
-      "bulk": "L",
-      "traitLinks": [
-        {
-          "label": "fire",
-          "slug": "fire"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "two",
-          "traits": [
-            "concentrate",
-            "manipulate"
-          ],
-          "name": "Lava Bomb",
-          "text": "---\n\n**Effect** You fling the *eternal eruption*, with the effect of *Frozen Lava Of Sakalayo*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption of Sakalayo* deals 17d6 fire on a basic Reflex DC 39.",
-          "effect": "You fling the *eternal eruption*, with the effect of *Frozen Lava Of Sakalayo*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption of Sakalayo* deals 17d6 fire on a basic Reflex DC 39.",
           "description": "---"
         }
       ]
@@ -14441,72 +13928,6 @@
       "magical",
       "remaster",
       "talisman"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "8BC1E8D0-DC75-5B3F-92F5-A85196671272",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Eye of Fortune",
-    "slug": "eye-of-fortune-gm-core",
-    "descr": "Adherents of Erastil, god of the hunt, create these magical eye patches. An *eye of fortune* has a jeweled eye symbol on its front, allowing you to magically see through the eye patch as though it were transparent.",
-    "data": {
-      "level": 13,
-      "rarity": "common",
-      "traits": [
-        "invested",
-        "magical"
-      ],
-      "category": "worn",
-      "price": "2700 gp",
-      "usage": "worneyepiece",
-      "bulk": "—",
-      "traitLinks": [
-        {
-          "label": "invested",
-          "slug": "invested"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "free",
-          "traits": [
-            "concentrate",
-            "fortune"
-          ],
-          "name": "Luck Beyond Sight",
-          "text": "**Trigger** You attack a concealed or [hidden](/condition/hidden-player-core) creature and haven't attempted the flat check yet\n\n---\n\n**Effect** You can roll the flat check for the concealed or hidden condition twice and use the higher result.",
-          "effect": "You can roll the flat check for the concealed or hidden condition twice and use the higher result.",
-          "trigger": "You attack a concealed or [hidden](/condition/hidden-player-core) creature and haven't attempted the flat check yet",
-          "triggerBeforeDescription": true,
-          "triggerParagraphBreak": true,
-          "description": "---"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "gm-core",
-      "invested",
-      "magical",
-      "remaster"
     ],
     "sources": [
       {
@@ -15581,154 +15002,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "ED8D728E-5757-5D58-9827-AA414A500B2B",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Forge Warden",
-    "slug": "forge-warden-gm-core",
-    "descr": "The religious symbol of Torag, the forge god-an ornate hammer of dwarven construction-adorns the face of this *lesser reinforcing steel shield* (Hardness 8, HP 72, BT 36). The shield is a religious symbol of Torag.\n\nYou and any adjacent allies have fire resistance 5 while you have the shield raised. When used for a Shield Block, the *forge warden* rings out like the hammer strike of a blacksmith, and the symbol glows as if lit by the fires of a furnace.\n\n---",
-    "data": {
-      "level": 10,
-      "rarity": "uncommon",
-      "traits": [
-        "magical"
-      ],
-      "category": "shield",
-      "price": "975 gp",
-      "usage": "",
-      "bulk": "1",
-      "ac": 2,
-      "hardness": 10,
-      "hp": 40,
-      "traitLinks": [
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "free",
-          "traits": [
-            "concentrate",
-            "fire"
-          ],
-          "name": "Forge Fires",
-          "text": "**Trigger** You use the *forge warden* to Shield Block an adjacent creature's attack and the shield takes damage\n\n**Effect** The attacking creature takes 2d6 fire damage.",
-          "effect": "The attacking creature takes 2d6 fire damage.",
-          "trigger": "You use the *forge warden* to Shield Block an adjacent creature's attack and the shield takes damage",
-          "triggerBeforeDescription": true,
-          "description": ""
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "gm-core",
-      "magical",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "01C27079-313C-5C7E-A375-477BF81F1182",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Forgefather's Seal",
-    "slug": "forgefather-s-seal-gm-core",
-    "descr": "This rune was created by Torag, god of the forge, protection, and strategy, and shared with his greatest artisans and warriors. Torag designed a small number of these seals as gifts to allied good deities; each one is nearly identical but has a different spell effect when using the reaction activation; for instance, Sarenrae's seal casts [Sunburst](/spell/sunburst-player-core) instead of *earthquake*.\n\nA seal constantly rings with the quiet sound of a hammer striking an anvil when etched onto a *runestone*. A *Forgefather's seal* can be etched only onto armor that can bear two or more property runes, and it is so powerful that it takes the place of two property runes. While wearing armor etched with a *Forgefather's seal*, you gain fire resistance 40. You ignore the armor's check penalty and Speed penalty (if any); if the armor is light or medium, increase its item bonus to AC by 1. In addition, any shield you wield automatically recovers 10 Hit Points at the start of your turn each round.\n\nEffect: Forgefather'S Seal\n\n---",
-    "data": {
-      "level": 24,
-      "rarity": "rare",
-      "traits": [
-        "artifact",
-        "divine"
-      ],
-      "category": "other",
-      "price": "",
-      "usage": "etched-onto-armor",
-      "bulk": "—",
-      "traitLinks": [
-        {
-          "label": "artifact",
-          "slug": "artifact"
-        },
-        {
-          "label": "divine",
-          "slug": "divine"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "reaction",
-          "traits": [
-            "manipulate"
-          ],
-          "name": "Retributive Rebuff",
-          "text": "**Frequency** once per hour\n\n**Trigger** You are hit by an attack\n\n**Effect** The *Forgefather's seal* glows and your armor shakes as it absorbs the blow. The attack's damage is reduced by 100 and you cast [Earthquake](/spell/earthquake-player-core) (DC 40), centered directly on the triggering creature. You decide the area of the *earthquake* when you Cast the Spell, from as small as the size of the creature and up to a 60-foot burst.\n\n---",
-          "effect": "The *Forgefather's seal* glows and your armor shakes as it absorbs the blow. The attack's damage is reduced by 100 and you cast [Earthquake](/spell/earthquake-player-core) (DC 40), centered directly on the triggering creature. You decide the area of the *earthquake* when you Cast the Spell, from as small as the size of the creature and up to a 60-foot burst.\n\n---",
-          "trigger": "You are hit by an attack",
-          "triggerBeforeDescription": false,
-          "description": "**Frequency** once per hour"
-        },
-        {
-          "actions": "three",
-          "traits": [
-            "manipulate"
-          ],
-          "name": "Seal of Mending",
-          "text": "**Frequency** once per day\n\n**Effect** You call upon on the restorative powers of the seal to repair an item within reach. The rune instantly restores the item to full Hit Points, even if the item was destroyed, using the effects of the [Remake](/spell/remake-player-core) spell, so long as the majority of the item is available for the repair. The seal can restore even magic items and artifacts of its level or lower. Once you have used this ability, the seal's ability to automatically repair shields becomes inactive until the next time you make your daily preparations.\n\n---",
-          "effect": "You call upon on the restorative powers of the seal to repair an item within reach. The rune instantly restores the item to full Hit Points, even if the item was destroyed, using the effects of the [Remake](/spell/remake-player-core) spell, so long as the majority of the item is available for the repair. The seal can restore even magic items and artifacts of its level or lower. Once you have used this ability, the seal's ability to automatically repair shields becomes inactive until the next time you make your daily preparations.\n\n---",
-          "description": "**Frequency** once per day"
-        },
-        {
-          "actions": "free",
-          "traits": [
-            "concentrate"
-          ],
-          "name": "Stalwart Sacrifice",
-          "text": "**Trigger** You have not acted yet on your turn\n\n**Effect** You call upon Torag to defend your allies and those around you, sacrificing yourself in the process. Creatures of your choosing within 60 feet recover all their Hit Points. If any of the creatures are dead, they are instead brought back to life with half of their maximum Hit Points. The chosen creatures also gain a +4 status bonus to AC and saving throws, and fast healing 15 for 1 hour. You can use this ability to bring back to life a creature that requires a [Wish](/ritual/wish-player-core) ritual or divine intervention to raise from the dead, as long as you choose no other creatures within 60 feet to recover. Once you use this activation, you are turned into a perfect statue made from stone or metal that depicts you in a glorious pose honoring your sacrifice, and you can never be restored. The *Forgefather's seal* remains on this statue and can be transferred to another suit of armor or a runestone as normal.\n\nEffect: Forgefather'S Seal (Stalwart Sacrifice)\n\n---\n\n**Destruction** Using the *Forgefather's seal* ability to bring the dead back to life on an evil demigod causes it to shatter in a violent explosion that destroys the seal and the statue made as part of the sacrifice, erasing all knowledge of the user from existence. It does, however, bring the evil demigod back to life.",
-          "effect": "You call upon Torag to defend your allies and those around you, sacrificing yourself in the process. Creatures of your choosing within 60 feet recover all their Hit Points. If any of the creatures are dead, they are instead brought back to life with half of their maximum Hit Points. The chosen creatures also gain a +4 status bonus to AC and saving throws, and fast healing 15 for 1 hour. You can use this ability to bring back to life a creature that requires a [Wish](/ritual/wish-player-core) ritual or divine intervention to raise from the dead, as long as you choose no other creatures within 60 feet to recover. Once you use this activation, you are turned into a perfect statue made from stone or metal that depicts you in a glorious pose honoring your sacrifice, and you can never be restored. The *Forgefather's seal* remains on this statue and can be transferred to another suit of armor or a runestone as normal.\n\nEffect: Forgefather'S Seal (Stalwart Sacrifice)\n\n---\n\n**Destruction** Using the *Forgefather's seal* ability to bring the dead back to life on an evil demigod causes it to shatter in a violent explosion that destroys the seal and the statue made as part of the sacrifice, erasing all knowledge of the user from existence. It does, however, bring the evil demigod back to life.",
-          "trigger": "You have not acted yet on your turn",
-          "triggerBeforeDescription": true,
-          "description": ""
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "artifact",
-      "divine",
-      "gm-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "75FA832B-7304-5539-8C58-FC21090CDB62",
     "kind": "Item",
     "system": "pf2e",
@@ -15923,7 +15196,7 @@
     "systemVersion": "1.2.10",
     "name": "Frozen Lava",
     "slug": "frozen-lava-gm-core",
-    "descr": "---\n\nThis blueberry-sized bead appears to be a sphere of glass with a flickering light at its core. In truth, the \"glass\" is a bubble of solidified time magic, containing suspended lava at the exact point before a volcanic eruption. When activated, it becomes a tiny beacon of bright light before unleashing its power. After you Activate *frozen lava*, it quickly heats up. If you or anyone else hurls it (an [Interact](/action/interact-player-core) action), it detonates as a Fireball where it lands. Your toss can place the center of the fireball anywhere within 70 feet, though at the GM's discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the bead by the start of your next turn, it pops like an ostentatious but harmless firework.\n\n*Frozen lava* comes in many varieties, made of lava taken from notable volcanoes on Golarion and across the planes.\n\n---\n\n*Frozen lava* deals 5d6 fire on a basic Reflex DC 21.",
+    "descr": "---\n\nThis blueberry-sized bead appears to be a sphere of glass with a flickering light at its core. In truth, the \"glass\" is a bubble of solidified time magic, containing suspended lava at the exact point before a volcanic eruption. When activated, it becomes a tiny beacon of bright light before unleashing its power. After you Activate *frozen lava*, it quickly heats up. If you or anyone else hurls it (an [Interact](/action/interact-player-core) action), it detonates as a Fireball where it lands. Your toss can place the center of the fireball anywhere within 70 feet, though at the GM's discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the bead by the start of your next turn, it pops like an ostentatious but harmless firework.\n\n*Frozen lava* comes in many varieties, made of lava taken from notable volcanoes.\n\n---\n\n*Frozen lava* deals 5d6 fire on a basic Reflex DC 21.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -15980,202 +15253,13 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "820F97C0-CAB3-557C-AF9A-52A3C092E902",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Frozen Lava of Barrowsiege",
-    "slug": "frozen-lava-of-barrowsiege-gm-core",
-    "descr": "---\n\nThis blueberry-sized bead appears to be a sphere of glass with a flickering light at its core. In truth, the \"glass\" is a bubble of solidified time magic, containing suspended lava at the exact point before a volcanic eruption. When activated, it becomes a tiny beacon of bright light before unleashing its power. After you Activate *frozen lava*, it quickly heats up. If you or anyone else hurls it (an [Interact](/action/interact-player-core) action), it detonates as a Fireball where it lands. Your toss can place the center of the fireball anywhere within 70 feet, though at the GM's discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the bead by the start of your next turn, it pops like an ostentatious but harmless firework.\n\n*Frozen lava* comes in many varieties, made of lava taken from notable volcanoes on Golarion and across the planes.\n\n---\n\n*Frozen lava of Barrowsiege* deals 19d6 fire on a basic Reflex DC 43.",
-    "data": {
-      "level": 19,
-      "rarity": "common",
-      "traits": [
-        "consumable",
-        "fire",
-        "magical"
-      ],
-      "category": "consumable",
-      "price": "8000 gp",
-      "usage": "held-in-one-hand",
-      "bulk": "—",
-      "traitLinks": [
-        {
-          "label": "consumable",
-          "slug": "consumable"
-        },
-        {
-          "label": "fire",
-          "slug": "fire"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activation": {
-        "actions": "one",
-        "traits": [
-          "manipulate"
-        ],
-        "text": ""
-      }
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "consumable",
-      "fire",
-      "gm-core",
-      "magical",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "E80C1558-BFF1-57B1-9FA8-2AC84E7B9E2B",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Frozen Lava of Blackpeak",
-    "slug": "frozen-lava-of-blackpeak-gm-core",
-    "descr": "---\n\nThis blueberry-sized bead appears to be a sphere of glass with a flickering light at its core. In truth, the \"glass\" is a bubble of solidified time magic, containing suspended lava at the exact point before a volcanic eruption. When activated, it becomes a tiny beacon of bright light before unleashing its power. After you Activate *frozen lava*, it quickly heats up. If you or anyone else hurls it (an [Interact](/action/interact-player-core) action), it detonates as a Fireball where it lands. Your toss can place the center of the fireball anywhere within 70 feet, though at the GM's discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the bead by the start of your next turn, it pops like an ostentatious but harmless firework.\n\n*Frozen lava* comes in many varieties, made of lava taken from notable volcanoes on Golarion and across the planes.\n\n---\n\n*Frozen lava of Blackpeak* deals 7d6 fire on a basic Reflex DC 25.",
-    "data": {
-      "level": 7,
-      "rarity": "common",
-      "traits": [
-        "consumable",
-        "fire",
-        "magical"
-      ],
-      "category": "consumable",
-      "price": "70 gp",
-      "usage": "held-in-one-hand",
-      "bulk": "—",
-      "traitLinks": [
-        {
-          "label": "consumable",
-          "slug": "consumable"
-        },
-        {
-          "label": "fire",
-          "slug": "fire"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activation": {
-        "actions": "one",
-        "traits": [
-          "manipulate"
-        ],
-        "text": ""
-      }
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "consumable",
-      "fire",
-      "gm-core",
-      "magical",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "D9FA04F3-BEED-5BF7-8494-1F453902118B",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Frozen Lava of Droskar's Crag",
-    "slug": "frozen-lava-of-droskar-s-crag-gm-core",
-    "descr": "---\n\nThis blueberry-sized bead appears to be a sphere of glass with a flickering light at its core. In truth, the \"glass\" is a bubble of solidified time magic, containing suspended lava at the exact point before a volcanic eruption. When activated, it becomes a tiny beacon of bright light before unleashing its power. After you Activate *frozen lava*, it quickly heats up. If you or anyone else hurls it (an [Interact](/action/interact-player-core) action), it detonates as a Fireball where it lands. Your toss can place the center of the fireball anywhere within 70 feet, though at the GM's discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the bead by the start of your next turn, it pops like an ostentatious but harmless firework.\n\n*Frozen lava* comes in many varieties, made of lava taken from notable volcanoes on Golarion and across the planes.\n\n---\n\n*Frozen lava of Droskar's Crag* deals 13d6 fire on a basic Reflex DC 32.",
-    "data": {
-      "level": 13,
-      "rarity": "common",
-      "traits": [
-        "consumable",
-        "fire",
-        "magical"
-      ],
-      "category": "consumable",
-      "price": "600 gp",
-      "usage": "held-in-one-hand",
-      "bulk": "—",
-      "traitLinks": [
-        {
-          "label": "consumable",
-          "slug": "consumable"
-        },
-        {
-          "label": "fire",
-          "slug": "fire"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activation": {
-        "actions": "one",
-        "traits": [
-          "manipulate"
-        ],
-        "text": ""
-      }
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "consumable",
-      "fire",
-      "gm-core",
-      "magical",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "566ED0F8-6718-5AE8-BD47-BC4F47B34A6E",
     "kind": "Item",
     "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Frozen Lava of Ka",
     "slug": "frozen-lava-of-ka-gm-core",
-    "descr": "---\n\nThis blueberry-sized bead appears to be a sphere of glass with a flickering light at its core. In truth, the \"glass\" is a bubble of solidified time magic, containing suspended lava at the exact point before a volcanic eruption. When activated, it becomes a tiny beacon of bright light before unleashing its power. After you Activate *frozen lava*, it quickly heats up. If you or anyone else hurls it (an [Interact](/action/interact-player-core) action), it detonates as a Fireball where it lands. Your toss can place the center of the fireball anywhere within 70 feet, though at the GM's discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the bead by the start of your next turn, it pops like an ostentatious but harmless firework.\n\n*Frozen lava* comes in many varieties, made of lava taken from notable volcanoes on Golarion and across the planes.\n\n---\n\n*Frozen lava of Ka* deals 15d6 fire on a basic Reflex DC 36.",
+    "descr": "---\n\nThis blueberry-sized bead appears to be a sphere of glass with a flickering light at its core. In truth, the \"glass\" is a bubble of solidified time magic, containing suspended lava at the exact point before a volcanic eruption. When activated, it becomes a tiny beacon of bright light before unleashing its power. After you Activate *frozen lava*, it quickly heats up. If you or anyone else hurls it (an [Interact](/action/interact-player-core) action), it detonates as a Fireball where it lands. Your toss can place the center of the fireball anywhere within 70 feet, though at the GM's discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the bead by the start of your next turn, it pops like an ostentatious but harmless firework.\n\n*Frozen lava* comes in many varieties, made of lava taken from notable volcanoes.\n\n---\n\n*Frozen lava of Ka* deals 15d6 fire on a basic Reflex DC 36.",
     "data": {
       "level": 15,
       "rarity": "common",
@@ -16186,195 +15270,6 @@
       ],
       "category": "consumable",
       "price": "1300 gp",
-      "usage": "held-in-one-hand",
-      "bulk": "—",
-      "traitLinks": [
-        {
-          "label": "consumable",
-          "slug": "consumable"
-        },
-        {
-          "label": "fire",
-          "slug": "fire"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activation": {
-        "actions": "one",
-        "traits": [
-          "manipulate"
-        ],
-        "text": ""
-      }
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "consumable",
-      "fire",
-      "gm-core",
-      "magical",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "15BB84F0-B0D6-5207-87CF-737311CEB224",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Frozen Lava of Mhar Massif",
-    "slug": "frozen-lava-of-mhar-massif-gm-core",
-    "descr": "---\n\nThis blueberry-sized bead appears to be a sphere of glass with a flickering light at its core. In truth, the \"glass\" is a bubble of solidified time magic, containing suspended lava at the exact point before a volcanic eruption. When activated, it becomes a tiny beacon of bright light before unleashing its power. After you Activate *frozen lava*, it quickly heats up. If you or anyone else hurls it (an [Interact](/action/interact-player-core) action), it detonates as a Fireball where it lands. Your toss can place the center of the fireball anywhere within 70 feet, though at the GM's discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the bead by the start of your next turn, it pops like an ostentatious but harmless firework.\n\n*Frozen lava* comes in many varieties, made of lava taken from notable volcanoes on Golarion and across the planes.\n\n---\n\n*Frozen lava of Mhar Massif* deals 11d6 fire on a basic Reflex DC 30.",
-    "data": {
-      "level": 11,
-      "rarity": "common",
-      "traits": [
-        "consumable",
-        "fire",
-        "magical"
-      ],
-      "category": "consumable",
-      "price": "300 gp",
-      "usage": "held-in-one-hand",
-      "bulk": "—",
-      "traitLinks": [
-        {
-          "label": "consumable",
-          "slug": "consumable"
-        },
-        {
-          "label": "fire",
-          "slug": "fire"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activation": {
-        "actions": "one",
-        "traits": [
-          "manipulate"
-        ],
-        "text": ""
-      }
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "consumable",
-      "fire",
-      "gm-core",
-      "magical",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "C8777D3C-B684-5E7F-A695-A39D5DC56E89",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Frozen Lava of Pale Mountain",
-    "slug": "frozen-lava-of-pale-mountain-gm-core",
-    "descr": "---\n\nThis blueberry-sized bead appears to be a sphere of glass with a flickering light at its core. In truth, the \"glass\" is a bubble of solidified time magic, containing suspended lava at the exact point before a volcanic eruption. When activated, it becomes a tiny beacon of bright light before unleashing its power. After you Activate *frozen lava*, it quickly heats up. If you or anyone else hurls it (an [Interact](/action/interact-player-core) action), it detonates as a Fireball where it lands. Your toss can place the center of the fireball anywhere within 70 feet, though at the GM's discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the bead by the start of your next turn, it pops like an ostentatious but harmless firework.\n\n*Frozen lava* comes in many varieties, made of lava taken from notable volcanoes on Golarion and across the planes.\n\n---\n\n*Frozen lava of Pale Mountain* deals 9d6 fire on a basic Reflex DC 27.",
-    "data": {
-      "level": 9,
-      "rarity": "common",
-      "traits": [
-        "consumable",
-        "fire",
-        "magical"
-      ],
-      "category": "consumable",
-      "price": "150 gp",
-      "usage": "held-in-one-hand",
-      "bulk": "—",
-      "traitLinks": [
-        {
-          "label": "consumable",
-          "slug": "consumable"
-        },
-        {
-          "label": "fire",
-          "slug": "fire"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activation": {
-        "actions": "one",
-        "traits": [
-          "manipulate"
-        ],
-        "text": ""
-      }
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "consumable",
-      "fire",
-      "gm-core",
-      "magical",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "C0D3AC6F-CC24-5B1A-BDD2-445A50AF220E",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Frozen Lava of Sakalayo",
-    "slug": "frozen-lava-of-sakalayo-gm-core",
-    "descr": "---\n\nThis blueberry-sized bead appears to be a sphere of glass with a flickering light at its core. In truth, the \"glass\" is a bubble of solidified time magic, containing suspended lava at the exact point before a volcanic eruption. When activated, it becomes a tiny beacon of bright light before unleashing its power. After you Activate *frozen lava*, it quickly heats up. If you or anyone else hurls it (an [Interact](/action/interact-player-core) action), it detonates as a Fireball where it lands. Your toss can place the center of the fireball anywhere within 70 feet, though at the GM's discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the bead by the start of your next turn, it pops like an ostentatious but harmless firework.\n\n*Frozen lava* comes in many varieties, made of lava taken from notable volcanoes on Golarion and across the planes.\n\n---\n\n*Frozen lava of Sakalayo* deals 17d6 fire on a basic Reflex DC 39.",
-    "data": {
-      "level": 17,
-      "rarity": "common",
-      "traits": [
-        "consumable",
-        "fire",
-        "magical"
-      ],
-      "category": "consumable",
-      "price": "3000 gp",
       "usage": "held-in-one-hand",
       "bulk": "—",
       "traitLinks": [
@@ -20306,42 +19201,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "D000F7B2-3E73-5ADD-8AE1-F5F418235EB8",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Leather flagon with Caydenite symbol",
-    "slug": "leather-flagon-with-caydenite-symbol-gm-core",
-    "descr": "",
-    "data": {
-      "level": 0,
-      "rarity": "common",
-      "traits": [],
-      "category": "other",
-      "price": "4 gp",
-      "usage": "",
-      "bulk": "—",
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "gm-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "0D66697A-BA1B-56F6-A0A7-B15A8D73523B",
     "kind": "Item",
     "system": "pf2e",
@@ -21439,7 +20298,7 @@
     "systemVersion": "1.2.10",
     "name": "Magic Wand (1st-Rank Spell)",
     "slug": "magic-wand-1st-rank-spell-gm-core",
-    "descr": "This baton is about a foot long and contains a single spell. The appearance typically relates to the spell within.\n\n---\n\n**Effect** You Cast the Spell at the indicated rank.\n\n---\n\n*Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.*",
+    "descr": "This baton is about a foot long and contains a single spell. The appearance typically relates to the spell within.\n\n---\n\n**Effect** You Cast the Spell at the indicated rank.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -21494,7 +20353,7 @@
     "systemVersion": "1.2.10",
     "name": "Magic Wand (2nd-Rank Spell)",
     "slug": "magic-wand-2nd-rank-spell-gm-core",
-    "descr": "This baton is about a foot long and contains a single spell. The appearance typically relates to the spell within.\n\n---\n\n**Effect** You Cast the Spell at the indicated rank.\n\n---\n\n*Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.*",
+    "descr": "This baton is about a foot long and contains a single spell. The appearance typically relates to the spell within.\n\n---\n\n**Effect** You Cast the Spell at the indicated rank.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -21549,7 +20408,7 @@
     "systemVersion": "1.2.10",
     "name": "Magic Wand (3rd-Rank Spell)",
     "slug": "magic-wand-3rd-rank-spell-gm-core",
-    "descr": "This baton is about a foot long and contains a single spell. The appearance typically relates to the spell within.\n\n---\n\n**Effect** You Cast the Spell at the indicated rank.\n\n---\n\n*Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.*",
+    "descr": "This baton is about a foot long and contains a single spell. The appearance typically relates to the spell within.\n\n---\n\n**Effect** You Cast the Spell at the indicated rank.",
     "data": {
       "level": 7,
       "rarity": "common",
@@ -21604,7 +20463,7 @@
     "systemVersion": "1.2.10",
     "name": "Magic Wand (4th-Rank Spell)",
     "slug": "magic-wand-4th-rank-spell-gm-core",
-    "descr": "This baton is about a foot long and contains a single spell. The appearance typically relates to the spell within.\n\n---\n\n**Effect** You Cast the Spell at the indicated rank.\n\n---\n\n*Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.*",
+    "descr": "This baton is about a foot long and contains a single spell. The appearance typically relates to the spell within.\n\n---\n\n**Effect** You Cast the Spell at the indicated rank.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -21659,7 +20518,7 @@
     "systemVersion": "1.2.10",
     "name": "Magic Wand (5th-Rank Spell)",
     "slug": "magic-wand-5th-rank-spell-gm-core",
-    "descr": "This baton is about a foot long and contains a single spell. The appearance typically relates to the spell within.\n\n---\n\n**Effect** You Cast the Spell at the indicated rank.\n\n---\n\n*Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.*",
+    "descr": "This baton is about a foot long and contains a single spell. The appearance typically relates to the spell within.\n\n---\n\n**Effect** You Cast the Spell at the indicated rank.",
     "data": {
       "level": 11,
       "rarity": "common",
@@ -21714,7 +20573,7 @@
     "systemVersion": "1.2.10",
     "name": "Magic Wand (6th-Rank Spell)",
     "slug": "magic-wand-6th-rank-spell-gm-core",
-    "descr": "This baton is about a foot long and contains a single spell. The appearance typically relates to the spell within.\n\n---\n\n**Effect** You Cast the Spell at the indicated rank.\n\n---\n\n*Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.*",
+    "descr": "This baton is about a foot long and contains a single spell. The appearance typically relates to the spell within.\n\n---\n\n**Effect** You Cast the Spell at the indicated rank.",
     "data": {
       "level": 13,
       "rarity": "common",
@@ -21769,7 +20628,7 @@
     "systemVersion": "1.2.10",
     "name": "Magic Wand (7th-Rank Spell)",
     "slug": "magic-wand-7th-rank-spell-gm-core",
-    "descr": "This baton is about a foot long and contains a single spell. The appearance typically relates to the spell within.\n\n---\n\n**Effect** You Cast the Spell at the indicated rank.\n\n---\n\n*Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.*",
+    "descr": "This baton is about a foot long and contains a single spell. The appearance typically relates to the spell within.\n\n---\n\n**Effect** You Cast the Spell at the indicated rank.",
     "data": {
       "level": 15,
       "rarity": "common",
@@ -21824,7 +20683,7 @@
     "systemVersion": "1.2.10",
     "name": "Magic Wand (8th-Rank Spell)",
     "slug": "magic-wand-8th-rank-spell-gm-core",
-    "descr": "This baton is about a foot long and contains a single spell. The appearance typically relates to the spell within.\n\n---\n\n**Effect** You Cast the Spell at the indicated rank.\n\n---\n\n*Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.*",
+    "descr": "This baton is about a foot long and contains a single spell. The appearance typically relates to the spell within.\n\n---\n\n**Effect** You Cast the Spell at the indicated rank.",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -21879,7 +20738,7 @@
     "systemVersion": "1.2.10",
     "name": "Magic Wand (9th-Rank Spell)",
     "slug": "magic-wand-9th-rank-spell-gm-core",
-    "descr": "This baton is about a foot long and contains a single spell. The appearance typically relates to the spell within.\n\n---\n\n**Effect** You Cast the Spell at the indicated rank.\n\n---\n\n*Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.*",
+    "descr": "This baton is about a foot long and contains a single spell. The appearance typically relates to the spell within.\n\n---\n\n**Effect** You Cast the Spell at the indicated rank.",
     "data": {
       "level": 19,
       "rarity": "common",
@@ -22024,59 +20883,6 @@
     },
     "tags": [
       "gm-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "F3B07A65-0266-5834-AC6A-9B685D963DDE",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Martyr's Shield",
-    "slug": "martyr-s-shield-gm-core",
-    "descr": "**Perception** +12; precise vision 30 feet, imprecise hearing 30 feet\n\n**Communication** speech (Common and Empyrean)\n\n**Skills** Diplomacy +15, Religion +13\n\n**Int** +0, **Wis** +2, **Cha** +4\n\n**Will** +15\n\n---\n\nA *martyr's shield* is a *lesser sturdy shield* imbued with the compassion of a devout champion of a righteous deity, like Iomedae or Vildeis, who sacrificed themself to save an ally. In addition to good-naturedly attempting to convert you to its religion, the *martyr's shield* can use 1 reaction each round that, when raised, it uses to Shield Block to protect an ally adjacent to you. This follows the rules for Shield Block, but protects your ally instead. The *martyr's shield* uses this reaction whether you would prefer it did so or not. The *martyr's shield* can be upgraded to a stronger form of *sturdy shield* by paying the difference in cost between its current type of *sturdy shield* and the new type.",
-    "data": {
-      "level": 7,
-      "rarity": "rare",
-      "traits": [
-        "divine",
-        "intelligent"
-      ],
-      "category": "shield",
-      "price": "",
-      "usage": "",
-      "bulk": "1",
-      "ac": 2,
-      "hardness": 10,
-      "hp": 80,
-      "traitLinks": [
-        {
-          "label": "divine",
-          "slug": "divine"
-        },
-        {
-          "label": "intelligent",
-          "slug": "intelligent"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "divine",
-      "gm-core",
-      "intelligent",
       "remaster"
     ],
     "sources": [
@@ -23172,84 +21978,6 @@
     "tags": [
       "gm-core",
       "invested",
-      "magical",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "002A5166-7393-5A75-8347-86B35C0FD3B9",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Mirror of Sorshen",
-    "slug": "mirror-of-sorshen-gm-core",
-    "descr": "The silvery glass of this oval mirror displays alluring sights. Its dark wooden frame is studded with small green gems and is carved with a pair of sensuous humanoid shapes—one on the edge of each side of the glass.\n\nThe *Mirror of Sorshen* can form a bond with a spellcaster who has legendary proficiency in Arcana or Occultism, who becomes the mirror's owner. Regardless of where the mirror is, as long as the bond remains, the owner is aware of everything the mirror is currently reflecting and can use the mirror's activations.\n\nWhenever an intelligent creature looks in the mirror, they see an image of a person, creature, or item they find powerfully enticing in some way. The specific image varies depending on the observer, even when more than one creature is looking into the mirror at the same time. Observers are [Fascinated](/condition/fascinated-player-core) by the images in the mirror unless they succeed at a Will DC 35 save each round. On a failure, they stare blankly at the mirror for as long as it remains in view, and if it leaves their view, they stare toward the last place they saw the mirror for several minutes thereafter. This is an emotion, incapacitation, and visual effect. Creatures that are fascinated by the mirror are so deeply entranced that they don't end their fascinated condition automatically even if a creature uses hostile actions against them or their allies; instead, they can attempt a Will DC 30 save to end the fascination. At the GM's discretion, a truly innocent creature or a creature that has renounced all worldly pleasures might be immune to the mirror's fascination.",
-    "data": {
-      "level": 25,
-      "rarity": "unique",
-      "traits": [
-        "artifact",
-        "magical"
-      ],
-      "category": "other",
-      "price": "",
-      "usage": "bonded",
-      "bulk": "L",
-      "traitLinks": [
-        {
-          "label": "artifact",
-          "slug": "artifact"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "two",
-          "traits": [
-            "concentrate",
-            "emotion",
-            "incapacitation",
-            "visual"
-          ],
-          "name": "Second Glance",
-          "text": "---\n\n**Effect** You force a creature looking at the mirror to attempt an additional Will save against the mirror's fascination effect, even if they succeeded at their save.",
-          "effect": "You force a creature looking at the mirror to attempt an additional Will save against the mirror's fascination effect, even if they succeeded at their save.",
-          "description": "---"
-        },
-        {
-          "actions": "three",
-          "traits": [
-            "concentrate",
-            "emotion",
-            "incapacitation",
-            "mental"
-          ],
-          "name": "Irresistible Desire",
-          "text": "**Requirements** The target must be fascinated by the mirror\n\n---\n\n**Effect** You control the target for 30 days, with the effect of a critically failed saving throw against [Dominate](/spell/dominate-player-core). If the victim sees the mirror again at any point before this duration expires, the control extends for an additional 30 days from the moment it looked at the mirror again. While there is no initial saving throw, the DC to break free due to commands against the creature's nature is 35.\n\n**Destruction** The *Mirror of Sorshen* shatters into a thousand pieces if an intelligent but completely innocent creature resists the mirror's attraction and then accidentally drops it.",
-          "effect": "You control the target for 30 days, with the effect of a critically failed saving throw against [Dominate](/spell/dominate-player-core). If the victim sees the mirror again at any point before this duration expires, the control extends for an additional 30 days from the moment it looked at the mirror again. While there is no initial saving throw, the DC to break free due to commands against the creature's nature is 35.\n\n**Destruction** The *Mirror of Sorshen* shatters into a thousand pieces if an intelligent but completely innocent creature resists the mirror's attraction and then accidentally drops it.",
-          "description": "**Requirements** The target must be fascinated by the mirror\n\n---"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "artifact",
-      "gm-core",
       "magical",
       "remaster"
     ],
@@ -25429,7 +24157,7 @@
     "slug": "orichalcum-chunk-gm-core",
     "descr": "The most rare and valuable skymetal, orichalcum is coveted for its incredible time-related magical properties. This dull, coppery metal isn't as physically sturdy as adamantine, but orichalcum's time-bending properties protect it, granting it greater Hardness and Hit Points. If an orichalcum item takes damage but isn't destroyed, it repairs itself completely 24 hours later.\n\n## Orichalcum Items\n\n| Orichalcum Items | Hardness | HP | BT |\n| --- | --- | --- | --- |\n| Thin Items | | | |\n| High-grade | 16 | 64 | 32 |\n| Items | | | |\n| High-grade | 18 | 72 | 36 |\n| Structure | | | |\n| High-grade | 35 | 140 | 70 |",
     "data": {
-      "level": 0,
+      "level": 17,
       "rarity": "rare",
       "traits": [
         "precious"
@@ -25457,7 +24185,8 @@
     ],
     "sources": [
       {
-        "name": "GM Core"
+        "name": "GM Core",
+        "page": 254
       }
     ],
     "modifiers": [],
@@ -25473,7 +24202,7 @@
     "slug": "orichalcum-ingot-gm-core",
     "descr": "The most rare and valuable skymetal, orichalcum is coveted for its incredible time-related magical properties. This dull, coppery metal isn't as physically sturdy as adamantine, but orichalcum's time-bending properties protect it, granting it greater Hardness and Hit Points. If an orichalcum item takes damage but isn't destroyed, it repairs itself completely 24 hours later.\n\n## Orichalcum Items\n\n| Orichalcum Items | Hardness | HP | BT |\n| --- | --- | --- | --- |\n| Thin Items | | | |\n| High-grade | 16 | 64 | 32 |\n| Items | | | |\n| High-grade | 18 | 72 | 36 |\n| Structure | | | |\n| High-grade | 35 | 140 | 70 |",
     "data": {
-      "level": 0,
+      "level": 17,
       "rarity": "rare",
       "traits": [
         "precious"
@@ -25501,7 +24230,8 @@
     ],
     "sources": [
       {
-        "name": "GM Core"
+        "name": "GM Core",
+        "page": 254
       }
     ],
     "modifiers": [],
@@ -30874,7 +29604,7 @@
     "systemVersion": "1.2.10",
     "name": "Scroll of 10th-rank Spell",
     "slug": "scroll-of-10th-rank-spell-gm-core",
-    "descr": "Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.\n\nThe spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack modifier and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).\n\nAny physical costs are provided when a scroll is created, so you don't need to provide them when casting from a scroll. If the spell requires a locus, you must have that locus to Cast the Spell from a scroll.\n\n---\n\n*Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.*",
+    "descr": "Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.\n\nThe spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack modifier and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).\n\nAny physical costs are provided when a scroll is created, so you don't need to provide them when casting from a scroll. If the spell requires a locus, you must have that locus to Cast the Spell from a scroll.",
     "data": {
       "level": 19,
       "rarity": "common",
@@ -30930,7 +29660,7 @@
     "systemVersion": "1.2.10",
     "name": "Scroll of 1st-rank Spell",
     "slug": "scroll-of-1st-rank-spell-gm-core",
-    "descr": "Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.\n\nThe spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack modifier and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).\n\nAny physical costs are provided when a scroll is created, so you don't need to provide them when casting from a scroll. If the spell requires a locus, you must have that locus to Cast the Spell from a scroll.\n\n---\n\n*Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.*",
+    "descr": "Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.\n\nThe spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack modifier and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).\n\nAny physical costs are provided when a scroll is created, so you don't need to provide them when casting from a scroll. If the spell requires a locus, you must have that locus to Cast the Spell from a scroll.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -30986,7 +29716,7 @@
     "systemVersion": "1.2.10",
     "name": "Scroll of 2nd-rank Spell",
     "slug": "scroll-of-2nd-rank-spell-gm-core",
-    "descr": "Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.\n\nThe spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack modifier and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).\n\nAny physical costs are provided when a scroll is created, so you don't need to provide them when casting from a scroll. If the spell requires a locus, you must have that locus to Cast the Spell from a scroll.\n\n---\n\n*Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.*",
+    "descr": "Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.\n\nThe spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack modifier and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).\n\nAny physical costs are provided when a scroll is created, so you don't need to provide them when casting from a scroll. If the spell requires a locus, you must have that locus to Cast the Spell from a scroll.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -31042,7 +29772,7 @@
     "systemVersion": "1.2.10",
     "name": "Scroll of 3rd-rank Spell",
     "slug": "scroll-of-3rd-rank-spell-gm-core",
-    "descr": "Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.\n\nThe spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack modifier and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).\n\nAny physical costs are provided when a scroll is created, so you don't need to provide them when casting from a scroll. If the spell requires a locus, you must have that locus to Cast the Spell from a scroll.\n\n---\n\n*Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.*",
+    "descr": "Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.\n\nThe spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack modifier and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).\n\nAny physical costs are provided when a scroll is created, so you don't need to provide them when casting from a scroll. If the spell requires a locus, you must have that locus to Cast the Spell from a scroll.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -31098,7 +29828,7 @@
     "systemVersion": "1.2.10",
     "name": "Scroll of 4th-rank Spell",
     "slug": "scroll-of-4th-rank-spell-gm-core",
-    "descr": "Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.\n\nThe spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack modifier and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).\n\nAny physical costs are provided when a scroll is created, so you don't need to provide them when casting from a scroll. If the spell requires a locus, you must have that locus to Cast the Spell from a scroll.\n\n---\n\n*Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.*",
+    "descr": "Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.\n\nThe spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack modifier and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).\n\nAny physical costs are provided when a scroll is created, so you don't need to provide them when casting from a scroll. If the spell requires a locus, you must have that locus to Cast the Spell from a scroll.",
     "data": {
       "level": 7,
       "rarity": "common",
@@ -31154,7 +29884,7 @@
     "systemVersion": "1.2.10",
     "name": "Scroll of 5th-rank Spell",
     "slug": "scroll-of-5th-rank-spell-gm-core",
-    "descr": "Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.\n\nThe spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack modifier and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).\n\nAny physical costs are provided when a scroll is created, so you don't need to provide them when casting from a scroll. If the spell requires a locus, you must have that locus to Cast the Spell from a scroll.\n\n---\n\n*Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.*",
+    "descr": "Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.\n\nThe spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack modifier and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).\n\nAny physical costs are provided when a scroll is created, so you don't need to provide them when casting from a scroll. If the spell requires a locus, you must have that locus to Cast the Spell from a scroll.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -31210,7 +29940,7 @@
     "systemVersion": "1.2.10",
     "name": "Scroll of 6th-rank Spell",
     "slug": "scroll-of-6th-rank-spell-gm-core",
-    "descr": "Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.\n\nThe spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack modifier and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).\n\nAny physical costs are provided when a scroll is created, so you don't need to provide them when casting from a scroll. If the spell requires a locus, you must have that locus to Cast the Spell from a scroll.\n\n---\n\n*Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.*",
+    "descr": "Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.\n\nThe spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack modifier and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).\n\nAny physical costs are provided when a scroll is created, so you don't need to provide them when casting from a scroll. If the spell requires a locus, you must have that locus to Cast the Spell from a scroll.",
     "data": {
       "level": 11,
       "rarity": "common",
@@ -31266,7 +29996,7 @@
     "systemVersion": "1.2.10",
     "name": "Scroll of 7th-rank Spell",
     "slug": "scroll-of-7th-rank-spell-gm-core",
-    "descr": "Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.\n\nThe spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack modifier and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).\n\nAny physical costs are provided when a scroll is created, so you don't need to provide them when casting from a scroll. If the spell requires a locus, you must have that locus to Cast the Spell from a scroll.\n\n---\n\n*Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.*",
+    "descr": "Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.\n\nThe spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack modifier and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).\n\nAny physical costs are provided when a scroll is created, so you don't need to provide them when casting from a scroll. If the spell requires a locus, you must have that locus to Cast the Spell from a scroll.",
     "data": {
       "level": 13,
       "rarity": "common",
@@ -31322,7 +30052,7 @@
     "systemVersion": "1.2.10",
     "name": "Scroll of 8th-rank Spell",
     "slug": "scroll-of-8th-rank-spell-gm-core",
-    "descr": "Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.\n\nThe spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack modifier and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).\n\nAny physical costs are provided when a scroll is created, so you don't need to provide them when casting from a scroll. If the spell requires a locus, you must have that locus to Cast the Spell from a scroll.\n\n---\n\n*Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.*",
+    "descr": "Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.\n\nThe spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack modifier and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).\n\nAny physical costs are provided when a scroll is created, so you don't need to provide them when casting from a scroll. If the spell requires a locus, you must have that locus to Cast the Spell from a scroll.",
     "data": {
       "level": 15,
       "rarity": "common",
@@ -31378,7 +30108,7 @@
     "systemVersion": "1.2.10",
     "name": "Scroll of 9th-rank Spell",
     "slug": "scroll-of-9th-rank-spell-gm-core",
-    "descr": "Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.\n\nThe spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack modifier and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).\n\nAny physical costs are provided when a scroll is created, so you don't need to provide them when casting from a scroll. If the spell requires a locus, you must have that locus to Cast the Spell from a scroll.\n\n---\n\n*Note: To create a scroll or wand of a specific spell, drag the spell from the compendium or compendium browser into the inventory of a PC, NPC, or loot actor.*",
+    "descr": "Casting a Spell from a scroll requires holding the scroll in one hand and activating it with a Cast a Spell activity using the normal number of actions for that spell.\n\nThe spell must appear on your spell list. Because you're the one Casting the Spell, use your spell attack modifier and spell DC. The spell also gains the appropriate trait for your tradition (arcane, divine, occult, or primal).\n\nAny physical costs are provided when a scroll is created, so you don't need to provide them when casting from a scroll. If the spell requires a locus, you must have that locus to Cast the Spell from a scroll.",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -31795,84 +30525,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "78B338D3-94DF-5408-A4A3-3D28C2FF5F55",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Serithtial",
-    "slug": "serithtial-gm-core",
-    "descr": "**Perception** +28; normal vision and hearing within 60 feet\n\n**Communication** empathy (partner only)\n\n**Skills** Iomedae Lore +29, Religion +26, Zon-Kuthon Lore +29\n\n**Int** +2, **Wis** +1, **Cha** +2\n\n**Will** +30\n\n---\n\nThe legendary blade *Serithtial* is said to have been forged by Iomedae, goddess of honor, justice, and valor. She is an intelligent *+4 major striking holy bastard sword*. Although the sword is made of steel, *Serithtial* is also treated as cold iron and silver, allowing her to deal more damage to certain supernatural creatures. She glows as bright as a torch, but you or *Serithtial* can suppress or resume this glow as a single action, which has the [concentrate](/trait/concentrate) trait. In addition, Strikes with *Serithtial* deal an additional 2d6 damage against creatures that are worshippers of Zon-Kuthon. While wielding *Serithtial*, against effects created by followers of Zon-Kuthon you gain the benefit of [Unfettered Movement](/spell/unfettered-movement-player-core), a +4 status bonus to saves against death and void effects, void resistance 10, and suppress the [Doomed](/condition/doomed-player-core) condition.\n\n*Serithtial* was forged as a bastard sword, and she reverts to this shape when no one wields her, but she can also detect what sort of blade her current wielder prefers and transform into it (choosing from dagger, shortsword, longsword, scimitar, falchion, greatsword, rapier, or bastard sword) using an action, which she does when first held. The wielder can empathically tell *Serithtial* to transform at any time by using a single action, which has the concentrate trait, after which *Serithtial* uses an action to transform.\n\n*Serithtial* is willing to work with almost any partner as long as they are dedicated to defeating the great wyrm Kazavon and the forces of Zon-Kuthon. If you ignore those threats and pursue your own agenda instead, before long *Serithtial* attempts to seize control of your body (Will DC 45 save to resist her control), though she typically remains in control for only long enough to find a more worthy partner. You can attempt a new Will save each day to retake control of your body.\n\n---",
-    "data": {
-      "level": 23,
-      "rarity": "unique",
-      "traits": [
-        "artifact",
-        "divine",
-        "intelligent",
-        "two-hand-d12"
-      ],
-      "category": "weapon",
-      "price": "",
-      "usage": "held-in-one-hand",
-      "bulk": "1",
-      "damage": "1d8 slashing",
-      "hands": "one",
-      "weaponType": "melee",
-      "weaponCategory": "martial",
-      "weaponGroup": "sword",
-      "traitLinks": [
-        {
-          "label": "artifact",
-          "slug": "artifact"
-        },
-        {
-          "label": "divine",
-          "slug": "divine"
-        },
-        {
-          "label": "intelligent",
-          "slug": "intelligent"
-        },
-        {
-          "label": "two-hand-d12",
-          "slug": "two-hand"
-        }
-      ],
-      "activations": [
-        {
-          "traits": [
-            "concentrate"
-          ],
-          "name": "Grace of the Inheritor",
-          "text": "**Frequency** once per hour\n\n**Effect** *Serithtial* spends the appropriate number of actions and casts a 9th-rank [Heal](/spell/heal-player-core) or [Ring Of Truth](/spell/ring-of-truth-player-core) spell (DC 45 for either of the two spells).\n\n---\n\n**Destruction** If Kazavon or a great wyrm shadow dragon who is a worshipper of Zon-Kuthon uses its dragon breath on *Serithtial* while she is unattended, the sword melts into a pool of mundane iron.",
-          "effect": "*Serithtial* spends the appropriate number of actions and casts a 9th-rank [Heal](/spell/heal-player-core) or [Ring Of Truth](/spell/ring-of-truth-player-core) spell (DC 45 for either of the two spells).\n\n---\n\n**Destruction** If Kazavon or a great wyrm shadow dragon who is a worshipper of Zon-Kuthon uses its dragon breath on *Serithtial* while she is unattended, the sword melts into a pool of mundane iron.",
-          "description": "**Frequency** once per hour"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "artifact",
-      "divine",
-      "gm-core",
-      "intelligent",
-      "remaster",
-      "two-hand-d12"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "5421169E-2CE6-526E-B66B-66A502591FDA",
     "kind": "Item",
     "system": "pf2e",
@@ -32276,7 +30928,7 @@
     "systemVersion": "1.2.10",
     "name": "Shadow Signet",
     "slug": "shadow-signet-gm-core",
-    "descr": "This obsidian ring allows you to partially warp your spells through the Netherworld, allowing them to strike directly at a target's body.\n\n---\n\n**Effect** If your next action is to Cast a Spell that requires a spell attack roll against Armor Class, choose Fortitude DC or Reflex DC. You make your spell attack roll against that defense instead of AC. If the spell has multiple targets, the choice of DC applies to all of them.",
+    "descr": "This obsidian ring allows you to partially warp your spells, allowing them to strike directly at a target's body.\n\n---\n\n**Effect** If your next action is to Cast a Spell that requires a spell attack roll against Armor Class, choose Fortitude DC or Reflex DC. You make your spell attack roll against that defense instead of AC. If the spell has multiple targets, the choice of DC applies to all of them.",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -32320,7 +30972,8 @@
     ],
     "sources": [
       {
-        "name": "GM Core"
+        "name": "GM Core",
+        "page": 295
       }
     ],
     "modifiers": [],
@@ -32896,78 +31549,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "BE9AD0C2-196D-5413-9532-66A8921A1866",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Shot of the First Vault",
-    "slug": "shot-of-the-first-vault-gm-core",
-    "descr": "Legends claim that some long-forgotten god stole the original bundle of *shots of the First Vault* from Abadar's repository. Since then, individual pieces have turned up throughout the multiverse. When you pick up a *shot of the First Vault*, it immediately reshapes itself to function with any ranged weapon and establishes you as its owner until another creature picks it up. As its owner, you can use the shot's single-action activation after shooting it.\n\nInstead of rolling weapon damage dice, a *shot of the First Vault* deals 25 damage plus any bonuses or additional damage as if 25 were the result of the weapon's damage dice; the damage type matches that normally dealt by the weapon. Upon damaging a creature, the *shot of the First Vault* shatters, and the fragments ricochet to hit any other enemies within 30 feet, making attack rolls with the same attack bonus. The shattered fragments remain lodged in the creatures they damage; the creatures are [Clumsy 2](/condition/clumsy-player-core) while the fragments remain in place. A total of 3 [Interact](/action/interact-player-core) actions are required to remove the fragments from yourself or an adjacent creature; alternatively, a single action and a successful Medicine DC 30 check can be used. A critical failure on this Medicine check deals 10 persistent bleed damage to the creature with the embedded fragment.",
-    "data": {
-      "level": 23,
-      "rarity": "rare",
-      "traits": [
-        "artifact",
-        "divine"
-      ],
-      "category": "other",
-      "price": "",
-      "usage": "other",
-      "bulk": "—",
-      "traitLinks": [
-        {
-          "label": "artifact",
-          "slug": "artifact"
-        },
-        {
-          "label": "divine",
-          "slug": "divine"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "one",
-          "traits": [
-            "concentrate"
-          ],
-          "name": "Reload Order",
-          "text": "---\n\n**Effect** You recall the *shot of the First Vault*, which automatically reloads itself into your weapon. If the shot had fragmented, the fragments violently dislodge themselves, dealing 15 persistent bleed damage to each creature in which they were embedded. The fragments then unite to re-form the *shot of the First Vault*, which automatically reloads itself into your weapon.",
-          "effect": "You recall the *shot of the First Vault*, which automatically reloads itself into your weapon. If the shot had fragmented, the fragments violently dislodge themselves, dealing 15 persistent bleed damage to each creature in which they were embedded. The fragments then unite to re-form the *shot of the First Vault*, which automatically reloads itself into your weapon.",
-          "description": "---"
-        },
-        {
-          "actions": "three",
-          "traits": [
-            "manipulate"
-          ],
-          "name": "Vault Deposit",
-          "text": "**Requirements** The shot is loaded in your ranged weapon, or at hand if your ranged weapon has a reload of 0\n\n---\n\n**Effect** You line up a perfectly aimed attack directly toward the First Vault. You Strike a creature, then the *shot of the First Vault* attempts to bring your target with it as it returns to the First Vault. Unless your attack roll is a critical failure, the creature must attempt a Reflex DC 45 save; this effect has the [incapacitation](/trait/incapacitation) trait. Regardless, the *shot of the First Vault* returns to the First Vault.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is moved 1d20×50 feet in the direction you fired. If this causes it to hit a solid object, it takes 50 bludgeoning damage.\n\n**Failure** The creature is transported to a random location on the plane of Axis.\n\n**Critical Failure** The creature is transported to the First Vault. Unless it is capable of eluding Abadar's precautions, it is likely unable to escape the Vault on its own.\n\n**Destruction** If 10 *shots of the First Vault* are all fired at the same group of keketar or izfiitar proteans within 1 minute of each other, each shot was a hit, and the shots are then recalled, the shots collide as they attempt to re-form and crumble to dust.",
-          "effect": "You line up a perfectly aimed attack directly toward the First Vault. You Strike a creature, then the *shot of the First Vault* attempts to bring your target with it as it returns to the First Vault. Unless your attack roll is a critical failure, the creature must attempt a Reflex DC 45 save; this effect has the [incapacitation](/trait/incapacitation) trait. Regardless, the *shot of the First Vault* returns to the First Vault.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is moved 1d20×50 feet in the direction you fired. If this causes it to hit a solid object, it takes 50 bludgeoning damage.\n\n**Failure** The creature is transported to a random location on the plane of Axis.\n\n**Critical Failure** The creature is transported to the First Vault. Unless it is capable of eluding Abadar's precautions, it is likely unable to escape the Vault on its own.\n\n**Destruction** If 10 *shots of the First Vault* are all fired at the same group of keketar or izfiitar proteans within 1 minute of each other, each shot was a hit, and the shots are then recalled, the shots collide as they attempt to re-form and crumble to dust.",
-          "description": "**Requirements** The shot is loaded in your ranged weapon, or at hand if your ranged weapon has a reload of 0\n\n---"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "artifact",
-      "divine",
-      "gm-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "E8BA4FAE-41DD-5642-87C0-C54EB18A9AD3",
     "kind": "Item",
     "system": "pf2e",
@@ -33246,7 +31827,7 @@
     "slug": "silver-chunk-gm-core",
     "descr": "Silver weapons are a bane to creatures ranging from devils to werewolves. Silver items are less durable than steel items, and low-grade silver items are usually merely silver-plated.\n\n## Silver Items\n\n| Silver Items | Hardness | HP | BT |\n| --- | --- | --- | --- |\n| **Thin Items** | | | |\n| Low-grade | 3 | 12 | 6 |\n| Standard-grade | 5 | 20 | 10 |\n| High-grade | 8 | 32 | 16 |\n| **Items** | | | |\n| Low-grade | 5 | 20 | 10 |\n| Standard-grade | 7 | 28 | 14 |\n| High-grade | 10 | 40 | 20 |\n| **Structure** | | | |\n| Low-grade | 10 | 40 | 20 |\n| Standard-grade | 14 | 56 | 28 |\n| High-grade | 20 | 80 | 40 |",
     "data": {
-      "level": 0,
+      "level": 2,
       "rarity": "common",
       "traits": [
         "precious"
@@ -33274,7 +31855,8 @@
     ],
     "sources": [
       {
-        "name": "GM Core"
+        "name": "GM Core",
+        "page": 254
       }
     ],
     "modifiers": [],
@@ -33362,7 +31944,7 @@
     "slug": "silver-ingot-gm-core",
     "descr": "Silver weapons are a bane to creatures ranging from devils to werewolves. Silver items are less durable than steel items, and low-grade silver items are usually merely silver-plated.\n\n## Silver Items\n\n| Silver Items | Hardness | HP | BT |\n| --- | --- | --- | --- |\n| **Thin Items** | | | |\n| Low-grade | 3 | 12 | 6 |\n| Standard-grade | 5 | 20 | 10 |\n| High-grade | 8 | 32 | 16 |\n| **Items** | | | |\n| Low-grade | 5 | 20 | 10 |\n| Standard-grade | 7 | 28 | 14 |\n| High-grade | 10 | 40 | 20 |\n| **Structure** | | | |\n| Low-grade | 10 | 40 | 20 |\n| Standard-grade | 14 | 56 | 28 |\n| High-grade | 20 | 80 | 40 |",
     "data": {
-      "level": 0,
+      "level": 2,
       "rarity": "common",
       "traits": [
         "precious"
@@ -33390,7 +31972,8 @@
     ],
     "sources": [
       {
-        "name": "GM Core"
+        "name": "GM Core",
+        "page": 254
       }
     ],
     "modifiers": [],
@@ -38916,42 +37499,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "886FE18D-37F1-52D6-8481-69FE5598EC7D",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Tankard owned by Cayden Cailean",
-    "slug": "tankard-owned-by-cayden-cailean-gm-core",
-    "descr": "",
-    "data": {
-      "level": 0,
-      "rarity": "common",
-      "traits": [],
-      "category": "other",
-      "price": "1000 gp",
-      "usage": "",
-      "bulk": "—",
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "gm-core",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "C3615B3E-2E44-509E-B809-CF449FE72AD3",
     "kind": "Item",
     "system": "pf2e",
@@ -39819,7 +38366,7 @@
     "systemVersion": "1.2.10",
     "name": "Trident of Lightning",
     "slug": "trident-of-lightning-gm-core",
-    "descr": "---\n\nThis item looks like a normal trident carved with Gozren motifs. If thrown without being activated, it wobbles in the air and fails to strike true.\n\nWhen you Activate the trident, the carvings crackle with electricity. You then hurl the trident. It shatters immediately after leaving your hand and unleashes its magic as a 4th-rank Lightning Bolt originating from your space.\n\nThe bolt deals 5d12 electricity damage and has a basic Reflex DC 25 save.\n\n---",
+    "descr": "---\n\nIf thrown without being activated, it wobbles in the air and fails to strike true.\n\nWhen you Activate the trident, the carvings crackle with electricity. You then hurl the trident. It shatters immediately after leaving your hand and unleashes its magic as a 4th-rank Lightning Bolt originating from your space.\n\nThe bolt deals 5d12 electricity damage and has a basic Reflex DC 25 save.\n\n---",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -42198,68 +40745,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "EF033843-D6AA-5ECE-84D1-D3DED57CAB4F",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Wayfinder",
-    "slug": "wayfinder-gm-core",
-    "descr": "**Access** member of the Pathfinder Society\n\n---\n\nThis compact compass repurposes ancient technology to draw fantastic powers from the mysterious magical items called *aeon stones*. It serves as a badge of office for agents of the Pathfinder Society and as a status symbol among adventurers of any stripe. A *wayfinder* functions as a compass.\n\nAn indentation in the middle of the *wayfinder* can hold a single *aeon stone*. Placing an *aeon stone* in this indentation provides you all the benefits of having the *aeon stone* orbiting your head, but it protects the stone from being noticed or stolen as easily. You invest a *wayfinder* and the *aeon stone* within it simultaneously, and they count as only one item toward your investiture limit. An invested *aeon stone* slotted in a *wayfinder* also grants its resonant power.\n\nIf you have more than one *wayfinder* with an invested *aeon stone* on your person at a given time, destructive interference from their resonance prevents you from gaining benefits from any of them. You can still benefit from additional *aeon stones* orbiting your head, just not in *wayfinders*.",
-    "data": {
-      "level": 2,
-      "rarity": "uncommon",
-      "traits": [
-        "invested",
-        "magical"
-      ],
-      "category": "worn",
-      "price": "28 gp",
-      "usage": "worn",
-      "bulk": "—",
-      "traitLinks": [
-        {
-          "label": "invested",
-          "slug": "invested"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "one",
-          "traits": [
-            "concentrate"
-          ],
-          "name": "Light",
-          "text": "---\n\n**Effect** The *wayfinder* is targeted by a 1st-rank [Light](/spell/light-player-core) spell.",
-          "effect": "The *wayfinder* is targeted by a 1st-rank [Light](/spell/light-player-core) spell.",
-          "description": "---"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "gm-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "gm-core",
-      "invested",
-      "magical",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "GM Core"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "3B018C36-06BC-58CA-B8E8-8E2D661C4E9A",
     "kind": "Item",
     "system": "pf2e",
@@ -42401,7 +40886,7 @@
     "systemVersion": "1.2.10",
     "name": "Whisper of the First Lie",
     "slug": "whisper-of-the-first-lie-gm-core",
-    "descr": "This delicate necklace contains bottled whispers distilled from a source on the Astral Plane rumored to be connected to the first lie ever told.\n\nWhile wearing the necklace, you gain a +3 item bonus to Deception checks, and you can attempt to counteract effects that would force you to tell the truth or determine whether you are lying.\n\nSuccess on this counteract attempt lets you ignore the effect, rather than removing the effect entirely. The counteract rank is 9, with a counteract modifier of 1d20+35.",
+    "descr": "This delicate necklace contains bottled whispers.\n\nWhile wearing the necklace, you gain a +3 item bonus to Deception checks, and you can attempt to counteract effects that would force you to tell the truth or determine whether you are lying.\n\nSuccess on this counteract attempt lets you ignore the effect, rather than removing the effect entirely. The counteract rank is 9, with a counteract modifier of 1d20+35.",
     "data": {
       "level": 20,
       "rarity": "rare",
@@ -42451,7 +40936,8 @@
     ],
     "sources": [
       {
-        "name": "GM Core"
+        "name": "GM Core",
+        "page": 297
       }
     ],
     "modifiers": [],

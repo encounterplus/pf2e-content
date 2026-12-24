@@ -1,56 +1,5 @@
 [
   {
-    "id": "ECEB423D-A9DB-53A4-B7F8-E7E8CF2AC899",
-    "kind": "Archetype",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Aldori Duelist",
-    "slug": "aldori-duelist-battlecry",
-    "descr": "**Access** You are from the Broken Lands region.\n\n---\n\nYour Aldori duelist training teaches you martial techniques and increases your dedication to the Aldori dueling sword. You become trained in your choice of Acrobatics or Athletics; if you were already trained in that skill, you become an expert instead. You gain the [Additional Lore](/feat/additional-lore-player-core) feat for Dueling Lore; if you were already trained in Dueling Lore, you also become trained in a Lore skill of your choice.\n\nYou have familiarity with Aldori dueling swords, treating them as martial weapons for the purposes of proficiency. You gain access to [Aldori dueling swords](/item/aldori-dueling-sword-battlecry).",
-    "data": {
-      "level": 2,
-      "rarity": "uncommon",
-      "traits": [
-        "archetype",
-        "dedication"
-      ],
-      "prerequisites": "trained in martial weapons",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "**Access** You are from the Broken Lands region.\n\n---\n\nYour Aldori duelist training teaches you martial techniques and increases your dedication to the Aldori dueling sword. You become trained in your choice of Acrobatics or Athletics; if you were already trained in that skill, you become an expert instead. You gain the Additional Lore feat for Dueling Lore; if you were already trained in Dueling Lore, you also become trained in a Lore skill of your choice.\n\nYou have familiarity with Aldori dueling swords, treating them as martial weapons for the purposes of proficiency. You gain access to Aldori dueling swords.",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "dedication",
-          "slug": "dedication"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "dedication",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "3E15F99B-8596-548C-9125-72AEE5780370",
     "kind": "Archetype",
     "system": "pf2e",
@@ -337,57 +286,6 @@
       "requirements": "",
       "trigger": "",
       "benefits": "You're skilled in subtle tactics and using the environment against your enemies. You become trained in your choice of Deception or Thievery; if you are already trained in both, you become an expert in one instead. When you take this dedication, choose a single, discrete urban or wilderness location, such as \"Mzali\" or \"the Verduran Forest\"; this becomes your favored location. When you are in this location and undetected by all enemies, you can Sneak without attempting a Stealth check as long as you move no more than half your Speed. During exploration, this also allows you to automatically approach within 15 feet of other creatures while Avoiding their Notice, as long as they aren't actively Searching or on guard.\n\nYou can change your favored location by spending 1 week of downtime in the new location you would like to set as your favored location.\n\nGuerrilla",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "dedication",
-          "slug": "dedication"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "dedication",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "C19D6D98-6E68-5BCC-A9CE-13DFB898E4C7",
-    "kind": "Archetype",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Iridian Choirmaster",
-    "slug": "iridian-choirmaster-battlecry",
-    "descr": "When you take this dedication, choose one willing, non-minion ally to be your student in the ways of the Iridian Choir. As part of your training in this archetype, you teach your student the necessary mindset and techniques; they gain the benefits of your abilities without having to take any feats of their own. You gain the benefits of your Iridian Choirmaster archetype feats only if both you and your student are alive and conscious.\n\nYou and your student can trade nonverbal messages as a single action, which have the effects of the [Message](/spell/message-player-core) spell but are non-magical. This requires a single action, has the concentrate, mental, and [linguistic](/trait/linguistic) traits, and requires that you be able to see each other.\n\nIf your student dies, or if you and your student choose to part ways, you can choose and develop a new student by spending 1 week of downtime training another willing, non-minion ally.\n\n---\n\n**Special** Your student can't be the student of another character with the Iridian Choirmaster Dedication, and if your student takes the Iridian Choirmaster Dedication, they must choose you to be their student.\n\nIridian Choirmaster",
-    "data": {
-      "level": 2,
-      "rarity": "uncommon",
-      "traits": [
-        "archetype",
-        "dedication"
-      ],
-      "prerequisites": "trained in Occultism",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "When you take this dedication, choose one willing, non-minion ally to be your student in the ways of the Iridian Choir. As part of your training in this archetype, you teach your student the necessary mindset and techniques; they gain the benefits of your abilities without having to take any feats of their own. You gain the benefits of your Iridian Choirmaster archetype feats only if both you and your student are alive and conscious.\n\nYou and your student can trade nonverbal messages as a single action, which have the effects of the Message spell but are non-magical. This requires a single action, has the concentrate, mental, and linguistic traits, and requires that you be able to see each other.\n\nIf your student dies, or if you and your student choose to part ways, you can choose and develop a new student by spending 1 week of downtime training another willing, non-minion ally.\n\n---\n\n**Special** Your student can't be the student of another character with the Iridian Choirmaster Dedication, and if your student takes the Iridian Choirmaster Dedication, they must choose you to be their student.\n\nIridian Choirmaster",
       "traitLinks": [
         {
           "label": "archetype",

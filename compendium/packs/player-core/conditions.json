@@ -9322,7 +9322,7 @@
     "systemVersion": "1.2.10",
     "name": "Spell Effect: Vital Luminance",
     "slug": "spell-effect-vital-luminance-player-core",
-    "descr": "Granted by Vital Luminance\n\nYou glow with bright light in a 30-foot emanation (and dim light to the next 30 feet).\n\nIf an undead creature damages you with an attack or spell while it's within the area of your light, that creature takes vitality damage equal to half your luminance reservoir value. It takes this damage only the first time it damages you in a round. (Healing)\n\n---\n\n*Note: The reservoir value is the effect level times the badge value of this effect. The effect level will be set automatically when casting the spell.*",
+    "descr": "Granted by Vital Luminance\n\nYou glow with bright light in a 30-foot emanation (and dim light to the next 30 feet).\n\nIf an undead creature damages you with an attack or spell while it's within the area of your light, that creature takes vitality damage equal to half your luminance reservoir value. It takes this damage only the first time it damages you in a round. (Healing)",
     "data": {
       "rarity": "common",
       "traits": [],

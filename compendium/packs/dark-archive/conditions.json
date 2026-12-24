@@ -204,7 +204,7 @@
     "systemVersion": "1.2.10",
     "name": "Effect: Curse Maelstrom State",
     "slug": "effect-curse-maelstrom-state-dark-archive",
-    "descr": "Granted by [Curse Maelstrom Dedication](/feat/curse-maelstrom-dedication-dark-archive)\n\nAll creatures other than you within a 10-foot emanation take a -1 status penalty to all saving throws and skill checks. You gain the [Expel Maelstrom](/action/expel-maelstrom-dark-archive) action.",
+    "descr": "Granted by [Curse Maelstrom Dedication](/feat/curse-maelstrom-dedication-dark-archive)\n\nNo matter the source, you can only enter a curse maelstrom state during an encounter, and if you don't end the state on your own, it ends at the end of the encounter. Once it ends, you can't enter a curse maelstrom state again for 1 minute.\n\nWhile in a curse maelstrom state, you can't benefit from [fortune](/trait/fortune) effects, and they also don't cancel [misfortune](/trait/misfortune) effects on you; they simply have no effect.\n\nAll creatures other than you within a 10-foot emanation take a -1 status penalty to all saving throws and skill checks. You gain the [Expel Maelstrom](/action/expel-maelstrom-dark-archive) action.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -223,7 +223,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive (Remastered)"
+        "name": "Dark Archive (Remastered)",
+        "page": 168
       }
     ],
     "modifiers": [],
@@ -435,7 +436,7 @@
     "systemVersion": "1.2.10",
     "name": "Effect: Expel Maelstrom (Failure or Critical Failure)",
     "slug": "effect-expel-maelstrom-failure-or-critical-failure-dark-archive",
-    "descr": "Granted by [Expel Maelstrom](/action/expel-maelstrom-dark-archive)\n\nThe creature takes a -2 status penalty to all saving throws and skill checks for 10 minutes.",
+    "descr": "Granted by [Expel Maelstrom](/action/expel-maelstrom-dark-archive)\n\nThe creature takes a -2 status penalty to all saving throws and skill checks for 10 minutes.\n\n**Critical Failure** The creature also must roll twice and take the lower result on its next saving throw or skill check; this is a [misfortune](/trait/misfortune) effect.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -454,7 +455,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive (Remastered)"
+        "name": "Dark Archive (Remastered)",
+        "page": 169
       }
     ],
     "modifiers": [],
@@ -487,7 +489,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive (Remastered)"
+        "name": "Dark Archive (Remastered)",
+        "page": 169
       }
     ],
     "modifiers": [],

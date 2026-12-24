@@ -6,13 +6,12 @@
     "systemVersion": "1.2.10",
     "name": "Adlet",
     "slug": "adlet",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Adlets",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "adlet",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=63",
       "traitLinks": []
     },
     "attributes": {
@@ -28,9 +27,8 @@
     ],
     "sources": [
       {
-        "name": "Bestiary 3",
-        "page": 311,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=63"
+        "name": "Monster Core 2",
+        "page": 367
       }
     ],
     "modifiers": [],
@@ -44,13 +42,12 @@
     "systemVersion": "1.2.10",
     "name": "Aklo",
     "slug": "aklo",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Evil fey, otherworldly monsters",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "aklo",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=164",
       "traitLinks": []
     },
     "attributes": {
@@ -67,8 +64,7 @@
     "sources": [
       {
         "name": "Player Core",
-        "page": 89,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=164"
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -82,13 +78,12 @@
     "systemVersion": "1.2.10",
     "name": "Alghollthu",
     "slug": "alghollthu",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Alghollthu, thralls, and enemies",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "alghollthu",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=24",
       "traitLinks": []
     },
     "attributes": {
@@ -104,9 +99,8 @@
     ],
     "sources": [
       {
-        "name": "Bestiary",
-        "page": 348,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=24"
+        "name": "Monster Core",
+        "page": 365
       }
     ],
     "modifiers": [],
@@ -120,13 +114,12 @@
     "systemVersion": "1.2.10",
     "name": "Amurrun",
     "slug": "amurrun",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Catfolk",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "amurrun",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=25",
       "traitLinks": []
     },
     "attributes": {
@@ -142,9 +135,8 @@
     ],
     "sources": [
       {
-        "name": "Bestiary",
-        "page": 348,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=25"
+        "name": "Monster Core",
+        "page": 365
       }
     ],
     "modifiers": [],
@@ -158,13 +150,12 @@
     "systemVersion": "1.2.10",
     "name": "Arboreal",
     "slug": "arboreal",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Arboreals and other plant creatures",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "arboreal",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=26",
       "traitLinks": []
     },
     "attributes": {
@@ -180,9 +171,8 @@
     ],
     "sources": [
       {
-        "name": "Bestiary",
-        "page": 348,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=26"
+        "name": "Monster Core",
+        "page": 365
       }
     ],
     "modifiers": [],
@@ -196,13 +186,12 @@
     "systemVersion": "1.2.10",
     "name": "Boggard",
     "slug": "boggard",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Boggards",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "boggard",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=27",
       "traitLinks": []
     },
     "attributes": {
@@ -218,9 +207,8 @@
     ],
     "sources": [
       {
-        "name": "Bestiary",
-        "page": 348,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=27"
+        "name": "Monster Core",
+        "page": 365
       }
     ],
     "modifiers": [],
@@ -234,13 +222,12 @@
     "systemVersion": "1.2.10",
     "name": "Caligni",
     "slug": "caligni",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Calignis and associated creatures",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "caligni",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=28",
       "traitLinks": []
     },
     "attributes": {
@@ -256,9 +243,8 @@
     ],
     "sources": [
       {
-        "name": "Bestiary",
-        "page": 348,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=28"
+        "name": "Monster Core",
+        "page": 365
       }
     ],
     "modifiers": [],
@@ -272,13 +258,12 @@
     "systemVersion": "1.2.10",
     "name": "Chthonian",
     "slug": "chthonian",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Demons",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "chthonian",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=114",
       "traitLinks": []
     },
     "attributes": {
@@ -295,8 +280,7 @@
     "sources": [
       {
         "name": "Player Core",
-        "page": 89,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=114"
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -310,13 +294,12 @@
     "systemVersion": "1.2.10",
     "name": "Common",
     "slug": "common",
-    "descr": "A common language regularly encountered around the Inner Sea.",
+    "descr": "**Speakers** Humans, dwarves, elves, halflings, and other common ancestries",
     "data": {
       "traits": [],
       "category": "common",
       "code": "common",
       "rarity": "common",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=155",
       "traitLinks": []
     },
     "attributes": {
@@ -333,8 +316,7 @@
     "sources": [
       {
         "name": "Player Core",
-        "page": 89,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=155"
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -348,13 +330,12 @@
     "systemVersion": "1.2.10",
     "name": "Cyclops",
     "slug": "cyclops",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Cyclopes",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "cyclops",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=30",
       "traitLinks": []
     },
     "attributes": {
@@ -370,9 +351,8 @@
     ],
     "sources": [
       {
-        "name": "Bestiary",
-        "page": 348,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=30"
+        "name": "Monster Core",
+        "page": 365
       }
     ],
     "modifiers": [],
@@ -386,13 +366,12 @@
     "systemVersion": "1.2.10",
     "name": "D'ziriak",
     "slug": "dziriak",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** D'ziriaks",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "dziriak",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=58",
       "traitLinks": []
     },
     "attributes": {
@@ -408,9 +387,8 @@
     ],
     "sources": [
       {
-        "name": "Bestiary 2",
-        "page": 311,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=58"
+        "name": "Monster Core 2",
+        "page": 367
       }
     ],
     "modifiers": [],
@@ -424,13 +402,12 @@
     "systemVersion": "1.2.10",
     "name": "Daemonic",
     "slug": "daemonic",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Daemons and those who buy souls",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "daemonic",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=31",
       "traitLinks": []
     },
     "attributes": {
@@ -446,9 +423,8 @@
     ],
     "sources": [
       {
-        "name": "Bestiary",
-        "page": 348,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=31"
+        "name": "Monster Core",
+        "page": 365
       }
     ],
     "modifiers": [],
@@ -462,13 +438,12 @@
     "systemVersion": "1.2.10",
     "name": "Diabolic",
     "slug": "diabolic",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Devils",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "diabolic",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=117",
       "traitLinks": []
     },
     "attributes": {
@@ -485,8 +460,7 @@
     "sources": [
       {
         "name": "Player Core",
-        "page": 89,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=117"
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -500,13 +474,12 @@
     "systemVersion": "1.2.10",
     "name": "Draconic",
     "slug": "draconic",
-    "descr": "A [common](/language/common) language regularly encountered around the Inner Sea.",
+    "descr": "**Speakers** Dragons, reptilian humanoids",
     "data": {
       "traits": [],
       "category": "common",
       "code": "draconic",
       "rarity": "common",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=156",
       "traitLinks": []
     },
     "attributes": {
@@ -523,8 +496,7 @@
     "sources": [
       {
         "name": "Player Core",
-        "page": 89,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=156"
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -538,13 +510,12 @@
     "systemVersion": "1.2.10",
     "name": "Dwarven",
     "slug": "dwarven",
-    "descr": "A [common](/language/common) language regularly encountered around the Inner Sea.",
+    "descr": "**Speakers** Dwarves",
     "data": {
       "traits": [],
       "category": "common",
       "code": "dwarven",
       "rarity": "common",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=157",
       "traitLinks": []
     },
     "attributes": {
@@ -561,8 +532,7 @@
     "sources": [
       {
         "name": "Player Core",
-        "page": 89,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=157"
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -576,13 +546,12 @@
     "systemVersion": "1.2.10",
     "name": "Elven",
     "slug": "elven",
-    "descr": "A [common](/language/common) language regularly encountered around the Inner Sea.",
+    "descr": "**Speakers** Aiuvarins, elves",
     "data": {
       "traits": [],
       "category": "common",
       "code": "elven",
       "rarity": "common",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=158",
       "traitLinks": []
     },
     "attributes": {
@@ -599,8 +568,7 @@
     "sources": [
       {
         "name": "Player Core",
-        "page": 89,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=158"
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -614,13 +582,12 @@
     "systemVersion": "1.2.10",
     "name": "Empyrean",
     "slug": "empyrean",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Angels and other celestials",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "empyrean",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=115",
       "traitLinks": []
     },
     "attributes": {
@@ -637,8 +604,7 @@
     "sources": [
       {
         "name": "Player Core",
-        "page": 89,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=115"
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -652,13 +618,10 @@
     "systemVersion": "1.2.10",
     "name": "Erutaki",
     "slug": "erutaki",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "",
     "data": {
       "traits": [],
-      "category": "uncommon",
       "code": "erutaki",
-      "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=54",
       "traitLinks": []
     },
     "attributes": {
@@ -669,14 +632,12 @@
     "tags": [
       "language",
       "player-core",
-      "remaster",
-      "uncommon"
+      "remaster"
     ],
     "sources": [
       {
-        "name": "PFS Character Options",
-        "page": 1,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=54"
+        "name": "NPC Core",
+        "page": 58
       }
     ],
     "modifiers": [],
@@ -690,13 +651,12 @@
     "systemVersion": "1.2.10",
     "name": "Fey",
     "slug": "fey",
-    "descr": "A [common](/language/common) language regularly encountered around the Inner Sea.",
+    "descr": "**Speakers** Fey, centaurs, plant and fungus creatures",
     "data": {
       "traits": [],
       "category": "common",
       "code": "fey",
       "rarity": "common",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=119",
       "traitLinks": []
     },
     "attributes": {
@@ -713,8 +673,7 @@
     "sources": [
       {
         "name": "Player Core",
-        "page": 89,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=119"
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -728,13 +687,12 @@
     "systemVersion": "1.2.10",
     "name": "Girtablilu",
     "slug": "girtablilu",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Girtablilus",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "girtablilu",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=64",
       "traitLinks": []
     },
     "attributes": {
@@ -750,9 +708,8 @@
     ],
     "sources": [
       {
-        "name": "Bestiary 3",
-        "page": 311,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=64"
+        "name": "Monster Core 2",
+        "page": 367
       }
     ],
     "modifiers": [],
@@ -766,13 +723,12 @@
     "systemVersion": "1.2.10",
     "name": "Gnomish",
     "slug": "gnomish",
-    "descr": "A [common](/language/common) language regularly encountered around the Inner Sea.",
+    "descr": "**Speakers** Gnomes",
     "data": {
       "traits": [],
       "category": "common",
       "code": "gnomish",
       "rarity": "common",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=159",
       "traitLinks": []
     },
     "attributes": {
@@ -789,8 +745,7 @@
     "sources": [
       {
         "name": "Player Core",
-        "page": 89,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=159"
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -804,13 +759,12 @@
     "systemVersion": "1.2.10",
     "name": "Goblin",
     "slug": "goblin",
-    "descr": "A [common](/language/common) language regularly encountered around the Inner Sea.",
+    "descr": "**Speakers** Goblins, hobgoblins, bugbears",
     "data": {
       "traits": [],
       "category": "common",
       "code": "goblin",
       "rarity": "common",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=160",
       "traitLinks": []
     },
     "attributes": {
@@ -827,8 +781,7 @@
     "sources": [
       {
         "name": "Player Core",
-        "page": 89,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=160"
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -842,13 +795,12 @@
     "systemVersion": "1.2.10",
     "name": "Grioth",
     "slug": "grioth",
-    "descr": "A rare language that normally requires special access or discovery during play.",
+    "descr": "**Speakers** Grioths",
     "data": {
       "traits": [],
-      "category": "rare",
+      "category": "uncommon",
       "code": "grioth",
-      "rarity": "rare",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=65",
+      "rarity": "uncommon",
       "traitLinks": []
     },
     "attributes": {
@@ -859,14 +811,13 @@
     "tags": [
       "language",
       "player-core",
-      "rare",
-      "remaster"
+      "remaster",
+      "uncommon"
     ],
     "sources": [
       {
-        "name": "Bestiary 3",
-        "page": 311,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=65"
+        "name": "Monster Core 2",
+        "page": 367
       }
     ],
     "modifiers": [],
@@ -880,13 +831,12 @@
     "systemVersion": "1.2.10",
     "name": "Halfling",
     "slug": "halfling",
-    "descr": "A [common](/language/common) language regularly encountered around the Inner Sea.",
+    "descr": "**Speakers** Halflings",
     "data": {
       "traits": [],
       "category": "common",
       "code": "halfling",
       "rarity": "common",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=161",
       "traitLinks": []
     },
     "attributes": {
@@ -903,8 +853,7 @@
     "sources": [
       {
         "name": "Player Core",
-        "page": 89,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=161"
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -918,13 +867,12 @@
     "systemVersion": "1.2.10",
     "name": "Hallit",
     "slug": "hallit",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "[Regional languages](/rule/regional-languages-rules-2096)",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "hallit",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=167",
       "traitLinks": []
     },
     "attributes": {
@@ -941,8 +889,11 @@
     "sources": [
       {
         "name": "GM Core",
-        "page": 159,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=167"
+        "page": 159
+      },
+      {
+        "name": "Player Core",
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -956,13 +907,12 @@
     "systemVersion": "1.2.10",
     "name": "Iruxi",
     "slug": "iruxi",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Lizardfolk",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "iruxi",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=32",
       "traitLinks": []
     },
     "attributes": {
@@ -978,47 +928,8 @@
     ],
     "sources": [
       {
-        "name": "Bestiary",
-        "page": 348,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=32"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "A26A50E9-7B51-5D9B-8374-7FD1D9BAF800",
-    "kind": "Language",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Jistka",
-    "slug": "jistka",
-    "descr": "A rare language that normally requires special access or discovery during play.",
-    "data": {
-      "traits": [],
-      "category": "rare",
-      "code": "jistka",
-      "rarity": "rare",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=93",
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "language",
-      "player-core",
-      "rare",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Guns & Gears (Remastered)",
-        "page": 37,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=93"
+        "name": "Monster Core",
+        "page": 365
       }
     ],
     "modifiers": [],
@@ -1032,13 +943,12 @@
     "systemVersion": "1.2.10",
     "name": "Jotun",
     "slug": "jotun",
-    "descr": "A [common](/language/common) language regularly encountered around the Inner Sea.",
+    "descr": "**Speakers** Giants, ogres, trolls, cyclopes",
     "data": {
       "traits": [],
       "category": "common",
       "code": "jotun",
       "rarity": "common",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=162",
       "traitLinks": []
     },
     "attributes": {
@@ -1055,8 +965,7 @@
     "sources": [
       {
         "name": "Player Core",
-        "page": 89,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=162"
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -1070,13 +979,12 @@
     "systemVersion": "1.2.10",
     "name": "Jyoti",
     "slug": "jyoti",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Jyotis",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "jyoti",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=60",
       "traitLinks": []
     },
     "attributes": {
@@ -1092,9 +1000,8 @@
     ],
     "sources": [
       {
-        "name": "Bestiary 2",
-        "page": 311,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=60"
+        "name": "Monster Core 2",
+        "page": 367
       }
     ],
     "modifiers": [],
@@ -1108,13 +1015,12 @@
     "systemVersion": "1.2.10",
     "name": "Kelish",
     "slug": "kelish",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "[Regional languages](/rule/regional-languages-rules-2096)",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "kelish",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=168",
       "traitLinks": []
     },
     "attributes": {
@@ -1131,8 +1037,11 @@
     "sources": [
       {
         "name": "GM Core",
-        "page": 159,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=168"
+        "page": 159
+      },
+      {
+        "name": "Player Core",
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -1146,13 +1055,12 @@
     "systemVersion": "1.2.10",
     "name": "Kholo",
     "slug": "kholo",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** The hyena-like kholos",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "kholo",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=122",
       "traitLinks": []
     },
     "attributes": {
@@ -1169,8 +1077,7 @@
     "sources": [
       {
         "name": "Player Core",
-        "page": 89,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=122"
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -1184,13 +1091,12 @@
     "systemVersion": "1.2.10",
     "name": "Lashunta",
     "slug": "lashunta",
-    "descr": "A rare language that normally requires special access or discovery during play.",
+    "descr": "[Shotalashu](/creature/shotalashu-howl-of-the-wild)\n\n**Languages** [Elven](/language/elven), Lashunta (can't speak any language)",
     "data": {
       "traits": [],
       "category": "rare",
       "code": "lashunta",
       "rarity": "rare",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=177",
       "traitLinks": []
     },
     "attributes": {
@@ -1207,8 +1113,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 180,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=177"
+        "page": 180
       }
     ],
     "modifiers": [],
@@ -1222,13 +1127,12 @@
     "systemVersion": "1.2.10",
     "name": "Muan",
     "slug": "muan",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Wood elemental creatures",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "muan",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=108",
       "traitLinks": []
     },
     "attributes": {
@@ -1244,8 +1148,8 @@
     ],
     "sources": [
       {
-        "name": "Rage of Elements",
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=108"
+        "name": "Player Core",
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -1259,13 +1163,12 @@
     "systemVersion": "1.2.10",
     "name": "Munavri",
     "slug": "munavri",
-    "descr": "A rare language that normally requires special access or discovery during play.",
+    "descr": "**Speakers** Munavris",
     "data": {
       "traits": [],
       "category": "rare",
       "code": "munavri",
       "rarity": "rare",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=68",
       "traitLinks": []
     },
     "attributes": {
@@ -1281,9 +1184,8 @@
     ],
     "sources": [
       {
-        "name": "Bestiary 3",
-        "page": 311,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=68"
+        "name": "Monster Core 2",
+        "page": 367
       }
     ],
     "modifiers": [],
@@ -1297,13 +1199,12 @@
     "systemVersion": "1.2.10",
     "name": "Mwangi",
     "slug": "mwangi",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "[Regional languages](/rule/regional-languages-rules-2096)",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "mwangi",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=169",
       "traitLinks": []
     },
     "attributes": {
@@ -1320,8 +1221,11 @@
     "sources": [
       {
         "name": "GM Core",
-        "page": 159,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=169"
+        "page": 159
+      },
+      {
+        "name": "Player Core",
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -1335,13 +1239,12 @@
     "systemVersion": "1.2.10",
     "name": "Necril",
     "slug": "necril",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Ghouls, intelligent undead",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "necril",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=165",
       "traitLinks": []
     },
     "attributes": {
@@ -1358,8 +1261,7 @@
     "sources": [
       {
         "name": "Player Core",
-        "page": 89,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=165"
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -1373,13 +1275,12 @@
     "systemVersion": "1.2.10",
     "name": "Orcish",
     "slug": "orcish",
-    "descr": "A [common](/language/common) language regularly encountered around the Inner Sea.",
+    "descr": "**Speakers** Dromaars, orcs",
     "data": {
       "traits": [],
       "category": "common",
       "code": "orcish",
       "rarity": "common",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=163",
       "traitLinks": []
     },
     "attributes": {
@@ -1396,45 +1297,7 @@
     "sources": [
       {
         "name": "Player Core",
-        "page": 89,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=163"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "FD79BA16-FDDD-5FF2-9836-B1A0649A0586",
-    "kind": "Language",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Orvian",
-    "slug": "orvian",
-    "descr": "A rare language that normally requires special access or discovery during play.",
-    "data": {
-      "traits": [],
-      "category": "rare",
-      "code": "orvian",
-      "rarity": "rare",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=120",
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "language",
-      "player-core",
-      "rare",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Rage of Elements",
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=120"
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -1448,13 +1311,12 @@
     "systemVersion": "1.2.10",
     "name": "Osiriani",
     "slug": "osiriani",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "[Regional languages](/rule/regional-languages-rules-2096)",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "osiriani",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=170",
       "traitLinks": []
     },
     "attributes": {
@@ -1471,8 +1333,11 @@
     "sources": [
       {
         "name": "GM Core",
-        "page": 159,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=170"
+        "page": 159
+      },
+      {
+        "name": "Player Core",
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -1486,13 +1351,12 @@
     "systemVersion": "1.2.10",
     "name": "Petran",
     "slug": "petran",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Earth elemental creatures",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "petran",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=109",
       "traitLinks": []
     },
     "attributes": {
@@ -1509,8 +1373,7 @@
     "sources": [
       {
         "name": "Player Core",
-        "page": 89,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=109"
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -1524,13 +1387,12 @@
     "systemVersion": "1.2.10",
     "name": "Protean",
     "slug": "protean",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Proteans and related creatures",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "protean",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=33",
       "traitLinks": []
     },
     "attributes": {
@@ -1546,9 +1408,8 @@
     ],
     "sources": [
       {
-        "name": "Bestiary",
-        "page": 348,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=33"
+        "name": "Monster Core",
+        "page": 365
       }
     ],
     "modifiers": [],
@@ -1562,13 +1423,12 @@
     "systemVersion": "1.2.10",
     "name": "Pyric",
     "slug": "pyric",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Fire elemental creatures",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "pyric",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=110",
       "traitLinks": []
     },
     "attributes": {
@@ -1585,46 +1445,7 @@
     "sources": [
       {
         "name": "Player Core",
-        "page": 89,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=110"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "6905C058-76D0-5535-AC30-5228E89371D2",
-    "kind": "Language",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Rasu",
-    "slug": "rasu",
-    "descr": "A rare language that normally requires special access or discovery during play.",
-    "data": {
-      "traits": [],
-      "category": "rare",
-      "code": "rasu",
-      "rarity": "rare",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=82",
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "language",
-      "player-core",
-      "rare",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "The Mwangi Expanse",
-        "page": 107,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=82"
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -1638,13 +1459,12 @@
     "systemVersion": "1.2.10",
     "name": "Requian",
     "slug": "requian",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Psychopomps and related creatures",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "requian",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=34",
       "traitLinks": []
     },
     "attributes": {
@@ -1660,9 +1480,8 @@
     ],
     "sources": [
       {
-        "name": "Bestiary",
-        "page": 348,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=34"
+        "name": "Monster Core",
+        "page": 365
       }
     ],
     "modifiers": [],
@@ -1676,13 +1495,12 @@
     "systemVersion": "1.2.10",
     "name": "Sakvroth",
     "slug": "sakvroth",
-    "descr": "A [common](/language/common) language regularly encountered around the Inner Sea.",
+    "descr": "**Speakers** Subterranean civilizations, serpentfolk",
     "data": {
       "traits": [],
       "category": "common",
       "code": "sakvroth",
       "rarity": "common",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=118",
       "traitLinks": []
     },
     "attributes": {
@@ -1699,8 +1517,7 @@
     "sources": [
       {
         "name": "Player Core",
-        "page": 89,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=118"
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -1714,13 +1531,12 @@
     "systemVersion": "1.2.10",
     "name": "Samsaran",
     "slug": "samsaran",
-    "descr": "A rare language that normally requires special access or discovery during play.",
+    "descr": "**Speakers** Samsarans",
     "data": {
       "traits": [],
       "category": "rare",
       "code": "samsaran",
       "rarity": "rare",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=69",
       "traitLinks": []
     },
     "attributes": {
@@ -1736,9 +1552,8 @@
     ],
     "sources": [
       {
-        "name": "Bestiary 3",
-        "page": 311,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=69"
+        "name": "Monster Core 2",
+        "page": 367
       }
     ],
     "modifiers": [],
@@ -1752,13 +1567,12 @@
     "systemVersion": "1.2.10",
     "name": "Shadowtongue",
     "slug": "shadowtongue",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "shadowtongue",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=166",
       "traitLinks": []
     },
     "attributes": {
@@ -1775,8 +1589,7 @@
     "sources": [
       {
         "name": "Player Core",
-        "page": 89,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=166"
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -1790,13 +1603,12 @@
     "systemVersion": "1.2.10",
     "name": "Shae",
     "slug": "shae",
-    "descr": "A rare language that normally requires special access or discovery during play.",
+    "descr": "**Speakers** Shae",
     "data": {
       "traits": [],
       "category": "rare",
       "code": "shae",
       "rarity": "rare",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=71",
       "traitLinks": []
     },
     "attributes": {
@@ -1812,47 +1624,8 @@
     ],
     "sources": [
       {
-        "name": "Bestiary 3",
-        "page": 311,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=71"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "F8333542-677F-50FE-8C79-0C8E0505C4B1",
-    "kind": "Language",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Shoanti",
-    "slug": "shoanti",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
-    "data": {
-      "traits": [],
-      "category": "uncommon",
-      "code": "shoanti",
-      "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=171",
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "language",
-      "player-core",
-      "remaster",
-      "uncommon"
-    ],
-    "sources": [
-      {
-        "name": "GM Core",
-        "page": 159,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=171"
+        "name": "Monster Core 2",
+        "page": 367
       }
     ],
     "modifiers": [],
@@ -1866,13 +1639,12 @@
     "systemVersion": "1.2.10",
     "name": "Skald",
     "slug": "skald",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "[Regional languages](/rule/regional-languages-rules-2096)",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "skald",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=172",
       "traitLinks": []
     },
     "attributes": {
@@ -1889,8 +1661,11 @@
     "sources": [
       {
         "name": "GM Core",
-        "page": 159,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=172"
+        "page": 159
+      },
+      {
+        "name": "Player Core",
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -1904,13 +1679,12 @@
     "systemVersion": "1.2.10",
     "name": "Sphinx",
     "slug": "sphinx",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Sphinxes",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "sphinx",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=35",
       "traitLinks": []
     },
     "attributes": {
@@ -1926,9 +1700,8 @@
     ],
     "sources": [
       {
-        "name": "Bestiary",
-        "page": 348,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=35"
+        "name": "Monster Core",
+        "page": 365
       }
     ],
     "modifiers": [],
@@ -1942,13 +1715,10 @@
     "systemVersion": "1.2.10",
     "name": "Strix",
     "slug": "strix",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speaker examples** [Strix Kinmate](/creature/strix-kinmate-monster-core-2), [Strix Aerialist](/creature/strix-aerialist-monster-core-2)",
     "data": {
       "traits": [],
-      "category": "uncommon",
       "code": "strix",
-      "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=50",
       "traitLinks": []
     },
     "attributes": {
@@ -1959,14 +1729,12 @@
     "tags": [
       "language",
       "player-core",
-      "remaster",
-      "uncommon"
+      "remaster"
     ],
     "sources": [
       {
-        "name": "Pathfinder #147: Tomorrow Must Burn",
-        "page": 80,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=50"
+        "name": "Monster Core 2",
+        "page": 307
       }
     ],
     "modifiers": [],
@@ -1980,13 +1748,12 @@
     "systemVersion": "1.2.10",
     "name": "Surki",
     "slug": "surki",
-    "descr": "A rare language that normally requires special access or discovery during play.",
+    "descr": "**Speakers** [Surki](/ancestry/surki-howl-of-the-wild)",
     "data": {
       "traits": [],
       "category": "rare",
       "code": "surki",
       "rarity": "rare",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=176",
       "traitLinks": []
     },
     "attributes": {
@@ -2003,8 +1770,7 @@
     "sources": [
       {
         "name": "Howl of the Wild",
-        "page": 47,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=176"
+        "page": 47
       }
     ],
     "modifiers": [],
@@ -2018,13 +1784,12 @@
     "systemVersion": "1.2.10",
     "name": "Sussuran",
     "slug": "sussuran",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Air elemental creatures, flying creatures",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "sussuran",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=111",
       "traitLinks": []
     },
     "attributes": {
@@ -2041,8 +1806,7 @@
     "sources": [
       {
         "name": "Player Core",
-        "page": 89,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=111"
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -2056,13 +1820,12 @@
     "systemVersion": "1.2.10",
     "name": "Talican",
     "slug": "talican",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Metal elemental creatures",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "talican",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=112",
       "traitLinks": []
     },
     "attributes": {
@@ -2078,8 +1841,8 @@
     ],
     "sources": [
       {
-        "name": "Rage of Elements",
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=112"
+        "name": "Player Core",
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -2093,13 +1856,12 @@
     "systemVersion": "1.2.10",
     "name": "Tanuki",
     "slug": "tanuki",
-    "descr": "A [common](/language/common) language regularly encountered around the Inner Sea.",
+    "descr": "**Speakers** [Tanuki](/ancestry/tanuki-tian-xia-character-guide-ancestry-ancestry-90)",
     "data": {
       "traits": [],
       "category": "common",
       "code": "tanuki",
       "rarity": "common",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=179",
       "traitLinks": []
     },
     "attributes": {
@@ -2116,8 +1878,7 @@
     "sources": [
       {
         "name": "Tian Xia Character Guide",
-        "page": 65,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=179"
+        "page": 65
       }
     ],
     "modifiers": [],
@@ -2131,13 +1892,12 @@
     "systemVersion": "1.2.10",
     "name": "Tengu",
     "slug": "tengu",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Tengus",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "tengu",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=47",
       "traitLinks": []
     },
     "attributes": {
@@ -2153,9 +1913,8 @@
     ],
     "sources": [
       {
-        "name": "Bestiary",
-        "page": 310,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=47"
+        "name": "Monster Core",
+        "page": 365
       }
     ],
     "modifiers": [],
@@ -2169,13 +1928,12 @@
     "systemVersion": "1.2.10",
     "name": "Thalassic",
     "slug": "thalassic",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Aquatic creatures, water elemental creatures",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "thalassic",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=113",
       "traitLinks": []
     },
     "attributes": {
@@ -2192,8 +1950,7 @@
     "sources": [
       {
         "name": "Player Core",
-        "page": 89,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=113"
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -2207,13 +1964,10 @@
     "systemVersion": "1.2.10",
     "name": "Thassilonian",
     "slug": "thassilonian",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "",
     "data": {
       "traits": [],
-      "category": "uncommon",
       "code": "thassilonian",
-      "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=52",
       "traitLinks": []
     },
     "attributes": {
@@ -2224,14 +1978,16 @@
     "tags": [
       "language",
       "player-core",
-      "remaster",
-      "uncommon"
+      "remaster"
     ],
     "sources": [
       {
-        "name": "World Guide",
-        "page": 108,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=52"
+        "name": "Monster Core 2",
+        "page": 46
+      },
+      {
+        "name": "Battlecry!",
+        "page": 191
       }
     ],
     "modifiers": [],
@@ -2245,13 +2001,12 @@
     "systemVersion": "1.2.10",
     "name": "Tien",
     "slug": "tien",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "[Regional languages](/rule/regional-languages-rules-2096)",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "tien",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=173",
       "traitLinks": []
     },
     "attributes": {
@@ -2268,8 +2023,11 @@
     "sources": [
       {
         "name": "GM Core",
-        "page": 159,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=173"
+        "page": 159
+      },
+      {
+        "name": "Player Core",
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -2283,13 +2041,12 @@
     "systemVersion": "1.2.10",
     "name": "Tripkee",
     "slug": "tripkee",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** [Tripkee](/ancestry/tripkee-player-core-2)",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "tripkee",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=178",
       "traitLinks": []
     },
     "attributes": {
@@ -2306,8 +2063,7 @@
     "sources": [
       {
         "name": "Player Core 2",
-        "page": 37,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=178"
+        "page": 37
       }
     ],
     "modifiers": [],
@@ -2321,13 +2077,12 @@
     "systemVersion": "1.2.10",
     "name": "Utopian",
     "slug": "utopian",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Aeons, archons, coatls, and allies",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "utopian",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=36",
       "traitLinks": []
     },
     "attributes": {
@@ -2343,9 +2098,8 @@
     ],
     "sources": [
       {
-        "name": "Bestiary",
-        "page": 348,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=36"
+        "name": "Monster Core",
+        "page": 365
       }
     ],
     "modifiers": [],
@@ -2359,51 +2113,12 @@
     "systemVersion": "1.2.10",
     "name": "Vanara",
     "slug": "vanara",
-    "descr": "A rare language that normally requires special access or discovery during play.",
-    "data": {
-      "traits": [],
-      "category": "rare",
-      "code": "vanara",
-      "rarity": "rare",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=72",
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "language",
-      "player-core",
-      "rare",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Bestiary 3",
-        "page": 311,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=72"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "6BA05CCE-23D7-5A8D-9CFF-84496124F877",
-    "kind": "Language",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Varisian",
-    "slug": "varisian",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "**Speakers** Vanaras",
     "data": {
       "traits": [],
       "category": "uncommon",
-      "code": "varisian",
+      "code": "vanara",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=174",
       "traitLinks": []
     },
     "attributes": {
@@ -2419,9 +2134,8 @@
     ],
     "sources": [
       {
-        "name": "GM Core",
-        "page": 159,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=174"
+        "name": "Monster Core 2",
+        "page": 367
       }
     ],
     "modifiers": [],
@@ -2435,13 +2149,45 @@
     "systemVersion": "1.2.10",
     "name": "Varki",
     "slug": "varki",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "",
+    "data": {
+      "traits": [],
+      "code": "varki",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "language",
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "NPC Core",
+        "page": 58
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "C75AB76A-FBA8-541A-AE2F-CD0BF7642908",
+    "kind": "Language",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Vishkanyan",
+    "slug": "vishkanyan",
+    "descr": "**Speakers** Vishkanyas",
     "data": {
       "traits": [],
       "category": "uncommon",
-      "code": "varki",
+      "code": "vishkanyan",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=55",
       "traitLinks": []
     },
     "attributes": {
@@ -2457,47 +2203,8 @@
     ],
     "sources": [
       {
-        "name": "PFS Character Options",
-        "page": 1,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=55"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "C75AB76A-FBA8-541A-AE2F-CD0BF7642908",
-    "kind": "Language",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Vishkanyan",
-    "slug": "vishkanyan",
-    "descr": "A rare language that normally requires special access or discovery during play.",
-    "data": {
-      "traits": [],
-      "category": "rare",
-      "code": "vishkanyan",
-      "rarity": "rare",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=73",
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "language",
-      "player-core",
-      "rare",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Bestiary 3",
-        "page": 311,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=73"
+        "name": "Monster Core 2",
+        "page": 367
       }
     ],
     "modifiers": [],
@@ -2511,13 +2218,12 @@
     "systemVersion": "1.2.10",
     "name": "Vudrani",
     "slug": "vudrani",
-    "descr": "An uncommon language most frequently spoken by native speakers; scholars and people connected to its associated cultures might also know it.",
+    "descr": "[Regional languages](/rule/regional-languages-rules-2096)",
     "data": {
       "traits": [],
       "category": "uncommon",
       "code": "vudrani",
       "rarity": "uncommon",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=175",
       "traitLinks": []
     },
     "attributes": {
@@ -2534,8 +2240,11 @@
     "sources": [
       {
         "name": "GM Core",
-        "page": 159,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=175"
+        "page": 159
+      },
+      {
+        "name": "Player Core",
+        "page": 89
       }
     ],
     "modifiers": [],
@@ -2549,13 +2258,12 @@
     "systemVersion": "1.2.10",
     "name": "Wayang",
     "slug": "wayang",
-    "descr": "A [common](/language/common) language regularly encountered around the Inner Sea.",
+    "descr": "**Speakers** [Wayang](/ancestry/wayang-tian-xia-character-guide-ancestry-ancestry-91)",
     "data": {
       "traits": [],
       "category": "common",
       "code": "wayang",
       "rarity": "common",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=180",
       "traitLinks": []
     },
     "attributes": {
@@ -2572,8 +2280,7 @@
     "sources": [
       {
         "name": "Tian Xia Character Guide",
-        "page": 71,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=180"
+        "page": 71
       }
     ],
     "modifiers": [],
@@ -2587,7 +2294,7 @@
     "systemVersion": "1.2.10",
     "name": "Wildsong",
     "slug": "wildsong",
-    "descr": "A secret language that can be learned only through abilities or access that specifically grant it.",
+    "descr": "[Druid](/class/druid-player-core)\n\nYou know the Wildsong, a secret language known only within druid orders, in addition to any languages you know through your ancestry. Teaching the Wildsong to non-druids is anathema.",
     "data": {
       "traits": [
         "secret"
@@ -2595,7 +2302,6 @@
       "category": "secret",
       "code": "wildsong",
       "rarity": "common",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=116",
       "traitLinks": [
         {
           "label": "secret",
@@ -2618,8 +2324,11 @@
     "sources": [
       {
         "name": "Player Core",
-        "page": 89,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=116"
+        "page": 89
+      },
+      {
+        "name": "Player Core",
+        "page": 126
       }
     ],
     "modifiers": [],
@@ -2633,13 +2342,12 @@
     "systemVersion": "1.2.10",
     "name": "Ysoki",
     "slug": "ysoki",
-    "descr": "A [common](/language/common) language regularly encountered around the Inner Sea.",
+    "descr": "**Speakers** [Ratfolk](/ancestry/ratfolk-player-core-2)",
     "data": {
       "traits": [],
       "category": "common",
       "code": "ysoki",
       "rarity": "common",
-      "referenceUrl": "https://2e.aonprd.com/Languages.aspx?ID=189",
       "traitLinks": []
     },
     "attributes": {
@@ -2656,8 +2364,110 @@
     "sources": [
       {
         "name": "Player Core 2",
-        "page": 29,
-        "url": "https://2e.aonprd.com/Languages.aspx?ID=189"
+        "page": 29
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "FB0B1964-9A58-5CC9-B8E5-CF661AB3E91E",
+    "kind": "Language",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Azlanti",
+    "slug": "azlanti",
+    "descr": "",
+    "data": {
+      "traits": [],
+      "code": "azlanti",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "language",
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "High Seas",
+        "page": 116
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "F0CFEEE4-BE5B-58AB-9481-C7D5BE19980A",
+    "kind": "Language",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Nagaji",
+    "slug": "nagaji",
+    "descr": "",
+    "data": {
+      "traits": [],
+      "code": "nagaji",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "language",
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Draconic Codex",
+        "page": 136
+      },
+      {
+        "name": "Draconic Codex",
+        "page": 137
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "AFC7C9C9-4B0F-5B1D-882B-07DFEC70162E",
+    "kind": "Language",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Minatan",
+    "slug": "minatan",
+    "descr": "[Wayang](/ancestry/wayang-tian-xia-character-guide-ancestry-ancestry-91)",
+    "data": {
+      "traits": [],
+      "code": "minatan",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "language",
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Tian Xia Character Guide",
+        "page": 71
       }
     ],
     "modifiers": [],

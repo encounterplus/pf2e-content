@@ -2783,7 +2783,7 @@
     "systemVersion": "1.2.10",
     "name": "Ancestors",
     "slug": "ancestors-player-core-2",
-    "descr": "The voices of generations past speak to you, and you hear their words. You might resent the constant interruption, or you might revere the spirits of those who came before. Perhaps you hail from a culture with strong ancestral traditions, such as the Shoanti Skoan-Quah (Skull Clan), a traditional dwarven community that worships Torag's family pantheon, or a group that reveres Erastil or Pharasma. You might commune with powerful psychopomps who shepherd souls to the afterlife, with the River of Souls itself, or with those spirits who have become trapped outside of the great cycle of spiritual rebirth. You learn from their whispers and the fragments of their memories, but opening your mind to their knowledge and experience also allows them to meddle in your worldly affairs.\n\n**Granted Spells**\n\n**cantrip:** [Guidance](/spell/guidance-player-core)**1st:** [Ill Omen](/spell/ill-omen-player-core)**2nd:** [Ghostly Carrier](/spell/ghostly-carrier-player-core)**5th:** [Dreaming Potential](/spell/dreaming-potential-player-core)\n\n**Revelation Spells**\n\n**initial:** [Ancestral Touch](/spell/ancestral-touch-player-core-2)**advanced:** [Ancestral Defense](/spell/ancestral-defense-player-core-2)**greater:** [Ancestral Form](/spell/ancestral-form-player-core-2)\n\n**Related Domains** [death](/domain/death), duty, family, soul\n\n**Mystery Skill** Society\n\n**Oracle Feat** [Whispers Of Weakness](/feat/whispers-of-weakness-player-core-2)\n\n[Curse Of Ancestral Meddling](/feat/curse-of-ancestral-meddling-player-core-2)",
+    "descr": "The voices of generations past speak to you, and you hear their words. You might resent the constant interruption, or you might revere the spirits of those who came before. You might commune with powerful psychopomps who shepherd souls to the afterlife, or with those spirits who have become trapped outside of the great cycle of spiritual rebirth. You learn from their whispers and the fragments of their memories, but opening your mind to their knowledge and experience also allows them to meddle in your worldly affairs.\n\n**Granted Spells**\n\n**cantrip:** [Guidance](/spell/guidance-player-core)\n\n**1st:** [Ill Omen](/spell/ill-omen-player-core)\n\n**2nd:** [Ghostly Carrier](/spell/ghostly-carrier-player-core)\n\n**5th:** [Dreaming Potential](/spell/dreaming-potential-player-core)\n\n**Revelation Spells**\n\n**initial:** [Ancestral Touch](/spell/ancestral-touch-player-core-2)**advanced:** [Ancestral Defense](/spell/ancestral-defense-player-core-2)**greater:** [Ancestral Form](/spell/ancestral-form-player-core-2)\n\n**Related Domains** [death](/domain/death), duty, family, soul\n\n**Mystery Skill** Society\n\n**Oracle Feat** [Whispers Of Weakness](/feat/whispers-of-weakness-player-core-2)\n\n[Curse Of Ancestral Meddling](/feat/curse-of-ancestral-meddling-player-core-2)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -2794,7 +2794,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "The voices of generations past speak to you, and you hear their words. You might resent the constant interruption, or you might revere the spirits of those who came before. Perhaps you hail from a culture with strong ancestral traditions, such as the Shoanti Skoan-Quah (Skull Clan), a traditional dwarven community that worships Torag's family pantheon, or a group that reveres Erastil or Pharasma. You might commune with powerful psychopomps who shepherd souls to the afterlife, with the River of Souls itself, or with those spirits who have become trapped outside of the great cycle of spiritual rebirth. You learn from their whispers and the fragments of their memories, but opening your mind to their knowledge and experience also allows them to meddle in your worldly affairs.\n\n**Granted Spells**\n\n**cantrip:** Guidance**1st:** Ill Omen**2nd:** Ghostly Carrier**5th:** Dreaming Potential\n\n**Revelation Spells**\n\n**initial:** Ancestral Touch**advanced:** Ancestral Defense**greater:** Ancestral Form\n\n**Related Domains** death, duty, family, soul\n\n**Mystery Skill** Society\n\n**Oracle Feat** Whispers Of Weakness\n\nCurse Of Ancestral Meddling",
+      "benefits": "The voices of generations past speak to you, and you hear their words. You might resent the constant interruption, or you might revere the spirits of those who came before. You might commune with powerful psychopomps who shepherd souls to the afterlife, or with those spirits who have become trapped outside of the great cycle of spiritual rebirth. You learn from their whispers and the fragments of their memories, but opening your mind to their knowledge and experience also allows them to meddle in your worldly affairs.\n\n**Granted Spells**\n\n**cantrip:** Guidance\n\n**1st:** Ill Omen\n\n**2nd:** Ghostly Carrier\n\n**5th:** Dreaming Potential\n\n**Revelation Spells**\n\n**initial:** Ancestral Touch**advanced:** Ancestral Defense**greater:** Ancestral Form\n\n**Related Domains** death, duty, family, soul\n\n**Mystery Skill** Society\n\n**Oracle Feat** Whispers Of Weakness\n\nCurse Of Ancestral Meddling",
       "traitLinks": [
         {
           "label": "oracle",
@@ -2814,7 +2814,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 135
       }
     ],
     "modifiers": [],
@@ -4441,7 +4442,7 @@
     "systemVersion": "1.2.10",
     "name": "Auspicious Mount",
     "slug": "auspicious-mount-player-core-2",
-    "descr": "Guided by your ongoing care, your steed has developed incredible intelligence and skill. The mount you gained with Faithful Steed is now a specialized animal companion. You can select one of the usual specializations or the auspice specialization. A faithful steed with the auspice specialization gains the following benefits.\n\nIt gains the celestial, fiend, or [monitor](/trait/monitor) trait—whichever best matches your deity's servitors, and its appearance shifts to look more like those servitors. It also gains the [holy](/trait/holy) trait if it's a celestial or the [unholy](/trait/unholy) trait if it's a fiend.Its Intelligence modifier increases by 2 and its Wisdom modifier by 1.Its proficiency rank in Religion increases to expert.It can speak the language associated with your deity's servitors (such as Empyrean for celestials, Chthonian for demons, or Requian for psychopomps).Its maximum Hit Points increase by 20, increasing to 25 at 18th level and 30 at 20th level. If the mount has the [celestial](/trait/celestial) trait, the extra HP increase by 5, and the mount gains weakness 5 to unholy. If it has the [fiend](/trait/fiend) trait, the extra HP increase by 5, and the mount gains weakness 5 to holy.\n\nIt gains wings that grant it a fly Speed equal to its land Speed.",
+    "descr": "Guided by your ongoing care, your steed has developed incredible intelligence and skill. The mount you gained with Faithful Steed is now a specialized animal companion. You can select one of the usual specializations or the auspice specialization. A faithful steed with the auspice specialization gains the following benefits.\n\nIt gains the celestial, fiend, or monitor trait—whichever best matches your deity's servitors, and its appearance shifts to look more like those servitors. It also gains the [holy](/trait/holy) trait if it's a celestial or the [unholy](/trait/unholy) trait if it's a fiend.Its Intelligence modifier increases by 2 and its Wisdom modifier by 1.Its proficiency rank in Religion increases to expert.It can speak the language associated with your deity's servitors (such as Empyrean for celestials, Chthonian for demons, or Requian for psychopomps).Its maximum Hit Points increase by 20, increasing to 25 at 18th level and 30 at 20th level. If the mount has the celestial trait, the extra HP increase by 5, and the mount gains weakness 5 to unholy. If it has the fiend trait, the extra HP increase by 5, and the mount gains weakness 5 to holy.\n\nIt gains wings that grant it a fly Speed equal to its land Speed.",
     "data": {
       "level": 16,
       "rarity": "common",
@@ -5481,7 +5482,7 @@
     "systemVersion": "1.2.10",
     "name": "Battle",
     "slug": "battle-player-core-2",
-    "descr": "Warlike forces fill you with physical might and tactical knowledge, aiming to have you uphold the glory of combat, fight to improve the world, prepare against the necessity of conflict, or endure the inevitability of war. You might draw upon deities such as Gorum, Iomedae, Rovagug, the Horseman of War Szuriel, the Queen of the Night Eiseth, the Vudrani god Diomazul, and others, or you might find power in the unending conflict between the armies of Heaven and Hell, the Elemental Planes, the Outer Gods, or even the collective spirits of those who fought in wars over the ages.\n\n**Granted Spells**\n\n**cantrip:** [Shield](/spell/shield-player-core)**1st:** [Sure Strike](/spell/sure-strike-player-core)**2nd:** [Telekinetic Maneuver](/spell/telekinetic-maneuver-player-core)**4th:** [Weapon Storm](/spell/weapon-storm-player-core)\n\n**Revelation Spells**\n\n**initial:** [Weapon Trance](/spell/weapon-trance-player-core-2)**advanced:** [Battlefield Persistence](/spell/battlefield-persistence-player-core-2)**greater:** [Revel In Retribution](/spell/revel-in-retribution-player-core-2)\n\n**Related Domains** [destruction](/domain/destruction), might, protection, zeal\n\n**Mystery Skill** Athletics\n\n**Oracle Feat** [Oracular Warning](/feat/oracular-warning-player-core-2)\n\n[Curse Of The Mortal Warrior](/feat/curse-of-the-mortal-warrior-player-core-2)",
+    "descr": "Warlike forces fill you with physical might and tactical knowledge, aiming to have you uphold the glory of combat, fight to improve the world, prepare against the necessity of conflict, or endure the inevitability of war.\n\n**Granted Spells**\n\n**cantrip:** [Shield](/spell/shield-player-core)**1st:** [Sure Strike](/spell/sure-strike-player-core)**2nd:** [Telekinetic Maneuver](/spell/telekinetic-maneuver-player-core)**4th:** [Weapon Storm](/spell/weapon-storm-player-core)\n\n**Revelation Spells**\n\n**initial:** [Weapon Trance](/spell/weapon-trance-player-core-2)**advanced:** [Battlefield Persistence](/spell/battlefield-persistence-player-core-2)**greater:** [Revel In Retribution](/spell/revel-in-retribution-player-core-2)\n\n**Related Domains** [destruction](/domain/destruction), might, protection, zeal\n\n**Mystery Skill** Athletics\n\n**Oracle Feat** [Oracular Warning](/feat/oracular-warning-player-core-2)\n\n[Curse Of The Mortal Warrior](/feat/curse-of-the-mortal-warrior-player-core-2)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -5492,7 +5493,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Warlike forces fill you with physical might and tactical knowledge, aiming to have you uphold the glory of combat, fight to improve the world, prepare against the necessity of conflict, or endure the inevitability of war. You might draw upon deities such as Gorum, Iomedae, Rovagug, the Horseman of War Szuriel, the Queen of the Night Eiseth, the Vudrani god Diomazul, and others, or you might find power in the unending conflict between the armies of Heaven and Hell, the Elemental Planes, the Outer Gods, or even the collective spirits of those who fought in wars over the ages.\n\n**Granted Spells**\n\n**cantrip:** Shield**1st:** Sure Strike**2nd:** Telekinetic Maneuver**4th:** Weapon Storm\n\n**Revelation Spells**\n\n**initial:** Weapon Trance**advanced:** Battlefield Persistence**greater:** Revel In Retribution\n\n**Related Domains** destruction, might, protection, zeal\n\n**Mystery Skill** Athletics\n\n**Oracle Feat** Oracular Warning\n\nCurse Of The Mortal Warrior",
+      "benefits": "Warlike forces fill you with physical might and tactical knowledge, aiming to have you uphold the glory of combat, fight to improve the world, prepare against the necessity of conflict, or endure the inevitability of war.\n\n**Granted Spells**\n\n**cantrip:** Shield**1st:** Sure Strike**2nd:** Telekinetic Maneuver**4th:** Weapon Storm\n\n**Revelation Spells**\n\n**initial:** Weapon Trance**advanced:** Battlefield Persistence**greater:** Revel In Retribution\n\n**Related Domains** destruction, might, protection, zeal\n\n**Mystery Skill** Athletics\n\n**Oracle Feat** Oracular Warning\n\nCurse Of The Mortal Warrior",
       "traitLinks": [
         {
           "label": "oracle",
@@ -7592,7 +7593,7 @@
     "systemVersion": "1.2.10",
     "name": "Bloodline: Fey",
     "slug": "bloodline-fey-player-core-2",
-    "descr": "Fey whimsy or a tryst in a moonlit grove put the bewitching magic of the First World into your family's bloodline.\n\n**Tradition** primal\n\n**Bloodline Skills** Deception, Nature\n\n**Sorcerous Gifts** cantrip [Figment](/spell/figment-player-core), 1st: [Charm](/spell/charm-player-core), 2nd: [Laughing Fit](/spell/laughing-fit-player-core), 3rd: [Enthrall](/spell/enthrall-player-core), 4th: [Suggestion](/spell/suggestion-player-core), 5th: [Hallucination](/spell/hallucination-player-core), 6th: [Mislead](/spell/mislead-player-core), 7th: [Visions Of Danger](/spell/visions-of-danger-player-core-2), 8th: [Uncontrollable Dance](/spell/uncontrollable-dance-player-core), 9th: [Metamorphosis](/spell/metamorphosis-player-core)\n\n**Bloodline Spells** initial: [Faerie Dust](/spell/faerie-dust-player-core-2), advanced: [Fey Disappearance](/spell/fey-disappearance-player-core-2), greater: [Fey Glamour](/spell/fey-glamour-player-core-2)\n\n**Blood Magic—Cloak of Ribbons** Colorful fey ribbons dance around you. Either you gain a +2 status bonus to Performance checks for 1 round, or you can become [Concealed](/condition/concealed-player-core) for 1 round. Such obvious concealment can't be used to [Hide](/action/hide-player-core)\n\nEffect: Fey Blood Magic",
+    "descr": "**Tradition** primal\n\n**Bloodline Skills** Deception, Nature\n\n**Sorcerous Gifts** cantrip [Figment](/spell/figment-player-core), 1st: [Charm](/spell/charm-player-core), 2nd: [Laughing Fit](/spell/laughing-fit-player-core), 3rd: [Enthrall](/spell/enthrall-player-core), 4th: [Suggestion](/spell/suggestion-player-core), 5th: [Hallucination](/spell/hallucination-player-core), 6th: [Mislead](/spell/mislead-player-core), 7th: [Visions Of Danger](/spell/visions-of-danger-player-core-2), 8th: [Uncontrollable Dance](/spell/uncontrollable-dance-player-core), 9th: [Metamorphosis](/spell/metamorphosis-player-core)\n\n**Bloodline Spells** initial: [Faerie Dust](/spell/faerie-dust-player-core-2), advanced: [Fey Disappearance](/spell/fey-disappearance-player-core-2), greater: [Fey Glamour](/spell/fey-glamour-player-core-2)\n\n**Blood Magic—Cloak of Ribbons** Colorful fey ribbons dance around you. Either you gain a +2 status bonus to Performance checks for 1 round, or you can become [Concealed](/condition/concealed-player-core) for 1 round. Such obvious concealment can't be used to [Hide](/action/hide-player-core)\n\nEffect: Fey Blood Magic",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -7603,7 +7604,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Fey whimsy or a tryst in a moonlit grove put the bewitching magic of the First World into your family's bloodline.\n\n**Tradition** primal\n\n**Bloodline Skills** Deception, Nature\n\n**Sorcerous Gifts** cantrip Figment, 1st: Charm, 2nd: Laughing Fit, 3rd: Enthrall, 4th: Suggestion, 5th: Hallucination, 6th: Mislead, 7th: Visions Of Danger, 8th: Uncontrollable Dance, 9th: Metamorphosis\n\n**Bloodline Spells** initial: Faerie Dust, advanced: Fey Disappearance, greater: Fey Glamour\n\n**Blood Magic—Cloak of Ribbons** Colorful fey ribbons dance around you. Either you gain a +2 status bonus to Performance checks for 1 round, or you can become Concealed for 1 round. Such obvious concealment can't be used to Hide\n\nEffect: Fey Blood Magic",
+      "benefits": "**Tradition** primal\n\n**Bloodline Skills** Deception, Nature\n\n**Sorcerous Gifts** cantrip Figment, 1st: Charm, 2nd: Laughing Fit, 3rd: Enthrall, 4th: Suggestion, 5th: Hallucination, 6th: Mislead, 7th: Visions Of Danger, 8th: Uncontrollable Dance, 9th: Metamorphosis\n\n**Bloodline Spells** initial: Faerie Dust, advanced: Fey Disappearance, greater: Fey Glamour\n\n**Blood Magic—Cloak of Ribbons** Colorful fey ribbons dance around you. Either you gain a +2 status bonus to Performance checks for 1 round, or you can become Concealed for 1 round. Such obvious concealment can't be used to Hide\n\nEffect: Fey Blood Magic",
       "traitLinks": [
         {
           "label": "sorcerer",
@@ -7623,7 +7624,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 151
       }
     ],
     "modifiers": [],
@@ -7637,7 +7639,7 @@
     "systemVersion": "1.2.10",
     "name": "Bloodline: Hag",
     "slug": "bloodline-hag-player-core-2",
-    "descr": "A hag long ago cursed your family, or you are a descendant of a hag or changeling, and their magic infests your blood and soul.\n\n**Tradition** occult\n\n**Bloodline Skills** Deception, Occultism\n\n**Sorcerous Gifts** cantrip [Daze](/spell/daze-player-core), 1st: [Illusory Disguise](/spell/illusory-disguise-player-core), 2nd: [Stupefy](/spell/stupefy-player-core), 3rd: [Blindness](/spell/blindness-player-core), 4th: [Outcast'S Curse](/spell/outcast-s-curse-player-core), 5th: [Mariner'S Curse](/spell/mariner-s-curse-player-core), 6th: [Cursed Metamorphosis](/spell/cursed-metamorphosis-player-core), 7th: [Warp Mind](/spell/warp-mind-player-core), 8th: [Quandary](/spell/quandary-player-core), 9th: [Phantasmagoria](/spell/phantasmagoria-player-core)\n\n**Bloodline Spells** initial: [Jealous Hex](/spell/jealous-hex-player-core-2), advanced: [Horrific Visage](/spell/horrific-visage-player-core-2), greater: [You'Re Mine](/spell/you-re-mine-player-core-2)\n\n**Blood Magic—Retributive Spite** Malice and acrimony take physical form around you. You deal 4 mental damage per spell rank (basic Will save) to the first creature that deals damage to you before the end of your next turn; if no creature damages you in that time, you consume that spite to gain temporary Hit Points at the beginning of your next turn equal to the spell's rank. These temporary Hit Points last until the beginning of your following turn.",
+    "descr": "**Tradition** occult\n\n**Bloodline Skills** Deception, Occultism\n\n**Sorcerous Gifts** cantrip [Daze](/spell/daze-player-core), 1st: [Illusory Disguise](/spell/illusory-disguise-player-core), 2nd: [Stupefy](/spell/stupefy-player-core), 3rd: [Blindness](/spell/blindness-player-core), 4th: [Outcast'S Curse](/spell/outcast-s-curse-player-core), 5th: [Mariner'S Curse](/spell/mariner-s-curse-player-core), 6th: [Cursed Metamorphosis](/spell/cursed-metamorphosis-player-core), 7th: [Warp Mind](/spell/warp-mind-player-core), 8th: [Quandary](/spell/quandary-player-core), 9th: [Phantasmagoria](/spell/phantasmagoria-player-core)\n\n**Bloodline Spells** initial: [Jealous Hex](/spell/jealous-hex-player-core-2), advanced: [Horrific Visage](/spell/horrific-visage-player-core-2), greater: [You'Re Mine](/spell/you-re-mine-player-core-2)\n\n**Blood Magic—Retributive Spite** Malice and acrimony take physical form around you. You deal 4 mental damage per spell rank (basic Will save) to the first creature that deals damage to you before the end of your next turn; if no creature damages you in that time, you consume that spite to gain temporary Hit Points at the beginning of your next turn equal to the spell's rank. These temporary Hit Points last until the beginning of your following turn.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -7648,7 +7650,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "A hag long ago cursed your family, or you are a descendant of a hag or changeling, and their magic infests your blood and soul.\n\n**Tradition** occult\n\n**Bloodline Skills** Deception, Occultism\n\n**Sorcerous Gifts** cantrip Daze, 1st: Illusory Disguise, 2nd: Stupefy, 3rd: Blindness, 4th: Outcast'S Curse, 5th: Mariner'S Curse, 6th: Cursed Metamorphosis, 7th: Warp Mind, 8th: Quandary, 9th: Phantasmagoria\n\n**Bloodline Spells** initial: Jealous Hex, advanced: Horrific Visage, greater: You'Re Mine\n\n**Blood Magic—Retributive Spite** Malice and acrimony take physical form around you. You deal 4 mental damage per spell rank (basic Will save) to the first creature that deals damage to you before the end of your next turn; if no creature damages you in that time, you consume that spite to gain temporary Hit Points at the beginning of your next turn equal to the spell's rank. These temporary Hit Points last until the beginning of your following turn.",
+      "benefits": "**Tradition** occult\n\n**Bloodline Skills** Deception, Occultism\n\n**Sorcerous Gifts** cantrip Daze, 1st: Illusory Disguise, 2nd: Stupefy, 3rd: Blindness, 4th: Outcast'S Curse, 5th: Mariner'S Curse, 6th: Cursed Metamorphosis, 7th: Warp Mind, 8th: Quandary, 9th: Phantasmagoria\n\n**Bloodline Spells** initial: Jealous Hex, advanced: Horrific Visage, greater: You'Re Mine\n\n**Blood Magic—Retributive Spite** Malice and acrimony take physical form around you. You deal 4 mental damage per spell rank (basic Will save) to the first creature that deals damage to you before the end of your next turn; if no creature damages you in that time, you consume that spite to gain temporary Hit Points at the beginning of your next turn equal to the spell's rank. These temporary Hit Points last until the beginning of your following turn.",
       "traitLinks": [
         {
           "label": "sorcerer",
@@ -7668,7 +7670,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 152
       }
     ],
     "modifiers": [],
@@ -8079,7 +8082,7 @@
     "systemVersion": "1.2.10",
     "name": "Bones",
     "slug": "bones-player-core-2",
-    "descr": "Your mystery imparts an understanding of death and undeath in all their macabre complexity. You might have had a brush with death yourself—maybe even dying and returning to life—or carry the touch of undeath in your blood. If you commune with deities, you might speak with guardians of death like Pharasma and the psychopomp ushers (the most powerful among creatures that guide souls through the afterlife); a bringer of death like the Mantis God Achaekek or the Horseman of the Apocalypse Charon; or a herald of undeath such as Urgathoa.\n\n**Granted Spells**\n\n**cantrip:** [Void Warp](/spell/void-warp-player-core)**1st:** [Grim Tendrils](/spell/grim-tendrils-player-core)**2nd:** [False Vitality](/spell/false-vitality-player-core)**3rd:** [Ghostly Weapon](/spell/ghostly-weapon-player-core)\n\n**Revelation Spells**\n\n**initial:** [Soul Siphon](/spell/soul-siphon-player-core-2)**advanced:** [Armor Of Bones](/spell/armor-of-bones-player-core-2)**greater:** [Claim Undead](/spell/claim-undead-player-core-2)\n\n**Related Domains** [death](/domain/death), decay, undeath, vigil\n\n**Mystery Skill** Medicine\n\n**Oracle Feat** [Nudge The Scales](/feat/nudge-the-scales-player-core-2)\n\n[Curse Of The Living Death](/feat/curse-of-the-living-death-player-core-2)",
+    "descr": "Your mystery imparts an understanding of death and undeath in all their macabre complexity. You might have had a brush with death yourself—maybe even dying and returning to life—or carry the touch of undeath in your blood.\n\n**Granted Spells**\n\n**cantrip:** [Void Warp](/spell/void-warp-player-core)**1st:** [Grim Tendrils](/spell/grim-tendrils-player-core)**2nd:** [False Vitality](/spell/false-vitality-player-core)**3rd:** [Ghostly Weapon](/spell/ghostly-weapon-player-core)\n\n**Revelation Spells**\n\n**initial:** [Soul Siphon](/spell/soul-siphon-player-core-2)**advanced:** [Armor Of Bones](/spell/armor-of-bones-player-core-2)**greater:** [Claim Undead](/spell/claim-undead-player-core-2)\n\n**Related Domains** [death](/domain/death), decay, undeath, vigil\n\n**Mystery Skill** Medicine\n\n**Oracle Feat** [Nudge The Scales](/feat/nudge-the-scales-player-core-2)\n\n[Curse Of The Living Death](/feat/curse-of-the-living-death-player-core-2)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -8090,7 +8093,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Your mystery imparts an understanding of death and undeath in all their macabre complexity. You might have had a brush with death yourself—maybe even dying and returning to life—or carry the touch of undeath in your blood. If you commune with deities, you might speak with guardians of death like Pharasma and the psychopomp ushers (the most powerful among creatures that guide souls through the afterlife); a bringer of death like the Mantis God Achaekek or the Horseman of the Apocalypse Charon; or a herald of undeath such as Urgathoa.\n\n**Granted Spells**\n\n**cantrip:** Void Warp**1st:** Grim Tendrils**2nd:** False Vitality**3rd:** Ghostly Weapon\n\n**Revelation Spells**\n\n**initial:** Soul Siphon**advanced:** Armor Of Bones**greater:** Claim Undead\n\n**Related Domains** death, decay, undeath, vigil\n\n**Mystery Skill** Medicine\n\n**Oracle Feat** Nudge The Scales\n\nCurse Of The Living Death",
+      "benefits": "Your mystery imparts an understanding of death and undeath in all their macabre complexity. You might have had a brush with death yourself—maybe even dying and returning to life—or carry the touch of undeath in your blood.\n\n**Granted Spells**\n\n**cantrip:** Void Warp**1st:** Grim Tendrils**2nd:** False Vitality**3rd:** Ghostly Weapon\n\n**Revelation Spells**\n\n**initial:** Soul Siphon**advanced:** Armor Of Bones**greater:** Claim Undead\n\n**Related Domains** death, decay, undeath, vigil\n\n**Mystery Skill** Medicine\n\n**Oracle Feat** Nudge The Scales\n\nCurse Of The Living Death",
       "traitLinks": [
         {
           "label": "oracle",
@@ -8105,51 +8108,6 @@
     },
     "tags": [
       "oracle",
-      "player-core-2",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core 2"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "826B3097-BF83-5F62-A3C2-52752461C149",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Boneyard's Call",
-    "slug": "boneyard-s-call-player-core-2",
-    "descr": "You have a powerful connection to the Boneyard and its courts, granting you the ability to travel to and from the Boneyard. You can cast [Interplanar Teleport](/spell/interplanar-teleport-player-core) as a divine innate spell twice per week. This can be used only to travel to the Boneyard or from the Boneyard to the Universe. Due to your unique connection to the Boneyard, your body serves as the locus, and you don't require a planar key.",
-    "data": {
-      "level": 17,
-      "rarity": "uncommon",
-      "traits": [
-        "duskwalker"
-      ],
-      "prerequisites": "",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "You have a powerful connection to the Boneyard and its courts, granting you the ability to travel to and from the Boneyard. You can cast Interplanar Teleport as a divine innate spell twice per week. This can be used only to travel to the Boneyard or from the Boneyard to the Universe. Due to your unique connection to the Boneyard, your body serves as the locus, and you don't require a planar key.",
-      "traitLinks": [
-        {
-          "label": "duskwalker",
-          "slug": "duskwalker"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core-2",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "duskwalker",
       "player-core-2",
       "remaster"
     ],
@@ -9492,69 +9450,6 @@
       "dedication",
       "player-core-2",
       "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core 2"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "DC2CD24B-7951-5A4C-9D90-40EB06A20FB8",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Cavalier's Banner",
-    "slug": "cavalier-s-banner-player-core-2",
-    "descr": "**Requirements** You have pledged your service to a specific organization or ideal (see Cavalier Pledges, below).\n\n---\n\nYou fly the banner of your pledge from your mount, raising your allies' spirits. You and all allies within 30 feet gain a +1 circumstance bonus to Will saves and DCs against fear effects. If your banner is destroyed or removed, allies within 30 feet become [Frightened 1](/condition/frightened-player-core).\n\nEffect: Cavalier'S Banner\n\n---\n\n**CAVALIER PLEDGES**\n\nMany cavaliers pledge themselves in service to a specific organization or individual, such as a noble family or sovereign ruler, a knightly order or another organization, or a particular ideal. A cavalier pledged to an order or ideal must uphold its edicts and is beholden to any anathema it has; for example, a cavalier pledged to the druid's animal order would be tied to that anathema, while a cavalier pledged to the church of Abadar would be held to the same standards as a cleric of that god. If you pledge yourself to an entity or cause without a stated anathema, you should work with your GM to determine the edicts and anathema associated with your pledge.\n\nCavaliers who have pledged themselves can gain access to certain abilities related to that pledge, such as Cavalier's Banner. If you violate the anathema of your pledge, you lose access to those feats until you benefit from an [Atone](/ritual/atone-player-core) ritual. Changing the subject of your pledge is equivalent to retraining a class feature.",
-    "data": {
-      "level": 4,
-      "rarity": "uncommon",
-      "traits": [
-        "archetype",
-        "emotion",
-        "mental",
-        "visual"
-      ],
-      "prerequisites": "Cavalier Dedication",
-      "frequency": "",
-      "requirements": "You have pledged your service to a specific organization or ideal (see Cavalier Pledges, below)",
-      "trigger": "",
-      "benefits": "**Requirements** You have pledged your service to a specific organization or ideal (see Cavalier Pledges, below).\n\n---\n\nYou fly the banner of your pledge from your mount, raising your allies' spirits. You and all allies within 30 feet gain a +1 circumstance bonus to Will saves and DCs against fear effects. If your banner is destroyed or removed, allies within 30 feet become Frightened 1.\n\nEffect: Cavalier'S Banner\n\n---\n\n**CAVALIER PLEDGES**\n\nMany cavaliers pledge themselves in service to a specific organization or individual, such as a noble family or sovereign ruler, a knightly order or another organization, or a particular ideal. A cavalier pledged to an order or ideal must uphold its edicts and is beholden to any anathema it has; for example, a cavalier pledged to the druid's animal order would be tied to that anathema, while a cavalier pledged to the church of Abadar would be held to the same standards as a cleric of that god. If you pledge yourself to an entity or cause without a stated anathema, you should work with your GM to determine the edicts and anathema associated with your pledge.\n\nCavaliers who have pledged themselves can gain access to certain abilities related to that pledge, such as Cavalier's Banner. If you violate the anathema of your pledge, you lose access to those feats until you benefit from an Atone ritual. Changing the subject of your pledge is equivalent to retraining a class feature.",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "emotion",
-          "slug": "emotion"
-        },
-        {
-          "label": "mental",
-          "slug": "mental"
-        },
-        {
-          "label": "visual",
-          "slug": "visual"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core-2",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "emotion",
-      "mental",
-      "player-core-2",
-      "remaster",
-      "visual"
     ],
     "sources": [
       {
@@ -11746,7 +11641,7 @@
     "systemVersion": "1.2.10",
     "name": "Cosmos",
     "slug": "cosmos-player-core-2",
-    "descr": "Celestial bodies great and small exert influence on you, giving you sublime cosmic power. Perhaps you see the glittering stars as a divine blessing, or perhaps you feel drawn to the infinitely dark spaces between. You might uphold deities like Desna, Sarenrae, or the deific lovers Shizuru and Tsukiyo who represent the sun and the moon—or you might draw power from dark entities from beyond the stars, like certain Outer Gods, or destructive gods of the night like Zon-Kuthon or the rat goddess Lao Shu Po.\n\n**Granted Spells**\n\n**cantrip:** [Light](/spell/light-player-core)**1st:** [Dizzying Colors](/spell/dizzying-colors-player-core)**2nd:** [Darkness](/spell/darkness-player-core)**5th:** [Moon Frenzy](/spell/moon-frenzy-player-core)\n\n**Revelation Spells**\n\n**initial:** [Spray Of Stars](/spell/spray-of-stars-player-core-2)**advanced:** [Interstellar Void](/spell/interstellar-void-player-core-2)**greater:** [Moonlight Bridge](/spell/moonlight-bridge-player-core-2)\n\n**Related Domains** [darkness](/domain/darkness), moon, nothingness, star\n\n**Mystery Skill** Nature\n\n**Oracle Feat** [Oracular Warning](/feat/oracular-warning-player-core-2)\n\n[Curse Of The Sky'S Call](/feat/curse-of-the-sky-s-call-player-core-2)",
+    "descr": "Celestial bodies great and small exert influence on you, giving you sublime cosmic power. Perhaps you see the glittering stars as a divine blessing, or perhaps you feel drawn to the infinitely dark spaces between.\n\n**Granted Spells**\n\n**cantrip:** [Light](/spell/light-player-core)**1st:** [Dizzying Colors](/spell/dizzying-colors-player-core)**2nd:** [Darkness](/spell/darkness-player-core)**5th:** [Moon Frenzy](/spell/moon-frenzy-player-core)\n\n**Revelation Spells**\n\n**initial:** [Spray Of Stars](/spell/spray-of-stars-player-core-2)**advanced:** [Interstellar Void](/spell/interstellar-void-player-core-2)**greater:** [Moonlight Bridge](/spell/moonlight-bridge-player-core-2)\n\n**Related Domains** [darkness](/domain/darkness), moon, nothingness, star\n\n**Mystery Skill** Nature\n\n**Oracle Feat** [Oracular Warning](/feat/oracular-warning-player-core-2)\n\n[Curse Of The Sky'S Call](/feat/curse-of-the-sky-s-call-player-core-2)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -11757,7 +11652,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Celestial bodies great and small exert influence on you, giving you sublime cosmic power. Perhaps you see the glittering stars as a divine blessing, or perhaps you feel drawn to the infinitely dark spaces between. You might uphold deities like Desna, Sarenrae, or the deific lovers Shizuru and Tsukiyo who represent the sun and the moon—or you might draw power from dark entities from beyond the stars, like certain Outer Gods, or destructive gods of the night like Zon-Kuthon or the rat goddess Lao Shu Po.\n\n**Granted Spells**\n\n**cantrip:** Light**1st:** Dizzying Colors**2nd:** Darkness**5th:** Moon Frenzy\n\n**Revelation Spells**\n\n**initial:** Spray Of Stars**advanced:** Interstellar Void**greater:** Moonlight Bridge\n\n**Related Domains** darkness, moon, nothingness, star\n\n**Mystery Skill** Nature\n\n**Oracle Feat** Oracular Warning\n\nCurse Of The Sky'S Call",
+      "benefits": "Celestial bodies great and small exert influence on you, giving you sublime cosmic power. Perhaps you see the glittering stars as a divine blessing, or perhaps you feel drawn to the infinitely dark spaces between.\n\n**Granted Spells**\n\n**cantrip:** Light**1st:** Dizzying Colors**2nd:** Darkness**5th:** Moon Frenzy\n\n**Revelation Spells**\n\n**initial:** Spray Of Stars**advanced:** Interstellar Void**greater:** Moonlight Bridge\n\n**Related Domains** darkness, moon, nothingness, star\n\n**Mystery Skill** Nature\n\n**Oracle Feat** Oracular Warning\n\nCurse Of The Sky'S Call",
       "traitLinks": [
         {
           "label": "oracle",
@@ -13630,7 +13525,7 @@
     "systemVersion": "1.2.10",
     "name": "Deity (Champion)",
     "slug": "deity-champion-player-core-2",
-    "descr": "As a champion, you are a warrior in the name of a deity you revere above all others. Choose one deity.\n\n## Skill\n\nYou become trained in the divine skill listed for your deity. As normal, if you're already trained in that skill, you become trained in a different skill of your choice.\n\n## Anathema\n\nChampions care deeply about the edicts and anathema they take from their deity, sanctification, and cause. As with any implementation of edicts and anathema in the rules, these are a tool for roleplaying between you, the GM, and the other players at the table—you're still playing a nuanced character, not strictly following a script.\n\nActs fundamentally opposed to your deity's ideals are anathema to your faith. Learning or casting spells, committing acts, and using items that are anathema to your deity remove you from your deity's good graces.\n\nSimilarly, using items, spells, or actions that are anathema to the tenets or goals of your faith could interfere with your connection to your deity. For example, assisting with a ritual that raises undead would be anathema to Pharasma, the goddess of death. Many actions that are anathema don't appear in any deity's formal list. For borderline cases, you and your GM determine which acts are anathema.\n\nIf you perform enough acts that are anathema to your deity, you lose the magical abilities that come from your connection to your deity. The class features that you lose are determined by the GM, but they likely include your holy or [unholy](/trait/unholy) trait, your focus pool, and your blessing of the devoted. These abilities can be regained only if you repent by conducting an [atone](/ritual/atone-player-core) ritual. If your deity doesn't require the specific sanctification you had, your GM might let you retrain your sanctification and cause while still following the same deity.\n\n## Sanctification\n\nDepending on your deity, their sanctification can make you holy or unholy. This commits you to one side of a struggle over souls. Whether you become holy, unholy, or neither will limit your choice of causes, devotion spells, and feats.\n\nIf you \"can be\" holy or unholy according to your deity's sanctification entry, you make that choice, and if you \"must be\" holy or unholy, you gain the trait automatically. If the deity lists \"none,\" you can choose only options that don't require the holy or unholy trait. If you are holy or unholy and gain the opposing trait in some way, you lose the previous trait until you atone.\n\nUnholy sanctification for a champion can be extremely disruptive to a typical game and should be a player character option only in appropriate adventures or campaigns where the group collectively decides to embrace them. Unholy sanctification and causes are uncommon options.\n\n**Holy:** You gain the [holy](/trait/holy) trait and add that trait to any Strikes you make. You gain the edict, \"Do not knowingly harm innocents or fail to prevent harm to an innocent if your direct intervention could save them\" and the anathema \"Commit murder.\" Even if your game includes behavior outside the Pathfinder baseline, the acts listed there are anathema to you.\n\n**Unholy:** You gain the unholy trait and add that trait to any Strikes you make. You gain the edict, \"Do not put another's needs before your own or those of your deity\" and the anathema \"Commit an entirely altruistic act, such as giving something away in charity\" and \"Put anyone's needs before those of your deity.\" None of these prevents you from performing acts others might consider helpful, but these acts must be done with the expectation that they ultimately further your own goals or those of your deity",
+    "descr": "As a champion, you are a warrior in the name of a deity you revere above all others. Choose one deity.\n\n## Skill\n\nYou become trained in the divine skill listed for your deity. As normal, if you're already trained in that skill, you become trained in a different skill of your choice.\n\n## Anathema\n\nChampions care deeply about the edicts and anathema they take from their deity, sanctification, and cause. As with any implementation of edicts and anathema in the rules, these are a tool for roleplaying between you, the GM, and the other players at the table—you're still playing a nuanced character, not strictly following a script.\n\nActs fundamentally opposed to your deity's ideals are anathema to your faith. Learning or casting spells, committing acts, and using items that are anathema to your deity remove you from your deity's good graces.\n\nSimilarly, using items, spells, or actions that are anathema to the tenets or goals of your faith could interfere with your connection to your deity. Many actions that are anathema don't appear in any deity's formal list. For borderline cases, you and your GM determine which acts are anathema.\n\nIf you perform enough acts that are anathema to your deity, you lose the magical abilities that come from your connection to your deity. The class features that you lose are determined by the GM, but they likely include your holy or [unholy](/trait/unholy) trait, your focus pool, and your blessing of the devoted. These abilities can be regained only if you repent by conducting an [atone](/ritual/atone-player-core) ritual. If your deity doesn't require the specific sanctification you had, your GM might let you retrain your sanctification and cause while still following the same deity.\n\n## Sanctification\n\nDepending on your deity, their sanctification can make you holy or unholy. This commits you to one side of a struggle over souls. Whether you become holy, unholy, or neither will limit your choice of causes, devotion spells, and feats.\n\nIf you \"can be\" holy or unholy according to your deity's sanctification entry, you make that choice, and if you \"must be\" holy or unholy, you gain the trait automatically. If the deity lists \"none,\" you can choose only options that don't require the holy or unholy trait. If you are holy or unholy and gain the opposing trait in some way, you lose the previous trait until you atone.\n\nUnholy sanctification for a champion can be extremely disruptive to a typical game and should be a player character option only in appropriate adventures or campaigns where the group collectively decides to embrace them. Unholy sanctification and causes are uncommon options.\n\n**Holy:** You gain the [holy](/trait/holy) trait and add that trait to any Strikes you make. You gain the edict, \"Do not knowingly harm innocents or fail to prevent harm to an innocent if your direct intervention could save them\" and the anathema \"Commit murder.\" Even if your game includes behavior outside the [baseline](/rule/the-pathfinder-baseline-rules-2265), the acts listed there are anathema to you.\n\n**Unholy:** You gain the unholy trait and add that trait to any Strikes you make. You gain the edict, \"Do not put another's needs before your own or those of your deity\" and the anathema \"Commit an entirely altruistic act, such as giving something away in charity\" and \"Put anyone's needs before those of your deity.\" None of these prevents you from performing acts others might consider helpful, but these acts must be done with the expectation that they ultimately further your own goals or those of your deity",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -13641,7 +13536,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "As a champion, you are a warrior in the name of a deity you revere above all others. Choose one deity.\n\n## Skill\n\nYou become trained in the divine skill listed for your deity. As normal, if you're already trained in that skill, you become trained in a different skill of your choice.\n\n## Anathema\n\nChampions care deeply about the edicts and anathema they take from their deity, sanctification, and cause. As with any implementation of edicts and anathema in the rules, these are a tool for roleplaying between you, the GM, and the other players at the table—you're still playing a nuanced character, not strictly following a script.\n\nActs fundamentally opposed to your deity's ideals are anathema to your faith. Learning or casting spells, committing acts, and using items that are anathema to your deity remove you from your deity's good graces.\n\nSimilarly, using items, spells, or actions that are anathema to the tenets or goals of your faith could interfere with your connection to your deity. For example, assisting with a ritual that raises undead would be anathema to Pharasma, the goddess of death. Many actions that are anathema don't appear in any deity's formal list. For borderline cases, you and your GM determine which acts are anathema.\n\nIf you perform enough acts that are anathema to your deity, you lose the magical abilities that come from your connection to your deity. The class features that you lose are determined by the GM, but they likely include your holy or unholy trait, your focus pool, and your blessing of the devoted. These abilities can be regained only if you repent by conducting an atone ritual. If your deity doesn't require the specific sanctification you had, your GM might let you retrain your sanctification and cause while still following the same deity.\n\n## Sanctification\n\nDepending on your deity, their sanctification can make you holy or unholy. This commits you to one side of a struggle over souls. Whether you become holy, unholy, or neither will limit your choice of causes, devotion spells, and feats.\n\nIf you \"can be\" holy or unholy according to your deity's sanctification entry, you make that choice, and if you \"must be\" holy or unholy, you gain the trait automatically. If the deity lists \"none,\" you can choose only options that don't require the holy or unholy trait. If you are holy or unholy and gain the opposing trait in some way, you lose the previous trait until you atone.\n\nUnholy sanctification for a champion can be extremely disruptive to a typical game and should be a player character option only in appropriate adventures or campaigns where the group collectively decides to embrace them. Unholy sanctification and causes are uncommon options.\n\n**Holy:** You gain the holy trait and add that trait to any Strikes you make. You gain the edict, \"Do not knowingly harm innocents or fail to prevent harm to an innocent if your direct intervention could save them\" and the anathema \"Commit murder.\" Even if your game includes behavior outside the Pathfinder baseline, the acts listed there are anathema to you.\n\n**Unholy:** You gain the unholy trait and add that trait to any Strikes you make. You gain the edict, \"Do not put another's needs before your own or those of your deity\" and the anathema \"Commit an entirely altruistic act, such as giving something away in charity\" and \"Put anyone's needs before those of your deity.\" None of these prevents you from performing acts others might consider helpful, but these acts must be done with the expectation that they ultimately further your own goals or those of your deity",
+      "benefits": "As a champion, you are a warrior in the name of a deity you revere above all others. Choose one deity.\n\n## Skill\n\nYou become trained in the divine skill listed for your deity. As normal, if you're already trained in that skill, you become trained in a different skill of your choice.\n\n## Anathema\n\nChampions care deeply about the edicts and anathema they take from their deity, sanctification, and cause. As with any implementation of edicts and anathema in the rules, these are a tool for roleplaying between you, the GM, and the other players at the table—you're still playing a nuanced character, not strictly following a script.\n\nActs fundamentally opposed to your deity's ideals are anathema to your faith. Learning or casting spells, committing acts, and using items that are anathema to your deity remove you from your deity's good graces.\n\nSimilarly, using items, spells, or actions that are anathema to the tenets or goals of your faith could interfere with your connection to your deity. Many actions that are anathema don't appear in any deity's formal list. For borderline cases, you and your GM determine which acts are anathema.\n\nIf you perform enough acts that are anathema to your deity, you lose the magical abilities that come from your connection to your deity. The class features that you lose are determined by the GM, but they likely include your holy or unholy trait, your focus pool, and your blessing of the devoted. These abilities can be regained only if you repent by conducting an atone ritual. If your deity doesn't require the specific sanctification you had, your GM might let you retrain your sanctification and cause while still following the same deity.\n\n## Sanctification\n\nDepending on your deity, their sanctification can make you holy or unholy. This commits you to one side of a struggle over souls. Whether you become holy, unholy, or neither will limit your choice of causes, devotion spells, and feats.\n\nIf you \"can be\" holy or unholy according to your deity's sanctification entry, you make that choice, and if you \"must be\" holy or unholy, you gain the trait automatically. If the deity lists \"none,\" you can choose only options that don't require the holy or unholy trait. If you are holy or unholy and gain the opposing trait in some way, you lose the previous trait until you atone.\n\nUnholy sanctification for a champion can be extremely disruptive to a typical game and should be a player character option only in appropriate adventures or campaigns where the group collectively decides to embrace them. Unholy sanctification and causes are uncommon options.\n\n**Holy:** You gain the holy trait and add that trait to any Strikes you make. You gain the edict, \"Do not knowingly harm innocents or fail to prevent harm to an innocent if your direct intervention could save them\" and the anathema \"Commit murder.\" Even if your game includes behavior outside the baseline, the acts listed there are anathema to you.\n\n**Unholy:** You gain the unholy trait and add that trait to any Strikes you make. You gain the edict, \"Do not put another's needs before your own or those of your deity\" and the anathema \"Commit an entirely altruistic act, such as giving something away in charity\" and \"Put anyone's needs before those of your deity.\" None of these prevents you from performing acts others might consider helpful, but these acts must be done with the expectation that they ultimately further your own goals or those of your deity",
       "traitLinks": [
         {
           "label": "champion",
@@ -13661,7 +13556,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 88
       }
     ],
     "modifiers": [],
@@ -17209,51 +17105,6 @@
     },
     "tags": [
       "archetype",
-      "player-core-2",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core 2"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "6AA45D05-07F1-5D4F-98A9-E10EB6B8358B",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Duskwalker Lore",
-    "slug": "duskwalker-lore-player-core-2",
-    "descr": "You either found another duskwalker who taught you the secrets of your kind, or you managed to research your unusual heritage. You gain the trained proficiency rank in Medicine and Religion. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Boneyard Lore.",
-    "data": {
-      "level": 1,
-      "rarity": "common",
-      "traits": [
-        "duskwalker"
-      ],
-      "prerequisites": "",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "You either found another duskwalker who taught you the secrets of your kind, or you managed to research your unusual heritage. You gain the trained proficiency rank in Medicine and Religion. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the Additional Lore general feat for Boneyard Lore.",
-      "traitLinks": [
-        {
-          "label": "duskwalker",
-          "slug": "duskwalker"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core-2",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "duskwalker",
       "player-core-2",
       "remaster"
     ],
@@ -21219,7 +21070,7 @@
     "systemVersion": "1.2.10",
     "name": "Flames",
     "slug": "flames-player-core-2",
-    "descr": "Fire lives at the center of the world, the center of the sun, and the center of civilization. You might revere this elemental force, siphon power from the Elemental Plane of Fire, or venerate a collection of deities such as Asmodeus, Sarenrae, the Tian goddess of disasters and volcanoes Lady Nanbyo, or the elemental lord of fire Ymeri.\n\n**Granted Spells**\n\n**cantrip:** [Ignition](/spell/ignition-player-core)**1st:** [Breathe Fire](/spell/breathe-fire-player-core)**2nd:** [Blazing Bolt](/spell/blazing-bolt-player-core)**3rd:** [Fireball](/spell/fireball-player-core)\n\n**Revelation Spells**\n\n**initial:** [Incendiary Aura](/spell/incendiary-aura-player-core-2)**advanced:** [Whirling Flames](/spell/whirling-flames-player-core-2)**greater:** [Flaming Fusillade](/spell/flaming-fusillade-player-core-2)\n\n**Related Domains** [dust](/domain/dust-divine-mysteries-domain-domain-107), fire, star, sun\n\n**Mystery Skill** Acrobatics\n\n**Oracle Feat** [Foretell Harm](/feat/foretell-harm-player-core-2)\n\n[Curse Of Engulfing Flames](/feat/curse-of-engulfing-flames-player-core-2)",
+    "descr": "Fire lives at the center of the world, the center of the sun, and the center of civilization.\n\n**Granted Spells**\n\n**cantrip:** [Ignition](/spell/ignition-player-core)**1st:** [Breathe Fire](/spell/breathe-fire-player-core)**2nd:** [Blazing Bolt](/spell/blazing-bolt-player-core)**3rd:** [Fireball](/spell/fireball-player-core)\n\n**Revelation Spells**\n\n**initial:** [Incendiary Aura](/spell/incendiary-aura-player-core-2)**advanced:** [Whirling Flames](/spell/whirling-flames-player-core-2)**greater:** [Flaming Fusillade](/spell/flaming-fusillade-player-core-2)\n\n**Related Domains** [dust](/domain/dust-divine-mysteries-domain-domain-107), fire, star, sun\n\n**Mystery Skill** Acrobatics\n\n**Oracle Feat** [Foretell Harm](/feat/foretell-harm-player-core-2)\n\n[Curse Of Engulfing Flames](/feat/curse-of-engulfing-flames-player-core-2)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -21230,7 +21081,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Fire lives at the center of the world, the center of the sun, and the center of civilization. You might revere this elemental force, siphon power from the Elemental Plane of Fire, or venerate a collection of deities such as Asmodeus, Sarenrae, the Tian goddess of disasters and volcanoes Lady Nanbyo, or the elemental lord of fire Ymeri.\n\n**Granted Spells**\n\n**cantrip:** Ignition**1st:** Breathe Fire**2nd:** Blazing Bolt**3rd:** Fireball\n\n**Revelation Spells**\n\n**initial:** Incendiary Aura**advanced:** Whirling Flames**greater:** Flaming Fusillade\n\n**Related Domains** dust, fire, star, sun\n\n**Mystery Skill** Acrobatics\n\n**Oracle Feat** Foretell Harm\n\nCurse Of Engulfing Flames",
+      "benefits": "Fire lives at the center of the world, the center of the sun, and the center of civilization.\n\n**Granted Spells**\n\n**cantrip:** Ignition**1st:** Breathe Fire**2nd:** Blazing Bolt**3rd:** Fireball\n\n**Revelation Spells**\n\n**initial:** Incendiary Aura**advanced:** Whirling Flames**greater:** Flaming Fusillade\n\n**Related Domains** dust, fire, star, sun\n\n**Mystery Skill** Acrobatics\n\n**Oracle Feat** Foretell Harm\n\nCurse Of Engulfing Flames",
       "traitLinks": [
         {
           "label": "oracle",
@@ -21250,7 +21101,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 136
       }
     ],
     "modifiers": [],
@@ -23279,7 +23131,7 @@
     "systemVersion": "1.2.10",
     "name": "Ghost Hunter",
     "slug": "ghost-hunter-player-core-2",
-    "descr": "Your connection to the Boneyard ensures that your blows strike true against spectral beings. Your weapon and unarmed Strikes against incorporeal creatures become magical. If they are already magical, they instead gain the effects of a *ghost touch* property rune.",
+    "descr": "Your weapon and unarmed Strikes against incorporeal creatures become magical. If they are already magical, they instead gain the effects of a *[ghost touch](/item/ghost-touch-gm-core)* property rune.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -23290,7 +23142,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Your connection to the Boneyard ensures that your blows strike true against spectral beings. Your weapon and unarmed Strikes against incorporeal creatures become magical. If they are already magical, they instead gain the effects of a *ghost touch* property rune.",
+      "benefits": "Your weapon and unarmed Strikes against incorporeal creatures become magical. If they are already magical, they instead gain the effects of a *[ghost touch](/item/ghost-touch-gm-core)* property rune.",
       "traitLinks": [
         {
           "label": "duskwalker",
@@ -23310,7 +23162,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 49
       }
     ],
     "modifiers": [],
@@ -25180,7 +25033,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 155
       }
     ],
     "modifiers": [],
@@ -30755,7 +30609,7 @@
     "systemVersion": "1.2.10",
     "name": "Life",
     "slug": "life-player-core-2",
-    "descr": "The never-ending flow of life force within living beings is palpable to you. You might uphold the sanctity of life, or perhaps you seek to undermine it. You might draw power from the collective vitality of the world's living creatures, hold some connection to Creation's Forge, or revere a collection of deities including Irori, Pharasma, Sarenrae, and the god of medicine Qi Zhong.\n\n**Granted Spells**\n\n**cantrip:** [Vitality Lash](/spell/vitality-lash-player-core)**1st:** [Soothe](/spell/soothe-player-core)**2nd:** [False Vitality](/spell/false-vitality-player-core)**5th:** [Grisly Growths](/spell/grisly-growths-player-core-2)\n\n**Revelation Spells**\n\n**initial:** [Life Link](/spell/life-link-player-core-2)**advanced:** [Delay Affliction](/spell/delay-affliction-player-core-2)**greater:** [Life Giving Form](/spell/life-giving-form-player-core-2)\n\n**Related Domains** [death](/domain/death), healing, pain, soul\n\n**Mystery Skill** Medicine\n\n**Oracle Feat** [Nudge The Scales](/feat/nudge-the-scales-player-core-2)\n\n[Curse Of Outpouring Life](/feat/curse-of-outpouring-life-player-core-2)",
+    "descr": "The never-ending flow of life force within living beings is palpable to you. You might uphold the sanctity of life, or perhaps you seek to undermine it.\n\n**Granted Spells**\n\n**cantrip:** [Vitality Lash](/spell/vitality-lash-player-core)**1st:** [Soothe](/spell/soothe-player-core)**2nd:** [False Vitality](/spell/false-vitality-player-core)**5th:** [Grisly Growths](/spell/grisly-growths-player-core-2)\n\n**Revelation Spells**\n\n**initial:** [Life Link](/spell/life-link-player-core-2)**advanced:** [Delay Affliction](/spell/delay-affliction-player-core-2)**greater:** [Life Giving Form](/spell/life-giving-form-player-core-2)\n\n**Related Domains** [death](/domain/death), healing, pain, soul\n\n**Mystery Skill** Medicine\n\n**Oracle Feat** [Nudge The Scales](/feat/nudge-the-scales-player-core-2)\n\n[Curse Of Outpouring Life](/feat/curse-of-outpouring-life-player-core-2)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -30766,7 +30620,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "The never-ending flow of life force within living beings is palpable to you. You might uphold the sanctity of life, or perhaps you seek to undermine it. You might draw power from the collective vitality of the world's living creatures, hold some connection to Creation's Forge, or revere a collection of deities including Irori, Pharasma, Sarenrae, and the god of medicine Qi Zhong.\n\n**Granted Spells**\n\n**cantrip:** Vitality Lash**1st:** Soothe**2nd:** False Vitality**5th:** Grisly Growths\n\n**Revelation Spells**\n\n**initial:** Life Link**advanced:** Delay Affliction**greater:** Life Giving Form\n\n**Related Domains** death, healing, pain, soul\n\n**Mystery Skill** Medicine\n\n**Oracle Feat** Nudge The Scales\n\nCurse Of Outpouring Life",
+      "benefits": "The never-ending flow of life force within living beings is palpable to you. You might uphold the sanctity of life, or perhaps you seek to undermine it.\n\n**Granted Spells**\n\n**cantrip:** Vitality Lash**1st:** Soothe**2nd:** False Vitality**5th:** Grisly Growths\n\n**Revelation Spells**\n\n**initial:** Life Link**advanced:** Delay Affliction**greater:** Life Giving Form\n\n**Related Domains** death, healing, pain, soul\n\n**Mystery Skill** Medicine\n\n**Oracle Feat** Nudge The Scales\n\nCurse Of Outpouring Life",
       "traitLinks": [
         {
           "label": "oracle",
@@ -31289,7 +31143,7 @@
     "systemVersion": "1.2.10",
     "name": "Lore",
     "slug": "lore-player-core-2",
-    "descr": "Knowledge and information come freely to you. You might use this lore to gain power or perhaps to understand the divine mysteries of the multiverse. You might have a conduit to the fabled Akashic Record, maintain a subtle telepathic connection to the collective subconscious of all living creatures, or follow in the footsteps of deities such as Abadar, Irori, Nethys, Irori's scholarly nephew Gruhastha, the fey triune goddess of fate Magdh, or the aeon god figure known as the Monad.\n\n**Granted Spells**\n\n**cantrip:** [Read Aura](/spell/read-aura-player-core)**1st:** [Mindlink](/spell/mindlink-player-core)**3rd:** [Hypercognition](/spell/hypercognition-player-core)**6th:** [Never Mind](/spell/never-mind-player-core)\n\n**Revelation Spells**\n\n**initial:** [Brain Drain](/spell/brain-drain-player-core-2)**advanced:** [Access Lore](/spell/access-lore-player-core-2)**greater:** [Dread Secret](/spell/dread-secret-player-core-2)\n\n**Related Domains** [knowledge](/domain/knowledge), magic, secrecy, truth\n\n**Mystery Skill** Occultism and one Lore skill of your choice\n\n**Oracle Feat** [Whispers Of Weakness](/feat/whispers-of-weakness-player-core-2)\n\n[Curse Of Torrential Knowledge](/feat/curse-of-torrential-knowledge-player-core-2)",
+    "descr": "Knowledge and information come freely to you. You might use this lore to gain power or perhaps to understand the divine mysteries of the multiverse.\n\n**Granted Spells**\n\n**cantrip:** [Read Aura](/spell/read-aura-player-core)**1st:** [Mindlink](/spell/mindlink-player-core)**3rd:** [Hypercognition](/spell/hypercognition-player-core)**6th:** [Never Mind](/spell/never-mind-player-core)\n\n**Revelation Spells**\n\n**initial:** [Brain Drain](/spell/brain-drain-player-core-2)**advanced:** [Access Lore](/spell/access-lore-player-core-2)**greater:** [Dread Secret](/spell/dread-secret-player-core-2)\n\n**Related Domains** [knowledge](/domain/knowledge), magic, secrecy, truth\n\n**Mystery Skill** Occultism and one Lore skill of your choice\n\n**Oracle Feat** [Whispers Of Weakness](/feat/whispers-of-weakness-player-core-2)\n\n[Curse Of Torrential Knowledge](/feat/curse-of-torrential-knowledge-player-core-2)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -31300,7 +31154,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Knowledge and information come freely to you. You might use this lore to gain power or perhaps to understand the divine mysteries of the multiverse. You might have a conduit to the fabled Akashic Record, maintain a subtle telepathic connection to the collective subconscious of all living creatures, or follow in the footsteps of deities such as Abadar, Irori, Nethys, Irori's scholarly nephew Gruhastha, the fey triune goddess of fate Magdh, or the aeon god figure known as the Monad.\n\n**Granted Spells**\n\n**cantrip:** Read Aura**1st:** Mindlink**3rd:** Hypercognition**6th:** Never Mind\n\n**Revelation Spells**\n\n**initial:** Brain Drain**advanced:** Access Lore**greater:** Dread Secret\n\n**Related Domains** knowledge, magic, secrecy, truth\n\n**Mystery Skill** Occultism and one Lore skill of your choice\n\n**Oracle Feat** Whispers Of Weakness\n\nCurse Of Torrential Knowledge",
+      "benefits": "Knowledge and information come freely to you. You might use this lore to gain power or perhaps to understand the divine mysteries of the multiverse.\n\n**Granted Spells**\n\n**cantrip:** Read Aura**1st:** Mindlink**3rd:** Hypercognition**6th:** Never Mind\n\n**Revelation Spells**\n\n**initial:** Brain Drain**advanced:** Access Lore**greater:** Dread Secret\n\n**Related Domains** knowledge, magic, secrecy, truth\n\n**Mystery Skill** Occultism and one Lore skill of your choice\n\n**Oracle Feat** Whispers Of Weakness\n\nCurse Of Torrential Knowledge",
       "traitLinks": [
         {
           "label": "oracle",
@@ -31320,7 +31174,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 137
       }
     ],
     "modifiers": [],
@@ -33107,20 +32962,19 @@
     "systemVersion": "1.2.10",
     "name": "Minion Guise",
     "slug": "minion-guise-player-core-2",
-    "descr": "When you are in your social identity, you can also grant a social identity to an animal companion, familiar, or other minion you gained from a class feature.\n\nWhen changing to your social identity, you also change your minion's appearance to that of a socially acceptable creature of its type, such as grooming a wolf to appear as a large dog or disguising a familiar to appear as an exotic pet.\n\nCommanding your minion to use unusual magical or combat abilities it gained from your class features or feats while in this social identity risks exposing your vigilante identity.",
+    "descr": "When you are in your social identity, you can also grant a social identity to an animal companion, familiar, pet, or other minion you gained from a class feature or feat.\n\nWhen changing to your social identity, you also change your minion's appearance to that of a socially acceptable creature of its type, such as grooming a wolf to appear as a large dog or disguising a familiar to appear as an exotic pet.\n\nCommanding your minion to use unusual magical or combat abilities it gained from your class features or feats while in this social identity risks exposing your vigilante identity.",
     "data": {
       "level": 4,
       "rarity": "common",
       "traits": [
         "archetype",
-        "skill",
-        "social"
+        "skill"
       ],
       "prerequisites": "animal companion or familiar; expert in Deception; Vigilante Dedication",
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "When you are in your social identity, you can also grant a social identity to an animal companion, familiar, or other minion you gained from a class feature.\n\nWhen changing to your social identity, you also change your minion's appearance to that of a socially acceptable creature of its type, such as grooming a wolf to appear as a large dog or disguising a familiar to appear as an exotic pet.\n\nCommanding your minion to use unusual magical or combat abilities it gained from your class features or feats while in this social identity risks exposing your vigilante identity.",
+      "benefits": "When you are in your social identity, you can also grant a social identity to an animal companion, familiar, pet, or other minion you gained from a class feature or feat.\n\nWhen changing to your social identity, you also change your minion's appearance to that of a socially acceptable creature of its type, such as grooming a wolf to appear as a large dog or disguising a familiar to appear as an exotic pet.\n\nCommanding your minion to use unusual magical or combat abilities it gained from your class features or feats while in this social identity risks exposing your vigilante identity.",
       "traitLinks": [
         {
           "label": "archetype",
@@ -33129,10 +32983,6 @@
         {
           "label": "skill",
           "slug": "skill"
-        },
-        {
-          "label": "social",
-          "slug": "social"
         }
       ]
     },
@@ -33145,12 +32995,12 @@
       "archetype",
       "player-core-2",
       "remaster",
-      "skill",
-      "social"
+      "skill"
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 219
       }
     ],
     "modifiers": [],
@@ -34306,7 +34156,7 @@
     "systemVersion": "1.2.10",
     "name": "Mystery",
     "slug": "mystery-player-core-2",
-    "descr": "An oracle wields divine power, but not from a single divine being. This power could come from a potent concept or ideal, the attention of multiple divine entities whose areas of concern all touch on that subject, or a direct and dangerous conduit to raw divine power. This is the oracle's mystery, a source of divine magic not beholden to any deity.\n\nChoose the mystery that empowers your magic. Your mystery grants you additional spells, and special focus spells called revelation spells. Your mystery also gives you a unique cursebound ability that lets you draw upon the divine, as well as dictating the effects of the oracular curse that falls upon you when you touch too much of this power.\n\n---\n\n[Ancestors](/feat/ancestors-player-core-2) Voices of past generations teach and haunt you.\n\nAshes You see all things in the world as fleeting and temporary, waiting to be purified into their base essence: the ash left behind after a burning fire.\n\n[Battle](/feat/battle-player-core-2) You embody the virtues upheld by heroes of legend.\n\nBlight A spring bud will wither, a mighty oak will crash to the forest floor, and a callow youth will grow into maturity, then decline into old age.\n\n[Bones](/feat/bones-player-core-2) Death always seems near, and the dead speak to you.[Cosmos](/feat/cosmos-player-core-2) You draw power from the stars and the spaces between.[Flames](/feat/flames-player-core-2) You dance with fire and do your best to remain unscorched by it.[Life](/feat/life-player-core-2) The teeming energies of life flow through you out into the world.[Lore](/feat/lore-player-core-2) You gain access to unparalleled, overwhelming knowledge.[Tempest](/feat/tempest-player-core-2) Wind, waves, and storms rage at your beck and call.\n\n[Time](/feat/time-dark-archive) Whether by accident, fate, or purposeful meddling, you exist slightly outside of time.\n\n### Reading a Mystery Entry\n\nA mystery entry contains the following information, followed by a description of that mystery's curse.\n\n**Granted Spells** You automatically add the spells listed here to your spell repertoire, as described in Spell Repertoire on page 130. At 1st level, you gain a cantrip and a 1st-rank spell. You learn the other spells on the list as soon as you gain the ability to cast oracle spells of that rank.\n\n**Revelation Spells** You automatically gain your mystery's initial revelation spell at 1st level and can gain more by selecting the Advanced Revelation, Greater Revelation, and Diverse Mystery oracle feats. These spells start on page 259.\n\n**Related Domains** These are the cleric domains associated with your mystery. You gain domain spells, which you can cast as revelation spells, by taking the Domain Acumen and [Domain Fluency](/feat/domain-fluency-player-core-2) feats. At 11th level, the divine access class feature also gives you additional slotted spells based on your domains. The domains and their domain spells appear on page 372 of Player Core. Domains marked with an asterisk (*) are found in Pathfinder Lost Omens Divine Mysteries.\n\n**Mystery Skill** You become trained in the listed skill. A few mysteries make you trained in more than one skill.\n\n**Oracle Feat** You gain this 1st-level oracle feat. This is a cursebound feat, so using it aggravates your oracular curse.",
+    "descr": "An oracle wields divine power, but not from a single divine being. This power could come from a potent concept or ideal, the attention of multiple divine entities whose areas of concern all touch on that subject, or a direct and dangerous conduit to raw divine power. This is the oracle's mystery, a source of divine magic not beholden to any deity.\n\nChoose the mystery that empowers your magic. Your mystery grants you additional spells, and special focus spells called revelation spells. Your mystery also gives you a unique cursebound ability that lets you draw upon the divine, as well as dictating the effects of the oracular curse that falls upon you when you touch too much of this power.\n\n---\n\n[Ancestors](/feat/ancestors-player-core-2) Voices of past generations teach and haunt you.\n\nAshes You see all things in the world as fleeting and temporary, waiting to be purified into their base essence: the ash left behind after a burning fire.\n\n[Battle](/feat/battle-player-core-2) You embody the virtues upheld by heroes of legend.\n\nBlight A spring bud will wither, a mighty oak will crash to the forest floor, and a callow youth will grow into maturity, then decline into old age.\n\n[Bones](/feat/bones-player-core-2) Death always seems near, and the dead speak to you.[Cosmos](/feat/cosmos-player-core-2) You draw power from the stars and the spaces between.[Flames](/feat/flames-player-core-2) You dance with fire and do your best to remain unscorched by it.[Life](/feat/life-player-core-2) The teeming energies of life flow through you out into the world.[Lore](/feat/lore-player-core-2) You gain access to unparalleled, overwhelming knowledge.Tempest Wind, waves, and storms rage at your beck and call.\n\n[Time](/feat/time-dark-archive) Whether by accident, fate, or purposeful meddling, you exist slightly outside of time.\n\n### Reading a Mystery Entry\n\nA mystery entry contains the following information, followed by a description of that mystery's curse.\n\n**Granted Spells** You automatically add the spells listed here to your spell repertoire, as described in Spell Repertoire on page 130. At 1st level, you gain a cantrip and a 1st-rank spell. You learn the other spells on the list as soon as you gain the ability to cast oracle spells of that rank.\n\n**Revelation Spells** You automatically gain your mystery's initial revelation spell at 1st level and can gain more by selecting the Advanced Revelation, Greater Revelation, and Diverse Mystery oracle feats. These spells start on page 259.\n\n**Related Domains** These are the cleric domains associated with your mystery. You gain domain spells, which you can cast as revelation spells, by taking the Domain Acumen and [Domain Fluency](/feat/domain-fluency-player-core-2) feats. At 11th level, the divine access class feature also gives you additional slotted spells based on your domains. The domains and their domain spells appear on page 372 of Player Core. Domains marked with an asterisk (*) are found in Lost Omens Divine Mysteries.\n\n**Mystery Skill** You become trained in the listed skill. A few mysteries make you trained in more than one skill.\n\n**Oracle Feat** You gain this 1st-level oracle feat. This is a cursebound feat, so using it aggravates your oracular curse.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -34317,7 +34167,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "An oracle wields divine power, but not from a single divine being. This power could come from a potent concept or ideal, the attention of multiple divine entities whose areas of concern all touch on that subject, or a direct and dangerous conduit to raw divine power. This is the oracle's mystery, a source of divine magic not beholden to any deity.\n\nChoose the mystery that empowers your magic. Your mystery grants you additional spells, and special focus spells called revelation spells. Your mystery also gives you a unique cursebound ability that lets you draw upon the divine, as well as dictating the effects of the oracular curse that falls upon you when you touch too much of this power.\n\n---\n\nAncestors Voices of past generations teach and haunt you.\n\nAshes You see all things in the world as fleeting and temporary, waiting to be purified into their base essence: the ash left behind after a burning fire.\n\nBattle You embody the virtues upheld by heroes of legend.\n\nBlight A spring bud will wither, a mighty oak will crash to the forest floor, and a callow youth will grow into maturity, then decline into old age.\n\nBones Death always seems near, and the dead speak to you.Cosmos You draw power from the stars and the spaces between.Flames You dance with fire and do your best to remain unscorched by it.Life The teeming energies of life flow through you out into the world.Lore You gain access to unparalleled, overwhelming knowledge.Tempest Wind, waves, and storms rage at your beck and call.\n\nTime Whether by accident, fate, or purposeful meddling, you exist slightly outside of time.\n\n### Reading a Mystery Entry\n\nA mystery entry contains the following information, followed by a description of that mystery's curse.\n\n**Granted Spells** You automatically add the spells listed here to your spell repertoire, as described in Spell Repertoire on page 130. At 1st level, you gain a cantrip and a 1st-rank spell. You learn the other spells on the list as soon as you gain the ability to cast oracle spells of that rank.\n\n**Revelation Spells** You automatically gain your mystery's initial revelation spell at 1st level and can gain more by selecting the Advanced Revelation, Greater Revelation, and Diverse Mystery oracle feats. These spells start on page 259.\n\n**Related Domains** These are the cleric domains associated with your mystery. You gain domain spells, which you can cast as revelation spells, by taking the Domain Acumen and Domain Fluency feats. At 11th level, the divine access class feature also gives you additional slotted spells based on your domains. The domains and their domain spells appear on page 372 of Player Core. Domains marked with an asterisk (*) are found in Pathfinder Lost Omens Divine Mysteries.\n\n**Mystery Skill** You become trained in the listed skill. A few mysteries make you trained in more than one skill.\n\n**Oracle Feat** You gain this 1st-level oracle feat. This is a cursebound feat, so using it aggravates your oracular curse.",
+      "benefits": "An oracle wields divine power, but not from a single divine being. This power could come from a potent concept or ideal, the attention of multiple divine entities whose areas of concern all touch on that subject, or a direct and dangerous conduit to raw divine power. This is the oracle's mystery, a source of divine magic not beholden to any deity.\n\nChoose the mystery that empowers your magic. Your mystery grants you additional spells, and special focus spells called revelation spells. Your mystery also gives you a unique cursebound ability that lets you draw upon the divine, as well as dictating the effects of the oracular curse that falls upon you when you touch too much of this power.\n\n---\n\nAncestors Voices of past generations teach and haunt you.\n\nAshes You see all things in the world as fleeting and temporary, waiting to be purified into their base essence: the ash left behind after a burning fire.\n\nBattle You embody the virtues upheld by heroes of legend.\n\nBlight A spring bud will wither, a mighty oak will crash to the forest floor, and a callow youth will grow into maturity, then decline into old age.\n\nBones Death always seems near, and the dead speak to you.Cosmos You draw power from the stars and the spaces between.Flames You dance with fire and do your best to remain unscorched by it.Life The teeming energies of life flow through you out into the world.Lore You gain access to unparalleled, overwhelming knowledge.Tempest Wind, waves, and storms rage at your beck and call.\n\nTime Whether by accident, fate, or purposeful meddling, you exist slightly outside of time.\n\n### Reading a Mystery Entry\n\nA mystery entry contains the following information, followed by a description of that mystery's curse.\n\n**Granted Spells** You automatically add the spells listed here to your spell repertoire, as described in Spell Repertoire on page 130. At 1st level, you gain a cantrip and a 1st-rank spell. You learn the other spells on the list as soon as you gain the ability to cast oracle spells of that rank.\n\n**Revelation Spells** You automatically gain your mystery's initial revelation spell at 1st level and can gain more by selecting the Advanced Revelation, Greater Revelation, and Diverse Mystery oracle feats. These spells start on page 259.\n\n**Related Domains** These are the cleric domains associated with your mystery. You gain domain spells, which you can cast as revelation spells, by taking the Domain Acumen and Domain Fluency feats. At 11th level, the divine access class feature also gives you additional slotted spells based on your domains. The domains and their domain spells appear on page 372 of Player Core. Domains marked with an asterisk (*) are found in Lost Omens Divine Mysteries.\n\n**Mystery Skill** You become trained in the listed skill. A few mysteries make you trained in more than one skill.\n\n**Oracle Feat** You gain this 1st-level oracle feat. This is a cursebound feat, so using it aggravates your oracular curse.",
       "traitLinks": [
         {
           "label": "oracle",
@@ -34337,7 +34187,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 131
       }
     ],
     "modifiers": [],
@@ -37513,7 +37364,7 @@
     "systemVersion": "1.2.10",
     "name": "Pirate Dedication",
     "slug": "pirate-dedication-player-core-2",
-    "descr": "As a pirate, you sail the seas in search of enemy ships to plunder and great adventures to embark on. You gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Sailing Lore or for a specific coastal city you have a connection to (such as Port Peril Lore). You ignore the effects of difficult terrain or uneven ground caused by unstable ground (such as the deck of a ship). Additionally, you gain the [Boarding Assault](/action/boarding-assault-player-core-2) action.\n\nPirate",
+    "descr": "As a pirate, you sail the seas in search of enemy ships to plunder and great adventures to embark on. You gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Sailing Lore or for a specific coastal city you have a connection to. You ignore the effects of difficult terrain or uneven ground caused by unstable ground (such as the deck of a ship). Additionally, you gain the [Boarding Assault](/action/boarding-assault-player-core-2) action.\n\nPirate",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -37525,7 +37376,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "As a pirate, you sail the seas in search of enemy ships to plunder and great adventures to embark on. You gain the Additional Lore general feat for Sailing Lore or for a specific coastal city you have a connection to (such as Port Peril Lore). You ignore the effects of difficult terrain or uneven ground caused by unstable ground (such as the deck of a ship). Additionally, you gain the Boarding Assault action.\n\nPirate",
+      "benefits": "As a pirate, you sail the seas in search of enemy ships to plunder and great adventures to embark on. You gain the Additional Lore general feat for Sailing Lore or for a specific coastal city you have a connection to. You ignore the effects of difficult terrain or uneven ground caused by unstable ground (such as the deck of a ship). Additionally, you gain the Boarding Assault action.\n\nPirate",
       "traitLinks": [
         {
           "label": "archetype",
@@ -37550,7 +37401,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 209
       }
     ],
     "modifiers": [],
@@ -39397,7 +39249,7 @@
     "systemVersion": "1.2.10",
     "name": "Quietus Strikes",
     "slug": "quietus-strikes-player-core-2",
-    "descr": "Your connection to the Boneyard empowers you to bring death to all forms of life and unlife, exploiting their weaknesses. All your weapon and unarmed Strikes are magical and deal 1 additional void damage to living creatures and 1 additional vitality damage to undead. The extra damage increases to 2 if the Strike has a *+3 potency rune*.",
+    "descr": "All your weapon and unarmed Strikes are magical and deal 1 additional void damage to living creatures and 1 additional vitality damage to undead. The extra damage increases to 2 if the Strike has a *+3 potency rune*.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -39408,7 +39260,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "Your connection to the Boneyard empowers you to bring death to all forms of life and unlife, exploiting their weaknesses. All your weapon and unarmed Strikes are magical and deal 1 additional void damage to living creatures and 1 additional vitality damage to undead. The extra damage increases to 2 if the Strike has a *+3 potency rune*.",
+      "benefits": "All your weapon and unarmed Strikes are magical and deal 1 additional void damage to living creatures and 1 additional vitality damage to undead. The extra damage increases to 2 if the Strike has a *+3 potency rune*.",
       "traitLinks": [
         {
           "label": "duskwalker",
@@ -39428,7 +39280,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 49
       }
     ],
     "modifiers": [],
@@ -41491,7 +41344,7 @@
     "systemVersion": "1.2.10",
     "name": "Resuscitate",
     "slug": "resuscitate-player-core-2",
-    "descr": "**Requirements** You are holding healer's tools or are wearing them and have a hand free.\n\n---\n\nYou resuscitate the dead. Attempt a Medicine DC 40 check to revive a dead creature who has been dead for no more than 3 rounds and whose body is mostly intact. If you succeed, the target returns to life with the effects of [Raise Dead](/spell/raise-dead-player-core), except it still has the wounded condition it had before dying, increased by 1 (or [Wounded 1](/condition/wounded-player-core) if it wasn't wounded before dying). Whether you succeed or fail, the target is temporarily immune to Resuscitate for 1 day.",
+    "descr": "**Requirements** You are holding healer's tools or are wearing them and have a hand free.\n\n---\n\nYou resuscitate the dead. Attempt a Medicine DC 40 check to revive a dead creature who has been dead for no more than 3 rounds and whose body is mostly intact. If you succeed, the target returns to life with the effects of Raise Dead, except it still has the wounded condition it had before dying, increased by 1 (or [Wounded 1](/condition/wounded-player-core) if it wasn't wounded before dying). Whether you succeed or fail, the target is temporarily immune to Resuscitate for 1 day.",
     "data": {
       "level": 16,
       "rarity": "common",
@@ -45716,22 +45569,27 @@
     "systemVersion": "1.2.10",
     "name": "Social Purview",
     "slug": "social-purview-player-core-2",
-    "descr": "You have built a reputation for yourself in your social identity. Choose one archetype that you meet the prerequisites for. You gain that archetype's dedication feat and can select feats from that archetype, even if you haven't yet gained enough feats in the [vigilante](/archetype/vigilante-player-core-2) archetype to take another dedication feat.\n\nThese feats become part of your social identity and gain the [social](/trait/social) trait-for instance, a fighter vigilante could take the [Wizard Dedication](/feat/wizard-dedication-player-core) feat and have a wizard social identity. Using these feats in your social identity doesn't risk exposing your vigilante identity, but using them in your vigilante identity could put you at risk for exposure.",
+    "descr": "You have built a reputation for yourself in your social identity. Choose one archetype that you meet the prerequisites for. You gain that archetype's dedication feat and can select feats from that archetype, even if you haven't yet gained enough feats in the [vigilante](/archetype/vigilante-player-core-2) archetype to take another dedication feat.\n\nThese feats become part of your social identity—for instance, a fighter vigilante could take the [Wizard Dedication](/feat/wizard-dedication-player-core) feat and have a wizard social identity. Using these feats in your social identity doesn't risk exposing your vigilante identity, but using them in your vigilante identity could put you at risk for exposure.",
     "data": {
       "level": 4,
       "rarity": "common",
       "traits": [
-        "archetype"
+        "archetype",
+        "skill"
       ],
       "prerequisites": "Vigilante Dedication",
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "You have built a reputation for yourself in your social identity. Choose one archetype that you meet the prerequisites for. You gain that archetype's dedication feat and can select feats from that archetype, even if you haven't yet gained enough feats in the vigilante archetype to take another dedication feat.\n\nThese feats become part of your social identity and gain the social trait-for instance, a fighter vigilante could take the Wizard Dedication feat and have a wizard social identity. Using these feats in your social identity doesn't risk exposing your vigilante identity, but using them in your vigilante identity could put you at risk for exposure.",
+      "benefits": "You have built a reputation for yourself in your social identity. Choose one archetype that you meet the prerequisites for. You gain that archetype's dedication feat and can select feats from that archetype, even if you haven't yet gained enough feats in the vigilante archetype to take another dedication feat.\n\nThese feats become part of your social identity—for instance, a fighter vigilante could take the Wizard Dedication feat and have a wizard social identity. Using these feats in your social identity doesn't risk exposing your vigilante identity, but using them in your vigilante identity could put you at risk for exposure.",
       "traitLinks": [
         {
           "label": "archetype",
           "slug": "archetype"
+        },
+        {
+          "label": "skill",
+          "slug": "skill"
         }
       ]
     },
@@ -45743,11 +45601,13 @@
     "tags": [
       "archetype",
       "player-core-2",
-      "remaster"
+      "remaster",
+      "skill"
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 219
       }
     ],
     "modifiers": [],
@@ -46685,7 +46545,7 @@
     "systemVersion": "1.2.10",
     "name": "Spiritual Sense",
     "slug": "spiritual-sense-player-core-2",
-    "descr": "You have a vague connection to the Ethereal Plane that enables you to notice spirits. While you're exploring but not Searching, the GM rolls a secret check for you to find haunts that usually require Searching, as well as spirits, creatures on the Ethereal Plane, and beings made entirely of spiritual essence such as celestials, fiends, and monitors.\n\nYou can also potentially notice ethereal creatures and spirits inside solid objects, provided they are within 30 feet of you. This applies while Searching, while Seeking, and on the automatic secret check you gain while exploring even if you aren't Searching. You can still notice spirits only on a successful check, and you can't see them if they're more than 5 feet inside an object. When you notice a creature with this sense, you also learn its location, making it [Hidden](/condition/hidden-player-core) to you if it had been [Undetected](/condition/undetected-player-core).",
+    "descr": "While you're exploring but not Searching, the GM rolls a secret check for you to find haunts that usually require Searching, as well as spirits, creatures on the Ethereal Plane, and beings made entirely of spiritual essence such as celestials, fiends, and monitors.\n\nYou can also potentially notice ethereal creatures and spirits inside solid objects, provided they are within 30 feet of you. This applies while Searching, while Seeking, and on the automatic secret check you gain while exploring even if you aren't Searching. You can still notice spirits only on a successful check, and you can't see them if they're more than 5 feet inside an object. When you notice a creature with this sense, you also learn its location, making it [Hidden](/condition/hidden-player-core) to you if it had been [Undetected](/condition/undetected-player-core).",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -46697,7 +46557,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "You have a vague connection to the Ethereal Plane that enables you to notice spirits. While you're exploring but not Searching, the GM rolls a secret check for you to find haunts that usually require Searching, as well as spirits, creatures on the Ethereal Plane, and beings made entirely of spiritual essence such as celestials, fiends, and monitors.\n\nYou can also potentially notice ethereal creatures and spirits inside solid objects, provided they are within 30 feet of you. This applies while Searching, while Seeking, and on the automatic secret check you gain while exploring even if you aren't Searching. You can still notice spirits only on a successful check, and you can't see them if they're more than 5 feet inside an object. When you notice a creature with this sense, you also learn its location, making it Hidden to you if it had been Undetected.",
+      "benefits": "While you're exploring but not Searching, the GM rolls a secret check for you to find haunts that usually require Searching, as well as spirits, creatures on the Ethereal Plane, and beings made entirely of spiritual essence such as celestials, fiends, and monitors.\n\nYou can also potentially notice ethereal creatures and spirits inside solid objects, provided they are within 30 feet of you. This applies while Searching, while Seeking, and on the automatic secret check you gain while exploring even if you aren't Searching. You can still notice spirits only on a successful check, and you can't see them if they're more than 5 feet inside an object. When you notice a creature with this sense, you also learn its location, making it Hidden to you if it had been Undetected.",
       "traitLinks": [
         {
           "label": "divine",
@@ -46722,7 +46582,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 140
       }
     ],
     "modifiers": [],
@@ -49986,51 +49847,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "C6BF3EDF-324D-5B98-AA65-F123A971EBEA",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Tempest",
-    "slug": "tempest-player-core-2",
-    "descr": "The fury of the wind and waves pounds in your heart, whether your power flows from natural storms, a conduit to the elemental Planes of Air and Water, or through reverence of deities such as Gozreh, the tengu god of storms Hei Feng, the pirate queen Besmara, or the elemental lords of air and water.\n\n**Granted Spells**\n\n**cantrip:** [Electric Arc](/spell/electric-arc-player-core)**1st:** [Thunderstrike](/spell/thunderstrike-player-core)**4th:** [Hydraulic Torrent](/spell/hydraulic-torrent-player-core)**6th:** [Chain Lightning](/spell/chain-lightning-player-core)\n\n**Revelation Spells**\n\n**initial:** [Tempest Touch](/spell/tempest-touch-player-core-2)**advanced:** [Thunderburst](/spell/thunderburst-player-core-2)**greater:** [Tempest Form](/spell/tempest-form-player-core-2)\n\n**Related Domains** [air](/domain/air), cold, lightning, water\n\n**Mystery Skill** Nature\n\n**Oracle Feat** [Foretell Harm](/feat/foretell-harm-player-core-2)\n\n[Curse Of Inclement Headwinds](/feat/curse-of-inclement-headwinds-player-core-2)",
-    "data": {
-      "level": 1,
-      "rarity": "common",
-      "traits": [
-        "oracle"
-      ],
-      "prerequisites": "",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "The fury of the wind and waves pounds in your heart, whether your power flows from natural storms, a conduit to the elemental Planes of Air and Water, or through reverence of deities such as Gozreh, the tengu god of storms Hei Feng, the pirate queen Besmara, or the elemental lords of air and water.\n\n**Granted Spells**\n\n**cantrip:** Electric Arc**1st:** Thunderstrike**4th:** Hydraulic Torrent**6th:** Chain Lightning\n\n**Revelation Spells**\n\n**initial:** Tempest Touch**advanced:** Thunderburst**greater:** Tempest Form\n\n**Related Domains** air, cold, lightning, water\n\n**Mystery Skill** Nature\n\n**Oracle Feat** Foretell Harm\n\nCurse Of Inclement Headwinds",
-      "traitLinks": [
-        {
-          "label": "oracle",
-          "slug": "oracle"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core-2",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "oracle",
-      "player-core-2",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core 2"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "DD5F0444-2EAF-5AE2-B10C-0757E289DB9C",
     "kind": "Feat",
     "system": "pf2e",
@@ -50158,7 +49974,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 65
       }
     ],
     "modifiers": [],

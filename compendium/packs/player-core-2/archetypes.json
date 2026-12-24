@@ -1476,7 +1476,7 @@
     "systemVersion": "1.2.10",
     "name": "Pirate",
     "slug": "pirate-player-core-2",
-    "descr": "As a pirate, you sail the seas in search of enemy ships to plunder and great adventures to embark on. You gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Sailing Lore or for a specific coastal city you have a connection to (such as Port Peril Lore). You ignore the effects of difficult terrain or uneven ground caused by unstable ground (such as the deck of a ship). Additionally, you gain the [Boarding Assault](/action/boarding-assault-player-core-2) action.\n\nPirate",
+    "descr": "As a pirate, you sail the seas in search of enemy ships to plunder and great adventures to embark on. You gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Sailing Lore or for a specific coastal city you have a connection to. You ignore the effects of difficult terrain or uneven ground caused by unstable ground (such as the deck of a ship). Additionally, you gain the [Boarding Assault](/action/boarding-assault-player-core-2) action.\n\nPirate",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -1488,7 +1488,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "As a pirate, you sail the seas in search of enemy ships to plunder and great adventures to embark on. You gain the Additional Lore general feat for Sailing Lore or for a specific coastal city you have a connection to (such as Port Peril Lore). You ignore the effects of difficult terrain or uneven ground caused by unstable ground (such as the deck of a ship). Additionally, you gain the Boarding Assault action.\n\nPirate",
+      "benefits": "As a pirate, you sail the seas in search of enemy ships to plunder and great adventures to embark on. You gain the Additional Lore general feat for Sailing Lore or for a specific coastal city you have a connection to. You ignore the effects of difficult terrain or uneven ground caused by unstable ground (such as the deck of a ship). Additionally, you gain the Boarding Assault action.\n\nPirate",
       "traitLinks": [
         {
           "label": "archetype",
@@ -1513,7 +1513,8 @@
     ],
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 209
       }
     ],
     "modifiers": [],

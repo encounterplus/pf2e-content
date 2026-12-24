@@ -1,67 +1,5 @@
 [
   {
-    "id": "94A7BCD1-307D-5025-91DE-E212FC03DB1D",
-    "kind": "Background",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Alkenstar Outlaw",
-    "slug": "alkenstar-outlaw-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One boost must be to **Dexterity** or **Constitution**, and one is a free attribute boost.\n\nYou're trained in Thievery and Underworld Lore. You gain the [Subtle Theft](/feat/subtle-theft-player-core) skill feat.",
-    "data": {
-      "rarity": "uncommon",
-      "traits": [],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "guns-and-gears-remastered",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "guns-and-gears-remastered",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Guns & Gears (Remastered)"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "6EC7FE0A-C0D4-5320-B93E-34E9E0087B40",
-    "kind": "Background",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Alkenstar Sojourner",
-    "slug": "alkenstar-sojourner-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in Society and Engineering Lore. You gain the [Streetwise](/feat/streetwise-player-core) skill feat.",
-    "data": {
-      "rarity": "uncommon",
-      "traits": [],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "guns-and-gears-remastered",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "guns-and-gears-remastered",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Guns & Gears (Remastered)"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "9D625DC0-E1F2-5AE0-B073-752537522406",
     "kind": "Background",
     "system": "pf2e",
@@ -837,37 +775,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "0CA8B781-D0E2-5DD2-B089-14A4D920F343",
-    "kind": "Background",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Revenant",
-    "slug": "revenant-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in Religion and Boneyard Lore. You're still alive, not undead, but you have the void healing ability, which means you're harmed by vitality damage and healed by void effects as if you were undead.",
-    "data": {
-      "rarity": "rare",
-      "traits": [],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "guns-and-gears-remastered",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "guns-and-gears-remastered",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Guns & Gears (Remastered)"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "E99FAF50-3F41-58F7-A5A8-4DA44D9895D0",
     "kind": "Background",
     "system": "pf2e",
@@ -1122,38 +1029,7 @@
     "systemVersion": "1.2.10",
     "name": "Wandering Preacher",
     "slug": "wandering-preacher-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One boost must be to **Constitution** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Religion skill and a Lore skill associated with the deity you preach for (such as Pharasmin Lore). You gain the [Pilgrim'S Token](/feat/pilgrim-s-token-player-core-2) skill feat.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "guns-and-gears-remastered",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "guns-and-gears-remastered",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Guns & Gears (Remastered)"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "6FA777B4-1D8A-51FD-A188-757C4F1C4EA0",
-    "kind": "Background",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Waste Walker",
-    "slug": "waste-walker-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One boost must be to **Strength** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Survival skill, and Mana Wastes Lore (or another similar Lore skill associated with the wastes where you grew up). You gain the [Forager](/feat/forager-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One boost must be to **Constitution** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Religion skill and a Lore skill associated with the deity you preach for. You gain the [Pilgrim'S Token](/feat/pilgrim-s-token-player-core-2) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],

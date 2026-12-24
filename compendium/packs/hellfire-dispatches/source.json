@@ -3,15 +3,13 @@
   "name": "Lost Omens: Hellfire Dispatches",
   "system": "pf2e",
   "license": "ORC-1.0a",
-  "verification": "The source publication contains an ORC notice registered at TX 9-307-067.",
+  "verification": "Printed ORC notice checked on p. 126 (PDF p. 127). All 11 authors are listed in notice order. Proper nouns and derived terms are reserved. No additional material is expressly designated.",
   "counts": {
-    "Action": 2,
-    "Archetype": 10,
-    "Creature": 14,
-    "Feat": 136,
-    "Item": 7,
-    "Rule": 7,
-    "Vehicle": 7
+    "Archetype": 1,
+    "Creature": 2,
+    "Feat": 17,
+    "Item": 6,
+    "Vehicle": 5
   },
   "excludedReservedMaterialRecords": 0
 }

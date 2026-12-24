@@ -1,9 +1,10 @@
 # ORC Notice
 
-This module is licensed under the ORC License located at the Library of
-Congress at TX 9-307-067 and available online at various locations including
-https://paizo.com/orclicense and https://azoralaw.com/orclicense. All
+This product is licensed under the ORC License located at the Library of
+Congress at TX 9-307-067 and available online at various locations. All
 warranties are disclaimed as set forth therein.
+
+[ORC License text](https://downloads.paizo.com/ORC_LicenseFINAL.pdf)
 
 ## Attribution
 

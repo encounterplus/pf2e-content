@@ -42,7 +42,7 @@
     "systemVersion": "1.2.10",
     "name": "Baleblood Draft",
     "slug": "baleblood-draft-dark-archive",
-    "descr": "---\n\nThis vial of murky, acrid-smelling liquid is derived from a blend of strange blood, typically coming from aberrations and cryptids. It has no special properties when used alone, but if you drink one shortly before drinking an alchemical elixir, you enhance the elixir's duration. Many tales of mysterious cryptids are actually based on encounters with people suffering the aftereffects of such concoctions.\n\nAfter drinking a baleblood draft, the next elixir you drink within 1 minute that has a duration of at least 1 minute and at most 1 hour has its duration extended by 50% (so a lesser cheetah's elixir lasts for a minute and a half instead of 1 minute).\n\nHowever, after pairing baleblood draft with another elixir, you suffer an eerie side effect for 1 week. This side effect never causes serious harm, although it might be inconvenient and is always ominous in appearance. All elixirs made in the same batch cause the same side effect. Drinking another draft with the same side effect extends the side effect's duration by another week, and drinking one with a different side effect causes you to suffer both effects simultaneously.",
+    "descr": "---\n\nThis vial of murky, acrid-smelling liquid is derived from a blend of strange blood, typically coming from aberrations and cryptids. It has no special properties when used alone, but if you drink one shortly before drinking an alchemical elixir, you enhance the elixir's duration.\n\nAfter drinking a baleblood draft, the next elixir you drink within 1 minute that has a duration of at least 1 minute and at most 1 hour has its duration extended by 50% (so a lesser cheetah's elixir lasts for a minute and a half instead of 1 minute).\n\nHowever, after pairing baleblood draft with another elixir, you suffer an eerie side effect for 1 week. This side effect never causes serious harm, although it might be inconvenient and is always ominous in appearance. All elixirs made in the same batch cause the same side effect. Drinking another draft with the same side effect extends the side effect's duration by another week, and drinking one with a different side effect causes you to suffer both effects simultaneously.",
     "data": {
       "level": 10,
       "rarity": "rare",
@@ -91,8 +91,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 63
+        "name": "Dark Archive (Remastered)",
+        "page": 62
       }
     ],
     "modifiers": [],
@@ -186,8 +186,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 161
+        "name": "Dark Archive (Remastered)",
+        "page": 160
       }
     ],
     "modifiers": [],
@@ -255,8 +255,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 165
+        "name": "Dark Archive (Remastered)",
+        "page": 164
       }
     ],
     "modifiers": [],
@@ -320,8 +320,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 161
+        "name": "Dark Archive (Remastered)",
+        "page": 160
       }
     ],
     "modifiers": [],
@@ -377,8 +377,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 63
+        "name": "Dark Archive (Remastered)",
+        "page": 62
       }
     ],
     "modifiers": [],
@@ -394,7 +394,7 @@
     "slug": "chimera-thread-dark-archive",
     "descr": "---\n\nThis multicolored skein is twisted together from strands of many different materials. When used to stitch together pieces from the carcasses of two or more animals, it fuses them into a single intact carcass of an outlandish-looking monster with characteristics of the component species. The thread disappears, leaving no obvious seams and smoothing the transition between the parts of the creatures.",
     "data": {
-      "level": 5,
+      "level": 4,
       "rarity": "common",
       "traits": [
         "consumable",
@@ -431,8 +431,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 63
+        "name": "Dark Archive (Remastered)",
+        "page": 62
       }
     ],
     "modifiers": [],
@@ -496,7 +496,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
+        "name": "Dark Archive (Remastered)",
         "page": 62
       }
     ],
@@ -546,8 +546,8 @@
             "manipulate"
           ],
           "name": "Track Teleportation",
-          "text": "**Frequency** once per minute\n\n---\n\n**Effect** You point the compass of transpositional awareness at an extant teleportation effect (such as a magical portal) or the site of a teleportation effect that existed within the last 1 minute (such as the space where a creature just cast [Translocate](/spell/translocate-player-core)). Attempt an Occultism check to determine to where the effect leads or led. The DC of this check is the effect's counteract DC. On a success, you know roughly the destination of the teleportation effect (for example \"the Plane of Fire,\" \"north,\" or \"Avistan\"). On a critical success, you ascertain the exact destination within mere feet for local effects (such as *translocate*) or within a few miles for long-range effects (such as [Teleport](/spell/teleport-player-core), [Interplanar Teleport](/spell/interplanar-teleport-player-core), or interdimensional portals).",
-          "effect": "You point the compass of transpositional awareness at an extant teleportation effect (such as a magical portal) or the site of a teleportation effect that existed within the last 1 minute (such as the space where a creature just cast [Translocate](/spell/translocate-player-core)). Attempt an Occultism check to determine to where the effect leads or led. The DC of this check is the effect's counteract DC. On a success, you know roughly the destination of the teleportation effect (for example \"the Plane of Fire,\" \"north,\" or \"Avistan\"). On a critical success, you ascertain the exact destination within mere feet for local effects (such as *translocate*) or within a few miles for long-range effects (such as [Teleport](/spell/teleport-player-core), [Interplanar Teleport](/spell/interplanar-teleport-player-core), or interdimensional portals).",
+          "text": "**Frequency** once per minute\n\n---\n\n**Effect** You point the compass of transpositional awareness at an extant teleportation effect (such as a magical portal) or the site of a teleportation effect that existed within the last 1 minute (such as the space where a creature just cast [Translocate](/spell/translocate-player-core)). Attempt an Occultism check to determine to where the effect leads or led. The DC of this check is the effect's counteract DC. On a success, you know roughly the destination of the teleportation effect. On a critical success, you ascertain the exact destination within mere feet for local effects (such as *translocate*) or within a few miles for long-range effects (such as [Teleport](/spell/teleport-player-core), [Interplanar Teleport](/spell/interplanar-teleport-player-core), or interdimensional portals).",
+          "effect": "You point the compass of transpositional awareness at an extant teleportation effect (such as a magical portal) or the site of a teleportation effect that existed within the last 1 minute (such as the space where a creature just cast [Translocate](/spell/translocate-player-core)). Attempt an Occultism check to determine to where the effect leads or led. The DC of this check is the effect's counteract DC. On a success, you know roughly the destination of the teleportation effect. On a critical success, you ascertain the exact destination within mere feet for local effects (such as *translocate*) or within a few miles for long-range effects (such as [Teleport](/spell/teleport-player-core), [Interplanar Teleport](/spell/interplanar-teleport-player-core), or interdimensional portals).",
           "description": "**Frequency** once per minute\n\n---"
         },
         {
@@ -577,8 +577,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 155
+        "name": "Dark Archive (Remastered)",
+        "page": 154
       }
     ],
     "modifiers": [],
@@ -772,8 +772,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 165
+        "name": "Dark Archive (Remastered)",
+        "page": 164
       }
     ],
     "modifiers": [],
@@ -840,45 +840,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 135
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "2DC8D0D1-45C9-5EB1-B6D2-4FF70C45299C",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "False-Bottomed Mug",
-    "slug": "false-bottomed-mug-dark-archive",
-    "descr": "**Access** Member of the Bellflower Network\n\n---\n\nThis mug looks like any other; however, the bottom part unscrews to reveal a velvet-lined chamber. These are primarily used by members of the Bellflower Network to sneak messages and small objects to other possible members. The Perception DC to discover the false bottom is 15 if someone specifically examines the mug.",
-    "data": {
-      "level": 0,
-      "rarity": "uncommon",
-      "traits": [],
-      "category": "held",
-      "price": "5 sp",
-      "usage": "held-in-one-hand",
-      "bulk": "L",
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "dark-archive",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "dark-archive",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Dark Archive",
-        "page": 83
+        "name": "Dark Archive (Remastered)",
+        "page": 134
       }
     ],
     "modifiers": [],
@@ -947,8 +910,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 83
+        "name": "Dark Archive (Remastered)",
+        "page": 82
       }
     ],
     "modifiers": [],
@@ -962,7 +925,7 @@
     "systemVersion": "1.2.10",
     "name": "Gift of the Poisoned Heart",
     "slug": "gift-of-the-poisoned-heart-dark-archive",
-    "descr": "---\n\nThose who fail to see the curse view this object as a priceless gift, capable of restoring life to the deceased, but deep in the heart of this diamond lies a single flaw: a fissured occlusion of sickly, tainted red. To activate the diamond, place it on the relatively intact body of a creature that died within the past year. The stone shatters, restoring the recipient to life with the effects of a successful [Resurrect](/ritual/resurrect-player-core) ritual, except there's no limit to the level of the creature that can be revived.\n\nThis gift of life comes with a terrible cost: the recipient believes you—and anyone else who aided in the resurrection—deliberately caused their death and revived them only in furtherance of some nefarious scheme. Having a proxy activate the *gift of the poisoned heart* is of no use, as the item's magic sniffs out all coconspirators and uses your attempt to avoid the drawback to feed the resurrected creature's paranoia.\n\nNo amount of information or persuasion can alleviate this mistrust, as the cursed creature twists the facts endlessly to fit their delusion. Only magic such as [Cleanse Affliction](/spell/cleanse-affliction-player-core) can neutralize this effect, and the subject resists any attempt to alter their beliefs by magic.",
+    "descr": "---\n\nThose who fail to see the curse view this object as a priceless gift, capable of restoring life to the deceased, but deep in the heart of this diamond lies a single flaw: a fissured occlusion of sickly, tainted red. To activate the diamond, place it on the relatively intact body of a creature that died within the past year. The stone shatters, restoring the recipient to life with the effects of a successful Resurrect ritual, except there's no limit to the level of the creature that can be revived.\n\nThis gift of life comes with a terrible cost: the recipient believes you—and anyone else who aided in the resurrection—deliberately caused their death and revived them only in furtherance of some nefarious scheme. Having a proxy activate the *gift of the poisoned heart* is of no use, as the item's magic sniffs out all coconspirators and uses your attempt to avoid the drawback to feed the resurrected creature's paranoia.\n\nNo amount of information or persuasion can alleviate this mistrust, as the cursed creature twists the facts endlessly to fit their delusion. Only magic such as [Cleanse Affliction](/spell/cleanse-affliction-player-core) can neutralize this effect, and the subject resists any attempt to alter their beliefs by magic.",
     "data": {
       "level": 16,
       "rarity": "rare",
@@ -1013,45 +976,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 161
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "D28D9868-EBEF-5D13-B66C-109E0ED941B9",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Glittering Scarab",
-    "slug": "glittering-scarab-dark-archive",
-    "descr": "**Access** Member of the Esoteric Order of the Palatine Eye\n\n---\n\nThis pin is a valuable copy of a popular pin sold in markets throughout Osirion. The original pin is a solid piece, often purchased by tourists. The glittering scarab, though, can be squeezed gently, causing the wings to part and reveal an eye painted underneath them. This pin is used to gain entrance to most meetings of the Esoteric Order of the Palatine Eye. Someone who specifically examines the scarab can find the hidden eye with a successful Perception DC 20 check, though if they know about glittering scarabs, they can simply squeeze it to check for the eye.",
-    "data": {
-      "level": 1,
-      "rarity": "uncommon",
-      "traits": [],
-      "category": "worn",
-      "price": "10 gp",
-      "usage": "worn",
-      "bulk": "—",
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "dark-archive",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "dark-archive",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Dark Archive",
-        "page": 83
+        "name": "Dark Archive (Remastered)",
+        "page": 160
       }
     ],
     "modifiers": [],
@@ -1118,7 +1044,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
+        "name": "Dark Archive (Remastered)",
         "page": 160
       }
     ],
@@ -1187,7 +1113,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
+        "name": "Dark Archive (Remastered)",
         "page": 164
       }
     ],
@@ -1292,8 +1218,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 116
+        "name": "Dark Archive (Remastered)",
+        "page": 115
       }
     ],
     "modifiers": [],
@@ -1361,8 +1287,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 166
+        "name": "Dark Archive (Remastered)",
+        "page": 165
       }
     ],
     "modifiers": [],
@@ -1469,8 +1395,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 166
+        "name": "Dark Archive (Remastered)",
+        "page": 165
       }
     ],
     "modifiers": [],
@@ -1506,8 +1432,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 83
+        "name": "Dark Archive (Remastered)",
+        "page": 82
       }
     ],
     "modifiers": [],
@@ -1669,8 +1595,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 83
+        "name": "Dark Archive (Remastered)",
+        "page": 82
       }
     ],
     "modifiers": [],
@@ -1728,8 +1654,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 64
+        "name": "Dark Archive (Remastered)",
+        "page": 63
       }
     ],
     "modifiers": [],
@@ -1793,7 +1719,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
+        "name": "Dark Archive (Remastered)",
         "page": 82
       }
     ],
@@ -1886,8 +1812,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 162
+        "name": "Dark Archive (Remastered)",
+        "page": 161
       }
     ],
     "modifiers": [],
@@ -1956,8 +1882,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 162
+        "name": "Dark Archive (Remastered)",
+        "page": 161
       }
     ],
     "modifiers": [],
@@ -2007,7 +1933,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
+        "name": "Dark Archive (Remastered)",
         "page": 63
       }
     ],
@@ -2076,8 +2002,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 166
+        "name": "Dark Archive (Remastered)",
+        "page": 165
       }
     ],
     "modifiers": [],
@@ -2140,8 +2066,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 84
+        "name": "Dark Archive (Remastered)",
+        "page": 83
       }
     ],
     "modifiers": [],
@@ -2240,8 +2166,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 84
+        "name": "Dark Archive (Remastered)",
+        "page": 83
       }
     ],
     "modifiers": [],
@@ -2255,7 +2181,7 @@
     "systemVersion": "1.2.10",
     "name": "Society Portrait",
     "slug": "society-portrait-dark-archive",
-    "descr": "**Access** Member of a secret society\n\n---\n\nThese large portraits are commonly commissioned by secret societies to display their current member ranks, and to protect against members who would break their vows to keep their secrets. Each member being painted gives their consent to be traced by the portrait, and they agree to keep their vows for as long as their membership stands or until death, whichever comes first. This consent can be transferred to a new portrait if one is needed once the society expands, without needing another confirmation.\n\nShould a member betray the secrets of their society, their image in the society portrait changes within 10 minutes, altering the image of the member by spelling out \"TRAITOR\" across their form. It provides no details on the specifics of the betrayal. The traitor can attempt a Will DC 30 save or Deception DC 30 check at the time they betrayed a secret to avoid the portrait revealing their treachery. The traitorous scrawl can be counteracted by dispel magic targeted at the portrait (counteract DC 20, counteract rank of 3).",
+    "descr": "**Access** Member of a secret society\n\n---\n\nThese large portraits are commonly commissioned by secret societies to display their current member ranks, and to protect against members who would break their vows to keep their secrets. Each member being painted gives their consent to be traced by the portrait, and they agree to keep their vows for as long as their membership stands or until death, whichever comes first. This consent can be transferred to a new portrait if one is needed once the society expands, without needing another confirmation.\n\nShould a member betray the secrets of their society, their image in the society portrait changes within 10 minutes, altering the image of the member by spelling out \"TRAITOR\" across their form. It provides no details on the specifics of the betrayal. The traitor can attempt a DC 30 Will save or Deception check at the time they betrayed a secret to avoid the portrait revealing their treachery. The traitorous scrawl can be counteracted by dispel magic targeted at the portrait (counteract DC 20, counteract rank of 3).",
     "data": {
       "level": 6,
       "rarity": "uncommon",
@@ -2285,8 +2211,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 84
+        "name": "Dark Archive (Remastered)",
+        "page": 83
       }
     ],
     "modifiers": [],
@@ -2354,8 +2280,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 166
+        "name": "Dark Archive (Remastered)",
+        "page": 165
       }
     ],
     "modifiers": [],
@@ -2415,72 +2341,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 73
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "4510A9C7-6499-5A26-95B3-B71AD8D7393E",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Tablet of Chained Souls",
-    "slug": "tablet-of-chained-souls-dark-archive",
-    "descr": "Half-formed, unreadable runes drift across this weathered stone tablet, which resembles a tombstone too eroded to be legible. Created by a long-dead order of scholars dedicated to Pharasma, the *tablet of chained souls* can be a powerful tool in laying uneasy spirits to rest, but its magic exacts a heavy cost.",
-    "data": {
-      "level": 8,
-      "rarity": "rare",
-      "traits": [
-        "cursed",
-        "magical"
-      ],
-      "category": "held",
-      "price": "",
-      "usage": "held-in-two-hands",
-      "bulk": "L",
-      "traitLinks": [
-        {
-          "label": "cursed",
-          "slug": "cursed"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "three",
-          "traits": [
-            "concentrate",
-            "manipulate"
-          ],
-          "name": "Spirit Carving",
-          "text": "---\n\n**Effect** You present the tablet to a ghost or lay it on a haunted site. The tablet's words resolve into a cryptic but accurate clue about the spirit's unfinished business. Upon reading the tablet's words, you're subject to a Geas that requires you to right that wrong and lay the ghost to rest. If you die without completing the task, you become a ghost, cursed to remain until another recovers the tablet and discharges your duty.",
-          "effect": "You present the tablet to a ghost or lay it on a haunted site. The tablet's words resolve into a cryptic but accurate clue about the spirit's unfinished business. Upon reading the tablet's words, you're subject to a Geas that requires you to right that wrong and lay the ghost to rest. If you die without completing the task, you become a ghost, cursed to remain until another recovers the tablet and discharges your duty.",
-          "description": "---"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "dark-archive",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "cursed",
-      "dark-archive",
-      "magical",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Dark Archive",
-        "page": 162
+        "name": "Dark Archive (Remastered)",
+        "page": 72
       }
     ],
     "modifiers": [],
@@ -2676,7 +2538,7 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
+        "name": "Dark Archive (Remastered)",
         "page": 165
       }
     ],
@@ -2727,7 +2589,7 @@
     "systemVersion": "1.2.10",
     "name": "Wine of the Blood",
     "slug": "wine-of-the-blood-dark-archive",
-    "descr": "---\n\nThis wine, prepared using the blood of a creature with overwhelming vitality, soothes the body, mind, and spirit with a temporary sense of euphoria and rest. When you drink wine of the blood, you recover +9. Lastly, you gain a +1 status bonus to all Will saves and a +2 status bonus against emotion effects for 1 minute.\n\nEffect: Wine Of The Blood",
+    "descr": "---\n\nThis wine, prepared using the blood of a creature with overwhelming vitality, soothes the body, mind, and spirit with a temporary sense of euphoria and rest. When you drink wine of the blood, you recover 2d10 Hit Points. Additionally, the wine attempts to counteract every negative emotion effect affecting you, with a counteract rank of 3 and a counteract modifier of +9. Lastly, you gain a +1 status bonus to all Will saves and a +2 status bonus against emotion effects for 1 minute.",
     "data": {
       "level": 5,
       "rarity": "rare",
@@ -2782,8 +2644,8 @@
     ],
     "sources": [
       {
-        "name": "Dark Archive",
-        "page": 115
+        "name": "Dark Archive (Remastered)",
+        "page": 114
       }
     ],
     "modifiers": [],

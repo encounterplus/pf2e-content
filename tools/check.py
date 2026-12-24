@@ -26,23 +26,20 @@ from typing import Any
 
 
 REPO = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(REPO / "scripts"))
+from build import BuildError, NOTICES, PAGE_FILES, TOOL_FILE, load_collections, verify_sources
+from publication import EXTERNAL_SLUG_SUFFIX, ROUTE, ROUTE_BY_KIND, has_list, pack_counts, route
+
 PACKS = REPO / "compendium" / "packs"
 SYSTEM_ID = "pf2e"
 VALIDATORS = (
     "validate_public_orc_compendium.py",
-    "test_compendium_conversion.py",
+    "test_public_source.py",
     "test_creature_editability.py",
     "test_creature_spellcasting.py",
     "test_hazard_vehicle_mechanics.py",
     "test_reference_tables.py",
     "test_spell_area_templates.py",
-)
-REQUIRED_NOTICES = (
-    "ORC-NOTICE.md",
-    "COMMUNITY-USE-NOTICE.md",
-    "CONTENT-LICENSES.md",
-    "notices/ORC-SOURCES.json",
-    "notices/ORC-SUMMARY.json",
 )
 
 
@@ -56,6 +53,22 @@ def pack_slugs(filename: str) -> set[str]:
         for path in sorted(PACKS.glob(f"*/{filename}"))
         for record in load_json(path)
     }
+
+
+def check_tracked_files() -> list[str]:
+    """The public Git tree must not carry a second set of data outside the packs."""
+    if not (REPO / ".git").exists():
+        return []
+    tracked = subprocess.check_output(["git", "ls-files", "-z"], cwd=REPO, text=True)
+    inputs = {"module.json", "manifest.json", "reviewed-content.json", TOOL_FILE, *PAGE_FILES}
+    data_types = {".json", ".json5", ".jsonl", ".csv", ".tsv", ".pdf", ".epub",
+                  ".sqlite", ".sqlite3", ".module", ".system", ".bundle", ".zip"}
+    return [
+        f"unexpected data outside the content inventory: {name}"
+        for name in tracked.split("\0")
+        if not name.startswith("compendium/") and name not in inputs
+        and Path(name).suffix.casefold() in data_types
+    ]
 
 
 def check_operations_center() -> list[str]:
@@ -137,26 +150,73 @@ def run_node_tests() -> tuple[bool, str]:
 
 def inspect_module(path: Path) -> tuple[dict[str, Any], list[str]]:
     errors: list[str] = []
-    expected = sum(sum(kinds.values()) for kinds in load_json(REPO / "compendium" / "summary.json").values())
+    metadata = load_json(REPO / "module.json")
+    pages = {name: load_json(REPO / name) for name in PAGE_FILES}
+    try:
+        collections = load_collections(str(metadata["systemVersion"]))
+    except BuildError as exc:
+        return {}, [str(exc)]
+    summary = pack_counts(collections)
+    destinations = {route(r) for group in collections.values() for r in group if r["kind"] in ROUTE_BY_KIND}
+    destinations.update("/page/" + page["slug"] for page in pages["pages.json"])
+    destinations.update("/gm-tool/" + tool["slug"] for tool in collections["gm-tools.json"])
+    routes = set(ROUTE_BY_KIND.values()) | {"page", "gm-tool"}
+
+    # Guard against solving a name match by dropping a whole class,
+    # an ordinary use of "Set", or an otherwise usable equipment entry.
+    keep = {
+        "/class/champion-player-core-2", "/class/cleric-player-core",
+        "/feat/skillful-tail-player-core", "/feat/social-purview-player-core-2",
+        "/feat/minion-guise-player-core-2", "/language/jyoti",
+        "/feat/solar-rejuvenation-player-core", "/trait/class", "/trait/div", "/trait/strix",
+        "/rule/recall-knowledge-rules-2638", "/item/writing-set-player-core",
+        "/item/kusarigama-tian-xia-character-guide-weapon-weapon-291",
+        "/spell/biting-words-impossible-magic-spell-spell-2636",
+        "/item/memento-mori-staff-impossible-magic-equipment-equipment-5166",
+    }
+    if keep - destinations:
+        errors.append(f"missing required records: {sorted(keep - destinations)}")
+    def check_targets(record):
+        # The creature template builds these links from codes at render time.
+        if record.get("kind") == "Creature":
+            for code in record["data"].get("languages", []):
+                if f"/language/{code}" not in destinations:
+                    errors.append(f"{record['name']} links to missing /language/{code}")
+        for match in ROUTE.finditer(str(record)):
+            ref = match[0].replace("/table-roll/", "/table/")
+            if ref.split("/")[1] in routes and ref not in destinations and not ref.endswith(EXTERNAL_SLUG_SUFFIX):
+                errors.append(f"{record['name']} links to missing {ref}")
+
+    for page in pages["pages.json"]:
+        check_targets(page)
+
+    expected = sum(sum(kinds.values()) for kinds in summary.values())
     expected_tools = len(load_json(REPO / "gm-tools.json"))
     orc = tools = 0
     ids: set[str] = set()
     with zipfile.ZipFile(path) as bundle:
         names = set(bundle.namelist())
-        junk = sorted(
-            name for name in names
-            if "__MACOSX" in name or Path(name).name.startswith("._") or Path(name).name == ".DS_Store"
-        )
-        if junk:
-            errors.append(f"module archive contains macOS junk: {junk[:3]}")
-        for required in ("module.json", "pages.json", "groups.json", *REQUIRED_NOTICES):
-            if required not in names:
-                errors.append(f"module archive missing {required}")
-        module = json.loads(bundle.read("module.json")) if "module.json" in names else {}
-        for name in sorted(n for n in names if n.endswith(".json") and "/" not in n):
-            if name in {"module.json", "pages.json", "groups.json"}:
-                continue
-            for record in json.loads(bundle.read(name)):
+        assets = {metadata[key] for key in ("banner", "image") if metadata.get(key)}
+        expected_files = {"module.json", *assets, *pages, *collections, *NOTICES, "notices/ORC-SUMMARY.json"}
+        if len(names) != len(bundle.namelist()):
+            errors.append("duplicate archive member")
+        if names != expected_files:
+            errors.append(f"unexpected or missing module files: {sorted(names ^ expected_files)}")
+        for name, source in {**NOTICES, **{asset: REPO / asset for asset in assets}}.items():
+            if name in names and bundle.read(name) != source.read_bytes():
+                errors.append(f"module contains a stale notice or asset: {name}")
+        for name, value in {"module.json": metadata, **pages, "notices/ORC-SUMMARY.json": summary}.items():
+            if name in names and json.loads(bundle.read(name)) != value:
+                errors.append(f"module differs from expected {name}")
+        for name in sorted(names & collections.keys()):
+            records = json.loads(bundle.read(name))
+            if records != collections[name]:
+                errors.append(f"{name} does not match the reviewed source records")
+            for record in records:
+                check_targets(record)
+                if record.get("kind") == "Deity" or has_list(record) or "/deity/" in str(record).casefold():
+                    errors.append(f"{name} contains a withheld deity or reference")
+                    break
                 record_id = str(record.get("id") or "")
                 if not record_id or record_id in ids:
                     errors.append(f"missing or duplicate entity id in {name}")
@@ -165,7 +225,7 @@ def inspect_module(path: Path) -> tuple[dict[str, Any], list[str]]:
                 if record.get("system") != SYSTEM_ID:
                     errors.append(f"wrong entity system in {name}: {record.get('system')!r}")
                     break
-                if record.get("systemVersion") != module.get("systemVersion"):
+                if record.get("systemVersion") != metadata.get("systemVersion"):
                     errors.append(f"entity systemVersion differs from module.json in {name}")
                     break
                 license_name = (record.get("attributes") or {}).get("license")
@@ -192,7 +252,16 @@ def main() -> int:
     parser.add_argument("--json", action="store_true", help="emit one compact JSON line")
     args = parser.parse_args()
 
-    errors = check_operations_center()
+    try:
+        verify_sources(REPO)
+    except BuildError as exc:
+        if args.json:
+            print(json.dumps({"ok": False, "errors": [str(exc)]}))
+        else:
+            print(exc, file=sys.stderr)
+        return 1
+
+    errors = check_tracked_files() + check_operations_center()
     results: dict[str, str] = {}
     for script in VALIDATORS:
         ok, message = run_validator(script)

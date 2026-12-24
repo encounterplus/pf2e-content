@@ -56,7 +56,7 @@
     "systemVersion": "1.2.10",
     "name": "Familiar of Insightful Observation",
     "slug": "familiar-of-insightful-observation-rival-academies",
-    "descr": "Your familiar boasts a third eye upon their head or body, resembling the one set in Cobyslarni's forehead. When you Cast or Sustain a hex, your familiar can attempt a check to Recall Knowledge as a free action with any skill in which you are trained or better, using your bonus, and psychically transmit the information to you.",
+    "descr": "Your familiar boasts a third eye upon their head or body. When you [Cast](/action/cast-a-spell-player-core) or [Sustain](/action/sustain-player-core) a hex, your familiar can attempt a check to [Recall Knowledge](/action/recall-knowledge-player-core) as a free action with any skill in which you are trained or better, using your bonus, and psychically transmit the information to you.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -74,62 +74,6 @@
     "tags": [
       "remaster",
       "rival-academies"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Rival Academies"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "97FFF0BC-C66C-5A2D-A087-25C1F6F2781E",
-    "kind": "Action",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Fey Jump",
-    "slug": "fey-jump-rival-academies",
-    "descr": "**Frequency** once per hour\n\n**Effect** You jump through the First World for a brief second, teleporting up 60 feet away to an empty space you can see. If this would bring another creature with you—even if you're carrying it in an extradimensional container—the action is lost.",
-    "data": {
-      "rarity": "common",
-      "traits": [
-        "concentrate",
-        "primal",
-        "teleportation"
-      ],
-      "category": "offensive",
-      "frequency": "once per hour",
-      "requirements": "",
-      "trigger": "",
-      "actions": "one",
-      "traitLinks": [
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        },
-        {
-          "label": "primal",
-          "slug": "primal"
-        },
-        {
-          "label": "teleportation",
-          "slug": "teleportation"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "rival-academies",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "concentrate",
-      "primal",
-      "remaster",
-      "rival-academies",
-      "teleportation"
     ],
     "sources": [
       {

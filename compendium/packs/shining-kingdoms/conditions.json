@@ -1,111 +1,12 @@
 [
   {
-    "id": "D1A12B47-7EFF-50D2-A6C1-C94396F3A1FE",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Aura of Confidence",
-    "slug": "effect-aura-of-confidence-shining-kingdoms",
-    "descr": "Granted by [Aura Of Confidence](/feat/aura-of-confidence-shining-kingdoms)\n\nYou gain a +2 status bonus to saving throws against mental effects.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": -1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "shining-kingdoms",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "shining-kingdoms"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Shining Kingdoms"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "6D7A156C-3DA5-5878-8025-6161F9484A2C",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Close Contract",
-    "slug": "effect-close-contract-shining-kingdoms",
-    "descr": "Granted by [Close Contract](/feat/close-contract-shining-kingdoms)\n\nYou gain temporary Hit Points.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "shining-kingdoms",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "shining-kingdoms"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Shining Kingdoms"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "E9F5F3CC-E485-5BE2-BCB7-4969D60101F7",
     "kind": "StatusEffect",
     "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Crimson Godsblood Serum",
     "slug": "effect-crimson-godsblood-serum-shining-kingdoms",
-    "descr": "Granted by [Crimson Godsblood Serum (Lesser)](/item/crimson-godsblood-serum-lesser-shining-kingdoms), [Crimson Godsblood Serum (Moderate)](/item/crimson-godsblood-serum-moderate-shining-kingdoms), [Crimson Godsblood Serum (Greater)](/item/crimson-godsblood-serum-greater-shining-kingdoms)\n\nYou gain a status bonus to physical damage rolls.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "shining-kingdoms",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "shining-kingdoms"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Shining Kingdoms"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "99482256-2617-580A-86BA-9D9618DAB146",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Defender's Grit",
-    "slug": "effect-defender-s-grit-shining-kingdoms",
-    "descr": "Granted by [Defender'S Grit](/feat/defender-s-grit-shining-kingdoms)\n\nYou gain temporary Hit Points equal to half your level.",
+    "descr": "Granted by Crimson Godsblood Serum (Lesser), Crimson Godsblood Serum (Moderate), Crimson Godsblood Serum (Greater)\n\nYou gain a status bonus to physical damage rolls.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -139,39 +40,6 @@
     "name": "Effect: Designate Ally",
     "slug": "effect-designate-ally-shining-kingdoms",
     "descr": "Granted by [Designate Ally](/action/designate-ally-shining-kingdoms)\n\nYou gain a +2 circumstance bonus to AC and Reflex saving throws.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "shining-kingdoms",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "shining-kingdoms"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Shining Kingdoms"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "958FA106-4173-5B4D-A8E8-CB193A9560AE",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Even the Odds (Eagle Knight)",
-    "slug": "effect-even-the-odds-eagle-knight-shining-kingdoms",
-    "descr": "Granted by [Even The Odds (Eagle Knight)](/feat/even-the-odds-eagle-knight-shining-kingdoms)\n\nYou gain 25 temporary Hit Points.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -297,39 +165,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "FDCBF825-469D-53C8-839C-D77BF8A1C3AB",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Inspiring Recitation",
-    "slug": "effect-inspiring-recitation-shining-kingdoms",
-    "descr": "Granted by [Inspiring Recitation](/feat/inspiring-recitation-shining-kingdoms)\n\nYou gain a status bonus to one skill of your choice. If you're an expert in Performance, the bonus increases to +2. If you're a master in Performance, the bonus is +3, and if you're legendary, the bonus is +4.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "shining-kingdoms",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "shining-kingdoms"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Shining Kingdoms"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "637DB923-4FA9-58FE-A96F-77C39B73485D",
     "kind": "StatusEffect",
     "system": "pf2e",
@@ -337,105 +172,6 @@
     "name": "Effect: Instrument of Death",
     "slug": "effect-instrument-of-death-shining-kingdoms",
     "descr": "Granted by [Instrument Of Death](/feat/instrument-of-death-shining-kingdoms)\n\nChoose one:\n\nYou can't benefit from circumstance or status bonuses.\n\nYou gain weakness 10 to spirit damage.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "shining-kingdoms",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "shining-kingdoms"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Shining Kingdoms"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "AE8D8B1A-B8DF-5444-8544-A2B1BD82D642",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Lead by Example",
-    "slug": "effect-lead-by-example-shining-kingdoms",
-    "descr": "Granted by [Lead By Example](/feat/lead-by-example-shining-kingdoms)\n\nYou gain a +2 circumstance bonus to your attack roll.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "shining-kingdoms",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "shining-kingdoms"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Shining Kingdoms"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "31D8CD0E-3DB2-59D0-9AD7-F21073AB5EE8",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Lost in the Crowd",
-    "slug": "effect-lost-in-the-crowd-shining-kingdoms",
-    "descr": "Granted by [Lost In The Crowd](/feat/lost-in-the-crowd-shining-kingdoms)\n\nYou gain a +2 circumstance bonus on your Stealth check when in a crowd of at least 10 creatures or a +4 circumstance bonus when in a crowd of at least 100 creatures.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": -1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "shining-kingdoms",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "shining-kingdoms"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Shining Kingdoms"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "F988D4F8-078A-5A9F-8EB4-0852E1027048",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Nothing Personal",
-    "slug": "effect-nothing-personal-shining-kingdoms",
-    "descr": "Granted by [Nothing Personal](/feat/nothing-personal-shining-kingdoms)\n\nYour first strike each round deals an extra die of weapon damage to the marked target. This increases to 2 die at level 14, and 3 die at level 20.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -507,39 +243,6 @@
       "traits": [],
       "stage": 0,
       "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "shining-kingdoms",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "shining-kingdoms"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Shining Kingdoms"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "ADD9966A-4AD2-5DAB-A912-C88E7D200FA8",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Soul Oubliette",
-    "slug": "effect-soul-oubliette-shining-kingdoms",
-    "descr": "Granted by [Soul Oubliette](/feat/soul-oubliette-shining-kingdoms)\n\nYou gain fast healing 15.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 24,
       "traitLinks": []
     },
     "attributes": {
@@ -634,39 +337,6 @@
     "name": "Effect: Taldogis Badge",
     "slug": "effect-taldogis-badge-shining-kingdoms",
     "descr": "Granted by [Taldogis Badge](/item/taldogis-badge-shining-kingdoms)\n\nYou gain a +2 circumstance bonus to Diplomacy checks against supporters of Eutropia.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "stage": 0,
-      "duration": 1,
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "shining-kingdoms",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "shining-kingdoms"
-    ],
-    "sources": [
-      {
-        "name": "Lost Omens: Shining Kingdoms"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "94E510BA-6AD4-5677-919F-998F9962D580",
-    "kind": "StatusEffect",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Effect: Trudd's Strength",
-    "slug": "effect-trudd-s-strength-shining-kingdoms",
-    "descr": "Granted by [Trudd'S Strength](/item/trudd-s-strength-shining-kingdoms), [Trudd'S Strength (Greater)](/item/trudd-s-strength-greater-shining-kingdoms)\n\nYou gain a bonus to Armor Class.",
     "data": {
       "rarity": "common",
       "traits": [],

@@ -48,7 +48,7 @@
     "systemVersion": "1.2.10",
     "name": "Samsaran",
     "slug": "samsaran",
-    "descr": "Blue-skinned people native to Zi Ha, who reincarnate upon death and recall pieces of their past lives.",
+    "descr": "Blue-skinned people who reincarnate upon death and recall pieces of their past lives.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -90,7 +90,7 @@
     "systemVersion": "1.2.10",
     "name": "Sarangay",
     "slug": "sarangay",
-    "descr": "Powerful carabao-headed warriors who live on the isles of Minata. Known for the magical gems in their foreheads that are said to contain their souls.",
+    "descr": "Powerful carabao-headed warriors. Known for the magical gems in their foreheads that are said to contain their souls.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -132,7 +132,7 @@
     "systemVersion": "1.2.10",
     "name": "Tanuki",
     "slug": "tanuki",
-    "descr": "A name for both a raccoon-like animal native to Minkai and sapient tanuki who possess shapeshifting powers.",
+    "descr": "A name for both a raccoon-like animal and sapient tanuki who possess shapeshifting powers.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -174,7 +174,7 @@
     "systemVersion": "1.2.10",
     "name": "Wayang",
     "slug": "wayang",
-    "descr": "Small people native to the Netherworld. Immigrated to Golarion after Earthfall.",
+    "descr": "Small people.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -202,48 +202,6 @@
       {
         "name": "Tian Xia Character Guide",
         "url": "https://2e.aonprd.com/Traits.aspx?ID=831",
-        "page": 134
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "5E7C5FAD-50FC-50BD-A307-9F844E06DCD1",
-    "kind": "Trait",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Yaksha",
-    "slug": "yaksha",
-    "descr": "Divine spirits who emigrated to Golarion from the first world.",
-    "data": {
-      "rarity": "common",
-      "traits": [
-        "yaksha"
-      ],
-      "traitLinks": [
-        {
-          "label": "yaksha",
-          "slug": "yaksha"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "tian-xia-character-guide",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "remaster",
-      "tian-xia-character-guide",
-      "trait",
-      "yaksha"
-    ],
-    "sources": [
-      {
-        "name": "Tian Xia Character Guide",
-        "url": "https://2e.aonprd.com/Traits.aspx?ID=832",
         "page": 134
       }
     ],

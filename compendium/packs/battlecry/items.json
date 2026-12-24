@@ -131,139 +131,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "5082653A-D045-519F-8293-8D96972BD320",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Aldori Dueling Sword",
-    "slug": "aldori-dueling-sword-battlecry",
-    "descr": "An Aldori dueling sword is a slim, single-bladed dueling sword with a slight curve and a sharp, reinforced point.",
-    "data": {
-      "level": 1,
-      "rarity": "uncommon",
-      "traits": [
-        "finesse",
-        "versatile-p"
-      ],
-      "category": "weapon",
-      "price": "2 gp",
-      "usage": "held-in-one-hand",
-      "bulk": "1",
-      "damage": "1d8 slashing",
-      "hands": "one",
-      "weaponType": "melee",
-      "weaponCategory": "advanced",
-      "weaponGroup": "sword",
-      "traitLinks": [
-        {
-          "label": "finesse",
-          "slug": "finesse"
-        },
-        {
-          "label": "versatile-p",
-          "slug": "versatile"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "battlecry",
-      "finesse",
-      "remaster",
-      "versatile-p"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "01CCF40E-3D07-5F58-AE83-076F2742B105",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Alkenstar Phalanx",
-    "slug": "alkenstar-phalanx-battlecry",
-    "descr": "This rugged suit of *+2 resilient fortification full plate* has a large red gemstone inset into the overlapping plates of the chest piece. While wearing the armor, you might be given the role of protecting the flank of an army in battle, or perhaps standing your ground as the last line of defense in a castle keep.",
-    "data": {
-      "level": 14,
-      "rarity": "rare",
-      "traits": [
-        "bulwark",
-        "invested",
-        "magical"
-      ],
-      "category": "armor",
-      "price": "4500 gp",
-      "usage": "",
-      "bulk": "4",
-      "ac": 6,
-      "dexCap": 0,
-      "checkPenalty": -3,
-      "speedPenalty": -10,
-      "str": 4,
-      "armorCategory": "heavy",
-      "armorGroup": "plate",
-      "traitLinks": [
-        {
-          "label": "bulwark",
-          "slug": "bulwark"
-        },
-        {
-          "label": "invested",
-          "slug": "invested"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "three",
-          "traits": [
-            "concentrate",
-            "manipulate",
-            "metal"
-          ],
-          "name": "Phalanx",
-          "text": "**Frequency** once per day\n\n---\n\n**Effect** You raise walls of rapidly shifting metal plates in two 60-foot lines going in opposite directions. Each wall is 60 feet high and is greater difficult terrain. Whenever a creature enters or starts their turn in the wall's space, they take 6d10 slashing damage (basic Fortitude DC 32 save). The shifting walls also provide greater cover from any attack originating from the opposite side.",
-          "effect": "You raise walls of rapidly shifting metal plates in two 60-foot lines going in opposite directions. Each wall is 60 feet high and is greater difficult terrain. Whenever a creature enters or starts their turn in the wall's space, they take 6d10 slashing damage (basic Fortitude DC 32 save). The shifting walls also provide greater cover from any attack originating from the opposite side.",
-          "description": "**Frequency** once per day\n\n---"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "battlecry",
-      "bulwark",
-      "invested",
-      "magical",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 121
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "1BD901FA-26C6-5D13-A6C2-A48292AF41AF",
     "kind": "Item",
     "system": "pf2e",
@@ -498,8 +365,8 @@
             "concentrate"
           ],
           "name": "Magical Weakness",
-          "text": "**Frequency** once per turn\n\n---\n\n**Effect** The magic of the banner causes energy to linger, tearing away at its target, leaving them vulnerable to more. One creature within the banner's aura that has taken acid, cold, electricity, fire, or sonic damage this turn gains weakness 5 to that damage type for 1 round.\n\nEffect: Arcane Standard\n\n---\n\n*PFS Note:* If a PC uses this item's Magical Weakness ability against a creature which has taken more than one type of energy damage, the player chooses which energy type the creature gains weakness to.",
-          "effect": "The magic of the banner causes energy to linger, tearing away at its target, leaving them vulnerable to more. One creature within the banner's aura that has taken acid, cold, electricity, fire, or sonic damage this turn gains weakness 5 to that damage type for 1 round.\n\nEffect: Arcane Standard\n\n---\n\n*PFS Note:* If a PC uses this item's Magical Weakness ability against a creature which has taken more than one type of energy damage, the player chooses which energy type the creature gains weakness to.",
+          "text": "**Frequency** once per turn\n\n---\n\n**Effect** The magic of the banner causes energy to linger, tearing away at its target, leaving them vulnerable to more. One creature within the banner's aura that has taken acid, cold, electricity, fire, or sonic damage this turn gains weakness 5 to that damage type for 1 round.\n\nEffect: Arcane Standard",
+          "effect": "The magic of the banner causes energy to linger, tearing away at its target, leaving them vulnerable to more. One creature within the banner's aura that has taken acid, cold, electricity, fire, or sonic damage this turn gains weakness 5 to that damage type for 1 round.\n\nEffect: Arcane Standard",
           "description": "**Frequency** once per turn\n\n---"
         }
       ]
@@ -561,8 +428,8 @@
             "concentrate"
           ],
           "name": "Magical Weakness",
-          "text": "**Frequency** once per turn\n\n---\n\n**Effect** The magic of the banner causes energy to linger, tearing away at its target, leaving them vulnerable to more. One creature within the banner's aura that has taken acid, cold, electricity, fire, or sonic damage this turn gains weakness 10 to that damage type for 1 round.\n\nEffect: Arcane Standard\n\n---\n\n*PFS Note:* If a PC uses this item's Magical Weakness ability against a creature which has taken more than one type of energy damage, the player chooses which energy type the creature gains weakness to.",
-          "effect": "The magic of the banner causes energy to linger, tearing away at its target, leaving them vulnerable to more. One creature within the banner's aura that has taken acid, cold, electricity, fire, or sonic damage this turn gains weakness 10 to that damage type for 1 round.\n\nEffect: Arcane Standard\n\n---\n\n*PFS Note:* If a PC uses this item's Magical Weakness ability against a creature which has taken more than one type of energy damage, the player chooses which energy type the creature gains weakness to.",
+          "text": "**Frequency** once per turn\n\n---\n\n**Effect** The magic of the banner causes energy to linger, tearing away at its target, leaving them vulnerable to more. One creature within the banner's aura that has taken acid, cold, electricity, fire, or sonic damage this turn gains weakness 10 to that damage type for 1 round.\n\nEffect: Arcane Standard",
+          "effect": "The magic of the banner causes energy to linger, tearing away at its target, leaving them vulnerable to more. One creature within the banner's aura that has taken acid, cold, electricity, fire, or sonic damage this turn gains weakness 10 to that damage type for 1 round.\n\nEffect: Arcane Standard",
           "description": "**Frequency** once per turn\n\n---"
         }
       ]
@@ -1729,7 +1596,7 @@
     "systemVersion": "1.2.10",
     "name": "Bedroll of Deep Slumber",
     "slug": "bedroll-of-deep-slumber-battlecry",
-    "descr": "This bedroll is made of especially fine cotton, stuffed with goose down, and the hem is inscribed with the sigils of the Dreamlands. If you fall asleep in the bedroll, you gain 5 temporary Hit Points that last while you sleep and for 1 minute after you wake up, as well as a +1 status bonus to saves against mental effects that occur while you are asleep, such as the [Nightmare](/spell/nightmare-player-core) spell.\n\nEffect: Bedroll Of Deep Slumber",
+    "descr": "This bedroll is made of especially fine cotton, stuffed with goose down. If you fall asleep in the bedroll, you gain 5 temporary Hit Points that last while you sleep and for 1 minute after you wake up, as well as a +1 status bonus to saves against mental effects that occur while you are asleep, such as the [Nightmare](/spell/nightmare-player-core) spell.\n\nEffect: Bedroll Of Deep Slumber",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -1761,145 +1628,6 @@
       {
         "name": "Battlecry!",
         "page": 143
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "71E3FB60-BCB2-5AAB-84AD-2762B074A51D",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Belkzen Deadsmasher",
-    "slug": "belkzen-deadsmasher-battlecry",
-    "descr": "The head of this imposing steel *+2 greater striking vitalizing morningstar* is shaped to resemble a cluster of snarling orc faces, their sharpened tusks serving as the spikes. Forged deep in the Hold of Belkzen and wielded by elite warriors tasked with protecting their lands from the servants of the Whispering Tyrant, this brutal weapon grants void resistance 5 to any living creature who wields it.\n\n---",
-    "data": {
-      "level": 13,
-      "rarity": "uncommon",
-      "traits": [
-        "magical",
-        "versatile-p"
-      ],
-      "category": "weapon",
-      "price": "2800 gp",
-      "usage": "held-in-one-hand",
-      "bulk": "1",
-      "damage": "1d6 bludgeoning",
-      "hands": "one",
-      "weaponType": "melee",
-      "weaponCategory": "simple",
-      "weaponGroup": "club",
-      "traitLinks": [
-        {
-          "label": "magical",
-          "slug": "magical"
-        },
-        {
-          "label": "versatile-p",
-          "slug": "versatile"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "reaction",
-          "traits": [
-            "fortune"
-          ],
-          "name": "Untouchable Spirit",
-          "text": "**Frequency** once per day\n\n**Trigger** You fail or critically fail a saving throw against an effect originating from an undead creature that would inflict void damage\n\n**Effect** Reroll the saving throw and take the better result.",
-          "effect": "Reroll the saving throw and take the better result.",
-          "trigger": "You fail or critically fail a saving throw against an effect originating from an undead creature that would inflict void damage",
-          "triggerBeforeDescription": false,
-          "description": "**Frequency** once per day"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "battlecry",
-      "magical",
-      "remaster",
-      "versatile-p"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 127
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "22E7582F-5AB5-572A-AAA2-C5774FF284FA",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Belkzen Deadsmasher (Greater)",
-    "slug": "belkzen-deadsmasher-greater-battlecry",
-    "descr": "The head of this imposing steel *+3 greater striking ghost touch greater vitalizing* morningstar is shaped to resemble a cluster of snarling orc faces, their sharpened tusks serving as the spikes. Forged deep in the Hold of Belkzen and wielded by elite warriors tasked with protecting their lands from the servants of the Whispering Tyrant, this brutal weapon grants void resistance 10 to any living creature who wields it.\n\n---",
-    "data": {
-      "level": 18,
-      "rarity": "uncommon",
-      "traits": [
-        "magical",
-        "versatile-p"
-      ],
-      "category": "weapon",
-      "price": "22000 gp",
-      "usage": "held-in-one-hand",
-      "bulk": "1",
-      "damage": "1d6 bludgeoning",
-      "hands": "one",
-      "weaponType": "melee",
-      "weaponCategory": "simple",
-      "weaponGroup": "club",
-      "traitLinks": [
-        {
-          "label": "magical",
-          "slug": "magical"
-        },
-        {
-          "label": "versatile-p",
-          "slug": "versatile"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "reaction",
-          "traits": [
-            "fortune"
-          ],
-          "name": "Untouchable Spirit",
-          "text": "**Frequency** once per day\n\n**Trigger** You fail or critically fail a saving throw against an effect originating from an undead creature that would inflict void damage\n\n**Effect** Reroll the saving throw and take the better result.",
-          "effect": "Reroll the saving throw and take the better result.",
-          "trigger": "You fail or critically fail a saving throw against an effect originating from an undead creature that would inflict void damage",
-          "triggerBeforeDescription": false,
-          "description": "**Frequency** once per day"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "battlecry",
-      "magical",
-      "remaster",
-      "versatile-p"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!"
       }
     ],
     "modifiers": [],
@@ -2624,8 +2352,8 @@
             "manipulate"
           ],
           "name": "Staunch Bleeding",
-          "text": "**Frequency** once per day\n\n---\n\n**Effect** The stain on the bloodstained waistcoat gets slightly larger as you bleed in lieu of an ally. The waistcoat ends a persistent bleed condition for one ally within 30 feet, but you gain that condition with the same parameters.\n\n---\n\n*PFS Note:* This item's change to DCs overwrites any other changes to flat checks, whether beneficial or harmful to the wearer.",
-          "effect": "The stain on the bloodstained waistcoat gets slightly larger as you bleed in lieu of an ally. The waistcoat ends a persistent bleed condition for one ally within 30 feet, but you gain that condition with the same parameters.\n\n---\n\n*PFS Note:* This item's change to DCs overwrites any other changes to flat checks, whether beneficial or harmful to the wearer.",
+          "text": "**Frequency** once per day\n\n---\n\n**Effect** The stain on the bloodstained waistcoat gets slightly larger as you bleed in lieu of an ally. The waistcoat ends a persistent bleed condition for one ally within 30 feet, but you gain that condition with the same parameters.",
+          "effect": "The stain on the bloodstained waistcoat gets slightly larger as you bleed in lieu of an ally. The waistcoat ends a persistent bleed condition for one ally within 30 feet, but you gain that condition with the same parameters.",
           "description": "**Frequency** once per day\n\n---"
         }
       ]
@@ -3585,7 +3313,7 @@
     "systemVersion": "1.2.10",
     "name": "Chivalric Emblem",
     "slug": "chivalric-emblem-battlecry",
-    "descr": "---\n\nOriginally created by Taldan cavaliers acting as knights errant, *chivalric emblems* have since spread across the Inner Sea region and beyond. A *chivalric emblem* is crafted in the form of a small iron shield, embossed with heraldic insignia. These whetstones call protective spirits into a weapon; the effects last for 1 hour. While wielding a weapon under the effect of a *chivalric emblem*, if you witness an ally being reduced to 0 Hit Points or taking damage from a critical Strike, you gain a +1 circumstance bonus to attack rolls and damage with that weapon against the creature that damaged that ally for the remainder of the *chivalric emblem*'s duration.\n\nEffect: Chivalric Emblem",
+    "descr": "---\n\nA *chivalric emblem* is crafted in the form of a small iron shield, embossed with heraldic insignia. These whetstones call protective spirits into a weapon; the effects last for 1 hour. While wielding a weapon under the effect of a *chivalric emblem*, if you witness an ally being reduced to 0 Hit Points or taking damage from a critical Strike, you gain a +1 circumstance bonus to attack rolls and damage with that weapon against the creature that damaged that ally for the remainder of the *chivalric emblem*'s duration.\n\nEffect: Chivalric Emblem",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -3635,7 +3363,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 135
+        "page": 134
       }
     ],
     "modifiers": [],
@@ -3649,7 +3377,7 @@
     "systemVersion": "1.2.10",
     "name": "Chroma Kaleidoscope",
     "slug": "chroma-kaleidoscope-battlecry",
-    "descr": "---\n\nThese iron rings filled with kaleidoscopic glass are popular among Shelynites. A *chroma kaleidoscope*'s effects last for 1 hour. When you critically Strike a creature with a weapon under the effects of a *chroma kaleidoscope*, a blast of color from the weapon forces them to attempt a Will saving throw against your class DC or spell DC, whichever is higher, with the following effects.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is [Dazzled](/condition/dazzled-player-core) for 1 round.\n\n**Failure** The creature is [Blinded](/condition/blinded-player-core) for 1 round and dazzled for 1 round after the blindness ends.\n\n**Critical Failure** The creature is [Stunned 1](/condition/stunned-player-core) and blinded for 1 round, and dazzled for 1 round after the blindness ends.",
+    "descr": "---\n\nA *chroma kaleidoscope*'s effects last for 1 hour. When you critically Strike a creature with a weapon under the effects of a *chroma kaleidoscope*, a blast of color from the weapon forces them to attempt a Will saving throw against your class DC or spell DC, whichever is higher, with the following effects.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is [Dazzled](/condition/dazzled-player-core) for 1 round.\n\n**Failure** The creature is [Blinded](/condition/blinded-player-core) for 1 round and dazzled for 1 round after the blindness ends.\n\n**Critical Failure** The creature is [Stunned 1](/condition/stunned-player-core) and blinded for 1 round, and dazzled for 1 round after the blindness ends.",
     "data": {
       "level": 7,
       "rarity": "common",
@@ -4650,67 +4378,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "C94F898D-9D4E-5A64-BF48-A0DF038F73FA",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Draddeth's Edge",
-    "slug": "draddeth-s-edge-battlecry",
-    "descr": "Perception +11; precise vision 30 feet, imprecise hearing 30 feet\n\nCommunication telepathy (Common, Varisian)\n\nSkills Survival +28, Warfare Lore +35\n\nInt +6, Wis +3, Cha +3\n\nWill +28\n\n---\n\nIt's uncertain how or why the intelligence occupying this *+2 greater striking shifting warhammer* came to be there, but over its many years of battlefield experience, it has proven itself to be a brilliant military tactician on par with some of history's greatest generals. Its earliest appearance was in the hands of its namesake, General Lord Draddeth, who attributed many of his successful campaigns to the counsel of a magical hammer he had commissioned during the Molthuni Cessation from Cheliax. Though the hammer disappeared upon the general's death, its legend has persisted, and the colloquialism \"the Draddeth Edge\"—referring to a natural talent for strategic planning and quick thinking—remains in common usage across Molthune.\n\n*Draddeth's Edge* possesses a deep and abiding sense of patriotism for the nation of Molthune that sometimes outweighs its loyalty to those wielding it. Wielders who consistently express disrespect for Molthune or admiration for its enemies, or who fail to show proper respect for the hammer's tactical prowess, inevitably find it missing at some crucial moment when it departs in search of a more suitable comrade in arms. Conversely, it's unwaveringly loyal to and difficult to separate from those it deems worthy of its devotion. As long as you draw breath, the hammer can't be knocked from your grasp or dropped unless you will it, even remaining in your hand if you're rendered Unconscious. It also grants an item bonus equal to the bonus it gains from any currently affixed potency rune to recovery checks you make while dying.",
-    "data": {
-      "level": 16,
-      "rarity": "unique",
-      "traits": [
-        "intelligent",
-        "occult",
-        "shove"
-      ],
-      "category": "weapon",
-      "price": "",
-      "usage": "held-in-one-hand",
-      "bulk": "1",
-      "damage": "1d8 bludgeoning",
-      "hands": "one",
-      "weaponType": "melee",
-      "weaponCategory": "martial",
-      "weaponGroup": "hammer",
-      "traitLinks": [
-        {
-          "label": "intelligent",
-          "slug": "intelligent"
-        },
-        {
-          "label": "occult",
-          "slug": "occult"
-        },
-        {
-          "label": "shove",
-          "slug": "shove"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "battlecry",
-      "intelligent",
-      "occult",
-      "remaster",
-      "shove"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "0FE28CFD-C05B-56F4-AFD8-2FF7C98D843E",
     "kind": "Item",
     "system": "pf2e",
@@ -5645,7 +5312,7 @@
     "systemVersion": "1.2.10",
     "name": "Final Stand",
     "slug": "final-stand-battlecry",
-    "descr": "The origins of this *+3 greater striking rapier* are shrouded in mystery, but it earned its name in the hands of an unknown hero who used it to singlehandedly defend a remote Nirmathi village from a vicious gang of bandits, shrugging off dozens of blows that would have felled any other mortal. Only when all of the bandits had been dispatched or driven off did the noble warrior finally succumb to their injuries.\n\nWhile wielding *Final Stand*, if you take damage that would reduce you to 0 Hit Points but not immediately kill you, attempt a Flat DC 11. If you succeed, you avoid being knocked out and remain at 1 Hit Point instead. For the remainder of the encounter, you can't regain Hit Points in any way, though you can be stabilized if you gain the [dying](/condition/dying-player-core) condition. If you're still conscious and there are no nearby enemies that you can perceive, you immediately drop to 0 Hit Points and are dying 1. If you have any other abilities that would allow you to remain at 1 Hit Point when you would be reduced to 0 Hit Points (such as [Orc Ferocity](/feat/orc-ferocity-player-core)), you must use those abilities before you can benefit from Final Stand's ability.\n\n---\n\n**Destruction** If the wielder of *Final Stand* surrenders to their enemies while any of their allies are still standing, the blade weakens and the DC of the flat check permanently increases by 2. Final Stand shatters into hundreds of pieces the moment the DC of the flat check is ever higher than 20.",
+    "descr": "The origins of this *+3 greater striking rapier* are shrouded in mystery.\n\nWhile wielding *Final Stand*, if you take damage that would reduce you to 0 Hit Points but not immediately kill you, attempt a Flat DC 11. If you succeed, you avoid being knocked out and remain at 1 Hit Point instead. For the remainder of the encounter, you can't regain Hit Points in any way, though you can be stabilized if you gain the [dying](/condition/dying-player-core) condition. If you're still conscious and there are no nearby enemies that you can perceive, you immediately drop to 0 Hit Points and are dying 1. If you have any other abilities that would allow you to remain at 1 Hit Point when you would be reduced to 0 Hit Points (such as [Orc Ferocity](/feat/orc-ferocity-player-core)), you must use those abilities before you can benefit from Final Stand's ability.\n\n---\n\n**Destruction** If the wielder of *Final Stand* surrenders to their enemies while any of their allies are still standing, the blade weakens and the DC of the flat check permanently increases by 2. Final Stand shatters into hundreds of pieces the moment the DC of the flat check is ever higher than 20.",
     "data": {
       "level": 17,
       "rarity": "unique",
@@ -5711,7 +5378,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 128
+        "page": 127
       }
     ],
     "modifiers": [],
@@ -5725,7 +5392,7 @@
     "systemVersion": "1.2.10",
     "name": "Fireproof Gloves",
     "slug": "fireproof-gloves-battlecry",
-    "descr": "First developed by blacksmiths to move burning hot workpieces around, fireproof gloves then became popular with soldiers responsible for disabling bombs and magical traps. The thick tan gloves come up over the arm. When wearing these gloves, you gain fire resistance 5.",
+    "descr": "When wearing these gloves, you gain fire resistance 5.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -5775,7 +5442,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 150
+        "page": 149
       }
     ],
     "modifiers": [],
@@ -5789,7 +5456,7 @@
     "systemVersion": "1.2.10",
     "name": "Fireproof Gloves (Greater)",
     "slug": "fireproof-gloves-greater-battlecry",
-    "descr": "First developed by blacksmiths to move burning hot workpieces around, fireproof gloves then became popular with soldiers responsible for disabling bombs and magical traps. The thick tan gloves come up over the arm. When wearing these gloves, you gain fire resistance 10.",
+    "descr": "When wearing these gloves, you gain fire resistance 10.",
     "data": {
       "level": 13,
       "rarity": "common",
@@ -5838,7 +5505,8 @@
     ],
     "sources": [
       {
-        "name": "Battlecry!"
+        "name": "Battlecry!",
+        "page": 149
       }
     ],
     "modifiers": [],
@@ -6081,7 +5749,7 @@
     "systemVersion": "1.2.10",
     "name": "Frost Furs",
     "slug": "frost-furs-battlecry",
-    "descr": "This fur-lined *+2 greater resilient cold-resistant hide armor* is favored by warriors in the Crown of the World. In addition to providing excellent protection from extreme elements, the armor also enables you to erect massive walls of ice.\n\n---",
+    "descr": "This fur-lined *+2 greater resilient cold-resistant hide armor* enables you to erect massive walls of ice.",
     "data": {
       "level": 14,
       "rarity": "uncommon",
@@ -6092,7 +5760,7 @@
       ],
       "category": "armor",
       "price": "4500 gp",
-      "usage": "",
+      "usage": "worn armor",
       "bulk": "2",
       "ac": 3,
       "dexCap": 2,
@@ -6119,16 +5787,27 @@
         {
           "actions": "three",
           "name": "Endure",
-          "text": "(concentration, manipulate, primal)\n\n**Frequency** once per day\n\n**Effect** You cast 5th-rank [Environmental Endurance](/spell/environmental-endurance-player-core) on yourself.\n\n---",
+          "text": "**Frequency** once per day\n\n**Effect** You cast 5th-rank [Environmental Endurance](/spell/environmental-endurance-player-core) on yourself.\n\n---",
           "effect": "You cast 5th-rank [Environmental Endurance](/spell/environmental-endurance-player-core) on yourself.\n\n---",
-          "description": "(concentration, manipulate, primal)\n\n**Frequency** once per day"
+          "description": "**Frequency** once per day",
+          "traits": [
+            "concentrate",
+            "manipulate",
+            "primal"
+          ]
         },
         {
           "actions": "three",
           "name": "Freeze Enemy",
-          "text": "(cold, concentration, manipulate, primal)\n\n**Frequency** once per day\n\n**Effect** You cast [Wall Of Ice](/spell/wall-of-ice-player-core).\n\n---",
+          "text": "**Frequency** once per day\n\n**Effect** You cast [Wall Of Ice](/spell/wall-of-ice-player-core).\n\n---",
           "effect": "You cast [Wall Of Ice](/spell/wall-of-ice-player-core).\n\n---",
-          "description": "(cold, concentration, manipulate, primal)\n\n**Frequency** once per day"
+          "description": "**Frequency** once per day",
+          "traits": [
+            "cold",
+            "concentrate",
+            "manipulate",
+            "primal"
+          ]
         }
       ],
       "craftRequirements": "Supply a casting of *environmental endurance* (5th rank) and *wall of ice*."
@@ -6148,7 +5827,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 122
+        "page": 121
       }
     ],
     "modifiers": [],
@@ -6830,88 +6509,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "636B335E-A9BF-515B-916F-A2F1C0E36A37",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Hell's Judgment",
-    "slug": "hell-s-judgment-battlecry",
-    "descr": "**Access** A character who is a member of the Hellknights has access to this weapon.\n\n---\n\nThese massive *+2 flaming greater striking guisarmes* are bestowed only upon the most loyal and renowned Hellknight paravicars, especially those who have distinguished themselves in the service of the strict laws of the organization.\n\n---",
-    "data": {
-      "level": 16,
-      "rarity": "uncommon",
-      "traits": [
-        "fire",
-        "magical",
-        "reach",
-        "trip"
-      ],
-      "category": "weapon",
-      "price": "10000 gp",
-      "usage": "held-in-two-hands",
-      "bulk": "2",
-      "damage": "1d10 slashing",
-      "hands": "twos",
-      "weaponType": "melee",
-      "weaponCategory": "martial",
-      "weaponGroup": "polearm",
-      "traitLinks": [
-        {
-          "label": "fire",
-          "slug": "fire"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        },
-        {
-          "label": "reach",
-          "slug": "reach"
-        },
-        {
-          "label": "trip",
-          "slug": "trip"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "two",
-          "traits": [
-            "concentrate",
-            "divine",
-            "manipulate",
-            "unholy"
-          ],
-          "name": "Flames of Phlegethon",
-          "text": "**Frequency** once per day\n\n**Effect** You strike the ground with your axe, tearing open a one-way rift to the fourth layer of Hell in a 30-foot line that spews a curtain of hellfire. All creatures in the area take 6d6 fire damage and 6d6 spirit damage (basic Reflex DC 37 save) before the rift vanishes.",
-          "effect": "You strike the ground with your axe, tearing open a one-way rift to the fourth layer of Hell in a 30-foot line that spews a curtain of hellfire. All creatures in the area take 6d6 fire damage and 6d6 spirit damage (basic Reflex DC 37 save) before the rift vanishes.",
-          "description": "**Frequency** once per day"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "battlecry",
-      "fire",
-      "magical",
-      "reach",
-      "remaster",
-      "trip"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "B365C798-39D0-5A9B-8B06-83ABD68F5D17",
     "kind": "Item",
     "system": "pf2e",
@@ -7143,7 +6740,7 @@
     "systemVersion": "1.2.10",
     "name": "Horselord's Longbow",
     "slug": "horselord-s-longbow-battlecry",
-    "descr": "These *+1 striking longbows*, usually decorated with intricate animal carvings and hawk feathers, are a favored weapon among the mounted warriors of the Shriikirri-Quah clan in north-central Varisia, although Shoanti travel widely enough that they find frequent use by cavalries of other nations and cultures as well. While you are mounted, Strikes with this bow gain a +2 circumstance bonus to damage against unmounted creatures who are smaller than your mount.",
+    "descr": "These *+1 striking longbows*, usually decorated with intricate animal carvings and hawk feathers, are a favored weapon among the mounted warriors. While you are mounted, Strikes with this bow gain a +2 circumstance bonus to damage against unmounted creatures who are smaller than your mount.",
     "data": {
       "level": 6,
       "rarity": "uncommon",
@@ -7405,129 +7002,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "FFF31D77-8FFD-512C-8A39-1F1D6617A53D",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Jistkan Colossus Crusher",
-    "slug": "jistkan-colossus-crusher-battlecry",
-    "descr": "This *+2 greater striking maul* is a marvel of magical and mechanical engineering, designed thousands of years ago by the mages of the Jistka Imperium for the express purpose of disabling any of the Imperium's countless magical constructs and automatons that might turn against their creators. When you damage a construct with a Strike from the Jistkan colossus crusher, you deal an additional 1d6 persistent force damage. Additionally, whenever you critically hit a construct with this weapon, the Jistkan colossus crusher briefly disrupts the magical energy signature animating the construct; it must succeed a Fortitude DC 35 save or become [Stunned 1](/condition/stunned-player-core).",
-    "data": {
-      "level": 15,
-      "rarity": "rare",
-      "traits": [
-        "magical",
-        "shove"
-      ],
-      "category": "weapon",
-      "price": "6250 gp",
-      "usage": "held-in-two-hands",
-      "bulk": "2",
-      "damage": "1d12 bludgeoning",
-      "hands": "twos",
-      "weaponType": "melee",
-      "weaponCategory": "martial",
-      "weaponGroup": "hammer",
-      "traitLinks": [
-        {
-          "label": "magical",
-          "slug": "magical"
-        },
-        {
-          "label": "shove",
-          "slug": "shove"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "battlecry",
-      "magical",
-      "remaster",
-      "shove"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 129
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "38697ADC-4EBF-5306-93EE-B6F5F3EC8428",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Jistkan War Crossbow",
-    "slug": "jistkan-war-crossbow-battlecry",
-    "descr": "These *+3 greater striking grievous arbalests* are a fantastically intricate creation of the ancient Jistka Imperium, seamlessly weaving together mechanical ingenuity and powerful magic to create one of the deadliest projectile weapons ever devised by human hands.\n\n---",
-    "data": {
-      "level": 18,
-      "rarity": "rare",
-      "traits": [
-        "backstabber",
-        "magical"
-      ],
-      "category": "weapon",
-      "price": "22000 gp",
-      "usage": "held-in-two-hands",
-      "bulk": "2",
-      "damage": "1d10 piercing",
-      "range": 110,
-      "reload": "1",
-      "hands": "twos",
-      "weaponType": "ranged",
-      "weaponCategory": "martial",
-      "weaponGroup": "crossbow",
-      "traitLinks": [
-        {
-          "label": "backstabber",
-          "slug": "backstabber"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "one",
-          "name": "Bolt of War",
-          "text": "**Frequency** once per 10 minutes\n\n**Effect** Make a Strike with the Jistkan war crossbow, ignoring the penalty for making a Strike within your second or third range increment. Additionally, the arbalest gains the [splash](/trait/splash) trait and deals 10 piercing splash damage for this Strike.",
-          "effect": "Make a Strike with the Jistkan war crossbow, ignoring the penalty for making a Strike within your second or third range increment. Additionally, the arbalest gains the [splash](/trait/splash) trait and deals 10 piercing splash damage for this Strike.",
-          "description": "**Frequency** once per 10 minutes"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "backstabber",
-      "battlecry",
-      "magical",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 129
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "E38A7090-379F-5B2E-AAF2-962B40FF1C53",
     "kind": "Item",
     "system": "pf2e",
@@ -7597,63 +7071,6 @@
       {
         "name": "Battlecry!",
         "page": 123
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "BEB53B84-0D9D-538B-BD17-B2F903A91D86",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Key of Unwinding",
-    "slug": "key-of-unwinding-battlecry",
-    "descr": "A *key of unwinding* is a narrow brass clock hand, its pointed end fashioned into the shape of a key. When applied to a weapon, a *key of unwinding* forms a direct link to the Dimension of Time, allowing you to draw on a fragment of temporal power. For 1 minute, you gain the Rewrite Time reaction while wielding the attuned weapon.\n\n**Rewrite Time** R (magical, occult)\n\n**Trigger** You or an ally within your weapon's reach or range increment would be hit by a Strike or a spell attack roll\n\n---\n\n**Effect** Attempt a Strike with the affected weapon against the triggering enemy. On a success, you deal no damage, but you negate the triggering attack or spell. Actions and spell slots used to attempt this attack are lost, and the triggering creature's multiple attack penalty increases as normal, as the results of the action are siphoned into the Dimension of Time. Any creature attempting to use Rewrite Time more than once per combat becomes [Slowed 1](/condition/slowed-player-core) for 1 round after each subsequent use, as their own time begins to leech away.",
-    "data": {
-      "level": 18,
-      "rarity": "uncommon",
-      "traits": [
-        "consumable",
-        "magical",
-        "whetstone"
-      ],
-      "category": "consumable",
-      "price": "5000 gp",
-      "usage": "held-in-one-hand",
-      "bulk": "L",
-      "traitLinks": [
-        {
-          "label": "consumable",
-          "slug": "consumable"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        },
-        {
-          "label": "whetstone",
-          "slug": "whetstone"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "battlecry",
-      "consumable",
-      "magical",
-      "remaster",
-      "whetstone"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 136
       }
     ],
     "modifiers": [],
@@ -7999,168 +7416,6 @@
     "sources": [
       {
         "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "C519C378-1697-56BD-9A33-62AF21374D9E",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Lamentation of the Faithless",
-    "slug": "lamentation-of-the-faithless-battlecry",
-    "descr": "The weapon wielded in battle by Szuriel, Rider of War, is a perpetually blood-covered blade that has taken more lives than even the gods can count. *Lamentation of the Faithless* is a *+4 major striking quickstrike unholy greatsword* with a blade of unyielding jet-black steel that absorbs all incident light, counteracting all light effects in a 15-foot radius with a +37 modifier as long as the weapon is unsheathed. Any creature within range attempting to use a spell or ability with the [light](/trait/light) trait must first succeed at a Flat DC 15, or the attempt fails. Whenever the blade strikes and deals damage to a living creature, its wielder regains 1d12 healing Hit Points.\n\n---",
-    "data": {
-      "level": 25,
-      "rarity": "unique",
-      "traits": [
-        "artifact",
-        "divine",
-        "magical",
-        "unholy",
-        "versatile-p"
-      ],
-      "category": "weapon",
-      "price": "",
-      "usage": "held-in-two-hands",
-      "bulk": "2",
-      "damage": "1d12 slashing",
-      "hands": "twos",
-      "weaponType": "melee",
-      "weaponCategory": "martial",
-      "weaponGroup": "sword",
-      "traitLinks": [
-        {
-          "label": "artifact",
-          "slug": "artifact"
-        },
-        {
-          "label": "divine",
-          "slug": "divine"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        },
-        {
-          "label": "unholy",
-          "slug": "unholy"
-        },
-        {
-          "label": "versatile-p",
-          "slug": "versatile"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "one",
-          "traits": [
-            "manipulate",
-            "unholy",
-            "visual"
-          ],
-          "name": "Lo and Behold",
-          "text": "**Frequency** once per day\n\n**Effect** You raise Lamentation of the Faithless high above the battlefield, presenting its terrible glory for all to witness. All creatures within 60 feet that are able to see the sword must attempt a Will DC 50 save. Creatures with the [unholy](/trait/unholy) trait are immune to this effect, but creatures with the [holy](/trait/holy) trait take a –2 status penalty on this save.\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is stricken by crushing despair. It becomes Slowed 1 as it sobs uncontrollably, and it can't use reactions while it's slowed.\n\n**Failure** As success, but the creature is also Blinded for 1 round.\n\n**Critical Failure** As failure, but the duration of the [blinded](/condition/blinded-player-core) condition is 1 minute.\n\n---\n\n**Destruction** *Lamentation of the Faithless* can only be destroyed if it's driven into the ground within the walls of the secluded garden at the summit of Heaven's mountain by a risen, repentant fiend, whereupon it shatters and crumbles to dust.",
-          "effect": "You raise Lamentation of the Faithless high above the battlefield, presenting its terrible glory for all to witness. All creatures within 60 feet that are able to see the sword must attempt a Will DC 50 save. Creatures with the [unholy](/trait/unholy) trait are immune to this effect, but creatures with the [holy](/trait/holy) trait take a –2 status penalty on this save.\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is stricken by crushing despair. It becomes Slowed 1 as it sobs uncontrollably, and it can't use reactions while it's slowed.\n\n**Failure** As success, but the creature is also Blinded for 1 round.\n\n**Critical Failure** As failure, but the duration of the [blinded](/condition/blinded-player-core) condition is 1 minute.\n\n---\n\n**Destruction** *Lamentation of the Faithless* can only be destroyed if it's driven into the ground within the walls of the secluded garden at the summit of Heaven's mountain by a risen, repentant fiend, whereupon it shatters and crumbles to dust.",
-          "description": "**Frequency** once per day"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "artifact",
-      "battlecry",
-      "divine",
-      "magical",
-      "remaster",
-      "unholy",
-      "versatile-p"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 128
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "C629A6C9-4780-5644-912A-C1E6DBEF290E",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Last Hope",
-    "slug": "last-hope-battlecry",
-    "descr": "**Access** A character who is a member of the Knights of Lastwall has access to this weapon.\n\n---\n\nThese *+2 greater striking vitalizing longswords* are granted as special commendations to Knights of Lastwall who perform acts of exceptional heroism or strike decisive blows against the forces of the Whispering Tyrant.\n\n---",
-    "data": {
-      "level": 16,
-      "rarity": "uncommon",
-      "traits": [
-        "magical",
-        "versatile-p"
-      ],
-      "category": "weapon",
-      "price": "10000 gp",
-      "usage": "held-in-one-hand",
-      "bulk": "1",
-      "damage": "1d8 slashing",
-      "reload": "-",
-      "hands": "one",
-      "weaponType": "melee",
-      "weaponCategory": "martial",
-      "weaponGroup": "sword",
-      "traitLinks": [
-        {
-          "label": "magical",
-          "slug": "magical"
-        },
-        {
-          "label": "versatile-p",
-          "slug": "versatile"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "reaction",
-          "traits": [
-            "concentrate",
-            "divine",
-            "healing",
-            "vitality"
-          ],
-          "name": "Comes the Dawn",
-          "text": "**Frequency** once per day\n\n**Trigger** You regain Hit Points from a magical effect\n\n**Effect** You release a wave of vital energy in a 30-foot emanation. For every 10 Hit Points you are healed, you restore 1d10 Hit Points to all other living creatures and deal that amount of vitality damage to all undead creatures in the area, with a basic Fortitude DC 37 save.",
-          "effect": "You release a wave of vital energy in a 30-foot emanation. For every 10 Hit Points you are healed, you restore 1d10 Hit Points to all other living creatures and deal that amount of vitality damage to all undead creatures in the area, with a basic Fortitude DC 37 save.",
-          "trigger": "You regain Hit Points from a magical effect",
-          "triggerBeforeDescription": false,
-          "description": "**Frequency** once per day"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "battlecry",
-      "magical",
-      "remaster",
-      "versatile-p"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 130
       }
     ],
     "modifiers": [],
@@ -8536,8 +7791,8 @@
         {
           "actions": "reaction",
           "name": "True Love's Power",
-          "text": "**Trigger** You would die due to a death effect rather than the [dying](/condition/dying-player-core) condition\n\n---\n\n**Effect** Your love pulls you back from the brink of death and the locket cracks. You avoid dying and remain at 1 Hit Point. You cannot use the ability again until you replace the casing of the locket, which typically takes around 1 month and costs 600 gp.\n\n---\n\n*PFS Note:* Replacing the casing of a *locket of love left behind* takes 30 days of Downtime.",
-          "effect": "Your love pulls you back from the brink of death and the locket cracks. You avoid dying and remain at 1 Hit Point. You cannot use the ability again until you replace the casing of the locket, which typically takes around 1 month and costs 600 gp.\n\n---\n\n*PFS Note:* Replacing the casing of a *locket of love left behind* takes 30 days of Downtime.",
+          "text": "**Trigger** You would die due to a death effect rather than the [dying](/condition/dying-player-core) condition\n\n---\n\n**Effect** Your love pulls you back from the brink of death and the locket cracks. You avoid dying and remain at 1 Hit Point. You cannot use the ability again until you replace the casing of the locket, which typically takes around 1 month and costs 600 gp.",
+          "effect": "Your love pulls you back from the brink of death and the locket cracks. You avoid dying and remain at 1 Hit Point. You cannot use the ability again until you replace the casing of the locket, which typically takes around 1 month and costs 600 gp.",
           "trigger": "You would die due to a death effect rather than the [dying](/condition/dying-player-core) condition",
           "triggerBeforeDescription": true,
           "triggerParagraphBreak": true,
@@ -9985,7 +9240,7 @@
     "systemVersion": "1.2.10",
     "name": "Penultimate Heartbeat",
     "slug": "penultimate-heartbeat-battlecry",
-    "descr": "---\n\nThis small hunk of slightly rusted iron gives off a faint reddish glow that occasionally pulses when touched. Tales of *penultimate heartbeats* say that the metal attracts a creature's spirit at the moment of death and channels it outward for a grisly display. Once applied to a weapon, a *penultimate heartbeat*'s effects last for 1 hour.\n\nWhen you reduce a living creature to 0 Hit Points with a weapon under the effect of a *penultimate heartbeat*, it doesn't perish immediately (though is visibly on the brink of death). You can [Reposition](/action/reposition-player-core) the creature up to 10 feet as a free action, after which it dies in a dramatic fashion appropriate to the injury that killed it. Foes in a 30-foot cone you direct originating from the creature's final position are sprayed with gore, taking 9d10 spirit damage from the release of the creature's soul. An affected target attempts a Will save against your class DC or spell DC, whichever is higher. This effect has the emotion, fear, and [mental](/trait/mental) traits.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature takes half damage and is [Frightened 1](/condition/frightened-player-core) from the shock.\n\n**Failure** The creature takes full damage and is Frightened 2. For the remainder of the *penultimate heartbeat*'s duration, the creature can't reduce the value of the frightened condition below 1 if it ends its turn where it can see you.\n\n**Critical Failure** The creature takes double damage and is Frightened 3. For the remainder of the *penultimate heartbeat*'s duration, the creature can't reduce the value of the frightened condition below 2 if it ends its turn where it can see you.",
+    "descr": "---\n\nThis small hunk of slightly rusted iron gives off a faint reddish glow that occasionally pulses when touched. Once applied to a weapon, a *penultimate heartbeat*'s effects last for 1 hour.\n\nWhen you reduce a living creature to 0 Hit Points with a weapon under the effect of a *penultimate heartbeat*, it doesn't perish immediately (though is visibly on the brink of death). You can [Reposition](/action/reposition-player-core) the creature up to 10 feet as a free action, after which it dies in a dramatic fashion appropriate to the injury that killed it. Foes in a 30-foot cone you direct originating from the creature's final position are sprayed with gore, taking 9d10 spirit damage from the release of the creature's soul. An affected target attempts a Will save against your class DC or spell DC, whichever is higher. This effect has the emotion, fear, and [mental](/trait/mental) traits.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature takes half damage and is [Frightened 1](/condition/frightened-player-core) from the shock.\n\n**Failure** The creature takes full damage and is Frightened 2. For the remainder of the *penultimate heartbeat*'s duration, the creature can't reduce the value of the frightened condition below 1 if it ends its turn where it can see you.\n\n**Critical Failure** The creature takes double damage and is Frightened 3. For the remainder of the *penultimate heartbeat*'s duration, the creature can't reduce the value of the frightened condition below 2 if it ends its turn where it can see you.",
     "data": {
       "level": 16,
       "rarity": "common",
@@ -10041,7 +9296,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 137
+        "page": 136
       }
     ],
     "modifiers": [],
@@ -10170,73 +9425,6 @@
       {
         "name": "Battlecry!",
         "page": 137
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "EFFB20C6-D5BE-50E8-A9B4-6BB840ADC601",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Pocket Watch of Stethelos",
-    "slug": "pocket-watch-of-stethelos-battlecry",
-    "descr": "This brass pocket watch has an unusually complex winding mechanism, and the name inscribed on the back, as well as the numbers on the face, are written in a language no one can identify. Repeated use of the pocket watch attracts the attention of terrible creatures of the Dimension of Time.\n\n---",
-    "data": {
-      "level": 8,
-      "rarity": "rare",
-      "traits": [
-        "magical"
-      ],
-      "category": "held",
-      "price": "500 gp",
-      "usage": "held-in-one-hand",
-      "bulk": "L",
-      "traitLinks": [
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "one",
-          "traits": [
-            "manipulate"
-          ],
-          "name": "Steal a Second",
-          "text": "**Frequency** once per day\n\n**Effect** You manipulate time around an ally within 30 feet, allowing them to perceive time differently for a moment. The target is [Quickened](/condition/quickened-player-core) for 1 round and can use the action only to Step or Stride.\n\n---",
-          "effect": "You manipulate time around an ally within 30 feet, allowing them to perceive time differently for a moment. The target is [Quickened](/condition/quickened-player-core) for 1 round and can use the action only to Step or Stride.\n\n---",
-          "description": "**Frequency** once per day"
-        },
-        {
-          "actions": "two",
-          "traits": [
-            "manipulate"
-          ],
-          "name": "Step Between the Ticks",
-          "text": "**Frequency** once per day\n\n**Effect** You gain 3 actions, each of which must be immediately used to [Leap](/action/leap-player-core), [Stand](/action/stand-player-core), [Step](/action/step-player-core), or [Stride](/action/stride-player-core). If you have an appropriate Speed, you can add Burrow, Climb, Fly, or Swim to this list. While you take these actions, time pauses. All other creatures are completely unaware of your actions, can't speak, and can't use any actions that would be triggered by your movements. While you're taking these actions, you can't take any other actions, including any that would be triggered by the move actions. Once the actions are complete, time starts again, and to onlookers, you seem to have suddenly teleported across the distance you traveled.",
-          "effect": "You gain 3 actions, each of which must be immediately used to [Leap](/action/leap-player-core), [Stand](/action/stand-player-core), [Step](/action/step-player-core), or [Stride](/action/stride-player-core). If you have an appropriate Speed, you can add Burrow, Climb, Fly, or Swim to this list. While you take these actions, time pauses. All other creatures are completely unaware of your actions, can't speak, and can't use any actions that would be triggered by your movements. While you're taking these actions, you can't take any other actions, including any that would be triggered by the move actions. Once the actions are complete, time starts again, and to onlookers, you seem to have suddenly teleported across the distance you traveled.",
-          "description": "**Frequency** once per day"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "battlecry",
-      "magical",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 147
       }
     ],
     "modifiers": [],
@@ -11062,7 +10250,8 @@
     ],
     "sources": [
       {
-        "name": "Battlecry!"
+        "name": "Battlecry!",
+        "page": 118
       }
     ],
     "modifiers": [],
@@ -11182,87 +10371,6 @@
       "remaster",
       "trip",
       "void"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 131
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "6DF37DEE-1D36-5965-8F42-DAD011046106",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Righteous Fury",
-    "slug": "righteous-fury-battlecry",
-    "descr": "This gold-plated *+2 greater striking holy longsword* sports an ornate hilt bearing the religious symbol of Ragathiel, General of Vengeance, and is painstakingly crafted to resemble the divine armaments wielded by the empyreal lord's celestial soldiers in their battles against the forces of darkness. These weapons are popular among the ranks of those who hold the line against similar enemies, such as the Knights of Lastwall and warriors of the former Mendevian Crusade.\n\n---",
-    "data": {
-      "level": 15,
-      "rarity": "uncommon",
-      "traits": [
-        "holy",
-        "magical",
-        "versatile-p"
-      ],
-      "category": "weapon",
-      "price": "6000 gp",
-      "usage": "held-in-one-hand",
-      "bulk": "1",
-      "damage": "1d8 slashing",
-      "reload": "-",
-      "hands": "one",
-      "weaponType": "melee",
-      "weaponCategory": "martial",
-      "weaponGroup": "sword",
-      "traitLinks": [
-        {
-          "label": "holy",
-          "slug": "holy"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        },
-        {
-          "label": "versatile-p",
-          "slug": "versatile"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "one",
-          "traits": [
-            "concentrate",
-            "divine",
-            "holy",
-            "spirit",
-            "vitality"
-          ],
-          "name": "Great Vengeance",
-          "text": "**Frequency** once per hour\n\n**Trigger** Your last action was a successful melee Strike with righteous fury against a creature with the [unholy](/trait/unholy) trait\n\n**Effect** The sword emits a 20-foot-radius emanation of holy fire centered on your target, inflicting 2d8 spirit damage and 2d8 vitality damage to all enemies in the area (basic Reflex DC 34 save). Creatures that fail the save are Blinded for 1 round, and those that critically fail are blinded for 1 minute.",
-          "effect": "The sword emits a 20-foot-radius emanation of holy fire centered on your target, inflicting 2d8 spirit damage and 2d8 vitality damage to all enemies in the area (basic Reflex DC 34 save). Creatures that fail the save are Blinded for 1 round, and those that critically fail are blinded for 1 minute.",
-          "trigger": "Your last action was a successful melee Strike with righteous fury against a creature with the [unholy](/trait/unholy) trait",
-          "triggerBeforeDescription": false,
-          "description": "**Frequency** once per hour"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "battlecry",
-      "holy",
-      "magical",
-      "remaster",
-      "versatile-p"
     ],
     "sources": [
       {
@@ -12741,7 +11849,7 @@
     "systemVersion": "1.2.10",
     "name": "Swagger Stick",
     "slug": "swagger-stick-battlecry",
-    "descr": "This stick is a decorative wooden baton with a metal cap on one end and a stylized handle in the shape of a horse or other martial beast on the other. Mundane swagger sticks are carried by officers in armies all across Golarion. This one is made of particularly fine wood, with an aged silver cap and handle, and small garnets for the creature's eyes.\n\n---",
+    "descr": "This stick is a decorative wooden baton with a metal cap on one end and a stylized handle in the shape of a horse or other martial beast on the other. This one is made of particularly fine wood, with an aged silver cap and handle, and small garnets for the creature's eyes.\n\n---",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -12951,153 +12059,6 @@
       "battlecry",
       "magical",
       "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "43DE58AE-DB99-5507-8749-5C8FC055B6E2",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Talonstrike Blade",
-    "slug": "talonstrike-blade-battlecry",
-    "descr": "**Access** A character who is a member of the Eagle Knights has access to this weapon.\n\n---\n\nThis large *+2 striking standard-grade silver bastard sword* is the signature weapon of many veteran Eagle Knights. It's easily recognized by its distinctively notched blade and the stylized wings adorning its cross guard. These blades are sometimes passed down from generation to generation.\n\n---",
-    "data": {
-      "level": 12,
-      "rarity": "uncommon",
-      "traits": [
-        "magical",
-        "two-hand-d12"
-      ],
-      "category": "weapon",
-      "price": "2000 gp",
-      "usage": "held-in-one-hand",
-      "bulk": "1",
-      "damage": "1d8 slashing",
-      "hands": "one",
-      "weaponType": "melee",
-      "weaponCategory": "martial",
-      "weaponGroup": "sword",
-      "traitLinks": [
-        {
-          "label": "magical",
-          "slug": "magical"
-        },
-        {
-          "label": "two-hand-d12",
-          "slug": "two-hand"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "reaction",
-          "name": "Defense of Liberty",
-          "text": "**Frequency** once per hour\n\n**Trigger** You or your mount are targeted by a physical melee or ranged attack\n\n**Requirements** You are aware of the attack and are not [Off Guard](/condition/off-guard-player-core) against it\n\n**Effect** You or your mount gain a +2 circumstance bonus to AC against the triggering attack.\n\nEffect: Defense Of Liberty",
-          "effect": "You or your mount gain a +2 circumstance bonus to AC against the triggering attack.\n\nEffect: Defense Of Liberty",
-          "trigger": "You or your mount are targeted by a physical melee or ranged attack",
-          "triggerBeforeDescription": false,
-          "triggerParagraphBreak": true,
-          "description": "**Frequency** once per hour; **Requirements** You are aware of the attack and are not [Off Guard](/condition/off-guard-player-core) against it"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "battlecry",
-      "magical",
-      "remaster",
-      "two-hand-d12"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "07AC277E-AE11-52BB-A5D4-53E8D8D77059",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Talonstrike Blade (Greater)",
-    "slug": "talonstrike-blade-greater-battlecry",
-    "descr": "**Access** A character who is a member of the Eagle Knights has access to this weapon.\n\n---\n\nEagle Knights charged with protecting Andoran's western border against Chelaxian incursion often carry these *+2 greater striking standard-grade silver bastard swords*, enchanted to offer greater utility when battling fiends. A greater talonstrike blade gains the Grasping Talons activation.\n\n---",
-    "data": {
-      "level": 14,
-      "rarity": "uncommon",
-      "traits": [
-        "magical",
-        "two-hand-d12"
-      ],
-      "category": "weapon",
-      "price": "4500 gp",
-      "usage": "held-in-one-hand",
-      "bulk": "1",
-      "damage": "1d8 slashing",
-      "hands": "one",
-      "weaponType": "melee",
-      "weaponCategory": "martial",
-      "weaponGroup": "sword",
-      "traitLinks": [
-        {
-          "label": "magical",
-          "slug": "magical"
-        },
-        {
-          "label": "two-hand-d12",
-          "slug": "two-hand"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "reaction",
-          "name": "Defense of Liberty",
-          "text": "**Frequency** once per hour\n\n**Trigger** You or your mount are targeted by a physical melee or ranged attack\n\n**Requirements** You are aware of the attack and are not [Off Guard](/condition/off-guard-player-core) against it\n\n**Effect** You or your mount gain a +2 circumstance bonus to AC against the triggering attack.\n\nEffect: Defense Of Liberty\n\n---",
-          "effect": "You or your mount gain a +2 circumstance bonus to AC against the triggering attack.\n\nEffect: Defense Of Liberty\n\n---",
-          "trigger": "You or your mount are targeted by a physical melee or ranged attack",
-          "triggerBeforeDescription": false,
-          "triggerParagraphBreak": true,
-          "description": "**Frequency** once per hour; **Requirements** You are aware of the attack and are not [Off Guard](/condition/off-guard-player-core) against it"
-        },
-        {
-          "actions": "reaction",
-          "traits": [
-            "arcane"
-          ],
-          "name": "Grasping Talons",
-          "text": "**Frequency** once per day\n\n**Trigger** You hit with a melee Strike using the greater talonstrike blade and deal damage\n\n**Effect** You cast a 5th-rank [Planar Tether](/spell/planar-tether-player-core) on the creature you just dealt damage to, with a DC of 34.\n\n---",
-          "effect": "You cast a 5th-rank [Planar Tether](/spell/planar-tether-player-core) on the creature you just dealt damage to, with a DC of 34.\n\n---",
-          "trigger": "You hit with a melee Strike using the greater talonstrike blade and deal damage",
-          "triggerBeforeDescription": false,
-          "description": "**Frequency** once per day"
-        }
-      ],
-      "craftRequirements": "For a greater talonstrike blade, supply one casting of planar tether."
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "battlecry",
-      "magical",
-      "remaster",
-      "two-hand-d12"
     ],
     "sources": [
       {
@@ -13385,7 +12346,7 @@
     "systemVersion": "1.2.10",
     "name": "Tiger Shield",
     "slug": "tiger-shield-battlecry",
-    "descr": "This minor reinforcing wooden shield (Hardness 6, HP 56, BT 28) is made with a sturdy but flexible wood found in Tian Xia. It's painted with bold, bright colors in the style of a fiendish tiger head. In combat, the eyes of the tiger seem to follow the opponent.",
+    "descr": "This minor reinforcing wooden shield (Hardness 6, HP 56, BT 28) is made with a sturdy but flexible wood. It's painted with bold, bright colors in the style of a fiendish tiger head. In combat, the eyes of the tiger seem to follow the opponent.",
     "data": {
       "level": 5,
       "rarity": "uncommon",
@@ -14055,229 +13016,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "6CF5A599-CF70-5B87-B206-CC0E8A59E545",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Ulfen Shieldbreaker",
-    "slug": "ulfen-shieldbreaker-battlecry",
-    "descr": "The axe and shield are signature weapons of war and powerful cultural symbols for the Ulfen people. Duels among Ulfen warriors that don't end in death are traditionally called when one of the combatants' shield shatters, leading experienced warriors to take as much pride in the resilience of their shields as the sharpness of their axes. This has led to something of an ongoing rivalry between Ulfen armorers seeking to craft unbreakable shields and those seeking to forge unstoppable weapons, with this distinctively bearded *+1 striking battle axe* representing the current pinnacle of the latter group's craft.\n\nWhen you damage a raised shield with an *Ulfen shieldbreaker*, your attack ignores the shield's first 3 points of Hardness. If the damage is not fully mitigated by any remaining Hardness, the shield takes an additional 1d6 slashing damage from the attack. This damage ignores all Hardness.\n\n---",
-    "data": {
-      "level": 6,
-      "rarity": "uncommon",
-      "traits": [
-        "magical",
-        "sweep"
-      ],
-      "category": "weapon",
-      "price": "250 gp",
-      "usage": "held-in-one-hand",
-      "bulk": "1",
-      "damage": "1d8 slashing",
-      "hands": "one",
-      "weaponType": "melee",
-      "weaponCategory": "martial",
-      "weaponGroup": "axe",
-      "traitLinks": [
-        {
-          "label": "magical",
-          "slug": "magical"
-        },
-        {
-          "label": "sweep",
-          "slug": "sweep"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "free",
-          "name": "Battering Blow",
-          "text": "**Trigger** Your melee Strike with the Ulfen shieldbreaker reduces an enemy's shield below its Broken Threshold\n\n**Effect** The force of your blow threatens to knock your opponent to the ground. Attempt an Athletics check to [Trip](/action/trip-player-core) the target of the triggering attack. If your attack was powerful enough to destroy the shield outright, you gain a +2 circumstance bonus to the roll.",
-          "effect": "The force of your blow threatens to knock your opponent to the ground. Attempt an Athletics check to [Trip](/action/trip-player-core) the target of the triggering attack. If your attack was powerful enough to destroy the shield outright, you gain a +2 circumstance bonus to the roll.",
-          "trigger": "Your melee Strike with the Ulfen shieldbreaker reduces an enemy's shield below its Broken Threshold",
-          "triggerBeforeDescription": true,
-          "description": ""
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "battlecry",
-      "magical",
-      "remaster",
-      "sweep"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 132
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "E58570E7-F398-5EE2-8DCA-02FAF18CF21E",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Umbral Armor",
-    "slug": "umbral-armor-battlecry",
-    "descr": "This dark *+1 resilient shadow studded leather armor* is frequently used to bypass enemy positions or quickly travel around battlefield obstacles as it allows you to partially transit through the Netherworld.",
-    "data": {
-      "level": 10,
-      "rarity": "uncommon",
-      "traits": [
-        "invested",
-        "magical"
-      ],
-      "category": "armor",
-      "price": "1000 gp",
-      "usage": "",
-      "bulk": "1",
-      "ac": 2,
-      "dexCap": 3,
-      "checkPenalty": -1,
-      "speedPenalty": 0,
-      "str": 1,
-      "armorCategory": "light",
-      "armorGroup": "leather",
-      "traitLinks": [
-        {
-          "label": "invested",
-          "slug": "invested"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "one",
-          "traits": [
-            "concentrate",
-            "shadow"
-          ],
-          "name": "Shroud Stride",
-          "text": "**Frequency** once per day\n\n---\n\n**Effect** You slip into the Netherworld for a moment, allowing you to Stride twice your speed. This movement doesn't trigger reactions and ignores difficult and hazardous terrain. Shadows lingers on the armor, causing you to become [Concealed](/condition/concealed-player-core) for 1 round afterward.",
-          "effect": "You slip into the Netherworld for a moment, allowing you to Stride twice your speed. This movement doesn't trigger reactions and ignores difficult and hazardous terrain. Shadows lingers on the armor, causing you to become [Concealed](/condition/concealed-player-core) for 1 round afterward.",
-          "description": "**Frequency** once per day\n\n---"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "battlecry",
-      "invested",
-      "magical",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 124
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "E0DC2495-C065-5E28-82F0-54754AEA615A",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Undead Scourge",
-    "slug": "undead-scourge-battlecry",
-    "descr": "**Access** A character who is a member of the Knights of Lastwall has access to this weapon.\n\n---\n\nAn undead scourge is a *+1 striking vitalizing dagger* with a bluish-white metal blade that emits a faint glow. These used to be weapons of Pharasmin undead slayers only, but the slayers have since shared the secrets of their creation with the Knights of Lastwall.\n\n---",
-    "data": {
-      "level": 7,
-      "rarity": "uncommon",
-      "traits": [
-        "agile",
-        "finesse",
-        "thrown-10",
-        "versatile-s"
-      ],
-      "category": "weapon",
-      "price": "350 gp",
-      "usage": "held-in-one-hand",
-      "bulk": "L",
-      "damage": "1d4 piercing",
-      "reload": "-",
-      "hands": "one",
-      "weaponType": "melee",
-      "weaponCategory": "simple",
-      "weaponGroup": "knife",
-      "traitLinks": [
-        {
-          "label": "agile",
-          "slug": "agile"
-        },
-        {
-          "label": "finesse",
-          "slug": "finesse"
-        },
-        {
-          "label": "thrown-10",
-          "slug": "thrown"
-        },
-        {
-          "label": "versatile-s",
-          "slug": "versatile"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "free",
-          "traits": [
-            "concentrate",
-            "divine",
-            "vitality"
-          ],
-          "name": "Sever from the Void",
-          "text": "**Frequency** once per hour\n\n**Trigger** You hit and damage an undead creature with an undead scourge\n\n**Effect** You disrupt the undead's connection to void energy. For 1 minute, the undead damaged with the dagger can't be healed by void energy unless the effect attempting to heal the undead first counteracts the undead scourge's effect, which has a counteract rank of 4th and a DC of 25. Vitality energy still has the usual effects on the undead.",
-          "effect": "You disrupt the undead's connection to void energy. For 1 minute, the undead damaged with the dagger can't be healed by void energy unless the effect attempting to heal the undead first counteracts the undead scourge's effect, which has a counteract rank of 4th and a DC of 25. Vitality energy still has the usual effects on the undead.",
-          "trigger": "You hit and damage an undead creature with an undead scourge",
-          "triggerBeforeDescription": false,
-          "description": "**Frequency** once per hour"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "agile",
-      "battlecry",
-      "finesse",
-      "remaster",
-      "thrown-10",
-      "versatile-s"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 132
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "4E9B11A1-3059-595A-8455-A741E6F46734",
     "kind": "Item",
     "system": "pf2e",
@@ -14405,66 +13143,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "22D15D2E-F69B-5C28-9A36-BCE03857B723",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Vambrace of Gorum",
-    "slug": "vambrace-of-gorum-battlecry",
-    "descr": "When the Lord in Iron shattered, immeasurable fragments fell to Golarion as pieces of metal. This piece of his armor has been shaped into the Vambrace of Gorum, a supreme reinforcing high-grade adamantine shield (Hardness 20, HP 160, BT 80). Pieces of sharp iron stick out, acting as +3 major striking shield spikes. The Vambrace still holds some of the deity's power. When the shield is broken, small fragments of metal explode outward, dealing 6d6 piercing damage and 3d6 persistent bleed damage (basic Reflex DC 40 save).\n\n---\n\n**Destruction** If the Vambrace of Gorum is broken, buried under a rose bush in Nirvana, and left undisturbed for 100 years, it loses all its magic and becomes a standard steel shield.",
-    "data": {
-      "level": 20,
-      "rarity": "unique",
-      "traits": [
-        "artifact",
-        "divine",
-        "magical"
-      ],
-      "category": "shield",
-      "price": "",
-      "usage": "",
-      "bulk": "1",
-      "ac": 2,
-      "hardness": 5,
-      "hp": 20,
-      "traitLinks": [
-        {
-          "label": "artifact",
-          "slug": "artifact"
-        },
-        {
-          "label": "divine",
-          "slug": "divine"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "artifact",
-      "battlecry",
-      "divine",
-      "magical",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 126
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "DF1CE2CD-3F51-509D-A10D-1AF7EC92D9EC",
     "kind": "Item",
     "system": "pf2e",
@@ -14580,7 +13258,7 @@
     "systemVersion": "1.2.10",
     "name": "Vine Baton",
     "slug": "vine-baton-battlecry",
-    "descr": "This wooden baton is carved with a vine design that spirals from one end of the rod to the other. Similar batons were used by Taldan commanders of their Armies of Exploration for thousands of years.\n\n---",
+    "descr": "This wooden baton is carved with a vine design that spirals from one end of the rod to the other.\n\n---",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -14624,7 +13302,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 148
+        "page": 147
       }
     ],
     "modifiers": [],

@@ -40,7 +40,7 @@
     "systemVersion": "1.2.10",
     "name": "Bakuwa Lizardfolk",
     "slug": "bakuwa-lizardfolk-tian-xia-character-guide-heritage-heritage-377",
-    "descr": "_**PFS Note** Characters from Tian Xia have access to this uncommon heritage_\n\nYour body is covered in bony plates. Your plates are medium armor in the plate armor group that grant a +4 item bonus to AC, a Dex cap of +1, a check penalty of –2, a Speed penalty of –5 feet, a Strength value of +3, and have the [aquadynamic](/trait/aquadynamic) and [comfort](/trait/comfort) traits. You can never wear other armor or remove your plates. You can etch armor runes onto your plates.\n\n## Feats that require Bakuwa Lizardfolk...\n\n[Ancestral Form](/feat/ancestral-form-tian-xia-character-guide-feat-feat-6863), [Crocodile's Twin](/feat/crocodile-s-twin-tian-xia-character-guide-feat-feat-6861), [Mooneater](/feat/mooneater-tian-xia-character-guide-feat-feat-6867)",
+    "descr": "Your body is covered in bony plates. Your plates are medium armor in the plate armor group that grant a +4 item bonus to AC, a Dex cap of +1, a check penalty of –2, a Speed penalty of –5 feet, a Strength value of +3, and have the [aquadynamic](/trait/aquadynamic) and [comfort](/trait/comfort) traits. You can never wear other armor or remove your plates. You can etch armor runes onto your plates.\n\n## Feats that require Bakuwa Lizardfolk...\n\n[Ancestral Form](/feat/ancestral-form-tian-xia-character-guide-feat-feat-6863), [Crocodile's Twin](/feat/crocodile-s-twin-tian-xia-character-guide-feat-feat-6861), [Mooneater](/feat/mooneater-tian-xia-character-guide-feat-feat-6867)",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -108,7 +108,7 @@
     "systemVersion": "1.2.10",
     "name": "Born of Celestial",
     "slug": "born-of-celestial-tian-xia-character-guide-heritage-heritage-413",
-    "descr": "You were once a powerful [celestial](/trait/celestial) before an escape or great punishment left you trapped in a mortal shell, with only vague memories and limited power. Due to your residual [divine](/trait/divine) power, the tradition of any spells or magical abilities you gain from a yaoguai heritage or ancestry feat is divine instead of its normal tradition (usually [occult](/trait/occult)).\n\n- **Humanoid Form** Fragments of divine memory still litter your mind. You gain a +1 circumstance bonus to Religion checks.\n- **Yaoguai Form** Celestial power flows through you. Choose one cantrip from the divine spell list. You can cast this spell as an innate divine cantrip at will. A cantrip is heightened to a spell rank equal to half your level rounded up.\n\n## Feats that require Born of Celestial...\n\n[Crawling Form](/feat/crawling-form-tian-xia-character-guide-feat-feat-6990)",
+    "descr": "You were once a powerful celestial before an escape or great punishment left you trapped in a mortal shell, with only vague memories and limited power. Due to your residual [divine](/trait/divine) power, the tradition of any spells or magical abilities you gain from a yaoguai heritage or ancestry feat is divine instead of its normal tradition (usually [occult](/trait/occult)).\n\n- **Humanoid Form** Fragments of divine memory still litter your mind. You gain a +1 circumstance bonus to Religion checks.\n- **Yaoguai Form** Celestial power flows through you. Choose one cantrip from the divine spell list. You can cast this spell as an innate divine cantrip at will. A cantrip is heightened to a spell rank equal to half your level rounded up.\n\n## Feats that require Born of Celestial...\n\n[Crawling Form](/feat/crawling-form-tian-xia-character-guide-feat-feat-6990)",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -244,7 +244,7 @@
     "systemVersion": "1.2.10",
     "name": "Chrysanthemum Leshy",
     "slug": "chrysanthemum-leshy-tian-xia-character-guide-heritage-heritage-375",
-    "descr": "_**PFS Note** Characters from Tian Xia have access to this uncommon heritage_\n\nYou look like a human child, though with a grand crown of chrysanthemums growing from your head, ornate as an emperor's. These petals have medicinal properties, granting you a +1 circumstance bonus to saving throws against [poison](/trait/poison). Furthermore, during your daily preparations, you can harmlessly pluck a few petals from your head and steep them in fresh water to create a single lesser antidote, which takes the form of a tea. At level 6, you instead create a moderate antidote; at level 10, a greater antidote; and at level 14, a major antidote. The tea loses its effectiveness if not consumed before your next daily preparations.\n\n## Feats that require Chrysanthemum Leshy...\n\n[Childlike Plant](/feat/childlike-plant-tian-xia-character-guide-feat-feat-6853)",
+    "descr": "You look like a human child, though with a grand crown of chrysanthemums growing from your head, ornate as an emperor's. These petals have medicinal properties, granting you a +1 circumstance bonus to saving throws against [poison](/trait/poison). Furthermore, during your daily preparations, you can harmlessly pluck a few petals from your head and steep them in fresh water to create a single lesser antidote, which takes the form of a tea. At level 6, you instead create a moderate antidote; at level 10, a greater antidote; and at level 14, a major antidote. The tea loses its effectiveness if not consumed before your next daily preparations.\n\n## Feats that require Chrysanthemum Leshy...\n\n[Childlike Plant](/feat/childlike-plant-tian-xia-character-guide-feat-feat-6853)",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -306,47 +306,13 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "76BC817F-FEAD-5303-BF90-736AADAB5AD5",
-    "kind": "Heritage",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Deny Lady Nanbyo's Charity",
-    "slug": "deny-lady-nanbyo-s-charity-tian-xia-character-guide-heritage-heritage-407",
-    "descr": "You swore a vow to release others from natural calamities. Your vow grants you the strength to carry 1 more Bulk than normal before becoming [encumbered](/condition/encumbered-player-core) and up to a maximum of 2 more Bulk, as well as a +1 circumstance bonus to Athletics checks to [Force Open](/action/force-open-player-core) or [Escape](/action/escape-player-core).\n**Additional Edict** do your utmost to aid or rescue those trapped or affected by natural disasters",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "tian-xia-character-guide",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "heritage",
-      "remaster",
-      "tian-xia-character-guide"
-    ],
-    "sources": [
-      {
-        "name": "Tian Xia Character Guide",
-        "url": "https://2e.aonprd.com/Heritages.aspx?ID=407",
-        "page": 78
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "2C1023F0-3F40-5FCA-86FB-A83AE093674F",
     "kind": "Heritage",
     "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Deny the Firstborn Pursuit",
     "slug": "deny-the-firstborn-pursuit-tian-xia-character-guide-heritage-heritage-406",
-    "descr": "You swore a vow to shelter others from the First World's cruelties. Wise to [fey's](/trait/fey) mind-affecting abilities, your vow grants [mental](/trait/mental) resistance equal to half your level (minimum 1), and a +2 circumstance bonus to Nature checks to [Recall Knowledge](/action/recall-knowledge-player-core) about fey.\n**Additional Edict** confront cruel fey you encounter (as long as you have a reasonable chance of success)",
+    "descr": "You swore a vow to shelter others. Wise to fey's mind-affecting abilities, your vow grants [mental](/trait/mental) resistance equal to half your level (minimum 1), and a +2 circumstance bonus to Nature checks to [Recall Knowledge](/action/recall-knowledge-player-core) about fey.\n**Additional Edict** confront cruel fey you encounter (as long as you have a reasonable chance of success)",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -414,7 +380,7 @@
     "systemVersion": "1.2.10",
     "name": "Dijiang",
     "slug": "dijiang-tian-xia-character-guide-heritage-heritage-379",
-    "descr": "_**PFS Note** Characters from Tian Xia have access to this uncommon heritage_\n\nYou have the form of a faceless, leathery ball with short fur, six legs, and a connection to primordial chaos. While you have no face, head, mouth, eyes, or ears, you can somehow hear, speak, see, eat, and breathe just fine (though it's unclear exactly how). Your erratic nature means you often react to stimuli in unpredictable ways. When you roll a failure (though not a critical failure) on a saving throw against an [emotion](/trait/emotion) effect, you get a success instead.",
+    "descr": "You have the form of a faceless, leathery ball with short fur, six legs, and a connection to primordial chaos. While you have no face, head, mouth, eyes, or ears, you can somehow hear, speak, see, eat, and breathe just fine (though it's unclear exactly how). Your erratic nature means you often react to stimuli in unpredictable ways. When you roll a failure (though not a critical failure) on a saving throw against an [emotion](/trait/emotion) effect, you get a success instead.",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -448,7 +414,7 @@
     "systemVersion": "1.2.10",
     "name": "Dokkaebi Goblin",
     "slug": "dokkaebi-goblin-tian-xia-character-guide-heritage-heritage-370",
-    "descr": "_**PFS Note** Characters from Tian Xia have access to this uncommon heritage_\n\nYour ancestors mastered illusion-based magic, giving you an innate understanding of it. You can cast [_figment_](/spell/figment-player-core) as an innate [occult](/trait/occult) cantrip at will. A cantrip is heightened to a spell rank equal to half your level rounded up. You also gain a +1 circumstance bonus to Will saves against [illusions](/trait/illusion).\n\n## Feats that require Dokkaebi Goblin...\n\n[Dokkaebi Fire](/feat/dokkaebi-fire-tian-xia-character-guide-feat-feat-6530), [Glorious Gamtu](/feat/glorious-gamtu-tian-xia-character-guide-feat-feat-6828), [Goblin Club](/feat/goblin-club-tian-xia-character-guide-feat-feat-6829), [Phantom Visage](/feat/phantom-visage-tian-xia-character-guide-feat-feat-6825), [Whispers in the Night](/feat/whispers-in-the-night-tian-xia-character-guide-feat-feat-6830)",
+    "descr": "Your ancestors mastered illusion-based magic, giving you an innate understanding of it. You can cast [_figment_](/spell/figment-player-core) as an innate [occult](/trait/occult) cantrip at will. A cantrip is heightened to a spell rank equal to half your level rounded up. You also gain a +1 circumstance bonus to Will saves against [illusions](/trait/illusion).\n\n## Feats that require Dokkaebi Goblin...\n\n[Dokkaebi Fire](/feat/dokkaebi-fire-tian-xia-character-guide-feat-feat-6530), [Glorious Gamtu](/feat/glorious-gamtu-tian-xia-character-guide-feat-feat-6828), [Goblin Club](/feat/goblin-club-tian-xia-character-guide-feat-feat-6829), [Phantom Visage](/feat/phantom-visage-tian-xia-character-guide-feat-feat-6825), [Whispers in the Night](/feat/whispers-in-the-night-tian-xia-character-guide-feat-feat-6830)",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -550,7 +516,7 @@
     "systemVersion": "1.2.10",
     "name": "Gandharva",
     "slug": "gandharva-tian-xia-character-guide-heritage-heritage-380",
-    "descr": "_**PFS Note** Characters from Tian Xia have access to this uncommon heritage_\n\nYou're descended from the self-proclaimed musicians, poets, and dancers of the gods, with a body that's part humanoid and part horse or bird. If you gain wings, they come in many different brilliant colors. Due to your [celestial](/trait/celestial) connection, the tradition of any spells or magical abilities you gain from a sprite heritage or ancestry feat is [divine](/trait/divine) instead of its normal tradition. You become trained in Performance (or another skill of your choice if you're already trained in Performance), and you can cast [_summon instrument_](/spell/summon-instrument-player-core) as a divine innate cantrip.",
+    "descr": "You're descended from the self-proclaimed musicians, poets, and dancers of the gods, with a body that's part humanoid and part horse or bird. If you gain wings, they come in many different brilliant colors. Due to your celestial connection, the tradition of any spells or magical abilities you gain from a sprite heritage or ancestry feat is [divine](/trait/divine) instead of its normal tradition. You become trained in Performance (or another skill of your choice if you're already trained in Performance), and you can cast [_summon instrument_](/spell/summon-instrument-player-core) as a divine innate cantrip.",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -584,7 +550,7 @@
     "systemVersion": "1.2.10",
     "name": "Half Moon Sarangay",
     "slug": "half-moon-sarangay-tian-xia-character-guide-heritage-heritage-392",
-    "descr": "You come from one of many traveling communities that migrate seasonally along Tian Xia's vast rivers and mountains, bringing news and tidings to villages along their path. Your people connect sarangay communities to one another across vast distances and are symbolized by the half moon, which conjoins the light and dark; so too do you conjoin the dark from the bright, the red from the blue, the wind from the sea. Your ancestors were tall and burly with shiny black fur, light spots or markings, and short, tightly curved horns. You become trained in two Lore skills of your choice, and you gain a +1 circumstance bonus to [Recall Knowledge](/action/recall-knowledge-player-core) checks using those skills.\n\n## Feats that require Half Moon Sarangay...\n\n[Traveler's Counsel](/feat/traveler-s-counsel-tian-xia-character-guide-feat-feat-6916)",
+    "descr": "You become trained in two Lore skills of your choice, and you gain a +1 circumstance bonus to [Recall Knowledge](/action/recall-knowledge-player-core) checks using those skills.\n\n## Feats that require Half Moon Sarangay...\n\n[Traveler's Counsel](/feat/traveler-s-counsel-tian-xia-character-guide-feat-feat-6916)",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -618,7 +584,7 @@
     "systemVersion": "1.2.10",
     "name": "Healer Samsaran",
     "slug": "healer-samsaran-tian-xia-character-guide-heritage-heritage-386",
-    "descr": "In seeking enlightenment, your past incarnations have wandered away from the ancestral homelands of Zi Ha, exploring the different nations of Tian Xia and elsewhere in Golarion. Your past incarnations had dangerous encounters while traveling, and you frequently have flashbacks to [healing](/trait/healing) wounds. You become trained in Medicine. If you would automatically become trained in Medicine (from your background or class, for example), you instead become trained in a skill of your choice. When you use Medicine to [Treat Wounds](/action/treat-wounds-player-core) on yourself, you can use your special techniques to add your level to the Hit Points you regain from the treatment.",
+    "descr": "Your past incarnations had dangerous encounters while traveling, and you frequently have flashbacks to [healing](/trait/healing) wounds. You become trained in Medicine. If you would automatically become trained in Medicine (from your background or class, for example), you instead become trained in a skill of your choice. When you use Medicine to [Treat Wounds](/action/treat-wounds-player-core) on yourself, you can use your special techniques to add your level to the Hit Points you regain from the treatment.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -652,7 +618,7 @@
     "systemVersion": "1.2.10",
     "name": "Heavenscribe Kobold",
     "slug": "heavenscribe-kobold-tian-xia-character-guide-heritage-heritage-373",
-    "descr": "_**PFS Note** Characters from Tian Xia have access to this uncommon heritage_\n\nYour connection to wise and celestial imperial dragons has led others to seek your advice. You can speak [Draconic](/language/draconic). Whenever you critically fail a Diplomacy check to [Make an Impression](/action/make-an-impression-player-core) or [Request](/action/request-player-core), you get a failure instead.\n\n## Feats that require Heavenscribe Kobold...\n\n[Friend of the Family](/feat/friend-of-the-family-tian-xia-character-guide-feat-feat-6850), [Imperial Dragon Potion](/feat/imperial-dragon-potion-tian-xia-character-guide-feat-feat-6851)",
+    "descr": "Your connection to wise and celestial imperial dragons has led others to seek your advice. You can speak [Draconic](/language/draconic). Whenever you critically fail a Diplomacy check to [Make an Impression](/action/make-an-impression-player-core) or [Request](/action/request-player-core), you get a failure instead.\n\n## Feats that require Heavenscribe Kobold...\n\n[Friend of the Family](/feat/friend-of-the-family-tian-xia-character-guide-feat-feat-6850), [Imperial Dragon Potion](/feat/imperial-dragon-potion-tian-xia-character-guide-feat-feat-6851)",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -686,7 +652,7 @@
     "systemVersion": "1.2.10",
     "name": "Hungerseed",
     "slug": "hungerseed-tian-xia-character-guide-heritage-heritage-371",
-    "descr": "_**PFS Note** Characters from Tian Xia have access to this uncommon heritage_\n\nOne of your parents was an oni or a hungerseed. You possess a pair of horns, ranging in size from conical nubs to lengthy protrusions. You might have other signs of your parentage, such as colorful skin, fangs and claws, or a third eye in your forehead. You gain the [oni](/trait/oni) trait. You gain a horns unarmed attack that deals 1d6 piercing damage and is in the brawling group. You can select from hungerseed feats and feats from your other parent's ancestry whenever you gain an ancestry feat.",
+    "descr": "One of your parents was an oni or a hungerseed. You possess a pair of horns, ranging in size from conical nubs to lengthy protrusions. You might have other signs of your parentage, such as colorful skin, fangs and claws, or a third eye in your forehead. You gain the [oni](/trait/oni) trait. You gain a horns unarmed attack that deals 1d6 piercing damage and is in the brawling group. You can select from hungerseed feats and feats from your other parent's ancestry whenever you gain an ancestry feat.",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -720,7 +686,7 @@
     "systemVersion": "1.2.10",
     "name": "Kanchil",
     "slug": "kanchil-tian-xia-character-guide-heritage-heritage-381",
-    "descr": "_**PFS Note** Characters from Tian Xia have access to this uncommon heritage_\n\nYou have the head of a mouse deer and hooves instead of feet, with a reputation for being clever and persuasive—able to get yourself out of sticky situations with wordplay and a bit of luck. You become trained in Deception (or another skill if you were already trained in Deception). You gain a +1 circumstance bonus to Deception checks to [Lie](/action/lie-player-core) when specifically attempting to avoid danger or punishment (such as trying to convince a dragon not to eat you), to Deception DCs against [Sense Motive](/action/sense-motive-player-core) checks to uncover such lies, and to initiative rolls when you roll Deception for initiative.",
+    "descr": "You have the head of a mouse deer and hooves instead of feet, with a reputation for being clever and persuasive—able to get yourself out of sticky situations with wordplay and a bit of luck. You become trained in Deception (or another skill if you were already trained in Deception). You gain a +1 circumstance bonus to Deception checks to [Lie](/action/lie-player-core) when specifically attempting to avoid danger or punishment (such as trying to convince a dragon not to eat you), to Deception DCs against [Sense Motive](/action/sense-motive-player-core) checks to uncover such lies, and to initiative rolls when you roll Deception for initiative.",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -754,7 +720,7 @@
     "systemVersion": "1.2.10",
     "name": "Kijimuna Gnome",
     "slug": "kijimuna-gnome-tian-xia-character-guide-heritage-heritage-372",
-    "descr": "_**PFS Note** Characters from Tian Xia have access to this uncommon heritage_\n\nYour ancestors lived in the trees and fished in all the waters of Tian Xia. You gain your choice of the following benefits. Once made, this choice can't be changed.\n\n- You can climb any banyan. You gain the [Combat Climber](/feat/combat-climber-player-core) feat, and if you roll a success on the Athletics check to [Climb](/action/climb-player-core), you get a critical success instead.\n- You can catch any fish. You gain a [swim](/action/swim-player-core) Speed of 15 feet.\n\n## Feats that require Kijimuna Gnome...\n\n[Arboreal Conversationalist](/feat/arboreal-conversationalist-tian-xia-character-guide-feat-feat-6846), [Briny Beverage](/feat/briny-beverage-tian-xia-character-guide-feat-feat-6844), [Fisheye](/feat/fisheye-tian-xia-character-guide-feat-feat-6843), [Kijimuna Whistle](/feat/kijimuna-whistle-tian-xia-character-guide-feat-feat-6847), [Scarlet Strands](/feat/scarlet-strands-tian-xia-character-guide-feat-feat-6845)",
+    "descr": "You gain your choice of the following benefits. Once made, this choice can't be changed.\n\n- You can climb any banyan. You gain the [Combat Climber](/feat/combat-climber-player-core) feat, and if you roll a success on the Athletics check to [Climb](/action/climb-player-core), you get a critical success instead.\n- You can catch any fish. You gain a [swim](/action/swim-player-core) Speed of 15 feet.\n\n## Feats that require Kijimuna Gnome...\n\nArboreal Conversationalist, [Briny Beverage](/feat/briny-beverage-tian-xia-character-guide-feat-feat-6844), [Fisheye](/feat/fisheye-tian-xia-character-guide-feat-feat-6843), Kijimuna Whistle, [Scarlet Strands](/feat/scarlet-strands-tian-xia-character-guide-feat-feat-6845)",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -788,7 +754,7 @@
     "systemVersion": "1.2.10",
     "name": "Leungli",
     "slug": "leungli-tian-xia-character-guide-heritage-heritage-382",
-    "descr": "_**PFS Note** Characters from Tian Xia have access to this uncommon heritage_\n\nYou have the head of a goldfish or carp and scales that come in an auspicious combination of stark white, black, orange, red, and gold. If you gain wings, they appear much like the wispy hairs of a dragon. You gain a [swim](/action/swim-player-core) Speed of 10 feet and the [amphibious](/trait/amphibious) trait. Like all creatures with the amphibious trait, you can breathe both water and air.",
+    "descr": "You have the head of a goldfish or carp and scales that come in an auspicious combination of stark white, black, orange, red, and gold. If you gain wings, they appear much like the wispy hairs of a dragon. You gain a [swim](/action/swim-player-core) Speed of 10 feet and the [amphibious](/trait/amphibious) trait. Like all creatures with the amphibious trait, you can breathe both water and air.",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -822,7 +788,7 @@
     "systemVersion": "1.2.10",
     "name": "Makari Lizardfolk",
     "slug": "makari-lizardfolk-tian-xia-character-guide-heritage-heritage-378",
-    "descr": "_**PFS Note** Characters from Tian Xia have access to this uncommon heritage_\n\nYou have a trunk-like snout and a connection to the divine. The tradition of any spells or magical abilities you gain from a lizardfolk heritage or ancestry feat is [divine](/trait/divine) instead of its normal tradition (usually [primal](/trait/primal)). You gain your choice of the [_divine lance_](/spell/divine-lance-player-core) or [_forbidding ward_](/spell/forbidding-ward-player-core) cantrips, which you can cast as a divine innate cantrip at will. A cantrip is heightened to a spell rank equal to half your level rounded up. When you cast this cantrip, it loses the [manipulate](/trait/manipulate) trait, as you cast purely by roaring and flaring your trunk.\n\n## Feats that require Makari Lizardfolk...\n\n[Ancestral Form](/feat/ancestral-form-tian-xia-character-guide-feat-feat-6863), [Crocodile's Twin](/feat/crocodile-s-twin-tian-xia-character-guide-feat-feat-6861), [River Adaptation](/feat/river-adaptation-tian-xia-character-guide-feat-feat-6864)",
+    "descr": "You have a trunk-like snout and a connection to the divine. The tradition of any spells or magical abilities you gain from a lizardfolk heritage or ancestry feat is [divine](/trait/divine) instead of its normal tradition (usually [primal](/trait/primal)). You gain your choice of the [_divine lance_](/spell/divine-lance-player-core) or [_forbidding ward_](/spell/forbidding-ward-player-core) cantrips, which you can cast as a divine innate cantrip at will. A cantrip is heightened to a spell rank equal to half your level rounded up. When you cast this cantrip, it loses the [manipulate](/trait/manipulate) trait, as you cast purely by roaring and flaring your trunk.\n\n## Feats that require Makari Lizardfolk...\n\n[Ancestral Form](/feat/ancestral-form-tian-xia-character-guide-feat-feat-6863), [Crocodile's Twin](/feat/crocodile-s-twin-tian-xia-character-guide-feat-feat-6861), [River Adaptation](/feat/river-adaptation-tian-xia-character-guide-feat-feat-6864)",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -856,7 +822,7 @@
     "systemVersion": "1.2.10",
     "name": "Mightyfall Kobold",
     "slug": "mightyfall-kobold-tian-xia-character-guide-heritage-heritage-374",
-    "descr": "_**PFS Note** Characters from Tian Xia have access to this uncommon heritage_\n\nYour proximity to a mighty [kaiju](/trait/kaiju) has caused you to grow strong and hardy. You gain 10 Hit Points from your ancestry instead of 6. Instead of the normal attribute boosts and flaws, you can choose to gain a boost to Strength, a boost to Charisma, and a flaw in Intelligence.\n\n## Feats that require Mightyfall Kobold...\n\n[Kaiju's Footfalls](/feat/kaiju-s-footfalls-tian-xia-character-guide-feat-feat-6852)",
+    "descr": "Your proximity to a mighty [kaiju](/trait/kaiju) has caused you to grow strong and hardy. You gain 10 Hit Points from your ancestry instead of 6. Instead of the normal attribute boosts and flaws, you can choose to gain a boost to Strength, a boost to Charisma, and a flaw in Intelligence.\n\n## Feats that require Mightyfall Kobold...\n\n[Kaiju's Footfalls](/feat/kaiju-s-footfalls-tian-xia-character-guide-feat-feat-6852)",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -890,7 +856,7 @@
     "systemVersion": "1.2.10",
     "name": "Mountaineer Samsaran",
     "slug": "mountaineer-samsaran-tian-xia-character-guide-heritage-heritage-387",
-    "descr": "Your past incarnations dwelled in the caves on the snowcapped mountains of Tian Xia, so your body has become adept at surviving frigid storms. You gain [cold](/trait/cold) resistance equal to half your level (minimum 1). You treat [environmental cold](/rule/temperature-rules-2820) effects as if they were one step less extreme (incredible cold becomes extreme, extreme cold becomes severe, and so on).",
+    "descr": "You gain [cold](/trait/cold) resistance equal to half your level (minimum 1). You treat [environmental cold](/rule/temperature-rules-2820) effects as if they were one step less extreme (incredible cold becomes extreme, extreme cold becomes severe, and so on).",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1026,7 +992,7 @@
     "systemVersion": "1.2.10",
     "name": "Peachchild Leshy",
     "slug": "peachchild-leshy-tian-xia-character-guide-heritage-heritage-376",
-    "descr": "_**PFS Note** Characters from Tian Xia have access to this uncommon heritage_\n\nYour leshy spirit took hold in a massive peach fruit before your body split forth from it, possibly emulating a past hero who was born in the same manner. You look like a human child, though with a perpetual flush of pink to your complexion and perhaps a few peach leaves growing from your body. The nature spirit inside you puts certain animals at ease. You can ask questions of and receive answers from household animals and livestock, such as dogs or pheasants, as well as use Diplomacy to [Make an Impression](/action/make-an-impression-player-core) on and [Request](/action/request-player-core) things of them. Most domesticated animals have an indifferent or friendly starting attitude toward you and give you time to make your case, though other animals react to you like any other adventurer.\n\n## Feats that require Peachchild Leshy...\n\n[Childlike Plant](/feat/childlike-plant-tian-xia-character-guide-feat-feat-6853)",
+    "descr": "Your leshy spirit took hold in a massive peach fruit before your body split forth from it, possibly emulating a past hero who was born in the same manner. You look like a human child, though with a perpetual flush of pink to your complexion and perhaps a few peach leaves growing from your body. The nature spirit inside you puts certain animals at ease. You can ask questions of and receive answers from household animals and livestock, such as dogs or pheasants, as well as use Diplomacy to [Make an Impression](/action/make-an-impression-player-core) on and [Request](/action/request-player-core) things of them. Most domesticated animals have an indifferent or friendly starting attitude toward you and give you time to make your case, though other animals react to you like any other adventurer.\n\n## Feats that require Peachchild Leshy...\n\n[Childlike Plant](/feat/childlike-plant-tian-xia-character-guide-feat-feat-6853)",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -1162,7 +1128,7 @@
     "systemVersion": "1.2.10",
     "name": "Sanctuary Samsaran",
     "slug": "sanctuary-samsaran-tian-xia-character-guide-heritage-heritage-389",
-    "descr": "Your past incarnations were reborn in sanctuaries in northern Zi Ha, and you have recollections of being trained to concentrate and focus for long periods of time. Your hazy flashbacks also reveal useful scripture in the books your past lives had eagerly consumed. You gain the Tap the Past action.\n\n**Activate—Tap the Past** **Reaction** ([fortune](/trait/fortune)) **Frequency** once per day;; **Trigger** You’re about to attempt a check to [Recall Knowledge](/action/recall-knowledge-player-core); **Effect** You concentrate on the glimpses of a previous life to find a memory of a tome or an applicable lesson from your past. You roll a second time and use the higher result. If you roll a critical failure, you get a failure instead. If you roll a success, you get a critical success instead.",
+    "descr": "You gain the Tap the Past action.\n\n**Activate—Tap the Past** **Reaction** ([fortune](/trait/fortune)) **Frequency** once per day; **Trigger** You’re about to attempt a check to [Recall Knowledge](/action/recall-knowledge-player-core); **Effect** You concentrate on the glimpses of a previous life to find a memory of a tome or an applicable lesson from your past. You roll a second time and use the higher result. If you roll a critical failure, you get a failure instead. If you roll a success, you get a critical success instead.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1298,7 +1264,7 @@
     "systemVersion": "1.2.10",
     "name": "Shadow of the Smith",
     "slug": "shadow-of-the-smith-tian-xia-character-guide-heritage-heritage-404",
-    "descr": "Your shadow is thick and liquid, like it could quench the finest ore. You gain the Inscribe Shadow Pamor action.\n\n**Activate—Inscribe Shadow Pamor** **Single Action** ([occult](/trait/occult), [shadow](/trait/shadow)) **Frequency** once per minute; **Effect** You plunge your fist or weapon into your shadow, enveloping it in a rippling, damask-like pattern of darkness. If your next action is to Strike, the shadows cling to your foe with your attack, obscuring its vision. On a hit, the target of your Strike becomes dazzled until the start of your next turn. The target can use an [Interact](/action/interact-player-core) action to tear away the clinging shadows and remove the [dazzled](/condition/dazzled-player-core) condition. On a critical hit, the shadows are particularly stubborn and can’t be torn away.",
+    "descr": "Your shadow is thick and liquid, like it could quench the finest ore. You gain the Inscribe Shadow Pamor action.\n\n**Activate—Inscribe Shadow Pamor** **Single Action** ([occult](/trait/occult), shadow) **Frequency** once per minute; **Effect** You plunge your fist or weapon into your shadow, enveloping it in a rippling, damask-like pattern of darkness. If your next action is to Strike, the shadows cling to your foe with your attack, obscuring its vision. On a hit, the target of your Strike becomes dazzled until the start of your next turn. The target can use an [Interact](/action/interact-player-core) action to tear away the clinging shadows and remove the [dazzled](/condition/dazzled-player-core) condition. On a critical hit, the shadows are particularly stubborn and can’t be torn away.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1360,40 +1326,6 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "06CFB66C-6380-5C5D-8BB3-0FF001A6C756",
-    "kind": "Heritage",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Shimmertongue Nagaji",
-    "slug": "shimmertongue-nagaji-tian-xia-character-guide-heritage-heritage-385",
-    "descr": "You were born with a keen sense for magic, able to taste its unique effects in the air. You gain magicsense as a [vague sense](/rule/vague-senses-rules-2408) that has a range of 30 feet—like all vague senses, it's only about as precise as an average human's sense of smell, meaning you generally can predict only if magic is present; however, each tradition of magic has a unique taste to you, allowing you to identify the tradition of magic present.",
-    "data": {
-      "rarity": "common",
-      "traits": [],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "tian-xia-character-guide",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "heritage",
-      "remaster",
-      "tian-xia-character-guide"
-    ],
-    "sources": [
-      {
-        "name": "Tian Xia Character Guide",
-        "url": "https://2e.aonprd.com/Heritages.aspx?ID=385",
-        "page": 51
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "B3B867C4-470A-5964-81AD-F5569CC39038",
     "kind": "Heritage",
     "system": "pf2e",
@@ -1434,7 +1366,7 @@
     "systemVersion": "1.2.10",
     "name": "Tsukumogami Poppet",
     "slug": "tsukumogami-poppet-tian-xia-character-guide-heritage-heritage-383",
-    "descr": "_**PFS Note** Characters from Tian Xia have access to this uncommon heritage_\n\nYou have the form and memories of a common tool. Choose one Lore skill related to what kind of tool you were; for instance, Cooking Lore for a kitchen knife or spoon. You're trained in this skill, and you gain a +2 circumstance bonus to checks to Aid with this skill. If you take the Helpful Poppet feat, the bonus increases to +3.\nWhile most poppets are made of stuffing, cloth, or soft metals, some tsukumogami are made of other materials, changing the poppet weakness to [fire](/trait/fire). If your body is primarily wood or cloth, you have the normal poppet weakness to fire. If your body is primarily metal, you're instead weak to [electricity](/trait/electricity); if its primarily ceramic, you're instead weak to [cold](/trait/cold).\n\n## Feats that require Tsukumogami Poppet...\n\n[Awaken the Obake](/feat/awaken-the-obake-tian-xia-character-guide-feat-feat-6878), [Insulated Poppet](/feat/insulated-poppet-tian-xia-character-guide-feat-feat-6875), [Made for Combat](/feat/made-for-combat-tian-xia-character-guide-feat-feat-6872), [No Hands, No Problems](/feat/no-hands-no-problems-tian-xia-character-guide-feat-feat-6876), [Solidarity](/feat/solidarity-tian-xia-character-guide-feat-feat-6877), [Sudden Terror](/feat/sudden-terror-tian-xia-character-guide-feat-feat-6873)",
+    "descr": "You have the form and memories of a common tool. Choose one Lore skill related to what kind of tool you were; for instance, Cooking Lore for a kitchen knife or spoon. You're trained in this skill, and you gain a +2 circumstance bonus to checks to Aid with this skill. If you take the Helpful Poppet feat, the bonus increases to +3.\nWhile most poppets are made of stuffing, cloth, or soft metals, some tsukumogami are made of other materials, changing the poppet weakness to [fire](/trait/fire). If your body is primarily wood or cloth, you have the normal poppet weakness to fire. If your body is primarily metal, you're instead weak to [electricity](/trait/electricity); if its primarily ceramic, you're instead weak to [cold](/trait/cold).\n\n## Feats that require Tsukumogami Poppet...\n\n[Awaken the Obake](/feat/awaken-the-obake-tian-xia-character-guide-feat-feat-6878), [Insulated Poppet](/feat/insulated-poppet-tian-xia-character-guide-feat-feat-6875), [Made for Combat](/feat/made-for-combat-tian-xia-character-guide-feat-feat-6872), [No Hands, No Problems](/feat/no-hands-no-problems-tian-xia-character-guide-feat-feat-6876), [Solidarity](/feat/solidarity-tian-xia-character-guide-feat-feat-6877), [Sudden Terror](/feat/sudden-terror-tian-xia-character-guide-feat-feat-6873)",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -1570,7 +1502,7 @@
     "systemVersion": "1.2.10",
     "name": "Wilderness Samsaran",
     "slug": "wilderness-samsaran-tian-xia-character-guide-heritage-heritage-390",
-    "descr": "Your preceding lives have been reborn in various remote environments away from major settlements in Tian Xia and beyond. Your past manifestations have had to learn how to survive on their own, and you recall this will to survive while possessing very little resources. You become trained in Survival. If you would automatically become trained in Survival (from your background or class, for example), you instead become trained in a skill of your choice. You can ignore [difficult terrain](/rule/difficult-terrain-rules-2366) from trees, foliage, and undergrowth.",
+    "descr": "You become trained in Survival. If you would automatically become trained in Survival (from your background or class, for example), you instead become trained in a skill of your choice. You can ignore [difficult terrain](/rule/difficult-terrain-rules-2366) from trees, foliage, and undergrowth.",
     "data": {
       "rarity": "common",
       "traits": [],

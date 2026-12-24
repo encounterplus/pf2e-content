@@ -103,7 +103,8 @@
     "descr": "Roll 1d4 and use the matching result range. [Open the source entry](/spell/chthonian-wrath-player-core-2) for context.",
     "sources": [
       {
-        "name": "Player Core 2"
+        "name": "Player Core 2",
+        "page": 263
       }
     ],
     "attributes": {
@@ -133,7 +134,7 @@
         "align": null
       },
       {
-        "name": "Damage and type",
+        "name": "Damage Type",
         "size": 0.25,
         "align": null
       }
@@ -142,7 +143,7 @@
       [
         "1",
         "Skies",
-        "Bolts and lightning and flying debris",
+        "Bolts of lightning and flying debris",
         "Bludgeoning and electricity"
       ],
       [

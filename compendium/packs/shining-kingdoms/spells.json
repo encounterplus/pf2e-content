@@ -118,7 +118,7 @@
           "slug": "wood"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -152,7 +152,7 @@
     "systemVersion": "1.2.10",
     "name": "Capital Dividend",
     "slug": "capital-dividend-shining-kingdoms",
-    "descr": "Through diet and other strict regimens, you've fortified your body as Kalistrade's teachings have fortified your mind. You remain at 1 Hit Point, and your skin takes on a slight warm glow.\n\nFor the next minute, any time you would regain Hit Points from a healing effect, this magic amplifies the effect, and you regain an additional 8 Hit Points.\n\n---\n\n**Heightened (+1)** The additional healing increases by 2 Hit Points.\n\nSpell Effect: Capital Dividend",
+    "descr": "You remain at 1 Hit Point, and your skin takes on a slight warm glow.\n\nFor the next minute, any time you would regain Hit Points from a healing effect, this magic amplifies the effect, and you regain an additional 8 Hit Points.\n\n---\n\n**Heightened (+1)** The additional healing increases by 2 Hit Points.\n\nSpell Effect: Capital Dividend",
     "data": {
       "rank": 4,
       "rarity": "uncommon",
@@ -257,7 +257,7 @@
           "slug": "spirit"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -694,7 +694,7 @@
           "slug": "wizard"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -1065,7 +1065,7 @@
       ],
       "areaEffectShape": "sphere",
       "areaEffectSize": 10,
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -1194,7 +1194,7 @@
           "slug": "manipulate"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"
@@ -1559,7 +1559,7 @@
           "slug": "wizard"
         }
       ],
-      "durationText": "1 minute",
+      "durationText": "sustained up to 1 minute",
       "duration": 1,
       "durationType": "time",
       "durationUnit": "minute"

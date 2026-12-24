@@ -174,77 +174,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "1A47E078-7F74-5BC2-9164-886C68CD9D5F",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Dragon-Lotus Drum",
-    "slug": "dragon-lotus-drum-war-of-immortals",
-    "descr": "This traditional barrel drum has tacked heads in the old military style of Hwanggot and is painted with a many-colored imperial dragon twined around white and pink lotuses, a symbol of long memory. The dragon holds a scroll in its two front claws that bears the inscription \"So that the memory of war may be truthfully recalled.\"\n\nA creature who activates the drum is bound to join its army after death. Once their spirit has fought in a hundred and one battles, they are freed to face whatever fate their soul has earned. However, until this duty is discharged, the dead creature cannot be resurrected, nor can their soul be captured by any other means.\n\n---",
-    "data": {
-      "level": 24,
-      "rarity": "unique",
-      "traits": [
-        "artifact",
-        "magical",
-        "mythic"
-      ],
-      "category": "held",
-      "price": "",
-      "usage": "held-in-two-hands",
-      "bulk": "1",
-      "traitLinks": [
-        {
-          "label": "artifact",
-          "slug": "artifact"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        },
-        {
-          "label": "mythic",
-          "slug": "mythic"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "three",
-          "traits": [
-            "concentrate",
-            "incarnate",
-            "manipulate"
-          ],
-          "name": "Summon Dragon-Lotus Army",
-          "text": "**Frequency** once every 20 years\n\n**Effect** Spend a Mythic Point; beating the drum summons a spectral army to an area you designate within 500 feet. The army takes its Arrive action when you finish playing. At the end of your next turn, the army Strides up to 60 feet and then takes its Depart action. The Dragon-Lotus Army follows your orders and attempts to not harm you and your allies when possible. The spectral force isn't fully a creature. It can't take any other actions, nor can it be targeted or harmed by Strikes, spells, or other effects unless they would be able to target or end a spell effect (such as Dispel Magic). The army is Gargantuan, but it doesn't block movement.\n\n**Arrive** (emotion, fear, mental, sonic) *The Sound of Thunder* The beating of the drum amplifies to become like the stomping of hundreds of booted feet. The Dragon- Lotus Army appears in perfect formation and gives a brief, staccato battle cry. All enemies in a 60-foot emanation around the army take 16d10 sonic damage (basic Fortitude DC 48 save); each creature who fails its save is also Frightened 3 (Frightened 4 on a critical failure).\n\n**Depart** *Devastating Charge* The army readies their motley collection of weapons and Strides forward up to 100 feet in a straight line. Each creature it moves through takes 20d8 bludgeoning, piercing, or slashing damage (whichever would be most harmful at the GM's discretion) with a basic Reflex DC 48 save. A creature who critically fails its save is also knocked Prone.\n\n---\n\n**Destruction** If the *Dragon-Lotus Drum* is captured by an enemy of Hwanggot (such as a warring rival nation) and then played continually for 1 week while singing anthems that disparage Hwanggot and its leaders, the drum falls to pieces and the souls bound to it are obliterated.",
-          "effect": "Spend a Mythic Point; beating the drum summons a spectral army to an area you designate within 500 feet. The army takes its Arrive action when you finish playing. At the end of your next turn, the army Strides up to 60 feet and then takes its Depart action. The Dragon-Lotus Army follows your orders and attempts to not harm you and your allies when possible. The spectral force isn't fully a creature. It can't take any other actions, nor can it be targeted or harmed by Strikes, spells, or other effects unless they would be able to target or end a spell effect (such as Dispel Magic). The army is Gargantuan, but it doesn't block movement.\n\n**Arrive** (emotion, fear, mental, sonic) *The Sound of Thunder* The beating of the drum amplifies to become like the stomping of hundreds of booted feet. The Dragon- Lotus Army appears in perfect formation and gives a brief, staccato battle cry. All enemies in a 60-foot emanation around the army take 16d10 sonic damage (basic Fortitude DC 48 save); each creature who fails its save is also Frightened 3 (Frightened 4 on a critical failure).\n\n**Depart** *Devastating Charge* The army readies their motley collection of weapons and Strides forward up to 100 feet in a straight line. Each creature it moves through takes 20d8 bludgeoning, piercing, or slashing damage (whichever would be most harmful at the GM's discretion) with a basic Reflex DC 48 save. A creature who critically fails its save is also knocked Prone.\n\n---\n\n**Destruction** If the *Dragon-Lotus Drum* is captured by an enemy of Hwanggot (such as a warring rival nation) and then played continually for 1 week while singing anthems that disparage Hwanggot and its leaders, the drum falls to pieces and the souls bound to it are obliterated.",
-          "description": "**Frequency** once every 20 years"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "war-of-immortals",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "artifact",
-      "magical",
-      "mythic",
-      "remaster",
-      "war-of-immortals"
-    ],
-    "sources": [
-      {
-        "name": "War of Immortals",
-        "page": 150
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "D199F255-4627-50AA-A15A-059FC5011132",
     "kind": "Item",
     "system": "pf2e",
@@ -344,95 +273,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "0402163A-01C1-510A-86E1-3200C624035B",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Final Scalecloak",
-    "slug": "final-scalecloak-war-of-immortals",
-    "descr": "Fashioned from a swath of Mogaru's red-and-black hide and trimmed with Agyra's rough scales in green, blue, and white, this cloak draws upon the power of both kaiju, but at considerable cost. Any kaiju within a 5-mile radius of the *Final Scalecloak* can sense the presence and nature of the item, and can also determine whether it's being worn by a mortal. This sense grows stronger as the item and kaiju near one another, until the kaiju can pinpoint exactly where the cloak is and who currently possesses it.\n\nWhen worn, the *Final Scalecloak* grants you resistance 15 to physical and precision damage, immunity to electricity, and a Fly speed of 60 feet. You are unaffected by strong winds while flying.\n\n---",
-    "data": {
-      "level": 20,
-      "rarity": "unique",
-      "traits": [
-        "artifact",
-        "invested",
-        "magical",
-        "mythic"
-      ],
-      "category": "worn",
-      "price": "",
-      "usage": "worncloak",
-      "bulk": "L",
-      "traitLinks": [
-        {
-          "label": "artifact",
-          "slug": "artifact"
-        },
-        {
-          "label": "invested",
-          "slug": "invested"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        },
-        {
-          "label": "mythic",
-          "slug": "mythic"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "two",
-          "traits": [
-            "concentrate",
-            "manipulate",
-            "primal"
-          ],
-          "name": "Commune with Kaiju",
-          "text": "**Frequency** once per day\n\n**Effect** Spend a Mythic Point; you gain the effects of a 6th-rank [Telepathy](/spell/telepathy-player-core) spell but can use it only to communicate with Gargantuan animals and beasts. Most kaiju are hostile toward you for wearing the *Final Scalecloak*, however, requiring great effort to calm them enough to have a conversation.\n\n---",
-          "effect": "Spend a Mythic Point; you gain the effects of a 6th-rank [Telepathy](/spell/telepathy-player-core) spell but can use it only to communicate with Gargantuan animals and beasts. Most kaiju are hostile toward you for wearing the *Final Scalecloak*, however, requiring great effort to calm them enough to have a conversation.\n\n---",
-          "description": "**Frequency** once per day"
-        },
-        {
-          "actions": "two",
-          "traits": [
-            "concentrate",
-            "manipulate",
-            "primal"
-          ],
-          "name": "Embody the Storm",
-          "text": "**Frequency** once per hour\n\n**Effect** Spend a Mythic Point; a nimbus of crackling electricity surrounds you for 1 minute. You gain a +4 status bonus to AC against ranged projectiles that are at least partly made of metal. If a foe attempts to Strike you with an unarmed attack or melee attack with a weapon at least partly made of metal, that creature takes 3d10 electricity damage (basic Reflex DC 40 save).\n\nEffect: Embody The Storm\n\n---\n\n**Destruction** The *Final Scalecloak* is torn to shreds if the wearer is struck by an attack or effect from both Agyra and Mogaru within the same round.",
-          "effect": "Spend a Mythic Point; a nimbus of crackling electricity surrounds you for 1 minute. You gain a +4 status bonus to AC against ranged projectiles that are at least partly made of metal. If a foe attempts to Strike you with an unarmed attack or melee attack with a weapon at least partly made of metal, that creature takes 3d10 electricity damage (basic Reflex DC 40 save).\n\nEffect: Embody The Storm\n\n---\n\n**Destruction** The *Final Scalecloak* is torn to shreds if the wearer is struck by an attack or effect from both Agyra and Mogaru within the same round.",
-          "description": "**Frequency** once per hour"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "war-of-immortals",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "artifact",
-      "invested",
-      "magical",
-      "mythic",
-      "remaster",
-      "war-of-immortals"
-    ],
-    "sources": [
-      {
-        "name": "War of Immortals",
-        "page": 152
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "4A37CA62-680B-57CF-A526-E8B3A373ED47",
     "kind": "Item",
     "system": "pf2e",
@@ -465,106 +305,6 @@
     "tags": [
       "consumable",
       "remaster",
-      "war-of-immortals"
-    ],
-    "sources": [
-      {
-        "name": "War of Immortals"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "A396BEEC-6723-58AD-845C-11CDF8DAFDD9",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Freedom's Flame",
-    "slug": "freedom-s-flame-war-of-immortals",
-    "descr": "This *+4 major striking holy morningstar* is made of wood and adorned with golden flames traced along its haft and head. It has the [razing](/trait/razing) trait, and it ignores the Hardness of structures used to hold those you feel are being unjustly imprisoned (subject to the GM's discretion).\n\n---",
-    "data": {
-      "level": 21,
-      "rarity": "unique",
-      "traits": [
-        "artifact",
-        "magical",
-        "mythic",
-        "razing",
-        "versatile-p"
-      ],
-      "category": "weapon",
-      "price": "",
-      "usage": "held-in-one-hand",
-      "bulk": "1",
-      "damage": "1d6 bludgeoning",
-      "hands": "one",
-      "weaponType": "melee",
-      "weaponCategory": "simple",
-      "weaponGroup": "club",
-      "traitLinks": [
-        {
-          "label": "artifact",
-          "slug": "artifact"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        },
-        {
-          "label": "mythic",
-          "slug": "mythic"
-        },
-        {
-          "label": "razing",
-          "slug": "razing"
-        },
-        {
-          "label": "versatile-p",
-          "slug": "versatile"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "two",
-          "traits": [
-            "concentrate",
-            "manipulate"
-          ],
-          "name": "Break Free",
-          "text": "**Effect** Spend a Mythic Point; *Freedom's Flame* blazes with a rose-red light, creating a beacon of spiritual strength. Any creature within 120 feet that's currently under a compulsion or control effect can immediately attempt a new saving throw to break free of the effect, with a +3 status bonus.\n\n---",
-          "effect": "Spend a Mythic Point; *Freedom's Flame* blazes with a rose-red light, creating a beacon of spiritual strength. Any creature within 120 feet that's currently under a compulsion or control effect can immediately attempt a new saving throw to break free of the effect, with a +3 status bonus.\n\n---",
-          "description": ""
-        },
-        {
-          "actions": "free",
-          "traits": [
-            "concentrate",
-            "divine"
-          ],
-          "name": "Holy Retribution",
-          "text": "**Trigger** Your previous action was to use *Freedom's Flame* to Strike a foe you have witnessed use a compulsion or control effect on an ally within the past hour\n\n**Frequency** once per day\n\n**Effect** Spend a Mythic Point; your blow is empowered by the righteousness of Milani. The target's holy weakness is triggered again or, if the target doesn't have a holy weakness, it takes 15 spirit damage.\n\n---\n\n**Destruction** *Freedom's Flame* is sliced in two if struck by a Final Blade that has been anointed with [Unholy Water](/item/unholy-water-gm-core) created by a level 20 unholy creature.",
-          "effect": "Spend a Mythic Point; your blow is empowered by the righteousness of Milani. The target's holy weakness is triggered again or, if the target doesn't have a holy weakness, it takes 15 spirit damage.\n\n---\n\n**Destruction** *Freedom's Flame* is sliced in two if struck by a Final Blade that has been anointed with [Unholy Water](/item/unholy-water-gm-core) created by a level 20 unholy creature.",
-          "trigger": "Your previous action was to use *Freedom's Flame* to Strike a foe you have witnessed use a compulsion or control effect on an ally within the past hour",
-          "triggerBeforeDescription": true,
-          "triggerParagraphBreak": true,
-          "description": "**Frequency** once per day"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "war-of-immortals",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "artifact",
-      "magical",
-      "mythic",
-      "razing",
-      "remaster",
-      "versatile-p",
       "war-of-immortals"
     ],
     "sources": [
@@ -701,7 +441,7 @@
     "sources": [
       {
         "name": "War of Immortals",
-        "page": 172
+        "page": 171
       }
     ],
     "modifiers": [],
@@ -930,7 +670,7 @@
     "systemVersion": "1.2.10",
     "name": "Lattice Armor",
     "slug": "lattice-armor-war-of-immortals",
-    "descr": "Also known as \"varman\" in some parts of the Impossible Lands, this armor is made from fine metal cables woven into latticework patterns with plated segments to protect the head, neck, and shoulders. This armor disperses blows much like rings of chain mail but is much tighter in construction, making it quieter.",
+    "descr": "This armor is made from fine metal cables woven into latticework patterns with plated segments to protect the head, neck, and shoulders. This armor disperses blows much like rings of chain mail but is much tighter in construction, making it quieter.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -1426,7 +1166,7 @@
     "systemVersion": "1.2.10",
     "name": "Sankeit",
     "slug": "sankeit-war-of-immortals",
-    "descr": "Sankeit is common armor among Varki in the northern Land of the Linnorm Kings, made of small wooden plates or longer slats, typically vertical, joined with sinew or cord and painted with decorations. Varki warriors traditionally wear sankeit with a fearsome wooden helm carved in the shape of a mighty creature.",
+    "descr": "Sankeit is common armor, made of small wooden plates or longer slats, typically vertical, joined with sinew or cord and painted with decorations.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -1463,110 +1203,8 @@
     ],
     "sources": [
       {
-        "name": "War of Immortals"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "CABB0C86-B9F1-56C9-999F-1CD6FD15B8C4",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Shadowpiercer",
-    "slug": "shadowpiercer-war-of-immortals",
-    "descr": "Muted, silvery moonlight gleams along the curved blade of this *+4 major striking ghost touch spear*. Braided tassels of horsehair dangle from its sturdy haft, and archaic runes in Nidalese script shimmer along the weapon in the presence of shadow magic.\n\n*Shadowpiercer* ignores immunity and resistance to precision damage of creatures with the incorporeal or [shadow](/trait/shadow) trait, and deals an additional 2d6 precision damage to such creatures. While wielding *Shadowpiercer*, you gain a +2 status bonus to saving throws against darkness and shadow effects; this bonus also applies to allies within 60 feet of you while you wield the spear. If you are a worshipper of Zon Kuthon, you are Drained 4 and Enfeebled 4 while carrying or wielding *Shadowpiercer*. If you use a darkness or shadow effect while carrying or wielding *Shadowpiercer*, you become enfeebled 4; this condition's value reduces by 1 at the start of each day you do not have physical contact with *Shadowpiercer*.\n\n---",
-    "data": {
-      "level": 23,
-      "rarity": "unique",
-      "traits": [
-        "artifact",
-        "magical",
-        "monk",
-        "mythic",
-        "thrown-20"
-      ],
-      "category": "weapon",
-      "price": "",
-      "usage": "held-in-one-hand",
-      "bulk": "1",
-      "damage": "1d6 piercing",
-      "hands": "one",
-      "weaponType": "melee",
-      "weaponCategory": "simple",
-      "weaponGroup": "spear",
-      "traitLinks": [
-        {
-          "label": "artifact",
-          "slug": "artifact"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        },
-        {
-          "label": "monk",
-          "slug": "monk"
-        },
-        {
-          "label": "mythic",
-          "slug": "mythic"
-        },
-        {
-          "label": "thrown-20",
-          "slug": "thrown"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "two",
-          "traits": [
-            "concentrate",
-            "healing",
-            "manipulate",
-            "occult"
-          ],
-          "name": "Absorb Shadows",
-          "text": "**Frequency** once per day\n\n**Effect** You touch *Shadowpiercer* to a darkness or shadow effect to siphon its energy and bolster yourself. You gain a number of temporary Hit Points equal to four times the effect's counteract rank. These temporary Hit Points last for 1 hour. In addition, if the effect is causing darkness, that darkness is automatically counteracted within 15 feet of you for as long as you have those temporary Hit Points. This doesn't provide light—it merely restores the area to its natural illumination level.\n\n---",
-          "effect": "You touch *Shadowpiercer* to a darkness or shadow effect to siphon its energy and bolster yourself. You gain a number of temporary Hit Points equal to four times the effect's counteract rank. These temporary Hit Points last for 1 hour. In addition, if the effect is causing darkness, that darkness is automatically counteracted within 15 feet of you for as long as you have those temporary Hit Points. This doesn't provide light—it merely restores the area to its natural illumination level.\n\n---",
-          "description": "**Frequency** once per day"
-        },
-        {
-          "actions": "reaction",
-          "traits": [
-            "concentrate",
-            "occult"
-          ],
-          "name": "Rebuff Gloom",
-          "text": "**Trigger** You or an ally within 60 feet is targeted by a darkness or shadow effect\n\n**Requirements** You don't currently have the [drained](/condition/drained-player-core) condition\n\n**Effect** Spend a Mythic Point; the spear drains your vitality to counteract the effect. You can attempt to counteract the effect (+46 modifier level, counteract rank 10). You can activate this effect without having a Mythic Point available but doing so makes you Drained 2.\n\n---\n\n**Destruction** *Shadowpiercer* simply disappears if a worshipper of Zon-Kuthon casts a 10th-rank [Darkness](/spell/darkness-player-core) spell on it once a day for an entire month while it is unattended.",
-          "effect": "Spend a Mythic Point; the spear drains your vitality to counteract the effect. You can attempt to counteract the effect (+46 modifier level, counteract rank 10). You can activate this effect without having a Mythic Point available but doing so makes you Drained 2.\n\n---\n\n**Destruction** *Shadowpiercer* simply disappears if a worshipper of Zon-Kuthon casts a 10th-rank [Darkness](/spell/darkness-player-core) spell on it once a day for an entire month while it is unattended.",
-          "trigger": "You or an ally within 60 feet is targeted by a darkness or shadow effect",
-          "triggerBeforeDescription": true,
-          "triggerParagraphBreak": true,
-          "description": "**Requirements** You don't currently have the [drained](/condition/drained-player-core) condition"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "war-of-immortals",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "artifact",
-      "magical",
-      "monk",
-      "mythic",
-      "remaster",
-      "thrown-20",
-      "war-of-immortals"
-    ],
-    "sources": [
-      {
         "name": "War of Immortals",
-        "page": 152
+        "page": 146
       }
     ],
     "modifiers": [],
@@ -1805,83 +1443,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "7E537A15-B641-56FF-A56B-834D21ADF426",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Wandering Pipe",
-    "slug": "wandering-pipe-war-of-immortals",
-    "descr": "This long-stemmed pipe always emits a thin plume of smoke, even when not lit or in active use. The exact material the pipe is made of varies in every accounting; sometimes made of polished oak, other times ebony, sometimes stone, and in one Erutaki legend the pipe is made of pure ice that somehow holds a flame. Though the *wandering pipe* is not intelligent, it is rumored to possess a certain capriciousness, leaving the possession of mortals whose lives are not exciting enough but inevitably finding its way back to its one true owner.\n\nWhen held in one hand, the pipe grants its holder a +2 circumstance bonus to Deception checks but imposes a -1 circumstance penalty to Stealth checks made to Hide or [Sneak](/action/sneak-player-core), as its telltale plume of smoke gives away the bearer's position.",
-    "data": {
-      "level": 11,
-      "rarity": "unique",
-      "traits": [
-        "artifact",
-        "invested",
-        "magical",
-        "mythic"
-      ],
-      "category": "held",
-      "price": "",
-      "usage": "held-in-one-hand",
-      "bulk": "—",
-      "traitLinks": [
-        {
-          "label": "artifact",
-          "slug": "artifact"
-        },
-        {
-          "label": "invested",
-          "slug": "invested"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        },
-        {
-          "label": "mythic",
-          "slug": "mythic"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "two",
-          "traits": [
-            "concentrate",
-            "manipulate",
-            "primal"
-          ],
-          "name": "Smoky Protections",
-          "text": "**Frequency** once per hour; **Cost** 1 Mythic Point\n\n---\n\n**Effect** For the next 10 minutes, smoke gathers around you buoying your steps and protecting you. For the duration of this effect, you gain a fly Speed equal to your land Speed and automatically hover in place, and you have concealment from ranged attacks.\n\nEffect: Smoky Protections\n\n---\n\n**Destruction** The *wandering pipe* can be broken as easily as any other wooden pipe, but it always reforms afterward in the hands of the Immortal Trickster or one of his bonded mortals. It can only be broken by the hands of one of the Trickster's bonded mortals who is an honest person acting with good intent; it is said that if this occurs, the Trickster would also be significantly weakened as a result.",
-          "effect": "For the next 10 minutes, smoke gathers around you buoying your steps and protecting you. For the duration of this effect, you gain a fly Speed equal to your land Speed and automatically hover in place, and you have concealment from ranged attacks.\n\nEffect: Smoky Protections\n\n---\n\n**Destruction** The *wandering pipe* can be broken as easily as any other wooden pipe, but it always reforms afterward in the hands of the Immortal Trickster or one of his bonded mortals. It can only be broken by the hands of one of the Trickster's bonded mortals who is an honest person acting with good intent; it is said that if this occurs, the Trickster would also be significantly weakened as a result.",
-          "description": "**Frequency** once per hour; **Cost** 1 Mythic Point\n\n---"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "war-of-immortals",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "artifact",
-      "invested",
-      "magical",
-      "mythic",
-      "remaster",
-      "war-of-immortals"
-    ],
-    "sources": [
-      {
-        "name": "War of Immortals",
-        "page": 184
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "C80C913F-0723-5069-BD21-5E292736E35C",
     "kind": "Item",
     "system": "pf2e",
@@ -1979,81 +1540,6 @@
     "sources": [
       {
         "name": "War of Immortals"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "6511F055-F6F3-5386-903F-45BCAD4CF5D1",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Worldforge",
-    "slug": "worldforge-war-of-immortals",
-    "descr": "Mounted upon a base of iron, inscribed with innumerable runes, this immense anvil can be used to forge nearly anything into reality. Stories claim that even metaphorical and abstract concepts, including \"a graveknight's mercy\" and \"the tears of a living wildfire\" have been hammered into solid shape upon *Worldforge*, though the tales disagree about what form those objects took.\n\nThe cost of using *Worldforge*, however, is prohibitive for mere mortals. In addition to the fuel and metal it consumes, *Worldforge* draws upon the user's physical and spiritual strength to sustain the act of creation. The demand of its magic is such that no one save gods, or those who are nearly gods, can use it and survive.\n\n---",
-    "data": {
-      "level": 25,
-      "rarity": "unique",
-      "traits": [
-        "artifact",
-        "invested",
-        "magical",
-        "mythic"
-      ],
-      "category": "held",
-      "price": "",
-      "usage": "held-in-one-hand",
-      "bulk": "15",
-      "traitLinks": [
-        {
-          "label": "artifact",
-          "slug": "artifact"
-        },
-        {
-          "label": "invested",
-          "slug": "invested"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        },
-        {
-          "label": "mythic",
-          "slug": "mythic"
-        }
-      ],
-      "activations": [
-        {
-          "traits": [
-            "downtime",
-            "manipulate"
-          ],
-          "name": "Wondrous Forge",
-          "text": "**Requirements** You have the ability to make a Crafting check at mythic proficiency (such as that granted by the Artisan's Calling)\n\n**Effect** After spending 2 days setting up the work (or 1 if you have the desired item's formula) and supplying *Worldforge* with adequate raw materials (as determined by the GM), you attempt to Craft something upon it. The DC and final cost of the item is also determined by the GM. For each day you spend Crafting, you must expend a Mythic Point or your [Drained](/condition/drained-player-core) condition increases by 1; this condition can't be reduced until you have finished Crafting the item or you abandon the project. Each day spent Crafting upon the *Worldforge* counts as 10 days of normal Crafting time. If the value of your drained condition reaches 4, you must attempt a Fortitude DC 46 save or die. If you fail this save or if you abandon the activity, what remains of your project shatters irrecoverably into a multitude of useless fragments.\n\n---\n\n**Destruction** *Worldforge* can't be destroyed as long as Torag maintains his divinity.",
-          "effect": "After spending 2 days setting up the work (or 1 if you have the desired item's formula) and supplying *Worldforge* with adequate raw materials (as determined by the GM), you attempt to Craft something upon it. The DC and final cost of the item is also determined by the GM. For each day you spend Crafting, you must expend a Mythic Point or your [Drained](/condition/drained-player-core) condition increases by 1; this condition can't be reduced until you have finished Crafting the item or you abandon the project. Each day spent Crafting upon the *Worldforge* counts as 10 days of normal Crafting time. If the value of your drained condition reaches 4, you must attempt a Fortitude DC 46 save or die. If you fail this save or if you abandon the activity, what remains of your project shatters irrecoverably into a multitude of useless fragments.\n\n---\n\n**Destruction** *Worldforge* can't be destroyed as long as Torag maintains his divinity.",
-          "description": "**Requirements** You have the ability to make a Crafting check at mythic proficiency (such as that granted by the Artisan's Calling)"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "war-of-immortals",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "artifact",
-      "invested",
-      "magical",
-      "mythic",
-      "remaster",
-      "war-of-immortals"
-    ],
-    "sources": [
-      {
-        "name": "War of Immortals",
-        "page": 154
       }
     ],
     "modifiers": [],

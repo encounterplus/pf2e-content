@@ -188,148 +188,6 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "EA4A3C42-BB53-5395-BC37-B62897947D5B",
-    "kind": "Rule",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Fascinating Flutter",
-    "slug": "fascinating-flutter-high-seas-familiar-ability-familiar-ability-192",
-    "descr": "**Ability Type** Specific Familiar - Royal Gull\n\nThe royal gull flaps its wings releasing iridescent dust in a 10-foot [cone](/rule/cone-rules-2386). Each creature in the area must attempt a Will save against your class DC or spell DC, whichever is higher. A creature that fails its save is [dazzled](/condition/dazzled-player-core) for 1 round; on a critical failure, the duration is 1 minute.",
-    "data": {
-      "type": "other",
-      "category": "Familiar Ability",
-      "breadcrumbs": [],
-      "referenceUrl": "https://2e.aonprd.com/Familiars.aspx?ID=192"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "high-seas",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "familiar-ability",
-      "high-seas",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "High Seas",
-        "url": "https://2e.aonprd.com/Familiars.aspx?ID=192",
-        "page": 51
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "8B7BADD8-2B85-5CEF-80C6-C7CFEE7B1386",
-    "kind": "Rule",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Fruity Ambrosia",
-    "slug": "fruity-ambrosia-high-seas-familiar-ability-familiar-ability-193",
-    "descr": "**Ability Type** Specific Familiar - Wildtwig\n\nThe peach growing from a wildtwig’s horn is magical, tasting like the favorite fruit of the one who consumes it, providing them some temporary rejuvenation. A single fruit lasts for 8 hours after picked. When consumed as an [Interact](/action/interact-player-core) action, the peach provides [temporary Hit Points](/rule/temporary-hit-points-rules-2321) equal to the creature’s level for 1 hour. Eating a second fruit within an hour provides no benefits, instead making the creature [sickened](/condition/sickened-player-core) 1 for 10 minutes. It takes 10 minutes for the wildtwig to grown another, and during this time, they must remain calm and focused on producing the fruit; they are unable to perform any other actions.",
-    "data": {
-      "type": "other",
-      "category": "Familiar Ability",
-      "breadcrumbs": [],
-      "referenceUrl": "https://2e.aonprd.com/Familiars.aspx?ID=193"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "high-seas",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "familiar-ability",
-      "high-seas",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "High Seas",
-        "url": "https://2e.aonprd.com/Familiars.aspx?ID=193",
-        "page": 51
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "16A44745-F51E-5374-A6AD-06A88BC70760",
-    "kind": "Rule",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Gold Scent",
-    "slug": "gold-scent-high-seas-familiar-ability-familiar-ability-190",
-    "descr": "**Ability Type** Specific Familiar - Golden Ermine\n\nYour golden stoat familiar gains an [imprecise sense](/rule/imprecise-senses-rules-2407) with a range of 30 feet that enables it to smell objects made of gold.",
-    "data": {
-      "type": "other",
-      "category": "Familiar Ability",
-      "breadcrumbs": [],
-      "referenceUrl": "https://2e.aonprd.com/Familiars.aspx?ID=190"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "high-seas",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "familiar-ability",
-      "high-seas",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "High Seas",
-        "url": "https://2e.aonprd.com/Familiars.aspx?ID=190",
-        "page": 51
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "C1CDB376-1B34-5F77-BB95-AF981557BA8A",
-    "kind": "Rule",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Golden Ermine",
-    "slug": "golden-ermine-high-seas-familiar-specific-familiar-specific-57",
-    "descr": "**Access**\nYou're from Hermea\n\n**Required Number of Abilities** 4\n\n**Granted Abilities** Climber, Darkvision, Touch Telepathy, Valet\n\nThe golden ermine is a small mammal with a slender, elongated body. Their white fur is soft and dense, though their golden tails are what make them stand out the most from other stoats. The ermine’s legs are short, and it has sharp claws. Its head is small, with dark eyes and a pointed nose.\n\nStoats inhabit many different regions of Golarion, with their fur colors and markings differing based on location. These colors can range from pure white to dark brown and every color in between. The colors that they are most prized for are the hues on their tails, which appear as silver, bronze, or even gold. Unfortunately, their fur was so highly prized for making clothing that hunters began to kill them until they were almost extinct. Today, those with golden tails remain only in Hermea, where they are protected to ensure their survival.\n\nGolden ermines are regarded as symbols of good fortune. When a citizen of Promise seeks a blessing of luck to overcome a significant challenge, they visit Rortinos Forest or the Altinar Mountains, where the stoats are known to establish their dens, bringing an offering of fresh rabbit. If an ermine comes out to eat the offering, it is considered the greatest honor, bestowing the good fortune that is being sought.",
-    "data": {
-      "type": "other",
-      "category": "Specific Familiar",
-      "breadcrumbs": [],
-      "referenceUrl": "https://2e.aonprd.com/Familiars.aspx?ID=57&Specific=true"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "high-seas",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "beast",
-      "familiar-specific",
-      "high-seas",
-      "remaster",
-      "specific-familiar"
-    ],
-    "sources": [
-      {
-        "name": "High Seas",
-        "url": "https://2e.aonprd.com/Familiars.aspx?ID=57&Specific=true",
-        "page": 50
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "D7F8833B-3965-54BF-A81F-54D73404B212",
     "kind": "Rule",
     "system": "pf2e",
@@ -410,7 +268,7 @@
     "systemVersion": "1.2.10",
     "name": "Naval Conflicts",
     "slug": "naval-conflicts-high-seas-rules-rules-3665",
-    "descr": "Fantasy and historical fiction are filled with daring battles on the high seas! In your Pathfinder game, you can play out a hard-bitten cutlass skirmish aboard a pirate ship or infernal navy vessel, a series of cannonades and risky maneuvers between ships at sail, or even a high seas pursuit. These different styles of naval encounters can be broken down into three categories ranging from the most like a normal combat encounter to the loosest, most narrative-heavy option. All three use existing rules or subsystems, though some have been tweaked to make the better suit seafaring themes.\n\n- **Boarding Combat:** Ships are locked in position, and the crews battle! Essentially a standard combat encounter, this clash takes place on a static grid. If your players want to use their full combat abilities or prefer not to engage with detailed subsystems, boarding combat imparts naval themes with little added complexity.\n- **Sailing Combat:** Mixing both ship movement and tactical combat, ships move to outmaneuver one another, and the crew make ranged attacks against the enemy vessel. This is the most complex of the three options and requires using multiple systems; it mixes large-scale ship movement and tactical combat. If your players want to dig deep into the details of running a ship during a close-range naval engagement, this is an excellent choice.\n- **Naval Chase:** Using the chase subsystem, ships pursue one another or race to a destination. If your players want a cat-and-mouse game played out over hours or days of in-game travel, you’ll need a naval chase.\n\n## Switching Modes\n\nYou might want to transition from one type of naval conflict to another. Most commonly, this happens when one crew in sailing combat wants to move to boarding combat. Check at the end of the round whether the ships are close enough for the crews to board one another.\n\nIf one ship is pursuing another in a naval chase, you might switch modes when they catch their quarry. Let the pursuer decide the terms on the engagement, including whether they jump to sailing combat or boarding combat and where their ship ends up positioned. This is especially important so that a faster ship cannot simply run away again after being caught.",
+    "descr": "Fantasy and historical fiction are filled with daring battles on the high seas! In your game, you can play out a hard-bitten cutlass skirmish aboard a pirate ship or infernal navy vessel, a series of cannonades and risky maneuvers between ships at sail, or even a high seas pursuit. These different styles of naval encounters can be broken down into three categories ranging from the most like a normal combat encounter to the loosest, most narrative-heavy option. All three use existing rules or subsystems, though some have been tweaked to make the better suit seafaring themes.\n\n- **Boarding Combat:** Ships are locked in position, and the crews battle! Essentially a standard combat encounter, this clash takes place on a static grid. If your players want to use their full combat abilities or prefer not to engage with detailed subsystems, boarding combat imparts naval themes with little added complexity.\n- **Sailing Combat:** Mixing both ship movement and tactical combat, ships move to outmaneuver one another, and the crew make ranged attacks against the enemy vessel. This is the most complex of the three options and requires using multiple systems; it mixes large-scale ship movement and tactical combat. If your players want to dig deep into the details of running a ship during a close-range naval engagement, this is an excellent choice.\n- **Naval Chase:** Using the chase subsystem, ships pursue one another or race to a destination. If your players want a cat-and-mouse game played out over hours or days of in-game travel, you’ll need a naval chase.\n\n## Switching Modes\n\nYou might want to transition from one type of naval conflict to another. Most commonly, this happens when one crew in sailing combat wants to move to boarding combat. Check at the end of the round whether the ships are close enough for the crews to board one another.\n\nIf one ship is pursuing another in a naval chase, you might switch modes when they catch their quarry. Let the pursuer decide the terms on the engagement, including whether they jump to sailing combat or boarding combat and where their ship ends up positioned. This is especially important so that a faster ship cannot simply run away again after being caught.",
     "data": {
       "type": "other",
       "category": "Rules",
@@ -666,43 +524,6 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "5E58840B-2627-57FA-B6F1-6751C3546A50",
-    "kind": "Rule",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Royal Gull",
-    "slug": "royal-gull-high-seas-familiar-specific-familiar-specific-58",
-    "descr": "**Access**\nYou're from Hermea\n\n**Required Number of Abilities** 2\n\n**Granted Abilities** Flier, Speech\n\nThe royal gull is a medium-sized bird with multicolored plumage and a golden beak. When it flaps its wings, its feathers release fine iridescent dust, leaving a shiny trail wherever it flies.\n\nAdult royal gulls inhabit the rocky coastal areas of Hermea where they can easily find a wide variety of fish, which are their primary food source. However, royal gull chicks are unable to eat fish, and for their first year feed only on numchryes, a shrub-like fruit found only in the Rortinos Forest. This unique diet contributes to the vibrant colors of their plumage. During mating season, males fly in flocks over Promise, creating the illusion of moving rainbows as their fluttering wings release iridescent dust over the city. During this time, tailors and other artisans work quickly to collect this iridescent dust, as they can infuse it within dyes to create unique lustrous effects that can be used throughout the year.",
-    "data": {
-      "type": "other",
-      "category": "Specific Familiar",
-      "breadcrumbs": [],
-      "referenceUrl": "https://2e.aonprd.com/Familiars.aspx?ID=58&Specific=true"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "high-seas",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "beast",
-      "familiar-specific",
-      "high-seas",
-      "remaster",
-      "specific-familiar"
-    ],
-    "sources": [
-      {
-        "name": "High Seas",
-        "url": "https://2e.aonprd.com/Familiars.aspx?ID=58&Specific=true",
-        "page": 51
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "C934E36E-5A6F-5782-AA99-494F6BB141F5",
     "kind": "Rule",
     "system": "pf2e",
@@ -929,41 +750,6 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "C1898DCC-4F04-5756-9D57-60F9FD03801B",
-    "kind": "Rule",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Twinkle Tail",
-    "slug": "twinkle-tail-high-seas-familiar-ability-familiar-ability-191",
-    "descr": "**Ability Type** Specific Familiar - Golden Ermine\n\nThe golden stoat shakes its tail and grants a good fortune boon to a willing target within 30 feet of it. The boon allows the target to roll an attack roll or saving throw twice and use the higher result. The target chooses which roll to use the boon on before rolling. Once the target uses the boon, or after 1 minute, it fades away.",
-    "data": {
-      "type": "other",
-      "category": "Familiar Ability",
-      "breadcrumbs": [],
-      "referenceUrl": "https://2e.aonprd.com/Familiars.aspx?ID=191"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "high-seas",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "familiar-ability",
-      "high-seas",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "High Seas",
-        "url": "https://2e.aonprd.com/Familiars.aspx?ID=191",
-        "page": 51
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "69BF5338-1059-5C4B-BBE8-D7142CB53707",
     "kind": "Rule",
     "system": "pf2e",
@@ -995,43 +781,6 @@
         "name": "High Seas",
         "url": "https://2e.aonprd.com/Rules.aspx?ID=3678",
         "page": 37
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "7E35304D-1002-5CDE-902C-97C02204654F",
-    "kind": "Rule",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Wildtwig",
-    "slug": "wildtwig-high-seas-familiar-specific-familiar-specific-59",
-    "descr": "**Access**\nYou're from Hermea\n\n**Required Number of Abilities** 6\n\n**Granted Abilities** Darkvision, Plant, Plant Form, resistance (poison), Speech, Tough\n\nThis canine is unique, as its fur is made of soft leaves, rather than hair. Wildtwigs also have two wooden horns protruding from their head, which curve as they grow with age, similar to those of a ram. The color of their body changes with the seasons; in spring and summer they are vibrant shades of green, with vibrant flowers spotting their fur, whereas in the autumn and winter their fur changes to more muted shades of browns, reds, and oranges. No matter the season, a single, yellow-spotted, red peach grows from one of their horns, fruit that is believed to provide healing powers to those who eat it.\n\nWildtwigs are only found within on Hermea. In fact, their existence was unknown until Mengkare visited Two Tree Island. Wildtwigs spend their lives near trees, helping them grow as their shedding leaves provide them with essential nutrients during the seasons when they need them most. Today, it is common to find wildtwigs in the shade of the island’s two main trees, changing their body tones as they do so. Additionally, on days Mengkare was on the island, a pair of wildtwigs could always be found at his side.",
-    "data": {
-      "type": "other",
-      "category": "Specific Familiar",
-      "breadcrumbs": [],
-      "referenceUrl": "https://2e.aonprd.com/Familiars.aspx?ID=59&Specific=true"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "high-seas",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "beast",
-      "familiar-specific",
-      "high-seas",
-      "remaster",
-      "specific-familiar"
-    ],
-    "sources": [
-      {
-        "name": "High Seas",
-        "url": "https://2e.aonprd.com/Familiars.aspx?ID=59&Specific=true",
-        "page": 51
       }
     ],
     "modifiers": [],

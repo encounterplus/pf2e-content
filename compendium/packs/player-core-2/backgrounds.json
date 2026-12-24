@@ -93,37 +93,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "A2E2777D-7999-5B64-B124-41924FEEADFC",
-    "kind": "Background",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Blessed",
-    "slug": "blessed-player-core-2",
-    "descr": "Choose two attribute boosts. One must be to **Wisdom** or **Charisma**, and one is a free attribute boost.\n\nYou are trained in a Lore skill associated with the deity who blessed you (such as Shelyn Lore) if you know their identity, or else in a Lore skill of the GM's choice if you don't. Either you can cast [Guidance](/spell/guidance-player-core) as a divine innate spell at will, or you gain a similar blessing determined by the GM.",
-    "data": {
-      "rarity": "rare",
-      "traits": [],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core-2",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "player-core-2",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core 2"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "06E392DF-9960-5350-9DCD-AB0C15F2D974",
     "kind": "Background",
     "system": "pf2e",
@@ -412,37 +381,6 @@
     "descr": "Choose two attribute boosts. One must be to **Constitution** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Society skill and a Lore skill related to the settlement you came from. You gain the [Streetwise](/feat/streetwise-player-core) skill feat.",
     "data": {
       "rarity": "common",
-      "traits": [],
-      "traitLinks": []
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "player-core-2",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "player-core-2",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Player Core 2"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "F4AE7F38-EF01-5DF8-803F-CF9179247376",
-    "kind": "Background",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Returned",
-    "slug": "returned-player-core-2",
-    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Wisdom**, and one is a free attribute boost.\n\nYou gain the [Diehard](/feat/diehard-player-core) feat and the [Additional Lore](/feat/additional-lore-player-core) feat for Boneyard Lore.",
-    "data": {
-      "rarity": "rare",
       "traits": [],
       "traitLinks": []
     },

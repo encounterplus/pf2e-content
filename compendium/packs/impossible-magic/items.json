@@ -513,144 +513,6 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "659628B7-7400-5429-9818-ED0B1FF6BAF0",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Arclord Eye",
-    "slug": "arclord-eye-impossible-magic-equipment-equipment-5173",
-    "descr": "**Price** 350 gp\n\n**Usage** tattooed on the body\n\n---\n\nThese tattoos take the form of an eye nestled within a triangle and are usually worn on the brow; their inks are said to be distilled from rare materials found only within the Crux of Nex. However, their popularity casts some doubt upon this claim. When you target a [concealed](/condition/concealed-player-core) creature with a magical effect or spell, you reduce the DC of the [flat check](/rule/checks-rules-2278) to 3.",
-    "data": {
-      "level": 7,
-      "rarity": "common",
-      "traits": [
-        "invested",
-        "magical",
-        "tattoo"
-      ],
-      "category": "other",
-      "price": "350 gp",
-      "usage": "tattooed on the body",
-      "traitLinks": [
-        {
-          "label": "invested",
-          "slug": "invested"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        },
-        {
-          "label": "tattoo",
-          "slug": "tattoo"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "one",
-          "traits": [
-            "concentrate",
-            "manipulate"
-          ],
-          "name": "Open the Eye",
-          "text": "**Frequency** once per day; **Effect** For the next 10 minutes, you gain an [imprecise magic sense](/rule/imprecise-senses-rules-2407) with a range of 30 feet. This allows you to detect spells, magical effects, and magical items within range. You also learn the rank or level of such magical effects and their traits. Deceptive illusion magic is not detectable by this magic sense.",
-          "effect": "For the next 10 minutes, you gain an [imprecise magic sense](/rule/imprecise-senses-rules-2407) with a range of 30 feet. This allows you to detect spells, magical effects, and magical items within range. You also learn the rank or level of such magical effects and their traits. Deceptive illusion magic is not detectable by this magic sense.",
-          "description": "**Frequency** once per day"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "impossible-magic",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "equipment",
-      "impossible-magic",
-      "invested",
-      "magical",
-      "other",
-      "remaster",
-      "tattoo"
-    ],
-    "sources": [
-      {
-        "name": "Impossible Magic",
-        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5173",
-        "page": 241
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "0868A8D8-5F59-5B75-894A-F0B8E2458094",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Arclord's Codex",
-    "slug": "arclord-s-codex-impossible-magic-equipment-equipment-5119",
-    "descr": "**Price** 38,000 gp\n\n**Bulk** L\n\n---\n\nThe techniques bound in the spellbooks of the Arclords of Nex are jealously guarded secrets, and an Arclord gives up their grimoire only under the direst of circumstances. These grimoires vary in appearance based on their owner’s taste, but all display the Arclords’ symbol of an eye within a triangle on the cover. Possession of an _Arclord’s codex_ signifies mastery of powerful magic, and anyone who steals such a tome is sure to find themself hunted across the world—or [the multiverse](/rule/the-multiverse-rules-2988), if necessary—by its owner.",
-    "data": {
-      "level": 19,
-      "rarity": "rare",
-      "traits": [
-        "grimoire",
-        "magical"
-      ],
-      "category": "other",
-      "price": "38,000 gp",
-      "bulk": "L",
-      "traitLinks": [
-        {
-          "label": "grimoire",
-          "slug": "grimoire"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "free",
-          "traits": [
-            "concentrate",
-            "spellshape"
-          ],
-          "name": "Third Eye Rejuvenation",
-          "text": "**Frequency** once per day; **Effect** If your next action is to Cast a prepared 10th-rank arcane spell, the magical energies reinvigorate your spellcasting. You regain access to two spells of 4th rank or lower or one spell of 5th rank or higher that you’ve prepared and already cast today.",
-          "effect": "If your next action is to Cast a prepared 10th-rank arcane spell, the magical energies reinvigorate your spellcasting. You regain access to two spells of 4th rank or lower or one spell of 5th rank or higher that you’ve prepared and already cast today.",
-          "description": "**Frequency** once per day"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "impossible-magic",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "equipment",
-      "grimoire",
-      "impossible-magic",
-      "magical",
-      "other",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Impossible Magic",
-        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5119",
-        "page": 228
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "9DBE970D-42E9-5F1B-B11A-67913E13023E",
     "kind": "Item",
     "system": "pf2e",
@@ -889,7 +751,7 @@
     "systemVersion": "1.2.10",
     "name": "Bane",
     "slug": "bane-impossible-magic-equipment-equipment-4986",
-    "descr": "**Price** 100 gp\n\n**Usage** etched onto a weapon\n\n---\n\nA _bane_ rune grants you improved understanding of creatures of a particular type, allowing you to deal more damage to those creatures. The crafter chooses [aberration](/trait/aberration), [animal](/trait/animal), [beast](/trait/beast), [celestial](/trait/celestial), [construct](/trait/construct), [dragon](/trait/dragon), [elemental](/trait/elemental), [fey](/trait/fey), [fiend](/trait/fiend), [giant](/trait/giant), [monitor](/trait/monitor), [ooze](/trait/ooze), or both [fungus](/trait/fungus) and [plant](/trait/plant). The weapon deals 1d6 additional damage of the weapon's damage type to creatures with the chosen trait or traits. The benefit doesn't apply against creatures of the chosen type disguised as other creatures. It's up to GM discretion whether the _bane_ rune applies against a creature disguised as a creature of the chosen type. The GM might allow _bane_ runes for other creature traits, such as [astral](/trait/astral), [demon](/trait/demon), [dream](/trait/dream), or [vampire](/trait/vampire). However, the [humanoid](/trait/humanoid) trait, the [undead](/trait/undead) trait, and the traits for specific types of humanoids (such as [elf](/ancestry/elf-player-core)) are never a valid option.",
+    "descr": "**Price** 100 gp\n\n**Usage** etched onto a weapon\n\n---\n\nA _bane_ rune grants you improved understanding of creatures of a particular type, allowing you to deal more damage to those creatures. The crafter chooses [aberration](/trait/aberration), [animal](/trait/animal), [beast](/trait/beast), celestial, [construct](/trait/construct), [dragon](/trait/dragon), [elemental](/trait/elemental), fey, fiend, [giant](/trait/giant), monitor, [ooze](/trait/ooze), or both [fungus](/trait/fungus) and [plant](/trait/plant). The weapon deals 1d6 additional damage of the weapon's damage type to creatures with the chosen trait or traits. The benefit doesn't apply against creatures of the chosen type disguised as other creatures. It's up to GM discretion whether the _bane_ rune applies against a creature disguised as a creature of the chosen type. The GM might allow _bane_ runes for other creature traits, such as [astral](/trait/astral), demon, dream, or [vampire](/trait/vampire). However, the [humanoid](/trait/humanoid) trait, the [undead](/trait/undead) trait, and the traits for specific types of humanoids (such as [elf](/ancestry/elf-player-core)) are never a valid option.",
     "data": {
       "level": 4,
       "rarity": "uncommon",
@@ -1994,7 +1856,7 @@
     "systemVersion": "1.2.10",
     "name": "Calligraphic Illumination",
     "slug": "calligraphic-illumination-impossible-magic-equipment-equipment-5124",
-    "descr": "**Price** 135 gp\n\n**Bulk** L\n\n---\n\nAn ever-shifting series of calligraphic runes scrawls across the pages of this leather-bound book, as if written by an unseen hand. _Calligraphic illuminations_ are sacred to the faith of [Irez](/deity/irez-lady-of-inscribed-wonder-divine-mysteries-deity-deity-472), Lady of Inscribed Wonder.",
+    "descr": "**Price** 135 gp\n\n**Bulk** L\n\n---\n\nAn ever-shifting series of calligraphic runes scrawls across the pages of this leather-bound book, as if written by an unseen hand.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -2059,7 +1921,7 @@
     "systemVersion": "1.2.10",
     "name": "Cantrip Deck",
     "slug": "cantrip-deck-impossible-magic-equipment-equipment-5140",
-    "descr": "**Usage** held in 1 hand\n\n---\n\nWorshippers of [Nethys](/deity/nethys-the-all-seeing-eye-divine-mysteries-deity-deity-288) discovered a way to bind cantrips into cards, making them accessible even to non-spellcasters. The deck contains thick parchment cards, each roughly half the size of a typical playing card. In precise, no-nonsense script, each card simply states the name of its cantrip.\n\n## Cantrip Deck (5-pack)\n\n**Price** 5 gp\n\n---\n\nThis pack contains 5 cards of a single common cantrip (such as _light_).\n\n## Full Pack\n\n**Price** 20 gp\n\n---\n\nThis pack contains 25 cards—one of each cantrip in _Player Core_.",
+    "descr": "**Usage** held in 1 hand\n\n---\n\nThe deck contains thick parchment cards, each roughly half the size of a typical playing card. In precise, no-nonsense script, each card simply states the name of its cantrip.\n\n## Cantrip Deck (5-pack)\n\n**Price** 5 gp\n\n---\n\nThis pack contains 5 cards of a single common cantrip (such as _light_).\n\n## Full Pack\n\n**Price** 20 gp\n\n---\n\nThis pack contains 25 cards—one of each cantrip in _Player Core_.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -2114,7 +1976,7 @@
     "systemVersion": "1.2.10",
     "name": "Cantrip Deck (5-pack)",
     "slug": "cantrip-deck-5-pack-impossible-magic-equipment-equipment-5140-4612",
-    "descr": "**Usage** held in 1 hand\n\n---\n\nWorshippers of [Nethys](/deity/nethys-the-all-seeing-eye-divine-mysteries-deity-deity-288) discovered a way to bind cantrips into cards, making them accessible even to non-spellcasters. The deck contains thick parchment cards, each roughly half the size of a typical playing card. In precise, no-nonsense script, each card simply states the name of its cantrip.\n\n## Cantrip Deck (5-pack)\n\n**Price** 5 gp\n\n---\n\nThis pack contains 5 cards of a single common cantrip (such as _light_).\n\n## Full Pack\n\n**Price** 20 gp\n\n---\n\nThis pack contains 25 cards—one of each cantrip in _Player Core_.",
+    "descr": "**Usage** held in 1 hand\n\n---\n\nThe deck contains thick parchment cards, each roughly half the size of a typical playing card. In precise, no-nonsense script, each card simply states the name of its cantrip.\n\n## Cantrip Deck (5-pack)\n\n**Price** 5 gp\n\n---\n\nThis pack contains 5 cards of a single common cantrip (such as _light_).\n\n## Full Pack\n\n**Price** 20 gp\n\n---\n\nThis pack contains 25 cards—one of each cantrip in _Player Core_.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -4312,7 +4174,7 @@
     "systemVersion": "1.2.10",
     "name": "Dimensional Knot",
     "slug": "dimensional-knot-impossible-magic-equipment-equipment-5048",
-    "descr": "**Price** 60 gp\n\n**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\n[Shelynites](/deity/shelyn-the-eternal-rose-divine-mysteries-deity-deity-293) originally crafted this complex knot of vibrant string for bracelets meant to tie the destinies of two people together. Now, however, spellcasters of all religions use them to enhance their capacity with teleportation magic. Adding this catalyst to a 4th-rank _[_translocate_](/spell/translocate-player-core)_ spell allows you to bring a single willing adjacent creature along with you; however, the teleportation is somewhat disorienting for them, causing them to become [stunned](/condition/stunned-player-core) 1.",
+    "descr": "**Price** 60 gp\n\n**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nAdding this catalyst to a 4th-rank _[_translocate_](/spell/translocate-player-core)_ spell allows you to bring a single willing adjacent creature along with you; however, the teleportation is somewhat disorienting for them, causing them to become [stunned](/condition/stunned-player-core) 1.",
     "data": {
       "level": 7,
       "rarity": "common",
@@ -4679,7 +4541,7 @@
     "systemVersion": "1.2.10",
     "name": "Dreamer's Butterfly",
     "slug": "dreamer-s-butterfly-impossible-magic-equipment-equipment-5176",
-    "descr": "**Price** 150 gp\n\n**Usage** tattooed on the body\n\n---\n\nThese twin tattoos, each depicting the ornate wing of a butterfly or moth, are usually placed upon your palms or wrists. While sleeping, this tattoo crafts lucid dreams that don’t disturb your rest; However, when danger arises, these dreams shift to alert you to trouble and shroud you in camouflaging dream-stuff. As a result, you do not take any penalty to [Perception](/rule/perception-rules-2040) checks when asleep. When asleep, you also gain a +2 circumstance to your Will saves against effects with the [dream](/trait/dream) or [sleep](/trait/sleep) traits.",
+    "descr": "**Price** 150 gp\n\n**Usage** tattooed on the body\n\n---\n\nThese twin tattoos, each depicting the ornate wing of a butterfly or moth, are usually placed upon your palms or wrists. While sleeping, this tattoo crafts lucid dreams that don’t disturb your rest; However, when danger arises, these dreams shift to alert you to trouble and shroud you in camouflaging dream-stuff. As a result, you do not take any penalty to [Perception](/rule/perception-rules-2040) checks when asleep. When asleep, you also gain a +2 circumstance to your Will saves against effects with the dream or [sleep](/trait/sleep) traits.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -5652,7 +5514,7 @@
     "systemVersion": "1.2.10",
     "name": "Fey Staff",
     "slug": "fey-staff-impossible-magic-equipment-equipment-5165",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** 1\n\n---\n\nVines twine around this wooden staff, carved with silhouettes of pixies and nymphs. Some _fey staves_ have the symbol of an Eldest inlaid in silver on their surfaces. While wielding the staff, you gain a +2 circumstance bonus to Deception and Diplomacy checks against creatures with the [fey](/trait/fey) trait.\n\n## Fey Staff\n\n**Price** 225 gp\n\n---\n\n- **Cantrip** [_detect magic_](/spell/detect-magic-player-core)\n- **1st** [_charm_](/spell/charm-player-core), [_summon fey_](/spell/summon-fey-player-core)\n- **2nd** [_entangling flora_](/spell/entangling-flora-player-core), [_mist_](/spell/mist-player-core), _summon fey_\n\n## Greater Fey Staff\n\n**Price** 860 gp\n\n---\n\n- **3rd** [_speak with plants_](/spell/speak-with-plants-player-core), _summon fey_, [_threefold aspect_](/spell/threefold-aspect-player-core-2)\n- **4th** [_bestial curse_](/spell/bestial-curse-player-core-2), [_fey form_](/spell/fey-form-impossible-magic-spell-spell-2702), _summon fey_\n\n## Major Fey Staff\n\n**Price** 3,850 gp\n\n---\n\n- **5th** [_incarnate faerie revelers_](/spell/incarnate-faerie-revelers-impossible-magic-spell-spell-2740), _summon fey_, [_tree of life and death_](/spell/tree-of-life-and-death-impossible-magic-spell-spell-2851)\n- **6th** _summon fey_, [_tree of seasons_](/spell/tree-of-seasons-player-core)",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** 1\n\n---\n\nVines twine around this wooden staff, carved with silhouettes of pixies and nymphs. While wielding the staff, you gain a +2 circumstance bonus to Deception and Diplomacy checks against creatures with the fey trait.\n\n## Fey Staff\n\n**Price** 225 gp\n\n---\n\n- **Cantrip** [_detect magic_](/spell/detect-magic-player-core)\n- **1st** [_charm_](/spell/charm-player-core), [_summon fey_](/spell/summon-fey-player-core)\n- **2nd** [_entangling flora_](/spell/entangling-flora-player-core), [_mist_](/spell/mist-player-core), _summon fey_\n\n## Greater Fey Staff\n\n**Price** 860 gp\n\n---\n\n- **3rd** [_speak with plants_](/spell/speak-with-plants-player-core), _summon fey_, [_threefold aspect_](/spell/threefold-aspect-player-core-2)\n- **4th** [_bestial curse_](/spell/bestial-curse-player-core-2), [_fey form_](/spell/fey-form-impossible-magic-spell-spell-2702), _summon fey_\n\n## Major Fey Staff\n\n**Price** 3,850 gp\n\n---\n\n- **5th** [_incarnate faerie revelers_](/spell/incarnate-faerie-revelers-impossible-magic-spell-spell-2740), _summon fey_, [_tree of life and death_](/spell/tree-of-life-and-death-impossible-magic-spell-spell-2851)\n- **6th** _summon fey_, [_tree of seasons_](/spell/tree-of-seasons-player-core)",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -5711,7 +5573,7 @@
     "systemVersion": "1.2.10",
     "name": "Fey Staff",
     "slug": "fey-staff-impossible-magic-equipment-equipment-5165-4663",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** 1\n\n---\n\nVines twine around this wooden staff, carved with silhouettes of pixies and nymphs. Some _fey staves_ have the symbol of an Eldest inlaid in silver on their surfaces. While wielding the staff, you gain a +2 circumstance bonus to Deception and Diplomacy checks against creatures with the [fey](/trait/fey) trait.\n\n## Fey Staff\n\n**Price** 225 gp\n\n---\n\n- **Cantrip** [_detect magic_](/spell/detect-magic-player-core)\n- **1st** [_charm_](/spell/charm-player-core), [_summon fey_](/spell/summon-fey-player-core)\n- **2nd** [_entangling flora_](/spell/entangling-flora-player-core), [_mist_](/spell/mist-player-core), _summon fey_\n\n## Greater Fey Staff\n\n**Price** 860 gp\n\n---\n\n- **3rd** [_speak with plants_](/spell/speak-with-plants-player-core), _summon fey_, [_threefold aspect_](/spell/threefold-aspect-player-core-2)\n- **4th** [_bestial curse_](/spell/bestial-curse-player-core-2), [_fey form_](/spell/fey-form-impossible-magic-spell-spell-2702), _summon fey_\n\n## Major Fey Staff\n\n**Price** 3,850 gp\n\n---\n\n- **5th** [_incarnate faerie revelers_](/spell/incarnate-faerie-revelers-impossible-magic-spell-spell-2740), _summon fey_, [_tree of life and death_](/spell/tree-of-life-and-death-impossible-magic-spell-spell-2851)\n- **6th** _summon fey_, [_tree of seasons_](/spell/tree-of-seasons-player-core)",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** 1\n\n---\n\nVines twine around this wooden staff, carved with silhouettes of pixies and nymphs. While wielding the staff, you gain a +2 circumstance bonus to Deception and Diplomacy checks against creatures with the fey trait.\n\n## Fey Staff\n\n**Price** 225 gp\n\n---\n\n- **Cantrip** [_detect magic_](/spell/detect-magic-player-core)\n- **1st** [_charm_](/spell/charm-player-core), [_summon fey_](/spell/summon-fey-player-core)\n- **2nd** [_entangling flora_](/spell/entangling-flora-player-core), [_mist_](/spell/mist-player-core), _summon fey_\n\n## Greater Fey Staff\n\n**Price** 860 gp\n\n---\n\n- **3rd** [_speak with plants_](/spell/speak-with-plants-player-core), _summon fey_, [_threefold aspect_](/spell/threefold-aspect-player-core-2)\n- **4th** [_bestial curse_](/spell/bestial-curse-player-core-2), [_fey form_](/spell/fey-form-impossible-magic-spell-spell-2702), _summon fey_\n\n## Major Fey Staff\n\n**Price** 3,850 gp\n\n---\n\n- **5th** [_incarnate faerie revelers_](/spell/incarnate-faerie-revelers-impossible-magic-spell-spell-2740), _summon fey_, [_tree of life and death_](/spell/tree-of-life-and-death-impossible-magic-spell-spell-2851)\n- **6th** _summon fey_, [_tree of seasons_](/spell/tree-of-seasons-player-core)",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -5770,7 +5632,7 @@
     "systemVersion": "1.2.10",
     "name": "Fiend Warding Tattoo",
     "slug": "fiend-warding-tattoo-impossible-magic-equipment-equipment-5181-4686",
-    "descr": "**Usage** tattooed on the body\n\n---\n\nMany cultures of Golarion have a tattoo that is believed to turn away harm. As such, _warding tattoos_ often resemble whichever dangers are most common to the culture, such as a wild beast in the forests of Kyonin, a whirlpool in the high seas of the Shackles, or the stylized face of a demon in the Sarkoris Scar.\n\n## Warding Tattoo\n\n**Price** 140 gp\n\n## Trail Warding Tattoo\n\n**Price** 250 gp\n\n---\n\nYou gain resistance 2 to damage from hazardous terrain and environmental hazards at all times, which increases to 5 when the tattoo is activated.\n\n## Wave Warding Tattoo\n\n**Price** 220 gp\n\n---\n\nIn addition to the normal triggers, you can activate the tattoo when you enter an environment where you can’t breathe. When you activate the tattoo, it casts _air bubble_ on you, in addition to the other effects.\n\n## Fiend Warding Tattoo\n\nUncommon\n\n**Price** 300 gp\n\n---\n\nYou gain resistance 2 to spells cast by fiends and magical attacks by fiends at all times, which increases to 5 when the tattoo is activated.",
+    "descr": "**Usage** tattooed on the body\n\n---\n\n## Warding Tattoo\n\n**Price** 140 gp\n\n## Trail Warding Tattoo\n\n**Price** 250 gp\n\n---\n\nYou gain resistance 2 to damage from hazardous terrain and environmental hazards at all times, which increases to 5 when the tattoo is activated.\n\n## Wave Warding Tattoo\n\n**Price** 220 gp\n\n---\n\nIn addition to the normal triggers, you can activate the tattoo when you enter an environment where you can’t breathe. When you activate the tattoo, it casts _air bubble_ on you, in addition to the other effects.\n\n## Fiend Warding Tattoo\n\nUncommon\n\n**Price** 300 gp\n\n---\n\nYou gain resistance 2 to spells cast by fiends and magical attacks by fiends at all times, which increases to 5 when the tattoo is activated.",
     "data": {
       "level": 7,
       "rarity": "uncommon",
@@ -6562,7 +6424,7 @@
     "systemVersion": "1.2.10",
     "name": "Full Pack",
     "slug": "full-pack-impossible-magic-equipment-equipment-5140-4613",
-    "descr": "**Usage** held in 1 hand\n\n---\n\nWorshippers of [Nethys](/deity/nethys-the-all-seeing-eye-divine-mysteries-deity-deity-288) discovered a way to bind cantrips into cards, making them accessible even to non-spellcasters. The deck contains thick parchment cards, each roughly half the size of a typical playing card. In precise, no-nonsense script, each card simply states the name of its cantrip.\n\n## Cantrip Deck (5-pack)\n\n**Price** 5 gp\n\n---\n\nThis pack contains 5 cards of a single common cantrip (such as _light_).\n\n## Full Pack\n\n**Price** 20 gp\n\n---\n\nThis pack contains 25 cards—one of each cantrip in _Player Core_.",
+    "descr": "**Usage** held in 1 hand\n\n---\n\nThe deck contains thick parchment cards, each roughly half the size of a typical playing card. In precise, no-nonsense script, each card simply states the name of its cantrip.\n\n## Cantrip Deck (5-pack)\n\n**Price** 5 gp\n\n---\n\nThis pack contains 5 cards of a single common cantrip (such as _light_).\n\n## Full Pack\n\n**Price** 20 gp\n\n---\n\nThis pack contains 25 cards—one of each cantrip in _Player Core_.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -6675,7 +6537,7 @@
     "systemVersion": "1.2.10",
     "name": "Fulu of Concealment",
     "slug": "fulu-of-concealment-impossible-magic-equipment-equipment-5073",
-    "descr": "**Price** 40 gp\n\n**Duration** 1 hour\n\n**Usage** affixed to the ground in four spaces along a 10-foot radius circle\n\n---\n\nThis fulu comes in four pieces, one placed in each cardinal direction. Choose one of the following traits when Activating the fulus: [animal](/trait/animal), [beast](/trait/beast), [celestial](/trait/celestial), [fey](/trait/fey), [fiend](/trait/fiend), [humanoid](/trait/humanoid), [monitor](/trait/monitor), [plant](/trait/plant), or [undead](/trait/undead). Those within the fulus’ circle upon activation (including the fulus themselves) gain the effects of _[_shared invisibility_](/spell/shared-invisibility-player-core-2)_, except that the area is the fulus’ circle instead of an [emanation](/rule/emanation-rules-2387) and the invisibility is only effective against creatures with the chosen trait. If any of the fulus are moved or destroyed after activation, the effect ends.",
+    "descr": "**Price** 40 gp\n\n**Duration** 1 hour\n\n**Usage** affixed to the ground in four spaces along a 10-foot radius circle\n\n---\n\nThis fulu comes in four pieces, one placed in each cardinal direction. Choose one of the following traits when Activating the fulus: [animal](/trait/animal), [beast](/trait/beast), celestial, fey, fiend, [humanoid](/trait/humanoid), monitor, [plant](/trait/plant), or [undead](/trait/undead). Those within the fulus’ circle upon activation (including the fulus themselves) gain the effects of _[_shared invisibility_](/spell/shared-invisibility-player-core-2)_, except that the area is the fulus’ circle instead of an [emanation](/rule/emanation-rules-2387) and the invisibility is only effective against creatures with the chosen trait. If any of the fulus are moved or destroyed after activation, the effect ends.",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -7281,7 +7143,7 @@
         },
         {
           "label": "shadow",
-          "slug": "shadow"
+          "slug": ""
         }
       ],
       "activations": [
@@ -7390,7 +7252,7 @@
     "systemVersion": "1.2.10",
     "name": "Golden-Souled Yang Na",
     "slug": "golden-souled-yang-na-impossible-magic-equipment-equipment-5178",
-    "descr": "**Price** 900 gp\n\n**Usage** tattooed on the body\n\n---\n\nThe traditions of these large tattoos, often stretching over the back or shoulders, have been passed from Tang Mai’s tree-keeping priests to their students across Tian Xia.",
+    "descr": "**Price** 900 gp\n\n**Usage** tattooed on the body\n\n**Prerequisites** worshipper of a [deity](/rule/deity-rules-2048) or [pantheon](/rule/pantheons-rules-2978)",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -7423,9 +7285,9 @@
             "concentrate"
           ],
           "name": "Soul Blessing",
-          "text": "**Frequency** once per day; **Trigger** You take an action with the rage, stance, or [tandem](/trait/tandem) trait; **Effect** The tattoo purifies your mind and body, reducing your [clumsy](/condition/clumsy-player-core), [enfeebled](/condition/enfeebled-player-core), [frightened](/condition/frightened-player-core), or [stupefied](/condition/stupefied-player-core) condition by 1.\n\n---\n\n**Special** While you are under the effect of [Rage](/action/rage-player-core-2), the Soul Blessing action gains the [rage](/trait/rage) trait.",
+          "text": "**Frequency** once per day; **Trigger** You take an action with the rage, [stance](/trait/stance), or [tandem](/trait/tandem) trait; **Effect** The tattoo purifies your mind and body, reducing your [clumsy](/condition/clumsy-player-core), [enfeebled](/condition/enfeebled-player-core), [frightened](/condition/frightened-player-core), or [stupefied](/condition/stupefied-player-core) condition by 1.\n\n---\n\n**Special** While you are under the effect of [Rage](/action/rage-player-core-2), the Soul Blessing action gains the [rage](/trait/rage) trait.",
           "effect": "The tattoo purifies your mind and body, reducing your [clumsy](/condition/clumsy-player-core), [enfeebled](/condition/enfeebled-player-core), [frightened](/condition/frightened-player-core), or [stupefied](/condition/stupefied-player-core) condition by 1.\n\n---\n\n**Special** While you are under the effect of [Rage](/action/rage-player-core-2), the Soul Blessing action gains the [rage](/trait/rage) trait.",
-          "trigger": "You take an action with the rage, stance, or [tandem](/trait/tandem) trait",
+          "trigger": "You take an action with the rage, [stance](/trait/stance), or [tandem](/trait/tandem) trait",
           "triggerBeforeDescription": false,
           "description": "**Frequency** once per day"
         }
@@ -8844,7 +8706,7 @@
     "systemVersion": "1.2.10",
     "name": "Greater Fey Staff",
     "slug": "greater-fey-staff-impossible-magic-equipment-equipment-5165-4664",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** 1\n\n---\n\nVines twine around this wooden staff, carved with silhouettes of pixies and nymphs. Some _fey staves_ have the symbol of an Eldest inlaid in silver on their surfaces. While wielding the staff, you gain a +2 circumstance bonus to Deception and Diplomacy checks against creatures with the [fey](/trait/fey) trait.\n\n## Fey Staff\n\n**Price** 225 gp\n\n---\n\n- **Cantrip** [_detect magic_](/spell/detect-magic-player-core)\n- **1st** [_charm_](/spell/charm-player-core), [_summon fey_](/spell/summon-fey-player-core)\n- **2nd** [_entangling flora_](/spell/entangling-flora-player-core), [_mist_](/spell/mist-player-core), _summon fey_\n\n## Greater Fey Staff\n\n**Price** 860 gp\n\n---\n\n- **3rd** [_speak with plants_](/spell/speak-with-plants-player-core), _summon fey_, [_threefold aspect_](/spell/threefold-aspect-player-core-2)\n- **4th** [_bestial curse_](/spell/bestial-curse-player-core-2), [_fey form_](/spell/fey-form-impossible-magic-spell-spell-2702), _summon fey_\n\n## Major Fey Staff\n\n**Price** 3,850 gp\n\n---\n\n- **5th** [_incarnate faerie revelers_](/spell/incarnate-faerie-revelers-impossible-magic-spell-spell-2740), _summon fey_, [_tree of life and death_](/spell/tree-of-life-and-death-impossible-magic-spell-spell-2851)\n- **6th** _summon fey_, [_tree of seasons_](/spell/tree-of-seasons-player-core)",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** 1\n\n---\n\nVines twine around this wooden staff, carved with silhouettes of pixies and nymphs. While wielding the staff, you gain a +2 circumstance bonus to Deception and Diplomacy checks against creatures with the fey trait.\n\n## Fey Staff\n\n**Price** 225 gp\n\n---\n\n- **Cantrip** [_detect magic_](/spell/detect-magic-player-core)\n- **1st** [_charm_](/spell/charm-player-core), [_summon fey_](/spell/summon-fey-player-core)\n- **2nd** [_entangling flora_](/spell/entangling-flora-player-core), [_mist_](/spell/mist-player-core), _summon fey_\n\n## Greater Fey Staff\n\n**Price** 860 gp\n\n---\n\n- **3rd** [_speak with plants_](/spell/speak-with-plants-player-core), _summon fey_, [_threefold aspect_](/spell/threefold-aspect-player-core-2)\n- **4th** [_bestial curse_](/spell/bestial-curse-player-core-2), [_fey form_](/spell/fey-form-impossible-magic-spell-spell-2702), _summon fey_\n\n## Major Fey Staff\n\n**Price** 3,850 gp\n\n---\n\n- **5th** [_incarnate faerie revelers_](/spell/incarnate-faerie-revelers-impossible-magic-spell-spell-2740), _summon fey_, [_tree of life and death_](/spell/tree-of-life-and-death-impossible-magic-spell-spell-2851)\n- **6th** _summon fey_, [_tree of seasons_](/spell/tree-of-seasons-player-core)",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -9443,7 +9305,7 @@
     "systemVersion": "1.2.10",
     "name": "Greater Ice Gliders",
     "slug": "greater-ice-gliders-impossible-magic-equipment-equipment-5187-4690",
-    "descr": "**Usage** worn shoes\n\n**Bulk** L\n\n---\n\nThese ornately embroidered boots are crafted by Varki artisans to help their hunters and warriors as they cross back and forth over the snow and ice of their homelands. Empowered by the magic woven into them, these boots enable their wearer to ignore any uneven ground or [difficult terrain](/rule/difficult-terrain-rules-2366) caused by snow and ice. Additionally, while [Striding](/action/stride-player-core) on ice, you can move 10 feet for every 5 feet of movement you spend, as icy blades grow from the boots.\n\n## Ice Gliders\n\n**Price** 550 gp\n\n## Greater Ice Gliders\n\n**Price** 3,250 gp\n\n---\n\nThe gliders create a 15-foot emanation of ice when activated.",
+    "descr": "**Usage** worn shoes\n\n**Bulk** L\n\n---\n\nEmpowered by the magic woven into them, these boots enable their wearer to ignore any uneven ground or [difficult terrain](/rule/difficult-terrain-rules-2366) caused by snow and ice. Additionally, while [Striding](/action/stride-player-core) on ice, you can move 10 feet for every 5 feet of movement you spend, as icy blades grow from the boots.",
     "data": {
       "level": 13,
       "rarity": "common",
@@ -9472,8 +9334,8 @@
             "concentrate"
           ],
           "name": "Rough Ice",
-          "text": "**Frequency** once per day; **Effect** You stomp your foot on the ground, creating a 10-foot [emanation](/rule/emanation-rules-2387) of jagged ice on the ground that lasts for 1 minute before melting. This ice is difficult terrain.",
-          "effect": "You stomp your foot on the ground, creating a 10-foot [emanation](/rule/emanation-rules-2387) of jagged ice on the ground that lasts for 1 minute before melting. This ice is difficult terrain.",
+          "text": "**Frequency** once per day; **Effect** You stomp your foot on the ground, creating a 15-foot [emanation](/rule/emanation-rules-2387) of jagged ice on the ground that lasts for 1 minute before melting. This ice is difficult terrain.",
+          "effect": "You stomp your foot on the ground, creating a 15-foot [emanation](/rule/emanation-rules-2387) of jagged ice on the ground that lasts for 1 minute before melting. This ice is difficult terrain.",
           "description": "**Frequency** once per day"
         }
       ]
@@ -10555,7 +10417,7 @@
     "systemVersion": "1.2.10",
     "name": "Greater Staff Of Encroaching Shadows",
     "slug": "greater-staff-of-encroaching-shadows-impossible-magic-equipment-equipment-5168-4669",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** 1\n\n---\n\nThis obsidian staff is as black as ink, and tendrils of shadow writhe around it. While wielding this staff, you gain a +2 circumstance bonus to Stealth checks while in [dim light](/rule/dim-light-rules-2403) or [darkness](/rule/darkness-rules-2404).\n\n## Staff Of Encroaching Shadows\n\n**Price** 230 gp\n\n---\n\n- **1st** [_grim tendrils_](/spell/grim-tendrils-player-core)\n- **2nd** [_darkness_](/spell/darkness-player-core), [_darkvision_](/spell/darkvision-player-core), [_feral shades_](/spell/feral-shades-impossible-magic-spell-spell-2700)\n\n## Greater Staff Of Encroaching Shadows\n\n**Price** 900 gp\n\n---\n\n- **3rd** [_blindness_](/spell/blindness-player-core), [_shadow projectile_](/spell/shadow-projectile-impossible-magic-spell-spell-2812)\n- **4th** _darkness_, _darkvision_, [_incarnate shadow minuet_](/spell/incarnate-shadow-minuet-impossible-magic-spell-spell-2742)\n\n## Major Staff Of Encroaching Shadows\n\n**Price** 9,100 gp\n\n---\n\n- **5th** _shadow projectile_, [_slither_](/spell/slither-player-core), [_umbral journey_](/spell/umbral-journey-player-core)\n- **6th** [_shadow blast_](/spell/shadow-blast-player-core)\n- **7th** _incarnate shadow minuet_, [_shadow raid_](/spell/shadow-raid-impossible-magic-spell-spell-2813)",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** 1\n\n---\n\nThis obsidian staff is as black as ink, and tendrils of shadow writhe around it. While wielding this staff, you gain a +2 circumstance bonus to Stealth checks while in [dim light](/rule/dim-light-rules-2403) or [darkness](/rule/darkness-rules-2404).\n\n## Staff Of Encroaching Shadows\n\n**Price** 230 gp\n\n---\n\n- **1st** [_grim tendrils_](/spell/grim-tendrils-player-core)\n- **2nd** [_darkness_](/spell/darkness-player-core), [_darkvision_](/spell/darkvision-player-core), [_feral shades_](/spell/feral-shades-impossible-magic-spell-spell-2700)\n\n## Greater Staff Of Encroaching Shadows\n\n**Price** 900 gp\n\n---\n\n- **3rd** [_blindness_](/spell/blindness-player-core), [_shadow projectile_](/spell/shadow-projectile-impossible-magic-spell-spell-2812)\n- **4th** _darkness_, _darkvision_, [_incarnate shadow minuet_](/spell/incarnate-shadow-minuet-impossible-magic-spell-spell-2742)\n\n## Major Staff Of Encroaching Shadows\n\n**Price** 9,100 gp\n\n---\n\n- **5th** _shadow projectile_, [_slither_](/spell/slither-player-core), _umbral journey_\n- **6th** [_shadow blast_](/spell/shadow-blast-player-core)\n- **7th** _incarnate shadow minuet_, [_shadow raid_](/spell/shadow-raid-impossible-magic-spell-spell-2813)",
     "data": {
       "level": 10,
       "rarity": "uncommon",
@@ -11874,69 +11736,6 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "87FC231E-3449-5412-B0DE-B005417E050E",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Hundred-Moth Caress",
-    "slug": "hundred-moth-caress-impossible-magic-equipment-equipment-5020",
-    "descr": "**Price** 475 gp\n\n**Usage** held in 2 hands\n\n**Bulk** 2\n\n**Base Weapon** [Scythe](/item/scythe-player-core)\n\n---\n\nThis _+1 striking scythe_’s handles are made from a dull gray wood of bone-like consistency, and when you slice with it, a fluttering gust of hundreds of moths’ wingbeats fills the air. If you’re a devotee of Urgathoa, you can use this scythe as a divine locus, and with every Strike, it exudes a pallid cloud of powdery dust.",
-    "data": {
-      "level": 8,
-      "rarity": "common",
-      "traits": [
-        "divine"
-      ],
-      "category": "weapon",
-      "price": "475 gp",
-      "usage": "held in 2 hands",
-      "bulk": "2",
-      "traitLinks": [
-        {
-          "label": "divine",
-          "slug": "divine"
-        }
-      ],
-      "activations": [
-        {
-          "actions": "free",
-          "traits": [
-            "concentrate",
-            "manipulate",
-            "spellshape",
-            "void"
-          ],
-          "name": "Pallid Reaping",
-          "text": "**Frequency** once per round; **Effect** You deal 1d10 void damage to yourself. This damage ignores all resistances and immunities, and you take it even if you would be healed by void effects. If your next action is to Strike with the scythe or to Cast a Spell with the disease or [void](/trait/void) trait, that Strike or spell deals additional void damage equal to the damage you took.",
-          "effect": "You deal 1d10 void damage to yourself. This damage ignores all resistances and immunities, and you take it even if you would be healed by void effects. If your next action is to Strike with the scythe or to Cast a Spell with the disease or [void](/trait/void) trait, that Strike or spell deals additional void damage equal to the damage you took.",
-          "description": "**Frequency** once per round"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "impossible-magic",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "divine",
-      "equipment",
-      "impossible-magic",
-      "remaster",
-      "weapon"
-    ],
-    "sources": [
-      {
-        "name": "Impossible Magic",
-        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5020",
-        "page": 209
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "FA4E752C-2766-579F-BF8B-90DA682D1CFF",
     "kind": "Item",
     "system": "pf2e",
@@ -12069,7 +11868,7 @@
     "systemVersion": "1.2.10",
     "name": "Ice Gliders",
     "slug": "ice-gliders-impossible-magic-equipment-equipment-5187",
-    "descr": "**Usage** worn shoes\n\n**Bulk** L\n\n---\n\nThese ornately embroidered boots are crafted by Varki artisans to help their hunters and warriors as they cross back and forth over the snow and ice of their homelands. Empowered by the magic woven into them, these boots enable their wearer to ignore any uneven ground or [difficult terrain](/rule/difficult-terrain-rules-2366) caused by snow and ice. Additionally, while [Striding](/action/stride-player-core) on ice, you can move 10 feet for every 5 feet of movement you spend, as icy blades grow from the boots.\n\n## Ice Gliders\n\n**Price** 550 gp\n\n## Greater Ice Gliders\n\n**Price** 3,250 gp\n\n---\n\nThe gliders create a 15-foot emanation of ice when activated.",
+    "descr": "**Usage** worn shoes\n\n**Bulk** L\n\n---\n\nEmpowered by the magic woven into them, these boots enable their wearer to ignore any uneven ground or [difficult terrain](/rule/difficult-terrain-rules-2366) caused by snow and ice. Additionally, while [Striding](/action/stride-player-core) on ice, you can move 10 feet for every 5 feet of movement you spend, as icy blades grow from the boots.\n\n## Ice Gliders\n\n**Price** 550 gp\n\n## Greater Ice Gliders\n\n**Price** 3,250 gp\n\n---\n\nThe gliders create a 15-foot emanation of ice when activated.",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -12135,7 +11934,7 @@
     "systemVersion": "1.2.10",
     "name": "Ice Gliders",
     "slug": "ice-gliders-impossible-magic-equipment-equipment-5187-4689",
-    "descr": "**Usage** worn shoes\n\n**Bulk** L\n\n---\n\nThese ornately embroidered boots are crafted by Varki artisans to help their hunters and warriors as they cross back and forth over the snow and ice of their homelands. Empowered by the magic woven into them, these boots enable their wearer to ignore any uneven ground or [difficult terrain](/rule/difficult-terrain-rules-2366) caused by snow and ice. Additionally, while [Striding](/action/stride-player-core) on ice, you can move 10 feet for every 5 feet of movement you spend, as icy blades grow from the boots.\n\n## Ice Gliders\n\n**Price** 550 gp\n\n## Greater Ice Gliders\n\n**Price** 3,250 gp\n\n---\n\nThe gliders create a 15-foot emanation of ice when activated.",
+    "descr": "**Usage** worn shoes\n\n**Bulk** L\n\n---\n\nEmpowered by the magic woven into them, these boots enable their wearer to ignore any uneven ground or [difficult terrain](/rule/difficult-terrain-rules-2366) caused by snow and ice. Additionally, while [Striding](/action/stride-player-core) on ice, you can move 10 feet for every 5 feet of movement you spend, as icy blades grow from the boots.",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -13935,7 +13734,7 @@
     "systemVersion": "1.2.10",
     "name": "Major Fey Staff",
     "slug": "major-fey-staff-impossible-magic-equipment-equipment-5165-4665",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** 1\n\n---\n\nVines twine around this wooden staff, carved with silhouettes of pixies and nymphs. Some _fey staves_ have the symbol of an Eldest inlaid in silver on their surfaces. While wielding the staff, you gain a +2 circumstance bonus to Deception and Diplomacy checks against creatures with the [fey](/trait/fey) trait.\n\n## Fey Staff\n\n**Price** 225 gp\n\n---\n\n- **Cantrip** [_detect magic_](/spell/detect-magic-player-core)\n- **1st** [_charm_](/spell/charm-player-core), [_summon fey_](/spell/summon-fey-player-core)\n- **2nd** [_entangling flora_](/spell/entangling-flora-player-core), [_mist_](/spell/mist-player-core), _summon fey_\n\n## Greater Fey Staff\n\n**Price** 860 gp\n\n---\n\n- **3rd** [_speak with plants_](/spell/speak-with-plants-player-core), _summon fey_, [_threefold aspect_](/spell/threefold-aspect-player-core-2)\n- **4th** [_bestial curse_](/spell/bestial-curse-player-core-2), [_fey form_](/spell/fey-form-impossible-magic-spell-spell-2702), _summon fey_\n\n## Major Fey Staff\n\n**Price** 3,850 gp\n\n---\n\n- **5th** [_incarnate faerie revelers_](/spell/incarnate-faerie-revelers-impossible-magic-spell-spell-2740), _summon fey_, [_tree of life and death_](/spell/tree-of-life-and-death-impossible-magic-spell-spell-2851)\n- **6th** _summon fey_, [_tree of seasons_](/spell/tree-of-seasons-player-core)",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** 1\n\n---\n\nVines twine around this wooden staff, carved with silhouettes of pixies and nymphs. While wielding the staff, you gain a +2 circumstance bonus to Deception and Diplomacy checks against creatures with the fey trait.\n\n## Fey Staff\n\n**Price** 225 gp\n\n---\n\n- **Cantrip** [_detect magic_](/spell/detect-magic-player-core)\n- **1st** [_charm_](/spell/charm-player-core), [_summon fey_](/spell/summon-fey-player-core)\n- **2nd** [_entangling flora_](/spell/entangling-flora-player-core), [_mist_](/spell/mist-player-core), _summon fey_\n\n## Greater Fey Staff\n\n**Price** 860 gp\n\n---\n\n- **3rd** [_speak with plants_](/spell/speak-with-plants-player-core), _summon fey_, [_threefold aspect_](/spell/threefold-aspect-player-core-2)\n- **4th** [_bestial curse_](/spell/bestial-curse-player-core-2), [_fey form_](/spell/fey-form-impossible-magic-spell-spell-2702), _summon fey_\n\n## Major Fey Staff\n\n**Price** 3,850 gp\n\n---\n\n- **5th** [_incarnate faerie revelers_](/spell/incarnate-faerie-revelers-impossible-magic-spell-spell-2740), _summon fey_, [_tree of life and death_](/spell/tree-of-life-and-death-impossible-magic-spell-spell-2851)\n- **6th** _summon fey_, [_tree of seasons_](/spell/tree-of-seasons-player-core)",
     "data": {
       "level": 14,
       "rarity": "common",
@@ -14903,7 +14702,7 @@
     "systemVersion": "1.2.10",
     "name": "Major Staff Of Encroaching Shadows",
     "slug": "major-staff-of-encroaching-shadows-impossible-magic-equipment-equipment-5168-4670",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** 1\n\n---\n\nThis obsidian staff is as black as ink, and tendrils of shadow writhe around it. While wielding this staff, you gain a +2 circumstance bonus to Stealth checks while in [dim light](/rule/dim-light-rules-2403) or [darkness](/rule/darkness-rules-2404).\n\n## Staff Of Encroaching Shadows\n\n**Price** 230 gp\n\n---\n\n- **1st** [_grim tendrils_](/spell/grim-tendrils-player-core)\n- **2nd** [_darkness_](/spell/darkness-player-core), [_darkvision_](/spell/darkvision-player-core), [_feral shades_](/spell/feral-shades-impossible-magic-spell-spell-2700)\n\n## Greater Staff Of Encroaching Shadows\n\n**Price** 900 gp\n\n---\n\n- **3rd** [_blindness_](/spell/blindness-player-core), [_shadow projectile_](/spell/shadow-projectile-impossible-magic-spell-spell-2812)\n- **4th** _darkness_, _darkvision_, [_incarnate shadow minuet_](/spell/incarnate-shadow-minuet-impossible-magic-spell-spell-2742)\n\n## Major Staff Of Encroaching Shadows\n\n**Price** 9,100 gp\n\n---\n\n- **5th** _shadow projectile_, [_slither_](/spell/slither-player-core), [_umbral journey_](/spell/umbral-journey-player-core)\n- **6th** [_shadow blast_](/spell/shadow-blast-player-core)\n- **7th** _incarnate shadow minuet_, [_shadow raid_](/spell/shadow-raid-impossible-magic-spell-spell-2813)",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** 1\n\n---\n\nThis obsidian staff is as black as ink, and tendrils of shadow writhe around it. While wielding this staff, you gain a +2 circumstance bonus to Stealth checks while in [dim light](/rule/dim-light-rules-2403) or [darkness](/rule/darkness-rules-2404).\n\n## Staff Of Encroaching Shadows\n\n**Price** 230 gp\n\n---\n\n- **1st** [_grim tendrils_](/spell/grim-tendrils-player-core)\n- **2nd** [_darkness_](/spell/darkness-player-core), [_darkvision_](/spell/darkvision-player-core), [_feral shades_](/spell/feral-shades-impossible-magic-spell-spell-2700)\n\n## Greater Staff Of Encroaching Shadows\n\n**Price** 900 gp\n\n---\n\n- **3rd** [_blindness_](/spell/blindness-player-core), [_shadow projectile_](/spell/shadow-projectile-impossible-magic-spell-spell-2812)\n- **4th** _darkness_, _darkvision_, [_incarnate shadow minuet_](/spell/incarnate-shadow-minuet-impossible-magic-spell-spell-2742)\n\n## Major Staff Of Encroaching Shadows\n\n**Price** 9,100 gp\n\n---\n\n- **5th** _shadow projectile_, [_slither_](/spell/slither-player-core), _umbral journey_\n- **6th** [_shadow blast_](/spell/shadow-blast-player-core)\n- **7th** _incarnate shadow minuet_, [_shadow raid_](/spell/shadow-raid-impossible-magic-spell-spell-2813)",
     "data": {
       "level": 16,
       "rarity": "uncommon",
@@ -15626,90 +15425,13 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "3ED82403-389A-51E0-BD9C-DF3D3884BCC5",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Matchmaker Fulu",
-    "slug": "matchmaker-fulu-impossible-magic-equipment-equipment-5080",
-    "descr": "**Price** 10 gp\n\n**Usage** affixed to armor\n\n---\n\nThis red fulu contains blessings for one’s relationship from [Shelyn](/deity/shelyn-the-eternal-rose-divine-mysteries-deity-deity-293), goddess of beauty and love. You get a +2 status bonus to the Diplomacy check, and if you roll a critical failure on the check, you get a failure instead.",
-    "data": {
-      "level": 3,
-      "rarity": "common",
-      "traits": [
-        "consumable",
-        "fortune",
-        "fulu",
-        "magical",
-        "talisman"
-      ],
-      "category": "consumable",
-      "price": "10 gp",
-      "usage": "affixed to armor",
-      "traitLinks": [
-        {
-          "label": "consumable",
-          "slug": "consumable"
-        },
-        {
-          "label": "fortune",
-          "slug": "fortune"
-        },
-        {
-          "label": "fulu",
-          "slug": "fulu"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        },
-        {
-          "label": "talisman",
-          "slug": "talisman"
-        }
-      ],
-      "activation": {
-        "actions": "free",
-        "traits": [
-          "concentrate"
-        ],
-        "text": "**Trigger** You attempt a Diplomacy check to Make an Impression."
-      }
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "impossible-magic",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "consumable",
-      "equipment",
-      "fortune",
-      "fulu",
-      "impossible-magic",
-      "magical",
-      "remaster",
-      "talisman"
-    ],
-    "sources": [
-      {
-        "name": "Impossible Magic",
-        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5080",
-        "page": 220
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "20909559-5614-50EA-88B4-16ECD48AB5A9",
     "kind": "Item",
     "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Memento Mori Staff",
     "slug": "memento-mori-staff-impossible-magic-equipment-equipment-5166",
-    "descr": "**Price** 2,000 gp\n\n**Usage** held in 1 hand\n\n**Bulk** 1\n\n---\n\nA carved nosoi figurine sits atop this white ash staff, which carries the faint scent of funereal herbs. These staves are often used by [Pharasmins](/deity/pharasma-the-lady-of-graves-divine-mysteries-deity-deity-290) to communicate with the unquiet dead and lay them to rest. A _memento mori staff_ is a _+2 striking astral staff_.",
+    "descr": "**Price** 2,000 gp\n\n**Usage** held in 1 hand\n\n**Bulk** 1\n\n---\n\nA carved nosoi figurine sits atop this white ash staff, which carries the faint scent of funereal herbs. A _memento mori staff_ is a _+2 striking astral staff_.",
     "data": {
       "level": 12,
       "rarity": "uncommon",
@@ -16239,8 +15961,8 @@
             "spellshape"
           ],
           "name": "Shadow Fingers",
-          "text": "**Frequency** once per 10 minutes; **Effect** If your next action is to [Cast a Spell](/action/cast-a-spell-player-core) with the [void](/trait/void) trait, your spell loses the [manipulate](/trait/manipulate) trait and gains the [shadow](/trait/shadow) trait, as the tattoo’s shadowy spurs perform the gestures in your stead.",
-          "effect": "If your next action is to [Cast a Spell](/action/cast-a-spell-player-core) with the [void](/trait/void) trait, your spell loses the [manipulate](/trait/manipulate) trait and gains the [shadow](/trait/shadow) trait, as the tattoo’s shadowy spurs perform the gestures in your stead.",
+          "text": "**Frequency** once per 10 minutes; **Effect** If your next action is to [Cast a Spell](/action/cast-a-spell-player-core) with the [void](/trait/void) trait, your spell loses the [manipulate](/trait/manipulate) trait and gains the shadow trait, as the tattoo’s shadowy spurs perform the gestures in your stead.",
+          "effect": "If your next action is to [Cast a Spell](/action/cast-a-spell-player-core) with the [void](/trait/void) trait, your spell loses the [manipulate](/trait/manipulate) trait and gains the shadow trait, as the tattoo’s shadowy spurs perform the gestures in your stead.",
           "description": "**Frequency** once per 10 minutes"
         }
       ]
@@ -17352,7 +17074,7 @@
     "systemVersion": "1.2.10",
     "name": "Potion of Living Light",
     "slug": "potion-of-living-light-impossible-magic-equipment-equipment-5098",
-    "descr": "**Price** 200 gp\n\n**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nThis glass vial has a dusky purple liquid with a small orb of light suspended in it. It sheds [bright light](/rule/bright-light-rules-2402) in a 5-foot radius. Upon drinking the potion, your skin sheds an aura of bright light in a 20-foot [emanation](/rule/emanation-rules-2387) (and [dim light](/rule/dim-light-rules-2403) for another 20 feet), even through your clothing and armor, for 1 hour. While glowing, you gain a +2 status bonus to saving throws against [darkness](/trait/darkness) and [shadow](/trait/shadow) effects. You can [Dismiss](/action/dismiss-player-core) this effect, causing a flash of light that causes every creature in a 20-foot emanation to be [blinded](/condition/blinded-player-core) for 1 round unless they succeed at a DC 27 Fortitude save.",
+    "descr": "**Price** 200 gp\n\n**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nThis glass vial has a dusky purple liquid with a small orb of light suspended in it. It sheds [bright light](/rule/bright-light-rules-2402) in a 5-foot radius. Upon drinking the potion, your skin sheds an aura of bright light in a 20-foot [emanation](/rule/emanation-rules-2387) (and [dim light](/rule/dim-light-rules-2403) for another 20 feet), even through your clothing and armor, for 1 hour. While glowing, you gain a +2 status bonus to saving throws against [darkness](/trait/darkness) and shadow effects. You can [Dismiss](/action/dismiss-player-core) this effect, causing a flash of light that causes every creature in a 20-foot emanation to be [blinded](/condition/blinded-player-core) for 1 round unless they succeed at a DC 27 Fortitude save.",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -18267,71 +17989,6 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "B8E90099-298B-520F-9943-3B5812EE1778",
-    "kind": "Item",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Restful Sleep Fulu",
-    "slug": "restful-sleep-fulu-impossible-magic-equipment-equipment-5082",
-    "descr": "**Price** 32 gp\n\n**Usage** affixed to a creature\n\n---\n\nThis fulu depicts the five-spoke wheel of [Qi Zhong](/deity/qi-zhong-master-of-medicine-divine-mysteries-deity-deity-314), god of magic and medicine, and burns away slowly like incense. If you fall asleep with the fulu attached to you and during the fulu’s duration, you regain double the amount of Hit Points you usually gain from resting. You also gain a +2 status bonus to saves against [mental](/trait/mental) effects that occur in your dreams, such as the _[nightmare](/spell/nightmare-player-core)_ spell, for as long as you remain asleep.",
-    "data": {
-      "level": 6,
-      "rarity": "common",
-      "traits": [
-        "consumable",
-        "fulu",
-        "magical"
-      ],
-      "category": "consumable",
-      "price": "32 gp",
-      "usage": "affixed to a creature",
-      "traitLinks": [
-        {
-          "label": "consumable",
-          "slug": "consumable"
-        },
-        {
-          "label": "fulu",
-          "slug": "fulu"
-        },
-        {
-          "label": "magical",
-          "slug": "magical"
-        }
-      ],
-      "activation": {
-        "actions": "one",
-        "traits": [
-          "concentrate"
-        ],
-        "text": "**Duration** 1 hour"
-      }
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "impossible-magic",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "consumable",
-      "equipment",
-      "fulu",
-      "impossible-magic",
-      "magical",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Impossible Magic",
-        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5082",
-        "page": 220
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "70DA8B83-B605-5052-B8D6-F3B62652DD48",
     "kind": "Item",
     "system": "pf2e",
@@ -18548,7 +18205,7 @@
     "systemVersion": "1.2.10",
     "name": "Rune of Sin",
     "slug": "rune-of-sin-impossible-magic-equipment-equipment-5180",
-    "descr": "**Price** 1,700 gp\n\n**Usage** tattooed on the body\n\n---\n\nThis jagged glyph matches one of the Thassilonian runes of sin—envy, gluttony, greed, lust, pride, sloth, or wrath— chosen when the tattoo is created. When you [Cast a Spell](/action/cast-a-spell-player-core) from the arcane tradition, the tattoo shimmers with energy, granting you [resistance](/rule/resistance-rules-2318) 10 to damage from divine spells until the start of your next turn.",
+    "descr": "**Price** 1,700 gp\n\n**Usage** tattooed on the body\n\n---\n\nThis jagged glyph matches one of the runes of sin—envy, gluttony, greed, lust, pride, sloth, or wrath—chosen when the tattoo is created. When you [Cast a Spell](/action/cast-a-spell-player-core) from the arcane tradition, the tattoo shimmers with energy, granting you [resistance](/rule/resistance-rules-2318) 10 to damage from divine spells until the start of your next turn.",
     "data": {
       "level": 12,
       "rarity": "uncommon",
@@ -20432,7 +20089,7 @@
     "systemVersion": "1.2.10",
     "name": "Staff of Encroaching Shadows",
     "slug": "staff-of-encroaching-shadows-impossible-magic-equipment-equipment-5168",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** 1\n\n---\n\nThis obsidian staff is as black as ink, and tendrils of shadow writhe around it. While wielding this staff, you gain a +2 circumstance bonus to Stealth checks while in [dim light](/rule/dim-light-rules-2403) or [darkness](/rule/darkness-rules-2404).\n\n## Staff Of Encroaching Shadows\n\n**Price** 230 gp\n\n---\n\n- **1st** [_grim tendrils_](/spell/grim-tendrils-player-core)\n- **2nd** [_darkness_](/spell/darkness-player-core), [_darkvision_](/spell/darkvision-player-core), [_feral shades_](/spell/feral-shades-impossible-magic-spell-spell-2700)\n\n## Greater Staff Of Encroaching Shadows\n\n**Price** 900 gp\n\n---\n\n- **3rd** [_blindness_](/spell/blindness-player-core), [_shadow projectile_](/spell/shadow-projectile-impossible-magic-spell-spell-2812)\n- **4th** _darkness_, _darkvision_, [_incarnate shadow minuet_](/spell/incarnate-shadow-minuet-impossible-magic-spell-spell-2742)\n\n## Major Staff Of Encroaching Shadows\n\n**Price** 9,100 gp\n\n---\n\n- **5th** _shadow projectile_, [_slither_](/spell/slither-player-core), [_umbral journey_](/spell/umbral-journey-player-core)\n- **6th** [_shadow blast_](/spell/shadow-blast-player-core)\n- **7th** _incarnate shadow minuet_, [_shadow raid_](/spell/shadow-raid-impossible-magic-spell-spell-2813)",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** 1\n\n---\n\nThis obsidian staff is as black as ink, and tendrils of shadow writhe around it. While wielding this staff, you gain a +2 circumstance bonus to Stealth checks while in [dim light](/rule/dim-light-rules-2403) or [darkness](/rule/darkness-rules-2404).\n\n## Staff Of Encroaching Shadows\n\n**Price** 230 gp\n\n---\n\n- **1st** [_grim tendrils_](/spell/grim-tendrils-player-core)\n- **2nd** [_darkness_](/spell/darkness-player-core), [_darkvision_](/spell/darkvision-player-core), [_feral shades_](/spell/feral-shades-impossible-magic-spell-spell-2700)\n\n## Greater Staff Of Encroaching Shadows\n\n**Price** 900 gp\n\n---\n\n- **3rd** [_blindness_](/spell/blindness-player-core), [_shadow projectile_](/spell/shadow-projectile-impossible-magic-spell-spell-2812)\n- **4th** _darkness_, _darkvision_, [_incarnate shadow minuet_](/spell/incarnate-shadow-minuet-impossible-magic-spell-spell-2742)\n\n## Major Staff Of Encroaching Shadows\n\n**Price** 9,100 gp\n\n---\n\n- **5th** _shadow projectile_, [_slither_](/spell/slither-player-core), _umbral journey_\n- **6th** [_shadow blast_](/spell/shadow-blast-player-core)\n- **7th** _incarnate shadow minuet_, [_shadow raid_](/spell/shadow-raid-impossible-magic-spell-spell-2813)",
     "data": {
       "level": 6,
       "rarity": "uncommon",
@@ -20491,7 +20148,7 @@
     "systemVersion": "1.2.10",
     "name": "Staff Of Encroaching Shadows",
     "slug": "staff-of-encroaching-shadows-impossible-magic-equipment-equipment-5168-4668",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** 1\n\n---\n\nThis obsidian staff is as black as ink, and tendrils of shadow writhe around it. While wielding this staff, you gain a +2 circumstance bonus to Stealth checks while in [dim light](/rule/dim-light-rules-2403) or [darkness](/rule/darkness-rules-2404).\n\n## Staff Of Encroaching Shadows\n\n**Price** 230 gp\n\n---\n\n- **1st** [_grim tendrils_](/spell/grim-tendrils-player-core)\n- **2nd** [_darkness_](/spell/darkness-player-core), [_darkvision_](/spell/darkvision-player-core), [_feral shades_](/spell/feral-shades-impossible-magic-spell-spell-2700)\n\n## Greater Staff Of Encroaching Shadows\n\n**Price** 900 gp\n\n---\n\n- **3rd** [_blindness_](/spell/blindness-player-core), [_shadow projectile_](/spell/shadow-projectile-impossible-magic-spell-spell-2812)\n- **4th** _darkness_, _darkvision_, [_incarnate shadow minuet_](/spell/incarnate-shadow-minuet-impossible-magic-spell-spell-2742)\n\n## Major Staff Of Encroaching Shadows\n\n**Price** 9,100 gp\n\n---\n\n- **5th** _shadow projectile_, [_slither_](/spell/slither-player-core), [_umbral journey_](/spell/umbral-journey-player-core)\n- **6th** [_shadow blast_](/spell/shadow-blast-player-core)\n- **7th** _incarnate shadow minuet_, [_shadow raid_](/spell/shadow-raid-impossible-magic-spell-spell-2813)",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** 1\n\n---\n\nThis obsidian staff is as black as ink, and tendrils of shadow writhe around it. While wielding this staff, you gain a +2 circumstance bonus to Stealth checks while in [dim light](/rule/dim-light-rules-2403) or [darkness](/rule/darkness-rules-2404).\n\n## Staff Of Encroaching Shadows\n\n**Price** 230 gp\n\n---\n\n- **1st** [_grim tendrils_](/spell/grim-tendrils-player-core)\n- **2nd** [_darkness_](/spell/darkness-player-core), [_darkvision_](/spell/darkvision-player-core), [_feral shades_](/spell/feral-shades-impossible-magic-spell-spell-2700)\n\n## Greater Staff Of Encroaching Shadows\n\n**Price** 900 gp\n\n---\n\n- **3rd** [_blindness_](/spell/blindness-player-core), [_shadow projectile_](/spell/shadow-projectile-impossible-magic-spell-spell-2812)\n- **4th** _darkness_, _darkvision_, [_incarnate shadow minuet_](/spell/incarnate-shadow-minuet-impossible-magic-spell-spell-2742)\n\n## Major Staff Of Encroaching Shadows\n\n**Price** 9,100 gp\n\n---\n\n- **5th** _shadow projectile_, [_slither_](/spell/slither-player-core), _umbral journey_\n- **6th** [_shadow blast_](/spell/shadow-blast-player-core)\n- **7th** _incarnate shadow minuet_, [_shadow raid_](/spell/shadow-raid-impossible-magic-spell-spell-2813)",
     "data": {
       "level": 6,
       "rarity": "uncommon",
@@ -22308,7 +21965,7 @@
     "systemVersion": "1.2.10",
     "name": "Trail Warding Tattoo",
     "slug": "trail-warding-tattoo-impossible-magic-equipment-equipment-5181-4684",
-    "descr": "**Usage** tattooed on the body\n\n---\n\nMany cultures of Golarion have a tattoo that is believed to turn away harm. As such, _warding tattoos_ often resemble whichever dangers are most common to the culture, such as a wild beast in the forests of Kyonin, a whirlpool in the high seas of the Shackles, or the stylized face of a demon in the Sarkoris Scar.\n\n## Warding Tattoo\n\n**Price** 140 gp\n\n## Trail Warding Tattoo\n\n**Price** 250 gp\n\n---\n\nYou gain resistance 2 to damage from hazardous terrain and environmental hazards at all times, which increases to 5 when the tattoo is activated.\n\n## Wave Warding Tattoo\n\n**Price** 220 gp\n\n---\n\nIn addition to the normal triggers, you can activate the tattoo when you enter an environment where you can’t breathe. When you activate the tattoo, it casts _air bubble_ on you, in addition to the other effects.\n\n## Fiend Warding Tattoo\n\nUncommon\n\n**Price** 300 gp\n\n---\n\nYou gain resistance 2 to spells cast by fiends and magical attacks by fiends at all times, which increases to 5 when the tattoo is activated.",
+    "descr": "**Usage** tattooed on the body\n\n---\n\n## Warding Tattoo\n\n**Price** 140 gp\n\n## Trail Warding Tattoo\n\n**Price** 250 gp\n\n---\n\nYou gain resistance 2 to damage from hazardous terrain and environmental hazards at all times, which increases to 5 when the tattoo is activated.\n\n## Wave Warding Tattoo\n\n**Price** 220 gp\n\n---\n\nIn addition to the normal triggers, you can activate the tattoo when you enter an environment where you can’t breathe. When you activate the tattoo, it casts _air bubble_ on you, in addition to the other effects.\n\n## Fiend Warding Tattoo\n\nUncommon\n\n**Price** 300 gp\n\n---\n\nYou gain resistance 2 to spells cast by fiends and magical attacks by fiends at all times, which increases to 5 when the tattoo is activated.",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -23437,7 +23094,7 @@
     "systemVersion": "1.2.10",
     "name": "Warding Tattoo",
     "slug": "warding-tattoo-impossible-magic-equipment-equipment-5181",
-    "descr": "**Usage** tattooed on the body\n\n---\n\nMany cultures of Golarion have a tattoo that is believed to turn away harm. As such, _warding tattoos_ often resemble whichever dangers are most common to the culture, such as a wild beast in the forests of Kyonin, a whirlpool in the high seas of the Shackles, or the stylized face of a demon in the Sarkoris Scar.\n\n## Warding Tattoo\n\n**Price** 140 gp\n\n## Trail Warding Tattoo\n\n**Price** 250 gp\n\n---\n\nYou gain resistance 2 to damage from hazardous terrain and environmental hazards at all times, which increases to 5 when the tattoo is activated.\n\n## Wave Warding Tattoo\n\n**Price** 220 gp\n\n---\n\nIn addition to the normal triggers, you can activate the tattoo when you enter an environment where you can’t breathe. When you activate the tattoo, it casts _air bubble_ on you, in addition to the other effects.\n\n## Fiend Warding Tattoo\n\nUncommon\n\n**Price** 300 gp\n\n---\n\nYou gain resistance 2 to spells cast by fiends and magical attacks by fiends at all times, which increases to 5 when the tattoo is activated.",
+    "descr": "**Usage** tattooed on the body\n\n---\n\n## Warding Tattoo\n\n**Price** 140 gp\n\n## Trail Warding Tattoo\n\n**Price** 250 gp\n\n---\n\nYou gain resistance 2 to damage from hazardous terrain and environmental hazards at all times, which increases to 5 when the tattoo is activated.\n\n## Wave Warding Tattoo\n\n**Price** 220 gp\n\n---\n\nIn addition to the normal triggers, you can activate the tattoo when you enter an environment where you can’t breathe. When you activate the tattoo, it casts _air bubble_ on you, in addition to the other effects.\n\n## Fiend Warding Tattoo\n\nUncommon\n\n**Price** 300 gp\n\n---\n\nYou gain resistance 2 to spells cast by fiends and magical attacks by fiends at all times, which increases to 5 when the tattoo is activated.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -23510,7 +23167,7 @@
     "systemVersion": "1.2.10",
     "name": "Warding Tattoo",
     "slug": "warding-tattoo-impossible-magic-equipment-equipment-5181-4683",
-    "descr": "**Usage** tattooed on the body\n\n---\n\nMany cultures of Golarion have a tattoo that is believed to turn away harm. As such, _warding tattoos_ often resemble whichever dangers are most common to the culture, such as a wild beast in the forests of Kyonin, a whirlpool in the high seas of the Shackles, or the stylized face of a demon in the Sarkoris Scar.\n\n## Warding Tattoo\n\n**Price** 140 gp\n\n## Trail Warding Tattoo\n\n**Price** 250 gp\n\n---\n\nYou gain resistance 2 to damage from hazardous terrain and environmental hazards at all times, which increases to 5 when the tattoo is activated.\n\n## Wave Warding Tattoo\n\n**Price** 220 gp\n\n---\n\nIn addition to the normal triggers, you can activate the tattoo when you enter an environment where you can’t breathe. When you activate the tattoo, it casts _air bubble_ on you, in addition to the other effects.\n\n## Fiend Warding Tattoo\n\nUncommon\n\n**Price** 300 gp\n\n---\n\nYou gain resistance 2 to spells cast by fiends and magical attacks by fiends at all times, which increases to 5 when the tattoo is activated.",
+    "descr": "**Usage** tattooed on the body\n\n---\n\n## Warding Tattoo\n\n**Price** 140 gp\n\n## Trail Warding Tattoo\n\n**Price** 250 gp\n\n---\n\nYou gain resistance 2 to damage from hazardous terrain and environmental hazards at all times, which increases to 5 when the tattoo is activated.\n\n## Wave Warding Tattoo\n\n**Price** 220 gp\n\n---\n\nIn addition to the normal triggers, you can activate the tattoo when you enter an environment where you can’t breathe. When you activate the tattoo, it casts _air bubble_ on you, in addition to the other effects.\n\n## Fiend Warding Tattoo\n\nUncommon\n\n**Price** 300 gp\n\n---\n\nYou gain resistance 2 to spells cast by fiends and magical attacks by fiends at all times, which increases to 5 when the tattoo is activated.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -23646,7 +23303,7 @@
     "systemVersion": "1.2.10",
     "name": "Wave Warding Tattoo",
     "slug": "wave-warding-tattoo-impossible-magic-equipment-equipment-5181-4685",
-    "descr": "**Usage** tattooed on the body\n\n---\n\nMany cultures of Golarion have a tattoo that is believed to turn away harm. As such, _warding tattoos_ often resemble whichever dangers are most common to the culture, such as a wild beast in the forests of Kyonin, a whirlpool in the high seas of the Shackles, or the stylized face of a demon in the Sarkoris Scar.\n\n## Warding Tattoo\n\n**Price** 140 gp\n\n## Trail Warding Tattoo\n\n**Price** 250 gp\n\n---\n\nYou gain resistance 2 to damage from hazardous terrain and environmental hazards at all times, which increases to 5 when the tattoo is activated.\n\n## Wave Warding Tattoo\n\n**Price** 220 gp\n\n---\n\nIn addition to the normal triggers, you can activate the tattoo when you enter an environment where you can’t breathe. When you activate the tattoo, it casts _air bubble_ on you, in addition to the other effects.\n\n## Fiend Warding Tattoo\n\nUncommon\n\n**Price** 300 gp\n\n---\n\nYou gain resistance 2 to spells cast by fiends and magical attacks by fiends at all times, which increases to 5 when the tattoo is activated.",
+    "descr": "**Usage** tattooed on the body\n\n---\n\n## Warding Tattoo\n\n**Price** 140 gp\n\n## Trail Warding Tattoo\n\n**Price** 250 gp\n\n---\n\nYou gain resistance 2 to damage from hazardous terrain and environmental hazards at all times, which increases to 5 when the tattoo is activated.\n\n## Wave Warding Tattoo\n\n**Price** 220 gp\n\n---\n\nIn addition to the normal triggers, you can activate the tattoo when you enter an environment where you can’t breathe. When you activate the tattoo, it casts _air bubble_ on you, in addition to the other effects.\n\n## Fiend Warding Tattoo\n\nUncommon\n\n**Price** 300 gp\n\n---\n\nYou gain resistance 2 to spells cast by fiends and magical attacks by fiends at all times, which increases to 5 when the tattoo is activated.",
     "data": {
       "level": 6,
       "rarity": "common",

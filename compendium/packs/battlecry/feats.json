@@ -344,240 +344,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "FEE79607-4F8F-5B00-AA10-3D4C1CC79CCF",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Aldori Duelist Dedication",
-    "slug": "aldori-duelist-dedication-battlecry",
-    "descr": "**Access** You are from the Broken Lands region.\n\n---\n\nYour Aldori duelist training teaches you martial techniques and increases your dedication to the Aldori dueling sword. You become trained in your choice of Acrobatics or Athletics; if you were already trained in that skill, you become an expert instead. You gain the [Additional Lore](/feat/additional-lore-player-core) feat for Dueling Lore; if you were already trained in Dueling Lore, you also become trained in a Lore skill of your choice.\n\nYou have familiarity with Aldori dueling swords, treating them as martial weapons for the purposes of proficiency. You gain access to [Aldori dueling swords](/item/aldori-dueling-sword-battlecry).",
-    "data": {
-      "level": 2,
-      "rarity": "uncommon",
-      "traits": [
-        "archetype",
-        "dedication"
-      ],
-      "prerequisites": "trained in martial weapons",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "**Access** You are from the Broken Lands region.\n\n---\n\nYour Aldori duelist training teaches you martial techniques and increases your dedication to the Aldori dueling sword. You become trained in your choice of Acrobatics or Athletics; if you were already trained in that skill, you become an expert instead. You gain the Additional Lore feat for Dueling Lore; if you were already trained in Dueling Lore, you also become trained in a Lore skill of your choice.\n\nYou have familiarity with Aldori dueling swords, treating them as martial weapons for the purposes of proficiency. You gain access to Aldori dueling swords.",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "dedication",
-          "slug": "dedication"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "dedication",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "13B871CE-C5AC-52C8-8E9F-EF34674D0BCF",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Aldori Parry",
-    "slug": "aldori-parry-battlecry",
-    "descr": "**Requirements** You are wielding only an Aldori dueling sword.\n\n---\n\nYou can parry attacks against you with your Aldori dueling sword. Aldori dueling swords you're wielding gain the [parry](/trait/parry) trait. If you have your other hand or hands free while wielding an Aldori dueling sword, you gain a +2 circumstance bonus to AC while parrying instead of the usual +1.",
-    "data": {
-      "level": 4,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Aldori Duelist Dedication",
-      "frequency": "",
-      "requirements": "You are wielding only an Aldori dueling sword",
-      "trigger": "",
-      "benefits": "**Requirements** You are wielding only an Aldori dueling sword.\n\n---\n\nYou can parry attacks against you with your Aldori dueling sword. Aldori dueling swords you're wielding gain the parry trait. If you have your other hand or hands free while wielding an Aldori dueling sword, you gain a +2 circumstance bonus to AC while parrying instead of the usual +1.",
-      "actions": "one",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "710610A6-FF60-58A1-82A5-CD9F7661C65F",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Aldori Riposte",
-    "slug": "aldori-riposte-battlecry",
-    "descr": "**Trigger** An opponent within your reach critically fails a Strike against you.\n\n**Requirements** You are using an [Aldori Dueling Sword](/item/aldori-dueling-sword-battlecry) to parry.\n\n---\n\nYou riposte with your Aldori dueling sword when your enemy leaves an opening. Make a melee Strike against or attempt to [Disarm](/action/disarm-player-core) the triggering opponent using your Aldori dueling sword.",
-    "data": {
-      "level": 6,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Aldori Parry",
-      "frequency": "",
-      "requirements": "You are using an Aldori Dueling Sword to parry",
-      "trigger": "An opponent within your reach critically fails a Strike against you",
-      "benefits": "**Trigger** An opponent within your reach critically fails a Strike against you.\n\n**Requirements** You are using an Aldori Dueling Sword to parry.\n\n---\n\nYou riposte with your Aldori dueling sword when your enemy leaves an opening. Make a melee Strike against or attempt to Disarm the triggering opponent using your Aldori dueling sword.",
-      "actions": "reaction",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "47AB2D11-1E38-58BC-A3E7-113F6D3CCBE9",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Aldori Swordlord",
-    "slug": "aldori-swordlord-battlecry",
-    "descr": "You are an Aldori swordlord. You can always obtain free room and board at the Aldori Academy for yourself and your allies.\n\nYou can use Dueling Lore instead of Diplomacy to Make an Impression or Request provided that the target you are Making an Impression on would be aware of the Aldori swordlords or your Request is related to your standing as a swordlord.\n\nWhenever you successfully Strike a creature with an [Aldori Dueling Sword](/item/aldori-dueling-sword-battlecry), you gain 5 temporary Hit Points (or 10 temporary Hit Point on a critical success) that last for 1 round.\n\nEffect: Aldori Swordlord (Temporary Hit Points)\n\n---\n\n**Special** You can't take both this feat and [Swordlord Exile](/feat/swordlord-exile-battlecry).",
-    "data": {
-      "level": 20,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Aldori Duelist Dedication; you have taken the last name of Aldori, sworn to the Aldori swordpact, and demonstrated skill at swordplay by winning a duel using only a sword in the presence of an Aldori swordlord.",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "You are an Aldori swordlord. You can always obtain free room and board at the Aldori Academy for yourself and your allies.\n\nYou can use Dueling Lore instead of Diplomacy to Make an Impression or Request provided that the target you are Making an Impression on would be aware of the Aldori swordlords or your Request is related to your standing as a swordlord.\n\nWhenever you successfully Strike a creature with an Aldori Dueling Sword, you gain 5 temporary Hit Points (or 10 temporary Hit Point on a critical success) that last for 1 round.\n\nEffect: Aldori Swordlord (Temporary Hit Points)\n\n---\n\n**Special** You can't take both this feat and Swordlord Exile.",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 56
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "763DEF61-A583-5F3F-86F0-A560882FB1AF",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Aldori's Retort",
-    "slug": "aldori-s-retort-battlecry",
-    "descr": "You can flow through combat reactions with graceful ease. At the start of each of your turns, you gain an additional reaction that you can use only for [Aldori Riposte](/feat/aldori-riposte-battlecry), [Saving Slash](/feat/saving-slash-battlecry), or any dueling action.",
-    "data": {
-      "level": 14,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Aldori Duelist Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "You can flow through combat reactions with graceful ease. At the start of each of your turns, you gain an additional reaction that you can use only for Aldori Riposte, Saving Slash, or any dueling action.",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "FD7A8BD7-7075-5276-9173-353A6BF988D6",
     "kind": "Feat",
     "system": "pf2e",
@@ -966,7 +732,7 @@
     "systemVersion": "1.2.10",
     "name": "Banner's Inspiration",
     "slug": "banner-s-inspiration-battlecry",
-    "descr": "You wave your banner, inspiring allies to throw off the shackles of fear. Each ally currently benefiting from your commander's banner reduces their [Frightened](/condition/frightened-player-core) condition by 1 and can immediately attempt a new saving throw against any one mental effect currently affecting them. Regardless of the result, any ally that attempts this save is temporarily immune to Banner's Inspiration for 10 minutes.\n\n---\n\n*PFS Note:* This feat allows a new saving throw, so anything that happens on a failed save still occurs if a PC fails.",
+    "descr": "You wave your banner, inspiring allies to throw off the shackles of fear. Each ally currently benefiting from your commander's banner reduces their [Frightened](/condition/frightened-player-core) condition by 1 and can immediately attempt a new saving throw against any one mental effect currently affecting them. Regardless of the result, any ally that attempts this save is temporarily immune to Banner's Inspiration for 10 minutes.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -982,7 +748,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "You wave your banner, inspiring allies to throw off the shackles of fear. Each ally currently benefiting from your commander's banner reduces their Frightened condition by 1 and can immediately attempt a new saving throw against any one mental effect currently affecting them. Regardless of the result, any ally that attempts this save is temporarily immune to Banner's Inspiration for 10 minutes.\n\n---\n\n*PFS Note:* This feat allows a new saving throw, so anything that happens on a failed save still occurs if a PC fails.",
+      "benefits": "You wave your banner, inspiring allies to throw off the shackles of fear. Each ally currently benefiting from your commander's banner reduces their Frightened condition by 1 and can immediately attempt a new saving throw against any one mental effect currently affecting them. Regardless of the result, any ally that attempts this save is temporarily immune to Banner's Inspiration for 10 minutes.",
       "actions": "one",
       "traitLinks": [
         {
@@ -3004,7 +2770,7 @@
     "systemVersion": "1.2.10",
     "name": "Defensive Swap",
     "slug": "defensive-swap-battlecry",
-    "descr": "**Trigger** You or an adjacent willing ally are the target of an attack.\n\n---\n\nYou and your allies work together selflessly to protect each other from harm. You and the required ally immediately swap positions with each other, and whichever of you was not the target of the triggering attack becomes the target instead.\n\n---\n\n*PFS Note:* This feat can be used by [Prone](/condition/prone-player-core) PCs, but not PCs who are [Grabbed](/condition/grabbed-player-core), immobilized, or otherwise unable to move of their own volition.",
+    "descr": "**Trigger** You or an adjacent willing ally are the target of an attack.\n\n---\n\nYou and your allies work together selflessly to protect each other from harm. You and the required ally immediately swap positions with each other, and whichever of you was not the target of the triggering attack becomes the target instead.",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -3015,7 +2781,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "You or an adjacent willing ally are the target of an attack",
-      "benefits": "**Trigger** You or an adjacent willing ally are the target of an attack.\n\n---\n\nYou and your allies work together selflessly to protect each other from harm. You and the required ally immediately swap positions with each other, and whichever of you was not the target of the triggering attack becomes the target instead.\n\n---\n\n*PFS Note:* This feat can be used by Prone PCs, but not PCs who are Grabbed, immobilized, or otherwise unable to move of their own volition.",
+      "benefits": "**Trigger** You or an adjacent willing ally are the target of an attack.\n\n---\n\nYou and your allies work together selflessly to protect each other from harm. You and the required ally immediately swap positions with each other, and whichever of you was not the target of the triggering attack becomes the target instead.",
       "actions": "reaction",
       "traitLinks": [
         {
@@ -3234,7 +3000,7 @@
     "systemVersion": "1.2.10",
     "name": "Desperate Resuscitation",
     "slug": "desperate-resuscitation-battlecry",
-    "descr": "**Requirements** You are holding a [Healer'S Toolkit](/item/healer-s-toolkit-player-core) or are wearing one and have a free hand; the target's body is mostly intact; the target was not killed by a death effect.\n\n---\n\nYou can use your training in combat medicine to revive the recently deceased. Attempt a Medicine DC 40 check to revive a dead creature that has been dead for no more than 3 rounds. If you succeed, the target returns to life with the effects of [Raise Dead](/spell/raise-dead-player-core), except it still has the wounded condition it had before dying, increased by 1 (or [Wounded 1](/condition/wounded-player-core) if it wasn't wounded before dying). Whether you succeed or fail, the target is temporarily immune to Desperate Resuscitation for 1 day.",
+    "descr": "**Requirements** You are holding a [Healer'S Toolkit](/item/healer-s-toolkit-player-core) or are wearing one and have a free hand; the target's body is mostly intact; the target was not killed by a death effect.\n\n---\n\nYou can use your training in combat medicine to revive the recently deceased. Attempt a Medicine DC 40 check to revive a dead creature that has been dead for no more than 3 rounds. If you succeed, the target returns to life with the effects of Raise Dead, except it still has the wounded condition it had before dying, increased by 1 (or [Wounded 1](/condition/wounded-player-core) if it wasn't wounded before dying). Whether you succeed or fail, the target is temporarily immune to Desperate Resuscitation for 1 day.",
     "data": {
       "level": 14,
       "rarity": "common",
@@ -3280,59 +3046,6 @@
       {
         "name": "Battlecry!",
         "page": 35
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "042C979C-1ACA-5E86-801F-DF1DA1D30184",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Devastating Duelist",
-    "slug": "devastating-duelist-battlecry",
-    "descr": "You pointedly note your enemy's deficiencies, filling them with fear and dismay. Strike an opponent with your [Aldori Dueling Sword](/item/aldori-dueling-sword-battlecry).\n\nIf the Strike is successful, attempt a Dueling Lore check against the target's Will DC. On a success, the target becomes [Frightened 2](/condition/frightened-player-core). This is an emotion, fear, and mental effect.",
-    "data": {
-      "level": 18,
-      "rarity": "common",
-      "traits": [
-        "archetype",
-        "flourish"
-      ],
-      "prerequisites": "Aldori Duelist Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "You pointedly note your enemy's deficiencies, filling them with fear and dismay. Strike an opponent with your Aldori Dueling Sword.\n\nIf the Strike is successful, attempt a Dueling Lore check against the target's Will DC. On a success, the target becomes Frightened 2. This is an emotion, fear, and mental effect.",
-      "actions": "one",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "flourish",
-          "slug": "flourish"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "flourish",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 56
       }
     ],
     "modifiers": [],
@@ -3588,155 +3301,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "EA403393-EE8C-5355-8BA9-D6C2FD2C1E8E",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Dueling Acumen",
-    "slug": "dueling-acumen-battlecry",
-    "descr": "You're always ready for a new duel, and you've been trained to start and end fights quickly. When you're in a duel or can see exactly one creature, you can always roll Dueling Lore for initiative. If you do so while in a duel, you must choose from either Deception, Intimidation, or Perception when you roll for initiative; you're considered to have rolled the chosen skill for initiative for the purpose of dueling actions.",
-    "data": {
-      "level": 2,
-      "rarity": "common",
-      "traits": [
-        "archetype",
-        "skill"
-      ],
-      "prerequisites": "Aldori Duelist Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "You're always ready for a new duel, and you've been trained to start and end fights quickly. When you're in a duel or can see exactly one creature, you can always roll Dueling Lore for initiative. If you do so while in a duel, you must choose from either Deception, Intimidation, or Perception when you roll for initiative; you're considered to have rolled the chosen skill for initiative for the purpose of dueling actions.",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "skill",
-          "slug": "skill"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "remaster",
-      "skill"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "AA2CFE20-FD78-514C-B9AF-FB4CF9AD0475",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Duelist's Edge",
-    "slug": "duelist-s-edge-battlecry",
-    "descr": "**Trigger** You roll initiative, and you are observing at least one opponent.\n\n---\n\nYou hone your reaction time through duels and learn to draw your weapon seamlessly as you begin a fight. You gain a +2 circumstance bonus to the triggering initiative roll, and you can immediately Interact to draw an Aldori dueling sword.",
-    "data": {
-      "level": 4,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Aldori Duelist Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "You roll initiative, and you are observing at least one opponent",
-      "benefits": "**Trigger** You roll initiative, and you are observing at least one opponent.\n\n---\n\nYou hone your reaction time through duels and learn to draw your weapon seamlessly as you begin a fight. You gain a +2 circumstance bonus to the triggering initiative roll, and you can immediately Interact to draw an Aldori dueling sword.",
-      "actions": "free",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "F2E4EE80-472C-57AB-89A7-9C14FF6EBCAB",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Duelist's Form",
-    "slug": "duelist-s-form-battlecry",
-    "descr": "**Requirements** You are wielding only an [Aldori Dueling Sword](/item/aldori-dueling-sword-battlecry) and have your other hand or hands free; you are not [Fatigued](/condition/fatigued-player-core).\n\n---\n\nMany assume that a duelist's habit of fighting with one hand behind their back or on their hip is an insult or self-restriction. This could not be further from the truth. Fighting with a single hand dictates mastery and heightens the duelist's focus by narrowing points of interest, allowing them to move and react to changing situations with unnatural speed. While in this stance, you are [Quickened](/condition/quickened-player-core). You can use this extra action only to Step or use a single-action activity gained from the [Aldori duelist](/archetype/aldori-duelist-battlecry) archetype. If you use your free hand for anything, this stance ends. When this stance ends, you become fatigued until you rest for at least 10 minutes.",
-    "data": {
-      "level": 16,
-      "rarity": "common",
-      "traits": [
-        "archetype",
-        "stance"
-      ],
-      "prerequisites": "Aldori Duelist Dedication",
-      "frequency": "",
-      "requirements": "You are wielding only an Aldori Dueling Sword and have your other hand or hands free; you are not Fatigued",
-      "trigger": "",
-      "benefits": "**Requirements** You are wielding only an Aldori Dueling Sword and have your other hand or hands free; you are not Fatigued.\n\n---\n\nMany assume that a duelist's habit of fighting with one hand behind their back or on their hip is an insult or self-restriction. This could not be further from the truth. Fighting with a single hand dictates mastery and heightens the duelist's focus by narrowing points of interest, allowing them to move and react to changing situations with unnatural speed. While in this stance, you are Quickened. You can use this extra action only to Step or use a single-action activity gained from the Aldori duelist archetype. If you use your free hand for anything, this stance ends. When this stance ends, you become fatigued until you rest for at least 10 minutes.",
-      "actions": "one",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "stance",
-          "slug": "stance"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "remaster",
-      "stance"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "81874248-EA9F-5275-8845-BAC3ED108C05",
     "kind": "Feat",
     "system": "pf2e",
@@ -3822,53 +3386,6 @@
       {
         "name": "Battlecry!",
         "page": 44
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "495BD6FB-70CA-5CA5-A42F-79072D64E036",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Ensnaring Disarm",
-    "slug": "ensnaring-disarm-battlecry",
-    "descr": "**Trigger** Your last action was a critical success to [Disarm](/action/disarm-player-core).\n\n**Requirements** Your student is within 15 feet of the Disarmed creature.\n\n---\n\nYou smack your foe's item out of their hand so that your student can grab it. Instead of the item falling to the ground in the target's space, you aim your blow to send the disarmed item flying, allowing your student to immediately catch it as a free action; they must have a free hand to do so.",
-    "data": {
-      "level": 6,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Iridian Choirmaster Dedication",
-      "frequency": "",
-      "requirements": "Your student is within 15 feet of the Disarmed creature",
-      "trigger": "Your last action was a critical success to Disarm",
-      "benefits": "**Trigger** Your last action was a critical success to Disarm.\n\n**Requirements** Your student is within 15 feet of the Disarmed creature.\n\n---\n\nYou smack your foe's item out of their hand so that your student can grab it. Instead of the item falling to the ground in the target's space, you aim your blow to send the disarmed item flying, allowing your student to immediately catch it as a free action; they must have a free hand to do so.",
-      "actions": "free",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 62
       }
     ],
     "modifiers": [],
@@ -5981,58 +5498,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "A9CF8451-DF63-5DE0-867B-CA05F7C959DE",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Iridian Choirmaster Dedication",
-    "slug": "iridian-choirmaster-dedication-battlecry",
-    "descr": "When you take this dedication, choose one willing, non-minion ally to be your student in the ways of the Iridian Choir. As part of your training in this archetype, you teach your student the necessary mindset and techniques; they gain the benefits of your abilities without having to take any feats of their own. You gain the benefits of your [Iridian Choirmaster](/archetype/iridian-choirmaster-battlecry) archetype feats only if both you and your student are alive and conscious.\n\nYou and your student can trade nonverbal messages as a single action, which have the effects of the [Message](/spell/message-player-core) spell but are non-magical. This requires a single action, has the concentrate, mental, and [linguistic](/trait/linguistic) traits, and requires that you be able to see each other.\n\nIf your student dies, or if you and your student choose to part ways, you can choose and develop a new student by spending 1 week of downtime training another willing, non-minion ally.\n\n---\n\n**Special** Your student can't be the student of another character with the Iridian Choirmaster Dedication, and if your student takes the Iridian Choirmaster Dedication, they must choose you to be their student.\n\nIridian Choirmaster",
-    "data": {
-      "level": 2,
-      "rarity": "uncommon",
-      "traits": [
-        "archetype",
-        "dedication"
-      ],
-      "prerequisites": "trained in Occultism",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "When you take this dedication, choose one willing, non-minion ally to be your student in the ways of the Iridian Choir. As part of your training in this archetype, you teach your student the necessary mindset and techniques; they gain the benefits of your abilities without having to take any feats of their own. You gain the benefits of your Iridian Choirmaster archetype feats only if both you and your student are alive and conscious.\n\nYou and your student can trade nonverbal messages as a single action, which have the effects of the Message spell but are non-magical. This requires a single action, has the concentrate, mental, and linguistic traits, and requires that you be able to see each other.\n\nIf your student dies, or if you and your student choose to part ways, you can choose and develop a new student by spending 1 week of downtime training another willing, non-minion ally.\n\n---\n\n**Special** Your student can't be the student of another character with the Iridian Choirmaster Dedication, and if your student takes the Iridian Choirmaster Dedication, they must choose you to be their student.\n\nIridian Choirmaster",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "dedication",
-          "slug": "dedication"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "dedication",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 63
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "252DBFC0-6DF7-5B67-B896-CFB52AC9F3E7",
     "kind": "Feat",
     "system": "pf2e",
@@ -6400,7 +5865,8 @@
     ],
     "sources": [
       {
-        "name": "Battlecry!"
+        "name": "Battlecry!",
+        "page": 15
       }
     ],
     "modifiers": [],
@@ -6460,7 +5926,7 @@
     "systemVersion": "1.2.10",
     "name": "Jotunborn Lore",
     "slug": "jotunborn-lore-battlecry",
-    "descr": "You were taught the history of your people's planar travels as well as the skills necessary to thrive in sub-planar environments. You become trained in Occultism and Survival. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice. You also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Jotunborn Lore.\n\n---\n\n**Special** If you have the [Sage Jotunborn](/heritage/sage-jotunborn-battlecry) heritage, you gain the Additional [Lore](/feat/lore-player-core-2) feat a second time for a lore of your choice.",
+    "descr": "You become trained in Occultism and Survival. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice. You also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Jotunborn Lore.\n\n---\n\n**Special** If you have the [Sage Jotunborn](/heritage/sage-jotunborn-battlecry) heritage, you gain the Additional [Lore](/feat/lore-player-core-2) feat a second time for a lore of your choice.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -6471,7 +5937,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "You were taught the history of your people's planar travels as well as the skills necessary to thrive in sub-planar environments. You become trained in Occultism and Survival. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice. You also gain the Additional Lore general feat for Jotunborn Lore.\n\n---\n\n**Special** If you have the Sage Jotunborn heritage, you gain the Additional Lore feat a second time for a lore of your choice.",
+      "benefits": "You become trained in Occultism and Survival. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice. You also gain the Additional Lore general feat for Jotunborn Lore.\n\n---\n\n**Special** If you have the Sage Jotunborn heritage, you gain the Additional Lore feat a second time for a lore of your choice.",
       "traitLinks": [
         {
           "label": "jotunborn",
@@ -6492,7 +5958,7 @@
     "sources": [
       {
         "name": "Battlecry!",
-        "page": 14
+        "page": 13
       }
     ],
     "modifiers": [],
@@ -6825,426 +6291,6 @@
     "sources": [
       {
         "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "02E47882-6C1B-5EB6-91CD-DD0A3D538422",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Lesson of Bonded Eyes",
-    "slug": "lesson-of-bonded-eyes-battlecry",
-    "descr": "You and your student share an understanding of your surroundings. As long as you and your student can see (giving this effect the [visual](/trait/visual) trait) or hear (giving this effect the [auditory](/trait/auditory) trait) each other, if a [Hidden](/condition/hidden-player-core) creature is observed by either of you, it's observed by both of you.",
-    "data": {
-      "level": 6,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Iridian Choirmaster Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "You and your student share an understanding of your surroundings. As long as you and your student can see (giving this effect the visual trait) or hear (giving this effect the auditory trait) each other, if a Hidden creature is observed by either of you, it's observed by both of you.",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 64
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "FD8AF5B2-C27B-5069-BCF4-1BBD8E971FE7",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Lesson of Mutual Gambits",
-    "slug": "lesson-of-mutual-gambits-battlecry",
-    "descr": "**Requirements** Your last action was a success to [Feint](/action/feint-player-core).\n\n---\n\nYou create an opening for your student, setting them up for their own attack. The creature you Feinted is [Off Guard](/condition/off-guard-player-core) to the first Strike or spell attack roll your student makes against it before the end of your next turn.",
-    "data": {
-      "level": 8,
-      "rarity": "common",
-      "traits": [
-        "archetype",
-        "concentrate"
-      ],
-      "prerequisites": "Iridian Choirmaster Dedication",
-      "frequency": "",
-      "requirements": "Your last action was a success to Feint",
-      "trigger": "",
-      "benefits": "**Requirements** Your last action was a success to Feint.\n\n---\n\nYou create an opening for your student, setting them up for their own attack. The creature you Feinted is Off Guard to the first Strike or spell attack roll your student makes against it before the end of your next turn.",
-      "actions": "one",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "concentrate",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 64
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "FCD2DFF4-9C0E-5B12-BA91-3730BACFC575",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Lesson of Sympathetic Vulnerability",
-    "slug": "lesson-of-sympathetic-vulnerability-battlecry",
-    "descr": "**Trigger** Your student triggered a creature's weakness to energy damage with a Strike or spell on their previous turn.\n\n---\n\nYou temporarily borrow the essence of your student's attack to infuse yourself. Until the end of your current turn, damage you deal to enemies from Strikes and spells is the same type that triggered the creature's weakness instead of its usual type.",
-    "data": {
-      "level": 8,
-      "rarity": "common",
-      "traits": [
-        "archetype",
-        "concentrate"
-      ],
-      "prerequisites": "Iridian Choirmaster Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "Your student triggered a creature's weakness to energy damage with a Strike or spell on their previous turn",
-      "benefits": "**Trigger** Your student triggered a creature's weakness to energy damage with a Strike or spell on their previous turn.\n\n---\n\nYou temporarily borrow the essence of your student's attack to infuse yourself. Until the end of your current turn, damage you deal to enemies from Strikes and spells is the same type that triggered the creature's weakness instead of its usual type.",
-      "actions": "one",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "concentrate",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 64
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "5640E827-0C57-59FD-8986-2B76144E0C73",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Lesson of the Broken Wing",
-    "slug": "lesson-of-the-broken-wing-battlecry",
-    "descr": "You make yourself appear to be a tempting target to draw an enemy in, distracting them from your student's attacks. Choose an enemy creature within 60 feet that you are aware of. You take a –1 penalty to your AC against that creature's Strikes until the beginning of your next turn, and your student gains a +1 circumstance bonus to their Strikes against the target creature during that time.\n\nEffect: Lesson Of The Broken Wing",
-    "data": {
-      "level": 4,
-      "rarity": "common",
-      "traits": [
-        "archetype",
-        "concentrate",
-        "flourish"
-      ],
-      "prerequisites": "Iridian Choirmaster Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "You make yourself appear to be a tempting target to draw an enemy in, distracting them from your student's attacks. Choose an enemy creature within 60 feet that you are aware of. You take a –1 penalty to your AC against that creature's Strikes until the beginning of your next turn, and your student gains a +1 circumstance bonus to their Strikes against the target creature during that time.\n\nEffect: Lesson Of The Broken Wing",
-      "actions": "one",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        },
-        {
-          "label": "flourish",
-          "slug": "flourish"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "concentrate",
-      "flourish",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 63
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "209D8E08-0083-52E8-A70F-4F34A75FD69F",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Lesson of the Circling Gale",
-    "slug": "lesson-of-the-circling-gale-battlecry",
-    "descr": "You and your student have trained with footwork drills to mirror each other's movements. You [Step](/action/step-player-core), and your student can immediately Step as a reaction.",
-    "data": {
-      "level": 4,
-      "rarity": "common",
-      "traits": [
-        "archetype",
-        "concentrate"
-      ],
-      "prerequisites": "Iridian Choirmaster Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "You and your student have trained with footwork drills to mirror each other's movements. You Step, and your student can immediately Step as a reaction.",
-      "actions": "one",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "concentrate",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 63
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "09BCD948-BF94-5539-B673-9D653F7D681D",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Lesson of the Hurricane's Might",
-    "slug": "lesson-of-the-hurricane-s-might-battlecry",
-    "descr": "You and your student enact a graceful dance of battle. When you use Lesson of the Circling Gale, you can Strike as a free action after you Step. Your multiple attack penalty applies to this Strike as normal. Your student can Strike after they Step as part of their reaction. This Strike doesn't count toward your student's multiple attack penalty, and their multiple attack penalty doesn't apply to this Strike.",
-    "data": {
-      "level": 14,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Lesson of the Circling Gale",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "You and your student enact a graceful dance of battle. When you use Lesson of the Circling Gale, you can Strike as a free action after you Step. Your multiple attack penalty applies to this Strike as normal. Your student can Strike after they Step as part of their reaction. This Strike doesn't count toward your student's multiple attack penalty, and their multiple attack penalty doesn't apply to this Strike.",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "E3A4F1BE-6588-5E6F-BBD7-623F6B74727E",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Lesson of the Splintered Aegis",
-    "slug": "lesson-of-the-splintered-aegis-battlecry",
-    "descr": "**Requirements** Your last action was a Strike that dealt damage to an enemy.\n\n---\n\nWith your attack, you demonstrate to your student a hole in your enemy's defenses. Before the beginning of your next turn, your student can roll their next Strike or spell attack roll against that same enemy twice and take the better result.\n\nEffect: Lesson Of The Splintered Aegis",
-    "data": {
-      "level": 10,
-      "rarity": "common",
-      "traits": [
-        "archetype",
-        "concentrate",
-        "fortune"
-      ],
-      "prerequisites": "Iridian Choirmaster Dedication",
-      "frequency": "",
-      "requirements": "Your last action was a Strike that dealt damage to an enemy",
-      "trigger": "",
-      "benefits": "**Requirements** Your last action was a Strike that dealt damage to an enemy.\n\n---\n\nWith your attack, you demonstrate to your student a hole in your enemy's defenses. Before the beginning of your next turn, your student can roll their next Strike or spell attack roll against that same enemy twice and take the better result.\n\nEffect: Lesson Of The Splintered Aegis",
-      "actions": "one",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        },
-        {
-          "label": "fortune",
-          "slug": "fortune"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "concentrate",
-      "fortune",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 64
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "119E7B6C-A53C-5B75-9535-5C4A89F7BBA3",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Lesson of Unified Elusion",
-    "slug": "lesson-of-unified-elusion-battlecry",
-    "descr": "You and your student react as one to common threats. When you and your student are both targeted by the same effect that requires a Reflex saving throw, you and your student take the better of each of your die rolls for the save. You each still add your own Reflex save modifier to the die result.",
-    "data": {
-      "level": 12,
-      "rarity": "common",
-      "traits": [
-        "archetype",
-        "fortune"
-      ],
-      "prerequisites": "Iridian Choirmaster Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "You and your student react as one to common threats. When you and your student are both targeted by the same effect that requires a Reflex saving throw, you and your student take the better of each of your die rolls for the save. You each still add your own Reflex save modifier to the die result.",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "fortune",
-          "slug": "fortune"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "fortune",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 64
       }
     ],
     "modifiers": [],
@@ -8320,53 +7366,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "3CAC7E27-CB63-562B-83AC-3DA18B118100",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "One-On-One",
-    "slug": "one-on-one-battlecry",
-    "descr": "**Frequency** once per round\n\n---\n\nYour true skill can be seen in a one-on-one fight where you have room to dance around your opponent. You attempt to [Feint](/action/feint-player-core) and then Strike an adjacent creature with an [Aldori Dueling Sword](/item/aldori-dueling-sword-battlecry). The Feint attempt must be against the same target as your Strike.",
-    "data": {
-      "level": 12,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Aldori Duelist Dedication; trained in Deception",
-      "frequency": "once per round",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "**Frequency** once per round\n\n---\n\nYour true skill can be seen in a one-on-one fight where you have room to dance around your opponent. You attempt to Feint and then Strike an adjacent creature with an Aldori Dueling Sword. The Feint attempt must be against the same target as your Strike.",
-      "actions": "one",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 56
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "197AC742-BAA6-5996-BE63-091AA7FBC589",
     "kind": "Feat",
     "system": "pf2e",
@@ -9150,7 +8149,7 @@
     "systemVersion": "1.2.10",
     "name": "Pounding Leap",
     "slug": "pounding-leap-battlecry",
-    "descr": "You use the momentum of your massive fists to launch yourself through the air. Strike with your fist unarmed attack and then attempt a [High Jump](/action/high-jump-player-core) or [Long Jump](/action/long-jump-player-core); you count as having a running start and do not need to Stride before this activity to avoid failure. You can attempt this Strike against an unattended object or unoccupied flat surface, and you gain a +2 circumstance bonus to your Athletics check to High Jump or Long Jump when you do so.\n\n---\n\n*PFS Note:* For the purposes of this feat, the AC of an unoccupied surface is 10.",
+    "descr": "You use the momentum of your massive fists to launch yourself through the air. Strike with your fist unarmed attack and then attempt a [High Jump](/action/high-jump-player-core) or [Long Jump](/action/long-jump-player-core); you count as having a running start and do not need to Stride before this activity to avoid failure. You can attempt this Strike against an unattended object or unoccupied flat surface, and you gain a +2 circumstance bonus to your Athletics check to High Jump or Long Jump when you do so.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -9161,7 +8160,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "You use the momentum of your massive fists to launch yourself through the air. Strike with your fist unarmed attack and then attempt a High Jump or Long Jump; you count as having a running start and do not need to Stride before this activity to avoid failure. You can attempt this Strike against an unattended object or unoccupied flat surface, and you gain a +2 circumstance bonus to your Athletics check to High Jump or Long Jump when you do so.\n\n---\n\n*PFS Note:* For the purposes of this feat, the AC of an unoccupied surface is 10.",
+      "benefits": "You use the momentum of your massive fists to launch yourself through the air. Strike with your fist unarmed attack and then attempt a High Jump or Long Jump; you count as having a running start and do not need to Stride before this activity to avoid failure. You can attempt this Strike against an unattended object or unoccupied flat surface, and you gain a +2 circumstance bonus to your Athletics check to High Jump or Long Jump when you do so.",
       "actions": "two",
       "traitLinks": [
         {
@@ -9243,7 +8242,7 @@
     "systemVersion": "1.2.10",
     "name": "Predispose Settlement",
     "slug": "predispose-settlement-battlecry",
-    "descr": "You spend 7 days of downtime seeding propaganda through a settlement with a population of 2,500 or fewer. At 10th level, this increases to a settlement with a population of 10,000 or fewer, and at 16th level, you can affect settlements of any size.\n\nSelect a faction or organization (such as the Pathfinder Society, the Hellknights, or the Firebrands) that this propaganda targets and whether you are improving or decreasing the settlement's attitude toward that faction. After this period, attempt a Deception or Diplomacy check against the hard DC of the level of the settlement. These changes last for 1 week before the people return to their original attitudes.\n\n---\n\n**Critical Success** You adjust the starting attitude of the settlement's inhabitants toward the targeted faction by two steps. In addition, you gain a +1 circumstance bonus on initiative rolls made in encounters that include members of your targeted faction while in the settlement for 1 week.\n\n**Success** As critical success, but the inhabitants' attitude is adjusted by one step.\n\n**Critical Failure** The propaganda attempt backfires. The attitude of the settlement's inhabitants toward you decreases by one step.",
+    "descr": "You spend 7 days of downtime seeding propaganda through a settlement with a population of 2,500 or fewer. At 10th level, this increases to a settlement with a population of 10,000 or fewer, and at 16th level, you can affect settlements of any size.\n\nSelect a faction or organization that this propaganda targets and whether you are improving or decreasing the settlement's attitude toward that faction. After this period, attempt a Deception or Diplomacy check against the hard DC of the level of the settlement. These changes last for 1 week before the people return to their original attitudes.\n\n---\n\n**Critical Success** You adjust the starting attitude of the settlement's inhabitants toward the targeted faction by two steps. In addition, you gain a +1 circumstance bonus on initiative rolls made in encounters that include members of your targeted faction while in the settlement for 1 week.\n\n**Success** As critical success, but the inhabitants' attitude is adjusted by one step.\n\n**Critical Failure** The propaganda attempt backfires. The attitude of the settlement's inhabitants toward you decreases by one step.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -9256,7 +8255,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "You spend 7 days of downtime seeding propaganda through a settlement with a population of 2,500 or fewer. At 10th level, this increases to a settlement with a population of 10,000 or fewer, and at 16th level, you can affect settlements of any size.\n\nSelect a faction or organization (such as the Pathfinder Society, the Hellknights, or the Firebrands) that this propaganda targets and whether you are improving or decreasing the settlement's attitude toward that faction. After this period, attempt a Deception or Diplomacy check against the hard DC of the level of the settlement. These changes last for 1 week before the people return to their original attitudes.\n\n---\n\n**Critical Success** You adjust the starting attitude of the settlement's inhabitants toward the targeted faction by two steps. In addition, you gain a +1 circumstance bonus on initiative rolls made in encounters that include members of your targeted faction while in the settlement for 1 week.\n\n**Success** As critical success, but the inhabitants' attitude is adjusted by one step.\n\n**Critical Failure** The propaganda attempt backfires. The attitude of the settlement's inhabitants toward you decreases by one step.",
+      "benefits": "You spend 7 days of downtime seeding propaganda through a settlement with a population of 2,500 or fewer. At 10th level, this increases to a settlement with a population of 10,000 or fewer, and at 16th level, you can affect settlements of any size.\n\nSelect a faction or organization that this propaganda targets and whether you are improving or decreasing the settlement's attitude toward that faction. After this period, attempt a Deception or Diplomacy check against the hard DC of the level of the settlement. These changes last for 1 week before the people return to their original attitudes.\n\n---\n\n**Critical Success** You adjust the starting attitude of the settlement's inhabitants toward the targeted faction by two steps. In addition, you gain a +1 circumstance bonus on initiative rolls made in encounters that include members of your targeted faction while in the settlement for 1 week.\n\n**Success** As critical success, but the inhabitants' attitude is adjusted by one step.\n\n**Critical Failure** The propaganda attempt backfires. The attitude of the settlement's inhabitants toward you decreases by one step.",
       "traitLinks": [
         {
           "label": "archetype",
@@ -9440,58 +8439,6 @@
       {
         "name": "Battlecry!",
         "page": 42
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "302D9AF7-ADB2-5A51-9049-65130B672D67",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Pupil's Guard",
-    "slug": "pupil-s-guard-battlecry",
-    "descr": "**Trigger** Your student would be targeted with a reaction (such as Reactive Strike) due to their Stride or manipulate action.\n\n**Requirements** You're adjacent to your student.\n\n---\n\nYou're intimately familiar with your student's motions and are ready to step in at a moment's notice should anything threaten to disrupt them. You interpose yourself between the attack and your student, becoming the target of the reaction and taking all damage and associated effects (if any) yourself. This allows your student to complete their action without interruption.",
-    "data": {
-      "level": 12,
-      "rarity": "common",
-      "traits": [
-        "archetype",
-        "concentrate"
-      ],
-      "prerequisites": "Iridian Choirmaster Dedication",
-      "frequency": "",
-      "requirements": "You're adjacent to your student",
-      "trigger": "Your student would be targeted with a reaction (such as Reactive Strike) due to their Stride or manipulate action",
-      "benefits": "**Trigger** Your student would be targeted with a reaction (such as Reactive Strike) due to their Stride or manipulate action.\n\n**Requirements** You're adjacent to your student.\n\n---\n\nYou're intimately familiar with your student's motions and are ready to step in at a moment's notice should anything threaten to disrupt them. You interpose yourself between the attack and your student, becoming the target of the reaction and taking all damage and associated effects (if any) yourself. This allows your student to complete their action without interruption.",
-      "actions": "reaction",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "concentrate",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!"
       }
     ],
     "modifiers": [],
@@ -10042,59 +8989,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "1BEEEFFF-75AB-5810-B9BD-673A0AD62EC2",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Repeat Lesson",
-    "slug": "repeat-lesson-battlecry",
-    "descr": "**Trigger** Your student fails or critically fails an Athletics check to [Disarm](/action/disarm-player-core), [Grapple](/action/grapple-player-core), [Reposition](/action/reposition-player-core), [Shove](/action/shove-player-core), or [Trip](/action/trip-player-core) a target within your reach.\n\n---\n\nUpon seeing your student falter, you demonstrate the proper technique. Attempt the same action that your student failed against the same target. You must meet the action's requirements.",
-    "data": {
-      "level": 6,
-      "rarity": "common",
-      "traits": [
-        "archetype",
-        "concentrate"
-      ],
-      "prerequisites": "Iridian Choirmaster Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "Your student fails or critically fails an Athletics check to Disarm, Grapple, Reposition, Shove, or Trip a target within your reach",
-      "benefits": "**Trigger** Your student fails or critically fails an Athletics check to Disarm, Grapple, Reposition, Shove, or Trip a target within your reach.\n\n---\n\nUpon seeing your student falter, you demonstrate the proper technique. Attempt the same action that your student failed against the same target. You must meet the action's requirements.",
-      "actions": "reaction",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "concentrate",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 64
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "88B0F43A-1365-5BA4-99AE-66F413CA8FAE",
     "kind": "Feat",
     "system": "pf2e",
@@ -10339,53 +9233,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "BB38B59B-0129-51D6-87FB-A68826975671",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Saving Slash",
-    "slug": "saving-slash-battlecry",
-    "descr": "**Trigger** An opponent critically hits you with a melee attack.\n\n---\n\nYou quickly whirl your blade, trying to deflect enough momentum to avoid the worst of the attack. Attempt a Flat DC 15. If you succeed, the attack becomes a normal hit, instead of a critical hit.",
-    "data": {
-      "level": 10,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Aldori Duelist Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "An opponent critically hits you with a melee attack",
-      "benefits": "**Trigger** An opponent critically hits you with a melee attack.\n\n---\n\nYou quickly whirl your blade, trying to deflect enough momentum to avoid the worst of the attack. Attempt a Flat DC 15. If you succeed, the attack becomes a normal hit, instead of a critical hit.",
-      "actions": "reaction",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 56
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "19D407E5-22B0-5B94-AF4B-3297D88FC609",
     "kind": "Feat",
     "system": "pf2e",
@@ -10485,59 +9332,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "A4C13994-A844-5527-BB5C-7A2EC0EB4677",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Seize Advantage",
-    "slug": "seize-advantage-battlecry",
-    "descr": "**Trigger** Your student critically succeeds at a Strike or spell attack roll.\n\n---\n\nYou take the openings granted by your student's success to reposition yourself. You Step or Stride up to your Speed.",
-    "data": {
-      "level": 10,
-      "rarity": "common",
-      "traits": [
-        "archetype",
-        "concentrate"
-      ],
-      "prerequisites": "Iridian Choirmaster Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "Your student critically succeeds at a Strike or spell attack roll",
-      "benefits": "**Trigger** Your student critically succeeds at a Strike or spell attack roll.\n\n---\n\nYou take the openings granted by your student's success to reposition yourself. You Step or Stride up to your Speed.",
-      "actions": "reaction",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "concentrate",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 64
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "CCC0B338-E00A-5915-834F-4A085811FAE1",
     "kind": "Feat",
     "system": "pf2e",
@@ -10630,57 +9424,6 @@
       {
         "name": "Battlecry!",
         "page": 68
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "AF4CC2CB-DC8F-5A45-A4DD-154AB321114A",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Shared Mind, Shared Heart",
-    "slug": "shared-mind-shared-heart-battlecry",
-    "descr": "Your thoughts and dreams are your student's thoughts and dreams, and vice versa. You develop a permanent mental connection, allowing you to communicate telepathically as long as you're on the same plane. When one of you fails a save against a mental effect, the other can choose to take the results of the failed save instead. If both of you are targeted by the same mental effect requiring a saving throw, you and your student take the better of each of your die rolls for the save. You each still add your own save modifier to the die result. This is a fortune effect.",
-    "data": {
-      "level": 16,
-      "rarity": "common",
-      "traits": [
-        "archetype",
-        "mental"
-      ],
-      "prerequisites": "Iridian Choirmaster Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "Your thoughts and dreams are your student's thoughts and dreams, and vice versa. You develop a permanent mental connection, allowing you to communicate telepathically as long as you're on the same plane. When one of you fails a save against a mental effect, the other can choose to take the results of the failed save instead. If both of you are targeted by the same mental effect requiring a saving throw, you and your student take the better of each of your die rolls for the save. You each still add your own save modifier to the die result. This is a fortune effect.",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "mental",
-          "slug": "mental"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "mental",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!"
       }
     ],
     "modifiers": [],
@@ -11471,59 +10214,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "D4300547-2DD6-59F6-97A5-312CB08FF4C6",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Simultaneous Strike",
-    "slug": "simultaneous-strike-battlecry",
-    "descr": "Moving in unison, you and your student unleash an attack against a foe. Strike a creature, and your student can use their reaction to make a Strike against the same creature. If both attacks are successful, total the damage for the two attacks for the purpose of resistances and weaknesses.",
-    "data": {
-      "level": 14,
-      "rarity": "common",
-      "traits": [
-        "archetype",
-        "flourish"
-      ],
-      "prerequisites": "Iridian Choirmaster Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "Moving in unison, you and your student unleash an attack against a foe. Strike a creature, and your student can use their reaction to make a Strike against the same creature. If both attacks are successful, total the damage for the two attacks for the purpose of resistances and weaknesses.",
-      "actions": "one",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        },
-        {
-          "label": "flourish",
-          "slug": "flourish"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "flourish",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 64
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "C3F3E57C-97AA-5B9C-90B9-E8F97613F8CA",
     "kind": "Feat",
     "system": "pf2e",
@@ -11929,52 +10619,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "4E500920-90B8-54E2-B4DA-FFD7AFD3C05A",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Swordlord Exile",
-    "slug": "swordlord-exile-battlecry",
-    "descr": "You are a swordlord exile. You have abandoned or been abandoned by the Aldori Academy. Aldori swordlords are honor-bound to challenge you on sight. Additionally, your unbridled skill strikes terror in those around you. You can use Dueling Lore instead of Intimidation to Coerce and Demoralize while your [Aldori Dueling Sword](/item/aldori-dueling-sword-battlecry) is visible to the target of your attempt.\n\nWith broken pride, your blade is now a disgraced tool used to remove obstacles between you and your goals, whatever they may be. The first time you hit a creature with an Aldori dueling sword each round, you deal 5 additional precision damage.\n\n---\n\n**Special** You can't take both this feat and [Aldori Swordlord](/feat/aldori-swordlord-battlecry).",
-    "data": {
-      "level": 20,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Aldori Duelist Dedication; you have broken or forsaken the Aldori swordpact",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "You are a swordlord exile. You have abandoned or been abandoned by the Aldori Academy. Aldori swordlords are honor-bound to challenge you on sight. Additionally, your unbridled skill strikes terror in those around you. You can use Dueling Lore instead of Intimidation to Coerce and Demoralize while your Aldori Dueling Sword is visible to the target of your attempt.\n\nWith broken pride, your blade is now a disgraced tool used to remove obstacles between you and your goals, whatever they may be. The first time you hit a creature with an Aldori dueling sword each round, you deal 5 additional precision damage.\n\n---\n\n**Special** You can't take both this feat and Aldori Swordlord.",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 56
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "658CBE16-3AA1-5220-8575-639AB20773A9",
     "kind": "Feat",
     "system": "pf2e",
@@ -12300,53 +10944,6 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
-    "id": "7E218DE9-378E-5FE4-B826-1101F54DB6D5",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Tempo Duelist",
-    "slug": "tempo-duelist-battlecry",
-    "descr": "You move with an unpredictable tempo, shifting between unnervingly slow and rapid movements. You are [Concealed](/condition/concealed-player-core) for 1 round. As the nature of this effect still leaves your location obvious, you can't use this concealment to [Hide](/action/hide-player-core) or [Sneak](/action/sneak-player-core).",
-    "data": {
-      "level": 16,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Aldori Duelist Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "",
-      "benefits": "You move with an unpredictable tempo, shifting between unnervingly slow and rapid movements. You are Concealed for 1 round. As the nature of this effect still leaves your location obvious, you can't use this concealment to Hide or Sneak.",
-      "actions": "one",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 56
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
     "id": "3F35F284-2FB5-5F48-94B5-8C688C8D06C1",
     "kind": "Feat",
     "system": "pf2e",
@@ -12665,53 +11262,6 @@
     "sources": [
       {
         "name": "Battlecry!"
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-07T00:00:00Z",
-    "modified": "2026-09-07T00:00:00Z"
-  },
-  {
-    "id": "08AC7709-B388-5B22-91F5-2673D63F7954",
-    "kind": "Feat",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Unnerving Prowess",
-    "slug": "unnerving-prowess-battlecry",
-    "descr": "**Trigger** You critically succeed at a Strike or [Disarm](/action/disarm-player-core) with your [Aldori Dueling Sword](/item/aldori-dueling-sword-battlecry), or succeed at a Strike or Disarm attempt with your Aldori dueling sword against an opponent during your first turn of an encounter.\n\n---\n\nYour incredible skill with your blade unnerves your foes. You attempt to [Demoralize](/action/demoralize-player-core) the target of your Strike or Disarm. This Demoralize attempt does not have the [auditory](/trait/auditory) trait, nor do you take a penalty to the check if the target doesn't understand your language.",
-    "data": {
-      "level": 6,
-      "rarity": "common",
-      "traits": [
-        "archetype"
-      ],
-      "prerequisites": "Aldori Duelist Dedication",
-      "frequency": "",
-      "requirements": "",
-      "trigger": "You critically succeed at a Strike or Disarm with your Aldori Dueling Sword, or succeed at a Strike or Disarm attempt with your Aldori dueling sword against an opponent during your first turn of an encounter",
-      "benefits": "**Trigger** You critically succeed at a Strike or Disarm with your Aldori Dueling Sword, or succeed at a Strike or Disarm attempt with your Aldori dueling sword against an opponent during your first turn of an encounter.\n\n---\n\nYour incredible skill with your blade unnerves your foes. You attempt to Demoralize the target of your Strike or Disarm. This Demoralize attempt does not have the auditory trait, nor do you take a penalty to the check if the target doesn't understand your language.",
-      "actions": "free",
-      "traitLinks": [
-        {
-          "label": "archetype",
-          "slug": "archetype"
-        }
-      ]
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "battlecry",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "archetype",
-      "battlecry",
-      "remaster"
-    ],
-    "sources": [
-      {
-        "name": "Battlecry!",
-        "page": 56
       }
     ],
     "modifiers": [],

@@ -307,6 +307,14 @@
       ],
       "abilities": [
         {
+          "name": "Free Attribute Boost",
+          "text": "[Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)"
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Additional languages equal to your Intelligence modifier (if it's positive). Choose from [D'ziriak](/language/dziriak), [Diabolic](/language/diabolic), [Minatan](/language/minatan), [Nagaji](/language/nagaji), [Thalassic](/language/thalassic), [Vudrani](/language/vudrani), [Yaksha](/language/yaksha-tian-xia-character-guide-language-language-181), and any other languages to which you have access."
+        },
+        {
           "name": "Darkvision",
           "text": "You can see in darkness and dim light just as well as you can see in bright light."
         }
@@ -319,7 +327,7 @@
         },
         {
           "label": "shadow",
-          "slug": "shadow"
+          "slug": ""
         },
         {
           "label": "wayang",
@@ -396,7 +404,7 @@
         },
         {
           "label": "yaksha",
-          "slug": "yaksha"
+          "slug": ""
         }
       ]
     },

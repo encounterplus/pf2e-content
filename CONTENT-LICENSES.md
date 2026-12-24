@@ -1,9 +1,10 @@
 # Content license map
 
-This module contains one licensed dataset and project-authored pages.
+This independently maintained module has its own installer, credits and
+release cycle. The game system is distributed separately.
 
-- Records whose `attributes.license` value is `ORC-1.0a` are covered by the
-  accompanying `ORC-NOTICE.md`.
+- Records whose `attributes.license` value is `ORC-1.0a` identify the intended
+  licensing basis. See the accompanying `ORC-NOTICE.md`.
 - The GM Tool record (the Encounter XP Planner) carries
   `attributes.license: Project-Code`. It is project-authored and is not ORC
   Licensed Material.
@@ -11,11 +12,18 @@ This module contains one licensed dataset and project-authored pages.
   of the included ORC mechanical rules. Their explicit full-rule links identify
   the corresponding source records, and the archive carries the complete ORC
   notice for those underlying rules.
-- *Rage of Elements* is OGL 1.0a content and is not part of this module. Some
-  ORC records link to its spells and creatures by route; those links resolve
-  only when the separately distributed Rage of Elements module is installed.
-  Linking to it does not include or relicense any OGL material.
+- *Rage of Elements* uses OGL 1.0a. Its separate module supplies targets of
+  cross-module links. Both the source packs and installer exclude
+  records that credit this book directly. An ORC marker cannot relicense
+  OGL material.
 
-The included Community Use notice governs permitted descriptive references to
-Paizo-owned names and marks. No license marker in a record grants rights to
-artwork, trade dress, setting prose, or other excluded material.
+All 25 Beginner Box citations refer to printed pages in the Remaster
+Game Master’s Guide. The source catalog records the publisher’s ORC
+listing and the absence of a separate notice in the supplied PDFs.
+
+The [Community Use notice](COMMUNITY-USE-NOTICE.md) describes the intended
+basis for descriptive names and marks, including language labels.
+The ORC marker on a record does not designate its proper names as open.
+Confirm the publisher's eligibility before relying on it. Record markers do
+not grant rights to artwork, trade dress, setting prose or other reserved
+material.

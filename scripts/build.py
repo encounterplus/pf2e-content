@@ -5,8 +5,8 @@ The archive holds module.json and its banner, one <collection>.json per
 collection (every pack's records merged and sorted), pages.json and
 groups.json for the Operations Center, and the license notices.
 
-Records are packed as stored, with three additions made here rather than in
-the converters: data.sourceName (readable source and page), structured
+The checked-in packs already contain the reviewed versions of all entries.
+The build also adds data.sourceName (readable source and page), structured
 creature damageParts, and systemVersion from module.json.
 
 Usage: python3 scripts/build.py [output.module]
@@ -14,6 +14,7 @@ Usage: python3 scripts/build.py [output.module]
 
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import sys
@@ -23,6 +24,9 @@ from pathlib import Path
 
 
 REPO = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(REPO / "tools"))
+from publication import add_source_name, pack_counts, sort_key
+
 PACKS = REPO / "compendium" / "packs"
 FIXED_TIME = (2020, 1, 1, 0, 0, 0)
 PACK_METADATA = {"module.json", "source.json", "manifest.json"}
@@ -32,7 +36,6 @@ NOTICES = {
     "COMMUNITY-USE-NOTICE.md": REPO / "COMMUNITY-USE-NOTICE.md",
     "CONTENT-LICENSES.md": REPO / "CONTENT-LICENSES.md",
     "notices/ORC-SOURCES.json": REPO / "compendium" / "sources.json",
-    "notices/ORC-SUMMARY.json": REPO / "compendium" / "summary.json",
 }
 PAGE_FILES = ("pages.json", "groups.json")
 TOOL_FILE = "gm-tools.json"
@@ -101,27 +104,6 @@ def add_creature_damage_parts(record: dict) -> None:
         parts = parse_damage_parts(attack.get("damage"))
         if parts:
             attack["damageParts"] = parts
-
-
-def add_source_name(record: dict) -> None:
-    names = []
-    for source in record.get("sources", []):
-        if not isinstance(source, dict):
-            continue
-        name = str(source.get("name") or "").strip()
-        if name:
-            page = source.get("page")
-            names.append(f"{name} pg. {page}" if page else name)
-    if names:
-        record.setdefault("data", {})["sourceName"] = ", ".join(names)
-
-
-def sort_key(record: dict) -> tuple[str, str, str]:
-    return (
-        str(record.get("kind") or "").casefold(),
-        str(record.get("name") or "").casefold(),
-        str(record.get("id") or ""),
-    )
 
 
 def load_collections(system_version: str) -> dict[str, list[dict]]:
@@ -204,9 +186,36 @@ def add_bytes(bundle: zipfile.ZipFile, name: str, content: bytes) -> None:
     bundle.writestr(info, content)
 
 
+def verify_sources(root: Path) -> None:
+    """Require an explicit review for any change, including files the packer skips."""
+    try:
+        expected = json.loads((root / "reviewed-content.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        raise BuildError(f"cannot read reviewed-content.json: {exc}") from exc
+    if not isinstance(expected, dict) or (root / "compendium").is_symlink():
+        raise BuildError("invalid content inventory or compendium path")
+    paths = [root / name for name in (*PAGE_FILES, TOOL_FILE, "CONTENT-LICENSES.md", "COMMUNITY-USE-NOTICE.md")]
+    for path in (root / "compendium").rglob("*"):
+        if path.is_symlink():
+            raise BuildError(f"unexpected link: {path.relative_to(root)}")
+        if path.is_file() and path.name != ".DS_Store":
+            paths.append(path)
+    actual = {}
+    for path in paths:
+        if path.is_symlink() or not path.is_file():
+            raise BuildError(f"expected regular file: {path.relative_to(root)}")
+        actual[path.relative_to(root).as_posix()] = hashlib.sha256(path.read_bytes()).hexdigest()
+    if actual != expected:
+        changed = sorted(k for k in actual.keys() | expected.keys() if actual.get(k) != expected.get(k))
+        raise BuildError("Review content changes before building: " + ", ".join(changed))
+
+
 def build(target: Path) -> dict:
+    verify_sources(REPO)
     module, _ = read_metadata()
+    pages = {name: load_json(REPO / name) for name in PAGE_FILES}
     collections = load_collections(str(module["systemVersion"]))
+    summary = pack_counts(collections)
 
     target.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(target, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as bundle:
@@ -216,8 +225,9 @@ def build(target: Path) -> dict:
                 add_bytes(bundle, module[key], (REPO / module[key]).read_bytes())
         for name, records in collections.items():
             add_bytes(bundle, name, json_bytes(records))
-        for name in PAGE_FILES:
-            add_bytes(bundle, name, json_bytes(load_json(REPO / name)))
+        for name, data in pages.items():
+            add_bytes(bundle, name, json_bytes(data))
+        add_bytes(bundle, "notices/ORC-SUMMARY.json", json_bytes(summary))
         for name, source in NOTICES.items():
             add_bytes(bundle, name, source.read_bytes())
 
@@ -227,7 +237,7 @@ def build(target: Path) -> dict:
         "systemVersion": module["systemVersion"],
         "collections": {name: len(records) for name, records in collections.items()},
         "records": sum(len(records) for records in collections.values()),
-        "pages": len(load_json(REPO / "pages.json")),
+        "pages": len(pages["pages.json"]),
         "bytes": target.stat().st_size,
     }
 

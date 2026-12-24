@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "Aberrant Form",
     "slug": "aberrant-form-impossible-magic-spell-spell-2627",
-    "descr": "**Deity**\n[Haggakal](/deity/haggakal-father-moon-divine-mysteries-deity-deity-493)\n\n---\n\nChanneling the power of vile otherworldly entities into your body, you take a new grotesque form, allowing you to wade into the battlefield while spreading pain and terror in your wake. You transform yourself into a Large aberration. You must have enough space to expand into, or the spell is lost. When you Cast this Spell, choose chuul, gogiteth, gug, or ofalth. While in this form, you gain the [aberration](/trait/aberration) trait. You can [Dismiss](/action/dismiss-player-core) the spell.\n\n You gain the following statistics and abilities regardless of which battle form you choose:\n\n- AC = 18 + your level. Ignore your armor's check penalty and Speed reduction.\n- 13 [temporary Hit Points](/rule/temporary-hit-points-rules-2321).\n- [Darkvision](/rule/darkvision-and-greater-darkvision-rules-2410).\n- One or more unarmed melee attacks specific to the battle form you choose, which are the only attacks you can [Strike](/action/strike-player-core) with. You're trained with them. Your attack modifier is +18, and your damage bonus is +8. These attacks are Strength based (for the purpose of the [enfeebled](/condition/enfeebled-player-core) condition, for example). If your unarmed attack modifier is higher, you can use it instead.\n- Athletics modifier of +20, unless your own modifier is higher.\nYou also gain specific abilities based on the type of aberration you choose:\n\n- **Chuul** Speed 30 feet, [swim](/rule/swim-speed-rules-2351) 25 feet; **Melee** **Single Action** claw ([reach 10 feet](/trait/reach)), **Damage** 2d8 bludgeoning, and after a successful Strike, you can spend an action to attempt to Grab the target.\n- **Gogiteth** Speed 40 feet, [climb](/rule/climb-speed-rules-2349) 30 feet; **Melee** **Single Action** jaws, **Damage** 2d10 piercing, and after a successful Strike, you can spend an action to attempt to Grab the target; **Melee** **Single Action** leg ([agile](/trait/agile), reach 10 feet), **Damage** 2d6+8 piercing.\n- **Gug** Speed 40 feet, climb 20 feet; **Melee** **Single Action** jaws (reach 10 feet), **Damage** 2d12 piercing; **Melee** **Single Action** claw (agile, reach 10 feet), **Damage** 2d8+8 slashing; your multiple joints allow you to fit through tight spaces as if you were a Medium creature.\n- **Ofalth** Speed 30 feet; +2 circumstance bonus on saves against [disease](/trait/disease) and [poison](/trait/poison); **Melee** **Single Action** fist (reach 10 feet), **Damage** 2d12 bludgeoning.\n\n---\n**Heightened (6th)** Your battle form is Huge, and the reach of your attacks increases by 5 feet. You must have space to expand, or the spell is lost. You instead gain AC = 21 + your level, 26 temporary Hit Points, attack modifier +22, damage bonus +13, and Athletics +23.",
+    "descr": "Channeling the power of vile otherworldly entities into your body, you take a new grotesque form, allowing you to wade into the battlefield while spreading pain and terror in your wake. You transform yourself into a Large aberration. You must have enough space to expand into, or the spell is lost. When you Cast this Spell, choose chuul, gogiteth, gug, or ofalth. While in this form, you gain the [aberration](/trait/aberration) trait. You can [Dismiss](/action/dismiss-player-core) the spell.\n\n You gain the following statistics and abilities regardless of which battle form you choose:\n\n- AC = 18 + your level. Ignore your armor's check penalty and Speed reduction.\n- 13 [temporary Hit Points](/rule/temporary-hit-points-rules-2321).\n- [Darkvision](/rule/darkvision-and-greater-darkvision-rules-2410).\n- One or more unarmed melee attacks specific to the battle form you choose, which are the only attacks you can [Strike](/action/strike-player-core) with. You're trained with them. Your attack modifier is +18, and your damage bonus is +8. These attacks are Strength based (for the purpose of the [enfeebled](/condition/enfeebled-player-core) condition, for example). If your unarmed attack modifier is higher, you can use it instead.\n- Athletics modifier of +20, unless your own modifier is higher.\nYou also gain specific abilities based on the type of aberration you choose:\n\n- **Chuul** Speed 30 feet, [swim](/rule/swim-speed-rules-2351) 25 feet; **Melee** **Single Action** claw ([reach 10 feet](/trait/reach)), **Damage** 2d8 bludgeoning, and after a successful Strike, you can spend an action to attempt to Grab the target.\n- **Gogiteth** Speed 40 feet, [climb](/rule/climb-speed-rules-2349) 30 feet; **Melee** **Single Action** jaws, **Damage** 2d10 piercing, and after a successful Strike, you can spend an action to attempt to Grab the target; **Melee** **Single Action** leg ([agile](/trait/agile), reach 10 feet), **Damage** 2d6+8 piercing.\n- **Gug** Speed 40 feet, climb 20 feet; **Melee** **Single Action** jaws (reach 10 feet), **Damage** 2d12 piercing; **Melee** **Single Action** claw (agile, reach 10 feet), **Damage** 2d8+8 slashing; your multiple joints allow you to fit through tight spaces as if you were a Medium creature.\n- **Ofalth** Speed 30 feet; +2 circumstance bonus on saves against [disease](/trait/disease) and [poison](/trait/poison); **Melee** **Single Action** fist (reach 10 feet), **Damage** 2d12 bludgeoning.\n\n---\n**Heightened (6th)** Your battle form is Huge, and the reach of your attacks increases by 5 feet. You must have space to expand, or the spell is lost. You instead gain AC = 21 + your level, 26 temporary Hit Points, attack modifier +22, damage bonus +13, and Athletics +23.",
     "data": {
       "rank": 5,
       "rarity": "common",
@@ -169,7 +169,7 @@
     "systemVersion": "1.2.10",
     "name": "Angel Form",
     "slug": "angel-form-impossible-magic-spell-spell-2629",
-    "descr": "Invoking the celestial realms, you transform into a Medium angel battle form. When you Cast this Spell, choose balisse, choral, kuribu, or tennin. The battle form is Small if you choose choral or kuribu. While in this form, you gain the [angel](/trait/angel), [celestial](/trait/celestial), and [holy](/trait/holy) traits. You have hands in this battle form and can use manipulate actions. You can [Dismiss](/action/dismiss-player-core) the spell. You gain the following statistics and abilities regardless of the form that you choose:\n\n- AC = 22 + your level. Ignore your armor's check penalty and Speed reduction\n- 40 [temporary Hit Points](/rule/temporary-hit-points-rules-2321) and [weakness](/rule/weakness-rules-2317) 10 to unholy.\n- [Darkvision](/rule/darkvision-and-greater-darkvision-rules-2410).\n- One or more attacks specific to the battle form you choose, which are the only attacks you can [Strike](/action/strike-player-core) with. You're trained with them. Your attack modifier is +25, and your damage bonus is +12. Melee attacks are Strength based (for the purpose of the [enfeebled](/condition/enfeebled-player-core) condition, for example), and ranged attacks are Dexterity based. If your attack modifier is higher for the given unarmed attack or weapon, you can use it instead.\n- Athletics modifier of +25, unless your own modifier is higher.\nYou also gain specific abilities based on the type of angel you choose:\n\n- **Balisse** Speed 30 feet, [fly](/rule/fly-speed-rules-2350) 40 feet; Perception modifier of +26 to detect lies and illusions unless your own modifier is higher; **Melee** **Single Action** scimitar ([fire](/trait/fire), [forceful](/trait/forceful), holy, [magical](/trait/magical), [sweep](/trait/sweep)), **Damage** 2d6 slashing plus 2d6 fire.\n- **Choral** Speed 30 feet, fly 40 feet; +1 status bonus to AC and saves against auditory and sonic; **Melee** **Single Action** fist ([agile](/trait/agile), holy, magical, [unarmed](/trait/unarmed)), **Damage** 2d6 bludgeoning; **Ranged** **Single Action** piercing hymn (holy, magical, range 90 feet), **Damage** 3d6 sonic and [deafened](/condition/deafened-player-core) for 1 round on a critical hit.\n- **Kuribu** Speed 25 feet, fly 40 feet; [resistance](/rule/resistance-rules-2318) 10 to electricity and fire; **Melee** **Single Action** fist (agile, holy, magical, unarmed), **Damage** 3d4 bludgeoning; **Ranged** **Single Action** composite shortbow (deadly 2d10, holy, magical, [propulsive](/trait/propulsive), range increment 60 feet), **Damage** 3d6 piercing.\n- **Tennin** Speed 30 feet, fly 60 feet; can Step into [difficult terrain](/rule/difficult-terrain-rules-2366) and use land and fly Speeds to Step; **Melee** **Single Action** fist (agile, holy, magical, [nonlethal](/trait/nonlethal), unarmed), **Damage** 1d6 bludgeoning plus 1d6 cold and 1d6 spirit.\n\n---\n**Heightened (9th)** Your battle form is Large if you choose balisse or tennin. You must have space to expand into, or the spell is lost. You instead gain AC = 22 + your level, 60 temporary Hit Points, weakness 15 to unholy, attack modifier +30, damage bonus +20, and Athletics +33.",
+    "descr": "Invoking the celestial realms, you transform into a Medium angel battle form. When you Cast this Spell, choose balisse, choral, kuribu, or tennin. The battle form is Small if you choose choral or kuribu. While in this form, you gain the angel, celestial, and [holy](/trait/holy) traits. You have hands in this battle form and can use manipulate actions. You can [Dismiss](/action/dismiss-player-core) the spell. You gain the following statistics and abilities regardless of the form that you choose:\n\n- AC = 22 + your level. Ignore your armor's check penalty and Speed reduction\n- 40 [temporary Hit Points](/rule/temporary-hit-points-rules-2321) and [weakness](/rule/weakness-rules-2317) 10 to unholy.\n- [Darkvision](/rule/darkvision-and-greater-darkvision-rules-2410).\n- One or more attacks specific to the battle form you choose, which are the only attacks you can [Strike](/action/strike-player-core) with. You're trained with them. Your attack modifier is +25, and your damage bonus is +12. Melee attacks are Strength based (for the purpose of the [enfeebled](/condition/enfeebled-player-core) condition, for example), and ranged attacks are Dexterity based. If your attack modifier is higher for the given unarmed attack or weapon, you can use it instead.\n- Athletics modifier of +25, unless your own modifier is higher.\nYou also gain specific abilities based on the type of angel you choose:\n\n- **Balisse** Speed 30 feet, [fly](/rule/fly-speed-rules-2350) 40 feet; Perception modifier of +26 to detect lies and illusions unless your own modifier is higher; **Melee** **Single Action** scimitar ([fire](/trait/fire), [forceful](/trait/forceful), holy, [magical](/trait/magical), [sweep](/trait/sweep)), **Damage** 2d6 slashing plus 2d6 fire.\n- **Choral** Speed 30 feet, fly 40 feet; +1 status bonus to AC and saves against auditory and sonic; **Melee** **Single Action** fist ([agile](/trait/agile), holy, magical, [unarmed](/trait/unarmed)), **Damage** 2d6 bludgeoning; **Ranged** **Single Action** piercing hymn (holy, magical, range 90 feet), **Damage** 3d6 sonic and [deafened](/condition/deafened-player-core) for 1 round on a critical hit.\n- **Kuribu** Speed 25 feet, fly 40 feet; [resistance](/rule/resistance-rules-2318) 10 to electricity and fire; **Melee** **Single Action** fist (agile, holy, magical, unarmed), **Damage** 3d4 bludgeoning; **Ranged** **Single Action** composite shortbow (deadly 2d10, holy, magical, [propulsive](/trait/propulsive), range increment 60 feet), **Damage** 3d6 piercing.\n- **Tennin** Speed 30 feet, fly 60 feet; can Step into [difficult terrain](/rule/difficult-terrain-rules-2366) and use land and fly Speeds to Step; **Melee** **Single Action** fist (agile, holy, magical, [nonlethal](/trait/nonlethal), unarmed), **Damage** 1d6 bludgeoning plus 1d6 cold and 1d6 spirit.\n\n---\n**Heightened (9th)** Your battle form is Large if you choose balisse or tennin. You must have space to expand into, or the spell is lost. You instead gain AC = 22 + your level, 60 temporary Hit Points, weakness 15 to unholy, attack modifier +30, damage bonus +20, and Athletics +33.",
     "data": {
       "rank": 7,
       "rarity": "common",
@@ -250,7 +250,7 @@
     "systemVersion": "1.2.10",
     "name": "Animal Allies",
     "slug": "animal-allies-impossible-magic-spell-spell-2630",
-    "descr": "**Deities**\n[Tjasse](/deity/tjasse-lord-of-talons-divine-mysteries-deity-deity-498), [Tresmalvos](/deity/tresmalvos-the-cistern-queen-divine-mysteries-deity-deity-421), [Yig](/deity/yig-father-of-serpents-divine-mysteries-deity-deity-579)\n\n**Area** 5-foot [emanation](/rule/emanation-rules-2387)\n\n**Defense**\n[basic](/rule/basic-saving-throws-rules-2297) Reflex\n\n---\n\nYou summon tiny, ordinary animals from the environment, such as insects, birds, or fish, to quickly lash out at nearby foes. The animals swarm around the creatures in the area, dealing 3d4 piercing damage to each creature with a basic Reflex save.\n\n---\n**Heightened (+1)** The damage increases by 3d4.",
+    "descr": "**Area** 5-foot [emanation](/rule/emanation-rules-2387)\n\n**Defense**\n[basic](/rule/basic-saving-throws-rules-2297) Reflex\n\n---\n\nYou summon tiny, ordinary animals from the environment, such as insects, birds, or fish, to quickly lash out at nearby foes. The animals swarm around the creatures in the area, dealing 3d4 piercing damage to each creature with a basic Reflex save.\n\n---\n**Heightened (+1)** The damage increases by 3d4.",
     "data": {
       "rank": 1,
       "rarity": "common",
@@ -570,7 +570,7 @@
     "systemVersion": "1.2.10",
     "name": "Ash Cloud",
     "slug": "ash-cloud-impossible-magic-spell-spell-2633",
-    "descr": "**Deity**\n[Mhar](/deity/mhar-the-world-thunder-divine-mysteries-deity-deity-571)\n\n**Area** 20-foot [burst](/rule/burst-rules-2385)\n\n---\n\nYou summon a tumultuous cloud of ash and smoke. The cloud is [difficult terrain](/rule/difficult-terrain-rules-2366) for flying creatures, and creatures in the cloud can't detect anything using their sense of smell. Creatures that start their turn within the cloud take 2d4 fire damage as their lungs fill with the hot, acrid smoke, with a Fortitude save.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target takes half damage.\n\n**Failure** The target takes full damage and is [dazzled](/condition/dazzled-player-core) for 1 round.\n\n**Critical Failure** The target takes double damage and is [blinded](/condition/blinded-player-core) for 1 round.\n\n---\n**Heightened (+1)** The damage increases by 1d4.",
+    "descr": "**Area** 20-foot [burst](/rule/burst-rules-2385)\n\n---\n\nYou summon a tumultuous cloud of ash and smoke. The cloud is [difficult terrain](/rule/difficult-terrain-rules-2366) for flying creatures, and creatures in the cloud can't detect anything using their sense of smell. Creatures that start their turn within the cloud take 2d4 fire damage as their lungs fill with the hot, acrid smoke, with a Fortitude save.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target takes half damage.\n\n**Failure** The target takes full damage and is [dazzled](/condition/dazzled-player-core) for 1 round.\n\n**Critical Failure** The target takes double damage and is [blinded](/condition/blinded-player-core) for 1 round.\n\n---\n**Heightened (+1)** The damage increases by 1d4.",
     "data": {
       "rank": 2,
       "rarity": "common",
@@ -655,7 +655,7 @@
     "systemVersion": "1.2.10",
     "name": "Befitting Attire",
     "slug": "befitting-attire-impossible-magic-spell-spell-2634",
-    "descr": "**Deity**\nThe Resplendent Court\n\n---\n\nYou cloak the targets in an illusion, shaping their clothing and worn items into ones suitable for a particular occasion. You visualize the occasion, and the spell creates illusory attire customized to each target. For instance, if you visualized a noble ball, armor would appear to be fine clothing. This doesn't change identifying details of the targets' appearances other than their clothes.\n\n Any creature that touches the attire, uses the [Seek](/action/seek-player-core) action to examine it, or otherwise interacts with it can attempt to disbelieve your illusion.\n\n---\n**Heightened (4th)** You can target up to 20 creatures.\n\n**Heightened (5th)** You can target up to 100 creatures.",
+    "descr": "You cloak the targets in an illusion, shaping their clothing and worn items into ones suitable for a particular occasion. You visualize the occasion, and the spell creates illusory attire customized to each target. For instance, if you visualized a noble ball, armor would appear to be fine clothing. This doesn't change identifying details of the targets' appearances other than their clothes.\n\n Any creature that touches the attire, uses the [Seek](/action/seek-player-core) action to examine it, or otherwise interacts with it can attempt to disbelieve your illusion.\n\n---\n**Heightened (4th)** You can target up to 20 creatures.\n\n**Heightened (5th)** You can target up to 100 creatures.",
     "data": {
       "rank": 2,
       "rarity": "common",
@@ -884,7 +884,7 @@
     "systemVersion": "1.2.10",
     "name": "Biting Words",
     "slug": "biting-words-impossible-magic-spell-spell-2636",
-    "descr": "**Deity**\nAbrogail\n\n**Defense**\nAC\n\n---\n\nYou entwine magic with your voice, causing your taunts and jibes to physically harm your enemies. You can attack with your words once when you finish Casting the Spell, and can repeat the attack once on each of your subsequent turns by taking a single action, which has the [attack](/trait/attack), [concentrate](/trait/concentrate), and [linguistic](/trait/linguistic) traits. After your third attack total, the spell ends. When you attack with _biting words_, make a ranged spell attack roll against a creature within 30 feet, dealing 2d6 sonic damage if you hit (or double damage on a critical hit).\n\n---\n**Heightened (+1)** The damage increases by 2d6.",
+    "descr": "**Defense**\nAC\n\n---\n\nYou entwine magic with your voice, causing your taunts and jibes to physically harm your enemies. You can attack with your words once when you finish Casting the Spell, and can repeat the attack once on each of your subsequent turns by taking a single action, which has the [attack](/trait/attack), [concentrate](/trait/concentrate), and [linguistic](/trait/linguistic) traits. After your third attack total, the spell ends. When you attack with _biting words_, make a ranged spell attack roll against a creature within 30 feet, dealing 2d6 sonic damage if you hit (or double damage on a critical hit).\n\n---\n**Heightened (+1)** The damage increases by 2d6.",
     "data": {
       "rank": 1,
       "rarity": "common",
@@ -977,7 +977,7 @@
     "systemVersion": "1.2.10",
     "name": "Blazing Dive",
     "slug": "blazing-dive-impossible-magic-spell-spell-2637",
-    "descr": "**Deities**\n[Mahja Firehair](/deity/mahja-firehair-matron-of-rites-divine-mysteries-deity-deity-557), [Vonymos](/deity/vonymos-the-mourning-storm-divine-mysteries-deity-deity-553), [Xiquiripat](/deity/xiquiripat-the-flying-scab-divine-mysteries-deity-deity-603), [Zursvaater](/deity/zursvaater-prince-of-steel-divine-mysteries-deity-deity-501)\n\n**Defense**\n[basic](/rule/basic-saving-throws-rules-2297) Reflex\n\n---\n\nSuperheated air collects under you, buoying you high into the sky before you plummet back down in a fiery comet. You Fly 15 feet straight up into the air, then [Fly](/action/fly-player-core) in a straight [line](/rule/line-rules-2388) to an empty space of your choice on the ground within 60 feet. When you land, blistering air blasts out from you, dealing 3d4 bludgeoning damage and 3d6 fire damage (basic Reflex save) to all creatures in a 10-foot [emanation](/rule/emanation-rules-2387).\n\n---\n**Heightened (+1)** The damage increases by 1d4 bludgeoning and 1d6 fire.",
+    "descr": "**Defense**\n[basic](/rule/basic-saving-throws-rules-2297) Reflex\n\n---\n\nSuperheated air collects under you, buoying you high into the sky before you plummet back down in a fiery comet. You Fly 15 feet straight up into the air, then [Fly](/action/fly-player-core) in a straight [line](/rule/line-rules-2388) to an empty space of your choice on the ground within 60 feet. When you land, blistering air blasts out from you, dealing 3d4 bludgeoning damage and 3d6 fire damage (basic Reflex save) to all creatures in a 10-foot [emanation](/rule/emanation-rules-2387).\n\n---\n**Heightened (+1)** The damage increases by 1d4 bludgeoning and 1d6 fire.",
     "data": {
       "rank": 3,
       "rarity": "common",
@@ -2377,7 +2377,7 @@
     "systemVersion": "1.2.10",
     "name": "Bottomless Stomach",
     "slug": "bottomless-stomach-impossible-magic-spell-spell-2648",
-    "descr": "**Deities**\n[Lurlup](/deity/lurlup-big-eater-brother-divine-mysteries-deity-deity-504), [Orgesh](/deity/orgesh-the-faceless-god-divine-mysteries-deity-deity-576), [Vapula](/deity/vapula-the-exchequer-divine-mysteries-deity-deity-532)\n\n---\n\nYou create a shimmering extradimensional space accessible from the target's mouth. The space can hold objects and equipment, up to a total of 10 Bulk. This extradimensional storage doesn't hamper the target's ability to eat, drink, speak (if applicable), or otherwise act, as it only opens and closes when the target chooses.\n\n The target can [Interact](/action/interact-player-core) to swallow an object of up to 1 Bulk, which doesn't harm the object or the target. If the extradimensional space is full, the target can't add any more objects until first removing one or more stored objects. Organic matter and living creatures can't be stored in this space. The extradimensional storage is obvious to any creature who looks into the target's mouth, as the entryway shimmers slightly, though this doesn't clearly reveal the contents inside.\n\n The target can Interact to spit out a single object of their choice, causing the object to fall to the ground in the target's space. The target can Interact three times in a row to spit out the entire contents of the extradimensional storage; the target doesn't have to take these actions all in the same turn, but if they take any other actions in between, the target has to start over. The items eject into the target's space, possibly spilling out into adjacent spaces if there's too much to fit.\n\n When the spell ends or the target falls [unconscious](/condition/unconscious-player-core), the contents of the extradimensional storage are disgorged in a riotous spew, landing in the nearest unoccupied space, a bit wet but otherwise unharmed.\n\n---\n**Heightened (5th)** The duration increases to 8 hours.",
+    "descr": "You create a shimmering extradimensional space accessible from the target's mouth. The space can hold objects and equipment, up to a total of 10 Bulk. This extradimensional storage doesn't hamper the target's ability to eat, drink, speak (if applicable), or otherwise act, as it only opens and closes when the target chooses.\n\n The target can [Interact](/action/interact-player-core) to swallow an object of up to 1 Bulk, which doesn't harm the object or the target. If the extradimensional space is full, the target can't add any more objects until first removing one or more stored objects. Organic matter and living creatures can't be stored in this space. The extradimensional storage is obvious to any creature who looks into the target's mouth, as the entryway shimmers slightly, though this doesn't clearly reveal the contents inside.\n\n The target can Interact to spit out a single object of their choice, causing the object to fall to the ground in the target's space. The target can Interact three times in a row to spit out the entire contents of the extradimensional storage; the target doesn't have to take these actions all in the same turn, but if they take any other actions in between, the target has to start over. The items eject into the target's space, possibly spilling out into adjacent spaces if there's too much to fit.\n\n When the spell ends or the target falls [unconscious](/condition/unconscious-player-core), the contents of the extradimensional storage are disgorged in a riotous spew, landing in the nearest unoccupied space, a bit wet but otherwise unharmed.\n\n---\n**Heightened (5th)** The duration increases to 8 hours.",
     "data": {
       "rank": 3,
       "rarity": "common",
@@ -2601,7 +2601,7 @@
     "systemVersion": "1.2.10",
     "name": "Burning Blossoms",
     "slug": "burning-blossoms-impossible-magic-spell-spell-2650",
-    "descr": "**Deities**\n[Arundhat](/deity/arundhat-the-sacred-perfume-divine-mysteries-deity-deity-610), [Yuelral](/deity/yuelral-the-wise-divine-mysteries-deity-deity-463)\n\n---\n\nAn intangible hollow tree grows to towering height, radiating a fiery passion and fascinating viewers. The base of the tree takes up a single square and grows 100 feet upward, while its branches extend outward 30 feet, forming the spell's cylindrical area. The tree then blossoms, growing delicate white flowers that burn with white-hot fire. As the tree's branches gently rustle in the wind, flower petals drift to the ground in a shower of flame. Any creature that ends its turn under the tree's branches takes 6d6 fire damage from the burning petals.\n\n Any enemy that can see the tree, even if the enemy is outside the spell's area, must attempt a Will save. This is an [emotion](/trait/emotion), [mental](/trait/mental), and [visual](/trait/visual) effect. Creatures fascinated with the tree must use at least one of their actions on each of their turns to move toward the tree.\n\n**Critical Success** The creature is unaffected and is temporarily immune for 24 hours.\n\n**Success** The creature is unaffected, but it must attempt a new save at the end of its turn if it can still see the tree.\n\n**Failure** The creature is [fascinated](/condition/fascinated-player-core) with the tree until the end of its next turn. If it can still see the tree at the end of its turn, it must attempt a new save.\n\n**Critical Failure** The creature is fascinated with the tree until the spell ends. The tree's fire damage doesn't end the fascination, but other [hostile actions](/rule/hostile-actions-rules-2251) end it as normal. If the fascination ends, the creature must attempt a new save at the end of its turn if it can still see the tree.\n\n---\n**Heightened (+1)** The damage increases by 1d6.",
+    "descr": "An intangible hollow tree grows to towering height, radiating a fiery passion and fascinating viewers. The base of the tree takes up a single square and grows 100 feet upward, while its branches extend outward 30 feet, forming the spell's cylindrical area. The tree then blossoms, growing delicate white flowers that burn with white-hot fire. As the tree's branches gently rustle in the wind, flower petals drift to the ground in a shower of flame. Any creature that ends its turn under the tree's branches takes 6d6 fire damage from the burning petals.\n\n Any enemy that can see the tree, even if the enemy is outside the spell's area, must attempt a Will save. This is an [emotion](/trait/emotion), [mental](/trait/mental), and [visual](/trait/visual) effect. Creatures fascinated with the tree must use at least one of their actions on each of their turns to move toward the tree.\n\n**Critical Success** The creature is unaffected and is temporarily immune for 24 hours.\n\n**Success** The creature is unaffected, but it must attempt a new save at the end of its turn if it can still see the tree.\n\n**Failure** The creature is [fascinated](/condition/fascinated-player-core) with the tree until the end of its next turn. If it can still see the tree at the end of its turn, it must attempt a new save.\n\n**Critical Failure** The creature is fascinated with the tree until the spell ends. The tree's fire damage doesn't end the fascination, but other [hostile actions](/rule/hostile-actions-rules-2251) end it as normal. If the fascination ends, the creature must attempt a new save at the end of its turn if it can still see the tree.\n\n---\n**Heightened (+1)** The damage increases by 1d6.",
     "data": {
       "rank": 8,
       "rarity": "common",
@@ -2903,95 +2903,13 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "41FD045F-DC7F-5E00-9146-2D9D383282BA",
-    "kind": "Spell",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Call of the Quenching",
-    "slug": "call-of-the-quenching-impossible-magic-spell-spell-2870",
-    "descr": "**Area** 1-mile [burst](/rule/burst-rules-2385) centered on you\n\n---\n\nLegends say Aroden and Arazni called upon the Boundless Sea itself to defeat the fiery lizard Cuetzmonquali and the Army of Fire. Using yourself as the planar key, you blow the conch to call forth a boundless sea and its inhabitants to aid you. Water falls as a torrential shower, making the area of the spell [difficult terrain](/rule/difficult-terrain-rules-2366) for all enemies. You and all allies within the area gain resistance 15 to fire and are [concealed](/condition/concealed-player-core). Countless sea creatures swim through the sky and attack your foes. An enemy that ends its turn within the area takes 7d4 piercing and 7d4 bludgeoning damage ([basic](/rule/basic-saving-throws-rules-2297) Reflex save). When you Fuel _Call of the Quenching_, you cast an 8th-rank _[summon animal](/spell/summon-animal-player-core)_ spell without expending a spell slot. The animal you summon must have the amphibious or [aquatic](/trait/aquatic) trait and gains a fly Speed equal to its swim Speed. You can Sustain any number of animals created this way whenever you Sustain this spell.\n\n---\n\n**Lethologic Mark** You become closely aligned with elemental water and constantly feel sluggish while away from it. You take a –5-foot status penalty to your land Speed that's suppressed when you're within 1 mile of an ocean or a portal to the Plane of Water. You heal the mark if you take damage from dragon breath from three different [dragons](/trait/dragon) with the [primal](/trait/primal) or [water](/trait/water) trait.\n\n---\n**Heightened (+1)** The bludgeoning and piercing damage both increase by 1d4. The rank of the _summon animal_ spell increases by 1.",
-    "data": {
-      "rank": 7,
-      "rarity": "unique",
-      "traits": [
-        "concentrate",
-        "impossible",
-        "manipulate",
-        "water"
-      ],
-      "cost": "a conch from the Plane of Water worth 1,000 gp × the spell’s rank",
-      "cast": "Three Actions",
-      "range": "",
-      "targets": "",
-      "requirements": "",
-      "trigger": "",
-      "defense": "reflex",
-      "traditions": [
-        "primal"
-      ],
-      "traditionsText": "Primal",
-      "type": "spell",
-      "area": "1-mile burst centered on you",
-      "castActions": [
-        "three"
-      ],
-      "actions": "three",
-      "traitLinks": [
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        },
-        {
-          "label": "impossible",
-          "slug": "impossible"
-        },
-        {
-          "label": "manipulate",
-          "slug": "manipulate"
-        },
-        {
-          "label": "water",
-          "slug": "water"
-        }
-      ],
-      "durationText": "1 minute",
-      "duration": 1,
-      "durationType": "time",
-      "durationUnit": "minute"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "impossible-magic",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "concentrate",
-      "impossible",
-      "impossible-magic",
-      "manipulate",
-      "remaster",
-      "spell",
-      "water"
-    ],
-    "sources": [
-      {
-        "name": "Impossible Magic",
-        "url": "https://2e.aonprd.com/Spells.aspx?ID=2870",
-        "page": 175
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "00BC0B53-0A14-5090-A6AA-BD9FFBD4CF00",
     "kind": "Spell",
     "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Cast into Time",
     "slug": "cast-into-time-impossible-magic-spell-spell-2653",
-    "descr": "**Deities**\n[Faith in the Fallen](/deity/faith-in-the-fallen-divine-mysteries-deity-deity-367), [Yhidothrus](/deity/yhidothrus-the-ravager-worm-divine-mysteries-deity-deity-441)\n\n**Area** 15-foot [cone](/rule/cone-rules-2386)\n\n---\n\nYou release a wave of temporal energy that sends creatures violently tumbling through time, scarring their thoughts with the information flowing around them. Although the journey can feel like it lasts for minutes or even days, the targets reappear instantly. Witnessing this chaotic flow of time and being bashed against objects from the past and future deals 5d8 mental damage and 5d6 bludgeoning damage to creatures in the area, with a Fortitude save. A creature that falls into time disappears until the end of your turn. It then reappears in the same space it left; if that space is occupied, it appears in the nearest empty space, chosen by the GM. Creatures that are immune to [mental](/trait/mental) effects can still be affected by this spell but take no mental damage.\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature falls into time. When it returns, it takes half damage.\n\n**Failure** The creature falls into time. When it returns, it takes full damage and is [sickened 1](/condition/sickened-player-core).\n\n**Critical Failure** The creature falls into time. When it returns, it takes double damage and is sickened 2.\n\n---\n**Heightened (+1)** The bludgeoning damage increases by 2d6.",
+    "descr": "**Area** 15-foot [cone](/rule/cone-rules-2386)\n\n---\n\nYou release a wave of temporal energy that sends creatures violently tumbling through time, scarring their thoughts with the information flowing around them. Although the journey can feel like it lasts for minutes or even days, the targets reappear instantly. Witnessing this chaotic flow of time and being bashed against objects from the past and future deals 5d8 mental damage and 5d6 bludgeoning damage to creatures in the area, with a Fortitude save. A creature that falls into time disappears until the end of your turn. It then reappears in the same space it left; if that space is occupied, it appears in the nearest empty space, chosen by the GM. Creatures that are immune to [mental](/trait/mental) effects can still be affected by this spell but take no mental damage.\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature falls into time. When it returns, it takes half damage.\n\n**Failure** The creature falls into time. When it returns, it takes full damage and is [sickened 1](/condition/sickened-player-core).\n\n**Critical Failure** The creature falls into time. When it returns, it takes double damage and is sickened 2.\n\n---\n**Heightened (+1)** The bludgeoning damage increases by 2d6.",
     "data": {
       "rank": 6,
       "rarity": "common",
@@ -3548,7 +3466,7 @@
         },
         {
           "label": "shadow",
-          "slug": "shadow"
+          "slug": ""
         }
       ],
       "durationText": "1 minute",
@@ -4451,7 +4369,7 @@
     "systemVersion": "1.2.10",
     "name": "Daemon Form",
     "slug": "daemon-form-impossible-magic-spell-spell-2668",
-    "descr": "You infuse yourself with the corrupting death and pure malevolence of Abaddon, transforming into a Large daemon battle form. You must have enough space to expand into, or the spell is lost. When you Cast this Spell, you choose lacridaemon, leukodaemon, meladaemon, or venedaemon. The battle form is Medium if you choose lacridaemon or venedaemon. While in this form, you gain the [daemon](/trait/daemon), [fiend](/trait/fiend), and [unholy](/trait/unholy) traits. You have hands in this battle form and can use manipulate actions. You can [Dismiss](/action/dismiss-player-core) the spell.\n\n You gain the following statistics and abilities regardless of the form that you choose:\n\n- AC = 21 + your level. Ignore your armor check's penalty and Speed reduction.\n- 20 [temporary Hit Points](/rule/temporary-hit-points-rules-2321) and [weakness](/rule/weakness-rules-2317) 5 to [holy](/trait/holy).\n- A +2 status bonus to all saving throws against [death](/trait/death) effects.\n- Resistance 10 to [poison](/trait/poison).\n- [Darkvision](/rule/darkvision-and-greater-darkvision-rules-2410).\n- One or more attacks specific to the battle form you use, which are the only attacks you can Strike with. You're trained with them. Your attack modifier is +21, and your damage bonus is +12. These attacks are Strength based (for the purpose of the [enfeebled](/condition/enfeebled-player-core) condition, for example). If your unarmed attack modifier is higher, you can use it instead.\n- Athletics modifier of +23, unless your own modifier is higher.\nYou also gain specific abilities based on the type of Daemon you choose:\n\n- **Lacridaemon** Speed 25 feet, [fly](/rule/fly-speed-rules-2350) 40 feet; resistance 10 to cold; **Melee** **Single Action** jaws ([magical](/trait/magical), unholy), **Damage** 1d8 piercing plus 1d6 cold and 1d4 poison; **Melee** **Single Action** claw ([agile](/trait/agile), magical, unholy), **Damage** 1d6 slashing plus 1d6 cold.\n- **Leukodaemon** Speed 25 feet, fly 40 feet; +2 status bonus to saves against diseases; **Melee** **Single Action** jaws (magical, [reach 10 feet](/trait/reach), unholy), **Damage** 2d10 piercing; **Melee** **Single Action** claw (agile, magical, reach 10 feet, unholy), **Damage** 2d6 slashing; **Ranged** **Single Action** composite longbow ([deadly d10](/trait/deadly), magical, range increment 100 feet, unholy, [volley](/trait/volley)), **Damage** 2d8 piercing.\n- **Meladaemon** Speed 25 feet, fly 40 feet; **Melee** **Single Action** jaws (magical, reach 10 feet, unholy), **Damage** 2d10 piercing; **Melee** **Single Action** claw (agile, magical, reach 10 feet, unholy, [void](/trait/void)), **Damage** 1d6 slashing plus 1d6 void, and after a successful Strike, you can spend an action to attempt to Grab the target.\n- **Venedaemon** Speed 25 feet; sense magical items and active spells within 60 feet as an [imprecise sense](/rule/senses-rules-2405); **Melee** **Single Action** tentacle (agile, magical, reach 10 feet, unholy), **Damage** 2d6 bludgeoning.",
+    "descr": "You infuse yourself with corrupting death and pure malevolence, transforming into a Large daemon battle form. You must have enough space to expand into, or the spell is lost. When you Cast this Spell, you choose lacridaemon, leukodaemon, meladaemon, or venedaemon. The battle form is Medium if you choose lacridaemon or venedaemon. While in this form, you gain the daemon, fiend, and [unholy](/trait/unholy) traits. You have hands in this battle form and can use manipulate actions. You can [Dismiss](/action/dismiss-player-core) the spell.\n\nYou gain the following statistics and abilities regardless of the form that you choose:\n\n- AC = 21 + your level. Ignore your armor check's penalty and Speed reduction.\n- 20 [temporary Hit Points](/rule/temporary-hit-points-rules-2321) and [weakness](/rule/weakness-rules-2317) 5 to [holy](/trait/holy).\n- A +2 status bonus to all saving throws against [death](/trait/death) effects.\n- Resistance 10 to [poison](/trait/poison).\n- [Darkvision](/rule/darkvision-and-greater-darkvision-rules-2410).\n- One or more attacks specific to the battle form you use, which are the only attacks you can Strike with. You're trained with them. Your attack modifier is +21, and your damage bonus is +12. These attacks are Strength based (for the purpose of the [enfeebled](/condition/enfeebled-player-core) condition, for example). If your unarmed attack modifier is higher, you can use it instead.\n- Athletics modifier of +23, unless your own modifier is higher.\nYou also gain specific abilities based on the type of Daemon you choose:\n\n- **Lacridaemon** Speed 25 feet, [fly](/rule/fly-speed-rules-2350) 40 feet; resistance 10 to cold; **Melee** **Single Action** jaws ([magical](/trait/magical), unholy), **Damage** 1d8 piercing plus 1d6 cold and 1d4 poison; **Melee** **Single Action** claw ([agile](/trait/agile), magical, unholy), **Damage** 1d6 slashing plus 1d6 cold.\n- **Leukodaemon** Speed 25 feet, fly 40 feet; +2 status bonus to saves against diseases; **Melee** **Single Action** jaws (magical, [reach 10 feet](/trait/reach), unholy), **Damage** 2d10 piercing; **Melee** **Single Action** claw (agile, magical, reach 10 feet, unholy), **Damage** 2d6 slashing; **Ranged** **Single Action** composite longbow ([deadly d10](/trait/deadly), magical, range increment 100 feet, unholy, [volley](/trait/volley)), **Damage** 2d8 piercing.\n- **Meladaemon** Speed 25 feet, fly 40 feet; **Melee** **Single Action** jaws (magical, reach 10 feet, unholy), **Damage** 2d10 piercing; **Melee** **Single Action** claw (agile, magical, reach 10 feet, unholy, [void](/trait/void)), **Damage** 1d6 slashing plus 1d6 void, and after a successful Strike, you can spend an action to attempt to Grab the target.\n- **Venedaemon** Speed 25 feet; sense magical items and active spells within 60 feet as an [imprecise sense](/rule/senses-rules-2405); **Melee** **Single Action** tentacle (agile, magical, reach 10 feet, unholy), **Damage** 2d6 bludgeoning.",
     "data": {
       "rank": 6,
       "rarity": "common",
@@ -5078,7 +4996,7 @@
     "systemVersion": "1.2.10",
     "name": "Demon Form",
     "slug": "demon-form-impossible-magic-spell-spell-2674",
-    "descr": "You corrupt yourself with the sin of the Outer Rifts, transforming into a Medium demon battle form. When you Cast this Spell, choose abrikandilu, brimorak, kithangian, or vloriak. If you choose kithangian, the battle form is Large, and you must have enough space to expand into, or the spell is lost. While in this form, you gain the [demon](/trait/demon), [fiend](/trait/fiend), and [unholy](/trait/unholy) traits. You have hands in this battle form and can use [manipulate](/trait/manipulate) actions. You can [Dismiss](/action/dismiss-player-core) the spell.\n\n You gain the following statistics and abilities regardless of the form that you choose:\n\n- AC = 20 + your level. Ignore your armor check's penalty and Speed reduction.\n- 30 [temporary Hit Points](/rule/temporary-hit-points-rules-2321), [weakness](/rule/weakness-rules-2317) 5 to cold iron, and weakness 5 to [holy](/trait/holy).\n- [Darkvision](/rule/darkvision-and-greater-darkvision-rules-2410).\n- One or more attacks specific to the battle form you use, which are the only attacks you can [Strike](/action/strike-player-core) with. You're trained with them. Your attack modifier is +22, and your damage bonus is +12. These attacks are Strength based (for the purpose of the [enfeebled](/condition/enfeebled-player-core) condition, for example). If your attack modifier is higher for the given unarmed attack or weapon, you can use it instead.\n- Athletics modifier of +23, unless your own modifier is higher.\nYou also gain specific abilities based on the type of demon you choose:\n\n- **Abrikandilu** Speed 25 feet; **Melee** **Single Action** jaws ([magical](/trait/magical), [unarmed](/trait/unarmed), unholy), **Damage** 2d6 piercing, and [clumsy](/condition/clumsy-player-core) 1 for 1 minute on a critical hit; **Melee** **Single Action** claw ([agile](/trait/agile), magical, unarmed, unholy), **Damage** 2d6 slashing; **Ranged** **Single Action** hurled debris (range increment 20 feet, unholy), **Damage** 2d6 bludgeoning.\n- **Brimorak** Speed 30 feet; **Melee** **Single Action** flaming sword (magical, unholy), **Damage** 2d8 slashing plus 1d6 fire; **Melee** **Single Action** hoof (agile, unarmed, unholy), **Damage** 2d4 bludgeoning plus 1d6 fire.\n- **Kithangian** Speed 30 feet; **Melee** **Single Action** pincer (magical, [reach 10 feet](/trait/reach), unarmed, unholy), **Damage** 1d12 slashing, and after a successful Strike you can spend an action to attempt to Grab the target; **Melee** **Single Action** stinger (agile, magical, reach 10 feet, unarmed, unholy), **Damage** 1d8 piercing; all melee Strikes deal an additional 2d6 precision damage to [animals](/trait/animal).\n- **Vloriak** Speed 25 feet; [resistance](/rule/resistance-rules-2318) 10 to acid; **Melee** **Single Action** claw (unarmed, unholy), **Damage** 2d6 piercing plus 1d6 spirit; **Melee** **Single Action** tongue (agile, reach 10 feet, unarmed, unholy), **Damage** 1d6 acid plus 1d6 spirit.",
+    "descr": "You corrupt yourself, transforming into a Medium demon battle form. When you Cast this Spell, choose abrikandilu, brimorak, kithangian, or vloriak. If you choose kithangian, the battle form is Large, and you must have enough space to expand into, or the spell is lost. While in this form, you gain the demon, fiend, and [unholy](/trait/unholy) traits. You have hands in this battle form and can use [manipulate](/trait/manipulate) actions. You can [Dismiss](/action/dismiss-player-core) the spell.\n\n You gain the following statistics and abilities regardless of the form that you choose:\n\n- AC = 20 + your level. Ignore your armor check's penalty and Speed reduction.\n- 30 [temporary Hit Points](/rule/temporary-hit-points-rules-2321), [weakness](/rule/weakness-rules-2317) 5 to cold iron, and weakness 5 to [holy](/trait/holy).\n- [Darkvision](/rule/darkvision-and-greater-darkvision-rules-2410).\n- One or more attacks specific to the battle form you use, which are the only attacks you can [Strike](/action/strike-player-core) with. You're trained with them. Your attack modifier is +22, and your damage bonus is +12. These attacks are Strength based (for the purpose of the [enfeebled](/condition/enfeebled-player-core) condition, for example). If your attack modifier is higher for the given unarmed attack or weapon, you can use it instead.\n- Athletics modifier of +23, unless your own modifier is higher.\nYou also gain specific abilities based on the type of demon you choose:\n\n- **Abrikandilu** Speed 25 feet; **Melee** **Single Action** jaws ([magical](/trait/magical), [unarmed](/trait/unarmed), unholy), **Damage** 2d6 piercing, and [clumsy](/condition/clumsy-player-core) 1 for 1 minute on a critical hit; **Melee** **Single Action** claw ([agile](/trait/agile), magical, unarmed, unholy), **Damage** 2d6 slashing; **Ranged** **Single Action** hurled debris (range increment 20 feet, unholy), **Damage** 2d6 bludgeoning.\n- **Brimorak** Speed 30 feet; **Melee** **Single Action** flaming sword (magical, unholy), **Damage** 2d8 slashing plus 1d6 fire; **Melee** **Single Action** hoof (agile, unarmed, unholy), **Damage** 2d4 bludgeoning plus 1d6 fire.\n- **Kithangian** Speed 30 feet; **Melee** **Single Action** pincer (magical, [reach 10 feet](/trait/reach), unarmed, unholy), **Damage** 1d12 slashing, and after a successful Strike you can spend an action to attempt to Grab the target; **Melee** **Single Action** stinger (agile, magical, reach 10 feet, unarmed, unholy), **Damage** 1d8 piercing; all melee Strikes deal an additional 2d6 precision damage to [animals](/trait/animal).\n- **Vloriak** Speed 25 feet; [resistance](/rule/resistance-rules-2318) 10 to acid; **Melee** **Single Action** claw (unarmed, unholy), **Damage** 2d6 piercing plus 1d6 spirit; **Melee** **Single Action** tongue (agile, reach 10 feet, unarmed, unholy), **Damage** 1d6 acid plus 1d6 spirit.",
     "data": {
       "rank": 6,
       "rarity": "common",
@@ -5160,7 +5078,7 @@
     "systemVersion": "1.2.10",
     "name": "Devil Form",
     "slug": "devil-form-impossible-magic-spell-spell-2675",
-    "descr": "You bind yourself to the power of Hell, transforming into a Medium devil battle form. When you Cast this Spell, choose coarti, levaloch, sarglagon, or vordine. If you choose levaloch or sarglagon, the battle form is Large, and you must have enough space to expand into, or the spell is lost. While in this form, you gain the [devil](/trait/devil), [fiend](/trait/fiend), and [unholy](/trait/unholy) traits. You have hands in this battle form and can use [manipulate](/trait/manipulate) actions. You can [Dismiss](/action/dismiss-player-core) the spell.\n\n You gain the following statistics and abilities regardless of the form that you choose:\n\n- AC = 22 + your level. Ignore your armor check's penalty and Speed reduction.\n- 5 [temporary Hit Points](/rule/temporary-hit-points-rules-2321), [resistance](/rule/resistance-rules-2318) 5 to physical damage (except silver), and [weakness](/rule/weakness-rules-2317) 5 to [holy](/trait/holy).\n- Resistance 10 to [fire](/trait/fire).\n- [Darkvision](/rule/darkvision-and-greater-darkvision-rules-2410).\n- One or more attacks specific to the battle form you use, which are the only attacks you can [Strike](/action/strike-player-core) with. You're trained with them. Your attack modifier is +20, and your damage bonus is +12. These attacks are Strength based (for the purpose of the [enfeebled](/condition/enfeebled-player-core) condition, for example). If your attack modifier is higher for the given unarmed attack or weapon, you can use it instead.\n- Athletics modifier of +23, unless your own modifier is higher.\n You also gain specific abilities based on the type of devil you choose:\n\n- **Coarti** Speed 25 feet, [fly](/rule/fly-speed-rules-2350) 40 feet; **Melee** **Single Action** morningstar ([magical](/trait/magical), unholy, [versatile P](/trait/versatile)), **Damage** 2d6 bludgeoning plus 1d6 spirit; **Melee** **Single Action** wing ([agile](/trait/agile), [unarmed](/trait/unarmed), unholy, versatile P), **Damage** 1d6 bludgeoning plus 1d6 fire.\n- **Levaloch** Speed 30 feet, [climb](/rule/climb-speed-rules-2349) 30 feet; +2 circumstance bonus to Fortitude DC against being [Shoved](/action/shove-player-core) and to other saving throws to resist being moved against your will; **Melee** **Single Action** trident (magical, unholy), **Damage** 2d8 piercing; **Ranged** **Single Action** trident (magical, thrown 20 feet, unholy), **Damage** 2d8 piercing; all melee Strikes deal an additional 2d6 precision damage to [clumsy](/condition/clumsy-player-core), enfeebled, [immobilized](/condition/immobilized-player-core), or [restrained](/condition/restrained-player-core) creatures.\n- **Sarglagon** Speed 25 feet, fly 25 feet, [swim](/rule/swim-speed-rules-2351) 30 feet; **Melee** **Single Action** fangs (magical, unarmed, unholy), **Damage** 2d10 piercing; **Melee** **Single Action** tentacle arm (agile, magical, unarmed, unholy), **Damage** 1d8 bludgeoning plus 1d6 poison.\n- **Vordine** Speed 25 feet; **Melee** **Single Action** trident (magical, unholy), **Damage** 2d8 piercing; **Melee** **Single Action** hoof (agile, magical, unarmed, unholy), **Damage** 1d4 bludgeoning plus 1d6 fire; **Melee** **Single Action** whip ([disarm](/trait/disarm), magical, [nonlethal](/trait/nonlethal), [reach 10 feet](/trait/reach), [trip](/trait/trip), unholy), **Damage** 2d4 slashing; **Ranged** **Single Action** trident (magical, thrown 20 feet, unholy), **Damage** 2d8 piercing.",
+    "descr": "You bind yourself to the power of Hell, transforming into a Medium devil battle form. When you Cast this Spell, choose coarti, levaloch, sarglagon, or vordine. If you choose levaloch or sarglagon, the battle form is Large, and you must have enough space to expand into, or the spell is lost. While in this form, you gain the [devil](/trait/devil), fiend, and [unholy](/trait/unholy) traits. You have hands in this battle form and can use [manipulate](/trait/manipulate) actions. You can [Dismiss](/action/dismiss-player-core) the spell.\n\n You gain the following statistics and abilities regardless of the form that you choose:\n\n- AC = 22 + your level. Ignore your armor check's penalty and Speed reduction.\n- 5 [temporary Hit Points](/rule/temporary-hit-points-rules-2321), [resistance](/rule/resistance-rules-2318) 5 to physical damage (except silver), and [weakness](/rule/weakness-rules-2317) 5 to [holy](/trait/holy).\n- Resistance 10 to [fire](/trait/fire).\n- [Darkvision](/rule/darkvision-and-greater-darkvision-rules-2410).\n- One or more attacks specific to the battle form you use, which are the only attacks you can [Strike](/action/strike-player-core) with. You're trained with them. Your attack modifier is +20, and your damage bonus is +12. These attacks are Strength based (for the purpose of the [enfeebled](/condition/enfeebled-player-core) condition, for example). If your attack modifier is higher for the given unarmed attack or weapon, you can use it instead.\n- Athletics modifier of +23, unless your own modifier is higher.\n You also gain specific abilities based on the type of devil you choose:\n\n- **Coarti** Speed 25 feet, [fly](/rule/fly-speed-rules-2350) 40 feet; **Melee** **Single Action** morningstar ([magical](/trait/magical), unholy, [versatile P](/trait/versatile)), **Damage** 2d6 bludgeoning plus 1d6 spirit; **Melee** **Single Action** wing ([agile](/trait/agile), [unarmed](/trait/unarmed), unholy, versatile P), **Damage** 1d6 bludgeoning plus 1d6 fire.\n- **Levaloch** Speed 30 feet, [climb](/rule/climb-speed-rules-2349) 30 feet; +2 circumstance bonus to Fortitude DC against being [Shoved](/action/shove-player-core) and to other saving throws to resist being moved against your will; **Melee** **Single Action** trident (magical, unholy), **Damage** 2d8 piercing; **Ranged** **Single Action** trident (magical, thrown 20 feet, unholy), **Damage** 2d8 piercing; all melee Strikes deal an additional 2d6 precision damage to [clumsy](/condition/clumsy-player-core), enfeebled, [immobilized](/condition/immobilized-player-core), or [restrained](/condition/restrained-player-core) creatures.\n- **Sarglagon** Speed 25 feet, fly 25 feet, [swim](/rule/swim-speed-rules-2351) 30 feet; **Melee** **Single Action** fangs (magical, unarmed, unholy), **Damage** 2d10 piercing; **Melee** **Single Action** tentacle arm (agile, magical, unarmed, unholy), **Damage** 1d8 bludgeoning plus 1d6 poison.\n- **Vordine** Speed 25 feet; **Melee** **Single Action** trident (magical, unholy), **Damage** 2d8 piercing; **Melee** **Single Action** hoof (agile, magical, unarmed, unholy), **Damage** 1d4 bludgeoning plus 1d6 fire; **Melee** **Single Action** whip ([disarm](/trait/disarm), magical, [nonlethal](/trait/nonlethal), [reach 10 feet](/trait/reach), [trip](/trait/trip), unholy), **Damage** 2d4 slashing; **Ranged** **Single Action** trident (magical, thrown 20 feet, unholy), **Damage** 2d8 piercing.",
     "data": {
       "rank": 6,
       "rarity": "common",
@@ -6461,7 +6379,7 @@
     "systemVersion": "1.2.10",
     "name": "Elemental Absorption",
     "slug": "elemental-absorption-impossible-magic-spell-spell-2688",
-    "descr": "**Deity**\n[Khepri](/deity/khepri-the-humble-hand-divine-mysteries-deity-deity-635)\n\n---\n\nYou absorb elemental energy, which you can release as a powerful counterattack. Choose air, earth, fire, metal, water, or wood. You gain [resistance](/rule/resistance-rules-2318) 5 to damage dealt by effects with the chosen [elemental](/trait/elemental) trait; if you choose water, you also gain resistance 5 to cold damage. As usual, if a spell has multiple effects, such as a spell that deals both fire damage and bludgeoning damage with superheated rocks, you gain resistance to only the effects associated with the element you chose. Keep track of how much damage you've prevented with this spell.\n\n As a 2-action activity, which has the [concentrate](/trait/concentrate) trait and the trait matching the element you chose, you can release the stored energy. This deals damage equal to the amount you've prevented (maximum 30) to one enemy within 60 feet, with a [basic](/rule/basic-saving-throws-rules-2297) Reflex save. The damage type depends on the element you chose: bludgeoning or slashing damage for air; bludgeoning, piercing, or slashing damage for earth; fire damage for fire; electricity or slashing damage for metal; bludgeoning or cold damage for water; or bludgeoning or vitality damage for wood. After releasing the energy, the spell ends. If you don't use the stored energy before the spell ends, the energy is lost.\n\n---\n**Heightened (+3)** The resistance increases by 5, and the maximum damage increases by 30.",
+    "descr": "You absorb elemental energy, which you can release as a powerful counterattack. Choose air, earth, fire, metal, water, or wood. You gain [resistance](/rule/resistance-rules-2318) 5 to damage dealt by effects with the chosen [elemental](/trait/elemental) trait; if you choose water, you also gain resistance 5 to cold damage. As usual, if a spell has multiple effects, such as a spell that deals both fire damage and bludgeoning damage with superheated rocks, you gain resistance to only the effects associated with the element you chose. Keep track of how much damage you've prevented with this spell.\n\n As a 2-action activity, which has the [concentrate](/trait/concentrate) trait and the trait matching the element you chose, you can release the stored energy. This deals damage equal to the amount you've prevented (maximum 30) to one enemy within 60 feet, with a [basic](/rule/basic-saving-throws-rules-2297) Reflex save. The damage type depends on the element you chose: bludgeoning or slashing damage for air; bludgeoning, piercing, or slashing damage for earth; fire damage for fire; electricity or slashing damage for metal; bludgeoning or cold damage for water; or bludgeoning or vitality damage for wood. After releasing the energy, the spell ends. If you don't use the stored energy before the spell ends, the energy is lost.\n\n---\n**Heightened (+3)** The resistance increases by 5, and the maximum damage increases by 30.",
     "data": {
       "rank": 3,
       "rarity": "common",
@@ -6531,7 +6449,7 @@
     "systemVersion": "1.2.10",
     "name": "Elemental Confluence",
     "slug": "elemental-confluence-impossible-magic-spell-spell-2689",
-    "descr": "**Deity**\n[Valani](/deity/valani-the-fireshaker-divine-mysteries-deity-deity-486)\n\n**Area** 20-foot [burst](/rule/burst-rules-2385)\n\n**Duration** [sustained](/action/sustain-player-core) up to 1 minute\n\n---\n\nYou conjure six types of elementals who combine forces to form a chaotic storm. The confluence has AC 28, 120 Hit Points, weakness 10 to area effects, and immunity to bleed and [poison](/trait/poison). Creatures can move through the confluence; creatures within the confluence are [concealed](/condition/concealed-player-core), and all creatures outside the confluence are concealed to creatures within it. When you Cast or Sustain this Spell, you can move the confluence up to 20 feet and choose up to two different types of elementals to act.\n\n- **Air** ([air](/trait/air), [electricity](/trait/electricity)) Bolts of electricity burst from the confluence, dealing 4d4 electricity damage to creatures within 20 feet of the confluence, with a [basic](/rule/basic-saving-throws-rules-2297) Reflex save. This doesn’t affect creatures that are completely inside of the confluence.\n- **Earth** ([earth](/trait/earth)) The confluence gains a +2 circumstance bonus to AC and resistance 10 to all physical damage (except adamantine) for 1 round.\n- **Fire** ([fire](/trait/fire)) Flames roar through the confluence, dealing 1d6 [persistent fire damage](/condition/persistent-damage-player-core) to those partially or entirely inside the confluence.\n- **Metal** ([metal](/trait/metal)) The elemental flings shards of metal through the confluence, dealing 2d6 slashing damage to those partially or entirely inside the confluence with a basic Reflex save. A creature that critically fails also takes 1d6 persistent bleed damage.\n- **Water** ([attack](/trait/attack), [water](/trait/water)) The elemental expels a powerful jet of water. Attempt a ranged spell attack against a target inside or within 60 feet of the confluence, using your spell attack modifier. This attack ignores concealment granted by the confluence, and the elemental gets a +2 circumstance bonus on the spell attack roll against a target inside the confluence. The water deals 4d6 bludgeoning damage on a hit (doubled on a critical hit). This attack doesn’t count toward your multiple attack penalty.\n- **Wood** ([wood](/trait/wood)) Roots and stumps grow, making ground in the area [difficult terrain](/rule/difficult-terrain-rules-2366) for 1 round.",
+    "descr": "**Area** 20-foot [burst](/rule/burst-rules-2385)\n\n**Duration** [sustained](/action/sustain-player-core) up to 1 minute\n\n---\n\nYou conjure six types of elementals who combine forces to form a chaotic storm. The confluence has AC 28, 120 Hit Points, weakness 10 to area effects, and immunity to bleed and [poison](/trait/poison). Creatures can move through the confluence; creatures within the confluence are [concealed](/condition/concealed-player-core), and all creatures outside the confluence are concealed to creatures within it. When you Cast or Sustain this Spell, you can move the confluence up to 20 feet and choose up to two different types of elementals to act.\n\n- **Air** ([air](/trait/air), [electricity](/trait/electricity)) Bolts of electricity burst from the confluence, dealing 4d4 electricity damage to creatures within 20 feet of the confluence, with a [basic](/rule/basic-saving-throws-rules-2297) Reflex save. This doesn’t affect creatures that are completely inside of the confluence.\n- **Earth** ([earth](/trait/earth)) The confluence gains a +2 circumstance bonus to AC and resistance 10 to all physical damage (except adamantine) for 1 round.\n- **Fire** ([fire](/trait/fire)) Flames roar through the confluence, dealing 1d6 [persistent fire damage](/condition/persistent-damage-player-core) to those partially or entirely inside the confluence.\n- **Metal** ([metal](/trait/metal)) The elemental flings shards of metal through the confluence, dealing 2d6 slashing damage to those partially or entirely inside the confluence with a basic Reflex save. A creature that critically fails also takes 1d6 persistent bleed damage.\n- **Water** ([attack](/trait/attack), [water](/trait/water)) The elemental expels a powerful jet of water. Attempt a ranged spell attack against a target inside or within 60 feet of the confluence, using your spell attack modifier. This attack ignores concealment granted by the confluence, and the elemental gets a +2 circumstance bonus on the spell attack roll against a target inside the confluence. The water deals 4d6 bludgeoning damage on a hit (doubled on a critical hit). This attack doesn’t count toward your multiple attack penalty.\n- **Wood** ([wood](/trait/wood)) Roots and stumps grow, making ground in the area [difficult terrain](/rule/difficult-terrain-rules-2366) for 1 round.",
     "data": {
       "rank": 6,
       "rarity": "common",
@@ -6640,7 +6558,7 @@
     "systemVersion": "1.2.10",
     "name": "Elemental Gift",
     "slug": "elemental-gift-impossible-magic-spell-spell-2690",
-    "descr": "**Deity**\n[Keltheald](/deity/keltheald-the-sunset-spires-divine-mysteries-deity-deity-474)\n\n---\n\nAn elemental force fills your target, granting them the swiftness of air, the ruggedness of earth, the sting of fire, the conductivity of metal, the flexibility of water, or the vigor of wood depending on which element you choose. Choose an element when you Cast the Spell. The target gains the benefit of that element as described below, and this spell gains that trait's element.\n\n- **Air** The target gains a +30-foot status bonus to their land Speed and gains a [fly Speed](/rule/fly-speed-rules-2350) equal to their land Speed without the status bonus.\n- **Earth** While on the ground, the target gains a +2 status bonus to Fortitude and Reflex saves against effects that would [Shove](/action/shove-player-core) or [Trip](/action/trip-player-core) them, and to saves against effects that would attempt to knock them [prone](/condition/prone-player-core). In addition, the ground adjacent to the target is [difficult terrain](/rule/difficult-terrain-rules-2366), and the difficult terrain moves with the target, though the target ignores this difficult terrain with their own movement.\n- **Fire** The target’s melee unarmed Strikes and melee weapon Strikes deal 1d6 [persistent fire damage](/condition/persistent-damage-player-core) on a hit.\n- **Metal** The target’s Strikes using a metal weapon or an unarmed attack deal an additional 1d4 electricity damage on a hit, and they get a +1 status bonus to the attack roll if the target of the attack is made of metal or wearing metal armor.\n- **Water** The target takes on a watery sheen, gaining [resistance](/rule/resistance-rules-2318) 5 to fire and a [swim Speed](/rule/swim-speed-rules-2351) equal to their land Speed.\n- **Wood** The target gains a number of [temporary Hit Points](/rule/temporary-hit-points-rules-2321) equal to the spell’s rank, then gains half that number of temporary HP at the start of each of their turns.\n\n---\n**Heightened (8th)** You can target up to five willing creatures with the same gift.",
+    "descr": "An elemental force fills your target, granting them the swiftness of air, the ruggedness of earth, the sting of fire, the conductivity of metal, the flexibility of water, or the vigor of wood depending on which element you choose. Choose an element when you Cast the Spell. The target gains the benefit of that element as described below, and this spell gains that trait's element.\n\n- **Air** The target gains a +30-foot status bonus to their land Speed and gains a [fly Speed](/rule/fly-speed-rules-2350) equal to their land Speed without the status bonus.\n- **Earth** While on the ground, the target gains a +2 status bonus to Fortitude and Reflex saves against effects that would [Shove](/action/shove-player-core) or [Trip](/action/trip-player-core) them, and to saves against effects that would attempt to knock them [prone](/condition/prone-player-core). In addition, the ground adjacent to the target is [difficult terrain](/rule/difficult-terrain-rules-2366), and the difficult terrain moves with the target, though the target ignores this difficult terrain with their own movement.\n- **Fire** The target’s melee unarmed Strikes and melee weapon Strikes deal 1d6 [persistent fire damage](/condition/persistent-damage-player-core) on a hit.\n- **Metal** The target’s Strikes using a metal weapon or an unarmed attack deal an additional 1d4 electricity damage on a hit, and they get a +1 status bonus to the attack roll if the target of the attack is made of metal or wearing metal armor.\n- **Water** The target takes on a watery sheen, gaining [resistance](/rule/resistance-rules-2318) 5 to fire and a [swim Speed](/rule/swim-speed-rules-2351) equal to their land Speed.\n- **Wood** The target gains a number of [temporary Hit Points](/rule/temporary-hit-points-rules-2321) equal to the spell’s rank, then gains half that number of temporary HP at the start of each of their turns.\n\n---\n**Heightened (8th)** You can target up to five willing creatures with the same gift.",
     "data": {
       "rank": 4,
       "rarity": "common",
@@ -6858,7 +6776,7 @@
     "systemVersion": "1.2.10",
     "name": "Envenom Companion",
     "slug": "envenom-companion-impossible-magic-spell-spell-2693",
-    "descr": "**Deities**\n[Nergal](/deity/nergal-the-slow-death-divine-mysteries-deity-deity-529), [Teshallas](/deity/teshallas-the-primordial-poison-divine-mysteries-deity-deity-550)\n\n---\n\nYou envenom your companion or eidolon's attacks, which drip with highly toxic venom for the spell's duration. The first time each round the target hits a creature with an unarmed Strike that deals piercing or slashing damage, that Strike deals an additional 1d8 poison damage. A creature that's damaged by this poison must attempt a Fortitude save against your spell DC. On a failure, it's also [clumsy 1](/condition/clumsy-player-core) for 1 round.\n\n This spell can't target familiars.\n\n---\n**Heightened (+3)** The poison damage increases by 1d8, and the clumsy value imposed on a failed save increases by 1.",
+    "descr": "You envenom your companion or eidolon's attacks, which drip with highly toxic venom for the spell's duration. The first time each round the target hits a creature with an unarmed Strike that deals piercing or slashing damage, that Strike deals an additional 1d8 poison damage. A creature that's damaged by this poison must attempt a Fortitude save against your spell DC. On a failure, it's also [clumsy 1](/condition/clumsy-player-core) for 1 round.\n\n This spell can't target familiars.\n\n---\n**Heightened (+3)** The poison damage increases by 1d8, and the clumsy value imposed on a failed save increases by 1.",
     "data": {
       "rank": 3,
       "rarity": "common",
@@ -7698,7 +7616,7 @@
     "systemVersion": "1.2.10",
     "name": "Feral Shades",
     "slug": "feral-shades-impossible-magic-spell-spell-2700",
-    "descr": "**Deities**\n[Jezelda](/deity/jezelda-mistress-of-the-hungry-moon-divine-mysteries-deity-deity-431), Orcus, [The Pale Horse](/deity/the-pale-horse-the-lash-and-the-plough-divine-mysteries-deity-deity-545)\n\n**Area** 30-foot [cone](/rule/cone-rules-2386)\n\n**Defense**\n[basic](/rule/basic-saving-throws-rules-2297) Fortitude\n\n---\n\nA wave of gray mist formed of energy from the Void spills out from your outstretched hand, briefly taking the shape of a pack of predatory animals that set viciously on your foes. You deal 2d4 slashing damage and 2d4 void damage to creatures in the area, with a basic Fortitude save. The shades set upon the vulnerable with greater ferocity: [prone](/condition/prone-player-core) creatures or those taking [persistent bleed damage](/condition/persistent-damage-player-core) take a –2 status penalty to the save.\n\n---\n**Heightened (+1)** The slashing damage and the void damage each increase by 1d4.",
+    "descr": "**Area** 30-foot [cone](/rule/cone-rules-2386)\n\n**Defense**\n[basic](/rule/basic-saving-throws-rules-2297) Fortitude\n\n---\n\nA wave of gray mist formed of energy from the Void spills out from your outstretched hand, briefly taking the shape of a pack of predatory animals that set viciously on your foes. You deal 2d4 slashing damage and 2d4 void damage to creatures in the area, with a basic Fortitude save. The shades set upon the vulnerable with greater ferocity: [prone](/condition/prone-player-core) creatures or those taking [persistent bleed damage](/condition/persistent-damage-player-core) take a –2 status penalty to the save.\n\n---\n**Heightened (+1)** The slashing damage and the void damage each increase by 1d4.",
     "data": {
       "rank": 2,
       "rarity": "common",
@@ -7850,7 +7768,7 @@
     "systemVersion": "1.2.10",
     "name": "Fey Form",
     "slug": "fey-form-impossible-magic-spell-spell-2702",
-    "descr": "Channeling energy from the mischievous First World, you transform into a Medium fey battle form. When you Cast this Spell, choose dryad, elananx, naiad, redcap, or unicorn. If you choose redcap, the battle form is Small. If you choose unicorn, the battle form is Large, and you must have space to expand into, or the spell is lost. While in this form, you gain the [fey](/trait/fey) trait. Unless you choose elananx or unicorn, you have hands in this battle form and can use [manipulate](/trait/manipulate) actions. You can [Dismiss](/action/dismiss-player-core) the spell.\n\n You gain the following statistics and abilities regardless of the form that you choose:\n\n- AC = 19 + your level. Ignore your armor's check penalty and Speed reduction.\n- 15 [temporary Hit Points](/rule/temporary-hit-points-rules-2321) and [weakness](/rule/weakness-rules-2317) 5 to cold iron.\n- [Low-light vision](/rule/low-light-vision-rules-2411).\n- One or more unarmed melee attacks specific to the battle form you choose, which are the only attacks you can [Strike](/action/strike-player-core) with. You're trained with them. Your attack modifier is +16, and your damage bonus is +8. These attacks are Dexterity based. If your attack modifier is higher for the given unarmed attack or weapon, you can use it instead.\n- Acrobatics modifiers of +16, unless your own modifier is higher.\nYou also gain specific abilities based on the type of fey:\n\n- **Dryad** Speed 25 feet; weakness 5 to fire; the temporary HP gained increases to 30; **Melee** **Single Action** branch, **Damage** 1d12 bludgeoning.\n- **Elananx** Speed 30 feet; resistance 5 to fire; **Melee** **Single Action** jaws, **Damage** 1d6 piercing plus 1d6 fire; **Melee** **Single Action** claw ([agile](/trait/agile)), **Damage** 1d6 slashing.\n- **Naiad** Speed 25 feet, swim 25 feet; resistance 5 to fire; **Melee** **Single Action** aqueous fist ([water](/trait/water)), **Damage** 1d8 bludgeoning.\n- **Redcap** Speed 40 feet; **Melee** **Single Action** scythe (deadly d10, [trip](/action/trip-player-core)), **Damage** 1d10 slashing; **Melee** **Single Action** boot (agile, [versatile](/trait/versatile) B), **Damage** 1d6 piercing.\n- **Unicorn** Speed 40 feet; resistance 5 to [poison](/trait/poison); gain the [beast](/trait/beast) and [holy](/trait/holy) traits in addition to fey; **Melee** **Single Action** horn (holy), **Damage** 1d10 piercing plus 1 spirit; **Melee** **Single Action** hoof (agile), **Damage** 1d8 bludgeoning; all Strikes have the effects of a _[ghost touch](/item/ghost-touch-gm-core)_ property rune.",
+    "descr": "You transform into a Medium fey battle form. When you Cast this Spell, choose dryad, elananx, naiad, redcap, or unicorn. If you choose redcap, the battle form is Small. If you choose unicorn, the battle form is Large, and you must have space to expand into, or the spell is lost. While in this form, you gain the fey trait. Unless you choose elananx or unicorn, you have hands in this battle form and can use [manipulate](/trait/manipulate) actions. You can [Dismiss](/action/dismiss-player-core) the spell.\n\n You gain the following statistics and abilities regardless of the form that you choose:\n\n- AC = 19 + your level. Ignore your armor's check penalty and Speed reduction.\n- 15 [temporary Hit Points](/rule/temporary-hit-points-rules-2321) and [weakness](/rule/weakness-rules-2317) 5 to cold iron.\n- [Low-light vision](/rule/low-light-vision-rules-2411).\n- One or more unarmed melee attacks specific to the battle form you choose, which are the only attacks you can [Strike](/action/strike-player-core) with. You're trained with them. Your attack modifier is +16, and your damage bonus is +8. These attacks are Dexterity based. If your attack modifier is higher for the given unarmed attack or weapon, you can use it instead.\n- Acrobatics modifiers of +16, unless your own modifier is higher.\nYou also gain specific abilities based on the type of fey:\n\n- **Dryad** Speed 25 feet; weakness 5 to fire; the temporary HP gained increases to 30; **Melee** **Single Action** branch, **Damage** 1d12 bludgeoning.\n- **Elananx** Speed 30 feet; resistance 5 to fire; **Melee** **Single Action** jaws, **Damage** 1d6 piercing plus 1d6 fire; **Melee** **Single Action** claw ([agile](/trait/agile)), **Damage** 1d6 slashing.\n- **Naiad** Speed 25 feet, swim 25 feet; resistance 5 to fire; **Melee** **Single Action** aqueous fist ([water](/trait/water)), **Damage** 1d8 bludgeoning.\n- **Redcap** Speed 40 feet; **Melee** **Single Action** scythe (deadly d10, [trip](/action/trip-player-core)), **Damage** 1d10 slashing; **Melee** **Single Action** boot (agile, [versatile](/trait/versatile) B), **Damage** 1d6 piercing.\n- **Unicorn** Speed 40 feet; resistance 5 to [poison](/trait/poison); gain the [beast](/trait/beast) and [holy](/trait/holy) traits in addition to fey; **Melee** **Single Action** horn (holy), **Damage** 1d10 piercing plus 1 spirit; **Melee** **Single Action** hoof (agile), **Damage** 1d8 bludgeoning; all Strikes have the effects of a _[ghost touch](/item/ghost-touch-gm-core)_ property rune.",
     "data": {
       "rank": 4,
       "rarity": "common",
@@ -7926,7 +7844,7 @@
     "systemVersion": "1.2.10",
     "name": "Fiendish Rift",
     "slug": "fiendish-rift-impossible-magic-spell-spell-2703",
-    "descr": "**Area** 20-foot [burst](/rule/burst-rules-2385)\n\n**Duration** [sustained](/action/sustain-player-core) up to 1 minute\n\n---\n\nYou open a tear in reality that leads to a fiendish plane such as Abaddon, Hell, or the Outer Rifts. Fiends reach out of the rift, grabbing at creatures with various appendages. When you Cast the Spell and the first time you Sustain it each turn on subsequent rounds, each creature in the area takes 7d6 spirit damage; creatures with the [holy](/trait/holy) trait take an additional 10 spirit damage. An affected creature attempts a Fortitude save.\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature takes half damage.\n\n**Failure** The creature takes full damage and is [grabbed](/condition/grabbed-player-core) for 1 round or until it [Escapes](/action/escape-player-core).\n\n**Critical Failure** The creature takes double damage and is [restrained](/condition/restrained-player-core) for 1 round or until it Escapes.\n\n---\n**Heightened (+1)** The damage increases by 1d6.",
+    "descr": "**Area** 20-foot [burst](/rule/burst-rules-2385)\n\n**Duration** [sustained](/action/sustain-player-core) up to 1 minute\n\n---\n\nYou open a tear in reality that leads to a fiendish plane. Fiends reach out of the rift, grabbing at creatures with various appendages. When you Cast the Spell and the first time you Sustain it each turn on subsequent rounds, each creature in the area takes 7d6 spirit damage; creatures with the [holy](/trait/holy) trait take an additional 10 spirit damage. An affected creature attempts a Fortitude save.\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature takes half damage.\n\n**Failure** The creature takes full damage and is [grabbed](/condition/grabbed-player-core) for 1 round or until it [Escapes](/action/escape-player-core).\n\n**Critical Failure** The creature takes double damage and is [restrained](/condition/restrained-player-core) for 1 round or until it Escapes.\n\n---\n**Heightened (+1)** The damage increases by 1d6.",
     "data": {
       "rank": 7,
       "rarity": "common",
@@ -8076,7 +7994,7 @@
     "systemVersion": "1.2.10",
     "name": "Flame Vortex",
     "slug": "flame-vortex-impossible-magic-spell-spell-2705",
-    "descr": "**Deity**\n[Talons of the Godclaw](/deity/talons-of-the-godclaw-divine-mysteries-deity-deity-383)\n\n**Defense**\n[basic](/rule/basic-saving-throws-rules-2297) Reflex\n\n**Duration** [sustained](/action/sustain-player-core) up to 1 minute\n\n---\n\nYou combine a blazing inferno and air currents into a fiery vortex. You can Cast this Spell only if you're outside or the ceiling is 40 feet or higher. All squares in the vortex are [difficult terrain](/rule/difficult-terrain-rules-2366) for flying creatures.\n\n All creatures in the area take 3d4 bludgeoning damage and 3d6 fire damage as gusts of fiery wind buffet them, with a basic Reflex save. Each time you Sustain the Spell, you can move the whirlwind up to 20 feet in a straight line. Each creature the whirlwind moves through takes the damage with a basic Reflex save. A creature can take damage from a _flame vortex_ only once per round.\n\n---\n**Heightened (+2)** The vortex deals an additional 1d4 bludgeoning damage and 1d6 fire damage.",
+    "descr": "**Defense**\n[basic](/rule/basic-saving-throws-rules-2297) Reflex\n\n**Duration** [sustained](/action/sustain-player-core) up to 1 minute\n\n---\n\nYou combine a blazing inferno and air currents into a fiery vortex. You can Cast this Spell only if you're outside or the ceiling is 40 feet or higher. All squares in the vortex are [difficult terrain](/rule/difficult-terrain-rules-2366) for flying creatures.\n\n All creatures in the area take 3d4 bludgeoning damage and 3d6 fire damage as gusts of fiery wind buffet them, with a basic Reflex save. Each time you Sustain the Spell, you can move the whirlwind up to 20 feet in a straight line. Each creature the whirlwind moves through takes the damage with a basic Reflex save. A creature can take damage from a _flame vortex_ only once per round.\n\n---\n**Heightened (+2)** The vortex deals an additional 1d4 bludgeoning damage and 1d6 fire damage.",
     "data": {
       "rank": 6,
       "rarity": "common",
@@ -8919,7 +8837,7 @@
     "systemVersion": "1.2.10",
     "name": "Frigid Flurry",
     "slug": "frigid-flurry-impossible-magic-spell-spell-2713",
-    "descr": "**Deity**\n[Thremyr](/deity/thremyr-the-first-jarl-divine-mysteries-deity-deity-497)\n\n**Area** [line](/rule/line-rules-2388) up to 120 feet\n\n**Defense**\n[basic](/rule/basic-saving-throws-rules-2297) Reflex\n\n---\n\nYou place a palm to your lips and exhale a cold breath, whipping up a gust of wind that freezes the air's ambient moisture into a flurry of jagged shards. The flurry deals 9d6 cold damage and 9d6 slashing damage to all foes, with a basic Reflex save, but the gust flows harmlessly around your allies. The wind then picks you up and carries you to the other end of the area. While carried this way, you temporarily transform into a flurry of snow crystals and become immune to all damage and effects except fire damage, effects with the [fire](/trait/fire) trait, and any other effect the GM decides would affect snow.\n\n---\n**Heightened (+1)** The cold and slashing damage each increase by 1d6.",
+    "descr": "**Area** [line](/rule/line-rules-2388) up to 120 feet\n\n**Defense**\n[basic](/rule/basic-saving-throws-rules-2297) Reflex\n\n---\n\nYou place a palm to your lips and exhale a cold breath, whipping up a gust of wind that freezes the air's ambient moisture into a flurry of jagged shards. The flurry deals 9d6 cold damage and 9d6 slashing damage to all foes, with a basic Reflex save, but the gust flows harmlessly around your allies. The wind then picks you up and carries you to the other end of the area. While carried this way, you temporarily transform into a flurry of snow crystals and become immune to all damage and effects except fire damage, effects with the [fire](/trait/fire) trait, and any other effect the GM decides would affect snow.\n\n---\n**Heightened (+1)** The cold and slashing damage each increase by 1d6.",
     "data": {
       "rank": 7,
       "rarity": "common",
@@ -9237,7 +9155,7 @@
     "systemVersion": "1.2.10",
     "name": "Geyser",
     "slug": "geyser-impossible-magic-spell-spell-2717",
-    "descr": "**Deity**\n[Izuyaku](/deity/izuyaku-the-strength-and-serenity-divine-mysteries-deity-deity-348)\n\n---\n\nA powerful geyser blasts up from solid ground, pushing creatures on top of it into the air. Each creature in the area takes 3d6 bludgeoning damage and 4d6 fire damage, with a Reflex save. A creature pushed into the air by the geyser can't be pushed beyond the top of the geyser. After being pushed into the air, a creature falls unless it's flying or has some other means of staying aloft, taking falling damage (normally equal to half the distance it fell). After the geyser erupts, its area is filled with a cloud of steam for 1 round. All creatures in the steam are [concealed](/condition/concealed-player-core), and all creatures outside the steam are concealed to creatures within it.\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature takes half damage and isn't pushed into the air.\n\n**Failure** The creature takes full damage and is pushed 20 feet into the air.\n\n**Critical Failure** The creature takes double damage and is pushed 40 feet into the air.\n\n---\n**Heightened (+1)** The damage increases by 1d6 bludgeoning and 1d6 fire.",
+    "descr": "A powerful geyser blasts up from solid ground, pushing creatures on top of it into the air. Each creature in the area takes 3d6 bludgeoning damage and 4d6 fire damage, with a Reflex save. A creature pushed into the air by the geyser can't be pushed beyond the top of the geyser. After being pushed into the air, a creature falls unless it's flying or has some other means of staying aloft, taking falling damage (normally equal to half the distance it fell). After the geyser erupts, its area is filled with a cloud of steam for 1 round. All creatures in the steam are [concealed](/condition/concealed-player-core), and all creatures outside the steam are concealed to creatures within it.\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature takes half damage and isn't pushed into the air.\n\n**Failure** The creature takes full damage and is pushed 20 feet into the air.\n\n**Critical Failure** The creature takes double damage and is pushed 40 feet into the air.\n\n---\n**Heightened (+1)** The damage increases by 1d6 bludgeoning and 1d6 fire.",
     "data": {
       "rank": 5,
       "rarity": "common",
@@ -9712,7 +9630,7 @@
     "systemVersion": "1.2.10",
     "name": "Gravitational Pull",
     "slug": "gravitational-pull-impossible-magic-spell-spell-2723",
-    "descr": "**Deities**\n[Liisglan](/deity/liisglan-the-force-within-divine-mysteries-deity-deity-540), [Telastmar](/deity/telastmar-the-cosmic-dyne-divine-mysteries-deity-deity-549)\n\n---\n\nBy suddenly altering gravity, you pull the target toward you. The target is pulled 10 feet closer to you unless it succeeds at a Fortitude save. On a critical failure, it's also knocked prone. The effects of this spell change depending on the number of actions you spend when you Cast this Spell.\n\n **Single Action** The spell targets one creature.\n **Two Actions** ([concentrate](/trait/concentrate)) The spell targets one creature and pulls the target 20 feet instead of 10.\n **Three Actions** (concentrate) The spell targets up to five creatures.",
+    "descr": "By suddenly altering gravity, you pull the target toward you. The target is pulled 10 feet closer to you unless it succeeds at a Fortitude save. On a critical failure, it's also knocked prone. The effects of this spell change depending on the number of actions you spend when you Cast this Spell.\n\n **Single Action** The spell targets one creature.\n **Two Actions** ([concentrate](/trait/concentrate)) The spell targets one creature and pulls the target 20 feet instead of 10.\n **Three Actions** (concentrate) The spell targets up to five creatures.",
     "data": {
       "rank": 1,
       "rarity": "common",
@@ -11230,81 +11148,6 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "B6A2C9E9-8A7B-5A5D-B7DA-FD230A68FC60",
-    "kind": "Spell",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Incarnate Kaiju",
-    "slug": "incarnate-kaiju-impossible-magic-spell-spell-2741",
-    "descr": "You briefly conjure a kaiju, a massive, rampaging monster with a unique name and legendary reputation. It rises from its secluded lair to annihilate your foes. The summoned kaiju occupies the space of a Gargantuan creature. When you Cast this Spell, choose one of the kaiju below to summon.\n\n- **Agmazar, the Star Titan** Speed 100 feet, climb 50 feet; **Arrive** ([void](/trait/void)) _Channel Void_ Each foe in a 100-foot emanation takes 16d8 void damage ([basic](/rule/basic-saving-throws-rules-2297) Fortitude save); **Depart** _Gravitic Repulsion_ Each foe in a 50-foot emanation is pushed 100 feet away unless it succeeds at a Fortitude save.\n\n- **Agyra, the Forever Storm** Speed 80 feet, fly 200 feet; **Arrive** ([electricity](/trait/electricity)) _Breath of a Thousand Storms_ Agyra shoots two 1,200-foot lines of electricity, one from each of her heads. The lines can't overlap. Each creature along one of the lines takes 6d12 electricity damage with a basic Reflex save. On a failure, the creature is also [slowed 1](/condition/slowed-player-core) for 1 round (for 1 minute on a critical failure); **Depart** ([sonic](/trait/sonic)) _Thunderous Blast_ Each creature within a 100-foot emanation takes 6d10 sonic damage with a basic Reflex save and is also knocked [prone](/condition/prone-player-core) on a failed save.\n\n- **Bezravnis, the Inferno Below** Speed 100 feet, burrow 100 feet; **Arrive** ([earth](/trait/earth)) _Burrow from the Earth's Heart_ Bezravnis explodes from the ground where it was summoned, causing all creatures in a 50-foot emanation to take 8d12 bludgeoning damage with a basic Reflex save. This potentially collapses structures with the collapse effect of the _[_earthquake_](/spell/earthquake-player-core)_ spell, except there's no chance of falling into a fissure; **Depart** _Web Hurricane_ Bezravnis departs with a hurricane of webbing. All creatures within a 50-foot emanation must succeed at a Reflex save or take a –20-foot circumstance penalty to their Speeds until they [Escape](/action/escape-player-core) (or are [immobilized](/condition/immobilized-player-core) until they Escape on a critical failure). The Escape DC is your spell DC.\n\n- **Ebeshra, the Winged Razor** Speed 75 feet, fly 100 feet; **Arrive** ([teleportation](/trait/teleportation)) _Planar Draw_ Each foe in a 100-foot emanation is [pulled](/rule/pulled-rules-3123) 50 feet toward the center, unless it succeeds at a Fortitude save. Creatures that fail and reach the center take 10d6 bludgeoning damage; **Depart** (electricity) _Storm Discharge_ All creatures in a 240-foot line takes 12d8 electricity damage with a basic Reflex save.\n\n- **Mogaru, the Final King** Speed 100 feet, swim 100 feet; **Arrive** ([auditory](/trait/auditory), [mental](/trait/mental)) _Trance of the King's Melody_ Mogaru manifests with a burst of the song that summoned him, requiring all foes within 60 feet who can hear him to attempt a Will save, leaving them [stunned 3](/condition/stunned-player-core) on a failure; **Depart** ([fire](/trait/fire)) _Volcanic Breath_ Mogaru unleashes his scorching breath in a 120-foot cone. Each creature in the area takes 10d6 fire damage with a basic Reflex save. On a failure, it also takes 4d6 [persistent fire damage](/condition/persistent-damage-player-core).\n\n- **Vorgozen, the Shapeless Feeder** Speed 50 feet, climb 50 feet, swim 100 feet; **Arrive** _Pollute Magic_ Vorgozen's foul presence pollutes magic around her. Each enemy within a 60-foot emanation that's under the effects of a spell must attempt a Fortitude save. On a failure, the creature is [sickened 2](/condition/sickened-player-core). Any of your enemies that Casts a Spell within 60 feet of Vorgozen must attempt a Fortitude save with the same effects unless it's already sickened; **Depart** ([acid](/trait/acid)) _Beam of Purest Vitriol_ Each creature in a 1,200-foot line takes 10d6 acid damage and 10d6 bludgeoning damage with a basic Fortitude save.\n\n- **Yarthoon, the Moon Grub** Speed 60 feet, burrow 100 feet, fly 100 feet, swim 100 feet; **Arrive** ([cold](/trait/cold)) _Algid Beam Barrage_ Yarthoon fires countless beams, targeting each of your enemies within 200 feet of it. The beams deal 10d6 cold damage with a basic Reflex save; **Depart** (cold, [water](/trait/water)) _Frostbite Mist_ Chilling mist surges out in a 100-foot burst centered on Yarthoon and remains for 1 minute. This mist has the effects of _[_mist_](/spell/mist-player-core)_, plus any creature within the area at the end of its turn takes 5d6 cold damage (basic Fortitude save).",
-    "data": {
-      "rank": 10,
-      "rarity": "rare",
-      "traits": [
-        "concentrate",
-        "incarnate",
-        "manipulate"
-      ],
-      "cost": "",
-      "cast": "Three Actions",
-      "range": "500 feet",
-      "targets": "",
-      "requirements": "",
-      "trigger": "",
-      "defense": "",
-      "traditions": [
-        "primal"
-      ],
-      "traditionsText": "Primal",
-      "type": "spell",
-      "castActions": [
-        "three"
-      ],
-      "actions": "three",
-      "traitLinks": [
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        },
-        {
-          "label": "incarnate",
-          "slug": "incarnate"
-        },
-        {
-          "label": "manipulate",
-          "slug": "manipulate"
-        }
-      ],
-      "durationText": "until the end of your next turn",
-      "duration": 1,
-      "durationType": "sourceEndNextTurn",
-      "durationUnit": "round"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "impossible-magic",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "concentrate",
-      "impossible-magic",
-      "incarnate",
-      "manipulate",
-      "remaster",
-      "spell"
-    ],
-    "sources": [
-      {
-        "name": "Impossible Magic",
-        "url": "https://2e.aonprd.com/Spells.aspx?ID=2741",
-        "page": 146
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "79697976-BEC8-5AA3-B517-8197B1246D6D",
     "kind": "Spell",
     "system": "pf2e",
@@ -11353,7 +11196,7 @@
         },
         {
           "label": "shadow",
-          "slug": "shadow"
+          "slug": ""
         }
       ],
       "durationText": "until the end of your next turn",
@@ -11866,7 +11709,7 @@
     "systemVersion": "1.2.10",
     "name": "Infectious Melody",
     "slug": "infectious-melody-impossible-magic-spell-spell-2749",
-    "descr": "**Deities**\n[Seramaydiel](/deity/seramaydiel-lady-of-inspired-notes-divine-mysteries-deity-deity-483), [Winlas](/deity/winlas-the-elder-of-divinity-divine-mysteries-deity-deity-656)\n\n**Area** 15-foot [emanation](/rule/emanation-rules-2387)\n\n---\n\nYou call forth the chords of a tune so catchy that foes hearing it can’t help but sing along, making it harder for them to communicate. Each target must attempt a Will save.\n\n**Critical Success** The creature is unaffected.\n\n**Success** For 1 round, the creature can communicate only by singing along to the melody. They can speak only on their turn, and the creature must take the [Perform](/action/perform-player-core) action when they do. The result of the Performance check determines how well they sang, but the creature still communicates the information regardless of the result, which has no further mechanical impact than the time spent to take the action. A single Performance check is sufficient for any amount of speaking on the creature's turn. This effect might interfere with verbal components of spells or other [linguistic](/trait/linguistic) abilities that rely on precise speech; in order to use such an ability successfully, the creature must succeed at a DC 5 flat check. In addition, the creature takes a –2 status penalty on linguistic Intimidation checks, as singing their threats saps away some of the menace. The creature's constant humming of the tune also makes it impossible for it to remain [undetected](/condition/undetected-player-core).\n\n**Failure** As success, but the duration is 3 rounds.\n\n**Critical Failure** As success, but the duration is 1 hour.",
+    "descr": "**Area** 15-foot [emanation](/rule/emanation-rules-2387)\n\n---\n\nYou call forth the chords of a tune so catchy that foes hearing it can’t help but sing along, making it harder for them to communicate. Each target must attempt a Will save.\n\n**Critical Success** The creature is unaffected.\n\n**Success** For 1 round, the creature can communicate only by singing along to the melody. They can speak only on their turn, and the creature must take the [Perform](/action/perform-player-core) action when they do. The result of the Performance check determines how well they sang, but the creature still communicates the information regardless of the result, which has no further mechanical impact than the time spent to take the action. A single Performance check is sufficient for any amount of speaking on the creature's turn. This effect might interfere with verbal components of spells or other [linguistic](/trait/linguistic) abilities that rely on precise speech; in order to use such an ability successfully, the creature must succeed at a DC 5 flat check. In addition, the creature takes a –2 status penalty on linguistic Intimidation checks, as singing their threats saps away some of the menace. The creature's constant humming of the tune also makes it impossible for it to remain [undetected](/condition/undetected-player-core).\n\n**Failure** As success, but the duration is 3 rounds.\n\n**Critical Failure** As success, but the duration is 1 hour.",
     "data": {
       "rank": 4,
       "rarity": "common",
@@ -12977,7 +12820,7 @@
     "systemVersion": "1.2.10",
     "name": "Lose the Path",
     "slug": "lose-the-path-impossible-magic-spell-spell-2760",
-    "descr": "**Deities**\n[Il’Surrish](/deity/ilsurrish-the-wanderer-divine-mysteries-deity-deity-538), [Uskyeria](/deity/uskyeria-the-saintly-slumberer-divine-mysteries-deity-deity-485)\n\n---\n\nYou surround a moving creature with lifelike illusions, shifting their perception of the terrain to subtly lead them off course. The target must attempt a Will save. Regardless of the result, the creature is immune to _lose the path_ for 1 hour.\n\n**Success** The creature is unaffected.\n\n**Failure** The creature treats all squares as [difficult terrain](/rule/difficult-terrain-rules-2366) for its Stride.\n\n**Critical Failure** As failure, except that you determine where the target moves during the Stride, though you can’t move it into hazardous terrain or to a place it can’t stand.",
+    "descr": "You surround a moving creature with lifelike illusions, shifting their perception of the terrain to subtly lead them off course. The target must attempt a Will save. Regardless of the result, the creature is immune to _lose the path_ for 1 hour.\n\n**Success** The creature is unaffected.\n\n**Failure** The creature treats all squares as [difficult terrain](/rule/difficult-terrain-rules-2366) for its Stride.\n\n**Critical Failure** As failure, except that you determine where the target moves during the Stride, though you can’t move it into hazardous terrain or to a place it can’t stand.",
     "data": {
       "rank": 1,
       "rarity": "common",
@@ -13275,7 +13118,7 @@
     "systemVersion": "1.2.10",
     "name": "Mantle of the Frozen Heart",
     "slug": "mantle-of-the-frozen-heart-impossible-magic-spell-spell-2764",
-    "descr": "**Deity**\n[Thremyr](/deity/thremyr-the-first-jarl-divine-mysteries-deity-deity-497)\n\n---\n\nYou surround yourself in a mantle of frigid magic, and your skin and armor morph into cold, blue ice. Freezing air emanates from your body, sending a chill down the spine of anyone who draws too close and leaving a fine dusting of frost in your wake. Upon Casting this Spell, pick two of the options below. You can Sustain this spell once per round to change one of your chosen abilities to a different option from the list.\n\n- **Chilling Ice** The ice around your body thickens, inuring you to the cold. You gain resistance 10 to cold.\n- **Heart of Ice** Your body temperature plummets to blistering cold. Any creature that touches you or hits you with a melee [unarmed](/trait/unarmed) attack or non-[reach](/trait/reach) melee weapon attack takes 2d6 cold damage.\n\n- **Ice Glide** Ice trails from your feet for an instant as you move, allowing you to skate rapidly along it. You don’t need to [Balance](/action/balance-player-core) on ice, and you ignore [difficult terrain](/rule/difficult-terrain-rules-2366) caused by ice or snow. While moving along a smooth surface, you gain a +20-foot status bonus to your land Speed.\n- **Icy Claws** Your hands morph into vicious, piercing claws of ice, useful for attacking or climbing. As long as you have both hands free, you gain a climb Speed equal to your land Speed. You gain a claw unarmed attack with the [agile](/trait/agile) and [finesse](/trait/finesse) traits in the brawling weapon group. Your claw attack deals 1d6 piercing damage plus an additional 2d6 cold damage.",
+    "descr": "You surround yourself in a mantle of frigid magic, and your skin and armor morph into cold, blue ice. Freezing air emanates from your body, sending a chill down the spine of anyone who draws too close and leaving a fine dusting of frost in your wake. Upon Casting this Spell, pick two of the options below. You can Sustain this spell once per round to change one of your chosen abilities to a different option from the list.\n\n- **Chilling Ice** The ice around your body thickens, inuring you to the cold. You gain resistance 10 to cold.\n- **Heart of Ice** Your body temperature plummets to blistering cold. Any creature that touches you or hits you with a melee [unarmed](/trait/unarmed) attack or non-[reach](/trait/reach) melee weapon attack takes 2d6 cold damage.\n\n- **Ice Glide** Ice trails from your feet for an instant as you move, allowing you to skate rapidly along it. You don’t need to [Balance](/action/balance-player-core) on ice, and you ignore [difficult terrain](/rule/difficult-terrain-rules-2366) caused by ice or snow. While moving along a smooth surface, you gain a +20-foot status bonus to your land Speed.\n- **Icy Claws** Your hands morph into vicious, piercing claws of ice, useful for attacking or climbing. As long as you have both hands free, you gain a climb Speed equal to your land Speed. You gain a claw unarmed attack with the [agile](/trait/agile) and [finesse](/trait/finesse) traits in the brawling weapon group. Your claw attack deals 1d6 piercing damage plus an additional 2d6 cold damage.",
     "data": {
       "rank": 5,
       "rarity": "common",
@@ -13357,7 +13200,7 @@
     "systemVersion": "1.2.10",
     "name": "Mantle of the Magma Heart",
     "slug": "mantle-of-the-magma-heart-impossible-magic-spell-spell-2765",
-    "descr": "**Deity**\n[Mahja Firehair](/deity/mahja-firehair-matron-of-rites-divine-mysteries-deity-deity-557)\n\n---\n\nYou surround yourself in a mantle of blazing fire magic, and your skin and anything you’re wearing morphs into burning hot lava. The air around you swelters with heat, and tiny sparks of flame dance behind you as you pass. Upon Casting this Spell, pick two of the options below. You can Sustain this spell once per round to change one of your chosen abilities to a different option.\n\n- **Enlarging Eruption** You erupt in lava, which clings to you and hardens, causing your body to swell and burst until you grow to Large size. You’re [clumsy](/condition/clumsy-player-core) 1. Your reach increases by 5 feet (by 10 feet if you started out Tiny), and you gain a +2 status bonus to melee damage. You can’t choose this option if you’re already Large or larger.\n- **Fiery Grasp** Your hands swell and grow with lava. You gain a lava fist unarmed attack in the brawling weapon group. Your lava fists deal 1d8 bludgeoning damage, plus an additional 2d6 fire damage and 1d6 [persistent fire damage](/condition/persistent-damage-player-core).\n\n- **Heart of Fire** Your body's temperature becomes so hot that any creature that touches you or hits you with a melee [unarmed](/trait/unarmed) attack or non-[reach](/trait/reach) melee weapon attack takes 2d6 fire damage.\n\n- **Warming Flames** Flames flicker around you, warming away the cold while protecting you from the heat. You gain resistance 5 to cold and fire.",
+    "descr": "You surround yourself in a mantle of blazing fire magic, and your skin and anything you’re wearing morphs into burning hot lava. The air around you swelters with heat, and tiny sparks of flame dance behind you as you pass. Upon Casting this Spell, pick two of the options below. You can Sustain this spell once per round to change one of your chosen abilities to a different option.\n\n- **Enlarging Eruption** You erupt in lava, which clings to you and hardens, causing your body to swell and burst until you grow to Large size. You’re [clumsy](/condition/clumsy-player-core) 1. Your reach increases by 5 feet (by 10 feet if you started out Tiny), and you gain a +2 status bonus to melee damage. You can’t choose this option if you’re already Large or larger.\n- **Fiery Grasp** Your hands swell and grow with lava. You gain a lava fist unarmed attack in the brawling weapon group. Your lava fists deal 1d8 bludgeoning damage, plus an additional 2d6 fire damage and 1d6 [persistent fire damage](/condition/persistent-damage-player-core).\n\n- **Heart of Fire** Your body's temperature becomes so hot that any creature that touches you or hits you with a melee [unarmed](/trait/unarmed) attack or non-[reach](/trait/reach) melee weapon attack takes 2d6 fire damage.\n\n- **Warming Flames** Flames flicker around you, warming away the cold while protecting you from the heat. You gain resistance 5 to cold and fire.",
     "data": {
       "rank": 5,
       "rarity": "common",
@@ -14858,7 +14701,7 @@
     "systemVersion": "1.2.10",
     "name": "Palm-Held Sun",
     "slug": "palm-held-sun-impossible-magic-spell-spell-2782",
-    "descr": "**Duration** [sustained](/action/sustain-player-core) up to 1 minute\n\n---\n\nYou open a rift into Creation’s Forge, igniting it into a miniature star that blazes with mighty light. You shed [bright light](/rule/bright-light-rules-2402) in a 30-foot [emanation](/rule/emanation-rules-2387) (and [dim light](/rule/dim-light-rules-2403) to the next 30 feet). When you [Cast](/action/cast-a-spell-player-core) or Sustain the spell, each creature with void healing in the aura takes 1 [vitality](/trait/vitality) damage, and any creature in the aura with a particular vulnerability to sunlight becomes [slowed](/condition/slowed-player-core) 1 for 1 round unless it succeeds at a Fortitude save. After a creature in the aura loses HP due to fire damage from any source, it takes 1 vitality damage.",
+    "descr": "**Duration** [sustained](/action/sustain-player-core) up to 1 minute\n\n---\n\nYou open a rift, igniting it into a miniature star that blazes with mighty light. You shed [bright light](/rule/bright-light-rules-2402) in a 30-foot [emanation](/rule/emanation-rules-2387) (and [dim light](/rule/dim-light-rules-2403) to the next 30 feet). When you [Cast](/action/cast-a-spell-player-core) or Sustain the spell, each creature with void healing in the aura takes 1 [vitality](/trait/vitality) damage, and any creature in the aura with a particular vulnerability to sunlight becomes [slowed](/condition/slowed-player-core) 1 for 1 round unless it succeeds at a Fortitude save. After a creature in the aura loses HP due to fire damage from any source, it takes 1 vitality damage.",
     "data": {
       "rank": 2,
       "rarity": "common",
@@ -15423,7 +15266,7 @@
     "systemVersion": "1.2.10",
     "name": "Phantom Prison",
     "slug": "phantom-prison-impossible-magic-spell-spell-2788",
-    "descr": "**Deities**\n[Haborym](/deity/haborym-the-burning-heath-divine-mysteries-deity-deity-527), [Shivaska](/deity/shivaska-the-chained-maiden-divine-mysteries-deity-deity-436)\n\n---\n\nYou completely surround a Large or smaller creature in immobile illusory walls, trapping it inside a false prison it can’t escape. No other creatures see or feel these walls, and the target can’t see anything outside of the illusory walls. The target can attempt a Will save when the spell is cast, each time it attempts to interact with or escape the walls, and each time something from outside the walls affects the target. On a success, it disbelieves the illusion, and the spell ends.\n\n---\n**Heightened (8th)** You can target up to five creatures.",
+    "descr": "You completely surround a Large or smaller creature in immobile illusory walls, trapping it inside a false prison it can’t escape. No other creatures see or feel these walls, and the target can’t see anything outside of the illusory walls. The target can attempt a Will save when the spell is cast, each time it attempts to interact with or escape the walls, and each time something from outside the walls affects the target. On a success, it disbelieves the illusion, and the spell ends.\n\n---\n**Heightened (8th)** You can target up to five creatures.",
     "data": {
       "rank": 3,
       "rarity": "common",
@@ -17295,7 +17138,7 @@
     "systemVersion": "1.2.10",
     "name": "Roaring Applause",
     "slug": "roaring-applause-impossible-magic-spell-spell-2807",
-    "descr": "**Deity**\n[Marishi](/deity/marishi-the-festival-queen-divine-mysteries-deity-deity-650)\n\n**Duration** [sustained](/action/sustain-player-core) up to 10 minutes\n\n---\n\nYour flamboyant flourish invokes such powerful feelings in your audience that you incite cheers and applause. The target of this spell must be able to see, hear, or otherwise understand you. The target must attempt a Will save.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target becomes mildly distracted and applauds while it isn’t fully occupied. It can’t use reactions.\n\n**Failure** The target applauds you so vigorously that it can’t use reactions and is [slowed](/condition/slowed-player-core) 1. The applause is so involved that it has the [manipulate](/trait/manipulate) trait. This triggers reactions based on the manipulate trait at the start of the target’s turn.\n\n**Critical Failure** As failure, plus the target is so distracted by its vigorous applauding of you that it’s [fascinated](/condition/fascinated-player-core) with you.\n\n---\n**Heightened (6th)** You can target up to 10 creatures.",
+    "descr": "**Duration** [sustained](/action/sustain-player-core) up to 10 minutes\n\n---\n\nYour flamboyant flourish invokes such powerful feelings in your audience that you incite cheers and applause. The target of this spell must be able to see, hear, or otherwise understand you. The target must attempt a Will save.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target becomes mildly distracted and applauds while it isn’t fully occupied. It can’t use reactions.\n\n**Failure** The target applauds you so vigorously that it can’t use reactions and is [slowed](/condition/slowed-player-core) 1. The applause is so involved that it has the [manipulate](/trait/manipulate) trait. This triggers reactions based on the manipulate trait at the start of the target’s turn.\n\n**Critical Failure** As failure, plus the target is so distracted by its vigorous applauding of you that it’s [fascinated](/condition/fascinated-player-core) with you.\n\n---\n**Heightened (6th)** You can target up to 10 creatures.",
     "data": {
       "rank": 3,
       "rarity": "common",
@@ -17681,7 +17524,7 @@
     "systemVersion": "1.2.10",
     "name": "Seashell of Stolen Sound",
     "slug": "seashell-of-stolen-sound-impossible-magic-spell-spell-2810",
-    "descr": "**Deity**\n[Seramaydiel](/deity/seramaydiel-lady-of-inspired-notes-divine-mysteries-deity-deity-483)\n\n---\n\nYou store a sound in a seashell to use as you will: the last words of a loved one, a dragon’s mighty roar, the compromising conversation between two powerful diplomats, or even something stranger and secret. As part of Casting this Spell, you must present an unbroken seashell. When you Cast the Spell, magic swirls around the triggering creature, copying the sounds it makes, as well as any background noise, for the next minute and storing them in the seashell.\n\nYou or another creature can then play the sound back from the seashell during the spell’s duration by Interacting with the seashell, but once the sounds have been played back, the seashell shatters, and the spell ends.\n\nAs normal for spells with a duration until your next daily preparations, you can choose to continue expending the spell slot to prolong the duration of an existing _seashell of stolen sound_ for another day. While the spell faithfully copies the sounds around the target, it doesn’t reproduce any special auditory or sonic effects of the sound.",
+    "descr": "You store a sound in a seashell to use as you will: the last words of a loved one, a dragon’s mighty roar, the compromising conversation between two powerful diplomats, or even something stranger and secret. As part of Casting this Spell, you must present an unbroken seashell. When you Cast the Spell, magic swirls around the triggering creature, copying the sounds it makes, as well as any background noise, for the next minute and storing them in the seashell.\n\nYou or another creature can then play the sound back from the seashell during the spell’s duration by Interacting with the seashell, but once the sounds have been played back, the seashell shatters, and the spell ends.\n\nAs normal for spells with a duration until your next daily preparations, you can choose to continue expending the spell slot to prolong the duration of an existing _seashell of stolen sound_ for another day. While the spell faithfully copies the sounds around the target, it doesn’t reproduce any special auditory or sonic effects of the sound.",
     "data": {
       "rank": 1,
       "rarity": "common",
@@ -17810,7 +17653,7 @@
         },
         {
           "label": "shadow",
-          "slug": "shadow"
+          "slug": ""
         },
         {
           "label": "visual",
@@ -17897,7 +17740,7 @@
         },
         {
           "label": "shadow",
-          "slug": "shadow"
+          "slug": ""
         },
         {
           "label": "visual",
@@ -17939,7 +17782,7 @@
     "systemVersion": "1.2.10",
     "name": "Shadow Raid",
     "slug": "shadow-raid-impossible-magic-spell-spell-2813",
-    "descr": "**Deities**\n[Aleth](/deity/aleth-the-gentle-shroud-divine-mysteries-deity-deity-328), [Children of the Night](/deity/children-of-the-night-divine-mysteries-deity-deity-376)\n\n**Area** 30-foot [burst](/rule/burst-rules-2385)\n\n**Defense**\n[basic](/rule/basic-saving-throws-rules-2297) Reflex or Will (target’s choice)\n\n---\n\nYou spin illusions of flying shadows throughout the area. Enemies in the area when you Cast the Spell take 6d8 bludgeoning, piercing, or slashing damage, with a basic Reflex or Will save, as shadows explode into being. You choose the damage type when you Cast the Spell, and each creature chooses the type of save it attempts before it rolls the save. The shadows then persist in the area for 1 minute, dealing 3d8 damage of the type you chose to any enemy that ends their turn in the area. All creatures are [concealed](/condition/concealed-player-core) to enemies in the area, as the illusory shadows swarm over them and block light.\n\nA creature that spends an action to [Seek](/action/seek-player-core) or otherwise interact with the _shadow raid_ can attempt a Perception check to disbelieve it. On a success, the creature halves the damage it takes from the shadows, and the shadows no longer impede its vision. These benefits last until the spell ends.\n\n---\n**Heightened (9th)** The initial damage increases by 2d8, and the damage to a creature that ends its turn in the area increases by 1d8.",
+    "descr": "**Area** 30-foot [burst](/rule/burst-rules-2385)\n\n**Defense**\n[basic](/rule/basic-saving-throws-rules-2297) Reflex or Will (target’s choice)\n\n---\n\nYou spin illusions of flying shadows throughout the area. Enemies in the area when you Cast the Spell take 6d8 bludgeoning, piercing, or slashing damage, with a basic Reflex or Will save, as shadows explode into being. You choose the damage type when you Cast the Spell, and each creature chooses the type of save it attempts before it rolls the save. The shadows then persist in the area for 1 minute, dealing 3d8 damage of the type you chose to any enemy that ends their turn in the area. All creatures are [concealed](/condition/concealed-player-core) to enemies in the area, as the illusory shadows swarm over them and block light.\n\nA creature that spends an action to [Seek](/action/seek-player-core) or otherwise interact with the _shadow raid_ can attempt a Perception check to disbelieve it. On a success, the creature halves the damage it takes from the shadows, and the shadows no longer impede its vision. These benefits last until the spell ends.\n\n---\n**Heightened (9th)** The initial damage increases by 2d8, and the damage to a creature that ends its turn in the area increases by 1d8.",
     "data": {
       "rank": 7,
       "rarity": "common",
@@ -17982,7 +17825,7 @@
         },
         {
           "label": "shadow",
-          "slug": "shadow"
+          "slug": ""
         }
       ],
       "areaEffectShape": "sphere",
@@ -19505,7 +19348,7 @@
     "systemVersion": "1.2.10",
     "name": "Stars of Another Sky",
     "slug": "stars-of-another-sky-impossible-magic-spell-spell-2828",
-    "descr": "**Duration** [sustained](/action/sustain-player-core) up to 1 minute\n\n---\n\nYou replace the sky with a mesmerizing vision of the Astral Plane’s River of Souls, pulling creatures toward their final destiny. You can Cast this Spell only if you’re outside. All creatures in the area must attempt a Will save, and they repeat the save each time you Sustain the spell.\n\n**Critical Success** The creature is unaffected and temporarily immune to _stars of another sky_ for 1 day.\n\n**Success** The creature is [fascinated](/condition/fascinated-player-core) by the beauty of the sky and rises 20 feet into the air. Creatures without a fly Speed remain in the air for the spell’s duration but fall when they recover from their fascinated condition. A creature that reaches the top of the cylinder doesn’t rise farther but takes 5d10 mental damage each time it starts its turn there due to a desire to become more immersed in the sky. Creatures without souls take double damage. If this damage drops the creature to 0 Hit Points, it dies instantly.\n\n**Failure** As success, but the creature rises 50 feet into the air. Additionally, hostile actions don’t affect its fascinated condition for 1 round.\n\n**Critical Failure** As failure, but the creature rises 100 feet into the air.",
+    "descr": "**Duration** [sustained](/action/sustain-player-core) up to 1 minute\n\n---\n\nYou replace the sky with a mesmerizing vision, pulling creatures toward their final destiny. You can Cast this Spell only if you’re outside. All creatures in the area must attempt a Will save, and they repeat the save each time you Sustain the spell.\n\n**Critical Success** The creature is unaffected and temporarily immune to _stars of another sky_ for 1 day.\n\n**Success** The creature is [fascinated](/condition/fascinated-player-core) by the beauty of the sky and rises 20 feet into the air. Creatures without a fly Speed remain in the air for the spell’s duration but fall when they recover from their fascinated condition. A creature that reaches the top of the cylinder doesn’t rise farther but takes 5d10 mental damage each time it starts its turn there due to a desire to become more immersed in the sky. Creatures without souls take double damage. If this damage drops the creature to 0 Hit Points, it dies instantly.\n\n**Failure** As success, but the creature rises 50 feet into the air. Additionally, hostile actions don’t affect its fascinated condition for 1 round.\n\n**Critical Failure** As failure, but the creature rises 100 feet into the air.",
     "data": {
       "rank": 8,
       "rarity": "common",
@@ -20450,7 +20293,7 @@
     "systemVersion": "1.2.10",
     "name": "The Everfull Moon",
     "slug": "the-everfull-moon-impossible-magic-spell-spell-2871",
-    "descr": "A Linnorm King once defended her kingdom from Irriseni invaders with a casting of this spell. You call upon the secret moon, who's always whole, to shine upon yourself, granting you the form of a mighty werewolf without letting the curse touch you. You transform yourself into a Large hybrid wolf battle form. While in this form, you gain the [beast](/trait/beast) trait. This battle form doesn't prevent you from speaking, casting spells, or using your hands. You gain the following abilities.\n\n- AC = 18 + your level. Ignore your armor's check penalty and Speed reduction.\n- A +1 status bonus to saving throws.\n- 20 temporary Hit Points.\n- Darkvision and scent as an [imprecise sense](/rule/senses-rules-2405) with a range of 30 feet.\n- Your proficiency bonus equals your level for untrained skill checks using Acrobatics or Athletics.\n- The claw and jaws unarmed melee attacks detailed below. You're trained with them, your attack modifier is +10, and you use the listed damage. These attacks are Strength based (for the purpose of the [enfeebled](/condition/enfeebled-player-core) condition, for example). If your unarmed attack modifier is higher, you can use it instead.\n- **Melee** **Single Action** jaws ([reach](/trait/reach)), Damage 2d8 piercing.\n- **Melee** **Single Action** claw ([agile](/trait/agile), reach), Damage 2d6 slashing.\n- Speed of 40 feet, unless your own is higher.\nWhen you Fuel _The Everfull Moon_, you gain 20 temporary Hit Points.\n\n---\n\n**Lethologic Mark** During any night that isn't the new moon, you gain a weakness to silver equal to your level. The mark is healed if you become a true werewolf and become cured of said curse.\n\n---\n**Heightened (+2)** The temporary Hit Points granted by this spell when you cast or Fuel it increase by 20. All unarmed Strikes granted by this spell deal an additional die of damage. Your attack modifier increases by +6. Finally, your AC increases by 2.",
+    "descr": "You call upon the secret moon, who's always whole, to shine upon yourself, granting you the form of a mighty werewolf without letting the curse touch you. You transform yourself into a Large hybrid wolf battle form. While in this form, you gain the [beast](/trait/beast) trait. This battle form doesn't prevent you from speaking, casting spells, or using your hands. You gain the following abilities.\n\n- AC = 18 + your level. Ignore your armor's check penalty and Speed reduction.\n- A +1 status bonus to saving throws.\n- 20 temporary Hit Points.\n- Darkvision and scent as an [imprecise sense](/rule/senses-rules-2405) with a range of 30 feet.\n- Your proficiency bonus equals your level for untrained skill checks using Acrobatics or Athletics.\n- The claw and jaws unarmed melee attacks detailed below. You're trained with them, your attack modifier is +10, and you use the listed damage. These attacks are Strength based (for the purpose of the [enfeebled](/condition/enfeebled-player-core) condition, for example). If your unarmed attack modifier is higher, you can use it instead.\n- **Melee** **Single Action** jaws ([reach](/trait/reach)), Damage 2d8 piercing.\n- **Melee** **Single Action** claw ([agile](/trait/agile), reach), Damage 2d6 slashing.\n- Speed of 40 feet, unless your own is higher.\nWhen you Fuel _The Everfull Moon_, you gain 20 temporary Hit Points.\n\n---\n\n**Lethologic Mark** During any night that isn't the new moon, you gain a weakness to silver equal to your level. The mark is healed if you become a true werewolf and become cured of said curse.\n\n---\n**Heightened (+2)** The temporary Hit Points granted by this spell when you cast or Fuel it increase by 20. All unarmed Strikes granted by this spell deal an additional die of damage. Your attack modifier increases by +6. Finally, your AC increases by 2.",
     "data": {
       "rank": 2,
       "rarity": "unique",
@@ -20999,7 +20842,7 @@
     "systemVersion": "1.2.10",
     "name": "Time Jump",
     "slug": "time-jump-impossible-magic-spell-spell-2843",
-    "descr": "**Deity**\n[Dachzerul](/deity/dachzerul-the-darkness-behind-you-divine-mysteries-deity-deity-595)\n\n---\n\nYou leap through time, appearing across the battlefield in the blink of an eye. You gain 2 actions, each of which must be used to [Leap](/action/leap-player-core), Stand, Step, or Stride. If you have an appropriate Speed, you can add Burrow, Climb, Fly, or Swim to this list.\n\nWhile you take these actions, time pauses. All other creatures are completely unaware of your actions, can’t speak, and can’t use any actions that would be triggered by your movement. While you’re taking these actions, you can’t take any other actions, including any that would be triggered by the move actions. Once the actions are complete, time starts again, and to onlookers, you seem to have suddenly teleported across the distance you traveled. Leaping forward through time is disorienting, so if you use _time jump_ again within 1 minute of using the spell, you become [stupefied](/condition/stupefied-player-core) 4 for 1 minute.",
+    "descr": "You leap through time, appearing across the battlefield in the blink of an eye. You gain 2 actions, each of which must be used to [Leap](/action/leap-player-core), Stand, Step, or Stride. If you have an appropriate Speed, you can add Burrow, Climb, Fly, or Swim to this list.\n\nWhile you take these actions, time pauses. All other creatures are completely unaware of your actions, can’t speak, and can’t use any actions that would be triggered by your movement. While you’re taking these actions, you can’t take any other actions, including any that would be triggered by the move actions. Once the actions are complete, time starts again, and to onlookers, you seem to have suddenly teleported across the distance you traveled. Leaping forward through time is disorienting, so if you use _time jump_ again within 1 minute of using the spell, you become [stupefied](/condition/stupefied-player-core) 4 for 1 minute.",
     "data": {
       "rank": 3,
       "rarity": "common",
@@ -21577,7 +21420,7 @@
     "systemVersion": "1.2.10",
     "name": "Tree of Life and Death",
     "slug": "tree-of-life-and-death-impossible-magic-spell-spell-2851",
-    "descr": "The cycle of life includes both life and death, growth and decay. You call forth two mighty trees from the depths of the Boneyard, one emanating with life and one with death, bound to each other as the living are to the [dying](/condition/dying-player-core). The trees must be at least 20 feet apart. Each one occupies its square, and its canopy spreads out in a 10-foot emanation. Each tree has AC 10, Hardness 10, and 50 Hit Points. They’re immune to critical hits and precision damage. When either tree is reduced to 0 Hit Points or the spell ends, both trees disintegrate into a pile of dust.\n\n- **Tree of Death** Charred branches cover the tree, and the area of its emanation fills with a foul miasma. A living creature that starts its turn within or enters the emanation takes 5d4 void damage, with a [basic](/rule/basic-saving-throws-rules-2297) Fortitude save. A creature can only be damaged this way once per round.\n- **Tree of Life** Golden leaves cover the tree, and the area of its emanation fills with shining particles. A living creature that starts its turn within or enters the emanation regains 5d4 Hit Points. A creature can only be healed this way once per round.\n\n---\n**Heightened (+1)** The void damage increases by 1d4, the healing increases by 1d4, and tree’s Hit Points increases by 10.",
+    "descr": "The cycle of life includes both life and death, growth and decay. You call forth two mighty trees, one emanating with life and one with death, bound to each other as the living are to the [dying](/condition/dying-player-core). The trees must be at least 20 feet apart. Each one occupies its square, and its canopy spreads out in a 10-foot emanation. Each tree has AC 10, Hardness 10, and 50 Hit Points. They’re immune to critical hits and precision damage. When either tree is reduced to 0 Hit Points or the spell ends, both trees disintegrate into a pile of dust.\n\n- **Tree of Death** Charred branches cover the tree, and the area of its emanation fills with a foul miasma. A living creature that starts its turn within or enters the emanation takes 5d4 void damage, with a [basic](/rule/basic-saving-throws-rules-2297) Fortitude save. A creature can only be damaged this way once per round.\n- **Tree of Life** Golden leaves cover the tree, and the area of its emanation fills with shining particles. A living creature that starts its turn within or enters the emanation regains 5d4 Hit Points. A creature can only be healed this way once per round.\n\n---\n**Heightened (+1)** The void damage increases by 1d4, the healing increases by 1d4, and tree’s Hit Points increases by 10.",
     "data": {
       "rank": 5,
       "rarity": "common",
@@ -21824,90 +21667,6 @@
         "name": "Impossible Magic",
         "url": "https://2e.aonprd.com/Spells.aspx?ID=2852",
         "page": 168
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "4DBF3A21-13B5-5F57-AD87-00A2CAE70A2C",
-    "kind": "Spell",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Under Sunless Skies",
-    "slug": "under-sunless-skies-impossible-magic-spell-spell-2873",
-    "descr": "**Area** 1-mile [burst](/rule/burst-rules-2385) centered on you\n\n---\n\nA long-forgotten army in the Darklands attempted to clinch a crucial battle by blacking out the sun with an impossible spell. The sun goes dark across the entire area of the spell, manipulating your enemies and giving your allies great resilience. The spell’s area comes under a 9th-rank _[darkness](/spell/darkness-player-core)_ spell. You and all allies in the area gain greater darkvision, 40 temporary Hit Points, and a +3 status bonus to saving throws for the spell’s duration. Enemies within the area take a –3 status penalty to Will saving throws. Whenever you Fuel _Under Sunless Skies_, you cast a 9th-rank _[command](/spell/command-player-core)_ spell without expending a spell slot, targeting all enemies within the area. You must give the same command to all enemies.\n\n---\n\n**Lethologic Mark** Your sight becomes easily affected by light. When first exposed to [bright light](/rule/bright-light-rules-2402), you become [blinded](/condition/blinded-player-core) until the end of your next turn. After this exposure, light doesn't blind you again until after you spend 1 hour in [darkness](/rule/darkness-rules-2404). To heal this mark, you must drink a potion created with a vial of black blood created by the Groetan hags of the Sightless Sea.",
-    "data": {
-      "rank": 9,
-      "rarity": "unique",
-      "traits": [
-        "concentrate",
-        "darkness",
-        "impossible",
-        "manipulate"
-      ],
-      "cost": "obsidian and sunstone from the Darklands worth 25,000 gp each",
-      "cast": "Three Actions",
-      "range": "",
-      "targets": "",
-      "requirements": "",
-      "trigger": "",
-      "defense": "",
-      "traditions": [
-        "arcane",
-        "divine",
-        "occult"
-      ],
-      "traditionsText": "Arcane, Divine, Occult",
-      "type": "spell",
-      "area": "1-mile burst centered on you",
-      "castActions": [
-        "three"
-      ],
-      "actions": "three",
-      "traitLinks": [
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        },
-        {
-          "label": "darkness",
-          "slug": "darkness"
-        },
-        {
-          "label": "impossible",
-          "slug": "impossible"
-        },
-        {
-          "label": "manipulate",
-          "slug": "manipulate"
-        }
-      ],
-      "durationText": "1 minute",
-      "duration": 1,
-      "durationType": "time",
-      "durationUnit": "minute"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "impossible-magic",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "concentrate",
-      "darkness",
-      "impossible",
-      "impossible-magic",
-      "manipulate",
-      "remaster",
-      "spell"
-    ],
-    "sources": [
-      {
-        "name": "Impossible Magic",
-        "url": "https://2e.aonprd.com/Spells.aspx?ID=2873",
-        "page": 176
       }
     ],
     "modifiers": [],
@@ -22464,90 +22223,6 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
-    "id": "A0B489EB-4ED6-51B8-8A98-18FFE4EB1B67",
-    "kind": "Spell",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Veil of Broken Reality",
-    "slug": "veil-of-broken-reality-impossible-magic-spell-spell-2874",
-    "descr": "**Area** 100-mile [burst](/rule/burst-rules-2385)\n\n---\n\nYou conceal reality, letting time proceed, though none perceive it. Whenever a creature enters the area or starts its turn in the area, the creature must attempt a Will saving throw. A creature of 16th level or lower automatically critically fails. You can designate up to 10 creatures to be immune from this part of the spell. Regardless of the result, the creature becomes temporarily immune for the remainder of the duration. When this spell ends, all events that took place within the area are wiped from the memories of all creatures everywhere (including yourself and other excluded creatures), all records of the events are erased, and all attempts to receive any information about the events are automatically negated. Only an impossible spell specifically crafted for seeing a particular event can retrieve any knowledge of the events that took place.\n\n---\n\n**Lethologic Mark** You become unremarkable in presence and sometimes slip outside of reality altogether. Those you meet forget your name and identity 1 hour after they leave your presence. Those who already knew you must succeed at a DC 5 flat check each morning; on a failure, they forget you and your identity until the next morning. If they forget you 3 days in a row, the effect lasts until the lethologic mark is removed. To heal this mark, you—or those willing to assist you—must learn and speak five of your true names successively, knowledge that has been scattered to the far corners of the Dimension of Time.\n\n**Critical Success** The creature automatically learns you’re the spell’s caster, your current location, and the effect of the spell.\n\n**Success** The creature is [slowed](/condition/slowed-player-core) 1 and knows you’re the spell’s caster.\n\n**Failure** The creature is slowed 1 and can’t use reactions.\n\n**Critical Failure** The creature is slowed 3 and can’t use reactions.\n\nWhen you Fuel Veil of Broken Reality, you cast freeze time without expending a spell slot.",
-    "data": {
-      "rank": 10,
-      "rarity": "unique",
-      "traits": [
-        "concentrate",
-        "impossible",
-        "manipulate",
-        "mental"
-      ],
-      "cost": "a mile-long length of dream spider silk infused with the essence of the Maelstrom",
-      "cast": "Three Actions",
-      "range": "5 feet",
-      "targets": "",
-      "requirements": "",
-      "trigger": "",
-      "defense": "will",
-      "traditions": [
-        "arcane",
-        "divine",
-        "occult"
-      ],
-      "traditionsText": "Arcane, Divine, Occult",
-      "type": "spell",
-      "area": "100-mile burst",
-      "castActions": [
-        "three"
-      ],
-      "actions": "three",
-      "traitLinks": [
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        },
-        {
-          "label": "impossible",
-          "slug": "impossible"
-        },
-        {
-          "label": "manipulate",
-          "slug": "manipulate"
-        },
-        {
-          "label": "mental",
-          "slug": "mental"
-        }
-      ],
-      "durationText": "24 hours",
-      "duration": 24,
-      "durationType": "time",
-      "durationUnit": "hour"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "impossible-magic",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "concentrate",
-      "impossible",
-      "impossible-magic",
-      "manipulate",
-      "mental",
-      "remaster",
-      "spell"
-    ],
-    "sources": [
-      {
-        "name": "Impossible Magic",
-        "url": "https://2e.aonprd.com/Spells.aspx?ID=2874",
-        "page": 177
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
     "id": "D27561E2-24F5-50C1-B23F-E4298C7F5CB8",
     "kind": "Spell",
     "system": "pf2e",
@@ -22881,85 +22556,6 @@
       {
         "name": "Impossible Magic",
         "url": "https://2e.aonprd.com/Spells.aspx?ID=2861",
-        "page": 171
-      }
-    ],
-    "modifiers": [],
-    "created": "2026-09-09T00:00:00Z",
-    "modified": "2026-09-09T00:00:00Z"
-  },
-  {
-    "id": "B98342CC-C8DF-59A3-BEC8-75BDE61F95E3",
-    "kind": "Spell",
-    "system": "pf2e",
-    "systemVersion": "1.2.10",
-    "name": "Warshard Shot",
-    "slug": "warshard-shot-impossible-magic-spell-spell-2862",
-    "descr": "**Defense**\nAC\n\n---\n\nYou conjure a razor-sharp shard of scrap metal and imbue it with spiritual echoes of Gorum’s death before launching it at a foe. Make a spell attack roll against the target. The warshard deals 5d6 piercing damage and 5d6 spirit damage, depending on your ranged spell attack roll against the target’s AC.\n\n**Critical Success** The target takes double damage and 5 [persistent spirit damage](/condition/persistent-damage-player-core). As long as the target is taking this persistent spirit damage, it takes a –1 status penalty to its AC.\n\n**Success** The target takes full damage.\n\n**Failure** The target takes the spirit damage, but not the piercing damage.\n\n**Critical Failure** The target is unaffected.\n\n---\n**Heightened (+1)** The piercing damage and initial spirit damage each increase by 1d6. The persistent spirit damage on a critical hit increases by 1.",
-    "data": {
-      "rank": 5,
-      "rarity": "common",
-      "traits": [
-        "attack",
-        "concentrate",
-        "manipulate",
-        "spirit"
-      ],
-      "cost": "",
-      "cast": "Two Actions",
-      "range": "60 feet",
-      "targets": "1 creature",
-      "requirements": "",
-      "trigger": "",
-      "defense": "",
-      "traditions": [
-        "divine"
-      ],
-      "traditionsText": "Divine",
-      "type": "spell",
-      "castActions": [
-        "two"
-      ],
-      "actions": "two",
-      "traitLinks": [
-        {
-          "label": "attack",
-          "slug": "attack"
-        },
-        {
-          "label": "concentrate",
-          "slug": "concentrate"
-        },
-        {
-          "label": "manipulate",
-          "slug": "manipulate"
-        },
-        {
-          "label": "spirit",
-          "slug": "spirit"
-        }
-      ],
-      "durationText": "",
-      "durationUnit": "round"
-    },
-    "attributes": {
-      "remaster": true,
-      "sourceId": "impossible-magic",
-      "license": "ORC-1.0a"
-    },
-    "tags": [
-      "attack",
-      "concentrate",
-      "impossible-magic",
-      "manipulate",
-      "remaster",
-      "spell",
-      "spirit"
-    ],
-    "sources": [
-      {
-        "name": "Impossible Magic",
-        "url": "https://2e.aonprd.com/Spells.aspx?ID=2862",
         "page": 171
       }
     ],
@@ -23413,7 +23009,7 @@
     "systemVersion": "1.2.10",
     "name": "Winning Streak",
     "slug": "winning-streak-impossible-magic-spell-spell-2869",
-    "descr": "**Deities**\n[Marishi](/deity/marishi-the-festival-queen-divine-mysteries-deity-deity-650), The Divine Dare\n\n---\n\nThe target is energized by their good fortune as it spreads to others—as long as they keep winning. The target gains the [quickened](/condition/quickened-player-core) condition for 1 round. If they or one of their allies within 20 feet gets a critical success on an attack roll against a significant foe, whoever got the critical success becomes quickened if they weren’t already, and the duration of the winning streak is extended by another round. Creatures quickened by the spell can use the extra action to Step, Stride, or Strike. If a full round passes without the quickened creature or one of their allies within 20 feet critically succeeding on an attack roll against a significant foe, the _winning streak_ breaks, and the spell ends.",
+    "descr": "The target is energized by their good fortune as it spreads to others—as long as they keep winning. The target gains the [quickened](/condition/quickened-player-core) condition for 1 round. If they or one of their allies within 20 feet gets a critical success on an attack roll against a significant foe, whoever got the critical success becomes quickened if they weren’t already, and the duration of the winning streak is extended by another round. Creatures quickened by the spell can use the extra action to Step, Stride, or Strike. If a full round passes without the quickened creature or one of their allies within 20 feet critically succeeding on an attack roll against a significant foe, the _winning streak_ breaks, and the spell ends.",
     "data": {
       "rank": 4,
       "rarity": "common",

@@ -6,7 +6,7 @@
     "systemVersion": "1.4.2",
     "name": "Encounter XP Planner",
     "slug": "encounter-xp-calculator",
-    "descr": "Calculate a Pathfinder Second Edition Remaster encounter, then hand the exact award to Encounter+'s built-in Total Experience sheet.",
+    "descr": "Estimate encounter threat for your party and copy the XP award to Total Experience.",
     "data": {
       "tool": "encounter-xp-calculator"
     },

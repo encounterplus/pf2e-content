@@ -313,7 +313,7 @@
     "systemVersion": "1.2.10",
     "name": "Aerial Flash",
     "slug": "aerial-flash-impossible-magic-feat-feat-9373",
-    "descr": "**Archetype** [Veil Dancer](/archetype/veil-dancer-impossible-magic-archetype-archetype-395)\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)\n\n---\n\nEven creatures who take to the air can’t escape you. You teleport to any square within 60 feet that’s within reach of a creature, then make a melee [Strike](/action/strike-player-core) against that creature. After this Strike, you teleport back to your prior position.",
+    "descr": "**Archetype** Veil Dancer\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)\n\n---\n\nEven creatures who take to the air can’t escape you. You teleport to any square within 60 feet that’s within reach of a creature, then make a melee [Strike](/action/strike-player-core) against that creature. After this Strike, you teleport back to your prior position.",
     "data": {
       "level": 12,
       "rarity": "common",
@@ -526,7 +526,7 @@
     "systemVersion": "1.2.10",
     "name": "Afterimage",
     "slug": "afterimage-impossible-magic-feat-feat-9374",
-    "descr": "**Archetype** [Veil Dancer](/archetype/veil-dancer-impossible-magic-archetype-archetype-395)\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)\n\n**Trigger**\nYou use an action or cast a spell with the [teleportation](/trait/teleportation) trait.\n\n---\n\nYou leave behind an afterimage of yourself in your previous square. This afterimage looks like you and can perform simple behaviors to make the deception more plausible but otherwise cannot move or take actions. A creature can distinguish between you and your afterimage easily. Your afterimage automatically fails all checks and DCs and is destroyed if it would take any damage; otherwise, it lasts for 1 minute. Whenever you take the [Step](/action/step-player-core) action, you can instead teleport to an afterimage instead. If you do, the action gains the teleportation trait, and the afterimage you teleport to is destroyed.",
+    "descr": "**Archetype** Veil Dancer\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)\n\n**Trigger**\nYou use an action or cast a spell with the [teleportation](/trait/teleportation) trait.\n\n---\n\nYou leave behind an afterimage of yourself in your previous square. This afterimage looks like you and can perform simple behaviors to make the deception more plausible but otherwise cannot move or take actions. A creature can distinguish between you and your afterimage easily. Your afterimage automatically fails all checks and DCs and is destroyed if it would take any damage; otherwise, it lasts for 1 minute. Whenever you take the [Step](/action/step-player-core) action, you can instead teleport to an afterimage instead. If you do, the action gains the teleportation trait, and the afterimage you teleport to is destroyed.",
     "data": {
       "level": 12,
       "rarity": "common",
@@ -3669,7 +3669,7 @@
     "systemVersion": "1.2.10",
     "name": "Contingency Leap",
     "slug": "contingency-leap-impossible-magic-feat-feat-9364",
-    "descr": "**Archetype** [Veil Dancer](/archetype/veil-dancer-impossible-magic-archetype-archetype-395)\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)\n\n**Trigger**\nYou fall, and there is an edge or handhold within 30 feet.\n\n---\n\nWhen imperiled by a fall, you swiftly transport yourself out of danger. You teleport to any edge or handhold in range, stopping your fall. If your destination is one you couldn’t normally stand on (such as a handhold), you must succeed at your choice of an Acrobatics check or a Reflex save, usually at the [Climb](/action/climb-player-core) DC, as [Grab an Edge](/action/grab-an-edge-player-core), but you take no damage unless you critically fail.",
+    "descr": "**Archetype** Veil Dancer\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)\n\n**Trigger**\nYou fall, and there is an edge or handhold within 30 feet.\n\n---\n\nWhen imperiled by a fall, you swiftly transport yourself out of danger. You teleport to any edge or handhold in range, stopping your fall. If your destination is one you couldn’t normally stand on (such as a handhold), you must succeed at your choice of an Acrobatics check or a Reflex save, usually at the [Climb](/action/climb-player-core) DC, as [Grab an Edge](/action/grab-an-edge-player-core), but you take no damage unless you critically fail.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -3919,7 +3919,7 @@
     "systemVersion": "1.2.10",
     "name": "Dart Between",
     "slug": "dart-between-impossible-magic-feat-feat-9369",
-    "descr": "**Archetype** [Veil Dancer](/archetype/veil-dancer-impossible-magic-archetype-archetype-395)\n\n**Frequency**\nonce per 10 minutes\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)\n\n---\n\nIn the blink of an eye, you transport yourself and any items you’re wearing and holding from your current space to an unoccupied space within 60 feet that you can see. If this would bring another creature with you—even if you’re carrying it in an extradimensional container—you cannot Dart Between. When you arrive at your destination, you can Part the Veil as a free action, even if you wouldn’t normally meet its requirements. If you are [hidden](/condition/hidden-player-core), this action does not cause you to become [observed](/condition/observed-player-core) provided you still have [cover, greater cover,](/rule/cover-rules-2372) or concealment from the creatures you were hidden from after the teleportation.",
+    "descr": "**Archetype** Veil Dancer\n\n**Frequency**\nonce per 10 minutes\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)\n\n---\n\nIn the blink of an eye, you transport yourself and any items you’re wearing and holding from your current space to an unoccupied space within 60 feet that you can see. If this would bring another creature with you—even if you’re carrying it in an extradimensional container—you cannot Dart Between. When you arrive at your destination, you can Part the Veil as a free action, even if you wouldn’t normally meet its requirements. If you are [hidden](/condition/hidden-player-core), this action does not cause you to become [observed](/condition/observed-player-core) provided you still have [cover, greater cover,](/rule/cover-rules-2372) or concealment from the creatures you were hidden from after the teleportation.",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -4588,7 +4588,7 @@
     "systemVersion": "1.2.10",
     "name": "Dimensional Pilfer",
     "slug": "dimensional-pilfer-impossible-magic-feat-feat-9365",
-    "descr": "**Archetype** [Veil Dancer](/archetype/veil-dancer-impossible-magic-archetype-archetype-395)\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363); Expert in Stealth\n\n---\n\nYou have a preternatural ability to whisk items out from under their owners’ noses. Attempt a Thievery check to [Palm an Object](/action/palm-an-object-player-core) or Steal an object you can see within 60 feet. If you are veiled, you get a +2 circumstance bonus to this check. If you succeed, the object vanishes from its current location and appears on your person.",
+    "descr": "**Archetype** Veil Dancer\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363); Expert in Stealth\n\n---\n\nYou have a preternatural ability to whisk items out from under their owners’ noses. Attempt a Thievery check to [Palm an Object](/action/palm-an-object-player-core) or Steal an object you can see within 60 feet. If you are veiled, you get a +2 circumstance bonus to this check. If you succeed, the object vanishes from its current location and appears on your person.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -6995,7 +6995,7 @@
     "systemVersion": "1.2.10",
     "name": "Fade Presence",
     "slug": "fade-presence-impossible-magic-feat-feat-9367",
-    "descr": "**Archetype** [Veil Dancer](/archetype/veil-dancer-impossible-magic-archetype-archetype-395)\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)\n\n---\n\nYou weave magic around you to mask your presence from observers. Once per hour each, you can cast [_invisibility_](/spell/invisibility-player-core) and [_silence_](/spell/silence-player-core) as [innate](/rule/innate-spells-rules-2901) 2nd-rank occult spells. You can target only yourself with these spells.",
+    "descr": "**Archetype** Veil Dancer\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)\n\n---\n\nYou weave magic around you to mask your presence from observers. Once per hour each, you can cast [_invisibility_](/spell/invisibility-player-core) and [_silence_](/spell/silence-player-core) as [innate](/rule/innate-spells-rules-2901) 2nd-rank occult spells. You can target only yourself with these spells.",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -7773,7 +7773,7 @@
     "systemVersion": "1.2.10",
     "name": "Gossamer Blade",
     "slug": "gossamer-blade-impossible-magic-feat-feat-9366",
-    "descr": "**Archetype** [Veil Dancer](/archetype/veil-dancer-impossible-magic-archetype-archetype-395)\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)\n\n**Requirements**\nYour previous action was a successful [Strike](/action/strike-player-core) against an [off-guard](/condition/off-guard-player-core) creature.\n\n---\n\nDrawing upon your command of intangible spaces, you create an echo of your weapon to resonate through its victim. The creature takes 1d6 [persistent force damage](/condition/persistent-damage-player-core) per damage dice of your weapon.",
+    "descr": "**Archetype** Veil Dancer\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)\n\n**Requirements**\nYour previous action was a successful [Strike](/action/strike-player-core) against an [off-guard](/condition/off-guard-player-core) creature.\n\n---\n\nDrawing upon your command of intangible spaces, you create an echo of your weapon to resonate through its victim. The creature takes 1d6 [persistent force damage](/condition/persistent-damage-player-core) per damage dice of your weapon.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -8674,7 +8674,7 @@
     "systemVersion": "1.2.10",
     "name": "Hush",
     "slug": "hush-impossible-magic-feat-feat-9375",
-    "descr": "**Archetype** [Veil Dancer](/archetype/veil-dancer-impossible-magic-archetype-archetype-395)\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)\n\n**Requirements**\nYou are veiled.\n\n---\n\nYou strike a target and hinder their attempts to call for help. You teleport to a square within 60 feet and make a [Strike](/action/strike-player-core) against a creature; if you hit, it must attempt a Fortitude save against your class DC or spell DC, whichever is higher. Regardless of the result, the target is then immune to your Hush for 24 hours.\n\n**Success** The target is otherwise unaffected.\n\n**Failure** The target takes 10d6 force damage, and the target is affected by a 2nd-rank [_silence_](/spell/silence-player-core) spell for 1 round.\n\n**Critical Failure** The target takes 15d6 damage, and the target is affected by a 2nd-rank _silence_ spell for 1 minute.",
+    "descr": "**Archetype** Veil Dancer\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)\n\n**Requirements**\nYou are veiled.\n\n---\n\nYou strike a target and hinder their attempts to call for help. You teleport to a square within 60 feet and make a [Strike](/action/strike-player-core) against a creature; if you hit, it must attempt a Fortitude save against your class DC or spell DC, whichever is higher. Regardless of the result, the target is then immune to your Hush for 24 hours.\n\n**Success** The target is otherwise unaffected.\n\n**Failure** The target takes 10d6 force damage, and the target is affected by a 2nd-rank [_silence_](/spell/silence-player-core) spell for 1 round.\n\n**Critical Failure** The target takes 15d6 damage, and the target is affected by a 2nd-rank _silence_ spell for 1 minute.",
     "data": {
       "level": 14,
       "rarity": "common",
@@ -9292,7 +9292,7 @@
     "systemVersion": "1.2.10",
     "name": "Interstitial Escape",
     "slug": "interstitial-escape-impossible-magic-feat-feat-9372",
-    "descr": "**Archetype** [Veil Dancer](/archetype/veil-dancer-impossible-magic-archetype-archetype-395)\n\n**Frequency**\nonce per hour\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)\n\n**Trigger**\nYou would be hit by a melee or ranged [Strike](/action/strike-player-core), and you are not [off-guard](/condition/off-guard-player-core).\n\n---\n\nTo evade your foe, you shift yourself to another location, teleporting from your current square to another unoccupied square within 30 feet. Additionally, you gain [resistance](/rule/resistance-rules-2318) to all damage against the triggering attack equal to 5 + your level.",
+    "descr": "**Archetype** Veil Dancer\n\n**Frequency**\nonce per hour\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)\n\n**Trigger**\nYou would be hit by a melee or ranged [Strike](/action/strike-player-core), and you are not [off-guard](/condition/off-guard-player-core).\n\n---\n\nTo evade your foe, you shift yourself to another location, teleporting from your current square to another unoccupied square within 30 feet. Additionally, you gain [resistance](/rule/resistance-rules-2318) to all damage against the triggering attack equal to 5 + your level.",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -17500,7 +17500,7 @@
     "systemVersion": "1.2.10",
     "name": "The Unholy Dead",
     "slug": "the-unholy-dead-impossible-magic-feat-feat-9096",
-    "descr": "_**PFS Note** This feat makes the PC Unholy which is not allowed in PFS Play._\n\n**Prerequisites**\nYou aren’t [holy](/trait/holy).\n\n---\n\nYou have turned your necromancy against the divine powers that seek to stop you from achieving your unholy goals. You and your thralls gain the [unholy](/trait/unholy) trait. [Strikes](/action/strike-player-core) your thralls make gain the unholy trait and deal 1 additional [spirit](/trait/spirit) damage. This additional spirit damage increases to 2 at 10th level. You also gain the following anathema: “destroy undead of no harm to you.”\n\n## The Unholy Dead leads to...\n\n[Corrupted Ground](/feat/corrupted-ground-impossible-magic-feat-feat-9119)",
+    "descr": "**Prerequisites**\nYou aren’t [holy](/trait/holy).\n\n---\n\nYou have turned your necromancy against the divine powers that seek to stop you from achieving your unholy goals. You and your thralls gain the [unholy](/trait/unholy) trait. [Strikes](/action/strike-player-core) your thralls make gain the unholy trait and deal 1 additional [spirit](/trait/spirit) damage. This additional spirit damage increases to 2 at 10th level. You also gain the following anathema: “destroy undead of no harm to you.”\n\n## The Unholy Dead leads to...\n\n[Corrupted Ground](/feat/corrupted-ground-impossible-magic-feat-feat-9119)",
     "data": {
       "level": 1,
       "rarity": "uncommon",
@@ -17512,7 +17512,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "_**PFS Note** This feat makes the PC Unholy which is not allowed in PFS Play._\n\n**Prerequisites**\nYou aren’t holy.\n\n---\n\nYou have turned your necromancy against the divine powers that seek to stop you from achieving your unholy goals. You and your thralls gain the unholy trait. Strikes your thralls make gain the unholy trait and deal 1 additional spirit damage. This additional spirit damage increases to 2 at 10th level. You also gain the following anathema: “destroy undead of no harm to you.”\n\n## The Unholy Dead leads to...\n\nCorrupted Ground",
+      "benefits": "**Prerequisites**\nYou aren’t holy.\n\n---\n\nYou have turned your necromancy against the divine powers that seek to stop you from achieving your unholy goals. You and your thralls gain the unholy trait. Strikes your thralls make gain the unholy trait and deal 1 additional spirit damage. This additional spirit damage increases to 2 at 10th level. You also gain the following anathema: “destroy undead of no harm to you.”\n\n## The Unholy Dead leads to...\n\nCorrupted Ground",
       "traitLinks": [
         {
           "label": "necromancer",
@@ -17917,7 +17917,7 @@
     "systemVersion": "1.2.10",
     "name": "Translocational Adept",
     "slug": "translocational-adept-impossible-magic-feat-feat-9371",
-    "descr": "**Archetype** [Veil Dancer](/archetype/veil-dancer-impossible-magic-archetype-archetype-395)\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)\n\n---\n\nYour command over teleportation grows. You can cast [_translocate_](/spell/translocate-player-core) as an [innate](/rule/innate-spells-rules-2901) 4th-rank occult spell once per day. At 14th level, the spell is heightened to 5th rank. When you cast _translocate_ this way, you can Part the Veil as a free action when you arrive at your destination, even if you wouldn’t normally meet its requirements.",
+    "descr": "**Archetype** Veil Dancer\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)\n\n---\n\nYour command over teleportation grows. You can cast [_translocate_](/spell/translocate-player-core) as an [innate](/rule/innate-spells-rules-2901) 4th-rank occult spell once per day. At 14th level, the spell is heightened to 5th rank. When you cast _translocate_ this way, you can Part the Veil as a free action when you arrive at your destination, even if you wouldn’t normally meet its requirements.",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -18237,7 +18237,7 @@
     "systemVersion": "1.2.10",
     "name": "Undead Creator",
     "slug": "undead-creator-impossible-magic-feat-feat-9105",
-    "descr": "_**PFS Note** Utilizes rituals which is not allowed in PFS play._\n\n---\n\nYou’ve learned the unholy art of creating permanent undead creatures. You learn the [_create undead_](/ritual/create-undead-player-core) ritual. You can cast this ritual without a secondary caster. When you do, you must fulfill any requirements for the secondary caster, and you attempt the secondary check normally performed by that secondary caster.",
+    "descr": "You’ve learned the unholy art of creating permanent undead creatures. You learn the [_create undead_](/ritual/create-undead-player-core) ritual. You can cast this ritual without a secondary caster. When you do, you must fulfill any requirements for the secondary caster, and you attempt the secondary check normally performed by that secondary caster.",
     "data": {
       "level": 2,
       "rarity": "uncommon",
@@ -18249,7 +18249,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "_**PFS Note** Utilizes rituals which is not allowed in PFS play._\n\n---\n\nYou’ve learned the unholy art of creating permanent undead creatures. You learn the _create undead_ ritual. You can cast this ritual without a secondary caster. When you do, you must fulfill any requirements for the secondary caster, and you attempt the secondary check normally performed by that secondary caster.",
+      "benefits": "You’ve learned the unholy art of creating permanent undead creatures. You learn the _create undead_ ritual. You can cast this ritual without a secondary caster. When you do, you must fulfill any requirements for the secondary caster, and you attempt the secondary check normally performed by that secondary caster.",
       "traitLinks": [
         {
           "label": "necromancer",
@@ -18339,7 +18339,7 @@
     "systemVersion": "1.2.10",
     "name": "Undead Hunter",
     "slug": "undead-hunter-impossible-magic-feat-feat-9399",
-    "descr": "**Prerequisites**\n[Newly Minted Automaton](/heritage/newly-minted-automaton-impossible-magic-heritage-heritage-439) heritage\n\n---\n\nYou were created by a Nexian mage specifically for the purpose of fighting [undead](/trait/undead), and you are infused with [vitality](/trait/vitality) magic. You gain [_vitality lash_](/spell/vitality-lash-player-core) as an [innate](/rule/innate-spells-rules-2901) divine cantrip.\n\n**Enhancement** You can infuse your attacks with vitality. You can cast [_infuse vitality_](/spell/infuse-vitality-player-core) as a 3rd-rank arcane innate spell once per day, targeting only yourself.",
+    "descr": "**Prerequisites**\n[Newly Minted Automaton](/heritage/newly-minted-automaton-impossible-magic-heritage-heritage-439) heritage\n\n---\n\nYou were created by a mage specifically for the purpose of fighting [undead](/trait/undead), and you are infused with [vitality](/trait/vitality) magic. You gain [_vitality lash_](/spell/vitality-lash-player-core) as an [innate](/rule/innate-spells-rules-2901) divine cantrip.\n\n**Enhancement** You can infuse your attacks with vitality. You can cast [_infuse vitality_](/spell/infuse-vitality-player-core) as a 3rd-rank arcane innate spell once per day, targeting only yourself.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -18350,7 +18350,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Prerequisites**\nNewly Minted Automaton heritage\n\n---\n\nYou were created by a Nexian mage specifically for the purpose of fighting undead, and you are infused with vitality magic. You gain _vitality lash_ as an innate divine cantrip.\n\n**Enhancement** You can infuse your attacks with vitality. You can cast _infuse vitality_ as a 3rd-rank arcane innate spell once per day, targeting only yourself.",
+      "benefits": "**Prerequisites**\nNewly Minted Automaton heritage\n\n---\n\nYou were created by a mage specifically for the purpose of fighting undead, and you are infused with vitality magic. You gain _vitality lash_ as an innate divine cantrip.\n\n**Enhancement** You can infuse your attacks with vitality. You can cast _infuse vitality_ as a 3rd-rank arcane innate spell once per day, targeting only yourself.",
       "traitLinks": [
         {
           "label": "automaton",
@@ -18490,7 +18490,7 @@
     "systemVersion": "1.2.10",
     "name": "Unholy Resurrection",
     "slug": "unholy-resurrection-impossible-magic-feat-feat-9150",
-    "descr": "**Prerequisites**\nYou aren’t [holy](/trait/holy).\n\n---\n\nYou can bring back the recently deceased, but at what cost? You add [_raise dead_](/spell/raise-dead-player-core) to your dirge and can cast it as an occult spell. However, when you [Cast this Spell](/action/cast-a-spell-player-core), the returned creature gains the [undead](/trait/undead) trait. (The creature knows it will return as undead when it decides whether to return.) Only powerful magic such as a [_wish_](/ritual/wish-player-core) ritual can return the target to true life again. You gain an additional spell slot each day at your highest rank of necromancer spell slots. You can prepare only the _raise dead_ spell in this slot.",
+    "descr": "**Prerequisites**\nYou aren’t [holy](/trait/holy).\n\n---\n\nYou can bring back the recently deceased, but at what cost? You add _raise dead_ to your dirge and can cast it as an occult spell. However, when you [Cast this Spell](/action/cast-a-spell-player-core), the returned creature gains the [undead](/trait/undead) trait. (The creature knows it will return as undead when it decides whether to return.) Only powerful magic such as a [_wish_](/ritual/wish-player-core) ritual can return the target to true life again. You gain an additional spell slot each day at your highest rank of necromancer spell slots. You can prepare only the _raise dead_ spell in this slot.",
     "data": {
       "level": 14,
       "rarity": "uncommon",
@@ -18605,7 +18605,7 @@
     "systemVersion": "1.2.10",
     "name": "Veil Dancer Dedication",
     "slug": "veil-dancer-dedication-impossible-magic-feat-feat-9363",
-    "descr": "**Archetype** [Veil Dancer](/archetype/veil-dancer-impossible-magic-archetype-archetype-395)\n\n**Prerequisites**\nTrained in Stealth\n\n---\n\nYou’re able to shift yourself into the spaces between to avoid notice. You gain the Part the Veil action.\n\n**Part the Veil** **Two Actions** ([concentrate](/trait/concentrate), [magical](/trait/magical)) **Requirements** You are not observed by any enemies; **Effect** You phase yourself into the interstices, veiling yourself from physical reality. You become [concealed](/condition/concealed-player-core). You can use this concealment to [Hide](/action/hide-player-core) or [Sneak](/action/sneak-player-core) as your disassociation from reality makes you difficult to focus on. If you use a [hostile action](/rule/hostile-actions-rules-2251), this effect ends after the action is complete; otherwise, it lasts for 1 minute.\n\n## Veil Dancer Dedication leads to...\n\n[Aerial Flash](/feat/aerial-flash-impossible-magic-feat-feat-9373), [Afterimage](/feat/afterimage-impossible-magic-feat-feat-9374), [Contingency Leap](/feat/contingency-leap-impossible-magic-feat-feat-9364), [Dart Between](/feat/dart-between-impossible-magic-feat-feat-9369), [Dimensional Pilfer](/feat/dimensional-pilfer-impossible-magic-feat-feat-9365), [Fade Presence](/feat/fade-presence-impossible-magic-feat-feat-9367), [Gossamer Blade](/feat/gossamer-blade-impossible-magic-feat-feat-9366), [Hush](/feat/hush-impossible-magic-feat-feat-9375), [Interstitial Escape](/feat/interstitial-escape-impossible-magic-feat-feat-9372), [Translocational Adept](/feat/translocational-adept-impossible-magic-feat-feat-9371), [Veil of Eternity](/feat/veil-of-eternity-impossible-magic-feat-feat-9370), [Warp Path](/feat/warp-path-impossible-magic-feat-feat-9368)",
+    "descr": "**Archetype** Veil Dancer\n\n**Prerequisites**\nTrained in Stealth\n\n---\n\nYou’re able to shift yourself into the spaces between to avoid notice. You gain the Part the Veil action.\n\n**Part the Veil** **Two Actions** ([concentrate](/trait/concentrate), [magical](/trait/magical)) **Requirements** You are not observed by any enemies; **Effect** You phase yourself into the interstices, veiling yourself from physical reality. You become [concealed](/condition/concealed-player-core). You can use this concealment to [Hide](/action/hide-player-core) or [Sneak](/action/sneak-player-core) as your disassociation from reality makes you difficult to focus on. If you use a [hostile action](/rule/hostile-actions-rules-2251), this effect ends after the action is complete; otherwise, it lasts for 1 minute.\n\n## Veil Dancer Dedication leads to...\n\n[Aerial Flash](/feat/aerial-flash-impossible-magic-feat-feat-9373), [Afterimage](/feat/afterimage-impossible-magic-feat-feat-9374), [Contingency Leap](/feat/contingency-leap-impossible-magic-feat-feat-9364), [Dart Between](/feat/dart-between-impossible-magic-feat-feat-9369), [Dimensional Pilfer](/feat/dimensional-pilfer-impossible-magic-feat-feat-9365), [Fade Presence](/feat/fade-presence-impossible-magic-feat-feat-9367), [Gossamer Blade](/feat/gossamer-blade-impossible-magic-feat-feat-9366), [Hush](/feat/hush-impossible-magic-feat-feat-9375), [Interstitial Escape](/feat/interstitial-escape-impossible-magic-feat-feat-9372), [Translocational Adept](/feat/translocational-adept-impossible-magic-feat-feat-9371), [Veil of Eternity](/feat/veil-of-eternity-impossible-magic-feat-feat-9370), [Warp Path](/feat/warp-path-impossible-magic-feat-feat-9368)",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -18659,7 +18659,7 @@
     "systemVersion": "1.2.10",
     "name": "Veil of Eternity",
     "slug": "veil-of-eternity-impossible-magic-feat-feat-9370",
-    "descr": "**Archetype** [Veil Dancer](/archetype/veil-dancer-impossible-magic-archetype-archetype-395)\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)\n\n---\n\nYou can remain within the interstices of reality longer. Your Part the Veil has a duration of one hour, though it still ends if you take a [hostile action](/rule/hostile-actions-rules-2251). Additionally, while Avoiding Notice during exploration, you can also Part the Veil.",
+    "descr": "**Archetype** Veil Dancer\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)\n\n---\n\nYou can remain within the interstices of reality longer. Your Part the Veil has a duration of one hour, though it still ends if you take a [hostile action](/rule/hostile-actions-rules-2251). Additionally, while Avoiding Notice during exploration, you can also Part the Veil.",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -18992,7 +18992,7 @@
     "systemVersion": "1.2.10",
     "name": "Warp Path",
     "slug": "warp-path-impossible-magic-feat-feat-9368",
-    "descr": "**Archetype** [Veil Dancer](/archetype/veil-dancer-impossible-magic-archetype-archetype-395)\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)\n\n**Requirements**\nYou are veiled.\n\n---\n\nYou fold space around you, transporting yourself to an unoccupied space you can see within 30 feet. When you arrive, make a melee [Strike](/action/strike-player-core) against one creature within your weapon’s reach. On a critical success, you remain veiled until the end of your next turn or until you take another [hostile action](/rule/hostile-actions-rules-2251).",
+    "descr": "**Archetype** Veil Dancer\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)\n\n**Requirements**\nYou are veiled.\n\n---\n\nYou fold space around you, transporting yourself to an unoccupied space you can see within 30 feet. When you arrive, make a melee [Strike](/action/strike-player-core) against one creature within your weapon’s reach. On a critical success, you remain veiled until the end of your next turn or until you take another [hostile action](/rule/hostile-actions-rules-2251).",
     "data": {
       "level": 6,
       "rarity": "common",
