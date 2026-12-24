@@ -10,7 +10,7 @@ warranties are disclaimed as set forth therein.
 
 This module is based on the following Licensed Material:
 
-- Pathfinder Guns & Gears © 2021 Paizo Inc.; Authors: Michael Sayre, Mark Seifter, Logan Bonner, Jessica Catalan, John Compton, Andrew D. Geels, Steven Hammond, Sen H.H.S., Brent Holtsberry, Jason Keeley, Dustin Knight, Luis Loza, Ron Lundeen, Chris Mastey, Will McCardell, Liane Merciel, Jacob W. Michaels, Dave Nelson, Samantha Phelan, Mikhail Rekun, Stephen Radney-MacFarland, Sydney Meeker, Kendra Leigh Speedling, Andrew Stoeckle, Calliope Lee Taylor, Mark Thompson, Andrew White, and Scott D. Young.
+- Pathfinder Guns & Gears © 2021, Paizo Inc.; Authors: Michael Sayre, Mark Seifter, Logan Bonner, Jessica Catalan, John Compton, Andrew D. Geels, Steven Hammond, Sen H.H.S., Brent Holtsberry, Jason Keeley, Dustin Knight, Luis Loza, Ron Lundeen, Chris Mastey, Will McCardell, Liane Merciel, Jacob W. Michaels, Dave Nelson, Samantha Phelan, Mikhail Rekun, Stephen Radney-MacFarland, Sydney Meeker, Kendra Leigh Speedling, Andrew Stoeckle, Calliope Lee Taylor, Mark Thompson, Andrew White, and Scott D. Young
 
 If you use the Adapted Licensed Material in this module in your own published
 work, please credit it as follows:

@@ -7,6 +7,8 @@ you to use or access this content. Pathfinder 2E Remaster Content for
 Encounter+ is not published, endorsed, or specifically approved by Paizo.
 For more information about Paizo Inc. and Paizo products, visit paizo.com.
 
+Paizo, the Paizo golem, Pathfinder, and other trademarks owned by Paizo are property of Paizo Inc. All rights reserved.
+
 Saharory and community volunteers maintain this free module independently
 of the Encounter+ app team. It is released separately from the game system.
 [Contact the content maintainers](https://github.com/encounterplus/pf2e-content/issues).
