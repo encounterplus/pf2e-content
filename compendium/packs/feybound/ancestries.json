@@ -1,0 +1,306 @@
+[
+  {
+    "id": "DDE9DE1A-553C-5EF1-93DC-C80A2A7BD8B3",
+    "kind": "Ancestry",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Faun",
+    "slug": "faun-feybound-ancestry-ancestry-102",
+    "descr": "",
+    "data": {
+      "rarity": "uncommon",
+      "traits": [
+        "faun",
+        "fey",
+        "humanoid"
+      ],
+      "hp": 8,
+      "size": "medium",
+      "movement": {
+        "walk": 30
+      },
+      "attributeBoosts": [
+        "dexterity",
+        "charisma"
+      ],
+      "attributeFlaws": [
+        "wisdom"
+      ],
+      "languages": [
+        "common",
+        "fey"
+      ],
+      "abilities": [
+        {
+          "name": "Low-light Vision",
+          "text": "You can see in dim light as though it were bright light, so you ignore the [concealed](/condition/concealed-player-core) condition due to dim light."
+        }
+      ],
+      "summary": "",
+      "traitLinks": [
+        {
+          "label": "faun",
+          "slug": "faun"
+        },
+        {
+          "label": "fey",
+          "slug": ""
+        },
+        {
+          "label": "humanoid",
+          "slug": "humanoid"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "ancestry",
+      "faun",
+      "fey",
+      "feybound",
+      "humanoid",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Ancestries.aspx?ID=102",
+        "page": 62
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "C2752039-F8C0-55E6-B801-7B167EE53782",
+    "kind": "Ancestry",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Gremlin",
+    "slug": "gremlin-feybound-ancestry-ancestry-103",
+    "descr": "",
+    "data": {
+      "rarity": "rare",
+      "traits": [
+        "fey",
+        "gremlin"
+      ],
+      "hp": 6,
+      "size": "tiny",
+      "movement": {
+        "walk": 20
+      },
+      "attributeBoosts": [
+        "dexterity",
+        "intelligence"
+      ],
+      "attributeFlaws": [
+        "wisdom"
+      ],
+      "languages": [
+        "common",
+        "fey"
+      ],
+      "abilities": [
+        {
+          "name": "Darkvision",
+          "text": "You can see in darkness and dim light just as well as you can see in bright light, though your vision in darkness is in black and white."
+        }
+      ],
+      "summary": "",
+      "traitLinks": [
+        {
+          "label": "fey",
+          "slug": ""
+        },
+        {
+          "label": "gremlin",
+          "slug": "gremlin"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "ancestry",
+      "fey",
+      "feybound",
+      "gremlin",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Ancestries.aspx?ID=103",
+        "page": 68
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "E5BA460A-B84B-5A45-8ED4-AFB5641125C1",
+    "kind": "Ancestry",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Nymph",
+    "slug": "nymph-feybound-ancestry-ancestry-104",
+    "descr": "",
+    "data": {
+      "rarity": "uncommon",
+      "traits": [
+        "fey",
+        "humanoid",
+        "nymph"
+      ],
+      "hp": 8,
+      "size": "medium",
+      "movement": {
+        "walk": 25
+      },
+      "attributeBoosts": [
+        "dexterity",
+        "charisma"
+      ],
+      "attributeFlaws": [
+        "strength"
+      ],
+      "languages": [
+        "common",
+        "fey"
+      ],
+      "abilities": [
+        {
+          "name": "Low-light Vision",
+          "text": "You can see in dim light as though it were bright light, so you ignore the [concealed](/condition/concealed-player-core) condition due to dim light."
+        },
+        {
+          "name": "Bonded Item",
+          "text": "You must carry a magically enhanced piece of your home terrain to comfortably leave your home. If your bonded item is lost or destroyed, you become drained 1. This condition can be removed only by completing a 24-hour ritual to create a new bonded object."
+        }
+      ],
+      "summary": "",
+      "traitLinks": [
+        {
+          "label": "fey",
+          "slug": ""
+        },
+        {
+          "label": "humanoid",
+          "slug": "humanoid"
+        },
+        {
+          "label": "nymph",
+          "slug": "nymph"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "ancestry",
+      "fey",
+      "feybound",
+      "humanoid",
+      "nymph",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Ancestries.aspx?ID=104",
+        "page": 74
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "3CFED187-578A-524C-8333-9F7CED421313",
+    "kind": "Ancestry",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Sprite",
+    "slug": "sprite-feybound-ancestry-ancestry-105",
+    "descr": "",
+    "data": {
+      "rarity": "rare",
+      "traits": [
+        "fey",
+        "sprite"
+      ],
+      "hp": 6,
+      "size": "tiny",
+      "movement": {
+        "walk": 20
+      },
+      "attributeBoosts": [
+        "dexterity",
+        "intelligence"
+      ],
+      "attributeFlaws": [
+        "strength"
+      ],
+      "languages": [
+        "common",
+        "fey"
+      ],
+      "abilities": [
+        {
+          "name": "Low-light Vision",
+          "text": "You can see in dim light as though it were bright light, so you ignore the [concealed](/condition/concealed-player-core) condition due to dim light."
+        },
+        {
+          "name": "Magical Strikes",
+          "text": "Your inherent magic pervades your entire being. All your Strikes are magical, whether with unarmed attacks or weapons."
+        }
+      ],
+      "summary": "",
+      "traitLinks": [
+        {
+          "label": "fey",
+          "slug": ""
+        },
+        {
+          "label": "sprite",
+          "slug": "sprite"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "ancestry",
+      "fey",
+      "feybound",
+      "remaster",
+      "sprite"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Ancestries.aspx?ID=105",
+        "page": 80
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  }
+]

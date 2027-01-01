@@ -1,0 +1,170 @@
+[
+  {
+    "id": "458B9D4B-B406-5DEE-9E0B-2CC98B0E2A0A",
+    "kind": "Trait",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Fadrim",
+    "slug": "fadrim",
+    "descr": "A creature with this trait has the fadrim versatile heritage. An ability with this trait can be used or selected only by fadrims.",
+    "data": {
+      "rarity": "common",
+      "traits": [
+        "fadrim"
+      ],
+      "traitLinks": [
+        {
+          "label": "fadrim",
+          "slug": "fadrim"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "fadrim",
+      "feybound",
+      "remaster",
+      "trait"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Traits.aspx?ID=965",
+        "page": 214
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "677E21CC-553B-5531-8A37-DE2B459AD56B",
+    "kind": "Trait",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Faun",
+    "slug": "faun",
+    "descr": "A creature with this trait is a member of the [faun](/ancestry/faun-feybound-ancestry-ancestry-102) ancestry. They typically have low-light vision. An ability with this trait can be used or selected only by fauns.",
+    "data": {
+      "rarity": "common",
+      "traits": [
+        "faun"
+      ],
+      "traitLinks": [
+        {
+          "label": "faun",
+          "slug": "faun"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "faun",
+      "feybound",
+      "remaster",
+      "trait"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Traits.aspx?ID=964",
+        "page": 214
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "92F46851-A0BE-5990-90F6-674D9FC75CC6",
+    "kind": "Trait",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Shroud",
+    "slug": "shroud",
+    "descr": "When you invest a shroud, you mentally prepare for death and designate your next of kin, a sentient creature you define by name or by precisely describing their relation to you (such as parent, eldest child, or spouse’s sibling). For as long as you wear the shroud, your designated next of kin knows the value of your [dying](/condition/dying-player-core) condition and whether you’re alive or dead, even if you’re on different planes. You can change your designated next of kin while making your daily preparations.",
+    "data": {
+      "rarity": "common",
+      "traits": [
+        "shroud"
+      ],
+      "traitLinks": [
+        {
+          "label": "shroud",
+          "slug": "shroud"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "remaster",
+      "shroud",
+      "trait"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Traits.aspx?ID=966",
+        "page": 51
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "FF0435FF-A4D8-5F44-B669-A9A2DB4FEDA1",
+    "kind": "Trait",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Wild Hunt",
+    "slug": "wild-hunt",
+    "descr": "Creatures with the wild hunt trait are never below 14th level. They possess greater darkvision, greensight, planar acclimation, wild gaze, instinctive cooperation, weakness to cold iron, the ability to [_speak with plants_](/spell/speak-with-plants-player-core) and _animals_, and their own specific wild hunt link.",
+    "data": {
+      "rarity": "common",
+      "traits": [
+        "wild-hunt"
+      ],
+      "traitLinks": [
+        {
+          "label": "wild-hunt",
+          "slug": "wild-hunt"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "remaster",
+      "trait",
+      "wild-hunt"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Traits.aspx?ID=967",
+        "page": 217
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  }
+]

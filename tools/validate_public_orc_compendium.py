@@ -95,7 +95,7 @@ def is_amp_heading(record, match):
 
 
 def orc_notice(sources: list[dict[str, Any]], *, aggregate: bool) -> str:
-    """Keep the section III(a) statement identical across the 22 packs and installer."""
+    """Keep the section III(a) statement identical across packs and installer."""
     scope = "compendium" if aggregate else "module"
     contents = "the generated packs" if aggregate else "this module"
     credits = "\n".join(

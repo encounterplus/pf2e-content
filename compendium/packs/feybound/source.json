@@ -1,0 +1,23 @@
+{
+  "id": "feybound",
+  "name": "Feybound",
+  "system": "pf2e",
+  "license": "ORC-1.0a",
+  "verification": "Printed ORC notice on p. 218 (PDF p. 219). Author credits in notice order. Proper nouns and derived terms are reserved. No additional material is expressly designated.",
+  "counts": {
+    "Action": 10,
+    "Affliction": 8,
+    "Ancestry": 4,
+    "Archetype": 2,
+    "Background": 5,
+    "Creature": 76,
+    "Feat": 115,
+    "Heritage": 29,
+    "Item": 50,
+    "Ritual": 3,
+    "Rule": 15,
+    "Spell": 12,
+    "Trait": 4
+  },
+  "excludedReservedMaterialRecords": 39
+}

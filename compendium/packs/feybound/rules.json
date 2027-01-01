@@ -1,0 +1,527 @@
+[
+  {
+    "id": "4AAA0B6C-BE9E-5F1E-919B-71030B5B9415",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Cu Sith",
+    "slug": "cu-sith-feybound-animal-companion-animal-companion-137",
+    "descr": "**Size** Large\n\n**Melee**\n**Single Action**\njaws,\n**Damage** 1d8 piercing plus Grab\n\n**Str** +3\n\n**Dex** +2\n\n**Con** +2\n\n**Int** -3\n\n**Wis** +0\n\n**Cha** +1\n\n**Hit Points** 6\n\n**Skill** Intimidation\n\n**Senses** low-light vision, scent (imprecise) 30 feet\n\n**Speed** 40 feet\n\n**Special** The cu sith can understand Fey but does not speak any languages. They also don't take a –4 circumstance penalty to Demoralize targets due to not speaking or sharing languages.\n\n**Support Benefit** Your cu sith barks fearsomely, robbing your foe of their wits. Until the start of your next turn, when you hit and deal damage to a creature within your cu sith's reach, the target is stupefied 1.\n\n**Advanced Maneuver** Worrying Doom",
+    "data": {
+      "type": "other",
+      "category": "Animal Companion",
+      "breadcrumbs": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "animal-companion",
+      "fey",
+      "feybound",
+      "minion",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/AnimalCompanions.aspx?ID=137",
+        "page": 24
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "CD7E4B94-3FA3-5832-8E94-B97D289A1431",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Fey",
+    "slug": "fey-feybound-creature-adjustment-creature-adjustment-61",
+    "descr": "- Add the fey trait.\n- Add the [Fey](/language/fey) language.\n- Increase the creature's HP based on its level.\n- Add the following weakness, with a value based on the creature's level: cold iron.\n- Add the following ability: **Low-light vision**\n\n| **Level** | **HP Increase** | **Weakness** |\n| --- | --- | --- |\n| 2 or lower | 6 | 3 |\n| 3-5 | 10 | 5 |\n| 6-8 | 15 | 5 |\n| 9-11 | 30 | 10 |\n| 12-15 | 40 | 10 |\n| 16-19 | 60 | 15 |\n| 20+ | 80 | 20 |",
+    "data": {
+      "type": "other",
+      "category": "Creature Adjustment",
+      "breadcrumbs": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "creature-adjustment",
+      "feybound",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/MonsterTemplates.aspx?ID=61",
+        "page": 91
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "17D38CFB-FD53-5ABA-9CAA-FEE3D1255319",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Giant Dragonfly",
+    "slug": "giant-dragonfly-feybound-animal-companion-animal-companion-138",
+    "descr": "**Size** Medium\n\n**Melee**\n**Single Action**\nmandible,\n**Damage** 1d6 piercing plus Grab\n\n**Str** +3\n\n**Dex** +3\n\n**Con** +1\n\n**Int** -4\n\n**Wis** +1\n\n**Cha** +0\n\n**Hit Points** 4\n\n**Skill** Stealth\n\n**Senses** darkvision\n\n**Speed** 20 feet, fly 60 feet\n\n**Support Benefit** Your giant dragonfly soars, potentially carrying off a foe with it. Until the start of your next turn, when you hit and deal damage to a creature within your giant dragonfly's reach, the giant dragonfly can Fly as a free action. If your giant dragonfly has a creature [grabbed](/condition/grabbed-player-core) or restrained, it can carry the creature with it, treating all spaces as difficult terrain.\n\n**Advanced Maneuver** Dragonfly Swoop",
+    "data": {
+      "type": "other",
+      "category": "Animal Companion",
+      "breadcrumbs": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "animal",
+      "animal-companion",
+      "feybound",
+      "minion",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/AnimalCompanions.aspx?ID=138",
+        "page": 24
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "8972FE1F-34CE-5611-AFEE-9360C7C0BB3B",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Helping Hand",
+    "slug": "helping-hand-feybound-familiar-ability-familiar-ability-194",
+    "descr": "**Ability Type** Specific Familiar - House Spirit\n\nThe house spirit prepares to [Aid](/action/aid-player-core) you on a Crafting, Medicine, or Society skill check. They gain a reaction this round, which they can use only to Aid you in this way. They automatically succeed at their check to Aid you with the skill, or automatically critically succeed if you're a master of the skill in question.",
+    "data": {
+      "type": "other",
+      "category": "Familiar Ability",
+      "breadcrumbs": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "familiar-ability",
+      "feybound",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Familiars.aspx?ID=194",
+        "page": 13
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "BCFD328A-2687-52FD-9AD6-5478E99420E2",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "House Spirit",
+    "slug": "house-spirit-feybound-familiar-specific-familiar-specific-60",
+    "descr": "**Required Number of Abilities** 3\n\n**Granted Abilities** Manual Dexterity, Speech\n\n[Helping Hand](/rule/helping-hand-feybound-familiar-ability-familiar-ability-194)",
+    "data": {
+      "type": "other",
+      "category": "Specific Familiar",
+      "breadcrumbs": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "familiar-specific",
+      "fey",
+      "feybound",
+      "remaster",
+      "specific-familiar"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Familiars.aspx?ID=60&Specific=true",
+        "page": 13
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "3F79F873-EAAC-506E-9B49-8B43F1942378",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Luminous Fire",
+    "slug": "luminous-fire-feybound-familiar-ability-familiar-ability-195",
+    "descr": "**Ability Type** Specific Familiar - Sprite\n\nA sprite naturally sheds light like a [torch](/item/torch-player-core). The sprite can extinguish, rekindle, or change the color of this light as a single action, which has the [concentrate](/trait/concentrate) trait.",
+    "data": {
+      "type": "other",
+      "category": "Familiar Ability",
+      "breadcrumbs": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "familiar-ability",
+      "feybound",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Familiars.aspx?ID=195",
+        "page": 13
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "13691720-0FB1-507D-A58E-EF3F54D2879E",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Oath of Delight",
+    "slug": "oath-of-delight-feybound-fey-patronage-fey-patronage-1",
+    "descr": "**Edicts** attempt to defuse hostile situations using art, showcase your performance skills at every opportunity\n\n**Anathema** allow your artistic skills to go fallow through lack of practice, disparage an honest attempt at a performance by another, refuse to perform for a fey audience\n\n---\n\n**Boon** Your fey patron blesses your performances for others. When you succeed at a check to Earn Income using Performance, you get a critical success instead.\n\n**Curse** If you won't voluntarily entertain, then your fey patron curses you to do so involuntarily. Minor mishaps make many of your actions seem foolish or draw attention to you. Whenever you attempt a Deception, Intimidation, or Stealth check, you must roll twice and take the worse result. This is a misfortune effect.",
+    "data": {
+      "type": "other",
+      "category": "Fey Patronage",
+      "breadcrumbs": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "fey-patronage",
+      "feybound",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/FeyPatronages.aspx?ID=1",
+        "page": 20
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "75896423-B05F-5664-92E7-7CF023A26073",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Oath of Fealty",
+    "slug": "oath-of-fealty-feybound-fey-patronage-fey-patronage-2",
+    "descr": "**Edicts** perform all duties requested of you by the fey to which you’re sworn for as long as promised\n\n**Anathema** attack, betray, or harm the fey to which you’re sworn, allow that fey to come to harm through your inaction, refuse an order from that fey\n\n---\n\n**Boon** Your fey patron steps in to keep you, their servant, alive for another day. Once, your fey patron ends all negative effects affecting you, unless they're from an artifact, deity, or similarly powerful source; they also restore all lost Hit Points and replenish your spells, Focus Points, and other daily resources. Your fey patron will typically do this in only the direst of circumstances.\n\n**Curse** Your fey patron turns the weight of your obligation to them from metaphorical to physical. You're permanently clumsy 1 and encumbered.",
+    "data": {
+      "type": "other",
+      "category": "Fey Patronage",
+      "breadcrumbs": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "fey-patronage",
+      "feybound",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/FeyPatronages.aspx?ID=2",
+        "page": 20
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "4BFB4DA4-B180-5BDC-8068-086A088E4809",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Oath of Hospitality",
+    "slug": "oath-of-hospitality-feybound-fey-patronage-fey-patronage-3",
+    "descr": "**Edicts** show good hospitality (which includes food and a place to rest should they be requested) to all guests in any property you view as your home\n\n**Anathema** refuse entry to a traveler who hasn’t shown you hostility, refuse to grant shelter to a fey who hasn’t attacked you, throw a nonviolent guest out of your home\n\n---\n\n**Boon** Your fey patron grants you the ability to keep your tables full for company. Once per week, you can cast create food as an innate primal spell, though you must do so to feed any guests you might have before you partake yourself.\n\n**Curse** Your fey patron ensures that all fey know of your lack of courtesy. Fey creatures' attitudes toward you are one category worse (friendly instead of helpful, indifferent instead of friendly, and so on).",
+    "data": {
+      "type": "other",
+      "category": "Fey Patronage",
+      "breadcrumbs": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "fey-patronage",
+      "feybound",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/FeyPatronages.aspx?ID=3",
+        "page": 20
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "DC11B129-1DBA-5E6A-B5EC-B79591417E95",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Oath of the Wilds",
+    "slug": "oath-of-the-wilds-feybound-fey-patronage-fey-patronage-4",
+    "descr": "**Edicts** defend wilderness from development or destruction, prevent others from taking more than they need to survive\n\n**Anathema** attack a fey protecting a natural space, pollute a natural space, take more from nature than what you need to survive\n\n---\n\n**Boon** Your fey patron grants you the ability to move swiftly through natural spaces. You ignore difficult terrain caused by plants and fungi, such as bushes, vines, and undergrowth.\n\n**Curse** Your fey patron turns nature against you. Whenever you take damage from a creature or hazard with the animal, fungus, or [plant](/trait/plant) traits, you're sickened 2.",
+    "data": {
+      "type": "other",
+      "category": "Fey Patronage",
+      "breadcrumbs": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "fey-patronage",
+      "feybound",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/FeyPatronages.aspx?ID=4",
+        "page": 20
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "159036A2-5202-50F9-8687-1EE4428C6F84",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Sprite",
+    "slug": "sprite-feybound-familiar-specific-familiar-specific-61",
+    "descr": "**Required Number of Abilities** 4\n\n**Granted Abilities** Flier, Manual Dexterity, Speech\n\n[Luminous Fire](/rule/luminous-fire-feybound-familiar-ability-familiar-ability-195)",
+    "data": {
+      "type": "other",
+      "category": "Specific Familiar",
+      "breadcrumbs": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "familiar-specific",
+      "fey",
+      "feybound",
+      "remaster",
+      "specific-familiar"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Familiars.aspx?ID=61&Specific=true",
+        "page": 13
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "26175476-2F45-5355-9100-926551558C14",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Tooth Fairy",
+    "slug": "tooth-fairy-feybound-familiar-specific-familiar-specific-62",
+    "descr": "**Required Number of Abilities** 5\n\n**Granted Abilities** Manual Dexterity, Speech\n\n[Tooth Tug](/rule/tooth-tug-feybound-familiar-ability-familiar-ability-196)",
+    "data": {
+      "type": "other",
+      "category": "Specific Familiar",
+      "breadcrumbs": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "familiar-specific",
+      "fey",
+      "feybound",
+      "remaster",
+      "specific-familiar"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Familiars.aspx?ID=62&Specific=true",
+        "page": 13
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "F3EDFEA1-AC31-5F55-88ED-7A434A910097",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Tooth Tug",
+    "slug": "tooth-tug-feybound-familiar-ability-familiar-ability-196",
+    "descr": "**Ability Type** Specific Familiar - Tooth Fairy\n\nThe tooth fairy attempts to pull out a tooth from a creature sharing a space with it. The target attempts a Fortitude save against the spell DC or class DC of the familiar's master (whichever is higher).\n\n**Success** The creature is unaffected.\n\n**Failure** The creature takes 1d4 persistent bleed damage. The damage increases to 2d4 at 12th level and 3d4 at 18th level.\n\n**Critical Failure** As failure, plus the tooth fairy pulls out one of the target's teeth. If the creature loses a tooth, it takes a –1 status penalty to Charisma-based skill checks and must succeed at a DC 5 flat check to Cast a Spell or the spell is disrupted. Spells with the [subtle](/trait/subtle) trait automatically succeed at this flat check.\n\nThese effects last for 1 day, or until the stolen tooth is returned and the target regains at least 1 Hit Point.",
+    "data": {
+      "type": "other",
+      "category": "Familiar Ability",
+      "breadcrumbs": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "familiar-ability",
+      "feybound",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Familiars.aspx?ID=196",
+        "page": 13
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "5D784ED4-6761-580F-BCEA-10344D50C7CA",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Trickster",
+    "slug": "trickster-feybound-muse-muse-10",
+    "descr": "**Muse Feat** [Bamboozling Performance](/feat/bamboozling-performance-feybound-feat-feat-9562)\n**Muse Spell** [biting words](/spell/biting-words-impossible-magic-spell-spell-2636)",
+    "data": {
+      "type": "other",
+      "category": "Bard Muse",
+      "breadcrumbs": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "bard-muse",
+      "feybound",
+      "muse",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Muses.aspx?ID=10",
+        "page": 36
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "7C7B8148-4894-5925-978C-22562E943F28",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Unicorn",
+    "slug": "unicorn-feybound-animal-companion-animal-companion-139",
+    "descr": "**Melee**\n**Single Action**\nhorn,\n**Damage** 1d8 piercing\n\n**Melee**\n**Single Action**\nhoof (Agile),\n**Damage** 1d6 bludgeoning\n\n**Str** +3\n\n**Dex** +1\n\n**Con** +1\n\n**Int** -2\n\n**Wis** +2\n\n**Cha** +1\n\n**Hit Points** 6\n\n**Skill** Diplomacy\n\n**Senses** darkvision, scent (imprecise) 30 feet\n\n**Speed** 45 feet\n\n**Special** mount; the unicorn speaks and understands Common and Fey\n\n**Support Benefit** Your unicorn's horn shines with a pearlescent, sacred light that chases away the darkness. Until the start of your next turn, your unicorn sheds bright light in a 10-foot radius; within this light, you and your Strikes gain the [holy](/trait/holy) trait and receive the benefits of a _[ghost touch](/item/ghost-touch-gm-core)_ rune.\n\n**Advanced Maneuver** Invigorating Nobility",
+    "data": {
+      "type": "other",
+      "category": "Animal Companion",
+      "breadcrumbs": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "animal-companion",
+      "beast",
+      "fey",
+      "feybound",
+      "holy",
+      "minion",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/AnimalCompanions.aspx?ID=139",
+        "page": 24
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  }
+]

@@ -1,0 +1,996 @@
+[
+  {
+    "id": "A34BF9BA-F6BE-57EE-9A04-A15F2638B4DB",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Asterid Nymph",
+    "slug": "asterid-nymph-feybound-heritage-heritage-469",
+    "descr": "Your bonded item is a lens or telescope you can use to improve your view of the night sky. Your hair and skin emit a soft glow, providing [dim light](/rule/dim-light-rules-2403) in a 10-foot radius. This non-magical light can be hidden by wearing a cloak or heavy clothing, or suppressed by magical darkness, but otherwise never goes out as long as you live.\n\n## Feats that require Asterid Nymph...\n\n[Astral Insight](/feat/astral-insight-feybound-feat-feat-9621)",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=469",
+        "page": 76
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "8DC74981-D256-5335-AB6E-8CF629192A8D",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Draxie Sprite",
+    "slug": "draxie-sprite-feybound-heritage-heritage-475",
+    "descr": "You gain touch telepathy, allowing you to communicate silently and mentally with any creature you're touching as long as you share a language.\n\n## Feats that require Draxie Sprite...\n\n[Draxie Dust](/feat/draxie-dust-feybound-feat-feat-9646)",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=475",
+        "page": 82
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "9CC2359E-799A-553E-8D5C-F4F0C49C6728",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Dreaming Faun",
+    "slug": "dreaming-faun-feybound-heritage-heritage-456",
+    "descr": "When you rest for 8 or more hours, you recover additional Hit Points equal to your level. You gain a +2 circumstance bonus to saving throws against [sleep](/trait/sleep) and effects that cause dreams or nightmares (such as the [_nightmare_](/spell/nightmare-player-core) spell).",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=456",
+        "page": 64
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "992732B9-EFCB-5E46-8410-A1F65334C6B9",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Dryad Nymph",
+    "slug": "dryad-nymph-feybound-heritage-heritage-470",
+    "descr": "Before becoming an adventurer, you were bonded to a single, great tree that's the source of your bonded item. You gain the [plant](/trait/plant) and [wood](/domain/wood-divine-mysteries-domain-domain-124) traits. In addition, you gain a +1 circumstance bonus to saving throws against poisons and diseases.\n\n## Feats that require Dryad Nymph...\n\n[One With The Earth](/feat/one-with-the-earth-feybound-feat-feat-9630), [Sickening Pollen](/feat/sickening-pollen-feybound-feat-feat-9624)",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=470",
+        "page": 76
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "1C63C245-3348-50C1-9550-5D842B619F39",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Echoing Faun",
+    "slug": "echoing-faun-feybound-heritage-heritage-457",
+    "descr": "You gain the Echoing Call free action.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=457",
+        "page": 64
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "291EE02F-A128-5A5A-B087-C199A6C09418",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Fadrim",
+    "slug": "fadrim-feybound-heritage-heritage-484",
+    "descr": "You gain the [fadrim](/trait/fadrim) trait. You gain a weakness to cold iron equal to half your level (minimum 1). You can cast [light](/spell/light-player-core) as a primal innate spell at will, though this spell might change if you select a lineage feat. A cantrip is heightened to half your level rounded up. You also gain low-light vision, or you gain darkvision if your ancestry already has low-light vision. You can select from fadrim feats and feats from your ancestry whenever you gain an ancestry feat.",
+    "data": {
+      "rarity": "uncommon",
+      "traits": [
+        "fadrim"
+      ],
+      "traitLinks": [
+        {
+          "label": "fadrim",
+          "slug": "fadrim"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "fadrim",
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=484",
+        "page": 86
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "D61A65D8-E85C-5D39-A104-42B026CB95FD",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Firefly Sprite",
+    "slug": "firefly-sprite-feybound-heritage-heritage-476",
+    "descr": "You naturally shed [bright light](/rule/bright-light-rules-2402) in a 20-foot emanation (and [dim light](/rule/dim-light-rules-2403) to the next 20 feet). This light has the [light](/trait/light) and [primal](/trait/primal) traits. You can extinguish, rekindle, or change the color of this light using a single action, which has the [concentrate](/trait/concentrate) trait.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=476",
+        "page": 82
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "6091EE1C-7C86-5354-A4BE-7CE14A10425A",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Fuath Gremlin",
+    "slug": "fuath-gremlin-feybound-heritage-heritage-463",
+    "descr": "You have the [amphibious](/trait/amphibious) trait. Like all creatures with the amphibious trait, you can breathe both water and air. In addition, you gain a claw unarmed attack that deals 1d4 slashing damage. Your claws are in the brawling group and have the [agile](/trait/agile), [finesse](/trait/finesse), and [unarmed](/trait/unarmed) traits.\n\n## Feats that require Fuath Gremlin...\n\n[Sea Gremlin](/feat/sea-gremlin-feybound-feat-feat-9602)",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=463",
+        "page": 70
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "2994631F-3B12-5996-86E4-7B6A927E8605",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Gazing Faun",
+    "slug": "gazing-faun-feybound-heritage-heritage-458",
+    "descr": "You gain a +2 circumstance bonus to checks to [Sense Motive](/action/sense-motive-player-core) or disbelieve visual illusions, and when you Avert your Gaze, you gain a +4 circumstance bonus instead of +2.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=458",
+        "page": 65
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "C80C6516-3439-56AD-9C4B-12B46E277823",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Grimple Gremlin",
+    "slug": "grimple-gremlin-feybound-heritage-heritage-464",
+    "descr": "Some grimples have wide flaps of skin between their limbs that allow them to fly (with the [Gremlin Flight](/feat/gremlin-flight-feybound-feat-feat-9594) feat). You gain the Gremlin Lice reaction.\n\n## Feats that require Grimple Gremlin...\n\n[Climbing Gremlin](/feat/climbing-gremlin-feybound-feat-feat-9609), Gremlin Flight, [Really Itchy Lice](/feat/really-itchy-lice-feybound-feat-feat-9607)",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=464",
+        "page": 70
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "89F199D1-FD80-519E-9F1A-E5D45F7DABC0",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Handcrafting Faun",
+    "slug": "handcrafting-faun-feybound-heritage-heritage-459",
+    "descr": "If at least one creature watches you while you [Craft](/action/craft-player-core) or [Repair](/action/repair-player-core), you gain a +1 circumstance bonus to your Crafting check, and if you roll a critical failure, you get a failure instead. Your watcher can attempt their own downtime or exploration activities while observing you but must remain in the same location as you for the duration of your activity.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=459",
+        "page": 65
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "341F3A15-400C-5725-9485-04D62DB3F21C",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Haniver Gremlin",
+    "slug": "haniver-gremlin-feybound-heritage-heritage-465",
+    "descr": "You gain a [swim Speed](/rule/swim-speed-rules-2351) of 10 feet and the [amphibious](/trait/amphibious) trait. Like all creatures with the amphibious trait, you can breathe both water and air.\n\n## Feats that require Haniver Gremlin...\n\n[Gremlin Flight](/feat/gremlin-flight-feybound-feat-feat-9594), [Sea Gremlin](/feat/sea-gremlin-feybound-feat-feat-9602)",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=465",
+        "page": 70
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "BD32FC9A-60F4-5647-A80A-49CB47B41B40",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Hesperid Nymph",
+    "slug": "hesperid-nymph-feybound-heritage-heritage-471",
+    "descr": "Your bonded item is equally unique, representing your relationship with sunsets and the passage of time, rather than the literal sun. Once per day, you can store a non-magical object of 5 Bulk or less by weaving it into a golden apple of light as a 3-action activity. The apple is an object with light Bulk. The object reverts to its original state when this ability is used to store a new object, when you Dismiss the effect, or a creature touching the item Interacts to end the effect. It appears in the hand or hands of someone holding the apple if possible, or in the nearest unoccupied space if it isn't being held or is too large to hold.\n\n## Feats that require Hesperid Nymph...\n\n[Healing Flame](/feat/healing-flame-feybound-feat-feat-9622)",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=471",
+        "page": 76
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "76CD5760-7A7D-598B-BE4F-DF6A82A77E4C",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Horned Faun",
+    "slug": "horned-faun-feybound-heritage-heritage-460",
+    "descr": "You gain a horns unarmed attack that deals 1d8 piercing damage. Your horns are in the brawling group and have the [unarmed](/trait/unarmed) trait.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=460",
+        "page": 65
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "72671ACF-17A6-575D-B815-4B11FE0D2DF8",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Jinkin Gremlin",
+    "slug": "jinkin-gremlin-feybound-heritage-heritage-466",
+    "descr": "You become trained in Crafting (or another skill if you're already trained in Crafting). You gain the [Snare Crafting](/feat/snare-crafting-player-core-2) feat, and you learn the formulas for six common 1st-level snares instead of four and can remember snare formulas without needing a formula book for them.\n\n## Feats that require Jinkin Gremlin...\n\n[Snare Genius (Gremlin)](/feat/snare-genius-gremlin-feybound-feat-feat-9603)",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=466",
+        "page": 70
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "D76FCFBB-ADC4-572A-A930-75F3E570833F",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Kaztili Sprite",
+    "slug": "kaztili-sprite-feybound-heritage-heritage-477",
+    "descr": "You gain the [Witticism](/action/witticism-feybound-action-action-4550) action.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=477",
+        "page": 82
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "348C7CFA-3CDC-514D-873E-3C1A45177E42",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Kirakor Sprite",
+    "slug": "kirakor-sprite-feybound-heritage-heritage-478",
+    "descr": "Your cricket legs grant you a +2 circumstance bonus to Athletics checks to [High Jump](/action/high-jump-player-core) or [Long Jump](/action/long-jump-player-core). You also gain [figment](/spell/figment-player-core) as a primal innate cantrip, though you can use it only to create illusory sounds, not visions. A cantrip is heightened to a spell rank equal to half your level rounded up.\n\n## Feats that require Kirakor Sprite...\n\n[Cavorting Accompaniment](/feat/cavorting-accompaniment-feybound-feat-feat-9654)",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=478",
+        "page": 82
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "404A886D-2E78-5EEF-AAE9-3FF58E77DC6C",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Lampad Nymph",
+    "slug": "lampad-nymph-feybound-heritage-heritage-472",
+    "descr": "Your bonded object is made of a mineral or crystal that's meaningful to you. You gain the [earth](/trait/earth) trait. Once per day, you can turn a fist-sized stone into a non-magical object of light Bulk or smaller as a 3-action activity. The object must be common with a level no higher than half your level, and it can't have intricate moving parts. This ability can't be used to replicate a specific object (for example, the key to a specific lock) unless you've interacted with that object before. Objects created this way crumble to dust after 24 hours.\n\n## Feats that require Lampad Nymph...\n\n[One With The Earth](/feat/one-with-the-earth-feybound-feat-feat-9630), [Stone Blows](/feat/stone-blows-feybound-feat-feat-9625)",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=472",
+        "page": 77
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "740F4700-5D0C-5EF4-B35F-AE8CDE0D0AF5",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Melixie Sprite",
+    "slug": "melixie-sprite-feybound-heritage-heritage-479",
+    "descr": "You can ask questions of, receive answers from, and use the Diplomacy skill with arthropods (including insects, spiders, scorpions, crabs, and similar invertebrate animals). In most cases, wild arthropods will give you time to make your case. You gain a +1 circumstance bonus to [Make an Impression](/action/make-an-impression-player-core) on arthropods.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=479",
+        "page": 82
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "59AD3681-75F2-5B93-87E6-AAE5484555C7",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Mitflit Gremlin",
+    "slug": "mitflit-gremlin-feybound-heritage-heritage-467",
+    "descr": "You’re Small instead of Tiny, and you gain 8 Hit Points from your ancestry instead of 6.\n\n## Feats that require Mitflit Gremlin...\n\n[Bug Friends](/feat/bug-friends-feybound-feat-feat-9592), [Climbing Gremlin](/feat/climbing-gremlin-feybound-feat-feat-9609)",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=467",
+        "page": 71
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "5F2CE2EF-C414-59B5-A878-E77F19E7C072",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Murxie Sprite",
+    "slug": "murxie-sprite-feybound-heritage-heritage-480",
+    "descr": "You gain the [Hilarious Insult](/action/hilarious-insult-feybound-action-action-4548) action.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=480",
+        "page": 82
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "C184A36C-7D18-551B-89A9-6F620813E441",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Naiad Nymph",
+    "slug": "naiad-nymph-feybound-heritage-heritage-473",
+    "descr": "Your bonded item is likely a vial of water from your home or a river-worn stone. You gain the [amphibious](/trait/amphibious) and [water](/trait/water) traits. Like all creatures with the amphibious trait, you can breathe both water and air. When resting, you regain an additional amount of Hit Points equal to your level if you rest fully submerged in a spring, pond, or river.\n\n## Feats that require Naiad Nymph...\n\n[Swift Waters](/feat/swift-waters-feybound-feat-feat-9626)",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=473",
+        "page": 77
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "814609C1-3DE1-51AE-8FAF-1548885C420D",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Nyktera Sprite",
+    "slug": "nyktera-sprite-feybound-heritage-heritage-481",
+    "descr": "As long as you can hear normally, you can Seek to sense [undetected](/condition/undetected-player-core) creatures in a 60-foot cone instead of the GM choosing an area of 30 feet or less as normal. You also gain a +2 circumstance bonus to locate undetected creatures that you could hear within 30 feet with a [Seek](/action/seek-player-core) action.\n\n## Feats that require Nyktera Sprite...\n\n[Speak With Bats](/feat/speak-with-bats-feybound-feat-feat-9641)",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=481",
+        "page": 82
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "D061EE7E-1701-5158-9620-908BC1EF30F8",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Oceanid Nymph",
+    "slug": "oceanid-nymph-feybound-heritage-heritage-474",
+    "descr": "Your bonded item is likely a strand of seaweed or a chunk of coral. You gain the [amphibious](/trait/amphibious) and [water](/trait/water) traits. Like all creatures with the amphibious trait, you can breathe both water and air. You also gain a [swim Speed](/rule/swim-speed-rules-2351) of 15 feet.\n\n## Feats that require Oceanid Nymph...\n\n[Swift Waters](/feat/swift-waters-feybound-feat-feat-9626)",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=474",
+        "page": 77
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "BFA5BF2A-6B0A-5B5E-8FFE-5E46BD048805",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Pixie Sprite",
+    "slug": "pixie-sprite-feybound-heritage-heritage-482",
+    "descr": "Instead of Tiny, your size is Small.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=482",
+        "page": 82
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "B95095C5-6683-59C9-B92F-3345BCAC8B0B",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Prancing Faun",
+    "slug": "prancing-faun-feybound-heritage-heritage-461",
+    "descr": "You gain a +2 circumstance bonus to Athletics checks to [High Jump](/action/high-jump-player-core) and [Long Jump](/action/long-jump-player-core). Increase the distance that you [Leap](/action/leap-player-core) horizontally by 5 feet.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=461",
+        "page": 65
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "3464509E-7508-586E-B1DE-FE8562429E01",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Pugwampi Gremlin",
+    "slug": "pugwampi-gremlin-feybound-heritage-heritage-468",
+    "descr": "You speak [Kholo](/language/kholo), and you gain the [Unluck](/action/unluck-feybound-action-action-4549) action.\n\n## Feats that require Pugwampi Gremlin...\n\n[Luckless](/feat/luckless-feybound-feat-feat-9600)",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=468",
+        "page": 71
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "541DEAA7-CAE1-57D5-8B8F-A5EC80D66BBC",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Unbridled Faun",
+    "slug": "unbridled-faun-feybound-heritage-heritage-462",
+    "descr": "You treat the first 5 feet of [difficult terrain](/rule/difficult-terrain-rules-2366) you move through each round as though it were normal terrain.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=462",
+        "page": 65
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "79E1A221-4EE0-5398-9E35-ECF6591F2A65",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Veredram Sprite",
+    "slug": "veredram-sprite-feybound-heritage-heritage-483",
+    "descr": "You gain a prickly vine unarmed attack that deals 1d6 piercing damage. Your prickly vine is in the brawling group and has the [finesse](/trait/finesse) and [unarmed](/trait/unarmed) traits. You can apply injury poisons to your prickly vine as though it were a weapon without risk of poisoning yourself.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=483",
+        "page": 83
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  }
+]

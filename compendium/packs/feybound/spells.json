@@ -1,0 +1,981 @@
+[
+  {
+    "id": "E889600E-4295-59F4-A910-16EE97BD1D55",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Bottle Memory",
+    "slug": "bottle-memory-feybound-spell-spell-2960",
+    "descr": "You extract up to 1 hour of memory from the target’s mind and store it within a conjured glass bottle. A willing target can choose to voluntarily get a critical failure on its Will save.\n\nA _bottled memory_ is a magical item with negligible Bulk that contains a swirling, multicolored, and viscous fluid; like most bottles, it has Hardness 0 and 1 HP. As an [Interact](/action/interact-player-core) action, a creature holding a _bottled memory_ can uncork it and drink the contents within. They immediately experience the captured memory as a vivid hallucination that renders them [stunned](/condition/stunned-player-core) 1. From that point on, they recall the memory as if they’d experienced it themself, though they instinctively know that it’s an implanted memory. If a _bottled memory_ is broken, the memory contained within is lost. Only powerful magic such as a _[wish](/ritual/wish-player-core)_ ritual can retrieve a memory lost this way.\n\n**Success** The spell has no effect.\n\n**Failure** You create a bottled memory containing the intended memory in your possession, and the target innately knows it contains a lost memory of theirs.\n\n**Critical Failure** As failure, but the target has no idea what you’ve done.",
+    "data": {
+      "rank": 5,
+      "rarity": "uncommon",
+      "traits": [
+        "concentrate",
+        "manipulate",
+        "mental"
+      ],
+      "cost": "",
+      "cast": "10 minutes",
+      "range": "touch",
+      "targets": "1 creature",
+      "requirements": "",
+      "trigger": "",
+      "defense": "will",
+      "traditions": [
+        "arcane",
+        "occult"
+      ],
+      "traditionsText": "Arcane, Occult",
+      "type": "spell",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "mental",
+          "slug": "mental"
+        }
+      ],
+      "durationText": "unlimited",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "concentrate",
+      "feybound",
+      "manipulate",
+      "mental",
+      "remaster",
+      "spell"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2960",
+        "page": 52
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "7A38932D-9691-5B8F-8B23-E6C4A2BCB12C",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Break With Fate",
+    "slug": "break-with-fate-feybound-spell-spell-2961",
+    "descr": "You untangle the machinations of destiny working against your target. Choose one effect with the [fortune](/trait/fortune) or [misfortune](/trait/misfortune) trait affecting the target and attempt to counteract it.",
+    "data": {
+      "rank": 2,
+      "rarity": "common",
+      "traits": [
+        "concentrate",
+        "manipulate"
+      ],
+      "cost": "",
+      "cast": "Single Action",
+      "range": "30 feet",
+      "targets": "1 creature",
+      "requirements": "",
+      "trigger": "",
+      "defense": "",
+      "traditions": [
+        "divine",
+        "occult"
+      ],
+      "traditionsText": "Divine, Occult",
+      "type": "spell",
+      "castActions": [
+        "one"
+      ],
+      "actions": "one",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        }
+      ],
+      "durationText": "",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "concentrate",
+      "feybound",
+      "manipulate",
+      "remaster",
+      "spell"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2961",
+        "page": 52
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "3143902D-B8A1-5AD1-986E-F18AE546C8FF",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Curse Of Malicious Animation",
+    "slug": "curse-of-malicious-animation-feybound-spell-spell-2954",
+    "descr": "You curse the target to be tormented by their own belongings. Inanimate objects defy the target’s attempts to retrieve them, sprouting legs and scampering out of reach with a giggle. The target must attempt a Will save.\n\n**Critical Success** The target is unaffected.\n\n**Success** For 1 round, whenever the target Interacts to draw or pick up an item, it must succeed at a Reflex save against your spell DC or the action is wasted. The target can spend an additional action when it Interacts to automatically succeed at this saving throw.\n\n**Failure** As success, but the duration is 1 minute. In addition, when the target fails the Reflex save, the item they were trying to draw or pick up falls to the ground in their space. The item then moves 5 feet in a random direction, and another 5 feet in a random direction at the start of each of the target’s turns until retrieved.\n\n**Critical Failure** As failure, but the effect lasts for 10 minutes.",
+    "data": {
+      "rank": 3,
+      "rarity": "common",
+      "traits": [
+        "concentrate",
+        "curse",
+        "manipulate"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "30 feet",
+      "targets": "1 creature",
+      "requirements": "",
+      "trigger": "",
+      "defense": "will",
+      "traditions": [
+        "occult",
+        "primal"
+      ],
+      "traditionsText": "Occult, Primal",
+      "type": "spell",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "curse",
+          "slug": "curse"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        }
+      ],
+      "durationText": "varies",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "concentrate",
+      "curse",
+      "feybound",
+      "manipulate",
+      "remaster",
+      "spell"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2954",
+        "page": 40
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "6142D5E5-1A96-53DE-9DE7-0A7237C948A3",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Curse Of The Toad Prince",
+    "slug": "curse-of-the-toad-prince-feybound-spell-spell-2958",
+    "descr": "If someone acts like a toad in your presence, it doesn’t go unpunished. With a wiggle of your fingers, you transform your target into a common toad, leaving it hopping around. The target must attempt a Will save. You can [Dismiss](/action/dismiss-player-core) this spell.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target’s insides churn. It is [sickened](/condition/sickened-player-core) 1 and drops anything it’s holding.\n\n**Failure** The target turns into a Tiny harmless toad for 1 minute, with the effects of pest form. Any items it was holding fall into an adjacent space. The target can concentrate on its original form as a 3-action activity, attempting a new Will save to end the effect immediately.\n\n**Critical Failure** As failure, but the duration is a year and a day or until you Dismiss the spell, whichever comes first. The target can’t attempt to regain its original form by concentrating.",
+    "data": {
+      "rank": 6,
+      "rarity": "rare",
+      "traits": [
+        "concentrate",
+        "curse",
+        "incapacitation",
+        "manipulate",
+        "polymorph"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "30 feet",
+      "targets": "1 humanoid creature",
+      "requirements": "",
+      "trigger": "",
+      "defense": "will",
+      "traditions": [
+        "arcane",
+        "divine",
+        "occult",
+        "primal"
+      ],
+      "traditionsText": "Arcane, Divine, Occult, Primal",
+      "type": "spell",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "curse",
+          "slug": "curse"
+        },
+        {
+          "label": "incapacitation",
+          "slug": "incapacitation"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "polymorph",
+          "slug": "polymorph"
+        }
+      ],
+      "durationText": "varies",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "concentrate",
+      "curse",
+      "feybound",
+      "incapacitation",
+      "manipulate",
+      "polymorph",
+      "remaster",
+      "spell"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2958",
+        "page": 45
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "4D9A49AB-1B15-52F8-89AB-806D4E06CA3C",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Curse Of Verse",
+    "slug": "curse-of-verse-feybound-spell-spell-2955",
+    "descr": "You curse the target to speak in rhyme, disrupting its ability to communicate normally or cast spells. The target must attempt a Will save.\n\n**Critical Success** The target is unaffected.\n\n**Success** For 1 round, whenever the target uses an action with the [linguistic](/trait/linguistic) trait or Casts a Spell, it must succeed at a DC 5 flat check or the action is disrupted. However, the target also gains a +1 circumstance bonus to Performance checks to sing, perform poetry, or do any other task that would benefit from the ability to rhyme effortlessly (at the GM’s discretion). The target automatically succeeds at the flat check to attempt actions with the linguistic trait that include such a check and can attempt them even if the target is untrained in Performance and the action normally requires it to be trained.\n\n**Failure** As success, but the flat check DC is 8 and the duration is 1 hour.\n\n**Critical Failure** As failure, but the effect is permanent.",
+    "data": {
+      "rank": 4,
+      "rarity": "common",
+      "traits": [
+        "concentrate",
+        "curse",
+        "manipulate",
+        "mental"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "30 feet",
+      "targets": "1 creature",
+      "requirements": "",
+      "trigger": "",
+      "defense": "will",
+      "traditions": [
+        "occult"
+      ],
+      "traditionsText": "Occult",
+      "type": "spell",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "curse",
+          "slug": "curse"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "mental",
+          "slug": "mental"
+        }
+      ],
+      "durationText": "varies",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "concentrate",
+      "curse",
+      "feybound",
+      "manipulate",
+      "mental",
+      "remaster",
+      "spell"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2955",
+        "page": 40
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "E48A096E-C9A0-53E4-BD29-7D800A122B9F",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Lost Things Returned",
+    "slug": "lost-things-returned-feybound-spell-spell-2962",
+    "descr": "You plumb the target’s memories to identify the item it’s lost in its life that it misses most deeply, then conjure a convincing illusory replica that floats just out of the target’s reach. The illusion is visible for the spell’s duration, but only the target is mentally drawn to it, depending on the target’s Will save.\n\n**Critical Success** The creature is unaffected.\n\n**Success** You identify and recreate the correct item. The target is drawn to the illusion, becoming [slowed](/condition/slowed-player-core) 1 for 1 round. Any creature other than the target can attack the illusion to end the spell, using your spell DC as the illusion’s AC. The illusion shatters if it takes at least 1 damage from the attack, dealing 5d10 mental damage to the spell’s target and ending the spell.\n\n**Failure** As success, but the duration is 1 minute.\n\n**Critical Failure** As failure, but the target also can’t use reactions for the duration of the spell.\n\n---\n**Heightened (+1)** The mental damage the target takes when an attack destroys the illusion is increased by 1d10.",
+    "data": {
+      "rank": 4,
+      "rarity": "common",
+      "traits": [
+        "concentrate",
+        "emotion",
+        "illusion",
+        "manipulate",
+        "mental"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "30 feet",
+      "targets": "1 creature",
+      "requirements": "",
+      "trigger": "",
+      "defense": "will",
+      "traditions": [
+        "arcane",
+        "occult"
+      ],
+      "traditionsText": "Arcane, Occult",
+      "type": "spell",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "emotion",
+          "slug": "emotion"
+        },
+        {
+          "label": "illusion",
+          "slug": "illusion"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "mental",
+          "slug": "mental"
+        }
+      ],
+      "durationText": "varies",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "concentrate",
+      "emotion",
+      "feybound",
+      "illusion",
+      "manipulate",
+      "mental",
+      "remaster",
+      "spell"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2962",
+        "page": 52
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "C83AA6B6-E75C-5483-9D95-16FE74333DE0",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Root In Place",
+    "slug": "root-in-place-feybound-spell-spell-2957",
+    "descr": "The target must attempt a Fortitude save as you transform it into a tree. There must be enough room to turn the target into a Large tree, or the spell fails.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target is [slowed](/condition/slowed-player-core) 1 and [immobilized](/condition/immobilized-player-core) until the end of its next turn.\n\n**Failure** The target’s body stiffens, becoming a Large adult tree (as one with plants) for 1 minute. The target can attempt another save at the end of each of its turns.\n\n**Critical Failure** As failure, except the target is a tree for 1 hour and can’t attempt additional saves.",
+    "data": {
+      "rank": 5,
+      "rarity": "common",
+      "traits": [
+        "concentrate",
+        "curse",
+        "incapacitation",
+        "manipulate",
+        "polymorph"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "touch",
+      "targets": "1 creature",
+      "requirements": "",
+      "trigger": "",
+      "defense": "fortitude",
+      "traditions": [
+        "divine",
+        "occult",
+        "primal"
+      ],
+      "traditionsText": "Divine, Occult, Primal",
+      "type": "spell",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "curse",
+          "slug": "curse"
+        },
+        {
+          "label": "incapacitation",
+          "slug": "incapacitation"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "polymorph",
+          "slug": "polymorph"
+        }
+      ],
+      "durationText": "varies",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "concentrate",
+      "curse",
+      "feybound",
+      "incapacitation",
+      "manipulate",
+      "polymorph",
+      "remaster",
+      "spell"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2957",
+        "page": 45
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "E53BB49B-2A32-5F88-AD9B-0B4BFF1FFB6E",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Sever Thread",
+    "slug": "sever-thread-feybound-spell-spell-2963",
+    "descr": "**Defense**\nAC\n\n---\n\nYou identify the ephemeral threads that tie a creature to its fate and sever them. Make a melee spell attack against the target. On a hit, you deal 10d10 spirit damage as you separate the creature from its destiny.\n\nIf the damage dealt by _sever thread_ would reduce the target creature to 0 Hit Points, the creature remains at 1 Hit Point and becomes unmoored from its sense of self rather than being knocked out. It must attempt a Will saving throw, which has the [incapacitation](/trait/incapacitation) and [mental](/trait/mental) traits. If the target fails the save, it becomes [stupefied](/condition/stupefied-player-core) 4 for 1 month and loses its identity, memory, and any non-innate abilities. The target is no longer hostile or friendly to anyone, and if it has learned spells, it forgets them. If the target is a PC, they become an NPC under the GM’s control. Only powerful magic such as a _[wish](/ritual/wish-player-core)_ ritual can retrieve the target’s original sense of self, causing it to regain all that was lost.",
+    "data": {
+      "rank": 8,
+      "rarity": "rare",
+      "traits": [
+        "concentrate",
+        "manipulate",
+        "nonlethal",
+        "spirit"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "touch",
+      "targets": "1 creature",
+      "requirements": "",
+      "trigger": "",
+      "defense": "",
+      "traditions": [
+        "divine",
+        "occult"
+      ],
+      "traditionsText": "Divine, Occult",
+      "type": "spell",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "nonlethal",
+          "slug": "nonlethal"
+        },
+        {
+          "label": "spirit",
+          "slug": "spirit"
+        }
+      ],
+      "durationText": "",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "concentrate",
+      "feybound",
+      "manipulate",
+      "nonlethal",
+      "remaster",
+      "spell",
+      "spirit"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2963",
+        "page": 52
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "EEDBFDD4-D9AC-5B0E-962B-1A4A01D2CB14",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Shell Game",
+    "slug": "shell-game-feybound-spell-spell-2953",
+    "descr": "The two targets instantaneously swap locations. You must have a rough idea where each target is located, but neither can be directly observed by any creature (including you) or the spell fails.\n\n---\n**Heightened (3rd)** The range increases to 30 feet, and each of the targets can be of 1 Bulk or less.\n\n**Heightened (5th)** As 3rd rank, and one of the objects you target can be either in your possession or in the possession of a willing creature in range.\n\n**Heightened (7th)** As 5th rank, but the range increases to 60 feet and both objects can be either in your possession or in the possession of a willing creature in range.",
+    "data": {
+      "rank": 1,
+      "rarity": "uncommon",
+      "traits": [
+        "concentrate",
+        "manipulate",
+        "subtle",
+        "teleportation"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "15 feet",
+      "targets": "2 unattended objects, which must each be of light Bulk or less",
+      "requirements": "",
+      "trigger": "",
+      "defense": "",
+      "traditions": [
+        "arcane",
+        "occult"
+      ],
+      "traditionsText": "Arcane, Occult",
+      "type": "spell",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "subtle",
+          "slug": "subtle"
+        },
+        {
+          "label": "teleportation",
+          "slug": "teleportation"
+        }
+      ],
+      "durationText": "",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "concentrate",
+      "feybound",
+      "manipulate",
+      "remaster",
+      "spell",
+      "subtle",
+      "teleportation"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2953",
+        "page": 40
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "F9D72658-4058-5BD9-A977-9D6898521A65",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Theatrical Throwdown",
+    "slug": "theatrical-throwdown-feybound-spell-spell-2952",
+    "descr": "**Defense**\nsee text\n\n---\n\nYou put on a showy performance, goading the target into responding with their own. This spell doesn’t have an immediate effect. Instead, the target can use the first action on its turn to Perform against your spell DC; the spell takes effect based on this check. If the target chooses not to Perform, it’s affected as though it failed as soon as it starts taking its first action. The first time you Sustain the spell on each of your subsequent turns, you can also choose an additional target.\n\n**Critical Success** The target is unaffected, and its skill puts a definitive end to the challenge, ending the spell.\n\n**Success** The target needs its full attention to respond and takes a –1 status penalty to attack rolls and skill checks.\n\n**Failure** As success, and the target takes 4d6 mental damage out of shame.\n\n**Critical Failure** As failure, but double damage.\n\n---\n**Heightened (+1)** The damage increases by 1d6.",
+    "data": {
+      "rank": 5,
+      "rarity": "uncommon",
+      "traits": [
+        "auditory",
+        "bard",
+        "composition",
+        "concentrate",
+        "focus",
+        "mental",
+        "visual"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "30 feet",
+      "targets": "1 creature",
+      "requirements": "",
+      "trigger": "",
+      "defense": "",
+      "traditions": [],
+      "traditionsText": "",
+      "type": "focus",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "auditory",
+          "slug": "auditory"
+        },
+        {
+          "label": "bard",
+          "slug": "bard"
+        },
+        {
+          "label": "composition",
+          "slug": "composition"
+        },
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "focus",
+          "slug": "focus"
+        },
+        {
+          "label": "mental",
+          "slug": "mental"
+        },
+        {
+          "label": "visual",
+          "slug": "visual"
+        }
+      ],
+      "durationText": "sustained up to 3 rounds",
+      "duration": 3,
+      "durationType": "time",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "auditory",
+      "bard",
+      "composition",
+      "concentrate",
+      "feybound",
+      "focus",
+      "mental",
+      "remaster",
+      "spell",
+      "visual"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2952",
+        "page": 37
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "ACA5032F-F1A9-5106-A172-09E394C4E2E0",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Tricks And Treats",
+    "slug": "tricks-and-treats-feybound-spell-spell-2959",
+    "descr": "You levy an inconvenient curse on creatures, turning the very forces of nature against them. Lucky for them, they can bribe you with a valuable item as a treat. Each enemy in the area that has an item in its possession worth 1 gp or more must attempt a Will save.\n\nA creature affected by this spell can give you an item in its possession worth 1 gp or more to immediately end the effect of the spell on it. It needs to use actions normally to deliver the item. Passing the item requires an [Interact](/action/interact-player-core) action as normal, and the creature might need to Interact to retrieve the item or move to reach you. If you’re unable to accept the item, such as if you’ve been knocked out or [stunned](/condition/stunned-player-core), the target can [Release](/action/release-player-core) the item to drop it on your body and end the curse.\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature endures a minor humiliation, such as stumbling on loose gravel, and is [clumsy](/condition/clumsy-player-core) 1 until the end of its next turn.\n\n**Failure** The target’s actions are hampered by constant little indignations that make it look foolish, like birds flying into its face or mud appearing under its feet. It can’t take reactions until the start of its next turn and is clumsy 1 for 1 minute.\n\n**Critical Failure** As failure, but clumsy 2.",
+    "data": {
+      "rank": 3,
+      "rarity": "uncommon",
+      "traits": [
+        "concentrate",
+        "curse",
+        "linguistic",
+        "manipulate",
+        "mental"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "",
+      "targets": "",
+      "requirements": "",
+      "trigger": "",
+      "defense": "will",
+      "traditions": [
+        "arcane",
+        "occult",
+        "primal"
+      ],
+      "traditionsText": "Arcane, Occult, Primal",
+      "type": "spell",
+      "area": "10-foot emanation",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "curse",
+          "slug": "curse"
+        },
+        {
+          "label": "linguistic",
+          "slug": "linguistic"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "mental",
+          "slug": "mental"
+        }
+      ],
+      "areaEffectShape": "sphere",
+      "areaEffectSize": 10,
+      "durationText": "varies",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "concentrate",
+      "curse",
+      "feybound",
+      "linguistic",
+      "manipulate",
+      "mental",
+      "remaster",
+      "spell"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2959",
+        "page": 46
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "A3B21F60-8408-56AF-A149-BB773ED93DD9",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Twist Reality",
+    "slug": "twist-reality-feybound-spell-spell-2956",
+    "descr": "You weave an insidious shroud over your target's mind, subtly altering their perception of the world around them. You duplicate a 3rd-rank _[illusory disguise](/spell/illusory-disguise-player-core)_ or _[illusory object](/spell/illusory-object-player-core)_ spell, except that it loses the [illusion](/trait/illusion) trait, the effect appears only in your target's mind, and the duration is determined by your target's save rather than the normal duration. The target of the duplicated _illusory disguise_ doesn't need to be willing. The target attempts a Will save.\n\n**Critical Success** The target is unaffected and knows you tried to affect it with a spell.\n\n**Success** The target is unaffected.\n\n**Failure** The target sees your illusion instead of the masked creature or location. The spell has a duration of 1 hour.\n\n**Critical Failure** As failure, but the spell has a duration of 24 hours.\n\n---\n**Heightened (6th)** You can target up to 5 creatures.\n\n**Heightened (7th)** You can target up to 5 creatures and can alter their perceptions of each target separately. For example, you could cause each target to see the same creature as someone different.",
+    "data": {
+      "rank": 5,
+      "rarity": "common",
+      "traits": [
+        "concentrate",
+        "manipulate",
+        "mental",
+        "subtle"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "30 feet",
+      "targets": "1 creature",
+      "requirements": "",
+      "trigger": "",
+      "defense": "will",
+      "traditions": [
+        "arcane",
+        "occult"
+      ],
+      "traditionsText": "Arcane, Occult",
+      "type": "spell",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "mental",
+          "slug": "mental"
+        },
+        {
+          "label": "subtle",
+          "slug": "subtle"
+        }
+      ],
+      "durationText": "varies",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "concentrate",
+      "feybound",
+      "manipulate",
+      "mental",
+      "remaster",
+      "spell",
+      "subtle"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2956",
+        "page": 40
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  }
+]
