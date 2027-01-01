@@ -1,0 +1,1662 @@
+[
+  {
+    "id": "F7240A2C-E68C-5DBD-A76A-DFC49E2D2CC9",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Brimstone Rain",
+    "slug": "brimstone-rain-cheliax-spell-spell-2928",
+    "descr": "**Defense**\nbasic Reflex and Fortitude (see text)\n\n---\n\nGlobs of smoldering brimstone erupt from the earth, dealing 8d6 fire damage to each creature in the area with a basic Reflex save and choking them with sulfurous fumes. For the duration, the area is [difficult terrain](/rule/difficult-terrain-rules-2366), and breathing creatures that start their turn in the area must succeed at a Fortitude save or take 2d6 [persistent poison damage](/condition/persistent-damage-player-core); this is an inhaled poison effect. On a critical failure, they’re also [sickened](/condition/sickened-player-core) 1. You can [Dismiss](/action/dismiss-player-core) the spell.\n\n---\n**Heightened (+1)** The fire damage increases by 1d6, and the persistent poison damage increases by 1d6.",
+    "data": {
+      "rank": 5,
+      "rarity": "uncommon",
+      "traits": [
+        "concentrate",
+        "fire",
+        "manipulate",
+        "poison",
+        "unholy"
+      ],
+      "cost": "",
+      "cast": "Three Actions",
+      "range": "120 feet",
+      "targets": "",
+      "requirements": "",
+      "trigger": "",
+      "defense": "",
+      "traditions": [
+        "arcane",
+        "divine",
+        "primal"
+      ],
+      "traditionsText": "Arcane, Divine, Primal",
+      "type": "spell",
+      "area": "20-foot burst",
+      "castActions": [
+        "three"
+      ],
+      "actions": "three",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "fire",
+          "slug": "fire"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "poison",
+          "slug": "poison"
+        },
+        {
+          "label": "unholy",
+          "slug": "unholy"
+        }
+      ],
+      "areaEffectShape": "sphere",
+      "areaEffectSize": 20,
+      "durationText": "1 minute",
+      "duration": 1,
+      "durationType": "time",
+      "durationUnit": "minute"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "concentrate",
+      "fire",
+      "manipulate",
+      "poison",
+      "remaster",
+      "spell",
+      "unholy"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2928",
+        "page": 81
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "C5955816-9021-5488-B93A-1C3B0B2AD9BC",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Curse Of Slippery Steps",
+    "slug": "curse-of-slippery-steps-cheliax-spell-spell-2932",
+    "descr": "You curse the target with perpetually poor footing and wet boots. The target must attempt a Reflex save.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target treats all terrain as [difficult terrain](/rule/difficult-terrain-rules-2366) for 1 round.\n\n**Failure** The target treats all terrain as difficult terrain, and it leaves a trail of water behind it, giving any skill checks to [Track](/action/track-player-core) it during the duration a +2 circumstance bonus. The duration is 1 hour.\n\n**Critical Failure** As failure, except the duration is 24 hours.",
+    "data": {
+      "rank": 1,
+      "rarity": "common",
+      "traits": [
+        "concentrate",
+        "curse",
+        "manipulate",
+        "water"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "30 feet",
+      "targets": "1 creature",
+      "requirements": "",
+      "trigger": "",
+      "defense": "reflex",
+      "traditions": [
+        "arcane",
+        "occult"
+      ],
+      "traditionsText": "Arcane, Occult",
+      "type": "spell",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "curse",
+          "slug": "curse"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "water",
+          "slug": "water"
+        }
+      ],
+      "durationText": "varies",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "concentrate",
+      "curse",
+      "manipulate",
+      "remaster",
+      "spell",
+      "water"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2932",
+        "page": 102
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "A1224B8C-F381-5D01-82A1-B158AB3FC79F",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Devil's Horseshoe",
+    "slug": "devil-s-horseshoe-cheliax-spell-spell-2940",
+    "descr": "Drawing from superstitions about scaring a devil by threatening to nail horseshoes to their hooves, you conjure a silver horseshoe over an entrance. A fiend that passes through the target takes 2d6 spirit damage and must attempt a Will save.\n\n**Critical Success** The fiend is unaffected.\n\n**Success** The fiend takes half damage, and attacks against the fiend are treated as magical silver for 1 round.\n\n**Failure** The fiend takes full damage and is [enfeebled](/condition/enfeebled-player-core) 1 and [stupefied](/condition/stupefied-player-core) 1 for 1 minute. Attacks against the fiend are treated as magical silver for 1 minute.\n\n**Critical Failure** The fiend takes double damage and is enfeebled 2 and stupefied 2 for 1 minute. Attacks against the fiend are treated as magical silver for 10 minutes.\n\n---\n**Heightened (+1)** The damage increases by 2d6.",
+    "data": {
+      "rank": 1,
+      "rarity": "common",
+      "traits": [
+        "concentrate",
+        "manipulate",
+        "sanctified",
+        "spirit"
+      ],
+      "cost": "",
+      "cast": "10 minutes",
+      "range": "touch",
+      "targets": "one door or similar opening",
+      "requirements": "",
+      "trigger": "",
+      "defense": "will",
+      "traditions": [
+        "divine",
+        "occult",
+        "primal"
+      ],
+      "traditionsText": "Divine, Occult, Primal",
+      "type": "spell",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "sanctified",
+          "slug": "sanctified"
+        },
+        {
+          "label": "spirit",
+          "slug": "spirit"
+        }
+      ],
+      "durationText": "8 hours",
+      "duration": 8,
+      "durationType": "time",
+      "durationUnit": "hour"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "concentrate",
+      "manipulate",
+      "remaster",
+      "sanctified",
+      "spell",
+      "spirit"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2940",
+        "page": 128
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "AAE6C8BC-82F4-5EF5-AAA8-0C8DA91157FE",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Diabolical Mantle",
+    "slug": "diabolical-mantle-cheliax-spell-spell-2929",
+    "descr": "You gain greater darkvision, immunity to fire, resistance 5 to physical damage (except silver) and poison damage, and weakness 5 to holy. Damage you deal has the [unholy](/trait/unholy) trait. Once during the duration, you can cast 4th-rank _[translocate](/spell/translocate-player-core)_ as a divine innate spell.",
+    "data": {
+      "rank": 7,
+      "rarity": "uncommon",
+      "traits": [
+        "concentrate",
+        "manipulate",
+        "polymorph",
+        "unholy"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "",
+      "targets": "",
+      "requirements": "",
+      "trigger": "",
+      "defense": "",
+      "traditions": [
+        "arcane",
+        "divine"
+      ],
+      "traditionsText": "Arcane, Divine",
+      "type": "spell",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "polymorph",
+          "slug": "polymorph"
+        },
+        {
+          "label": "unholy",
+          "slug": "unholy"
+        }
+      ],
+      "durationText": "1 minute",
+      "duration": 1,
+      "durationType": "time",
+      "durationUnit": "minute"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "concentrate",
+      "manipulate",
+      "polymorph",
+      "remaster",
+      "spell",
+      "unholy"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2929",
+        "page": 81
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "0C2CD0CA-6B66-57BF-A075-6A622103605A",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Gift Of Dusk",
+    "slug": "gift-of-dusk-cheliax-spell-spell-2947",
+    "descr": "Inky energy seeps into your target's shadow, giving it a chance to free itself. The target attempts a Fortitude save.\n\n**Critical Success** The target is unaffected.\n\n**Success** The shadow's freedom is short lived. The target is [enfeebled](/condition/enfeebled-player-core) 1 for 1 minute.\n\n**Failure** The creature is afflicted with dusk's freedom at stage 1. The Fortitude DC to recover is equal to your spell DC.\n\n**Critical Failure** As failure, but the creature is afflicted at stage 2.\n\n**Dusk's Freedom** ([curse](/trait/curse)) **Level** 7; **Stage 1** enfeebled 2 (1 round);\n**Stage 2** enfeebled 3 (1 round); **Stage 3** enfeebled 4 and the shadow detaches as an independent creature. Use the statistics for a shadow, though it can't create shadow spawn. The shadow is friendly to the curse's caster and hostile to the creature it was attached to. The stage can't be reduced until the shadow is slain, which immediately ends the curse.\n\n---\n**Heightened (6th)** The curse’s level increases to 11. At stage 3, instead of a shadow, you create a greater shadow (_Monster Core_ 306).",
+    "data": {
+      "rank": 4,
+      "rarity": "common",
+      "traits": [
+        "concentrate",
+        "curse",
+        "manipulate",
+        "shadow",
+        "unholy"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "30 feet",
+      "targets": "1 creature that has a shadow",
+      "requirements": "",
+      "trigger": "",
+      "defense": "fortitude",
+      "traditions": [
+        "arcane",
+        "divine",
+        "occult"
+      ],
+      "traditionsText": "Arcane, Divine, Occult",
+      "type": "spell",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "curse",
+          "slug": "curse"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "shadow",
+          "slug": ""
+        },
+        {
+          "label": "unholy",
+          "slug": "unholy"
+        }
+      ],
+      "durationText": "varies",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "concentrate",
+      "curse",
+      "manipulate",
+      "remaster",
+      "shadow",
+      "spell",
+      "unholy"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2947",
+        "page": 152
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "A580C2E4-6A71-5E7A-9314-26473A4BEA20",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Gloom Mantle",
+    "slug": "gloom-mantle-cheliax-spell-spell-2948",
+    "descr": "You shroud yourself in shadow. When you Cast this Spell and the first time each round you Sustain it, you become [concealed](/condition/concealed-player-core) until the end of your next turn, though you can’t use this concealment to [Hide](/action/hide-player-core) or [Sneak](/action/sneak-player-core). You lose this concealment if you’re ever in an area of bright light.",
+    "data": {
+      "rank": 1,
+      "rarity": "common",
+      "traits": [
+        "darkness",
+        "illusion",
+        "manipulate",
+        "shadow",
+        "visual"
+      ],
+      "cost": "",
+      "cast": "Single Action",
+      "range": "",
+      "targets": "",
+      "requirements": "",
+      "trigger": "",
+      "defense": "",
+      "traditions": [
+        "arcane",
+        "occult"
+      ],
+      "traditionsText": "Arcane, Occult",
+      "type": "spell",
+      "castActions": [
+        "one"
+      ],
+      "actions": "one",
+      "traitLinks": [
+        {
+          "label": "darkness",
+          "slug": "darkness"
+        },
+        {
+          "label": "illusion",
+          "slug": "illusion"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "shadow",
+          "slug": ""
+        },
+        {
+          "label": "visual",
+          "slug": "visual"
+        }
+      ],
+      "durationText": "sustained up to 1 minute",
+      "duration": 1,
+      "durationType": "time",
+      "durationUnit": "minute"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "darkness",
+      "illusion",
+      "manipulate",
+      "remaster",
+      "shadow",
+      "spell",
+      "visual"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2948",
+        "page": 152
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "804D34ED-4C3E-5D10-9C12-F7C88338767B",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Infernal Supervision",
+    "slug": "infernal-supervision-cheliax-spell-spell-2930",
+    "descr": "Infernal influence guides your words. For the duration, you have the [Additional Lore](/feat/additional-lore-player-core) feat for Legal Lore and gain a +1 status bonus to Deception and Intimidation checks, which increases to +2 against holy creatures.\n\n---\n**Heightened (4th)** Increase the duration to 1 hour.\n\n**Heightened (6th)** Increase the duration to 8 hours.",
+    "data": {
+      "rank": 2,
+      "rarity": "uncommon",
+      "traits": [
+        "concentrate",
+        "manipulate",
+        "unholy"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "",
+      "targets": "",
+      "requirements": "",
+      "trigger": "",
+      "defense": "",
+      "traditions": [
+        "arcane",
+        "divine",
+        "occult"
+      ],
+      "traditionsText": "Arcane, Divine, Occult",
+      "type": "spell",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "unholy",
+          "slug": "unholy"
+        }
+      ],
+      "durationText": "10 minutes",
+      "duration": 10,
+      "durationType": "time",
+      "durationUnit": "minute"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "concentrate",
+      "manipulate",
+      "remaster",
+      "spell",
+      "unholy"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2930",
+        "page": 81
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "A9898322-97F1-5C6D-ABC4-4449863C50D8",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Kiss The Ring",
+    "slug": "kiss-the-ring-cheliax-spell-spell-2931",
+    "descr": "Creatures that rank below you in a shared hierarchical organization treat the result of their Will save as one degree of success worse.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target is [frightened](/condition/frightened-player-core) 1.\n\n**Failure** The target is frightened 1. On its next turn, it must Stride in your direction (stopping if its movement brings it adjacent to you), then [Drop Prone](/action/drop-prone-player-core) before using actions to do anything else. The target can’t use hostile actions against you for the spell’s duration. If you use a hostile action against the target, the spell ends.\n\n**Critical Failure** As failure, but hostility doesn’t end the effect.\n\n---\n**Heightened (8th)** You can target up to 5 creatures.\n\n**Heightened (10th)** You can target up to 10 creatures.",
+    "data": {
+      "rank": 6,
+      "rarity": "uncommon",
+      "traits": [
+        "concentrate",
+        "emotion",
+        "fear",
+        "incapacitation",
+        "manipulate",
+        "mental"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "30 feet",
+      "targets": "1 creature",
+      "requirements": "",
+      "trigger": "",
+      "defense": "will",
+      "traditions": [
+        "divine",
+        "occult"
+      ],
+      "traditionsText": "Divine, Occult",
+      "type": "spell",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "emotion",
+          "slug": "emotion"
+        },
+        {
+          "label": "fear",
+          "slug": "fear"
+        },
+        {
+          "label": "incapacitation",
+          "slug": "incapacitation"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "mental",
+          "slug": "mental"
+        }
+      ],
+      "durationText": "sustained up to 1 minute",
+      "duration": 1,
+      "durationType": "time",
+      "durationUnit": "minute"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "concentrate",
+      "emotion",
+      "fear",
+      "incapacitation",
+      "manipulate",
+      "mental",
+      "remaster",
+      "spell"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2931",
+        "page": 81
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "C6A4A9B4-39C3-59EE-A447-CA3B8D5E31B2",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Piercing Jet",
+    "slug": "piercing-jet-cheliax-spell-spell-2933",
+    "descr": "**Defense**\nAC\n\n---\n\nYou pressurize the surrounding moisture into a thin but deadly stream of water. Make a ranged spell attack roll against the target. On a hit, the target takes 4d6 piercing damage, ignoring the target’s Hardness if it’s 4 or lower. On a critical hit, the target takes double damage.\n\n---\n**Heightened (+1)** The piercing damage increases by 2d6, and the amount of Hardness ignored increases by 2.",
+    "data": {
+      "rank": 2,
+      "rarity": "common",
+      "traits": [
+        "attack",
+        "concentrate",
+        "manipulate",
+        "water"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "30 feet",
+      "targets": "1 creature or object",
+      "requirements": "",
+      "trigger": "",
+      "defense": "",
+      "traditions": [
+        "arcane",
+        "primal"
+      ],
+      "traditionsText": "Arcane, Primal",
+      "type": "spell",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "attack",
+          "slug": "attack"
+        },
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "water",
+          "slug": "water"
+        }
+      ],
+      "durationText": "",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "attack",
+      "cheliax",
+      "concentrate",
+      "manipulate",
+      "remaster",
+      "spell",
+      "water"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2933",
+        "page": 102
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "BBB20FE3-C4E1-5240-8571-BAD39D9B0F8E",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Roar Of Freedom",
+    "slug": "roar-of-freedom-cheliax-spell-spell-2941",
+    "descr": "You let out a furious roar, vowing never to be ruled by tyrants. Enemies within the emanation take 12d8 sonic damage and must attempt a Will save; particularly tyrannical creatures, like a despot or a devil, take a –2 circumstance penalty to their saves. The GM determines which creatures take this penalty. Allied creatures within the emanation gain 15 temporary Hit Points that last for 1 minute.\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature takes half damage.\n\n**Failure** The creature takes full damage, is [frightened](/condition/frightened-player-core) 1, and is [stupefied](/condition/stupefied-player-core) 1 for 1 round.\n\n**Critical Failure** The creature takes double damage, is frightened 2, and is stupefied 2 for 2 rounds.\n\n---\n**Heightened (+1)** The damage increases by 1d8, and the temporary Hit Points increase by 5.",
+    "data": {
+      "rank": 8,
+      "rarity": "common",
+      "traits": [
+        "concentrate",
+        "emotion",
+        "manipulate",
+        "sonic"
+      ],
+      "cost": "",
+      "cast": "Single Action",
+      "range": "",
+      "targets": "",
+      "requirements": "",
+      "trigger": "",
+      "defense": "will",
+      "traditions": [
+        "arcane",
+        "occult"
+      ],
+      "traditionsText": "Arcane, Occult",
+      "type": "spell",
+      "area": "30-foot emanation",
+      "castActions": [
+        "one"
+      ],
+      "actions": "one",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "emotion",
+          "slug": "emotion"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "sonic",
+          "slug": "sonic"
+        }
+      ],
+      "areaEffectShape": "sphere",
+      "areaEffectSize": 30,
+      "durationText": "",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "concentrate",
+      "emotion",
+      "manipulate",
+      "remaster",
+      "sonic",
+      "spell"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2941",
+        "page": 128
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "F408531C-5979-50DA-8B33-F7274383AEF3",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Rude Awakening",
+    "slug": "rude-awakening-cheliax-spell-spell-2934",
+    "descr": "You conjure frigid water and douse an ally, fortifying their resolve. The target can immediately attempt a Will save with a +2 circumstance bonus against an ongoing emotion effect or against the [frightened](/condition/frightened-player-core) or [stupefied](/condition/stupefied-player-core) condition, suppressing the effect or condition for the duration on a success. In addition, the target gains a +1 status bonus to all saving throws for the duration, which increases to a +2 status bonus to saving throws against emotion effects.",
+    "data": {
+      "rank": 1,
+      "rarity": "common",
+      "traits": [
+        "concentrate",
+        "emotion",
+        "manipulate",
+        "water"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "30 feet",
+      "targets": "1 allied creature",
+      "requirements": "",
+      "trigger": "",
+      "defense": "",
+      "traditions": [
+        "arcane",
+        "primal"
+      ],
+      "traditionsText": "Arcane, Primal",
+      "type": "spell",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "emotion",
+          "slug": "emotion"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "water",
+          "slug": "water"
+        }
+      ],
+      "durationText": "1 minute",
+      "duration": 1,
+      "durationType": "time",
+      "durationUnit": "minute"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "concentrate",
+      "emotion",
+      "manipulate",
+      "remaster",
+      "spell",
+      "water"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2934",
+        "page": 102
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "5F614F4C-8C5D-5464-A892-160FA486782A",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Saturate",
+    "slug": "saturate-cheliax-spell-spell-2935",
+    "descr": "You draw moisture from the atmosphere to saturate the ground with water. If the terrain in the area is a hard surface such as stone, metal, or wood, it becomes [difficult terrain](/rule/difficult-terrain-rules-2366). If it’s a soft surface such as sand or dirt, the area becomes a [quicksand](/hazard/quicksand-gm-core) hazard, except its size increases to fill the area.",
+    "data": {
+      "rank": 2,
+      "rarity": "common",
+      "traits": [
+        "concentrate",
+        "manipulate",
+        "water"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "120 feet",
+      "targets": "",
+      "requirements": "",
+      "trigger": "",
+      "defense": "",
+      "traditions": [
+        "primal"
+      ],
+      "traditionsText": "Primal",
+      "type": "spell",
+      "area": "all squares in a 20-foot burst",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "water",
+          "slug": "water"
+        }
+      ],
+      "areaEffectShape": "sphere",
+      "areaEffectSize": 20,
+      "durationText": "1 minute",
+      "duration": 1,
+      "durationType": "time",
+      "durationUnit": "minute"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "concentrate",
+      "manipulate",
+      "remaster",
+      "spell",
+      "water"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2935",
+        "page": 102
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "A206316D-4B2A-5D3A-8A6E-8CC8509B2698",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Searing Rain",
+    "slug": "searing-rain-cheliax-spell-spell-2936",
+    "descr": "You call forth a torrential downpour of boiling water that deals 6d6 bludgeoning damage and 2d6 [persistent fire damage](/condition/persistent-damage-player-core), with a basic Reflex save to each creature in the area. The downpour also leaves a cloud of thick steam. For the spell’s duration, all creatures within the area are [concealed](/condition/concealed-player-core), and all creatures outside the area are concealed to creatures within it. You can [Dismiss](/action/dismiss-player-core) this effect.\n\n---\n**Heightened (+1)** The bludgeoning damage and persistent fire damage each increase by 1d6.",
+    "data": {
+      "rank": 5,
+      "rarity": "common",
+      "traits": [
+        "concentrate",
+        "fire",
+        "manipulate",
+        "water"
+      ],
+      "cost": "",
+      "cast": "Three Actions",
+      "range": "120 feet",
+      "targets": "",
+      "requirements": "",
+      "trigger": "",
+      "defense": "basicfortitude",
+      "traditions": [
+        "arcane",
+        "primal"
+      ],
+      "traditionsText": "Arcane, Primal",
+      "type": "spell",
+      "area": "20-foot burst",
+      "castActions": [
+        "three"
+      ],
+      "actions": "three",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "fire",
+          "slug": "fire"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "water",
+          "slug": "water"
+        }
+      ],
+      "areaEffectShape": "sphere",
+      "areaEffectSize": 20,
+      "durationText": "1 minute",
+      "duration": 1,
+      "durationType": "time",
+      "durationUnit": "minute"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "concentrate",
+      "fire",
+      "manipulate",
+      "remaster",
+      "spell",
+      "water"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2936",
+        "page": 102
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "942ED310-0B8C-5FB8-A1CD-0F43EE042DE8",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Shadow Form",
+    "slug": "shadow-form-cheliax-spell-spell-2949",
+    "descr": "Your body flattens and loses its color, becoming a two-dimensional being of living shadow. You gain immunity to precision damage, resistance 10 to void and to non-magical physical damage, and weakness 5 to any damage with the [light](/trait/light) trait. You can [Squeeze](/action/squeeze-player-core) at full speed through any space with at least one dimension a foot wide. Your shadow spells deal additional damage equal to the spell’s rank (of the same damage type as the spell).\n\n---\n**Heightened (9th)** The resistance increases to 15, and the weakness increases to 10.",
+    "data": {
+      "rank": 7,
+      "rarity": "common",
+      "traits": [
+        "concentrate",
+        "manipulate",
+        "polymorph",
+        "shadow"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "",
+      "targets": "",
+      "requirements": "",
+      "trigger": "",
+      "defense": "",
+      "traditions": [
+        "arcane",
+        "occult"
+      ],
+      "traditionsText": "Arcane, Occult",
+      "type": "spell",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "polymorph",
+          "slug": "polymorph"
+        },
+        {
+          "label": "shadow",
+          "slug": ""
+        }
+      ],
+      "durationText": "1 minute",
+      "duration": 1,
+      "durationType": "time",
+      "durationUnit": "minute"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "concentrate",
+      "manipulate",
+      "polymorph",
+      "remaster",
+      "shadow",
+      "spell"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2949",
+        "page": 152
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "A34FFF66-96F7-5146-BA1A-E4AA0B94440E",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Silver Spear",
+    "slug": "silver-spear-cheliax-spell-spell-2942",
+    "descr": "**Defense**\nAC\n\n---\n\nYou conjure a great silver lance and hurl it, piercing your foes. The spear is made of silver and deals 12d6 piercing damage. If the target is a fiend, it deals an additional 12d6 spirit damage.\n\n**Critical Success** The target takes double damage. If the creature is a fiend, the spear magically tethers it. For 1 minute, any teleportation actions it attempts are disrupted unless it first succeeds at a DC 11 flat check.\n\n**Success** The target takes full damage.\n\n---\n**Heightened (+1)** The piercing damage increases by 2d6, and the spirit damage against fiends increases by 2d6.",
+    "data": {
+      "rank": 6,
+      "rarity": "common",
+      "traits": [
+        "attack",
+        "concentrate",
+        "manipulate",
+        "metal"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "120 feet",
+      "targets": "1 creature",
+      "requirements": "",
+      "trigger": "",
+      "defense": "",
+      "traditions": [
+        "arcane",
+        "divine",
+        "primal"
+      ],
+      "traditionsText": "Arcane, Divine, Primal",
+      "type": "spell",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "attack",
+          "slug": "attack"
+        },
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "metal",
+          "slug": "metal"
+        }
+      ],
+      "durationText": "",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "attack",
+      "cheliax",
+      "concentrate",
+      "manipulate",
+      "metal",
+      "remaster",
+      "spell"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2942",
+        "page": 128
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "B29B3297-0A77-5B3B-BDA8-E46BA0BFCD47",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Spray Of Salt",
+    "slug": "spray-of-salt-cheliax-spell-spell-2943",
+    "descr": "A wave of purified salt burns away moisture and wickedness, dealing 5d4 acid damage. Each creature within the area must attempt a Fortitude save.\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature takes half damage.\n\n**Failure** The creature takes full damage. If the creature has the [ooze](/trait/ooze), [unholy](/trait/unholy), or [water](/trait/water) trait, it also takes 2d4 [persistent spirit damage](/condition/persistent-damage-player-core).\n\n**Critical Failure** The creature takes double damage, and double persistent damage if it has the ooze, unholy, or water trait.\n\n---\n**Heightened (+1)** The acid damage increases by 2d4, and the persistent damage on a failure increases by 1d4.",
+    "data": {
+      "rank": 2,
+      "rarity": "common",
+      "traits": [
+        "concentrate",
+        "earth",
+        "manipulate"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "",
+      "targets": "",
+      "requirements": "",
+      "trigger": "",
+      "defense": "fortitude",
+      "traditions": [
+        "arcane",
+        "divine",
+        "primal"
+      ],
+      "traditionsText": "Arcane, Divine, Primal",
+      "type": "spell",
+      "area": "15-foot cone",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "earth",
+          "slug": "earth"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        }
+      ],
+      "areaEffectShape": "cone",
+      "areaEffectSize": 15,
+      "durationText": "",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "concentrate",
+      "earth",
+      "manipulate",
+      "remaster",
+      "spell"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2943",
+        "page": 128
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "A35251F8-1CFC-5C1D-89F3-8AB14FE12F36",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Tenebrous Freedom",
+    "slug": "tenebrous-freedom-cheliax-spell-spell-2951",
+    "descr": "You liberate the shadow from a creature within range. When you Cast the Spell and each time you Sustain it, the shadow moves. The target is [enfeebled](/condition/enfeebled-player-core) 2 and [clumsy](/condition/clumsy-player-core) 2 while its shadow is detached, but the target can reattach its shadow by either succeeding at a [Grapple](/action/grapple-player-core) action against your spell DC or performing a 2-action activity with the [manipulate](/trait/manipulate) trait while the shadow is within reach. The shadow is otherwise intangible. The target attempts a Fortitude save when you first Cast the Spell.\n\n**Critical Success** The target is unaffected.\n\n**Success** The shadow breaks free and moves 5 feet in a direction of your choice. Each time you Sustain the spell, the shadow moves another 5 feet.\n\n**Failure** As a success, but the shadow moves 10 feet when you Cast or Sustain the Spell.\n\n**Critical Failure** As a success, but the shadow moves 15 feet when you Cast or Sustain the Spell.\n\n---\n**Heightened (8th)** The target is enfeebled 3 and clumsy 3 while its shadow is detached.",
+    "data": {
+      "rank": 4,
+      "rarity": "uncommon",
+      "traits": [
+        "concentrate",
+        "focus",
+        "manipulate",
+        "shadow"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "30 feet",
+      "targets": "1 creature that has a shadow",
+      "requirements": "",
+      "trigger": "",
+      "defense": "fortitude",
+      "traditions": [],
+      "traditionsText": "",
+      "type": "focus",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "focus",
+          "slug": "focus"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "shadow",
+          "slug": ""
+        }
+      ],
+      "durationText": "sustained up to 1 minute",
+      "duration": 1,
+      "durationType": "time",
+      "durationUnit": "minute"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "concentrate",
+      "focus",
+      "manipulate",
+      "remaster",
+      "shadow",
+      "spell"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2951",
+        "page": 152
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "FF4ED2F8-6473-517D-B999-BBCB011C5975",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "The Night Is Mine",
+    "slug": "the-night-is-mine-cheliax-spell-spell-2950",
+    "descr": "You turn the darkness itself on those who hide within. The target takes 2d4 cold damage with a basic Reflex save. If a creature within range attempts to [Hide](/action/hide-player-core), you can cast this spell targeting them as a reaction.\n\n---\n**Heightened (+1)** The damage increases by 2d4.",
+    "data": {
+      "rank": 1,
+      "rarity": "uncommon",
+      "traits": [
+        "cold",
+        "concentrate",
+        "focus",
+        "manipulate",
+        "shadow",
+        "wizard"
+      ],
+      "cost": "",
+      "cast": "Reaction or Single Action",
+      "range": "30 feet",
+      "targets": "1 creature",
+      "requirements": "",
+      "trigger": "",
+      "defense": "basicreflex",
+      "traditions": [],
+      "traditionsText": "",
+      "type": "focus",
+      "castActions": [
+        "reaction"
+      ],
+      "actions": "reaction",
+      "traitLinks": [
+        {
+          "label": "cold",
+          "slug": "cold"
+        },
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "focus",
+          "slug": "focus"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "shadow",
+          "slug": ""
+        },
+        {
+          "label": "wizard",
+          "slug": "wizard"
+        }
+      ],
+      "durationText": "",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "cold",
+      "concentrate",
+      "focus",
+      "manipulate",
+      "remaster",
+      "shadow",
+      "spell",
+      "wizard"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2950",
+        "page": 152
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "714BA702-88F7-5466-93DD-D539B6466494",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Turnip Lantern",
+    "slug": "turnip-lantern-cheliax-spell-spell-2944",
+    "descr": "You conjure a turnip holding a flickering light, carved with the faces of terrifying monsters that frighten lesser evils. The turnip is held in one hand and sheds [bright light](/rule/bright-light-rules-2402) for 20 feet and dim light for 20 feet beyond that. Creatures within the bright light have a +1 status bonus to their AC, saving throws, and Perception checks against [unholy](/trait/unholy) creatures.",
+    "data": {
+      "rank": 1,
+      "rarity": "common",
+      "traits": [
+        "aura",
+        "concentrate",
+        "light",
+        "manipulate"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "",
+      "targets": "",
+      "requirements": "",
+      "trigger": "",
+      "defense": "",
+      "traditions": [
+        "occult",
+        "primal"
+      ],
+      "traditionsText": "Occult, Primal",
+      "type": "spell",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "aura",
+          "slug": "aura"
+        },
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "light",
+          "slug": "light"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        }
+      ],
+      "durationText": "1 minute",
+      "duration": 1,
+      "durationType": "time",
+      "durationUnit": "minute"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "aura",
+      "cheliax",
+      "concentrate",
+      "light",
+      "manipulate",
+      "remaster",
+      "spell"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2944",
+        "page": 128
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "B1D06C6A-B8F7-55F0-85F7-C885C9787E68",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Unending Tears",
+    "slug": "unending-tears-cheliax-spell-spell-2937",
+    "descr": "You force sorrow upon your target, and their eyes well with water, impairing their vision and making them weep uncontrollably. The target must attempt a Will save.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target is [dazzled](/condition/dazzled-player-core) until they Interact to clear their vision.\n\n**Failure** The target is dazzled and [stupefied](/condition/stupefied-player-core) 1, and one ongoing emotion effect on them of your choice that has a lower counteract rank than this spell is suppressed for the spell’s duration.\n\n**Critical Failure** As failure, and the target can’t speak for as long as they are stupefied.",
+    "data": {
+      "rank": 4,
+      "rarity": "common",
+      "traits": [
+        "concentrate",
+        "emotion",
+        "manipulate",
+        "water"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "30 feet",
+      "targets": "1 creature",
+      "requirements": "",
+      "trigger": "",
+      "defense": "will",
+      "traditions": [
+        "arcane",
+        "occult"
+      ],
+      "traditionsText": "Arcane, Occult",
+      "type": "spell",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "emotion",
+          "slug": "emotion"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "water",
+          "slug": "water"
+        }
+      ],
+      "durationText": "1 minute",
+      "duration": 1,
+      "durationType": "time",
+      "durationUnit": "minute"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "concentrate",
+      "emotion",
+      "manipulate",
+      "remaster",
+      "spell",
+      "water"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2937",
+        "page": 102
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  }
+]

@@ -1,0 +1,546 @@
+[
+  {
+    "id": "B3B869DB-14D5-523C-BCB0-35689D6DB27D",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Bright Fetchling",
+    "slug": "bright-fetchling-cheliax-heritage-heritage-446",
+    "descr": "You emit dim light within 5 feet of you. You can activate or suppress this ability with a [Sustain](/action/sustain-player-core) action. Additionally, you can force fragments of your shadow to glow and even partially solidify, allowing you to cast [_light_](/spell/light-player-core) and [_shield_](/spell/shield-player-core) as occult innate cantrips. Cantrips are heightened to a spell rank equal to half your level rounded up.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=446",
+        "page": 34
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "B9C51822-28FD-56D1-A95F-883FBBF09711",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Deep Fetchling",
+    "slug": "deep-fetchling-cheliax-heritage-heritage-447",
+    "descr": "You gain [cold](/trait/cold) or [void](/trait/void) resistance equal to half your level (minimum 1), chosen when you gain this heritage.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=447",
+        "page": 34
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "8B53E786-AB8D-53F8-8DEA-19BFABD82D8A",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Kardan Bugbear",
+    "slug": "kardan-bugbear-cheliax-heritage-heritage-440",
+    "descr": "Whenever you gain the [hidden](/condition/hidden-player-core) condition, such as by succeeding at a skill check to [Create a Diversion](/action/create-a-diversion-player-core) or [Hide](/action/hide-player-core), you can [Step](/action/step-player-core) as a free action. At the GM's discretion, this movement might cause you to become [observed](/condition/observed-player-core) (for instance, if you moved into an area of [bright light](/rule/bright-light-rules-2402) or to a space that doesn't provide [cover](/rule/cover-rules-2372)).",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=440",
+        "page": 28
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "7FD25E85-C8EE-5355-B2C3-77172A988FF4",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Koblak Bugbear",
+    "slug": "koblak-bugbear-cheliax-heritage-heritage-441",
+    "descr": "You gain void [resistance](/rule/resistance-rules-2318) equal to half your level (minimum 1). When you roll a success on a saving throw against an [emotion](/trait/emotion) effect, you get a critical success instead.\n\n## Feats that require Koblak Bugbear...\n\n[Hardening Necrosis](/feat/hardening-necrosis-cheliax-feat-feat-9435)",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=441",
+        "page": 28
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "D079AE3F-EC77-5760-B152-1DBA9FD627BE",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Liminal Fetchling",
+    "slug": "liminal-fetchling-cheliax-heritage-heritage-448",
+    "descr": "You gain a +1 circumstance bonus to locate [undetected](/condition/undetected-player-core) creatures within 60 feet when using the [Seek](/action/seek-player-core) action. Your flat check to target [concealed](/condition/concealed-player-core) creatures is DC 3 instead of DC 5, and your flat check to target undetected creatures is DC 9 instead of DC 11.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=448",
+        "page": 34
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "F1406E9C-0570-596F-AF21-538E98E7D9D3",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Murd Bugbear",
+    "slug": "murd-bugbear-cheliax-heritage-heritage-442",
+    "descr": "You gain a [swim Speed](/rule/swim-speed-rules-2351) of 10 feet. Additionally, you gain a +2 circumstance bonus to [Hide](/action/hide-player-core) or [Sneak](/action/sneak-player-core) in aquatic environments.\n\n## Feats that require Murd Bugbear...\n\n[Swamp Gas Form](/feat/swamp-gas-form-cheliax-feat-feat-9441)",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=442",
+        "page": 28
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "A86ED851-A0E3-57A0-AAE7-A03C3F7B1026",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Nightglider Strix",
+    "slug": "nightglider-strix-cheliax-heritage-heritage-451",
+    "descr": "You gain darkvision.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=451",
+        "page": 40
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "5F2966D1-5D6B-59D1-88E3-D611BD98A470",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Predator Strix",
+    "slug": "predator-strix-cheliax-heritage-heritage-452",
+    "descr": "You gain a talon melee unarmed attack that deals 1d4 slashing damage. Your talon attack is in the brawling group and has the [agile](/trait/agile), [finesse](/trait/finesse), and [unarmed](/trait/unarmed) traits.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=452",
+        "page": 40
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "24D89CC8-FDEF-5A62-A170-42571B01EE43",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Resolute Fetchling",
+    "slug": "resolute-fetchling-cheliax-heritage-heritage-449",
+    "descr": "When you roll a success on a saving throw against an [emotion](/trait/emotion) effect, you get a critical success instead.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=449",
+        "page": 35
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "C6EED1E5-60AB-5514-8671-D1E66B5A6F36",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Scavenger Strix",
+    "slug": "scavenger-strix-cheliax-heritage-heritage-453",
+    "descr": "You are trained in Survival. You gain the [Forager](/feat/forager-player-core) skill feat as a bonus feat. Your thoroughness when gathering food provides you a +1 circumstance bonus to Survival checks to [Subsist](/action/subsist-player-core).",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=453",
+        "page": 41
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "1DDC2189-1C78-5EF5-8392-F3448F52BC9A",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Shoreline Strix",
+    "slug": "shoreline-strix-cheliax-heritage-heritage-454",
+    "descr": "You are trained in Athletics, and you gain the [Underwater Marauder](/feat/underwater-marauder-player-core) skill feat as a bonus skill feat.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=454",
+        "page": 41
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "99ED962F-BB76-5FF6-88A7-C895A0373D69",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Slate-Stalker Bugbear",
+    "slug": "slate-stalker-bugbear-cheliax-heritage-heritage-443",
+    "descr": "You gain a +1 circumstance bonus to Fortitude saves against [inhaled](/trait/inhaled) effects (such as inhaled poisons). Additionally, you gain a +2 circumstance bonus to [Hide](/action/hide-player-core) or [Sneak](/action/sneak-player-core) in urban environments.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=443",
+        "page": 28
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "AD5C0BF2-9A12-5308-B291-D96A6C7B0313",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Songbird Strix",
+    "slug": "songbird-strix-cheliax-heritage-heritage-455",
+    "descr": "You receive a +1 circumstance bonus to Deception checks to [Impersonate](/action/impersonate-player-core) a mimicked voice, where the sound of the voice is the only factor; if you are a master in Deception, you gain a +2 circumstance bonus instead. You also gain a +1 circumstance bonus to Performance checks to sing; if you are a master in Performance, you gain a +2 circumstance bonus instead.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=455",
+        "page": 41
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "AEAD8727-002F-5D24-9084-FAF84BB86AC4",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Towering Bugbear",
+    "slug": "towering-bugbear-cheliax-heritage-heritage-444",
+    "descr": "You are Large instead of Medium (as usual for Large ancestries, this does not increase your reach). Enemies within your reach take a –1 circumstance penalty to saves against your [fear](/trait/fear) effects.\n\n## Feats that require Towering Bugbear...\n\n[Looming Gait](/feat/looming-gait-cheliax-feat-feat-9431)",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=444",
+        "page": 28
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "59ECCEA3-14BC-5A51-9AD3-1EBCBD6E1F2E",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Wikkawak Bugbear",
+    "slug": "wikkawak-bugbear-cheliax-heritage-heritage-445",
+    "descr": "You gain cold [resistance](/rule/resistance-rules-2318) equal to half your level (minimum 1). Additionally, you gain a +2 circumstance bonus to [Hide](/action/hide-player-core) or [Sneak](/action/sneak-player-core) in arctic environments.\n\n## Feats that require Wikkawak Bugbear...\n\n[Icy Influence](/feat/icy-influence-cheliax-feat-feat-9427)",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=445",
+        "page": 28
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "21A27807-E8D1-59B1-B6DE-18DC842823C0",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Wisp Fetchling",
+    "slug": "wisp-fetchling-cheliax-heritage-heritage-450",
+    "descr": "You're Small instead of Medium. You gain the trained proficiency rank in Acrobatics, the [Quick Squeeze](/feat/quick-squeeze-player-core) skill feat, and a +1 circumstance bonus to Acrobatics checks to [Tumble Through](/action/tumble-through-player-core). If you would automatically become trained in Acrobatics (from your background or class, for example), you instead become trained in a skill of your choice.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "heritage",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=450",
+        "page": 35
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  }
+]

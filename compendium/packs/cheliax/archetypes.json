@@ -1,0 +1,38 @@
+[
+  {
+    "id": "2570D2B8-A818-5488-B0BD-D10CBAF4A008",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Hellbound Aspirant",
+    "slug": "hellbound-aspirant-cheliax-archetype-archetype-397",
+    "descr": "- [Hellbound Aspirant Dedication](/feat/hellbound-aspirant-dedication-cheliax-feat-feat-9478)\n- [Fiendish Arms](/feat/fiendish-arms-cheliax-feat-feat-9479)\n- [Devil In Disguise](/feat/devil-in-disguise-cheliax-feat-feat-9481)\n- [Infernal Magic](/feat/infernal-magic-cheliax-feat-feat-9482)\n- [Call Hellfire](/feat/call-hellfire-cheliax-feat-feat-9483)\n- [Infernal Anguish](/feat/infernal-anguish-cheliax-feat-feat-9484)\n- [Dispute Terms](/feat/dispute-terms-cheliax-feat-feat-9485)\n- [The Devil Inside](/feat/the-devil-inside-cheliax-feat-feat-9486)\n- [Devil's Wings](/feat/devil-s-wings-cheliax-feat-feat-9487)",
+    "data": {
+      "rarity": "rare",
+      "traits": [],
+      "level": 2,
+      "prerequisites": "You do not have the holy trait.",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "cheliax",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=397",
+        "page": 78
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  }
+]

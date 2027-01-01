@@ -1,0 +1,2903 @@
+[
+  {
+    "id": "A4D4E7FF-A226-5AB1-BB1A-2164685D381A",
+    "kind": "Creature",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Animate Aria",
+    "slug": "animate-aria-cheliax-creature-creature-4966",
+    "descr": "",
+    "data": {
+      "level": 9,
+      "rarity": "rare",
+      "size": "large",
+      "traits": [
+        "construct",
+        "mindless"
+      ],
+      "attributes": {
+        "str": 5,
+        "dex": 6,
+        "con": 1,
+        "int": -5,
+        "wis": 0,
+        "cha": -5
+      },
+      "perception": 15,
+      "ac": {
+        "value": 27,
+        "details": ""
+      },
+      "hp": {
+        "value": 160,
+        "details": ""
+      },
+      "saves": {
+        "fortitude": 17,
+        "reflex": 20,
+        "will": 15,
+        "details": ""
+      },
+      "skills": {
+        "acrobatics": 20,
+        "athletics": 18,
+        "performance": 22,
+        "stealth": 16
+      },
+      "loreSkills": [],
+      "languages": [],
+      "senses": "[darkvision](/action/darkvision-monster-core), echolocation ([precise](/rule/precise-senses-rules-2406)) 90 feet",
+      "immunities": [
+        "bleed",
+        "[death effects](/rule/death-effects-rules-2331)",
+        "[disease](/trait/disease)",
+        "[doomed](/condition/doomed-player-core)",
+        "[drained](/condition/drained-player-core)",
+        "[fatigued](/condition/fatigued-player-core)",
+        "[healing](/trait/healing)",
+        "[mental](/trait/mental)",
+        "[nonlethal attacks](/rule/nonlethal-attacks-rules-2311)",
+        "[paralyzed](/condition/paralyzed-player-core)",
+        "[poison](/trait/poison)",
+        "[sickened](/condition/sickened-player-core)",
+        "[spirit](/trait/spirit)",
+        "[unconscious](/condition/unconscious-player-core)",
+        "[vitality](/trait/vitality)",
+        "[void](/trait/void)"
+      ],
+      "weaknesses": {
+        "sonic": 10
+      },
+      "resistances": {},
+      "movement": {
+        "walk": 20
+      },
+      "attacks": [
+        {
+          "name": "sound fist",
+          "type": "melee",
+          "actions": "one",
+          "attack": 19,
+          "traits": [
+            "magical",
+            "reach-10"
+          ],
+          "damage": "2d10+9 bludgeoning"
+        }
+      ],
+      "abilities": {
+        "interaction": [
+          {
+            "name": "Echolocation",
+            "text": "90 feet\n\n**Languages**\n\n**Skills**\nAcrobatics +20, Athletics +18, Performance +22, Stealth +16\n\n**Str** +5\n\n**Dex** +6\n\n**Con** +1\n\n**Int** -5\n\n**Wis** +0\n\n**Cha** -5\n\n**Echolocation** An animate aria can use its hearing as a precise sense at the listed range.",
+            "traits": [
+              "precise"
+            ],
+            "description": "90 feet\n\n**Languages**\n\n**Skills**\nAcrobatics +20, Athletics +18, Performance +22, Stealth +16\n\n**Str** +5\n\n**Dex** +6\n\n**Con** +1\n\n**Int** -5\n\n**Wis** +0\n\n**Cha** -5\n\n**Echolocation** An animate aria can use its hearing as a precise sense at the listed range."
+          }
+        ],
+        "defensive": [
+          {
+            "name": "Aura Forte",
+            "text": "30 feet. The aria emanates an inspirational song, bolstering its compatriots. Allies within the aura that can hear gain a +1 circumstance bonus to saving throws against emotion effects and to attack rolls and weapon damage rolls.",
+            "traits": [
+              "auditory",
+              "aura",
+              "mental",
+              "sonic"
+            ],
+            "description": "30 feet. The aria emanates an inspirational song, bolstering its compatriots. Allies within the aura that can hear gain a +1 circumstance bonus to saving throws against emotion effects and to attack rolls and weapon damage rolls."
+          },
+          {
+            "name": "Dissonance",
+            "text": "If the aria is subject to a magical effect that disrupts or prevents sound, such as a _[silence](/spell/silence-player-core)_ spell, its aura forte and natural invisibility are suppressed, and it takes 2d6 force damage at the end of each of its turns for the duration of the effect.",
+            "traits": [],
+            "description": "If the aria is subject to a magical effect that disrupts or prevents sound, such as a _[silence](/spell/silence-player-core)_ spell, its aura forte and natural invisibility are suppressed, and it takes 2d6 force damage at the end of each of its turns for the duration of the effect."
+          },
+          {
+            "name": "Natural Invisibility",
+            "text": "The animate aria is permanently invisible, but it's hidden rather than undetected to any creatures within 30 feet that can hear. It can Sustain this effect to suppress or reactivate its invisibility.",
+            "traits": [],
+            "description": "The animate aria is permanently invisible, but it's hidden rather than undetected to any creatures within 30 feet that can hear. It can Sustain this effect to suppress or reactivate its invisibility."
+          }
+        ],
+        "offensive": [
+          {
+            "name": "Con Fuoco",
+            "text": "**Requirements** The animate aria has taken damage since the end of its previous turn; **Effect** The aria intensifies its song, heating the air around it. If the aria’s next action is to make a fist of sound [Strike](/action/strike-player-core), it deals an additional 1d10 fire damage.",
+            "traits": [
+              "fire"
+            ],
+            "actions": "one",
+            "effect": "The aria intensifies its song, heating the air around it. If the aria’s next action is to make a fist of sound [Strike](/action/strike-player-core), it deals an additional 1d10 fire damage.",
+            "description": "**Requirements** The animate aria has taken damage since the end of its previous turn"
+          },
+          {
+            "name": "Crescendo",
+            "text": "**Frequency** once per day; **Effect** The animate aria unleashes a cacophony of sound, dealing 8d8 sonic damage to all enemies within 30 feet with a DC 28 [basic Fortitude save](/rule/basic-saving-throws-rules-2297). A creature that fails the save is also deafened for 1 minute. After using Crescendo, the animate aria’s natural invisibility is suppressed until the start of its next turn. It can’t use Crescendo again for 1d4 rounds.",
+            "traits": [
+              "auditory",
+              "sonic"
+            ],
+            "actions": "two",
+            "effect": "The animate aria unleashes a cacophony of sound, dealing 8d8 sonic damage to all enemies within 30 feet with a DC 28 [basic Fortitude save](/rule/basic-saving-throws-rules-2297). A creature that fails the save is also deafened for 1 minute. After using Crescendo, the animate aria’s natural invisibility is suppressed until the start of its next turn. It can’t use Crescendo again for 1d4 rounds.",
+            "description": "**Frequency** once per day"
+          }
+        ]
+      },
+      "recallKnowledge": {
+        "dc": 31,
+        "skills": [
+          "arcana",
+          "crafting"
+        ],
+        "subjects": [
+          "construct"
+        ],
+        "entries": [
+          {
+            "subject": "construct",
+            "skills": [
+              "arcana",
+              "crafting"
+            ]
+          }
+        ]
+      },
+      "recallKnowledgeText": "DC 31 (Arcana)",
+      "languagesText": "",
+      "traitLinks": [
+        {
+          "label": "construct",
+          "slug": "construct"
+        },
+        {
+          "label": "mindless",
+          "slug": "mindless"
+        }
+      ],
+      "senseEntries": [
+        {
+          "name": "darkvision",
+          "reference": "/action/darkvision-monster-core"
+        },
+        {
+          "name": "echolocation",
+          "acuity": "precise",
+          "acuityReference": "/rule/precise-senses-rules-2406",
+          "details": "90 feet"
+        }
+      ],
+      "immunityEditor": {
+        "entries": [
+          {
+            "name": "bleed"
+          },
+          {
+            "name": "death effects",
+            "reference": "/rule/death-effects-rules-2331"
+          },
+          {
+            "name": "disease",
+            "reference": "/trait/disease"
+          },
+          {
+            "name": "doomed",
+            "reference": "/condition/doomed-player-core"
+          },
+          {
+            "name": "drained",
+            "reference": "/condition/drained-player-core"
+          },
+          {
+            "name": "fatigued",
+            "reference": "/condition/fatigued-player-core"
+          },
+          {
+            "name": "healing",
+            "reference": "/trait/healing"
+          },
+          {
+            "name": "mental",
+            "reference": "/trait/mental"
+          },
+          {
+            "name": "nonlethal attacks",
+            "reference": "/rule/nonlethal-attacks-rules-2311"
+          },
+          {
+            "name": "paralyzed",
+            "reference": "/condition/paralyzed-player-core"
+          },
+          {
+            "name": "poison",
+            "reference": "/trait/poison"
+          },
+          {
+            "name": "sickened",
+            "reference": "/condition/sickened-player-core"
+          },
+          {
+            "name": "spirit",
+            "reference": "/trait/spirit"
+          },
+          {
+            "name": "unconscious",
+            "reference": "/condition/unconscious-player-core"
+          },
+          {
+            "name": "vitality",
+            "reference": "/trait/vitality"
+          },
+          {
+            "name": "void",
+            "reference": "/trait/void"
+          }
+        ]
+      },
+      "skillsEditor": {
+        "skills": {
+          "acrobatics": 20,
+          "athletics": 18,
+          "performance": 22,
+          "stealth": 16
+        },
+        "loreSkills": []
+      },
+      "weaknessEntries": [
+        {
+          "type": "sonic",
+          "value": 10
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "construct",
+      "creature",
+      "mindless",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Monsters.aspx?ID=4966",
+        "page": 204
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "A2E9D9EE-D78F-5BC1-81F8-D9910650B74D",
+    "kind": "Creature",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Cephalophix",
+    "slug": "cephalophix-cheliax-creature-creature-4968",
+    "descr": "",
+    "data": {
+      "level": 5,
+      "rarity": "common",
+      "size": "medium",
+      "traits": [
+        "devil",
+        "fiend",
+        "unholy"
+      ],
+      "attributes": {
+        "str": 5,
+        "dex": 2,
+        "con": 3,
+        "int": 4,
+        "wis": 4,
+        "cha": 2
+      },
+      "perception": 9,
+      "ac": {
+        "value": 19,
+        "details": ""
+      },
+      "hp": {
+        "value": 95,
+        "details": ""
+      },
+      "saves": {
+        "fortitude": 15,
+        "reflex": 9,
+        "will": 12,
+        "details": ""
+      },
+      "skills": {
+        "acrobatics": 9,
+        "arcana": 13,
+        "athletics": 12,
+        "intimidation": 9,
+        "nature": 13,
+        "occultism": 13,
+        "religion": 13
+      },
+      "loreSkills": [],
+      "languages": [
+        "common",
+        "diabolic"
+      ],
+      "senses": "echolocation ([precise](/rule/precise-senses-rules-2406)) 40 feet, magic sense ([precise](/rule/precise-senses-rules-2406)) 100 feet, no vision",
+      "immunities": [
+        "visual"
+      ],
+      "weaknesses": {
+        "holy": 5
+      },
+      "resistances": {
+        "bludgeoning": 5,
+        "fire": 5,
+        "physical": 5,
+        "piercing": 5,
+        "poison": 5,
+        "slashing": 5
+      },
+      "movement": {
+        "walk": 25
+      },
+      "attacks": [
+        {
+          "name": "jaws",
+          "type": "melee",
+          "actions": "one",
+          "attack": 15,
+          "traits": [
+            "magical",
+            "unholy",
+            "versatile-s"
+          ],
+          "damage": "2d8+5 piercing plus tar vomit"
+        },
+        {
+          "name": "vomit",
+          "type": "ranged",
+          "actions": "one",
+          "attack": 13,
+          "traits": [
+            "magical",
+            "range-30-feet",
+            "spirit",
+            "unholy"
+          ],
+          "damage": "2d10+5 spirit plus tar vomit"
+        }
+      ],
+      "abilities": {
+        "interaction": [
+          {
+            "name": "Echolocation",
+            "text": "40 feet,",
+            "traits": [
+              "precise"
+            ],
+            "description": "40 feet,"
+          },
+          {
+            "name": "Magic Sense",
+            "text": "100 feet, no vision\n\n**Languages**\n[Common](/language/common), Diabolic; telepathy 100 feet\n\n**Skills**\nAcrobatics +9, Arcana +13, Athletics +12, Intimidation +9, Nature +13, Occultism +13, Religion +13\n\n**Str** +5\n\n**Dex** +2\n\n**Con** +3\n\n**Int** +4\n\n**Wis** +4\n\n**Cha** +2",
+            "traits": [
+              "precise"
+            ],
+            "description": "100 feet, no vision\n\n**Languages**\n[Common](/language/common), Diabolic; telepathy 100 feet\n\n**Skills**\nAcrobatics +9, Arcana +13, Athletics +12, Intimidation +9, Nature +13, Occultism +13, Religion +13\n\n**Str** +5\n\n**Dex** +2\n\n**Con** +3\n\n**Int** +4\n\n**Wis** +4\n\n**Cha** +2"
+          }
+        ],
+        "defensive": [
+          {
+            "name": "Hateful Counteract",
+            "text": "**Frequency** once per day; **Trigger** A creature the cephalophix perceives with a precise sense Casts a Spell; **Effect** The cephalophix attempts to counteract the triggering spell. Their counteract rank is 3, and their counteract modifier is +13. If they succeed, the triggering creature takes mental damage equal to twice the counteracted spell’s rank.",
+            "traits": [],
+            "actions": "reaction",
+            "effect": "The cephalophix attempts to counteract the triggering spell. Their counteract rank is 3, and their counteract modifier is +13. If they succeed, the triggering creature takes mental damage equal to twice the counteracted spell’s rank.",
+            "trigger": "A creature the cephalophix perceives with a precise sense Casts a Spell",
+            "triggerBeforeDescription": false,
+            "description": "**Frequency** once per day"
+          },
+          {
+            "name": "Reactive Resistance",
+            "text": "**Trigger** The cephalophix takes acid, cold, electricity, fire, sonic, or spirit damage; **Effect** The cephalophix loses any resistances they have to acid, cold, electricity, fire, sonic, or spirit damage, then gains resistance 5 to the triggering damage type. This resistance applies to the triggering damage and lasts until they use Reactive Resistance again.",
+            "traits": [],
+            "actions": "reaction",
+            "effect": "The cephalophix loses any resistances they have to acid, cold, electricity, fire, sonic, or spirit damage, then gains resistance 5 to the triggering damage type. This resistance applies to the triggering damage and lasts until they use Reactive Resistance again.",
+            "trigger": "The cephalophix takes acid, cold, electricity, fire, sonic, or spirit damage",
+            "triggerBeforeDescription": true,
+            "description": ""
+          }
+        ],
+        "offensive": [
+          {
+            "name": "Tar Vomit",
+            "text": "Creatures hit by a cephalophix’s Strikes are covered in black tar suffused with [unholy](/trait/unholy) energy. They take a –5-foot status penalty to their Speeds until the end of their next turn (or a –10-foot status penalty on a critical hit), and they must succeed at a DC 22 Will save or be stupefied 1 for the same duration (stupefied 2 on a critical failure).",
+            "traits": [
+              "unholy"
+            ],
+            "description": "Creatures hit by a cephalophix’s Strikes are covered in black tar suffused with [unholy](/trait/unholy) energy. They take a –5-foot status penalty to their Speeds until the end of their next turn (or a –10-foot status penalty on a critical hit), and they must succeed at a DC 22 Will save or be stupefied 1 for the same duration (stupefied 2 on a critical failure)."
+          },
+          {
+            "name": "Tortured Shriek",
+            "text": "The cephalophix unleashes a deafening shriek, dealing 2d10 sonic damage to all creatures in a 30-foot [cone](/rule/cone-rules-2386) with a DC 19 [basic Fortitude save](/rule/basic-saving-throws-rules-2297). Creatures that fail are also deafened until the start of the cephalophix’s next turn, or for 1 minute on a critical failure.",
+            "traits": [
+              "sonic"
+            ],
+            "actions": "two",
+            "description": "The cephalophix unleashes a deafening shriek, dealing 2d10 sonic damage to all creatures in a 30-foot [cone](/rule/cone-rules-2386) with a DC 19 [basic Fortitude save](/rule/basic-saving-throws-rules-2297). Creatures that fail are also deafened until the start of the cephalophix’s next turn, or for 1 minute on a critical failure."
+          }
+        ]
+      },
+      "recallKnowledge": {
+        "dc": 20,
+        "skills": [
+          "religion"
+        ],
+        "subjects": [
+          "fiend"
+        ],
+        "entries": [
+          {
+            "subject": "fiend",
+            "skills": [
+              "religion"
+            ]
+          }
+        ]
+      },
+      "recallKnowledgeText": "DC 20 (Religion)",
+      "languagesText": "Common, Diabolic",
+      "languagesDetails": "[Telepathy](/action/telepathy-monster-core) 100 feet",
+      "traitLinks": [
+        {
+          "label": "devil",
+          "slug": "devil"
+        },
+        {
+          "label": "fiend",
+          "slug": ""
+        },
+        {
+          "label": "unholy",
+          "slug": "unholy"
+        }
+      ],
+      "spellcasting": [
+        {
+          "name": "Divine Innate Spells",
+          "spellGroups": [
+            {
+              "label": "4th",
+              "spells": [
+                {
+                  "name": "Translocate",
+                  "rank": 4,
+                  "reference": "/spell/translocate-player-core",
+                  "atWill": true
+                }
+              ]
+            }
+          ],
+          "spellDC": 19,
+          "spellAttack": 11
+        }
+      ],
+      "rituals": {
+        "type": "Rituals",
+        "ritualGroups": [
+          {
+            "label": "1st",
+            "rituals": [
+              {
+                "name": "Diabolic Pact",
+                "rank": 1,
+                "reference": "/ritual/diabolic-pact-monster-core"
+              }
+            ]
+          }
+        ],
+        "dc": 19
+      },
+      "senseEntries": [
+        {
+          "name": "echolocation",
+          "acuity": "precise",
+          "acuityReference": "/rule/precise-senses-rules-2406",
+          "details": "40 feet"
+        },
+        {
+          "name": "magic sense",
+          "acuity": "precise",
+          "acuityReference": "/rule/precise-senses-rules-2406",
+          "details": "100 feet"
+        },
+        {
+          "name": "no vision"
+        }
+      ],
+      "immunityEditor": {
+        "entries": [
+          {
+            "name": "visual"
+          }
+        ]
+      },
+      "skillsEditor": {
+        "skills": {
+          "acrobatics": 9,
+          "arcana": 13,
+          "athletics": 12,
+          "intimidation": 9,
+          "nature": 13,
+          "occultism": 13,
+          "religion": 13
+        },
+        "loreSkills": []
+      },
+      "weaknessEntries": [
+        {
+          "type": "holy",
+          "value": 5
+        }
+      ],
+      "resistanceEntries": [
+        {
+          "type": "bludgeoning",
+          "value": 5
+        },
+        {
+          "type": "fire",
+          "value": 5
+        },
+        {
+          "type": "physical",
+          "value": 5
+        },
+        {
+          "type": "piercing",
+          "value": 5
+        },
+        {
+          "type": "poison",
+          "value": 5
+        },
+        {
+          "type": "slashing",
+          "value": 5
+        }
+      ],
+      "ritualcasting": [
+        {
+          "type": "Rituals",
+          "ritualGroups": [
+            {
+              "label": "1st",
+              "rituals": [
+                {
+                  "name": "Diabolic Pact",
+                  "rank": 1,
+                  "reference": "/ritual/diabolic-pact-monster-core"
+                }
+              ]
+            }
+          ],
+          "dc": 19
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "creature",
+      "devil",
+      "fiend",
+      "remaster",
+      "unholy"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Monsters.aspx?ID=4968",
+        "page": 206
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "1A189DE6-1891-56A4-990D-7E2007880702",
+    "kind": "Creature",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Cerberus",
+    "slug": "cerberus-cheliax-creature-creature-4967",
+    "descr": "",
+    "data": {
+      "level": 6,
+      "rarity": "common",
+      "size": "large",
+      "traits": [
+        "beast",
+        "fiend",
+        "unholy"
+      ],
+      "attributes": {
+        "str": 5,
+        "dex": 4,
+        "con": 4,
+        "int": 0,
+        "wis": 2,
+        "cha": 1
+      },
+      "perception": 17,
+      "ac": {
+        "value": 24,
+        "details": ""
+      },
+      "hp": {
+        "value": 90,
+        "details": ""
+      },
+      "saves": {
+        "fortitude": 17,
+        "reflex": 14,
+        "will": 11,
+        "details": ""
+      },
+      "skills": {
+        "acrobatics": 13,
+        "athletics": 15,
+        "intimidation": 13,
+        "stealth": 15,
+        "survival": 16
+      },
+      "loreSkills": [],
+      "languages": [
+        "diabolic"
+      ],
+      "senses": "[darkvision](/action/darkvision-monster-core), [scent](/action/scent-monster-core) ([imprecise](/rule/imprecise-senses-rules-2407)) 120 feet",
+      "immunities": [
+        "[fire](/trait/fire)"
+      ],
+      "weaknesses": {
+        "holy": 5
+      },
+      "resistances": {},
+      "movement": {
+        "walk": 30
+      },
+      "attacks": [
+        {
+          "name": "jaws",
+          "type": "melee",
+          "actions": "one",
+          "attack": 17,
+          "traits": [
+            "agile",
+            "unholy"
+          ],
+          "damage": "2d6+8 piercing plus inescapable jaws"
+        }
+      ],
+      "abilities": {
+        "interaction": [
+          {
+            "name": "Soul Scent",
+            "text": "The cerberus can Track even undead that are incorporeal or otherwise wouldn't leave a trace.",
+            "traits": [],
+            "description": "The cerberus can Track even undead that are incorporeal or otherwise wouldn't leave a trace."
+          }
+        ],
+        "defensive": [
+          {
+            "name": "Snap",
+            "text": "**Trigger** The cerberus is hit by a melee attack; **Effect** The cerberus lashes out with one of their heads, dealing 2d6 piercing damage to an enemy within their reach (DC 21 [basic Reflex save](/rule/basic-saving-throws-rules-2297)).",
+            "traits": [],
+            "actions": "reaction",
+            "effect": "The cerberus lashes out with one of their heads, dealing 2d6 piercing damage to an enemy within their reach (DC 21 [basic Reflex save](/rule/basic-saving-throws-rules-2297)).",
+            "trigger": "The cerberus is hit by a melee attack",
+            "triggerBeforeDescription": true,
+            "description": ""
+          }
+        ],
+        "offensive": [
+          {
+            "name": "Hellbound Assault",
+            "text": "The cerberus attacks a single target with all three heads, overwhelming their foe. The cerberus Strikes with their jaws. On a successful attack, the cerberus deals an additional 2d6 piercing damage. On a failure (but not a critical failure), the cerberus deals 1d6+4 piercing damage to the target. This [Strike](/action/strike-player-core) counts as two attacks toward the cerberus's multiple attack penalty.",
+            "traits": [],
+            "actions": "two",
+            "description": "The cerberus attacks a single target with all three heads, overwhelming their foe. The cerberus Strikes with their jaws. On a successful attack, the cerberus deals an additional 2d6 piercing damage. On a failure (but not a critical failure), the cerberus deals 1d6+4 piercing damage to the target. This [Strike](/action/strike-player-core) counts as two attacks toward the cerberus's multiple attack penalty."
+          },
+          {
+            "name": "Hellish Gaze",
+            "text": "The cerberus stares into the soul of their prey, striking fear into its heart. The cerberus targets up to three creatures within 30 feet that must each attempt a DC 24 Will save.\n **Critical Success** The creature is unaffected.\n **Success** The creature is frightened 1.\n **Failure** The creature is stunned 1 for 1 round and frightened 2.\n **Critical Failure** The creature is stunned 1 for 1 round and frightened 4.",
+            "traits": [
+              "divine",
+              "emotion",
+              "fear",
+              "incapacitation",
+              "mental",
+              "unholy"
+            ],
+            "actions": "two",
+            "description": "The cerberus stares into the soul of their prey, striking fear into its heart. The cerberus targets up to three creatures within 30 feet that must each attempt a DC 24 Will save.\n **Critical Success** The creature is unaffected.\n **Success** The creature is frightened 1.\n **Failure** The creature is stunned 1 for 1 round and frightened 2.\n **Critical Failure** The creature is stunned 1 for 1 round and frightened 4."
+          },
+          {
+            "name": "Inescapable Jaws",
+            "text": "A bite from the cerberus prevents creatures from escaping Hell. The target must succeed at a DC 24 Fortitude saving throw or be unable to use teleportation effects or leave the plane in any other way for 1 minute. A [holy](/trait/holy) creature takes a –2 circumstance penalty to this save. On a success, the target is temporarily immune to this curse for 24 hours.",
+            "traits": [
+              "curse",
+              "divine",
+              "unholy"
+            ],
+            "description": "A bite from the cerberus prevents creatures from escaping Hell. The target must succeed at a DC 24 Fortitude saving throw or be unable to use teleportation effects or leave the plane in any other way for 1 minute. A [holy](/trait/holy) creature takes a –2 circumstance penalty to this save. On a success, the target is temporarily immune to this curse for 24 hours."
+          }
+        ]
+      },
+      "recallKnowledge": {
+        "dc": 22,
+        "skills": [
+          "nature",
+          "religion",
+          "arcana"
+        ],
+        "subjects": [
+          "beast",
+          "fiend"
+        ],
+        "entries": [
+          {
+            "subject": "beast",
+            "skills": [
+              "arcana",
+              "nature"
+            ]
+          },
+          {
+            "subject": "fiend",
+            "skills": [
+              "religion"
+            ]
+          }
+        ]
+      },
+      "recallKnowledgeText": "DC 22 (Nature, Religion)",
+      "languagesText": "Diabolic",
+      "traitLinks": [
+        {
+          "label": "beast",
+          "slug": "beast"
+        },
+        {
+          "label": "fiend",
+          "slug": ""
+        },
+        {
+          "label": "unholy",
+          "slug": "unholy"
+        }
+      ],
+      "senseEntries": [
+        {
+          "name": "darkvision",
+          "reference": "/action/darkvision-monster-core"
+        },
+        {
+          "name": "scent",
+          "reference": "/action/scent-monster-core",
+          "acuity": "imprecise",
+          "acuityReference": "/rule/imprecise-senses-rules-2407",
+          "details": "120 feet"
+        }
+      ],
+      "immunityEditor": {
+        "entries": [
+          {
+            "name": "fire",
+            "reference": "/trait/fire"
+          }
+        ]
+      },
+      "skillsEditor": {
+        "skills": {
+          "acrobatics": 13,
+          "athletics": 15,
+          "intimidation": 13,
+          "stealth": 15,
+          "survival": 16
+        },
+        "loreSkills": []
+      },
+      "weaknessEntries": [
+        {
+          "type": "holy",
+          "value": 5
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "beast",
+      "cheliax",
+      "creature",
+      "fiend",
+      "remaster",
+      "unholy"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Monsters.aspx?ID=4967",
+        "page": 205
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "5F918357-CDE0-53B3-9A15-631C49629548",
+    "kind": "Creature",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Enfiron",
+    "slug": "enfiron-cheliax-creature-creature-4969",
+    "descr": "",
+    "data": {
+      "level": 14,
+      "rarity": "common",
+      "size": "medium",
+      "traits": [
+        "devil",
+        "fiend",
+        "unholy"
+      ],
+      "attributes": {
+        "str": 4,
+        "dex": 7,
+        "con": 3,
+        "int": 5,
+        "wis": 5,
+        "cha": 8
+      },
+      "perception": 28,
+      "ac": {
+        "value": 33,
+        "details": ""
+      },
+      "hp": {
+        "value": 225,
+        "details": ""
+      },
+      "saves": {
+        "fortitude": 23,
+        "reflex": 28,
+        "will": 26,
+        "details": "+1 status to all saves vs. magic"
+      },
+      "skills": {
+        "acrobatics": 25,
+        "athletics": 20,
+        "deception": 31,
+        "diplomacy": 31,
+        "intimidation": 28,
+        "religion": 25,
+        "stealth": 28
+      },
+      "loreSkills": [],
+      "languages": [
+        "common",
+        "diabolic"
+      ],
+      "senses": "[greater darkvision](/action/greater-darkvision-monster-core), truesight",
+      "immunities": [
+        "[fire](/trait/fire)"
+      ],
+      "weaknesses": {
+        "holy": 10
+      },
+      "resistances": {
+        "bludgeoning": 10,
+        "physical": 10,
+        "piercing": 10,
+        "poison": 10,
+        "slashing": 10
+      },
+      "movement": {
+        "walk": 40
+      },
+      "attacks": [
+        {
+          "name": "spike",
+          "type": "melee",
+          "actions": "one",
+          "attack": 29,
+          "traits": [
+            "agile",
+            "finesse",
+            "magical",
+            "unholy"
+          ],
+          "damage": "3d6+12 piercing plus enfiron venom"
+        }
+      ],
+      "abilities": {
+        "interaction": [],
+        "defensive": [
+          {
+            "name": "Silencing Stab",
+            "text": "**Trigger** A creature within the enfiron's reach speaks; **Effect** The enfiron makes a spike [Strike](/action/strike-player-core) against the triggering creature. If the enfiron is under the effects of Change Shape, the Strike deals piercing damage regardless of their appearance. If the target fails the saving throw against enfiron venom, it's afflicted at stage 2. The enfiron also attempts a Deception check, comparing the result to the Perception DCs of all creatures that can see the attack (excluding the target). On a success, that creature is unaware of the attack.",
+            "traits": [],
+            "actions": "reaction",
+            "effect": "The enfiron makes a spike [Strike](/action/strike-player-core) against the triggering creature. If the enfiron is under the effects of Change Shape, the Strike deals piercing damage regardless of their appearance. If the target fails the saving throw against enfiron venom, it's afflicted at stage 2. The enfiron also attempts a Deception check, comparing the result to the Perception DCs of all creatures that can see the attack (excluding the target). On a success, that creature is unaware of the attack.",
+            "trigger": "A creature within the enfiron's reach speaks",
+            "triggerBeforeDescription": true,
+            "description": ""
+          }
+        ],
+        "offensive": [
+          {
+            "name": "Change Shape",
+            "text": "The enfiron can take the appearance of any Small or Medium humanoid. This doesn't change their Speed or their attack and damage modifiers with their Strikes but might change the damage type their Strikes deal (typically to bludgeoning).",
+            "traits": [
+              "concentrate",
+              "divine",
+              "polymorph"
+            ],
+            "actions": "one",
+            "reference": "/action/change-shape-monster-core",
+            "description": "The enfiron can take the appearance of any Small or Medium humanoid. This doesn't change their Speed or their attack and damage modifiers with their Strikes but might change the damage type their Strikes deal (typically to bludgeoning)."
+          },
+          {
+            "name": "Enfiron Venom",
+            "text": "**Saving Throw** DC 34 Fortitude; **Maximum Duration** 6 rounds; **Stage 1** 6d6 poison damage and stupefied 1 (1 round); **Stage 2** 7d6 poison damage, stupefied 2, and unable to speak (1 round); **Stage 3** 8d6 poison damage, stupefied 2, unable to speak, and must hold its breath or suffocate (1 round)",
+            "traits": [
+              "poison"
+            ],
+            "description": "**Saving Throw** DC 34 Fortitude; **Maximum Duration** 6 rounds; **Stage 1** 6d6 poison damage and stupefied 1 (1 round); **Stage 2** 7d6 poison damage, stupefied 2, and unable to speak (1 round); **Stage 3** 8d6 poison damage, stupefied 2, unable to speak, and must hold its breath or suffocate (1 round)"
+          },
+          {
+            "name": "Hidden Wounds",
+            "text": "Any wounds the enfiron inflicts, even from spells, appear to be instantly but superficially mended, as if no violence took place against the target. A creature attempting to Treat Wounds on a victim must first disbelieve the illusion (DC 31 Perception check) or take a –2 circumstance penalty to the check. If a creature fails a check to Treat Wounds without first disbelieving the illusion, they get a critical failure instead.",
+            "traits": [
+              "divine",
+              "illusion"
+            ],
+            "description": "Any wounds the enfiron inflicts, even from spells, appear to be instantly but superficially mended, as if no violence took place against the target. A creature attempting to Treat Wounds on a victim must first disbelieve the illusion (DC 31 Perception check) or take a –2 circumstance penalty to the check. If a creature fails a check to Treat Wounds without first disbelieving the illusion, they get a critical failure instead."
+          }
+        ]
+      },
+      "recallKnowledge": {
+        "dc": 32,
+        "skills": [
+          "religion"
+        ],
+        "subjects": [
+          "fiend"
+        ],
+        "entries": [
+          {
+            "subject": "fiend",
+            "skills": [
+              "religion"
+            ]
+          }
+        ]
+      },
+      "recallKnowledgeText": "DC 32 (Religion)",
+      "languagesText": "Common, Diabolic",
+      "languagesDetails": "[Telepathy](/action/telepathy-monster-core) 100 feet, _[truespeech](/spell/truespeech-player-core)_",
+      "traitLinks": [
+        {
+          "label": "devil",
+          "slug": "devil"
+        },
+        {
+          "label": "fiend",
+          "slug": ""
+        },
+        {
+          "label": "unholy",
+          "slug": "unholy"
+        }
+      ],
+      "spellcasting": [
+        {
+          "name": "Divine Innate Spells",
+          "spellGroups": [
+            {
+              "label": "Cantrips (6th)",
+              "spells": [
+                {
+                  "name": "Bullhorn",
+                  "rank": 6,
+                  "reference": "/spell/bullhorn-player-core-2"
+                },
+                {
+                  "name": "Message",
+                  "rank": 6,
+                  "reference": "/spell/message-player-core"
+                },
+                {
+                  "name": "Haunting Hymn",
+                  "rank": 6,
+                  "reference": "/spell/haunting-hymn-player-core-2"
+                }
+              ]
+            },
+            {
+              "label": "2nd",
+              "spells": [
+                {
+                  "name": "Invisibility",
+                  "rank": 2,
+                  "reference": "/spell/invisibility-player-core"
+                },
+                {
+                  "name": "Silence",
+                  "rank": 2,
+                  "reference": "/spell/silence-player-core"
+                }
+              ]
+            },
+            {
+              "label": "3rd",
+              "spells": [
+                {
+                  "name": "Clairaudience",
+                  "rank": 3,
+                  "reference": "/spell/clairaudience-player-core",
+                  "atWill": true
+                }
+              ]
+            },
+            {
+              "label": "4th",
+              "spells": [
+                {
+                  "name": "Clairvoyance",
+                  "rank": 4,
+                  "reference": "/spell/clairvoyance-player-core"
+                },
+                {
+                  "name": "Invisibility",
+                  "rank": 4,
+                  "reference": "/spell/invisibility-player-core"
+                },
+                {
+                  "name": "Silence",
+                  "rank": 4,
+                  "reference": "/spell/silence-player-core"
+                },
+                {
+                  "name": "Suggestion",
+                  "rank": 4,
+                  "reference": "/spell/suggestion-player-core"
+                },
+                {
+                  "name": "Translocate",
+                  "rank": 4,
+                  "reference": "/spell/translocate-player-core",
+                  "atWill": true
+                }
+              ]
+            },
+            {
+              "label": "5th",
+              "spells": [
+                {
+                  "name": "Mind Probe",
+                  "rank": 5,
+                  "reference": "/spell/mind-probe-player-core",
+                  "atWill": true
+                },
+                {
+                  "name": "Subconscious Suggestion",
+                  "rank": 5,
+                  "reference": "/spell/subconscious-suggestion-player-core"
+                },
+                {
+                  "name": "Translocate",
+                  "rank": 5,
+                  "reference": "/spell/translocate-player-core"
+                }
+              ]
+            },
+            {
+              "label": "6th",
+              "spells": [
+                {
+                  "name": "Blistering Invective",
+                  "rank": 6,
+                  "reference": "/spell/blistering-invective-player-core-2"
+                },
+                {
+                  "name": "Dominate",
+                  "rank": 6,
+                  "reference": "/spell/dominate-player-core"
+                }
+              ]
+            },
+            {
+              "label": "Constant (6th)",
+              "spells": [
+                {
+                  "name": "Truesight",
+                  "rank": 6,
+                  "reference": "/spell/truesight-player-core"
+                },
+                {
+                  "name": "Truespeech",
+                  "rank": 6,
+                  "reference": "/spell/truespeech-player-core"
+                }
+              ]
+            }
+          ],
+          "spellDC": 34,
+          "spellAttack": 26
+        }
+      ],
+      "rituals": {
+        "type": "Rituals",
+        "ritualGroups": [
+          {
+            "label": "1st",
+            "rituals": [
+              {
+                "name": "Diabolic Pact",
+                "rank": 1,
+                "reference": "/ritual/diabolic-pact-monster-core"
+              }
+            ]
+          }
+        ],
+        "dc": 34
+      },
+      "senseEntries": [
+        {
+          "name": "greater darkvision",
+          "reference": "/action/greater-darkvision-monster-core"
+        },
+        {
+          "name": "truesight"
+        }
+      ],
+      "immunityEditor": {
+        "entries": [
+          {
+            "name": "fire",
+            "reference": "/trait/fire"
+          }
+        ]
+      },
+      "skillsEditor": {
+        "skills": {
+          "acrobatics": 25,
+          "athletics": 20,
+          "deception": 31,
+          "diplomacy": 31,
+          "intimidation": 28,
+          "religion": 25,
+          "stealth": 28
+        },
+        "loreSkills": []
+      },
+      "weaknessEntries": [
+        {
+          "type": "holy",
+          "value": 10
+        }
+      ],
+      "resistanceEntries": [
+        {
+          "type": "bludgeoning",
+          "value": 10
+        },
+        {
+          "type": "physical",
+          "value": 10
+        },
+        {
+          "type": "piercing",
+          "value": 10
+        },
+        {
+          "type": "poison",
+          "value": 10
+        },
+        {
+          "type": "slashing",
+          "value": 10
+        }
+      ],
+      "ritualcasting": [
+        {
+          "type": "Rituals",
+          "ritualGroups": [
+            {
+              "label": "1st",
+              "rituals": [
+                {
+                  "name": "Diabolic Pact",
+                  "rank": 1,
+                  "reference": "/ritual/diabolic-pact-monster-core"
+                }
+              ]
+            }
+          ],
+          "dc": 34
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "creature",
+      "devil",
+      "fiend",
+      "remaster",
+      "unholy"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Monsters.aspx?ID=4969",
+        "page": 207
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "71066761-4E64-577E-A97B-98D8AC69AFAE",
+    "kind": "Creature",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Erinys",
+    "slug": "erinys-cheliax-creature-creature-4971",
+    "descr": "",
+    "data": {
+      "level": 8,
+      "rarity": "common",
+      "size": "medium",
+      "traits": [
+        "fiend",
+        "unholy"
+      ],
+      "attributes": {
+        "str": 6,
+        "dex": 4,
+        "con": 4,
+        "int": 1,
+        "wis": 3,
+        "cha": 0
+      },
+      "perception": 16,
+      "ac": {
+        "value": 26,
+        "details": ""
+      },
+      "hp": {
+        "value": 135,
+        "details": ""
+      },
+      "saves": {
+        "fortitude": 14,
+        "reflex": 18,
+        "will": 16,
+        "details": "+1 status to all saves vs. magic"
+      },
+      "skills": {
+        "acrobatics": 16,
+        "athletics": 18,
+        "deception": 14,
+        "diplomacy": 14,
+        "intimidation": 16,
+        "religion": 18,
+        "stealth": 16,
+        "survival": 18
+      },
+      "loreSkills": [],
+      "languages": [
+        "chthonian",
+        "daemonic",
+        "diabolic"
+      ],
+      "senses": "[greater darkvision](/action/greater-darkvision-monster-core)",
+      "immunities": [
+        "acid",
+        "[fire](/trait/fire)"
+      ],
+      "weaknesses": {
+        "holy": 10
+      },
+      "resistances": {
+        "poison": "10"
+      },
+      "movement": {
+        "fly": 40,
+        "walk": 25
+      },
+      "attacks": [
+        {
+          "name": "scourge of snakes",
+          "type": "melee",
+          "actions": "one",
+          "attack": 20,
+          "traits": [
+            "magical",
+            "reach-10",
+            "unholy",
+            "versatile-p"
+          ],
+          "damage": "2d6+10 bludgeoning"
+        },
+        {
+          "name": "snake fangs",
+          "type": "melee",
+          "actions": "one",
+          "attack": 20,
+          "traits": [
+            "agile",
+            "magical",
+            "poison",
+            "unholy"
+          ],
+          "damage": "2d4+7 piercing plus 1d8 poison"
+        },
+        {
+          "name": "flaming gaze",
+          "type": "ranged",
+          "actions": "one",
+          "attack": 18,
+          "traits": [
+            "fire",
+            "magical",
+            "range-60-feet",
+            "unholy"
+          ],
+          "damage": "2d10+4 fire"
+        }
+      ],
+      "abilities": {
+        "interaction": [
+          {
+            "name": "Scourge of Snakes",
+            "text": "If an erinys ever drops or is disarmed of their scourge of snakes, the scourge discorporates into a tangle of fiendish vipers that immediately returns to the erinys. The erinys can reform a discorporated scourge of snakes with an [Interact](/action/interact-player-core) action, but they can never have more than one scourge of snakes at a time.",
+            "traits": [],
+            "description": "If an erinys ever drops or is disarmed of their scourge of snakes, the scourge discorporates into a tangle of fiendish vipers that immediately returns to the erinys. The erinys can reform a discorporated scourge of snakes with an [Interact](/action/interact-player-core) action, but they can never have more than one scourge of snakes at a time."
+          }
+        ],
+        "defensive": [
+          {
+            "name": "Retributive Glare",
+            "text": "**Trigger** A creature within 60 feet damages the erinys; **Effect** With a glance, the erinys burns the one that dared hurt them. The erinys makes a flaming gaze [Strike](/action/strike-player-core) against the triggering creature, dealing an additional 1d8 persistent fire damage on a critical hit. This attack doesn’t trigger reactions.",
+            "traits": [],
+            "actions": "reaction",
+            "effect": "With a glance, the erinys burns the one that dared hurt them. The erinys makes a flaming gaze [Strike](/action/strike-player-core) against the triggering creature, dealing an additional 1d8 persistent fire damage on a critical hit. This attack doesn’t trigger reactions.",
+            "trigger": "A creature within 60 feet damages the erinys",
+            "triggerBeforeDescription": true,
+            "description": ""
+          }
+        ],
+        "offensive": [
+          {
+            "name": "Frenzy of Coils",
+            "text": "**Requirements** The erinys is holding a scourge of snakes; **Effect** The erinys makes a scourge of snakes [Strike](/action/strike-player-core) against each enemy within reach. Each attack counts toward the erinys’s multiple attack penalty, but the penalty doesn’t increase until they’ve made all their attacks.",
+            "traits": [],
+            "actions": "three",
+            "effect": "The erinys makes a scourge of snakes [Strike](/action/strike-player-core) against each enemy within reach. Each attack counts toward the erinys’s multiple attack penalty, but the penalty doesn’t increase until they’ve made all their attacks.",
+            "description": "**Requirements** The erinys is holding a scourge of snakes"
+          },
+          {
+            "name": "Furious Fangs",
+            "text": "**Requirements** The erinys’s last action was a scourge of snakes [Strike](/action/strike-player-core) that dealt damage; **Effect** One of the snakes that makes up the erinys’s scourge bites at the same target as the required Strike. The target takes 3d6 poison damage (DC 26 [basic Fortitude save](/rule/basic-saving-throws-rules-2297)). On a failure, the target also becomes sickened 1 (sickened 2 on a critical failure) as they’re wracked with terrible pain.",
+            "traits": [
+              "magical",
+              "poison",
+              "unholy"
+            ],
+            "actions": "one",
+            "effect": "One of the snakes that makes up the erinys’s scourge bites at the same target as the required Strike. The target takes 3d6 poison damage (DC 26 [basic Fortitude save](/rule/basic-saving-throws-rules-2297)). On a failure, the target also becomes sickened 1 (sickened 2 on a critical failure) as they’re wracked with terrible pain.",
+            "description": "**Requirements** The erinys’s last action was a scourge of snakes [Strike](/action/strike-player-core) that dealt damage"
+          }
+        ]
+      },
+      "recallKnowledge": {
+        "dc": 24,
+        "skills": [
+          "religion"
+        ],
+        "subjects": [
+          "fiend"
+        ],
+        "entries": [
+          {
+            "subject": "fiend",
+            "skills": [
+              "religion"
+            ]
+          }
+        ]
+      },
+      "recallKnowledgeText": "DC 24 (Religion)",
+      "languagesText": "Chthonian, Daemonic, Diabolic",
+      "items": "[Breastplate](/item/breastplate-player-core)",
+      "languagesDetails": "[Telepathy](/action/telepathy-monster-core) 100 feet",
+      "traitLinks": [
+        {
+          "label": "fiend",
+          "slug": ""
+        },
+        {
+          "label": "unholy",
+          "slug": "unholy"
+        }
+      ],
+      "spellcasting": [
+        {
+          "name": "Divine Innate Spells",
+          "spellGroups": [
+            {
+              "label": "2nd",
+              "spells": [
+                {
+                  "name": "Invisibility",
+                  "rank": 2,
+                  "reference": "/spell/invisibility-player-core",
+                  "atWill": true,
+                  "details": "self only"
+                }
+              ]
+            },
+            {
+              "label": "3rd",
+              "spells": [
+                {
+                  "name": "Fear",
+                  "rank": 3,
+                  "reference": "/spell/fear-player-core"
+                }
+              ]
+            },
+            {
+              "label": "4th",
+              "spells": [
+                {
+                  "name": "Divine Wrath",
+                  "rank": 4,
+                  "reference": "/spell/divine-wrath-player-core"
+                },
+                {
+                  "name": "Translocate",
+                  "rank": 4,
+                  "reference": "/spell/translocate-player-core",
+                  "atWill": true
+                }
+              ]
+            }
+          ],
+          "spellDC": 23
+        }
+      ],
+      "senseEntries": [
+        {
+          "name": "greater darkvision",
+          "reference": "/action/greater-darkvision-monster-core"
+        }
+      ],
+      "itemEntries": [
+        {
+          "name": "Breastplate",
+          "reference": "/item/breastplate-player-core"
+        }
+      ],
+      "immunityEditor": {
+        "entries": [
+          {
+            "name": "acid"
+          },
+          {
+            "name": "fire",
+            "reference": "/trait/fire"
+          }
+        ]
+      },
+      "skillsEditor": {
+        "skills": {
+          "acrobatics": 16,
+          "athletics": 18,
+          "deception": 14,
+          "diplomacy": 14,
+          "intimidation": 16,
+          "religion": 18,
+          "stealth": 16,
+          "survival": 18
+        },
+        "loreSkills": []
+      },
+      "weaknessEntries": [
+        {
+          "type": "holy",
+          "value": 10
+        }
+      ],
+      "resistanceEntries": [
+        {
+          "type": "poison",
+          "value": "10"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "creature",
+      "fiend",
+      "remaster",
+      "unholy"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Monsters.aspx?ID=4971",
+        "page": 209
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "D40A0481-11DB-5760-8C1F-B9C5CCE5AAB5",
+    "kind": "Creature",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Living Effigy",
+    "slug": "living-effigy-cheliax-creature-creature-4974",
+    "descr": "",
+    "data": {
+      "level": 11,
+      "rarity": "uncommon",
+      "size": "huge",
+      "traits": [
+        "construct",
+        "mindless"
+      ],
+      "attributes": {
+        "str": 7,
+        "dex": 3,
+        "con": 6,
+        "int": -5,
+        "wis": 0,
+        "cha": -5
+      },
+      "perception": 15,
+      "ac": {
+        "value": 30,
+        "details": ""
+      },
+      "hp": {
+        "value": 195,
+        "details": ""
+      },
+      "saves": {
+        "fortitude": 24,
+        "reflex": 21,
+        "will": 18,
+        "details": ""
+      },
+      "skills": {
+        "athletics": 21,
+        "stealth": 24
+      },
+      "loreSkills": [],
+      "languages": [],
+      "senses": "[darkvision](/action/darkvision-monster-core)",
+      "immunities": [
+        "bleed",
+        "[death effects](/rule/death-effects-rules-2331)",
+        "[disease](/trait/disease)",
+        "[doomed](/condition/doomed-player-core)",
+        "[drained](/condition/drained-player-core)",
+        "[fatigued](/condition/fatigued-player-core)",
+        "[healing](/trait/healing)",
+        "[mental](/trait/mental)",
+        "nonlethal",
+        "[Nonlethal Attacks](/rule/nonlethal-attacks-rules-2311)",
+        "[paralyzed](/condition/paralyzed-player-core)",
+        "[poison](/trait/poison)",
+        "[sickened](/condition/sickened-player-core)",
+        "[spirit](/trait/spirit)",
+        "[unconscious](/condition/unconscious-player-core)",
+        "[vitality](/trait/vitality)",
+        "[void](/trait/void)"
+      ],
+      "weaknesses": {
+        "fire": 10
+      },
+      "resistances": {
+        "bludgeoning": 10,
+        "cold": 10,
+        "electricity": 10,
+        "physical": 10,
+        "piercing": 10,
+        "slashing": 10
+      },
+      "movement": {
+        "burrow": 20,
+        "walk": 25
+      },
+      "attacks": [
+        {
+          "name": "gnarled branch",
+          "type": "melee",
+          "actions": "one",
+          "attack": 24,
+          "traits": [
+            "magical",
+            "reach-20"
+          ],
+          "damage": "2d8+13 bludgeoning plus Grab"
+        }
+      ],
+      "abilities": {
+        "interaction": [
+          {
+            "name": "Grove Guardian",
+            "text": "The living effigy can’t leave the confines of the grove in which it was created.",
+            "traits": [],
+            "description": "The living effigy can’t leave the confines of the grove in which it was created."
+          }
+        ],
+        "defensive": [
+          {
+            "name": "Ensnaring Vines",
+            "text": "30 feet. Twisted vines lash around the effigy, hampering its opponents. Spaces within the aura are difficult terrain. A creature that ends its turn in the area must succeed at a DC 30 Fortitude save or treat squares in the area as greater difficult terrain instead until the end of its next turn. The effigy can activate or deactivate this aura using a single action, which has the [concentrate](/trait/concentrate) trait.",
+            "traits": [
+              "aura",
+              "primal"
+            ],
+            "description": "30 feet. Twisted vines lash around the effigy, hampering its opponents. Spaces within the aura are difficult terrain. A creature that ends its turn in the area must succeed at a DC 30 Fortitude save or treat squares in the area as greater difficult terrain instead until the end of its next turn. The effigy can activate or deactivate this aura using a single action, which has the [concentrate](/trait/concentrate) trait."
+          }
+        ],
+        "offensive": [
+          {
+            "name": "Constricting Roots",
+            "text": "The effigy deals 3d6 bludgeoning damage (DC 30 [basic Fortitude save](/rule/basic-saving-throws-rules-2297)) to up to five creatures [grabbed](/condition/grabbed-player-core) or restrained by it, in a space of its _wall of thorns_, or prevented from flying by its _earthbind_.",
+            "traits": [],
+            "actions": "one",
+            "description": "The effigy deals 3d6 bludgeoning damage (DC 30 [basic Fortitude save](/rule/basic-saving-throws-rules-2297)) to up to five creatures [grabbed](/condition/grabbed-player-core) or restrained by it, in a space of its _wall of thorns_, or prevented from flying by its _earthbind_."
+          },
+          {
+            "name": "Earth Glide",
+            "text": "The effigy can [Burrow](/action/burrow-player-core) through any earthen matter, including rock. When it does so, it moves at its full [burrow Speed](/rule/burrow-speed-rules-2348), leaving no tunnels or signs of its passing.",
+            "traits": [],
+            "description": "The effigy can [Burrow](/action/burrow-player-core) through any earthen matter, including rock. When it does so, it moves at its full [burrow Speed](/rule/burrow-speed-rules-2348), leaving no tunnels or signs of its passing."
+          },
+          {
+            "name": "Forest Passage",
+            "text": "The effigy ignores difficult terrain caused by plants and fungi, such as bushes, vines, and undergrowth.",
+            "traits": [],
+            "description": "The effigy ignores difficult terrain caused by plants and fungi, such as bushes, vines, and undergrowth."
+          },
+          {
+            "name": "Hidden Avalanche",
+            "text": "The effigy plunges through the ground, forcefully expelling rocks and other debris along its path. The effigy Burrows twice. Any creature that's adjacent to it during this movement takes 4d10 bludgeoning damage (DC 30 [basic Fortitude save](/rule/basic-saving-throws-rules-2297)). On a critical failure, the creature is also knocked prone. A creature can only take this damage once per turn.",
+            "traits": [],
+            "actions": "three",
+            "description": "The effigy plunges through the ground, forcefully expelling rocks and other debris along its path. The effigy Burrows twice. Any creature that's adjacent to it during this movement takes 4d10 bludgeoning damage (DC 30 [basic Fortitude save](/rule/basic-saving-throws-rules-2297)). On a critical failure, the creature is also knocked prone. A creature can only take this damage once per turn."
+          }
+        ]
+      },
+      "recallKnowledge": {
+        "dc": 30,
+        "skills": [
+          "arcana",
+          "crafting"
+        ],
+        "subjects": [
+          "construct"
+        ],
+        "entries": [
+          {
+            "subject": "construct",
+            "skills": [
+              "arcana",
+              "crafting"
+            ]
+          }
+        ]
+      },
+      "recallKnowledgeText": "DC 30 (Arcana)",
+      "languagesText": "",
+      "traitLinks": [
+        {
+          "label": "construct",
+          "slug": "construct"
+        },
+        {
+          "label": "mindless",
+          "slug": "mindless"
+        }
+      ],
+      "spellcasting": [
+        {
+          "name": "Primal Innate Spells",
+          "spellGroups": [
+            {
+              "label": "3rd",
+              "spells": [
+                {
+                  "name": "Earthbind",
+                  "rank": 3,
+                  "reference": "/spell/earthbind-player-core",
+                  "atWill": true
+                }
+              ]
+            },
+            {
+              "label": "5th",
+              "spells": [
+                {
+                  "name": "Wall of Thorns",
+                  "rank": 5,
+                  "reference": "/spell/wall-of-thorns-player-core",
+                  "details": "×2"
+                }
+              ]
+            }
+          ],
+          "spellDC": 30
+        }
+      ],
+      "senseEntries": [
+        {
+          "name": "darkvision",
+          "reference": "/action/darkvision-monster-core"
+        }
+      ],
+      "immunityEditor": {
+        "entries": [
+          {
+            "name": "bleed"
+          },
+          {
+            "name": "death effects",
+            "reference": "/rule/death-effects-rules-2331"
+          },
+          {
+            "name": "disease",
+            "reference": "/trait/disease"
+          },
+          {
+            "name": "doomed",
+            "reference": "/condition/doomed-player-core"
+          },
+          {
+            "name": "drained",
+            "reference": "/condition/drained-player-core"
+          },
+          {
+            "name": "fatigued",
+            "reference": "/condition/fatigued-player-core"
+          },
+          {
+            "name": "healing",
+            "reference": "/trait/healing"
+          },
+          {
+            "name": "mental",
+            "reference": "/trait/mental"
+          },
+          {
+            "name": "nonlethal"
+          },
+          {
+            "name": "Nonlethal Attacks",
+            "reference": "/rule/nonlethal-attacks-rules-2311"
+          },
+          {
+            "name": "paralyzed",
+            "reference": "/condition/paralyzed-player-core"
+          },
+          {
+            "name": "poison",
+            "reference": "/trait/poison"
+          },
+          {
+            "name": "sickened",
+            "reference": "/condition/sickened-player-core"
+          },
+          {
+            "name": "spirit",
+            "reference": "/trait/spirit"
+          },
+          {
+            "name": "unconscious",
+            "reference": "/condition/unconscious-player-core"
+          },
+          {
+            "name": "vitality",
+            "reference": "/trait/vitality"
+          },
+          {
+            "name": "void",
+            "reference": "/trait/void"
+          }
+        ]
+      },
+      "skillsEditor": {
+        "skills": {
+          "athletics": 21,
+          "stealth": 24
+        },
+        "loreSkills": []
+      },
+      "weaknessEntries": [
+        {
+          "type": "fire",
+          "value": 10
+        }
+      ],
+      "resistanceEntries": [
+        {
+          "type": "bludgeoning",
+          "value": 10
+        },
+        {
+          "type": "cold",
+          "value": 10
+        },
+        {
+          "type": "electricity",
+          "value": 10
+        },
+        {
+          "type": "physical",
+          "value": 10
+        },
+        {
+          "type": "piercing",
+          "value": 10
+        },
+        {
+          "type": "slashing",
+          "value": 10
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "construct",
+      "creature",
+      "mindless",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Monsters.aspx?ID=4974",
+        "page": 212
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "A368A740-0D81-5B3F-A65A-370941C3C9C0",
+    "kind": "Creature",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Munagola",
+    "slug": "munagola-cheliax-creature-creature-4970",
+    "descr": "",
+    "data": {
+      "level": 11,
+      "rarity": "common",
+      "size": "medium",
+      "traits": [
+        "devil",
+        "fiend",
+        "unholy"
+      ],
+      "attributes": {
+        "str": 7,
+        "dex": 6,
+        "con": 6,
+        "int": 3,
+        "wis": 5,
+        "cha": 6
+      },
+      "perception": 24,
+      "ac": {
+        "value": 30,
+        "details": ""
+      },
+      "hp": {
+        "value": 195,
+        "details": ""
+      },
+      "saves": {
+        "fortitude": 23,
+        "reflex": 21,
+        "will": 19,
+        "details": "+1 status to all saves vs. magic"
+      },
+      "skills": {
+        "acrobatics": 23,
+        "athletics": 22,
+        "intimidation": 21,
+        "religion": 18,
+        "stealth": 21
+      },
+      "loreSkills": [],
+      "languages": [
+        "common",
+        "diabolic",
+        "draconic",
+        "empyrean"
+      ],
+      "senses": "[greater darkvision](/action/greater-darkvision-monster-core)",
+      "immunities": [
+        "[fire](/trait/fire)"
+      ],
+      "weaknesses": {
+        "holy": 10
+      },
+      "resistances": {
+        "bludgeoning": 10,
+        "physical": 10,
+        "piercing": 10,
+        "slashing": 10
+      },
+      "movement": {
+        "fly": 40,
+        "walk": 30
+      },
+      "attacks": [
+        {
+          "name": "flaming greataxe",
+          "type": "melee",
+          "actions": "one",
+          "attack": 24,
+          "traits": [
+            "fire",
+            "magical",
+            "sweep",
+            "unholy"
+          ],
+          "damage": "2d12+11 slashing plus 1d6 fire and 1d6 spirit"
+        },
+        {
+          "name": "horn",
+          "type": "melee",
+          "actions": "one",
+          "attack": 23,
+          "traits": [
+            "agile",
+            "magical",
+            "unholy"
+          ],
+          "damage": "2d8+11 piercing plus 1d6 spirit"
+        },
+        {
+          "name": "flaming composite longbow",
+          "type": "ranged",
+          "actions": "one",
+          "attack": 23,
+          "traits": [
+            "deadly-d10",
+            "fire",
+            "magical",
+            "propulsive",
+            "range-increment-100",
+            "reload-0",
+            "unholy",
+            "volley-30"
+          ],
+          "damage": "2d8+7 piercing plus 1d6 fire and 1d6 spirit"
+        }
+      ],
+      "abilities": {
+        "interaction": [],
+        "defensive": [
+          {
+            "name": "No Escape",
+            "text": "**Trigger** A foe within reach moves away from the munagola; **Effect** The munagola Strides or Flies up to their Speed, following the retreating foe and keeping it in reach until the foe stops moving or the munagola has moved their full Speed.",
+            "traits": [],
+            "actions": "reaction",
+            "effect": "The munagola Strides or Flies up to their Speed, following the retreating foe and keeping it in reach until the foe stops moving or the munagola has moved their full Speed.",
+            "trigger": "A foe within reach moves away from the munagola",
+            "triggerBeforeDescription": true,
+            "description": ""
+          }
+        ],
+        "offensive": [
+          {
+            "name": "Felling Assault",
+            "text": "When a munagola hits with a melee [Strike](/action/strike-player-core), they gain Improved Knockdown on all subsequent melee Strikes against that target until the end of the munagola's turn.",
+            "traits": [],
+            "description": "When a munagola hits with a melee [Strike](/action/strike-player-core), they gain Improved Knockdown on all subsequent melee Strikes against that target until the end of the munagola's turn."
+          },
+          {
+            "name": "Flames of Fury",
+            "text": "Any weapon a munagola holds gains the effects of a _[flaming](/item/flaming-gm-core)_ rune while they hold it.",
+            "traits": [],
+            "description": "Any weapon a munagola holds gains the effects of a _[flaming](/item/flaming-gm-core)_ rune while they hold it."
+          },
+          {
+            "name": "Flight Commander",
+            "text": "The munagola directs aerial maneuvers, granting themself and [unholy](/trait/unholy) allies with fly Speeds within 30 feet a +20-foot status bonus to their fly Speeds for 1 round.",
+            "traits": [
+              "auditory",
+              "linguistic"
+            ],
+            "actions": "one",
+            "description": "The munagola directs aerial maneuvers, granting themself and [unholy](/trait/unholy) allies with fly Speeds within 30 feet a +20-foot status bonus to their fly Speeds for 1 round."
+          },
+          {
+            "name": "Sudden Dive",
+            "text": "The munagola Flies twice. If they end their flight at a lower elevation than they started and within melee reach of at least one enemy, they can make a melee [Strike](/action/strike-player-core) against that enemy, gaining a +1 circumstance bonus to the Strike's attack roll.",
+            "traits": [],
+            "actions": "two",
+            "description": "The munagola Flies twice. If they end their flight at a lower elevation than they started and within melee reach of at least one enemy, they can make a melee [Strike](/action/strike-player-core) against that enemy, gaining a +1 circumstance bonus to the Strike's attack roll."
+          }
+        ]
+      },
+      "recallKnowledge": {
+        "dc": 28,
+        "skills": [
+          "religion"
+        ],
+        "subjects": [
+          "fiend"
+        ],
+        "entries": [
+          {
+            "subject": "fiend",
+            "skills": [
+              "religion"
+            ]
+          }
+        ]
+      },
+      "recallKnowledgeText": "DC 28 (Religion)",
+      "languagesText": "Common, Diabolic, Draconic, Empyrean",
+      "items": "[+1 breastplate](/item/breastplate-player-core), +1 striking composite longbow, +1 striking greataxe",
+      "languagesDetails": "[Telepathy](/action/telepathy-monster-core) 100 feet",
+      "traitLinks": [
+        {
+          "label": "devil",
+          "slug": "devil"
+        },
+        {
+          "label": "fiend",
+          "slug": ""
+        },
+        {
+          "label": "unholy",
+          "slug": "unholy"
+        }
+      ],
+      "spellcasting": [
+        {
+          "name": "Divine Innate Spells",
+          "spellGroups": [
+            {
+              "label": "4th",
+              "spells": [
+                {
+                  "name": "Translocate",
+                  "rank": 4,
+                  "reference": "/spell/translocate-player-core",
+                  "atWill": true
+                }
+              ]
+            },
+            {
+              "label": "5th",
+              "spells": [
+                {
+                  "name": "Translocate",
+                  "rank": 5,
+                  "reference": "/spell/translocate-player-core"
+                }
+              ]
+            }
+          ],
+          "spellDC": 27
+        }
+      ],
+      "rituals": {
+        "type": "Rituals",
+        "ritualGroups": [
+          {
+            "label": "1st",
+            "rituals": [
+              {
+                "name": "Diabolic Pact",
+                "rank": 1,
+                "reference": "/ritual/diabolic-pact-monster-core"
+              }
+            ]
+          }
+        ],
+        "dc": 27
+      },
+      "senseEntries": [
+        {
+          "name": "greater darkvision",
+          "reference": "/action/greater-darkvision-monster-core"
+        }
+      ],
+      "itemEntries": [
+        {
+          "name": "+1 breastplate",
+          "reference": "/item/breastplate-player-core"
+        },
+        {
+          "name": "+1 striking composite longbow"
+        },
+        {
+          "name": "+1 striking greataxe"
+        }
+      ],
+      "immunityEditor": {
+        "entries": [
+          {
+            "name": "fire",
+            "reference": "/trait/fire"
+          }
+        ]
+      },
+      "skillsEditor": {
+        "skills": {
+          "acrobatics": 23,
+          "athletics": 22,
+          "intimidation": 21,
+          "religion": 18,
+          "stealth": 21
+        },
+        "loreSkills": []
+      },
+      "weaknessEntries": [
+        {
+          "type": "holy",
+          "value": 10
+        }
+      ],
+      "resistanceEntries": [
+        {
+          "type": "bludgeoning",
+          "value": 10
+        },
+        {
+          "type": "physical",
+          "value": 10
+        },
+        {
+          "type": "piercing",
+          "value": 10
+        },
+        {
+          "type": "slashing",
+          "value": 10
+        }
+      ],
+      "ritualcasting": [
+        {
+          "type": "Rituals",
+          "ritualGroups": [
+            {
+              "label": "1st",
+              "rituals": [
+                {
+                  "name": "Diabolic Pact",
+                  "rank": 1,
+                  "reference": "/ritual/diabolic-pact-monster-core"
+                }
+              ]
+            }
+          ],
+          "dc": 27
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "creature",
+      "devil",
+      "fiend",
+      "remaster",
+      "unholy"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Monsters.aspx?ID=4970",
+        "page": 208
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "E42A82AE-4835-5110-B9FA-E870F169F69E",
+    "kind": "Creature",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Shadowbound Mare",
+    "slug": "shadowbound-mare-cheliax-creature-creature-4975",
+    "descr": "",
+    "data": {
+      "level": 4,
+      "rarity": "common",
+      "size": "large",
+      "traits": [
+        "animal",
+        "shadow"
+      ],
+      "attributes": {
+        "str": 5,
+        "dex": 3,
+        "con": 3,
+        "int": -4,
+        "wis": 2,
+        "cha": -1
+      },
+      "perception": 11,
+      "ac": {
+        "value": 20,
+        "details": ""
+      },
+      "hp": {
+        "value": 60,
+        "details": ""
+      },
+      "saves": {
+        "fortitude": 12,
+        "reflex": 11,
+        "will": 8,
+        "details": ""
+      },
+      "skills": {
+        "acrobatics": 10,
+        "athletics": 12,
+        "stealth": 10
+      },
+      "loreSkills": [],
+      "languages": [],
+      "senses": "[darkvision](/action/darkvision-monster-core)",
+      "immunities": [
+        "bleed",
+        "[paralyzed](/condition/paralyzed-player-core)"
+      ],
+      "weaknesses": {},
+      "resistances": {
+        "bludgeoning": 5,
+        "physical": 5,
+        "piercing": 5,
+        "slashing": 5
+      },
+      "movement": {
+        "walk": 40
+      },
+      "attacks": [
+        {
+          "name": "hoof",
+          "type": "melee",
+          "actions": "one",
+          "attack": 12,
+          "traits": [],
+          "damage": "2d8+5 bludgeoning"
+        }
+      ],
+      "abilities": {
+        "interaction": [],
+        "defensive": [
+          {
+            "name": "Buck",
+            "text": "DC 20",
+            "traits": [],
+            "actions": "reaction",
+            "reference": "/action/buck-monster-core",
+            "description": "DC 20"
+          },
+          {
+            "name": "Light Vulnerability",
+            "text": "Attacks against the shadowbound mare are treated as magical if made by a creature that's in magical light or with an object that's in magical light (such as from the _[light](/spell/light-player-core)_ spell).",
+            "traits": [],
+            "description": "Attacks against the shadowbound mare are treated as magical if made by a creature that's in magical light or with an object that's in magical light (such as from the _[light](/spell/light-player-core)_ spell)."
+          }
+        ],
+        "offensive": [
+          {
+            "name": "Gallop",
+            "text": "The shadowbound mare Strides twice. It has a +10-foot circumstance bonus to its Speed during these Strides.",
+            "traits": [],
+            "actions": "two",
+            "description": "The shadowbound mare Strides twice. It has a +10-foot circumstance bonus to its Speed during these Strides."
+          },
+          {
+            "name": "Shadow Form",
+            "text": "A shadowbound mare can assume a shadowy form. In this state, the creature gains the [incorporeal](/trait/incorporeal) trait. It has resistance 10 to all damage (except force, _ghost touch_, spirit, or vitality; double resistance vs. non-magical), is immune to precision damage, and can't use any actions with the attack or [manipulate](/trait/manipulate) trait. It has a [fly Speed](/rule/fly-speed-rules-2350) of 15 feet and can slip through tiny cracks. The shadowbound creature can Dismiss this effect to become solid again, but if it does so in an area of bright light, it's stunned 1 for 1 round.",
+            "traits": [
+              "concentrate",
+              "polymorph",
+              "shadow"
+            ],
+            "actions": "three",
+            "description": "A shadowbound mare can assume a shadowy form. In this state, the creature gains the [incorporeal](/trait/incorporeal) trait. It has resistance 10 to all damage (except force, _ghost touch_, spirit, or vitality; double resistance vs. non-magical), is immune to precision damage, and can't use any actions with the attack or [manipulate](/trait/manipulate) trait. It has a [fly Speed](/rule/fly-speed-rules-2350) of 15 feet and can slip through tiny cracks. The shadowbound creature can Dismiss this effect to become solid again, but if it does so in an area of bright light, it's stunned 1 for 1 round."
+          },
+          {
+            "name": "Shadow Touch",
+            "text": "The creature's Strikes affect incorporeal creatures with the effects of a _ghost touch_\t property rune.",
+            "traits": [],
+            "description": "The creature's Strikes affect incorporeal creatures with the effects of a _ghost touch_\t property rune."
+          },
+          {
+            "name": "Trample",
+            "text": "Medium or smaller, hoof, DC 20",
+            "traits": [],
+            "actions": "three",
+            "reference": "/action/trample-monster-core",
+            "description": "Medium or smaller, hoof, DC 20"
+          }
+        ]
+      },
+      "recallKnowledge": {
+        "dc": 19,
+        "skills": [
+          "nature"
+        ],
+        "subjects": [
+          "animal"
+        ],
+        "entries": [
+          {
+            "subject": "animal",
+            "skills": [
+              "nature"
+            ]
+          }
+        ]
+      },
+      "recallKnowledgeText": "DC 19 (Nature)",
+      "languagesText": "",
+      "traitLinks": [
+        {
+          "label": "animal",
+          "slug": "animal"
+        },
+        {
+          "label": "shadow",
+          "slug": ""
+        }
+      ],
+      "senseEntries": [
+        {
+          "name": "darkvision",
+          "reference": "/action/darkvision-monster-core"
+        }
+      ],
+      "immunityEditor": {
+        "entries": [
+          {
+            "name": "bleed"
+          },
+          {
+            "name": "paralyzed",
+            "reference": "/condition/paralyzed-player-core"
+          }
+        ]
+      },
+      "skillsEditor": {
+        "skills": {
+          "acrobatics": 10,
+          "athletics": 12,
+          "stealth": 10
+        },
+        "loreSkills": []
+      },
+      "resistanceEntries": [
+        {
+          "type": "bludgeoning",
+          "value": 5
+        },
+        {
+          "type": "physical",
+          "value": 5
+        },
+        {
+          "type": "piercing",
+          "value": 5
+        },
+        {
+          "type": "slashing",
+          "value": 5
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "animal",
+      "cheliax",
+      "creature",
+      "remaster",
+      "shadow"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Monsters.aspx?ID=4975",
+        "page": 213
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "66E0710E-8A7E-500F-A2C8-D9A4114B604F",
+    "kind": "Creature",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Strix Hunter",
+    "slug": "strix-hunter-cheliax-creature-creature-4976",
+    "descr": "",
+    "data": {
+      "level": 6,
+      "rarity": "uncommon",
+      "size": "medium",
+      "traits": [
+        "humanoid",
+        "strix"
+      ],
+      "attributes": {
+        "str": 4,
+        "dex": 5,
+        "con": 2,
+        "int": 0,
+        "wis": 2,
+        "cha": 0
+      },
+      "perception": 17,
+      "ac": {
+        "value": 24,
+        "details": ""
+      },
+      "hp": {
+        "value": 80,
+        "details": ""
+      },
+      "saves": {
+        "fortitude": 11,
+        "reflex": 17,
+        "will": 13,
+        "details": ""
+      },
+      "skills": {
+        "acrobatics": 15,
+        "athletics": 13,
+        "diplomacy": 10,
+        "intimidation": 13,
+        "nature": 13,
+        "performance": 10,
+        "survival": 15
+      },
+      "loreSkills": [],
+      "languages": [
+        "common",
+        "diabolic",
+        "strix"
+      ],
+      "senses": "[low-light vision](/action/low-light-vision-monster-core)",
+      "immunities": [],
+      "weaknesses": {},
+      "resistances": {},
+      "movement": {
+        "fly": 25,
+        "walk": 25
+      },
+      "attacks": [
+        {
+          "name": "talon",
+          "type": "melee",
+          "actions": "one",
+          "attack": 16,
+          "traits": [
+            "agile",
+            "finesse"
+          ],
+          "damage": "1d4+8 slashing"
+        },
+        {
+          "name": "shortsword",
+          "type": "melee",
+          "actions": "one",
+          "attack": 16,
+          "traits": [
+            "agile",
+            "finesse",
+            "versatile-s"
+          ],
+          "damage": "1d6+8 piercing"
+        },
+        {
+          "name": "shortbow",
+          "type": "ranged",
+          "actions": "one",
+          "attack": 17,
+          "traits": [
+            "deadly-d10",
+            "magical",
+            "range-increment-60",
+            "reload-0"
+          ],
+          "damage": "1d6+4 piercing"
+        }
+      ],
+      "abilities": {
+        "interaction": [],
+        "defensive": [],
+        "offensive": [
+          {
+            "name": "Darting Swap",
+            "text": "The strix hunter Strides or Flies once, then Interacts to swap weapons.",
+            "traits": [],
+            "actions": "one",
+            "description": "The strix hunter Strides or Flies once, then Interacts to swap weapons."
+          },
+          {
+            "name": "Intimidating Dive",
+            "text": "The strix hunter Flies downward up to twice their Speed and then makes a [Strike](/action/strike-player-core). If the Strike hits and the hunter moved at least 20 feet downward, the hunter attempts to Demoralize the target.",
+            "traits": [],
+            "actions": "three",
+            "description": "The strix hunter Flies downward up to twice their Speed and then makes a [Strike](/action/strike-player-core). If the Strike hits and the hunter moved at least 20 feet downward, the hunter attempts to Demoralize the target."
+          },
+          {
+            "name": "Singing Shot",
+            "text": "**Requirements** The hunter is holding a ranged weapon and their prey is within their first range increment; **Effect** The strix hunter sings out, calling for a tandem attack. The strix hunter makes a ranged [Strike](/action/strike-player-core) against their prey, and a single ally within 30 feet can use their reaction to make a Strike against the same target. If both attacks hit, the target is off-guard until the start of the hunter’s next turn.",
+            "traits": [
+              "auditory"
+            ],
+            "actions": "two",
+            "effect": "The strix hunter sings out, calling for a tandem attack. The strix hunter makes a ranged [Strike](/action/strike-player-core) against their prey, and a single ally within 30 feet can use their reaction to make a Strike against the same target. If both attacks hit, the target is off-guard until the start of the hunter’s next turn.",
+            "description": "**Requirements** The hunter is holding a ranged weapon and their prey is within their first range increment"
+          },
+          {
+            "name": "Stalk Prey",
+            "text": "The strix hunter designates a single creature they can see and hear, or one they’re Tracking, as their prey. The hunter gains a +2 circumstance bonus to Perception checks to [Seek](/action/seek-player-core) the prey and to Survival checks to Track the prey. The first time the hunter hits their prey in a round, they deal an additional 1d8 precision damage. These effects last until the hunter uses Stalk Prey again.",
+            "traits": [
+              "concentrate"
+            ],
+            "actions": "one",
+            "description": "The strix hunter designates a single creature they can see and hear, or one they’re Tracking, as their prey. The hunter gains a +2 circumstance bonus to Perception checks to [Seek](/action/seek-player-core) the prey and to Survival checks to Track the prey. The first time the hunter hits their prey in a round, they deal an additional 1d8 precision damage. These effects last until the hunter uses Stalk Prey again."
+          }
+        ]
+      },
+      "recallKnowledge": {
+        "dc": 24,
+        "skills": [
+          "society"
+        ],
+        "subjects": [
+          "humanoid"
+        ],
+        "entries": [
+          {
+            "subject": "humanoid",
+            "skills": [
+              "society"
+            ]
+          }
+        ]
+      },
+      "recallKnowledgeText": "DC 24 (Society)",
+      "languagesText": "Common, Diabolic, Strix",
+      "items": "[Leather Armor](/item/leather-armor-player-core), [+1 shortbow](/item/shortbow-player-core) (20 arrows), [Shortsword](/item/shortsword-player-core)",
+      "traitLinks": [
+        {
+          "label": "humanoid",
+          "slug": "humanoid"
+        },
+        {
+          "label": "strix",
+          "slug": "strix"
+        }
+      ],
+      "senseEntries": [
+        {
+          "name": "low-light vision",
+          "reference": "/action/low-light-vision-monster-core"
+        }
+      ],
+      "itemEntries": [
+        {
+          "name": "Leather Armor",
+          "reference": "/item/leather-armor-player-core"
+        },
+        {
+          "name": "+1 shortbow",
+          "reference": "/item/shortbow-player-core",
+          "details": "(20 arrows)"
+        },
+        {
+          "name": "Shortsword",
+          "reference": "/item/shortsword-player-core"
+        }
+      ],
+      "skillsEditor": {
+        "skills": {
+          "acrobatics": 15,
+          "athletics": 13,
+          "diplomacy": 10,
+          "intimidation": 13,
+          "nature": 13,
+          "performance": 10,
+          "survival": 15
+        },
+        "loreSkills": []
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "creature",
+      "humanoid",
+      "remaster",
+      "strix"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Monsters.aspx?ID=4976",
+        "page": 214
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "043526CD-0233-52C5-A62C-955DB9159FB6",
+    "kind": "Creature",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Yzobu",
+    "slug": "yzobu-cheliax-creature-creature-4979",
+    "descr": "",
+    "data": {
+      "level": 1,
+      "rarity": "common",
+      "size": "large",
+      "traits": [
+        "animal"
+      ],
+      "attributes": {
+        "str": 4,
+        "dex": 3,
+        "con": 4,
+        "int": -5,
+        "wis": 1,
+        "cha": 2
+      },
+      "perception": 6,
+      "ac": {
+        "value": 15,
+        "details": ""
+      },
+      "hp": {
+        "value": 25,
+        "details": ""
+      },
+      "saves": {
+        "fortitude": 9,
+        "reflex": 6,
+        "will": 4,
+        "details": ""
+      },
+      "skills": {
+        "athletics": 7,
+        "intimidation": 5,
+        "survival": 4
+      },
+      "loreSkills": [],
+      "languages": [],
+      "senses": "[low-light vision](/action/low-light-vision-monster-core), [scent](/action/scent-monster-core) ([imprecise](/rule/imprecise-senses-rules-2407)) 30 feet",
+      "immunities": [],
+      "weaknesses": {},
+      "resistances": {},
+      "movement": {
+        "walk": 30
+      },
+      "attacks": [
+        {
+          "name": "horn",
+          "type": "melee",
+          "actions": "one",
+          "attack": 7,
+          "traits": [],
+          "damage": "1d6+4 piercing"
+        },
+        {
+          "name": "hoof",
+          "type": "melee",
+          "actions": "one",
+          "attack": 7,
+          "traits": [
+            "agile"
+          ],
+          "damage": "1d4+4 bludgeoning"
+        }
+      ],
+      "abilities": {
+        "interaction": [],
+        "defensive": [
+          {
+            "name": "Pungent Aura",
+            "text": "10 feet. Creatures other than yzobus or hobgoblins that enter or start their turn in the yzobu’s aura must succeed at a DC 17 Fortitude save or become sickened 1 (sickened 2 on a critical failure). A creature that succeeds at its save or recovers from being sickened is temporarily immune to all yzobus’ auras for 1 minute.",
+            "traits": [
+              "aura",
+              "olfactory"
+            ],
+            "description": "10 feet. Creatures other than yzobus or hobgoblins that enter or start their turn in the yzobu’s aura must succeed at a DC 17 Fortitude save or become sickened 1 (sickened 2 on a critical failure). A creature that succeeds at its save or recovers from being sickened is temporarily immune to all yzobus’ auras for 1 minute."
+          },
+          {
+            "name": "Bucking Blow",
+            "text": "**Trigger** A creature ends its turn flanking the yzobu; **Effect** The yzobu makes a hoof [Strike](/action/strike-player-core) against the triggering creature.",
+            "traits": [],
+            "actions": "reaction",
+            "effect": "The yzobu makes a hoof [Strike](/action/strike-player-core) against the triggering creature.",
+            "trigger": "A creature ends its turn flanking the yzobu",
+            "triggerBeforeDescription": true,
+            "description": ""
+          }
+        ],
+        "offensive": [
+          {
+            "name": "Trample",
+            "text": "Medium or smaller, hoof, DC 14",
+            "traits": [],
+            "actions": "three",
+            "reference": "/action/trample-monster-core",
+            "description": "Medium or smaller, hoof, DC 14"
+          }
+        ]
+      },
+      "recallKnowledge": {
+        "dc": 15,
+        "skills": [
+          "nature"
+        ],
+        "subjects": [
+          "animal"
+        ],
+        "entries": [
+          {
+            "subject": "animal",
+            "skills": [
+              "nature"
+            ]
+          }
+        ]
+      },
+      "recallKnowledgeText": "DC 15 (Nature)",
+      "languagesText": "",
+      "traitLinks": [
+        {
+          "label": "animal",
+          "slug": "animal"
+        }
+      ],
+      "senseEntries": [
+        {
+          "name": "low-light vision",
+          "reference": "/action/low-light-vision-monster-core"
+        },
+        {
+          "name": "scent",
+          "reference": "/action/scent-monster-core",
+          "acuity": "imprecise",
+          "acuityReference": "/rule/imprecise-senses-rules-2407",
+          "details": "30 feet"
+        }
+      ],
+      "skillsEditor": {
+        "skills": {
+          "athletics": 7,
+          "intimidation": 5,
+          "survival": 4
+        },
+        "loreSkills": []
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "animal",
+      "cheliax",
+      "creature",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Monsters.aspx?ID=4979",
+        "page": 217
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  }
+]

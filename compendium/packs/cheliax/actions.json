@@ -1,0 +1,258 @@
+[
+  {
+    "id": "695F94FB-F49D-5540-B02A-260995EC5CB7",
+    "kind": "Action",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Bellowing Croak",
+    "slug": "bellowing-croak-cheliax-action-action-4540",
+    "descr": "**Frequency** once per day\n\nYour regal toad lets loose an ear-bleeding croak. All creatures in a 15-foot [emanation](/rule/emanation-rules-2387) take 1d6 sonic damage for every 2 levels the toad has (basic Fortitude save). This uses a trained DC using the regal toad’s Constitution modifier or an expert DC if the toad is specialized.",
+    "data": {
+      "rarity": "common",
+      "traits": [
+        "auditory",
+        "sonic"
+      ],
+      "category": "action",
+      "frequency": "once per day",
+      "requirements": "",
+      "trigger": "",
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "auditory",
+          "slug": "auditory"
+        },
+        {
+          "label": "sonic",
+          "slug": "sonic"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "action",
+      "auditory",
+      "cheliax",
+      "remaster",
+      "sonic"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Actions.aspx?ID=4540",
+        "page": 201
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "EA1FE009-181E-5F6D-BD14-C53F0CCC4FA4",
+    "kind": "Action",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Bucking Trample",
+    "slug": "bucking-trample-cheliax-action-action-4542",
+    "descr": "---\n\nThe yzobu Strides up to its Speed. During this movement, it can Strike up to two times. Each of these Strikes can be made at any point during its movement, but they must be made against different targets.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "category": "action",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "actions": "two",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "action",
+      "cheliax",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Actions.aspx?ID=4542",
+        "page": 201
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "5C35634D-CC96-5980-BA01-AE8AC9AE0F01",
+    "kind": "Action",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Regurgitate Soil",
+    "slug": "regurgitate-soil-cheliax-action-action-4539",
+    "descr": "**Frequency** once per hour\n\nYour knurled worm violently regurgitates a 30-foot [cone](/rule/cone-rules-2386) of dirt and soil, dealing 1d6 bludgeoning damage for every 2 levels the worm has to all creatures in the area (basic Reflex save). This uses a trained DC using the worm’s Constitution modifier or an expert DC if the worm is specialized.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "category": "action",
+      "frequency": "once per hour",
+      "requirements": "",
+      "trigger": "",
+      "actions": "two",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "action",
+      "cheliax",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Actions.aspx?ID=4539",
+        "page": 201
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "4C80FE26-A564-5E76-93A1-9A1D9510D4F5",
+    "kind": "Action",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Slobbering Bite",
+    "slug": "slobbering-bite-cheliax-action-action-4538",
+    "descr": "---\n\nYour goblin dog makes a jaws Strike. If the Strike hits, the target is covered in viscous saliva and can't use reactions until it [Interacts](/action/interact-player-core) to wipe away the drool.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "category": "action",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "actions": "two",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "action",
+      "cheliax",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Actions.aspx?ID=4538",
+        "page": 201
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "2B096D49-3F47-5FC5-8D48-2AF40A8C5ECC",
+    "kind": "Action",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Swing the Censer",
+    "slug": "swing-the-censer-cheliax-action-action-4516",
+    "descr": "**Frequency** once per 10 minutes\n\n**Requirements** You are holding your censer implement.\n\nYou swing your censer in a wide arc, causing the smoke it issues to thicken. Until the start of your next turn, creatures within the smoke are [concealed](/condition/concealed-player-core), and all creatures outside the smoke are concealed to those within it.",
+    "data": {
+      "rarity": "common",
+      "traits": [
+        "manipulate"
+      ],
+      "category": "action",
+      "frequency": "once per 10 minutes",
+      "requirements": "You are holding your censer implement.",
+      "trigger": "",
+      "actions": "one",
+      "traitLinks": [
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "action",
+      "cheliax",
+      "manipulate",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Actions.aspx?ID=4516",
+        "page": 200
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "537FAF5F-7835-534D-8869-9BA956EC4F08",
+    "kind": "Action",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Unsettling Stridulation",
+    "slug": "unsettling-stridulation-cheliax-action-action-4541",
+    "descr": "---\n\nThe Thorngrip shuffler rubs its legs together, creating a dissonant creak. It attempts to [Demoralize](/action/demoralize-player-core) a creature within 30 feet; this attempt gains the [auditory](/trait/auditory) trait, and the shuffler doesn't take a penalty to the check for not sharing a language with the target. While frightened by this ability, the target is [off-guard](/condition/off-guard-player-core) to your Thorngrip shuffler.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "category": "action",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "actions": "one",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "action",
+      "cheliax",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Actions.aspx?ID=4541",
+        "page": 201
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  }
+]

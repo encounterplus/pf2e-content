@@ -1,0 +1,170 @@
+[
+  {
+    "id": "10DEFEEF-30F5-5173-B227-06BE79B1CC74",
+    "kind": "Vehicle",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Sea Fort",
+    "slug": "sea-fort-cheliax-vehicle-vehicle-152",
+    "descr": "",
+    "data": {
+      "level": 10,
+      "rarity": "rare",
+      "traits": [
+        "magical"
+      ],
+      "size": "gargantuan",
+      "price": "3,500 gp",
+      "space": {
+        "long": 150,
+        "wide": 25,
+        "high": 30
+      },
+      "crew": "1 pilot, 8 crew",
+      "passengers": "10",
+      "pilotingCheck": "Arcana (DC 29) or Sailing Lore (DC 27)",
+      "speed": "swim 15 feet (magical)",
+      "ac": {
+        "value": 26,
+        "details": ""
+      },
+      "hp": {
+        "value": 180,
+        "details": "",
+        "bt": 90
+      },
+      "hardness": 15,
+      "fortitude": 10,
+      "collisionDC": 27,
+      "collisionDamage": "7d10",
+      "abilities": [
+        {
+          "name": "Extend Blockade",
+          "actions": "three",
+          "traits": [],
+          "text": "The pilot deploys steel walls that extend from the hull of the ship by 50 feet in each direction, increasing its length to 250 feet. The _sea fort_ can Extend Blockade only while its swim Speed is 0, and Extend Blockade can't be active at the same time as Raise Ramparts."
+        },
+        {
+          "name": "Raise Ramparts",
+          "actions": "three",
+          "traits": [],
+          "text": "The pilot deploys magnetized steel walls that extend from the _sea fort's_ sides, increasing its height to 60 feet. The ramparts have an AC of 20, Hardness 10, and 80 HP (BT 40). Thanks to the magnetic runes, metal projectiles fired at the _sea fort_ strike the ramparts first and can't damage the ship itself until they're broken. The _sea fort_ can Raise Ramparts only while its swim Speed is 0, and Raise Ramparts can't be active at the same time as Extended Blockade. If the ramparts are destroyed, Raise Ramparts can't be used until they're repaired."
+        }
+      ],
+      "immunities": [
+        "object immunities"
+      ],
+      "traitLinks": [
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "magical",
+      "remaster",
+      "vehicle"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Vehicles.aspx?ID=152",
+        "page": 105
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "1D753CA4-7610-5D3B-9E69-9F502F5DF8B8",
+    "kind": "Vehicle",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Shadow Chaser",
+    "slug": "shadow-chaser-cheliax-vehicle-vehicle-153",
+    "descr": "",
+    "data": {
+      "level": 6,
+      "rarity": "rare",
+      "traits": [
+        "magical"
+      ],
+      "size": "huge",
+      "price": "900 gp",
+      "space": {
+        "long": 60,
+        "wide": 10,
+        "high": 10
+      },
+      "crew": "1 pilot, 4 crew",
+      "passengers": "4",
+      "pilotingCheck": "Arcana (DC 24), Sailing Lore (DC 22), or Stealth (DC 24)",
+      "speed": "swim 40 feet (magical)",
+      "ac": {
+        "value": 18,
+        "details": ""
+      },
+      "hp": {
+        "value": 80,
+        "details": "",
+        "bt": 40
+      },
+      "hardness": 10,
+      "fortitude": 13,
+      "collisionDC": 22,
+      "collisionDamage": "4d10",
+      "abilities": [
+        {
+          "name": "Air Bubble",
+          "actions": "two",
+          "traits": [],
+          "text": "**Frequency** once per hour; **Effect** The pilot activates runes that generate an air bubble around the ship for 10 minutes. The thickened air allows creatures on board to breathe while the _shadow chaser_ is Submerged and deflects projectiles, granting the vehicle a +2 circumstance bonus to AC against physical ranged attacks."
+        },
+        {
+          "name": "Submerge",
+          "actions": "three",
+          "traits": [],
+          "text": "The shadow chaser sinks 20 feet below the water's surface, becoming concealed to all creatures and objects on the surface. This activity can be used again to return to the surface, and if the vehicle is below another creature or object, the contact is treated as a collision."
+        }
+      ],
+      "immunities": [
+        "object immunities"
+      ],
+      "traitLinks": [
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "magical",
+      "remaster",
+      "vehicle"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Vehicles.aspx?ID=153",
+        "page": 105
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  }
+]

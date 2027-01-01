@@ -1,0 +1,252 @@
+[
+  {
+    "id": "9BEB9B37-DA58-5729-9CEB-91B32BA8F524",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Censer",
+    "slug": "censer-cheliax-implement-implement-26",
+    "descr": "A stink torch is a censer that emits smoke but no light.\n\n## Initiate Benefit\n\nWhile you hold your censer, it billows smoke that obscures creatures within the area. You can light or extinguish your censer with a thought once each turn as a free action, which has the [concentrate](/trait/concentrate) trait. The smoke fills a 10-foot emanation, and all creatures take a –1 circumstance penalty to Perception checks and ranged attack rolls against creatures within the smoke. In addition, you gain the [Swing the Censer](/action/swing-the-censer-cheliax-action-action-4516) action.\n\n## Adept Benefit\n\nYou can will the smoke from your censer to expand and contract. When you light your censer, you can choose the size of the smoke emanation: 10 feet, 15 feet, or 20 feet. In addition, the first time each round an enemy Casts a Spell or takes a [linguistic](/trait/linguistic) action while within the emanation, they possibly choke on the smoke. They must attempt a Fortitude saving throw against your class DC or become [sickened](/condition/sickened-player-core) 1 (sickened 2 on a critical failure). The target of your Exploit Vulnerability takes a –1 status penalty to this save. This is an [inhaled](/trait/inhaled) [poison](/trait/poison) effect.\n\n## Intensify Benefit\n\nThe incense within your censer is particularly dangerous to your targets. When you successfully Strike the target of your Exploit Vulnerability while it is within your smoke cloud, the creature takes 1d6 [persistent poison damage](/condition/persistent-damage-player-core) (or 2d6 on a critical hit).\n\n## Paragon Benefit\n\nThe odor of the incense within your censer smells overwhelmingly foul to your enemies. Any enemy within your smoke cloud who retches in an attempt to recover from the sickened condition must roll the save twice and take the worse result; this is a [misfortune](/trait/misfortune) effect. In addition, Swing the Censer's frequency becomes once per round, and any creature who fails its saving throw against your censer's adept benefit is [slowed](/condition/slowed-player-core) 1 for as long as it its sickened.",
+    "data": {
+      "type": "other",
+      "category": "Thaumaturge Implement",
+      "breadcrumbs": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "implement",
+      "remaster",
+      "thaumaturge-implement"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Implements.aspx?ID=26",
+        "page": 200
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "E83A151E-EFFC-576F-BFF2-19ABAF096AA4",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Goblin Dog",
+    "slug": "goblin-dog-cheliax-animal-companion-animal-companion-132",
+    "descr": "**Size** Medium\n\n**Melee**\n**Single Action**\njaws,\n**Damage** 1d6 piercing\n\n**Str** +3\n\n**Dex** +2\n\n**Con** +2\n\n**Int** -4\n\n**Wis** +1\n\n**Cha** +0\n\n**Hit Points** 6\n\n**Skill** Stealth\n\n**Senses** Normal\n\n**Speed** 40 feet\n\n**Special** mount; when a goblin dog becomes a mature animal companion, you can choose for it to remain Medium\n\n**Support Benefit** Your goblin dog scratches itself, spreading itchy dander. Until the start of your next turn, if you hit and deal damage to a creature within your goblin dog’s reach, the creature is [sickened](/condition/sickened-player-core) 1 until the start of your next turn or until it [Interacts](/action/interact-player-core) to brush off the dander.\n\n**Advanced Maneuver** [Slobbering Bite](/action/slobbering-bite-cheliax-action-action-4538)",
+    "data": {
+      "type": "other",
+      "category": "Animal Companion",
+      "breadcrumbs": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "animal",
+      "animal-companion",
+      "cheliax",
+      "minion",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/AnimalCompanions.aspx?ID=132",
+        "page": 200
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "996CAAF1-893B-5C0A-B570-6EAA11A047A4",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Knurled Worm",
+    "slug": "knurled-worm-cheliax-animal-companion-animal-companion-133",
+    "descr": "**Size** Small\n\n**Melee**\n**Single Action**\nbody,\n**Damage** 1d8 bludgeoning\n\n**Melee**\n**Single Action**\njaws ([Agile](/trait/agile)),\n**Damage** 1d6 slashing\n\n**Str** +3\n\n**Dex** +1\n\n**Con** +2\n\n**Int** -4\n\n**Wis** +1\n\n**Cha** +1\n\n**Hit Points** 8\n\n**Skill** Survival\n\n**Senses** Normal\n\n**Speed** 20 feet\n\n**Support Benefit** Your knurled worm secretes a slippery slime. Until the start of your next turn, if you hit and deal damage to a creature within your knurled worm’s reach, the first square the creature moves into after taking that damage is [difficult terrain](/rule/difficult-terrain-rules-2366).\n\n**Advanced Maneuver** [Regurgitate Soil](/action/regurgitate-soil-cheliax-action-action-4539)",
+    "data": {
+      "type": "other",
+      "category": "Animal Companion",
+      "breadcrumbs": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "animal",
+      "animal-companion",
+      "cheliax",
+      "minion",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/AnimalCompanions.aspx?ID=133",
+        "page": 201
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "82F90E92-8955-52A9-B050-785EBADAC7F9",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Regal Toad",
+    "slug": "regal-toad-cheliax-animal-companion-animal-companion-134",
+    "descr": "**Size** Small\n\n**Melee**\n**Single Action**\ntongue ([Agile](/trait/agile), reach 10 feet),\n**Damage** 1d6 bludgeoning\n\n**Str** +2\n\n**Dex** +2\n\n**Con** +3\n\n**Int** -4\n\n**Wis** +1\n\n**Cha** +0\n\n**Hit Points** 8\n\n**Skill** Survival\n\n**Senses** Normal\n\n**Speed** 10 feet\n\n**Support Benefit** Your regal toad puffs itself up like a balloon. Until the start of your next turn, your regal toad provides [cover](/rule/cover-rules-2372) as though it were Huge (this is usually standard cover for Medium creatures). It still occupies the same space.\n\n**Advanced Maneuver** [Bellowing Croak](/action/bellowing-croak-cheliax-action-action-4540)",
+    "data": {
+      "type": "other",
+      "category": "Animal Companion",
+      "breadcrumbs": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "animal",
+      "animal-companion",
+      "cheliax",
+      "minion",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/AnimalCompanions.aspx?ID=134",
+        "page": 201
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "B3301B95-15D1-5A83-8295-CEDBFB3637CD",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "School of Shadow Veils",
+    "slug": "school-of-shadow-veils-cheliax-arcane-school-arcane-school-36",
+    "descr": "**Curriculum**\n- Cantrips:\n[Figment](/spell/figment-player-core), [Frostbite](/spell/frostbite-player-core)\n- 1st:\n[Disguise Magic](/spell/disguise-magic-player-core), [Gloom Mantle](/spell/gloom-mantle-cheliax-spell-spell-2948), [Illusory Object](/spell/illusory-object-player-core)\n- 2nd:\n[Darkness](/spell/darkness-player-core), [Illusory Creature](/spell/illusory-creature-player-core)\n- 3rd:\n[Shadow Projectile](/spell/shadow-projectile-impossible-magic-spell-spell-2812), [Shared Invisibility](/spell/shared-invisibility-player-core-2)\n- 4th:\n[Liminal Doorway](/spell/liminal-doorway-player-core), [Mirage](/spell/mirage-player-core)\n- 5th:\n[Shadow Blast](/spell/shadow-blast-player-core), [Slither](/spell/slither-player-core)\n- 6th:\n[Mislead](/spell/mislead-player-core), [Phantasmal Calamity](/spell/phantasmal-calamity-player-core)\n- 7th:\n[Mask of Terror](/spell/mask-of-terror-player-core), [Shadow Form](/spell/shadow-form-cheliax-spell-spell-2949)\n- 8th:\n[Disappearance](/spell/disappearance-player-core)\n- 9th:\n[Phantasmagoria](/spell/phantasmagoria-player-core)\n\n**School Spells**\n- Initial: [The Night Is Mine](/spell/the-night-is-mine-cheliax-spell-spell-2950)\n- Advanced: [Tenebrous Freedom](/spell/tenebrous-freedom-cheliax-spell-spell-2951)",
+    "data": {
+      "type": "other",
+      "category": "Wizard Arcane School",
+      "breadcrumbs": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "arcane-school",
+      "cheliax",
+      "remaster",
+      "wizard-arcane-school"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/ArcaneSchools.aspx?ID=36",
+        "page": 152
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "E510CDF0-4A5D-5A85-B4C8-46FF3BE4DDAD",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Thorngrip Shuffler",
+    "slug": "thorngrip-shuffler-cheliax-animal-companion-animal-companion-135",
+    "descr": "**Access** You are a bugbear.\n\n**Size** Small\n\n**Melee**\n**Single Action**\nbarbs ([Finesse](/trait/finesse)),\n**Damage** 1d6 piercing\n\n**Str** +1\n\n**Dex** +3\n\n**Con** +2\n\n**Int** -4\n\n**Wis** +1\n\n**Cha** +1\n\n**Hit Points** 6\n\n**Skill** Intimidation\n\n**Senses** Normal\n\n**Speed** 30 feet\n\n**Support Benefit** Your Thorngrip shuffler convulses, readying its barbs to snag prey. Until the start of your next turn, your Strikes that damage a creature in the shuffler's reach also hook that creature. A creature remains hooked until the start of your next turn. If a hooked creature within the shuffler's reach takes an action with the [move](/trait/move) trait other than [Step](/action/step-player-core), that creature takes 1d6 piercing damage. If your Thorngrip shuffler is nimble or savage, the damage increases to 2d6. A creature takes this damage only once per round.\n\n**Advanced Maneuver** [Unsettling Stridulation](/action/unsettling-stridulation-cheliax-action-action-4541)",
+    "data": {
+      "type": "other",
+      "category": "Animal Companion",
+      "breadcrumbs": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "animal-companion",
+      "cheliax",
+      "minion",
+      "plant",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/AnimalCompanions.aspx?ID=135",
+        "page": 201
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "6FCF03FB-39E7-573C-B5FE-0D7D9E103D2F",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Yzobu",
+    "slug": "yzobu-cheliax-animal-companion-animal-companion-136",
+    "descr": "**Size** Medium\n\n**Melee**\n**Single Action**\nhorn,\n**Damage** 1d8 piercing\n\n**Melee**\n**Single Action**\nhoof ([Agile](/trait/agile)),\n**Damage** 1d6 bludgeoning\n\n**Str** +3\n\n**Dex** +2\n\n**Con** +2\n\n**Int** -4\n\n**Wis** +1\n\n**Cha** +0\n\n**Hit Points** 6\n\n**Skill** Intimidation\n\n**Senses** Normal\n\n**Speed** 30 feet\n\n**Special** mount\n\n**Support Benefit** Your yzobu releases a foul odor. Until the start of your next turn, if you hit and deal damage to a creature within your yzobu's reach, the creature is [sickened](/condition/sickened-player-core) 1. This sickened condition ends automatically after 1 round, without the creature needing to retch.\n\n**Advanced Maneuver** [Bucking Trample](/action/bucking-trample-cheliax-action-action-4542)",
+    "data": {
+      "type": "other",
+      "category": "Animal Companion",
+      "breadcrumbs": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "animal",
+      "animal-companion",
+      "cheliax",
+      "minion",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/AnimalCompanions.aspx?ID=136",
+        "page": 201
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  }
+]
