@@ -24,8 +24,8 @@ from eplus_dev import validate_form_definition  # noqa: E402
 
 
 REPO = Path(__file__).resolve().parents[1]
-EXPECTED_AREA_SPELLS = 286
-EXPECTED_CONFIGURED = 263
+EXPECTED_AREA_SPELLS = 287
+EXPECTED_CONFIGURED = 264
 EXPECTED_SKIPPED = 23
 
 PILOT_SPELLS = {
@@ -35,6 +35,7 @@ PILOT_SPELLS = {
     "lightning-bolt-player-core": ("120-foot line", "line", 120),
     "hellfire-plume-player-core-2": ("10-foot cylinder", "cylinder", 10),
     "spout-player-core-2": ("5-foot cube", "cube", 5),
+    "tricks-and-treats-feybound-spell-spell-2959": ("10-foot emanation", "sphere", 10),
 }
 
 
@@ -196,7 +197,7 @@ process.stdout.write(JSON.stringify(fixtures));
         cwd=SYSTEM, text=True, capture_output=True, check=True,
     )
     assert json.loads(migrated.stdout) == converted, "native migration and builder disagree"
-    assert manual_reminders == 544, f"unexpected manual reminder count: {manual_reminders}"
+    assert manual_reminders == 555, f"unexpected manual reminder count: {manual_reminders}"
     # A missing or empty expiry type cannot turn a manual marker into a timer,
     # even when switching a GM-authored timed spell to manual leaves an amount.
     for original, result in zip(fixtures, converted):

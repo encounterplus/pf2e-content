@@ -1,0 +1,522 @@
+[
+  {
+    "id": "2833B1DB-F5B2-5B5E-8A44-B2847A1B2466",
+    "kind": "Action",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Dragonfly Swoop",
+    "slug": "dragonfly-swoop-feybound-action-action-4544",
+    "descr": "---\n\nThe giant dragonfly [Flies](/action/fly-player-core) and makes a mandible Strike at any point during its movement.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "category": "action",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "actions": "two",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "action",
+      "feybound",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Actions.aspx?ID=4544",
+        "page": 24
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "ED241C9C-9C95-5851-B1B6-9F9C62ED6E35",
+    "kind": "Action",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Echoing Call",
+    "slug": "echoing-call-feybound-action-action-4546",
+    "descr": "**Frequency** once per day\n\nYour voice or music echoes farther than others. If your next action has the [auditory](/trait/auditory) trait, increase its range by 30 feet.",
+    "data": {
+      "rarity": "common",
+      "traits": [
+        "concentrate"
+      ],
+      "category": "action",
+      "frequency": "once per day",
+      "requirements": "",
+      "trigger": "",
+      "actions": "free",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "action",
+      "concentrate",
+      "feybound",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Actions.aspx?ID=4546",
+        "page": 65
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "6107D9CF-0FC3-59A3-8BE1-36B1DAFF7BB9",
+    "kind": "Action",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Green Thumb",
+    "slug": "green-thumb-feybound-action-action-4554",
+    "descr": "**Frequency** once per day\n\nYou touch an adjacent plant, causing it to grow rapidly and flower. Petals and spores fill the air around you, causing you to become [concealed](/condition/concealed-player-core) until the start of your next turn. As the nature of this effect still leaves your location obvious, you can't use this concealment to [Hide](/action/hide-player-core) or [Sneak](/action/sneak-player-core).",
+    "data": {
+      "rarity": "common",
+      "traits": [
+        "plant",
+        "primal"
+      ],
+      "category": "action",
+      "frequency": "once per day",
+      "requirements": "",
+      "trigger": "",
+      "actions": "one",
+      "traitLinks": [
+        {
+          "label": "plant",
+          "slug": "plant"
+        },
+        {
+          "label": "primal",
+          "slug": "primal"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "action",
+      "feybound",
+      "plant",
+      "primal",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Actions.aspx?ID=4554",
+        "page": 89
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "2CD7DB6A-99C4-531C-8E73-51BC82645876",
+    "kind": "Action",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Gremlin Lice",
+    "slug": "gremlin-lice-feybound-action-action-4547",
+    "descr": "**Trigger** A creature touches you, such as by hitting you with an unarmed attack, successfully [Grappling](/action/grapple-player-core) you, or using a touch-range spell against you\n\nSome of the lice infesting you jump to your attacker. The triggering creature must succeed at a Reflex save against the higher of your class DC or spell DC or become [stupefied](/condition/stupefied-player-core) 1 as lice distract it (stupefied 2 on a critical failure). The creature can use an [Interact](/action/interact-player-core) action to scratch itself to suppress the stupefied condition from the lice for 1 round. The infestation ends after 24 hours or if the creature is fully submerged in water or exposed to a severe cold environment, whichever happens first.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "category": "action",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "A creature touches you, such as by hitting you with an unarmed attack, successfully Grappling you, or using a touch-range spell against you",
+      "actions": "reaction",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "action",
+      "feybound",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Actions.aspx?ID=4547",
+        "page": 70
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "75F53BB0-F61F-51F3-85D9-0C67DF185620",
+    "kind": "Action",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Hilarious Insult",
+    "slug": "hilarious-insult-feybound-action-action-4548",
+    "descr": "**Frequency** once per day\n\nYou attempt to [Demoralize](/action/demoralize-player-core) a creature. If you succeed, the target spends the first action on its next turn with the [confused](/condition/confused-player-core) condition. If you critically succeed, the creature is instead confused until the end of its next turn.",
+    "data": {
+      "rarity": "common",
+      "traits": [
+        "incapacitation",
+        "linguistic"
+      ],
+      "category": "action",
+      "frequency": "once per day",
+      "requirements": "",
+      "trigger": "",
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "incapacitation",
+          "slug": "incapacitation"
+        },
+        {
+          "label": "linguistic",
+          "slug": "linguistic"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "action",
+      "feybound",
+      "incapacitation",
+      "linguistic",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Actions.aspx?ID=4548",
+        "page": 82
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "99E3E7D9-266E-5694-B344-B1F9203801A5",
+    "kind": "Action",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Invigorating Nobility",
+    "slug": "invigorating-nobility-feybound-action-action-4545",
+    "descr": "---\n\nThe unicorn touches their horn to the virtuous fallen, bringing them away from death's brink. The unicorn heals an adjacent creature an amount of Hit Points equal to your 2d8 + your level. If the target is [prone](/condition/prone-player-core), it can [Stand](/action/stand-player-core) as a free action. The creature then becomes immune to Invigorating Nobility for 10 minutes.",
+    "data": {
+      "rarity": "common",
+      "traits": [
+        "healing",
+        "manipulate",
+        "vitality",
+        "primal"
+      ],
+      "category": "action",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "actions": "one",
+      "traitLinks": [
+        {
+          "label": "healing",
+          "slug": "healing"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "vitality",
+          "slug": "vitality"
+        },
+        {
+          "label": "primal",
+          "slug": "primal"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "action",
+      "feybound",
+      "healing",
+      "manipulate",
+      "vitality",
+      "primal",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Actions.aspx?ID=4545",
+        "page": 24
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "68FFC027-EAF8-52A4-99CA-0D65F0AD2593",
+    "kind": "Action",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Invoke Blessing",
+    "slug": "invoke-blessing-feybound-action-action-4553",
+    "descr": "**Frequency** once per day\n\n**Trigger** You’re about to attempt a saving throw\n\nYou silently request the blessing of your fairy godparent, and they use their magic to twist fate in your favor. Roll your check twice and take the better result.",
+    "data": {
+      "rarity": "common",
+      "traits": [
+        "fortune",
+        "occult"
+      ],
+      "category": "action",
+      "frequency": "once per day",
+      "requirements": "",
+      "trigger": "You’re about to attempt a saving throw",
+      "actions": "reaction",
+      "traitLinks": [
+        {
+          "label": "fortune",
+          "slug": "fortune"
+        },
+        {
+          "label": "occult",
+          "slug": "occult"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "action",
+      "feybound",
+      "fortune",
+      "occult",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Actions.aspx?ID=4553",
+        "page": 88
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "45D18677-2126-5DF3-A3E4-F5DC80837939",
+    "kind": "Action",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Unluck",
+    "slug": "unluck-feybound-action-action-4549",
+    "descr": "**Frequency** once per day\n\nYou impose some distinct bad luck on everyone around you. Each creature except for animals, gremlins, and kholos in a 10-foot emanation must attempt a Will saving throw against the higher of your class DC or spell DC. If the creature fails, it must roll twice and take the worse result on the next check it attempts within the next minute.",
+    "data": {
+      "rarity": "common",
+      "traits": [
+        "mental",
+        "misfortune",
+        "primal"
+      ],
+      "category": "action",
+      "frequency": "once per day",
+      "requirements": "",
+      "trigger": "",
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "mental",
+          "slug": "mental"
+        },
+        {
+          "label": "misfortune",
+          "slug": "misfortune"
+        },
+        {
+          "label": "primal",
+          "slug": "primal"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "action",
+      "feybound",
+      "mental",
+      "misfortune",
+      "primal",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Actions.aspx?ID=4549",
+        "page": 71
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "A4744148-E520-5447-970B-64A5C4AA881D",
+    "kind": "Action",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Witticism",
+    "slug": "witticism-feybound-action-action-4550",
+    "descr": "**Frequency** once per hour\n\nYou make a cutting comment about a foe, making it difficult for them to concentrate. Attempt a Performance check against the Will DC of a creature within 30 feet. On a success, that creature is [stupefied](/condition/stupefied-player-core) 1 until the end of its next turn or until it damages you, whichever comes first.",
+    "data": {
+      "rarity": "common",
+      "traits": [
+        "auditory",
+        "emotion",
+        "linguistic",
+        "mental"
+      ],
+      "category": "action",
+      "frequency": "once per hour",
+      "requirements": "",
+      "trigger": "",
+      "actions": "one",
+      "traitLinks": [
+        {
+          "label": "auditory",
+          "slug": "auditory"
+        },
+        {
+          "label": "emotion",
+          "slug": "emotion"
+        },
+        {
+          "label": "linguistic",
+          "slug": "linguistic"
+        },
+        {
+          "label": "mental",
+          "slug": "mental"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "action",
+      "auditory",
+      "emotion",
+      "feybound",
+      "linguistic",
+      "mental",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Actions.aspx?ID=4550",
+        "page": 82
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "9FE1A454-B277-58A8-A191-6D56B1D0A0AB",
+    "kind": "Action",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Worrying Doom",
+    "slug": "worrying-doom-feybound-action-action-4543",
+    "descr": "---\n\nThe cu sith tears into a creature they have [grabbed](/condition/grabbed-player-core) or [restrained](/condition/restrained-player-core), dragging it closer to its demise. The creature becomes [frightened](/condition/frightened-player-core) 1 and can't reduce its frightened condition below 1 until the beginning of your next turn.",
+    "data": {
+      "rarity": "common",
+      "traits": [
+        "flourish"
+      ],
+      "category": "action",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "actions": "one",
+      "traitLinks": [
+        {
+          "label": "flourish",
+          "slug": "flourish"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "action",
+      "feybound",
+      "flourish",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Actions.aspx?ID=4543",
+        "page": 24
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  }
+]

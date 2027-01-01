@@ -1,0 +1,172 @@
+[
+  {
+    "id": "8684B7CB-B0A7-593C-92BC-2C76062DEB33",
+    "kind": "Background",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Green Touched",
+    "slug": "green-touched-feybound-background-background-703",
+    "descr": "Choose two attribute boosts. One must be to Strength\nor Wisdom, and one is a free attribute boost.\n\nYou're trained in the Nature skill, and the Herbology Lore skill. You gain the [Green Thumb](/action/green-thumb-feybound-action-action-4554) action.",
+    "data": {
+      "rarity": "rare",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "background",
+      "feybound",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Backgrounds.aspx?ID=703",
+        "page": 89
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "C6BE0440-B103-5B41-8AA1-2DDB4B592F93",
+    "kind": "Background",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Lost Performer",
+    "slug": "lost-performer-feybound-background-background-705",
+    "descr": "Choose two attribute boosts. One must be to Intelligence\nor Charisma, and one is a free attribute boost.\n\nYou're trained in the Performance skill, and the Fey Lore skill. You gain the [Fascinating Performance](/feat/fascinating-performance-player-core) skill feat.",
+    "data": {
+      "rarity": "uncommon",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "background",
+      "feybound",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Backgrounds.aspx?ID=705",
+        "page": 89
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "01A2A284-8A4C-593B-93C3-F8FE2421051A",
+    "kind": "Background",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Star-Browed",
+    "slug": "star-browed-feybound-background-background-707",
+    "descr": "Choose two attribute boosts. One must be to Wisdom\nor Charisma, and one is a free attribute boost.\n\nYou're trained in the Occultism skill, and the Fey Lore skill. Once per day, you can cast [_revealing light_](/spell/revealing-light-player-core) as an occult innate spell.",
+    "data": {
+      "rarity": "rare",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "background",
+      "feybound",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Backgrounds.aspx?ID=707",
+        "page": 89
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "8E6A1EDF-1D35-592E-AB5A-DB708A2AC26C",
+    "kind": "Background",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "The Godchild",
+    "slug": "the-godchild-feybound-background-background-702",
+    "descr": "Choose two attribute boosts. One must be to Wisdom\nor Charisma, and one is a free attribute boost.\n\nYou're trained in the Occultism skill, and the Astrology Lore skill. You also gain the Invoke Blessing reaction.",
+    "data": {
+      "rarity": "rare",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "background",
+      "feybound",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Backgrounds.aspx?ID=702",
+        "page": 88
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "9AFB5965-209A-50C5-80AD-C70E46DCC1DC",
+    "kind": "Background",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "The Hunted",
+    "slug": "the-hunted-feybound-background-background-704",
+    "descr": "Choose two attribute boosts. Each boost has to be to **Dexterity**, **Constitution**, or **Wisdom**.\n\nYou''re trained in both the Stealth and Survival skills. You gain your choice of either the [Terrain Expertise](/feat/terrain-expertise-player-core) or the [Terrain Stalker](/feat/terrain-stalker-player-core) skill feat.",
+    "data": {
+      "rarity": "rare",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "background",
+      "feybound",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Backgrounds.aspx?ID=704",
+        "page": 89
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  }
+]

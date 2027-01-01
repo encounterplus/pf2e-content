@@ -1,0 +1,74 @@
+[
+  {
+    "id": "B56B8408-2B88-5F53-B613-C0831BE8ECE4",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Unicorn Rider",
+    "slug": "unicorn-rider-feybound-archetype-archetype-402",
+    "descr": "- [Unicorn Rider Dedication](/feat/unicorn-rider-dedication-feybound-feat-feat-9547)\n- [Cavalier's Charge](/feat/cavalier-s-charge-player-core-2)\n- [Impressive Unicorn](/feat/impressive-unicorn-feybound-feat-feat-9548)\n- [Defend Mount](/feat/defend-mount-player-core-2)\n- [Words Of The Worthy](/feat/words-of-the-worthy-feybound-feat-feat-9549)\n- [Incredible Mount](/feat/incredible-mount-player-core-2)\n- [Sublime Equestrian](/feat/sublime-equestrian-feybound-feat-feat-9550)\n- [Trampling Charge](/feat/trampling-charge-player-core-2)\n- [Unicorn Magic](/feat/unicorn-magic-feybound-feat-feat-9551)\n- [Specialized Mount](/feat/specialized-mount-player-core-2)\n- [Legendary Rider](/feat/legendary-rider-player-core-2)",
+    "data": {
+      "rarity": "uncommon",
+      "traits": [],
+      "level": 2,
+      "prerequisites": "Trained in Diplomacy; can't be an aberration, undead, or unholy",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "feybound",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=402",
+        "page": 25
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "14752709-6A33-53D8-99DC-C0E0D967BA51",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Wild Hunter",
+    "slug": "wild-hunter-feybound-archetype-archetype-403",
+    "descr": "**Access** You’ve trained with or defeated a member of the wild hunt.\n\n- [Wild Hunter Dedication](/feat/wild-hunter-dedication-feybound-feat-feat-9552)\n- [Foeseeker Stance](/feat/foeseeker-stance-feybound-feat-feat-9553)\n- [Pitiless Pursuit](/feat/pitiless-pursuit-feybound-feat-feat-9554)\n- [Skins Of The Slain](/feat/skins-of-the-slain-feybound-feat-feat-9555)\n- [Herald The Hunt](/feat/herald-the-hunt-feybound-feat-feat-9556)\n- [Living Weapon](/feat/living-weapon-feybound-feat-feat-9546)\n- [Otherworldly Prowl](/feat/otherworldly-prowl-feybound-feat-feat-9557)\n- [Pursuing Doom](/feat/pursuing-doom-feybound-feat-feat-9558)\n- [Dangerous Game](/feat/dangerous-game-feybound-feat-feat-9559)\n- [Wild Glance](/feat/wild-glance-feybound-feat-feat-9560)\n- [Monarch's Majesty](/feat/monarch-s-majesty-feybound-feat-feat-9561)",
+    "data": {
+      "rarity": "uncommon",
+      "traits": [],
+      "level": 8,
+      "prerequisites": "expert in Perception; Expert in Nature, Expert in Stealth, or Expert in Survival",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "feybound",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=403",
+        "page": 30
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  }
+]

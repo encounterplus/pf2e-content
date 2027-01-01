@@ -10,13 +10,13 @@ or see the [Community Use notice](COMMUNITY-USE-NOTICE.md).
 The `pf2e-content.module` download has its own release and contains no
 game system installer or application binary. It requires the separately installed game system.
 
-This module brings rules from 22 Remaster books to the Pathfinder 2E game
+This module brings rules from 23 Remaster books to the Pathfinder 2E game
 system in Encounter+. It includes actions, conditions, traits, ancestries,
 heritages, backgrounds, classes, archetypes, feats, spells, rituals, items,
 creatures, hazards, vehicles, domains, languages and reference tables, along
 with the GM Operations Center and Encounter XP Planner.
 
-The public packs contain 15,859 rules records. The installer adds the XP
+The public packs contain 16,192 rules records. The installer adds the XP
 Planner and 64 Operations Center pages. The [review scope](LEGAL-REVIEW.md)
 explains the exclusions, including the named deity catalog.
 The game system still supports custom deities and character deity fields.

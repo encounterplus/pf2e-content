@@ -24,6 +24,7 @@ EXPECTED_UNRESOLVED = {
     ("resurrection-dragon-adult-spellcaster-monster-core-2", "Raise Dead"),
     ("resurrection-dragon-ancient-monster-core-2", "Raise Dead"),
     ("resurrection-dragon-ancient-spellcaster-monster-core-2", "Raise Dead"),
+    ("shadow-collector-feybound-creature-creature-5055", "Umbral Journey"),
     ("thanatotic-titan-monster-core-2", "Resurrect"),
     ("stone-lion-cub-monster-core-2", "Detect Alignment (At Will) (Evil Only)"),
     ("urdefhan-tormentor-monster-core-2", "Daemonic Pact"),

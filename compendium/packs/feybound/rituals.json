@@ -1,0 +1,147 @@
+[
+  {
+    "id": "BC3F969B-EA1B-5A34-B507-727E69C53F20",
+    "kind": "Ritual",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Faerie Circle Hop",
+    "slug": "faerie-circle-hop-feybound-ritual-ritual-278",
+    "descr": "**Cast** 1 day\n\n**Cost** valuable items of whimsy and sweet foodstuffs worth 500 gp\n\n**Secondary Casters** 3\n\n**Primary Check** Nature (master) or Occultism (master)\n\n**Secondary Checks** Diplomacy, Nature, or Occultism (whichever isn’t used for the primary check), Survival\n\n**Range** 10 feet\n\n**Target(s)** one faerie circle\n\n---\n\nYou treat with the fey of a nearby faerie circle to grant you and all secondary casters safe passage to another faerie circle anywhere on the same plane. The fey might test your worthiness by setting you tasks related to the primary or secondary checks used. Once you've been granted entry to the faerie circle, you become temporarily aware of all other faerie circles on the plane and can choose any of them to travel to. After the ritual, you forget the locations of all faerie circles discovered this way.\n\n**Critical Success** The fey grant your request, teleporting you to the faerie circle of your choosing. You endear the fey to you, both at your point of origin and destination. You can automatically use _faerie circle hop_ between these two faerie circles again within the next month without spending the cost or making checks, as long as all travelers party with the fey for 1 day first.\n\n**Success** The fey teleport you to the faerie circle of your choosing.\n\n**Failure** The ritual has no effect, and all fey know of your failure, granting a –2 circumstance penalty to your future attempts to cast _faerie circle_ hop for 1 month.\n\n**Critical Failure** As failure, but you anger the fey. They afflict you and all secondary casters with the [curse of the interloper](/affliction/curse-of-the-interloper-feybound-curse-curse-112) at your level.",
+    "data": {
+      "rank": 6,
+      "rarity": "uncommon",
+      "traits": [
+        "teleportation"
+      ],
+      "cost": "valuable items of whimsy and sweet foodstuffs worth 500 gp",
+      "cast": "1 day",
+      "secondaryCasters": "3",
+      "primaryChecks": "Nature (master) or Occultism (master)",
+      "secondaryChecks": "Diplomacy, Nature, or Occultism (whichever isn’t used for the primary check), Survival",
+      "range": "10 feet",
+      "targets": "one faerie circle",
+      "duration": "",
+      "traitLinks": [
+        {
+          "label": "teleportation",
+          "slug": "teleportation"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "remaster",
+      "ritual",
+      "teleportation"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Rituals.aspx?ID=278",
+        "page": 26
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "51535359-3CEC-50CD-B0AA-9588423FAA66",
+    "kind": "Ritual",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Festive Finery",
+    "slug": "festive-finery-feybound-ritual-ritual-281",
+    "descr": "**Cast** 1 hour\n\n**Cost** crystals, baubles, food, and drink worth 15 gp\n\n**Secondary Casters** 1\n\n**Primary Check** Nature (expert)\n\n**Secondary Checks** Crafting, Diplomacy, or Society\n\n**Range** 60 feet\n\n**Target(s)** 1 room no more than 80 feet in any dimension\n\n**Duration** 1 month\n\n---\n\nYou bribe house spirits (or other helpful fey) to gather and decorate a room with ornaments appropriate to an occasion or holiday you declare when beginning the ritual. Over the course of 5 minutes, they rapidly place illusory decorations that are well crafted, placed in appropriate spots, and fit the location and occasion. The illusions don’t conceal or disguise any parts of the room (including hazards or dangers).\n\nAny caster can [Dismiss](/action/dismiss-player-core) the ritual, and a decoration that’s removed by hand disappears. If you attempt to decorate an area you don’t own, the owner or steward of the location can disrupt _festive finery_ if they succeed at a DC 18 Will save.\n\n**Critical Success** The fey decorate over 5 minutes.\n\n**Success** The fey decorate over 30 minutes.\n\n**Failure** The fey don’t respond.\n\n**Critical Failure** The fey decorate over 5 minutes, but for a wholly inappropriate holiday. You can’t Dismiss the ritual.\n\n---\n**Heightened (3rd)** The cost increases to 50 gp, the duration is unlimited, and the ritual targets any number of rooms in an area up to 500 feet in any dimension.",
+    "data": {
+      "rank": 2,
+      "rarity": "uncommon",
+      "traits": [
+        "illusion"
+      ],
+      "cost": "crystals, baubles, food, and drink worth 15 gp",
+      "cast": "1 hour",
+      "secondaryCasters": "1",
+      "primaryChecks": "Nature (expert)",
+      "secondaryChecks": "Crafting, Diplomacy, or Society",
+      "range": "60 feet",
+      "targets": "1 room no more than 80 feet in any dimension",
+      "duration": "1 month",
+      "traitLinks": [
+        {
+          "label": "illusion",
+          "slug": "illusion"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "illusion",
+      "remaster",
+      "ritual"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Rituals.aspx?ID=281",
+        "page": 58
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "B671AFF5-7E6B-5722-A392-1B60B8AB56EC",
+    "kind": "Ritual",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Sweep And Soap",
+    "slug": "sweep-and-soap-feybound-ritual-ritual-283",
+    "descr": "**Cast** 1 hour\n\n**Cost** fruits, nuts, and drink worth 5 gp\n\n**Secondary Casters** 2\n\n**Primary Check** Nature (expert)\n\n**Secondary Checks** Diplomacy, Society\n\n**Range** 10 feet\n\n**Target(s)** 1 room no more than 40 feet in any dimension\n\n---\n\nHouse spirits (or other helpful fey) usually need an ongoing relationship with mortals to do chores for them, but this ritual expedites the process. Typically, multiple fey work in concert to clean the target in 1–2 hours. This is mundane cleaning with manual labor, so it might not be possible for the fey to remove some stains or polish out certain deep scratches, for example. The fey clean indiscriminately, so anything you wish to remain untouched needs to be removed from the area first. The mess has to go somewhere, so the fey choose a dumping ground at least 500 feet away from your target; you can’t control exactly where.\n\n**Critical Success** The fey shovel up messes, sweep and dust, wash with soap, and polish to a shine.\n\n**Success** As critical success, but choose only one cleaning task.\n\n**Failure** The fey don’t respond.\n\n**Critical Failure** The fey refuse to clean, and you can’t attempt the ritual again for the same location for 1 week.\n\n---\n**Heightened (2nd)** The ritual targets any number of rooms in an area up to 250 feet in any dimension.",
+    "data": {
+      "rank": 1,
+      "rarity": "uncommon",
+      "traits": [],
+      "cost": "fruits, nuts, and drink worth 5 gp",
+      "cast": "1 hour",
+      "secondaryCasters": "2",
+      "primaryChecks": "Nature (expert)",
+      "secondaryChecks": "Diplomacy, Society",
+      "range": "10 feet",
+      "targets": "1 room no more than 40 feet in any dimension",
+      "duration": "",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "feybound",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "feybound",
+      "remaster",
+      "ritual"
+    ],
+    "sources": [
+      {
+        "name": "Feybound",
+        "url": "https://2e.aonprd.com/Rituals.aspx?ID=283",
+        "page": 58
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  }
+]
