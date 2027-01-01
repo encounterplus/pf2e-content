@@ -1,0 +1,21 @@
+{
+  "id": "cheliax",
+  "name": "Lost Omens: Cheliax, Infernal Inheritance",
+  "system": "pf2e",
+  "license": "ORC-1.0a",
+  "verification": "Printed ORC notice on p. 222 (PDF p. 223). Author credits in notice order. Proper nouns and derived terms are reserved. No additional material is expressly designated.",
+  "counts": {
+    "Action": 6,
+    "Ancestry": 3,
+    "Archetype": 1,
+    "Background": 2,
+    "Creature": 10,
+    "Feat": 72,
+    "Heritage": 16,
+    "Item": 43,
+    "Rule": 7,
+    "Spell": 20,
+    "Vehicle": 2
+  },
+  "excludedReservedMaterialRecords": 74
+}

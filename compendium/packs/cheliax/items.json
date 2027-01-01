@@ -1,0 +1,2887 @@
+[
+  {
+    "id": "6431EA97-7380-5024-A463-2DB6BE3ED5CF",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Accursed Fame",
+    "slug": "accursed-fame-cheliax-equipment-equipment-5231",
+    "descr": "---\n\nCreatures that would have an initial attitude toward you other than hostile have their attitude improved by one step. Once per day, from any distance, the devil who holds your _bargained contract_ can cite a defamation clause, rendering you unable to speak for 1 hour.",
+    "data": {
+      "level": 16,
+      "rarity": "rare",
+      "traits": [
+        "contract",
+        "invested",
+        "magical"
+      ],
+      "category": "other",
+      "traitLinks": [
+        {
+          "label": "contract",
+          "slug": "contract"
+        },
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "two",
+          "traits": [
+            "concentrate",
+            "emotion",
+            "magical",
+            "manipulate",
+            "mental",
+            "subtle"
+          ],
+          "name": "Entreat Crowd",
+          "text": "**Frequency** once per day; **Effect** You invoke a due diligence stipulation in your contract. Attempt a Diplomacy check to make a [Request](/action/request-player-core) of the creature with the highest Will DC within 100 feet who isn't your ally; the GM might have you make a Request of the most influential creature instead. The result applies to all creatures within 100 feet that can understand you.",
+          "effect": "You invoke a due diligence stipulation in your contract. Attempt a Diplomacy check to make a [Request](/action/request-player-core) of the creature with the highest Will DC within 100 feet who isn't your ally; the GM might have you make a Request of the most influential creature instead. The result applies to all creatures within 100 feet that can understand you.",
+          "description": "**Frequency** once per day"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "contract",
+      "equipment",
+      "invested",
+      "magical",
+      "other",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5231",
+        "page": 80
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "0C1B97A8-33B5-5037-AE91-93B122ACB53F",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Armorskin Robes Of Air",
+    "slug": "armorskin-robes-of-air-cheliax-equipment-equipment-5241-4738",
+    "descr": "**Price** 700 gp\n\n**Usage** worn garment\n\n**Bulk** L\n\n**Base Armor** [Explorer's Clothing](/item/explorer-s-clothing-player-core)\n\n---\n\n_[+1 resilient](/item/resilient-gm-core) explorer's clothing_. You gain resistance 5 to a type of damage based on the robe's type.",
+    "data": {
+      "level": 9,
+      "rarity": "common",
+      "traits": [
+        "invested",
+        "magical"
+      ],
+      "category": "armor",
+      "price": "700 gp",
+      "usage": "worn garment",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "one",
+          "traits": [
+            "manipulate"
+          ],
+          "name": "Elemental Sheath",
+          "text": "**Frequency** once per day; **Effect** The elemental threads cover your skin, further protecting you but limiting mobility. For 10 minutes, you gain resistance 5 to slashing and piercing damage but take a –5-foot status penalty to all Speeds. You also gain additional benefits based on the robe’s type.\n\nA strong breeze wafts from the thread, blowing attacks off course. You gain resistance 5 to electricity damage. While activated, you gain a +1 status bonus to your AC against physical ranged attacks.",
+          "effect": "The elemental threads cover your skin, further protecting you but limiting mobility. For 10 minutes, you gain resistance 5 to slashing and piercing damage but take a –5-foot status penalty to all Speeds. You also gain additional benefits based on the robe’s type.\n\nA strong breeze wafts from the thread, blowing attacks off course. You gain resistance 5 to electricity damage. While activated, you gain a +1 status bonus to your AC against physical ranged attacks.",
+          "description": "**Frequency** once per day"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "armor",
+      "cheliax",
+      "equipment",
+      "invested",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5241",
+        "page": 104
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "AB1D3E2B-3D46-594F-B4F5-11F956874F4B",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Armorskin Robes Of Fire",
+    "slug": "armorskin-robes-of-fire-cheliax-equipment-equipment-5241-4739",
+    "descr": "**Price** 700 gp\n\n**Usage** worn garment\n\n**Bulk** L\n\n**Base Armor** [Explorer's Clothing](/item/explorer-s-clothing-player-core)\n\n---\n\n_[+1 resilient](/item/resilient-gm-core) explorer's clothing_. You gain resistance 5 to a type of damage based on the robe's type.",
+    "data": {
+      "level": 9,
+      "rarity": "common",
+      "traits": [
+        "invested",
+        "magical"
+      ],
+      "category": "armor",
+      "price": "700 gp",
+      "usage": "worn garment",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "one",
+          "traits": [
+            "manipulate"
+          ],
+          "name": "Elemental Sheath",
+          "text": "**Frequency** once per day; **Effect** The elemental threads cover your skin, further protecting you but limiting mobility. For 10 minutes, you gain resistance 5 to slashing and piercing damage but take a –5-foot status penalty to all Speeds. You also gain additional benefits based on the robe’s type.\n\nThe thread is hot as fire. You gain resistance 5 to fire damage. While activated, any creature that touches you or damages you with an unarmed attack or melee weapon without the [reach](/trait/reach) trait takes 1d6 fire damage.",
+          "effect": "The elemental threads cover your skin, further protecting you but limiting mobility. For 10 minutes, you gain resistance 5 to slashing and piercing damage but take a –5-foot status penalty to all Speeds. You also gain additional benefits based on the robe’s type.\n\nThe thread is hot as fire. You gain resistance 5 to fire damage. While activated, any creature that touches you or damages you with an unarmed attack or melee weapon without the [reach](/trait/reach) trait takes 1d6 fire damage.",
+          "description": "**Frequency** once per day"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "armor",
+      "cheliax",
+      "equipment",
+      "invested",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5241",
+        "page": 104
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "C9B97AC7-3922-50F1-910C-04ABA0330A35",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Armorskin Robes Of Water",
+    "slug": "armorskin-robes-of-water-cheliax-equipment-equipment-5241-4740",
+    "descr": "**Price** 700 gp\n\n**Usage** worn garment\n\n**Bulk** L\n\n**Base Armor** [Explorer's Clothing](/item/explorer-s-clothing-player-core)\n\n---\n\n_[+1 resilient](/item/resilient-gm-core) explorer's clothing_. You gain resistance 5 to a type of damage based on the robe's type.",
+    "data": {
+      "level": 9,
+      "rarity": "common",
+      "traits": [
+        "invested",
+        "magical"
+      ],
+      "category": "armor",
+      "price": "700 gp",
+      "usage": "worn garment",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "one",
+          "traits": [
+            "manipulate"
+          ],
+          "name": "Elemental Sheath",
+          "text": "**Frequency** once per day; **Effect** The elemental threads cover your skin, further protecting you but limiting mobility. For 10 minutes, you gain resistance 5 to slashing and piercing damage but take a –5-foot status penalty to all Speeds. You also gain additional benefits based on the robe’s type.\n\nThe thread is slippery to the touch. You gain resistance 5 to cold damage. While activated, you gain a +1 item bonus to Acrobatics checks to [Escape](/action/escape-player-core) and [Squeeze](/action/squeeze-player-core).",
+          "effect": "The elemental threads cover your skin, further protecting you but limiting mobility. For 10 minutes, you gain resistance 5 to slashing and piercing damage but take a –5-foot status penalty to all Speeds. You also gain additional benefits based on the robe’s type.\n\nThe thread is slippery to the touch. You gain resistance 5 to cold damage. While activated, you gain a +1 item bonus to Acrobatics checks to [Escape](/action/escape-player-core) and [Squeeze](/action/squeeze-player-core).",
+          "description": "**Frequency** once per day"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "armor",
+      "cheliax",
+      "equipment",
+      "invested",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5241",
+        "page": 104
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "91AE9261-D5CA-5FEA-877B-0885DFE6BAE7",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Blast-off Bottle (Greater)",
+    "slug": "blast-off-bottle-greater-cheliax-equipment-equipment-5253-4752",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nEach creature in a 5-foot emanation from you takes the listed fire damage with a basic Reflex save against the listed DC; a creature who fails the save is also knocked [prone](/condition/prone-player-core). Then, you [Fly](/action/fly-player-core) up to the listed Speed and land prone; this movement doesn't trigger reactions.\n\nThe bottle deals 4d6 fire damage with a DC 34 basic Reflex save and allows you to Fly 30 feet.",
+    "data": {
+      "level": 15,
+      "rarity": "common",
+      "traits": [
+        "alchemical",
+        "consumable",
+        "fire"
+      ],
+      "category": "held",
+      "price": "1,000 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "alchemical",
+          "slug": "alchemical"
+        },
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "fire",
+          "slug": "fire"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "alchemical",
+      "cheliax",
+      "consumable",
+      "equipment",
+      "fire",
+      "held",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5253",
+        "page": 198
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "9BA7F2E9-FA12-5A88-BC02-CACAC7B8BD6D",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Blast-off Bottle (Lesser)",
+    "slug": "blast-off-bottle-lesser-cheliax-equipment-equipment-5253-4750",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nEach creature in a 5-foot emanation from you takes the listed fire damage with a basic Reflex save against the listed DC; a creature who fails the save is also knocked [prone](/condition/prone-player-core). Then, you [Fly](/action/fly-player-core) up to the listed Speed and land prone; this movement doesn't trigger reactions.\n\nThe bottle deals 2d6 fire damage with a DC 20 basic Reflex save and allows you to Fly 15 feet.",
+    "data": {
+      "level": 5,
+      "rarity": "common",
+      "traits": [
+        "alchemical",
+        "consumable",
+        "fire"
+      ],
+      "category": "held",
+      "price": "30 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "alchemical",
+          "slug": "alchemical"
+        },
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "fire",
+          "slug": "fire"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "alchemical",
+      "cheliax",
+      "consumable",
+      "equipment",
+      "fire",
+      "held",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5253",
+        "page": 198
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "0245D755-DFF7-548B-B00B-27F2AC5D446F",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Blast-off Bottle (Moderate)",
+    "slug": "blast-off-bottle-moderate-cheliax-equipment-equipment-5253-4751",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nEach creature in a 5-foot emanation from you takes the listed fire damage with a basic Reflex save against the listed DC; a creature who fails the save is also knocked [prone](/condition/prone-player-core). Then, you [Fly](/action/fly-player-core) up to the listed Speed and land prone; this movement doesn't trigger reactions.\n\nThe bottle deals 3d6 fire damage with a DC 26 basic Reflex save and allows you to Fly 20 feet.",
+    "data": {
+      "level": 9,
+      "rarity": "common",
+      "traits": [
+        "alchemical",
+        "consumable",
+        "fire"
+      ],
+      "category": "held",
+      "price": "135 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "alchemical",
+          "slug": "alchemical"
+        },
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "fire",
+          "slug": "fire"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "alchemical",
+      "cheliax",
+      "consumable",
+      "equipment",
+      "fire",
+      "held",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5253",
+        "page": 198
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "A9B7E80C-534F-53C3-86EE-11A2B3147717",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Bracelet Of Buoyancy",
+    "slug": "bracelet-of-buoyancy-cheliax-equipment-equipment-5237",
+    "descr": "**Price** 50 gp\n\n**Usage** worn\n\n**Bulk** L\n\n---\n\nWhile wearing the bracelet, you gain a +1 item bonus to Athletics checks to Swim.",
+    "data": {
+      "level": 3,
+      "rarity": "common",
+      "traits": [
+        "invested",
+        "magical"
+      ],
+      "category": "worn",
+      "price": "50 gp",
+      "usage": "worn",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "one",
+          "traits": [
+            "concentrate"
+          ],
+          "name": "Float",
+          "text": "**Frequency** once per day; **Requirements** You’re submerged in water or another liquid; **Effect** You rapidly surface, rising 60 feet at the end of each of your turns. Once you reach the liquid’s surface, you can’t dive or sink for the next 10 minutes, and a creature that attempts to pull you beneath the surface must first succeed at a DC 17 Athletics check.",
+          "effect": "You rapidly surface, rising 60 feet at the end of each of your turns. Once you reach the liquid’s surface, you can’t dive or sink for the next 10 minutes, and a creature that attempts to pull you beneath the surface must first succeed at a DC 17 Athletics check.",
+          "description": "**Frequency** once per day; **Requirements** You’re submerged in water or another liquid"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "equipment",
+      "invested",
+      "magical",
+      "remaster",
+      "worn"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5237",
+        "page": 103
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "9C43FFBB-7CAD-58CD-B64C-6000357D5069",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Crown Of The New Moon",
+    "slug": "crown-of-the-new-moon-cheliax-equipment-equipment-5246",
+    "descr": "**Price** 1,200 gp\n\n**Usage** worn headwear\n\n**Bulk** L\n\n---\n\nWhile wearing this crown, you can't contract the curse of the werecreature, and the curse is suppressed if you already have it.",
+    "data": {
+      "level": 11,
+      "rarity": "uncommon",
+      "traits": [
+        "invested",
+        "magical"
+      ],
+      "category": "worn",
+      "price": "1,200 gp",
+      "usage": "worn headwear",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "two",
+          "traits": [
+            "concentrate",
+            "manipulate",
+            "primal"
+          ],
+          "name": "Moonbeam",
+          "text": "**Frequency** once per day; **Effect** You cast a 5th-rank _[moonlight ray](/spell/moonlight-ray-divine-mysteries-spell-spell-2358)_ with a spell attack modifier of +22.",
+          "effect": "You cast a 5th-rank _[moonlight ray](/spell/moonlight-ray-divine-mysteries-spell-spell-2358)_ with a spell attack modifier of +22.",
+          "description": "**Frequency** once per day"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "equipment",
+      "invested",
+      "magical",
+      "remaster",
+      "worn"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5246",
+        "page": 176
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "8F4AC8B8-015E-5DAA-AADD-2E16AD4581C6",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Devil's Trap",
+    "slug": "devil-s-trap-cheliax-equipment-equipment-5247",
+    "descr": "**Price** 40 gp\n\n**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nThe powder is activated by scattering it in an unoccupied adjacent square. If a devil attempts to _[translocate](/spell/translocate-player-core)_ to a destination within 30 feet of this square, the powder attempts to counteract the spell with a counteract rank of 3 and a counteract modifier of +13. Regardless of the result, the _devil's trap_ is consumed, but if it succeeds at the counteract attempt, the affected devil can't use actions with the [teleportation](/trait/teleportation) trait for 1 minute.",
+    "data": {
+      "level": 6,
+      "rarity": "common",
+      "traits": [
+        "consumable",
+        "magical"
+      ],
+      "category": "consumable",
+      "price": "40 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "consumable",
+      "equipment",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5247",
+        "page": 176
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "A3A16EF7-FDBE-57DF-90CE-F51DF94769A4",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Embedded Eye",
+    "slug": "embedded-eye-cheliax-equipment-equipment-5242",
+    "descr": "**Price** 50 gp\n\n**Usage** held in 1 hand\n\n**Bulk** L",
+    "data": {
+      "level": 3,
+      "rarity": "common",
+      "traits": [
+        "invested",
+        "magical"
+      ],
+      "category": "held",
+      "price": "50 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "one",
+          "traits": [
+            "manipulate"
+          ],
+          "name": "Automaton's Sight",
+          "text": "**Frequency** once per day; **Effect** You hold the _embedded eye_ against the skin of your forehead or elsewhere on your face and it embeds itself in place, linking telepathically with your mind. For the next hour, you gain a +1 status bonus to saving throws against visual effects and to checks you make to disbelieve illusions. At the end of the duration, the eye is no longer embedded in your skin.",
+          "effect": "You hold the _embedded eye_ against the skin of your forehead or elsewhere on your face and it embeds itself in place, linking telepathically with your mind. For the next hour, you gain a +1 status bonus to saving throws against visual effects and to checks you make to disbelieve illusions. At the end of the duration, the eye is no longer embedded in your skin.",
+          "description": "**Frequency** once per day"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "equipment",
+      "held",
+      "invested",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5242",
+        "page": 104
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "77CE8C94-01F4-5171-8183-4EAA20FAB02D",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Energy Ointment (Greater)",
+    "slug": "energy-ointment-greater-cheliax-equipment-equipment-5254-4755",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nThis thick grease can be applied to up to 5 willing creatures to protect them from dangerous energies. This oil is attuned to one of four energy types (acid, cold, electricity, or fire), chosen when created. When applied, it grants the listed resistance to the attuned energy type and reduces the DC for the flat check to end [persistent damage](/condition/persistent-damage-player-core) of the attuned energy type.\n\nThe ointment grants resistance 15, the DC is reduced by 5, and the duration is 8 hours.",
+    "data": {
+      "level": 17,
+      "rarity": "common",
+      "traits": [
+        "alchemical",
+        "consumable"
+      ],
+      "category": "held",
+      "price": "2,750 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "alchemical",
+          "slug": "alchemical"
+        },
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        }
+      ],
+      "activation": {
+        "text": "10 minutes ([manipulate](/trait/manipulate))"
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "alchemical",
+      "cheliax",
+      "consumable",
+      "equipment",
+      "held",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5254",
+        "page": 198
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "923DE5D2-9A5E-5C3A-9B66-84A76C08CF39",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Energy Ointment (Lesser)",
+    "slug": "energy-ointment-lesser-cheliax-equipment-equipment-5254-4753",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nThis thick grease can be applied to up to 5 willing creatures to protect them from dangerous energies. This oil is attuned to one of four energy types (acid, cold, electricity, or fire), chosen when created. When applied, it grants the listed resistance to the attuned energy type and reduces the DC for the flat check to end [persistent damage](/condition/persistent-damage-player-core) of the attuned energy type.\n\nThe ointment grants resistance 5, the DC is reduced by 2, and the duration is 10 minutes.",
+    "data": {
+      "level": 3,
+      "rarity": "common",
+      "traits": [
+        "alchemical",
+        "consumable"
+      ],
+      "category": "held",
+      "price": "11 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "alchemical",
+          "slug": "alchemical"
+        },
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        }
+      ],
+      "activation": {
+        "text": "10 minutes ([manipulate](/trait/manipulate))"
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "alchemical",
+      "cheliax",
+      "consumable",
+      "equipment",
+      "held",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5254",
+        "page": 198
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "9966F565-18B7-55AE-91F3-BF67B8C4A0CA",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Energy Ointment (Moderate)",
+    "slug": "energy-ointment-moderate-cheliax-equipment-equipment-5254-4754",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nThis thick grease can be applied to up to 5 willing creatures to protect them from dangerous energies. This oil is attuned to one of four energy types (acid, cold, electricity, or fire), chosen when created. When applied, it grants the listed resistance to the attuned energy type and reduces the DC for the flat check to end [persistent damage](/condition/persistent-damage-player-core) of the attuned energy type.\n\nThe ointment grants resistance 10, the DC is reduced by 3, and the duration is 1 hour.",
+    "data": {
+      "level": 11,
+      "rarity": "common",
+      "traits": [
+        "alchemical",
+        "consumable"
+      ],
+      "category": "held",
+      "price": "275 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "alchemical",
+          "slug": "alchemical"
+        },
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        }
+      ],
+      "activation": {
+        "text": "10 minutes ([manipulate](/trait/manipulate))"
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "alchemical",
+      "cheliax",
+      "consumable",
+      "equipment",
+      "held",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5254",
+        "page": 198
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "25C71DEF-4C58-5389-9286-5F6291E987EB",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Exploitative Wealth",
+    "slug": "exploitative-wealth-cheliax-equipment-equipment-5232",
+    "descr": "---\n\nYou can Earn Income at the same time as you perform another downtime activity. Once per week, from any distance, the devil who holds your _bargained contract_ can invoke a non-compete clause, imposing a –4 circumstance penalty to your checks to Earn Income for 1 week.",
+    "data": {
+      "level": 5,
+      "rarity": "rare",
+      "traits": [
+        "contract",
+        "invested",
+        "magical"
+      ],
+      "category": "other",
+      "traitLinks": [
+        {
+          "label": "contract",
+          "slug": "contract"
+        },
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "two",
+          "traits": [
+            "concentrate",
+            "manipulate"
+          ],
+          "name": "Enforce Competition",
+          "text": "**Frequency** once per day; **Effect** You call upon an antitrust provision in your contract. The contract casts _[paranoia](/spell/paranoia-player-core)_ (DC 19), and if the target has more allies within the spell's range than you, they take a –2 circumstance penalty to their Will save.",
+          "effect": "You call upon an antitrust provision in your contract. The contract casts _[paranoia](/spell/paranoia-player-core)_ (DC 19), and if the target has more allies within the spell's range than you, they take a –2 circumstance penalty to their Will save.",
+          "description": "**Frequency** once per day"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "contract",
+      "equipment",
+      "invested",
+      "magical",
+      "other",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5232",
+        "page": 80
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "DDB70C5B-99CD-5F7B-967E-717EAC1059AC",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Flask Of Elemental Air",
+    "slug": "flask-of-elemental-air-cheliax-equipment-equipment-5243-4741",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nYou activate a _flask of elements_ by removing a wax seal from the stopper. If you or anyone else hurls the flask (another Interact action), it explodes where it lands. Your toss can place the center of the explosion—a 20-foot burst—anywhere within 60 feet, though at the GM’s discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the flask by the start of your next turn, it shatters harmlessly. The effect of the explosion depends on the type of flask.\n\nThe flask explodes in a swirl of frigid air, which has the air and [cold](/trait/cold) traits. Creatures within the area take 4d6 cold damage with a DC 23 basic Reflex save. The ground in the area is coated with ice and becomes [difficult terrain](/rule/difficult-terrain-rules-2366) for 1 hour.",
+    "data": {
+      "level": 7,
+      "rarity": "common",
+      "traits": [
+        "consumable",
+        "magical"
+      ],
+      "category": "consumable",
+      "price": "70 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "text": "[Interact](/action/interact-player-core)"
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "consumable",
+      "equipment",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5243",
+        "page": 104
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "75E5C514-B953-51E0-B572-1C009BC3E0A6",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Flask Of Elemental Earth",
+    "slug": "flask-of-elemental-earth-cheliax-equipment-equipment-5243-4742",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nYou activate a _flask of elements_ by removing a wax seal from the stopper. If you or anyone else hurls the flask (another Interact action), it explodes where it lands. Your toss can place the center of the explosion—a 20-foot burst—anywhere within 60 feet, though at the GM’s discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the flask by the start of your next turn, it shatters harmlessly. The effect of the explosion depends on the type of flask.\n\nThe flask explodes in shards of glass that grow into sharp spikes; this explosion has the [earth](/trait/earth) trait. Creatures within the area take 3d6 piercing damage with a DC 23 basic Reflex save. The ground in the area becomes hazardous terrain for 1 hour, and any creature that moves into one of these squares or ends its turn in one takes 1d6 [persistent bleed damage](/condition/persistent-damage-player-core). A creature can take this damage only once per turn.",
+    "data": {
+      "level": 7,
+      "rarity": "common",
+      "traits": [
+        "consumable",
+        "magical"
+      ],
+      "category": "consumable",
+      "price": "70 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "text": "[Interact](/action/interact-player-core)"
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "consumable",
+      "equipment",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5243",
+        "page": 104
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "11DE0DC9-F3A1-5F8F-BA6E-51BEBBAB6701",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Flask Of Elemental Water",
+    "slug": "flask-of-elemental-water-cheliax-equipment-equipment-5243-4743",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nYou activate a _flask of elements_ by removing a wax seal from the stopper. If you or anyone else hurls the flask (another Interact action), it explodes where it lands. Your toss can place the center of the explosion—a 20-foot burst—anywhere within 60 feet, though at the GM’s discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the flask by the start of your next turn, it shatters harmlessly. The effect of the explosion depends on the type of flask.\n\nThe flask explodes in a thick cloud that unleashes a downpour, which has the [water](/trait/water) trait. Creatures within the area take 3d6 bludgeoning damage with a DC 23 basic Reflex save. The rain extinguishes all non-magical fires in the area, and the ground becomes a [quicksand](/hazard/quicksand-gm-core) hazard as large as the area.",
+    "data": {
+      "level": 7,
+      "rarity": "common",
+      "traits": [
+        "consumable",
+        "magical"
+      ],
+      "category": "consumable",
+      "price": "70 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "text": "[Interact](/action/interact-player-core)"
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "consumable",
+      "equipment",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5243",
+        "page": 104
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "F7AA9ACE-DD4B-56AC-A174-1A2BD73857DA",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Gleaming Cuirass",
+    "slug": "gleaming-cuirass-cheliax-equipment-equipment-5248",
+    "descr": "**Price** 2,500 gp\n\n**Usage** worn armor\n\n**Bulk** 4\n\n**Base Armor** [Full Plate](/item/full-plate-player-core)\n\n---\n\n_[+2 resilient](/item/resilient-gm-core) standard-grade silver full plate_. While wearing the armor, you gain a +1 circumstance bonus to saving throws against [emotion](/trait/emotion) or [possession](/trait/possession) effects.",
+    "data": {
+      "level": 13,
+      "rarity": "common",
+      "traits": [
+        "invested",
+        "magical"
+      ],
+      "category": "armor",
+      "price": "2,500 gp",
+      "usage": "worn armor",
+      "bulk": "4",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "two",
+          "traits": [
+            "emotion",
+            "mental"
+          ],
+          "name": "Face Me",
+          "text": "**Frequency** once per day; **Effect** You challenge an enemy, attracting its wrath. Choose an enemy within 30 feet that can see you; it must attempt a DC 31 Will saving throw.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target takes 3d8 mental damage and takes a –1 status penalty to attack rolls against creatures other than you until the end of its next turn.\n\n**Failure** As success, but the target takes 6d8 mental damage, and the penalty lasts for 1 minute.\n\n**Critical Failure** As success, but the target takes 12d8 mental damage, and the penalty lasts for 1 minute. In addition, the target is [frightened](/condition/frightened-player-core) 1 and can't reduce its frightened value below 1 for the duration of the penalty.",
+          "effect": "You challenge an enemy, attracting its wrath. Choose an enemy within 30 feet that can see you; it must attempt a DC 31 Will saving throw.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target takes 3d8 mental damage and takes a –1 status penalty to attack rolls against creatures other than you until the end of its next turn.\n\n**Failure** As success, but the target takes 6d8 mental damage, and the penalty lasts for 1 minute.\n\n**Critical Failure** As success, but the target takes 12d8 mental damage, and the penalty lasts for 1 minute. In addition, the target is [frightened](/condition/frightened-player-core) 1 and can't reduce its frightened value below 1 for the duration of the penalty.",
+          "description": "**Frequency** once per day"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "armor",
+      "cheliax",
+      "equipment",
+      "invested",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5248",
+        "page": 176
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "C8C9530F-0AAB-5928-AC4B-B78252B4A590",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Heat-seeking Harpoon",
+    "slug": "heat-seeking-harpoon-cheliax-equipment-equipment-5238",
+    "descr": "**Price** 150 gp\n\n**Usage** held in 2 hands\n\n**Bulk** 1\n\n**Base Weapon** [Harpoon](/item/harpoon-treasure-vault-remastered)\n\n---\n\n_[+1 striking](/item/striking-gm-core) harpoon_. As long as the target is warm-blooded, has the [fire](/trait/fire) trait, or otherwise has an unusual heat signature, attacks with the _heat-seeking harpoon_ don't take the normal penalties and restrictions for being used in water or underwater. They also ignore any concealment granted by smoke, darkness, or other visual barriers.",
+    "data": {
+      "level": 5,
+      "rarity": "common",
+      "traits": [
+        "magical"
+      ],
+      "category": "weapon",
+      "price": "150 gp",
+      "usage": "held in 2 hands",
+      "bulk": "1",
+      "traitLinks": [
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "equipment",
+      "magical",
+      "remaster",
+      "weapon"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5238",
+        "page": 103
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "6FA42EDD-703C-580A-A269-DA7F991F72C1",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Illicit Knowledge",
+    "slug": "illicit-knowledge-cheliax-equipment-equipment-5233",
+    "descr": "---\n\nYou gain the [Additional Lore](/feat/additional-lore-player-core) feat for Devil Lore, and during your daily preparations, you become trained in two Lore skills of your choice. Since these effects are temporary, you can't use them as prerequisites. Once per day, from any distance, the devil who holds your _bargained contract_ can invoke an evidence concealment clause as a single action with the [concentrate](/trait/concentrate) trait, leaving you [stupefied](/condition/stupefied-player-core) 2 for 1 hour; you can't reduce the value of this condition by any means.",
+    "data": {
+      "level": 7,
+      "rarity": "rare",
+      "traits": [
+        "contract",
+        "invested",
+        "magical"
+      ],
+      "category": "other",
+      "traitLinks": [
+        {
+          "label": "contract",
+          "slug": "contract"
+        },
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "one",
+          "traits": [
+            "concentrate",
+            "manipulate"
+          ],
+          "name": "Delve Infernal Records",
+          "text": "**Frequency** once per day; **Effect** You cite your contract's discovery of evidence clause. The contract casts _[hypercognition](/spell/hypercognition-player-core)_.",
+          "effect": "You cite your contract's discovery of evidence clause. The contract casts _[hypercognition](/spell/hypercognition-player-core)_.",
+          "description": "**Frequency** once per day"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "contract",
+      "equipment",
+      "invested",
+      "magical",
+      "other",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5233",
+        "page": 80
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "F72056FE-EC11-50E0-A7F8-F754682C6B34",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Liar's Bangle",
+    "slug": "liar-s-bangle-cheliax-equipment-equipment-5249",
+    "descr": "**Price** 1,750 gp\n\n**Usage** worn\n\n---\n\nYou gain a +2 item bonus to Perception checks to [Sense Motive](/action/sense-motive-player-core) and to your Perception DCs to notice spoken lies.",
+    "data": {
+      "level": 12,
+      "rarity": "uncommon",
+      "traits": [
+        "invested",
+        "magical"
+      ],
+      "category": "worn",
+      "price": "1,750 gp",
+      "usage": "worn",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "reaction",
+          "traits": [
+            "concentrate",
+            "mental"
+          ],
+          "name": "Cloud Judgment",
+          "text": "**Frequency** once per day; **Trigger** You catch a creature in a lie; **Effect** The target must attempt a DC 30 Will saving throw.\n\n**Critical Success** The target is unaffected and is immune to your other effects that would compel them to tell the truth for 24 hours.\n\n**Success** The target is unaffected.\n\n**Failure** The target is flustered. For the next minute, it is [stupefied](/condition/stupefied-player-core) 1 and must succeed at a flat check with a DC equal to 5 + its stupefied value whenever it attempts to lie or omit the truth.\n\n**Critical Failure** As failure, but the target is stupefied 2 for 10 minutes.",
+          "effect": "The target must attempt a DC 30 Will saving throw.\n\n**Critical Success** The target is unaffected and is immune to your other effects that would compel them to tell the truth for 24 hours.\n\n**Success** The target is unaffected.\n\n**Failure** The target is flustered. For the next minute, it is [stupefied](/condition/stupefied-player-core) 1 and must succeed at a flat check with a DC equal to 5 + its stupefied value whenever it attempts to lie or omit the truth.\n\n**Critical Failure** As failure, but the target is stupefied 2 for 10 minutes.",
+          "trigger": "You catch a creature in a lie",
+          "triggerBeforeDescription": false,
+          "description": "**Frequency** once per day"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "equipment",
+      "invested",
+      "magical",
+      "remaster",
+      "worn"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5249",
+        "page": 176
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "D75A3F74-FB71-5172-851B-6CAB9B609B64",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Lily Pad Platform",
+    "slug": "lily-pad-platform-cheliax-equipment-equipment-5239",
+    "descr": "**Price** 215 gp\n\n**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nThis item expands into a floating platform on command.",
+    "data": {
+      "level": 6,
+      "rarity": "common",
+      "traits": [
+        "magical",
+        "wood"
+      ],
+      "category": "held",
+      "price": "215 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "magical",
+          "slug": "magical"
+        },
+        {
+          "label": "wood",
+          "slug": "wood"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "three",
+          "traits": [
+            "concentrate",
+            "manipulate"
+          ],
+          "name": "Expand",
+          "text": "**Frequency** once per day; **Effect** You place the _lily pad platform_ on the surface of a body of water at least 60 feet deep. It instantly unfolds into a flat platform that fills a 20-foot burst or the entire body of water, whichever is smaller. Any creatures or items in the area are lifted on top of it, and it’s anchored in place, unmoved by the current.\n\nYou can use a single action with the [auditory](/trait/auditory) trait to instantly return the _lily pad platform_ to its original size, dropping any items or creatures on it into the water. This happens automatically if the total Bulk of items and creatures on the _lily pad platform_ exceeds 100 Bulk.",
+          "effect": "You place the _lily pad platform_ on the surface of a body of water at least 60 feet deep. It instantly unfolds into a flat platform that fills a 20-foot burst or the entire body of water, whichever is smaller. Any creatures or items in the area are lifted on top of it, and it’s anchored in place, unmoved by the current.\n\nYou can use a single action with the [auditory](/trait/auditory) trait to instantly return the _lily pad platform_ to its original size, dropping any items or creatures on it into the water. This happens automatically if the total Bulk of items and creatures on the _lily pad platform_ exceeds 100 Bulk.",
+          "description": "**Frequency** once per day"
+        },
+        {
+          "actions": "two",
+          "traits": [
+            "concentrate",
+            "auditory"
+          ],
+          "name": "Plunge",
+          "text": "**Requirements** The _lily pad platform_ is expanded; **Effect** The _lily pad platform_ wraps around everything on top of it and plunges 60 feet beneath the surface for 1 hour, after which it returns to the surface. While submerged, items take no damage from the water, and creatures can breathe normally but are engulfed ([Escape](/action/escape-player-core) DC 19).",
+          "effect": "The _lily pad platform_ wraps around everything on top of it and plunges 60 feet beneath the surface for 1 hour, after which it returns to the surface. While submerged, items take no damage from the water, and creatures can breathe normally but are engulfed ([Escape](/action/escape-player-core) DC 19).",
+          "description": "**Requirements** The _lily pad platform_ is expanded"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "equipment",
+      "held",
+      "magical",
+      "remaster",
+      "wood"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5239",
+        "page": 103
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "9B35D48E-DFCF-5E07-B89D-FA74DD21334E",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Limitless Power",
+    "slug": "limitless-power-cheliax-equipment-equipment-5234",
+    "descr": "---\n\nWhen you gain this contract, select one weapon in your possession, a common divine cantrip, and one common divine spell of each spell rank except 10th. The weapon becomes a _[+4 greater striking](/item/striking-gm-core)_ weapon. Once per day, from any distance, when you Activate this contract or Strike with the selected weapon, the devil who holds your _bargained contract_ can call upon their divine right as a free action to have the spell or Strike target you or have its area centered on you instead of its intended targets.",
+    "data": {
+      "level": 24,
+      "rarity": "rare",
+      "traits": [
+        "artifact",
+        "contract",
+        "invested",
+        "magical"
+      ],
+      "category": "other",
+      "traitLinks": [
+        {
+          "label": "artifact",
+          "slug": "artifact"
+        },
+        {
+          "label": "contract",
+          "slug": "contract"
+        },
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "three",
+          "traits": [
+            "concentrate",
+            "manipulate"
+          ],
+          "name": "Unholy Demand",
+          "text": "**Frequency** once per week; **Effect** You call upon a right of self-determination article in your contract. The contract casts _[manifestation](/spell/manifestation-player-core)_ (spell attack modifier +30, DC 40). Your contractor is immediately made aware of which spell you are duplicating.",
+          "effect": "You call upon a right of self-determination article in your contract. The contract casts _[manifestation](/spell/manifestation-player-core)_ (spell attack modifier +30, DC 40). Your contractor is immediately made aware of which spell you are duplicating.",
+          "description": "**Frequency** once per week"
+        },
+        {
+          "name": "Unleash Power",
+          "text": "**Single Action to Three Actions** (concentrate, manipulate) **Effect** The contract casts one of the selected spells (spell attack modifier +30, DC 40). The contract can cast each non-cantrip spell only once per day. You use the same number of actions for this activation as the selected spell normally takes.\n\n**Destruction** The contract bursts into flame if the devil who signed it is slain and a celestial of equal or higher level declares it void.",
+          "effect": "The contract casts one of the selected spells (spell attack modifier +30, DC 40). The contract can cast each non-cantrip spell only once per day. You use the same number of actions for this activation as the selected spell normally takes.\n\n**Destruction** The contract bursts into flame if the devil who signed it is slain and a celestial of equal or higher level declares it void.",
+          "description": "**Single Action to Three Actions** (concentrate, manipulate)"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "artifact",
+      "cheliax",
+      "contract",
+      "equipment",
+      "invested",
+      "magical",
+      "other",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5234",
+        "page": 80
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "E58EAFC2-BD35-5CDC-8E83-8B3E1A46974D",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Martial Mayhem Mutagen (Greater)",
+    "slug": "martial-mayhem-mutagen-greater-cheliax-equipment-equipment-5255-4758",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\n**Benefit** You gain an item bonus to skill checks to [Disarm](/action/disarm-player-core), [Grapple](/action/grapple-player-core), [Reposition](/action/reposition-player-core), [Shove](/action/shove-player-core), and [Trip](/action/trip-player-core), and your melee Strikes deal additional precision damage to [off-guard](/condition/off-guard-player-core) creatures. When you succeed at a melee attack roll, the target is off-guard to your next attack roll against it before the start of your next turn.\n**Drawback** You take a –2 penalty to Will saves, Intelligence-based skill checks, and skill checks to [Sense Motive](/action/sense-motive-player-core). When you fail at a melee attack roll, you are [clumsy](/condition/clumsy-player-core) 1 until the end of your next turn.\n\nYou gain a +3 item bonus, your Strikes deal 1d6 additional precision damage, and the duration is 1 hour.",
+    "data": {
+      "level": 11,
+      "rarity": "common",
+      "traits": [
+        "alchemical",
+        "consumable",
+        "elixir",
+        "mutagen",
+        "polymorph"
+      ],
+      "category": "held",
+      "price": "300 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "alchemical",
+          "slug": "alchemical"
+        },
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "elixir",
+          "slug": "elixir"
+        },
+        {
+          "label": "mutagen",
+          "slug": "mutagen"
+        },
+        {
+          "label": "polymorph",
+          "slug": "polymorph"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "alchemical",
+      "cheliax",
+      "consumable",
+      "elixir",
+      "equipment",
+      "held",
+      "mutagen",
+      "polymorph",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5255",
+        "page": 198
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "0186732B-2975-5942-A46B-634E241A6083",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Martial Mayhem Mutagen (Lesser)",
+    "slug": "martial-mayhem-mutagen-lesser-cheliax-equipment-equipment-5255-4756",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\n**Benefit** You gain an item bonus to skill checks to [Disarm](/action/disarm-player-core), [Grapple](/action/grapple-player-core), [Reposition](/action/reposition-player-core), [Shove](/action/shove-player-core), and [Trip](/action/trip-player-core), and your melee Strikes deal additional precision damage to [off-guard](/condition/off-guard-player-core) creatures. When you succeed at a melee attack roll, the target is off-guard to your next attack roll against it before the start of your next turn.\n**Drawback** You take a –2 penalty to Will saves, Intelligence-based skill checks, and skill checks to [Sense Motive](/action/sense-motive-player-core). When you fail at a melee attack roll, you are [clumsy](/condition/clumsy-player-core) 1 until the end of your next turn.\n\nYou gain a +1 item bonus, your Strikes deal 1 additional precision damage, and the duration is 1 minute.",
+    "data": {
+      "level": 1,
+      "rarity": "common",
+      "traits": [
+        "alchemical",
+        "consumable",
+        "elixir",
+        "mutagen",
+        "polymorph"
+      ],
+      "category": "held",
+      "price": "4 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "alchemical",
+          "slug": "alchemical"
+        },
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "elixir",
+          "slug": "elixir"
+        },
+        {
+          "label": "mutagen",
+          "slug": "mutagen"
+        },
+        {
+          "label": "polymorph",
+          "slug": "polymorph"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "alchemical",
+      "cheliax",
+      "consumable",
+      "elixir",
+      "equipment",
+      "held",
+      "mutagen",
+      "polymorph",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5255",
+        "page": 198
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "9248A82B-0C1E-5311-8185-AD6CD74C238A",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Martial Mayhem Mutagen (Major)",
+    "slug": "martial-mayhem-mutagen-major-cheliax-equipment-equipment-5255-4759",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\n**Benefit** You gain an item bonus to skill checks to [Disarm](/action/disarm-player-core), [Grapple](/action/grapple-player-core), [Reposition](/action/reposition-player-core), [Shove](/action/shove-player-core), and [Trip](/action/trip-player-core), and your melee Strikes deal additional precision damage to [off-guard](/condition/off-guard-player-core) creatures. When you succeed at a melee attack roll, the target is off-guard to your next attack roll against it before the start of your next turn.\n**Drawback** You take a –2 penalty to Will saves, Intelligence-based skill checks, and skill checks to [Sense Motive](/action/sense-motive-player-core). When you fail at a melee attack roll, you are [clumsy](/condition/clumsy-player-core) 1 until the end of your next turn.\n\nYou gain a +4 item bonus, your Strikes deal 2d6 additional precision damage, and the duration is 1 hour. When you critically succeed at a melee attack roll, the target is also clumsy 1 until the beginning of your next turn.",
+    "data": {
+      "level": 17,
+      "rarity": "common",
+      "traits": [
+        "alchemical",
+        "consumable",
+        "elixir",
+        "mutagen",
+        "polymorph"
+      ],
+      "category": "held",
+      "price": "3,000 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "alchemical",
+          "slug": "alchemical"
+        },
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "elixir",
+          "slug": "elixir"
+        },
+        {
+          "label": "mutagen",
+          "slug": "mutagen"
+        },
+        {
+          "label": "polymorph",
+          "slug": "polymorph"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "alchemical",
+      "cheliax",
+      "consumable",
+      "elixir",
+      "equipment",
+      "held",
+      "mutagen",
+      "polymorph",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5255",
+        "page": 198
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "0F5F18EF-60B0-526E-AA8C-2F96CDD67CE2",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Martial Mayhem Mutagen (Moderate)",
+    "slug": "martial-mayhem-mutagen-moderate-cheliax-equipment-equipment-5255-4757",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\n**Benefit** You gain an item bonus to skill checks to [Disarm](/action/disarm-player-core), [Grapple](/action/grapple-player-core), [Reposition](/action/reposition-player-core), [Shove](/action/shove-player-core), and [Trip](/action/trip-player-core), and your melee Strikes deal additional precision damage to [off-guard](/condition/off-guard-player-core) creatures. When you succeed at a melee attack roll, the target is off-guard to your next attack roll against it before the start of your next turn.\n**Drawback** You take a –2 penalty to Will saves, Intelligence-based skill checks, and skill checks to [Sense Motive](/action/sense-motive-player-core). When you fail at a melee attack roll, you are [clumsy](/condition/clumsy-player-core) 1 until the end of your next turn.\n\nYou gain a +2 item bonus, your Strikes deal 1d4 additional precision damage, and the duration is 10 minutes.",
+    "data": {
+      "level": 3,
+      "rarity": "common",
+      "traits": [
+        "alchemical",
+        "consumable",
+        "elixir",
+        "mutagen",
+        "polymorph"
+      ],
+      "category": "held",
+      "price": "12 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "alchemical",
+          "slug": "alchemical"
+        },
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "elixir",
+          "slug": "elixir"
+        },
+        {
+          "label": "mutagen",
+          "slug": "mutagen"
+        },
+        {
+          "label": "polymorph",
+          "slug": "polymorph"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "alchemical",
+      "cheliax",
+      "consumable",
+      "elixir",
+      "equipment",
+      "held",
+      "mutagen",
+      "polymorph",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5255",
+        "page": 198
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "E3C39D28-FB56-5FD2-9E96-F41F3BF77687",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Megaphone Mutagen (Greater)",
+    "slug": "megaphone-mutagen-greater-cheliax-equipment-equipment-5256-4762",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\n**Benefit** You gain an item bonus to skill checks you make as part of auditory actions, except Deception and Diplomacy checks. The range of your actions and spells with the [auditory](/trait/auditory) trait increases by the listed amount.\n**Drawback** You take a –2 penalty to Fortitude saves, as well as Deception, Diplomacy, and Stealth checks.\n\nYou gain a +3 item bonus, your range increases by 20 feet, and the duration is 1 hour.",
+    "data": {
+      "level": 11,
+      "rarity": "common",
+      "traits": [
+        "alchemical",
+        "consumable",
+        "elixir",
+        "mutagen",
+        "polymorph"
+      ],
+      "category": "held",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "price": "300 gp",
+      "traitLinks": [
+        {
+          "label": "alchemical",
+          "slug": "alchemical"
+        },
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "elixir",
+          "slug": "elixir"
+        },
+        {
+          "label": "mutagen",
+          "slug": "mutagen"
+        },
+        {
+          "label": "polymorph",
+          "slug": "polymorph"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "alchemical",
+      "cheliax",
+      "consumable",
+      "elixir",
+      "equipment",
+      "held",
+      "mutagen",
+      "polymorph",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5256",
+        "page": 199
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "A1FA2497-6C4E-5C8C-92BE-D4951378824E",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Megaphone Mutagen (Lesser)",
+    "slug": "megaphone-mutagen-lesser-cheliax-equipment-equipment-5256-4760",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\n**Benefit** You gain an item bonus to skill checks you make as part of auditory actions, except Deception and Diplomacy checks. The range of your actions and spells with the [auditory](/trait/auditory) trait increases by the listed amount.\n**Drawback** You take a –2 penalty to Fortitude saves, as well as Deception, Diplomacy, and Stealth checks.\n\nYou gain a +1 item bonus, your range increases by 10 feet, and the duration is 1 minute.",
+    "data": {
+      "level": 1,
+      "rarity": "common",
+      "traits": [
+        "alchemical",
+        "consumable",
+        "elixir",
+        "mutagen",
+        "polymorph"
+      ],
+      "category": "held",
+      "price": "4 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "alchemical",
+          "slug": "alchemical"
+        },
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "elixir",
+          "slug": "elixir"
+        },
+        {
+          "label": "mutagen",
+          "slug": "mutagen"
+        },
+        {
+          "label": "polymorph",
+          "slug": "polymorph"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "alchemical",
+      "cheliax",
+      "consumable",
+      "elixir",
+      "equipment",
+      "held",
+      "mutagen",
+      "polymorph",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5256",
+        "page": 199
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "CE0D867E-AE4F-51E2-B8BE-2C7173EFEF61",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Megaphone Mutagen (Major)",
+    "slug": "megaphone-mutagen-major-cheliax-equipment-equipment-5256-4763",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\n**Benefit** You gain an item bonus to skill checks you make as part of auditory actions, except Deception and Diplomacy checks. The range of your actions and spells with the [auditory](/trait/auditory) trait increases by the listed amount.\n**Drawback** You take a –2 penalty to Fortitude saves, as well as Deception, Diplomacy, and Stealth checks.\n\nYou gain a +4 item bonus, your range increases by 40 feet, and the duration is 1 hour.",
+    "data": {
+      "level": 17,
+      "rarity": "common",
+      "traits": [
+        "alchemical",
+        "consumable",
+        "elixir",
+        "mutagen",
+        "polymorph"
+      ],
+      "category": "held",
+      "price": "3,000 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "alchemical",
+          "slug": "alchemical"
+        },
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "elixir",
+          "slug": "elixir"
+        },
+        {
+          "label": "mutagen",
+          "slug": "mutagen"
+        },
+        {
+          "label": "polymorph",
+          "slug": "polymorph"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "alchemical",
+      "cheliax",
+      "consumable",
+      "elixir",
+      "equipment",
+      "held",
+      "mutagen",
+      "polymorph",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5256",
+        "page": 199
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "FDC8DC13-4065-5F98-8383-347C731AF941",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Megaphone Mutagen (Moderate)",
+    "slug": "megaphone-mutagen-moderate-cheliax-equipment-equipment-5256-4761",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\n**Benefit** You gain an item bonus to skill checks you make as part of auditory actions, except Deception and Diplomacy checks. The range of your actions and spells with the [auditory](/trait/auditory) trait increases by the listed amount.\n**Drawback** You take a –2 penalty to Fortitude saves, as well as Deception, Diplomacy, and Stealth checks.\n\nYou gain a +2 item bonus, your range increases by 15 feet, and the duration is 10 minutes.",
+    "data": {
+      "level": 3,
+      "rarity": "common",
+      "traits": [
+        "alchemical",
+        "consumable",
+        "elixir",
+        "mutagen",
+        "polymorph"
+      ],
+      "category": "held",
+      "price": "12 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "alchemical",
+          "slug": "alchemical"
+        },
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "elixir",
+          "slug": "elixir"
+        },
+        {
+          "label": "mutagen",
+          "slug": "mutagen"
+        },
+        {
+          "label": "polymorph",
+          "slug": "polymorph"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "alchemical",
+      "cheliax",
+      "consumable",
+      "elixir",
+      "equipment",
+      "held",
+      "mutagen",
+      "polymorph",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5256",
+        "page": 199
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "622C9C40-DD98-5195-A6C1-36064EEECC6A",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Night Sky Elixir (Greater)",
+    "slug": "night-sky-elixir-greater-cheliax-equipment-equipment-5250-4749",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nFor the listed duration, you gain an item bonus to saving throws against effects created by devils and divine spells cast by devils.\n\nYou gain a +3 item bonus, and the duration is 8 hours.",
+    "data": {
+      "level": 15,
+      "rarity": "uncommon",
+      "traits": [
+        "alchemical",
+        "consumable",
+        "elixir"
+      ],
+      "category": "held",
+      "price": "1,300 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "alchemical",
+          "slug": "alchemical"
+        },
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "elixir",
+          "slug": "elixir"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "alchemical",
+      "cheliax",
+      "consumable",
+      "elixir",
+      "equipment",
+      "held",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5250",
+        "page": 176
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "A2A35D5B-3666-5519-B489-24113E102926",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Night Sky Elixir (Lesser)",
+    "slug": "night-sky-elixir-lesser-cheliax-equipment-equipment-5250-4747",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nFor the listed duration, you gain an item bonus to saving throws against effects created by devils and divine spells cast by devils.\n\nYou gain a +1 item bonus, and the duration is 10 minutes.",
+    "data": {
+      "level": 3,
+      "rarity": "uncommon",
+      "traits": [
+        "alchemical",
+        "consumable",
+        "elixir"
+      ],
+      "category": "held",
+      "price": "12 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "alchemical",
+          "slug": "alchemical"
+        },
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "elixir",
+          "slug": "elixir"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "alchemical",
+      "cheliax",
+      "consumable",
+      "elixir",
+      "equipment",
+      "held",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5250",
+        "page": 176
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "DE10154F-EAE3-5BFF-ABEE-8F1B52231E68",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Night Sky Elixir (Moderate)",
+    "slug": "night-sky-elixir-moderate-cheliax-equipment-equipment-5250-4748",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nFor the listed duration, you gain an item bonus to saving throws against effects created by devils and divine spells cast by devils.\n\nYou gain a +2 item bonus, and the duration is 1 hour.",
+    "data": {
+      "level": 9,
+      "rarity": "uncommon",
+      "traits": [
+        "alchemical",
+        "consumable",
+        "elixir"
+      ],
+      "category": "held",
+      "price": "150 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "alchemical",
+          "slug": "alchemical"
+        },
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "elixir",
+          "slug": "elixir"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "alchemical",
+      "cheliax",
+      "consumable",
+      "elixir",
+      "equipment",
+      "held",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5250",
+        "page": 176
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "56EE31E6-A90D-56BA-8BBE-F55B53DC78A1",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Pike Of The Monster Slayer",
+    "slug": "pike-of-the-monster-slayer-cheliax-equipment-equipment-5245",
+    "descr": "**Price** 3,000 gp\n\n**Usage** held in 2 hands\n\n**Bulk** 2\n\n**Base Weapon** [Longspear](/item/longspear-player-core)\n\n---\n\n_[+2 greater striking](/item/striking-gm-core) longspear_ with a skull mounted on the crossbar. During your daily preparations, you can douse the skull in the blood of a monster; the weapon gains the effects of a _[bane](/item/bane-impossible-magic-equipment-equipment-4986)_ rune until your next daily preparations, targeting a trait of the creature which supplied the blood.",
+    "data": {
+      "level": 13,
+      "rarity": "uncommon",
+      "traits": [
+        "magical"
+      ],
+      "category": "weapon",
+      "price": "3,000 gp",
+      "usage": "held in 2 hands",
+      "bulk": "2",
+      "traitLinks": [
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "reaction",
+          "traits": [
+            "manipulate"
+          ],
+          "name": "Blood of the Beast",
+          "text": "**Trigger** You reduce a non-humanoid creature or giant to 0 Hit Points; **Effect** You impale the creature’s heart, thrusting it through the beast’s back and exploding it in a shower of blood. Creatures within a 15-foot cone originating from the creature take 10d6 acid damage with a DC 30 basic Reflex save. On a critical failure, they’re also [blinded](/condition/blinded-player-core) until the end of their next turn as they’re coated in blood.",
+          "effect": "You impale the creature’s heart, thrusting it through the beast’s back and exploding it in a shower of blood. Creatures within a 15-foot cone originating from the creature take 10d6 acid damage with a DC 30 basic Reflex save. On a critical failure, they’re also [blinded](/condition/blinded-player-core) until the end of their next turn as they’re coated in blood.",
+          "trigger": "You reduce a non-humanoid creature or giant to 0 Hit Points",
+          "triggerBeforeDescription": true,
+          "description": ""
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "equipment",
+      "magical",
+      "remaster",
+      "weapon"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5245",
+        "page": 129
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "05669AAD-E539-50B1-91C5-B28C25DA1E91",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Pit's Protection",
+    "slug": "pit-s-protection-cheliax-equipment-equipment-5235",
+    "descr": "---\n\nYou gain resistance 5 to non-magical physical damage (except silver). Once per day, at any distance, the devil who holds this _bargained contract_ can invoke a punitive damages clause as a single action with the [concentrate](/trait/concentrate) trait to deal fire damage to you equal to twice your level, ignoring resistances, and gain half that many Hit Points.",
+    "data": {
+      "level": 15,
+      "rarity": "rare",
+      "traits": [
+        "contract",
+        "invested",
+        "magical"
+      ],
+      "category": "other",
+      "traitLinks": [
+        {
+          "label": "contract",
+          "slug": "contract"
+        },
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "two",
+          "traits": [
+            "concentrate",
+            "manipulate"
+          ],
+          "name": "Reasonable Force",
+          "text": "**Frequency** once per day; **Effect** You cite a right of self-defense article in your contract. The contract casts _diabolical mantle_, and you can then Shove or Demoralize an adjacent creature.",
+          "effect": "You cite a right of self-defense article in your contract. The contract casts _diabolical mantle_, and you can then Shove or Demoralize an adjacent creature.",
+          "description": "**Frequency** once per day"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "contract",
+      "equipment",
+      "invested",
+      "magical",
+      "other",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5235",
+        "page": 80
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "0E4D72A2-C670-5828-A14C-BCF895E6A5AD",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Sea Retrieval Line",
+    "slug": "sea-retrieval-line-cheliax-equipment-equipment-5240",
+    "descr": "**Price** 50 gp\n\n**Usage** held in 1 hand\n\n**Bulk** L",
+    "data": {
+      "level": 3,
+      "rarity": "common",
+      "traits": [
+        "magical"
+      ],
+      "category": "held",
+      "price": "50 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": "**Requirements** The target is in water; **Effect** The _sea retrieval line_ uncoils and stretches through the water toward a target of your choice—an unattended, stationary object or willing creature of 10 Bulk or less. The end of the rope moves 20 feet when you Activate it and at the start of each of your turns, to a maximum length of 120 feet, until it reaches the target or runs out of length. Once it reaches the target, the vine pulls the unattended object or willing creature toward you, or pulls you toward the stationary object, at the same rate."
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "equipment",
+      "held",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5240",
+        "page": 103
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "9777392D-63B5-5D84-8146-53309583AED1",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Soulpiercer",
+    "slug": "soulpiercer-cheliax-equipment-equipment-5251",
+    "descr": "**Price** 1,900 gp\n\n**Usage** held in 1 hand\n\n**Bulk** 1\n\n**Base Weapon** [Rapier](/item/rapier-player-core)\n\n---\n\n_+2 [astral](/item/astral-gm-core) striking low-grade silver rapier_.",
+    "data": {
+      "level": 12,
+      "rarity": "common",
+      "traits": [
+        "invested",
+        "magical"
+      ],
+      "category": "weapon",
+      "price": "1,900 gp",
+      "usage": "held in 1 hand",
+      "bulk": "1",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "one",
+          "traits": [
+            "concentrate"
+          ],
+          "name": "Extend",
+          "text": "**Frequency** once per 10 minutes; **Effect** You swing the _soulpiercer_ in a wide arc, extending its quicksilver blade. Your Strikes with the _soulpiercer_ have a reach of 15 feet until the end of your next turn.",
+          "effect": "You swing the _soulpiercer_ in a wide arc, extending its quicksilver blade. Your Strikes with the _soulpiercer_ have a reach of 15 feet until the end of your next turn.",
+          "description": "**Frequency** once per 10 minutes"
+        },
+        {
+          "actions": "two",
+          "traits": [
+            "concentrate",
+            "manipulate"
+          ],
+          "name": "Grant Mercy",
+          "text": "**Frequency** once per day; **Effect** You cast a 5th-rank _[phantom pain](/spell/phantom-pain-player-core)_ (DC 28).",
+          "effect": "You cast a 5th-rank _[phantom pain](/spell/phantom-pain-player-core)_ (DC 28).",
+          "description": "**Frequency** once per day"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "equipment",
+      "invested",
+      "magical",
+      "remaster",
+      "weapon"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5251",
+        "page": 176
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "AE556B43-82A3-53F3-B5BA-29CC50BC8F69",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Unholy Skill",
+    "slug": "unholy-skill-cheliax-equipment-equipment-5236",
+    "descr": "---\n\nWhen you gain this contract, choose a skill. You gain a +2 item bonus to checks with that skill. Once per week, at any distance, the devil who holds your _bargained contract_ can cite a royalties clause, taking from you the amount of currency you'd gain from Earning Income on an expert-rank task of your level. The currency teleports directly from your possessions to the devil's vaults. If you're unable to pay, the devil instead takes the item with a value higher than, but closest to, the amount you owe from your possessions as collateral, returning it when you pay the required amount.",
+    "data": {
+      "level": 5,
+      "rarity": "rare",
+      "traits": [
+        "contract",
+        "invested",
+        "magical",
+        "teleportation"
+      ],
+      "category": "other",
+      "traitLinks": [
+        {
+          "label": "contract",
+          "slug": "contract"
+        },
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        },
+        {
+          "label": "teleportation",
+          "slug": "teleportation"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "one",
+          "traits": [
+            "concentrate",
+            "magical",
+            "manipulate"
+          ],
+          "name": "Devil's Work",
+          "text": "**Frequency** once per hour; **Effect** You call upon your contract’s apprenticeship clause. You gain a +1 circumstance bonus to your next skill action, and it gains the [unholy](/trait/unholy) trait.",
+          "effect": "You call upon your contract’s apprenticeship clause. You gain a +1 circumstance bonus to your next skill action, and it gains the [unholy](/trait/unholy) trait.",
+          "description": "**Frequency** once per hour"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "contract",
+      "equipment",
+      "invested",
+      "magical",
+      "other",
+      "remaster",
+      "teleportation"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5236",
+        "page": 80
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "E2CE6B6C-2B3B-5C9E-BFFA-BDDE2D31AC2B",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Wind-up Widget (Hand-powered Digger)",
+    "slug": "wind-up-widget-hand-powered-digger-cheliax-equipment-equipment-5244-4744",
+    "descr": "**Usage** held in 2 hands\n\n**Bulk** L\n\n---\n\nWind up the magical widget before use.",
+    "data": {
+      "level": 5,
+      "rarity": "uncommon",
+      "traits": [
+        "magical"
+      ],
+      "category": "held",
+      "price": "140 gp",
+      "usage": "held in 2 hands",
+      "bulk": "1",
+      "traitLinks": [
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "text": "1 minute ([manipulate](/trait/manipulate)) **Frequency** once per day; **Effect** You turn the widget’s crank for 1 minute, and it comes to life. The widget operates autonomously—as described in its entry—for 10 minutes, then curls into a small metal ball until your next daily preparations.\n\nThe _hand-powered digger_ resembles a small handheld drill. Once activated and placed against a surface, at the start of each of your turns, it digs 15 feet in a straight line through dirt, sand, or another loose material (as a burrow Speed) or deals 5 damage to any harder or denser material, ignoring that material’s Hardness if it’s 4 or less. The digger leaves a tunnel 1 foot in diameter behind it."
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "equipment",
+      "held",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5244",
+        "page": 104
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "36340D2C-87A8-5224-9CBB-CBD3E3B1605C",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Wind-up Widget (Thieves' Friend)",
+    "slug": "wind-up-widget-thieves-friend-cheliax-equipment-equipment-5244-4745",
+    "descr": "**Usage** held in 2 hands\n\n**Bulk** L\n\n---\n\nWind up the magical widget before use.",
+    "data": {
+      "level": 4,
+      "rarity": "uncommon",
+      "traits": [
+        "magical"
+      ],
+      "category": "held",
+      "price": "80 gp",
+      "usage": "held in 2 hands",
+      "bulk": "1",
+      "traitLinks": [
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "text": "1 minute ([manipulate](/trait/manipulate)) **Frequency** once per day; **Effect** You turn the widget’s crank for 1 minute, and it comes to life. The widget operates autonomously—as described in its entry—for 10 minutes, then curls into a small metal ball until your next daily preparations.\n\nThe _thieves’ friend_ resembles a small thieves’ toolkit with clockwork legs. Once activated, at the start of each of your turns, it moves up to 30 feet in a straight line toward the nearest locked object within 120 feet of it, then attempts to [Pick a Lock](/action/pick-a-lock-player-core) with a +10 Thievery modifier. The _thieves’ friend_ can detect locked objects [hidden](/condition/hidden-player-core) in mundane ways but not those [concealed](/condition/concealed-player-core) by magic."
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "equipment",
+      "held",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5244",
+        "page": 105
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "E3BAA75C-57E7-51EB-94A5-ED169236C41D",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Wind-up Widget (Wind-up Spy)",
+    "slug": "wind-up-widget-wind-up-spy-cheliax-equipment-equipment-5244-4746",
+    "descr": "**Usage** held in 2 hands\n\n**Bulk** L\n\n---\n\nWind up the magical widget before use.",
+    "data": {
+      "level": 3,
+      "rarity": "uncommon",
+      "traits": [
+        "magical"
+      ],
+      "category": "held",
+      "price": "50 gp",
+      "usage": "held in 2 hands",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "text": "1 minute ([manipulate](/trait/manipulate)) **Frequency** once per day; **Effect** You turn the widget’s crank for 1 minute, and it comes to life. The widget operates autonomously—as described in its entry—for 10 minutes, then curls into a small metal ball until your next daily preparations.\n\nThe _wind-up spy_ resembles a small toy soldier in uniform. When activated, you choose a distance up to 80 feet, and the spy moves that far in a straight line. At the start of each of your turns, it records the next 6 seconds of sounds from within 25 feet, overwriting the previous 6 seconds. You can use a single action with the [auditory](/trait/auditory) trait to have it save the current recording and walk the same distance backward, ending the activation early. You can Interact with the spy to play back its current recording."
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "cheliax",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cheliax",
+      "equipment",
+      "held",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Cheliax, Infernal Inheritance",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5244",
+        "page": 105
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  }
+]
