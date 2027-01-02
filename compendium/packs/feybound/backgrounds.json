@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "Green Touched",
     "slug": "green-touched-feybound-background-background-703",
-    "descr": "Choose two attribute boosts. One must be to Strength\nor Wisdom, and one is a free attribute boost.\n\nYou're trained in the Nature skill, and the Herbology Lore skill. You gain the [Green Thumb](/action/green-thumb-feybound-action-action-4554) action.",
+    "descr": "Choose two attribute boosts. One must be to Strength\nor Wisdom, and one is a free attribute boost.\n\nYou're trained in the [Nature](/rule/nature-skill-player-core) skill, and the [Herbology Lore](/rule/lore-skill-player-core) skill. You gain the [Green Thumb](/action/green-thumb-feybound-action-action-4554) action.",
     "data": {
       "rarity": "rare",
       "traits": [],
@@ -40,7 +40,7 @@
     "systemVersion": "1.2.10",
     "name": "Lost Performer",
     "slug": "lost-performer-feybound-background-background-705",
-    "descr": "Choose two attribute boosts. One must be to Intelligence\nor Charisma, and one is a free attribute boost.\n\nYou're trained in the Performance skill, and the Fey Lore skill. You gain the [Fascinating Performance](/feat/fascinating-performance-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to Intelligence\nor Charisma, and one is a free attribute boost.\n\nYou're trained in the [Performance](/rule/performance-skill-player-core) skill, and the [Fey Lore](/rule/lore-skill-player-core) skill. You gain the [Fascinating Performance](/feat/fascinating-performance-player-core) skill feat.",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -74,7 +74,7 @@
     "systemVersion": "1.2.10",
     "name": "Star-Browed",
     "slug": "star-browed-feybound-background-background-707",
-    "descr": "Choose two attribute boosts. One must be to Wisdom\nor Charisma, and one is a free attribute boost.\n\nYou're trained in the Occultism skill, and the Fey Lore skill. Once per day, you can cast [_revealing light_](/spell/revealing-light-player-core) as an occult innate spell.",
+    "descr": "Choose two attribute boosts. One must be to Wisdom\nor Charisma, and one is a free attribute boost.\n\nYou're trained in the [Occultism](/rule/occultism-skill-player-core) skill, and the [Fey Lore](/rule/lore-skill-player-core) skill. Once per day, you can cast [_revealing light_](/spell/revealing-light-player-core) as an occult innate spell.",
     "data": {
       "rarity": "rare",
       "traits": [],
@@ -108,7 +108,7 @@
     "systemVersion": "1.2.10",
     "name": "The Godchild",
     "slug": "the-godchild-feybound-background-background-702",
-    "descr": "Choose two attribute boosts. One must be to Wisdom\nor Charisma, and one is a free attribute boost.\n\nYou're trained in the Occultism skill, and the Astrology Lore skill. You also gain the Invoke Blessing reaction.",
+    "descr": "Choose two attribute boosts. One must be to Wisdom\nor Charisma, and one is a free attribute boost.\n\nYou're trained in the [Occultism](/rule/occultism-skill-player-core) skill, and the [Astrology Lore](/rule/lore-skill-player-core) skill. You also gain the [Invoke Blessing](/action/invoke-blessing-feybound-action-action-4553) reaction.",
     "data": {
       "rarity": "rare",
       "traits": [],
@@ -142,7 +142,7 @@
     "systemVersion": "1.2.10",
     "name": "The Hunted",
     "slug": "the-hunted-feybound-background-background-704",
-    "descr": "Choose two attribute boosts. Each boost has to be to **Dexterity**, **Constitution**, or **Wisdom**.\n\nYou''re trained in both the Stealth and Survival skills. You gain your choice of either the [Terrain Expertise](/feat/terrain-expertise-player-core) or the [Terrain Stalker](/feat/terrain-stalker-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. Each boost has to be to **Dexterity**, **Constitution**, or **Wisdom**.\n\nYou''re trained in both the [Stealth](/rule/stealth-skill-player-core) and [Survival](/rule/survival-skill-player-core) skills. You gain your choice of either the [Terrain Expertise](/feat/terrain-expertise-player-core) or the [Terrain Stalker](/feat/terrain-stalker-player-core) skill feat.",
     "data": {
       "rarity": "rare",
       "traits": [],

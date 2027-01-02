@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "Brimstone Rain",
     "slug": "brimstone-rain-cheliax-spell-spell-2928",
-    "descr": "**Defense**\nbasic Reflex and Fortitude (see text)\n\n---\n\nGlobs of smoldering brimstone erupt from the earth, dealing 8d6 fire damage to each creature in the area with a basic Reflex save and choking them with sulfurous fumes. For the duration, the area is [difficult terrain](/rule/difficult-terrain-rules-2366), and breathing creatures that start their turn in the area must succeed at a Fortitude save or take 2d6 [persistent poison damage](/condition/persistent-damage-player-core); this is an inhaled poison effect. On a critical failure, they’re also [sickened](/condition/sickened-player-core) 1. You can [Dismiss](/action/dismiss-player-core) the spell.\n\n---\n**Heightened (+1)** The fire damage increases by 1d6, and the persistent poison damage increases by 1d6.",
+    "descr": "**Defense**\n[basic](/rule/basic-saving-throws-rules-2297) Reflex and Fortitude (see text)\n\n---\n\nGlobs of smoldering brimstone erupt from the earth, dealing 8d6 fire damage to each creature in the area with a basic Reflex save and choking them with sulfurous fumes. For the duration, the area is [difficult terrain](/rule/difficult-terrain-rules-2366), and breathing creatures that start their turn in the area must succeed at a Fortitude save or take 2d6 [persistent poison damage](/condition/persistent-damage-player-core); this is an inhaled poison effect. On a critical failure, they’re also [sickened](/condition/sickened-player-core) 1. You can [Dismiss](/action/dismiss-player-core) the spell.\n\n---\n**Heightened (+1)** The fire damage increases by 1d6, and the persistent poison damage increases by 1d6.",
     "data": {
       "rank": 5,
       "rarity": "uncommon",
@@ -257,7 +257,7 @@
     "systemVersion": "1.2.10",
     "name": "Diabolical Mantle",
     "slug": "diabolical-mantle-cheliax-spell-spell-2929",
-    "descr": "You gain greater darkvision, immunity to fire, resistance 5 to physical damage (except silver) and poison damage, and weakness 5 to holy. Damage you deal has the [unholy](/trait/unholy) trait. Once during the duration, you can cast 4th-rank _[translocate](/spell/translocate-player-core)_ as a divine innate spell.",
+    "descr": "You gain [greater darkvision](/action/greater-darkvision-monster-core), immunity to fire, resistance 5 to physical damage (except silver) and poison damage, and weakness 5 to holy. Damage you deal has the [unholy](/trait/unholy) trait. Once during the duration, you can cast 4th-rank _[translocate](/spell/translocate-player-core)_ as a divine innate spell.",
     "data": {
       "rank": 7,
       "rarity": "uncommon",
@@ -339,7 +339,7 @@
     "systemVersion": "1.2.10",
     "name": "Gift Of Dusk",
     "slug": "gift-of-dusk-cheliax-spell-spell-2947",
-    "descr": "Inky energy seeps into your target's shadow, giving it a chance to free itself. The target attempts a Fortitude save.\n\n**Critical Success** The target is unaffected.\n\n**Success** The shadow's freedom is short lived. The target is [enfeebled](/condition/enfeebled-player-core) 1 for 1 minute.\n\n**Failure** The creature is afflicted with dusk's freedom at stage 1. The Fortitude DC to recover is equal to your spell DC.\n\n**Critical Failure** As failure, but the creature is afflicted at stage 2.\n\n**Dusk's Freedom** ([curse](/trait/curse)) **Level** 7; **Stage 1** enfeebled 2 (1 round);\n**Stage 2** enfeebled 3 (1 round); **Stage 3** enfeebled 4 and the shadow detaches as an independent creature. Use the statistics for a shadow, though it can't create shadow spawn. The shadow is friendly to the curse's caster and hostile to the creature it was attached to. The stage can't be reduced until the shadow is slain, which immediately ends the curse.\n\n---\n**Heightened (6th)** The curse’s level increases to 11. At stage 3, instead of a shadow, you create a greater shadow (_Monster Core_ 306).",
+    "descr": "Inky energy seeps into your target's shadow, giving it a chance to free itself. The target attempts a Fortitude save.\n\n**Critical Success** The target is unaffected.\n\n**Success** The shadow's freedom is short lived. The target is [enfeebled](/condition/enfeebled-player-core) 1 for 1 minute.\n\n**Failure** The creature is afflicted with dusk's freedom at stage 1. The Fortitude DC to recover is equal to your spell DC.\n\n**Critical Failure** As failure, but the creature is afflicted at stage 2.\n\n**Dusk's Freedom** ([curse](/trait/curse)) **Level** 7; **Stage 1** enfeebled 2 (1 round);\n**Stage 2** enfeebled 3 (1 round); **Stage 3** enfeebled 4 and the shadow detaches as an independent creature. Use the statistics for a [shadow](/creature/shadow-monster-core), though it can't create shadow spawn. The shadow is friendly to the curse's caster and hostile to the creature it was attached to. The stage can't be reduced until the shadow is slain, which immediately ends the curse.\n\n---\n**Heightened (6th)** The curse’s level increases to 11. At stage 3, instead of a shadow, you create a greater shadow (_Monster Core_ 306).",
     "data": {
       "rank": 4,
       "rarity": "common",
@@ -353,7 +353,7 @@
       "cost": "",
       "cast": "Two Actions",
       "range": "30 feet",
-      "targets": "1 creature that has a shadow",
+      "targets": "1 creature that has a [shadow](/creature/shadow-monster-core)",
       "requirements": "",
       "trigger": "",
       "defense": "fortitude",
@@ -426,7 +426,7 @@
     "systemVersion": "1.2.10",
     "name": "Gloom Mantle",
     "slug": "gloom-mantle-cheliax-spell-spell-2948",
-    "descr": "You shroud yourself in shadow. When you Cast this Spell and the first time each round you Sustain it, you become [concealed](/condition/concealed-player-core) until the end of your next turn, though you can’t use this concealment to [Hide](/action/hide-player-core) or [Sneak](/action/sneak-player-core). You lose this concealment if you’re ever in an area of bright light.",
+    "descr": "You shroud yourself in shadow. When you Cast this Spell and the first time each round you [Sustain](/action/sustain-player-core) it, you become [concealed](/condition/concealed-player-core) until the end of your next turn, though you can’t use this concealment to [Hide](/action/hide-player-core) or [Sneak](/action/sneak-player-core). You lose this concealment if you’re ever in an area of bright light.",
     "data": {
       "rank": 1,
       "rarity": "common",
@@ -514,7 +514,7 @@
     "systemVersion": "1.2.10",
     "name": "Infernal Supervision",
     "slug": "infernal-supervision-cheliax-spell-spell-2930",
-    "descr": "Infernal influence guides your words. For the duration, you have the [Additional Lore](/feat/additional-lore-player-core) feat for Legal Lore and gain a +1 status bonus to Deception and Intimidation checks, which increases to +2 against holy creatures.\n\n---\n**Heightened (4th)** Increase the duration to 1 hour.\n\n**Heightened (6th)** Increase the duration to 8 hours.",
+    "descr": "Infernal influence guides your words. For the duration, you have the [Additional Lore](/feat/additional-lore-player-core) feat for Legal Lore and gain a +1 status bonus to [Deception](/rule/deception-skill-player-core) and [Intimidation](/rule/intimidation-skill-player-core) checks, which increases to +2 against holy creatures.\n\n---\n**Heightened (4th)** Increase the duration to 1 hour.\n\n**Heightened (6th)** Increase the duration to 8 hours.",
     "data": {
       "rank": 2,
       "rarity": "uncommon",
@@ -591,7 +591,7 @@
     "systemVersion": "1.2.10",
     "name": "Kiss The Ring",
     "slug": "kiss-the-ring-cheliax-spell-spell-2931",
-    "descr": "Creatures that rank below you in a shared hierarchical organization treat the result of their Will save as one degree of success worse.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target is [frightened](/condition/frightened-player-core) 1.\n\n**Failure** The target is frightened 1. On its next turn, it must Stride in your direction (stopping if its movement brings it adjacent to you), then [Drop Prone](/action/drop-prone-player-core) before using actions to do anything else. The target can’t use hostile actions against you for the spell’s duration. If you use a hostile action against the target, the spell ends.\n\n**Critical Failure** As failure, but hostility doesn’t end the effect.\n\n---\n**Heightened (8th)** You can target up to 5 creatures.\n\n**Heightened (10th)** You can target up to 10 creatures.",
+    "descr": "Creatures that rank below you in a shared hierarchical organization treat the result of their Will save as one degree of success worse.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target is [frightened](/condition/frightened-player-core) 1.\n\n**Failure** The target is frightened 1. On its next turn, it must [Stride](/action/stride-player-core) in your direction (stopping if its movement brings it adjacent to you), then [Drop Prone](/action/drop-prone-player-core) before using actions to do anything else. The target can’t use hostile actions against you for the spell’s duration. If you use a hostile action against the target, the spell ends.\n\n**Critical Failure** As failure, but hostility doesn’t end the effect.\n\n---\n**Heightened (8th)** You can target up to 5 creatures.\n\n**Heightened (10th)** You can target up to 10 creatures.",
     "data": {
       "rank": 6,
       "rarity": "uncommon",
@@ -1008,7 +1008,7 @@
     "systemVersion": "1.2.10",
     "name": "Searing Rain",
     "slug": "searing-rain-cheliax-spell-spell-2936",
-    "descr": "You call forth a torrential downpour of boiling water that deals 6d6 bludgeoning damage and 2d6 [persistent fire damage](/condition/persistent-damage-player-core), with a basic Reflex save to each creature in the area. The downpour also leaves a cloud of thick steam. For the spell’s duration, all creatures within the area are [concealed](/condition/concealed-player-core), and all creatures outside the area are concealed to creatures within it. You can [Dismiss](/action/dismiss-player-core) this effect.\n\n---\n**Heightened (+1)** The bludgeoning damage and persistent fire damage each increase by 1d6.",
+    "descr": "You call forth a torrential downpour of boiling water that deals 6d6 bludgeoning damage and 2d6 [persistent fire damage](/condition/persistent-damage-player-core), with a [basic ](/rule/basic-saving-throws-rules-2297)Reflex save to each creature in the area. The downpour also leaves a cloud of thick steam. For the spell’s duration, all creatures within the area are [concealed](/condition/concealed-player-core), and all creatures outside the area are concealed to creatures within it. You can [Dismiss](/action/dismiss-player-core) this effect.\n\n---\n**Heightened (+1)** The bludgeoning damage and persistent fire damage each increase by 1d6.",
     "data": {
       "rank": 5,
       "rarity": "common",
@@ -1334,7 +1334,7 @@
     "systemVersion": "1.2.10",
     "name": "Tenebrous Freedom",
     "slug": "tenebrous-freedom-cheliax-spell-spell-2951",
-    "descr": "You liberate the shadow from a creature within range. When you Cast the Spell and each time you Sustain it, the shadow moves. The target is [enfeebled](/condition/enfeebled-player-core) 2 and [clumsy](/condition/clumsy-player-core) 2 while its shadow is detached, but the target can reattach its shadow by either succeeding at a [Grapple](/action/grapple-player-core) action against your spell DC or performing a 2-action activity with the [manipulate](/trait/manipulate) trait while the shadow is within reach. The shadow is otherwise intangible. The target attempts a Fortitude save when you first Cast the Spell.\n\n**Critical Success** The target is unaffected.\n\n**Success** The shadow breaks free and moves 5 feet in a direction of your choice. Each time you Sustain the spell, the shadow moves another 5 feet.\n\n**Failure** As a success, but the shadow moves 10 feet when you Cast or Sustain the Spell.\n\n**Critical Failure** As a success, but the shadow moves 15 feet when you Cast or Sustain the Spell.\n\n---\n**Heightened (8th)** The target is enfeebled 3 and clumsy 3 while its shadow is detached.",
+    "descr": "You liberate the shadow from a creature within range. When you Cast the Spell and each time you [Sustain](/action/sustain-player-core) it, the shadow moves. The target is [enfeebled](/condition/enfeebled-player-core) 2 and [clumsy](/condition/clumsy-player-core) 2 while its shadow is detached, but the target can reattach its shadow by either succeeding at a [Grapple](/action/grapple-player-core) action against your spell DC or performing a 2-action activity with the [manipulate](/trait/manipulate) trait while the shadow is within reach. The shadow is otherwise intangible. The target attempts a Fortitude save when you first Cast the Spell.\n\n**Critical Success** The target is unaffected.\n\n**Success** The shadow breaks free and moves 5 feet in a direction of your choice. Each time you Sustain the spell, the shadow moves another 5 feet.\n\n**Failure** As a success, but the shadow moves 10 feet when you Cast or Sustain the Spell.\n\n**Critical Failure** As a success, but the shadow moves 15 feet when you Cast or Sustain the Spell.\n\n---\n**Heightened (8th)** The target is enfeebled 3 and clumsy 3 while its shadow is detached.",
     "data": {
       "rank": 4,
       "rarity": "uncommon",
@@ -1413,7 +1413,7 @@
     "systemVersion": "1.2.10",
     "name": "The Night Is Mine",
     "slug": "the-night-is-mine-cheliax-spell-spell-2950",
-    "descr": "You turn the darkness itself on those who hide within. The target takes 2d4 cold damage with a basic Reflex save. If a creature within range attempts to [Hide](/action/hide-player-core), you can cast this spell targeting them as a reaction.\n\n---\n**Heightened (+1)** The damage increases by 2d4.",
+    "descr": "You turn the darkness itself on those who hide within. The target takes 2d4 cold damage with a [basic](/rule/basic-saving-throws-rules-2297) Reflex save. If a creature within range attempts to [Hide](/action/hide-player-core), you can cast this spell targeting them as a reaction.\n\n---\n**Heightened (+1)** The damage increases by 2d4.",
     "data": {
       "rank": 1,
       "rarity": "uncommon",
@@ -1436,7 +1436,8 @@
       "traditionsText": "",
       "type": "focus",
       "castActions": [
-        "reaction"
+        "reaction",
+        "one"
       ],
       "actions": "reaction",
       "traitLinks": [
@@ -1584,7 +1585,7 @@
     "systemVersion": "1.2.10",
     "name": "Unending Tears",
     "slug": "unending-tears-cheliax-spell-spell-2937",
-    "descr": "You force sorrow upon your target, and their eyes well with water, impairing their vision and making them weep uncontrollably. The target must attempt a Will save.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target is [dazzled](/condition/dazzled-player-core) until they Interact to clear their vision.\n\n**Failure** The target is dazzled and [stupefied](/condition/stupefied-player-core) 1, and one ongoing emotion effect on them of your choice that has a lower counteract rank than this spell is suppressed for the spell’s duration.\n\n**Critical Failure** As failure, and the target can’t speak for as long as they are stupefied.",
+    "descr": "You force sorrow upon your target, and their eyes well with water, impairing their vision and making them weep uncontrollably. The target must attempt a Will save.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target is [dazzled](/condition/dazzled-player-core) until they [Interact](/action/interact-player-core) to clear their vision.\n\n**Failure** The target is dazzled and [stupefied](/condition/stupefied-player-core) 1, and one ongoing emotion effect on them of your choice that has a lower [counteract](/rule/counteracting-rules-3280) rank than this spell is suppressed for the spell’s duration.\n\n**Critical Failure** As failure, and the target can’t speak for as long as they are stupefied.",
     "data": {
       "rank": 4,
       "rarity": "common",

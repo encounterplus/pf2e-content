@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "Bellowing Croak",
     "slug": "bellowing-croak-cheliax-action-action-4540",
-    "descr": "**Frequency** once per day\n\nYour regal toad lets loose an ear-bleeding croak. All creatures in a 15-foot [emanation](/rule/emanation-rules-2387) take 1d6 sonic damage for every 2 levels the toad has (basic Fortitude save). This uses a trained DC using the regal toad’s Constitution modifier or an expert DC if the toad is specialized.",
+    "descr": "**Cost** Two Actions\n\n**Frequency** once per day\n\nYour [regal toad](/rule/regal-toad-cheliax-animal-companion-animal-companion-134) lets loose an ear-bleeding croak. All creatures in a 15-foot [emanation](/rule/emanation-rules-2387) take 1d6 sonic damage for every 2 levels the toad has ([basic](/rule/basic-saving-throws-rules-2297) Fortitude save). This uses a trained DC using the regal toad’s Constitution modifier or an expert DC if the toad is [specialized](/rule/specialized-animal-companions-rules-2120).",
     "data": {
       "rarity": "common",
       "traits": [
@@ -59,7 +59,7 @@
     "systemVersion": "1.2.10",
     "name": "Bucking Trample",
     "slug": "bucking-trample-cheliax-action-action-4542",
-    "descr": "---\n\nThe yzobu Strides up to its Speed. During this movement, it can Strike up to two times. Each of these Strikes can be made at any point during its movement, but they must be made against different targets.",
+    "descr": "**Cost** Two Actions\n\nThe [yzobu](/rule/yzobu-cheliax-animal-companion-animal-companion-136) [Strides](/action/stride-player-core) up to its Speed. During this movement, it can Strike up to two times. Each of these [Strikes](/action/strike-player-core) can be made at any point during its movement, but they must be made against different targets.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -98,7 +98,7 @@
     "systemVersion": "1.2.10",
     "name": "Regurgitate Soil",
     "slug": "regurgitate-soil-cheliax-action-action-4539",
-    "descr": "**Frequency** once per hour\n\nYour knurled worm violently regurgitates a 30-foot [cone](/rule/cone-rules-2386) of dirt and soil, dealing 1d6 bludgeoning damage for every 2 levels the worm has to all creatures in the area (basic Reflex save). This uses a trained DC using the worm’s Constitution modifier or an expert DC if the worm is specialized.",
+    "descr": "**Cost** Two Actions\n\n**Frequency** once per hour\n\nYour [knurled worm](/rule/knurled-worm-cheliax-animal-companion-animal-companion-133) violently regurgitates a 30-foot [cone](/rule/cone-rules-2386) of dirt and soil, dealing 1d6 bludgeoning damage for every 2 levels the worm has to all creatures in the area ([basic ](/rule/basic-saving-throws-rules-2297)Reflex save). This uses a trained DC using the worm’s Constitution modifier or an expert DC if the worm is [specialized](/rule/specialized-animal-companions-rules-2120).",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -137,7 +137,7 @@
     "systemVersion": "1.2.10",
     "name": "Slobbering Bite",
     "slug": "slobbering-bite-cheliax-action-action-4538",
-    "descr": "---\n\nYour goblin dog makes a jaws Strike. If the Strike hits, the target is covered in viscous saliva and can't use reactions until it [Interacts](/action/interact-player-core) to wipe away the drool.",
+    "descr": "**Cost** Two Actions\n\nYour [goblin dog](/rule/goblin-dog-cheliax-animal-companion-animal-companion-132) makes a jaws [Strike](/action/strike-player-core). If the Strike hits, the target is covered in viscous saliva and can't use reactions until it [Interacts](/action/interact-player-core) to wipe away the drool.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -176,7 +176,7 @@
     "systemVersion": "1.2.10",
     "name": "Swing the Censer",
     "slug": "swing-the-censer-cheliax-action-action-4516",
-    "descr": "**Frequency** once per 10 minutes\n\n**Requirements** You are holding your censer implement.\n\nYou swing your censer in a wide arc, causing the smoke it issues to thicken. Until the start of your next turn, creatures within the smoke are [concealed](/condition/concealed-player-core), and all creatures outside the smoke are concealed to those within it.",
+    "descr": "**Cost** Single Action\n\n**Frequency** once per 10 minutes\n\n**Requirements** You are holding your censer implement.\n\nYou swing your censer in a wide arc, causing the smoke it issues to thicken. Until the start of your next turn, creatures within the smoke are [concealed](/condition/concealed-player-core), and all creatures outside the smoke are concealed to those within it.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -223,7 +223,7 @@
     "systemVersion": "1.2.10",
     "name": "Unsettling Stridulation",
     "slug": "unsettling-stridulation-cheliax-action-action-4541",
-    "descr": "---\n\nThe Thorngrip shuffler rubs its legs together, creating a dissonant creak. It attempts to [Demoralize](/action/demoralize-player-core) a creature within 30 feet; this attempt gains the [auditory](/trait/auditory) trait, and the shuffler doesn't take a penalty to the check for not sharing a language with the target. While frightened by this ability, the target is [off-guard](/condition/off-guard-player-core) to your Thorngrip shuffler.",
+    "descr": "**Cost** Single Action\n\nThe [Thorngrip shuffler](/rule/thorngrip-shuffler-cheliax-animal-companion-animal-companion-135) rubs its legs together, creating a dissonant creak. It attempts to [Demoralize](/action/demoralize-player-core) a creature within 30 feet; this attempt gains the [auditory](/trait/auditory) trait, and the shuffler doesn't take a penalty to the check for not sharing a language with the target. While [frightened](/condition/frightened-player-core) by this ability, the target is [off-guard](/condition/off-guard-player-core) to your Thorngrip shuffler.",
     "data": {
       "rarity": "common",
       "traits": [],

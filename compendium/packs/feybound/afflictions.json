@@ -56,7 +56,7 @@
     "systemVersion": "1.2.10",
     "name": "Curse of the Abandoned",
     "slug": "curse-of-the-abandoned-feybound-curse-curse-114",
-    "descr": "**Saving Throw**\nDC 30 Will\n\n**Effect**\nWhenever you Cast a divine Spell, activate a divine item, or use any other effect with the [divine](/trait/divine) trait, you must first succeed at a DC 5 flat check or the effect fails and any actions used are lost. Creatures that target you with such an effect must do the same. If you're holy or unholy, you are frightened 1 when you gain the curse and can't reduce your [frightened](/condition/frightened-player-core) condition lower than 1 until this curse is removed.",
+    "descr": "**Saving Throw**\nDC 30 Will\n\n**Effect**\nWhenever you Cast a divine Spell, activate a divine item, or use any other effect with the [divine](/trait/divine) trait, you must first succeed at a DC 5 flat check or the effect fails and any actions used are lost. Creatures that target you with such an effect must do the same. If you're [holy](/trait/holy) or [unholy](/trait/unholy), you are frightened 1 when you gain the curse and can't reduce your [frightened](/condition/frightened-player-core) condition lower than 1 until this curse is removed.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -106,7 +106,7 @@
     "systemVersion": "1.2.10",
     "name": "Curse of the Interloper",
     "slug": "curse-of-the-interloper-feybound-curse-curse-112",
-    "descr": "**Saving Throw**\nFortitude save against the hard DC for the fey's level\n\n**Effect**\nYou're often mistaken for a known criminal or accused of being a thief. The starting attitude of new people and groups you meet is one step worse than normal (typically unfriendly instead of indifferent). Additionally, all fey know about you and your crime; for many, this means that their starting attitude is two steps worse than normal (typically hostile instead of indifferent), though some fey might find your impudence amusing.",
+    "descr": "**Saving Throw**\nFortitude save against the [hard DC for the fey's level](/rule/difficulty-classes-rules-2627)\n\n**Effect**\nYou're often mistaken for a known criminal or accused of being a thief. The starting attitude of new people and groups you meet is one step worse than normal (typically [unfriendly](/condition/unfriendly-player-core) instead of [indifferent](/condition/indifferent-player-core)). Additionally, all fey know about you and your crime; for many, this means that their starting attitude is two steps worse than normal (typically hostile instead of indifferent), though some fey might find your impudence amusing.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -155,7 +155,7 @@
     "systemVersion": "1.2.10",
     "name": "Frozen Heart Curse",
     "slug": "frozen-heart-curse-feybound-curse-curse-115",
-    "descr": "**Saving Throw**\nDC 19 Fortitude\n\n**Effect**\nYou gain weakness 5 to cold damage and treat the temperature around you as mild cold if it's warmer, regardless of the actual environment. You treat mild cold and colder temperatures as one category more severe.",
+    "descr": "**Saving Throw**\nDC 19 Fortitude\n\n**Effect**\nYou gain weakness 5 to cold damage and treat the temperature around you as [mild cold](/rule/temperature-rules-2820) if it's warmer, regardless of the actual environment. You treat mild cold and colder temperatures as one category more severe.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -211,7 +211,7 @@
     "systemVersion": "1.2.10",
     "name": "Immutable Fate",
     "slug": "immutable-fate-feybound-curse-curse-116",
-    "descr": "**Saving Throw**\nDC 22 Will\n\n**Effect**\n You're immune to fortune effects. If you would be affected by a fortune effect, you instead become frightened 1 or increase your existing frightened value by 1 (to a maximum of frightened 4).",
+    "descr": "**Saving Throw**\nDC 22 Will\n\n**Effect**\n You're immune to [fortune](/trait/fortune) effects. If you would be affected by a fortune effect, you instead become [frightened](/condition/frightened-player-core) 1 or increase your existing frightened value by 1 (to a maximum of frightened 4).",
     "data": {
       "rarity": "common",
       "traits": [
@@ -261,7 +261,7 @@
     "systemVersion": "1.2.10",
     "name": "Mourner's Curse",
     "slug": "mourner-s-curse-feybound-curse-curse-117",
-    "descr": "**Saving Throw**\nDC 20 Will\n\n**Effect**\nYou can't benefit from positive emotion effects, such as _courageous anthem_ or _soothe_.",
+    "descr": "**Saving Throw**\nDC 20 Will\n\n**Effect**\nYou can't benefit from positive [emotion](/trait/emotion) effects, such as _[courageous anthem](/spell/courageous-anthem-player-core)_ or _[soothe](/spell/soothe-player-core)_.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -317,7 +317,7 @@
     "systemVersion": "1.2.10",
     "name": "Oathbreaker Curse",
     "slug": "oathbreaker-curse-feybound-curse-curse-118",
-    "descr": "**Saving Throw**\nDC 26 Will\n\n**Effect**\n Whenever you willingly and knowingly promise to carry out a particular action or task, you're bound to do so or face a backlash from fate. If you irreversibly fail the task or make no meaningful progress toward completing it for 2 fortnights, you become doomed 1. This [doomed](/condition/doomed-player-core) condition can't be decreased or removed in any way other than by making progress toward completing the task or making amends to the one the task was promised to if the task has become impossible. While you're doomed in this way, other creatures sense your untrustworthiness, and you take a –2 status penalty to Deception checks to Lie and to Diplomacy checks to Make an Impression or Request.",
+    "descr": "**Saving Throw**\nDC 26 Will\n\n**Effect**\n Whenever you willingly and knowingly promise to carry out a particular action or task, you're bound to do so or face a backlash from fate. If you irreversibly fail the task or make no meaningful progress toward completing it for 2 fortnights, you become doomed 1. This [doomed](/condition/doomed-player-core) condition can't be decreased or removed in any way other than by making progress toward completing the task or making amends to the one the task was promised to if the task has become impossible. While you're doomed in this way, other creatures sense your untrustworthiness, and you take a –2 status penalty to [Deception](/rule/deception-skill-player-core) checks to [Lie](/action/lie-player-core) and to [Diplomacy](/rule/diplomacy-skill-player-core) checks to [Make an Impression](/action/make-an-impression-player-core) or [Request](/action/request-player-core).",
     "data": {
       "rarity": "common",
       "traits": [
@@ -367,7 +367,7 @@
     "systemVersion": "1.2.10",
     "name": "Pledged Revival",
     "slug": "pledged-revival-feybound-curse-curse-119",
-    "descr": "**Saving Throw**\nDC 24 Will (see text)\n\n**Effect**\nThe next time you die, you're resurrected after 1 minute, as a critical success on _resurrect_. This curse can be applied if you're already dead, in which case you're immediately resurrected. If you're willing to return to life, you can choose to automatically fail your Will save. In return for your life, you're required to perform a single task of the fey's choice (as geas). The fey can make this request at any time and from any distance. In addition, you gain the fadrim versatile heritage, losing any mechanical benefits from your previous heritage. Once the task is complete, the curse ends, although you retain your life and the [fadrim](/heritage/fadrim-feybound-heritage-heritage-484) heritage.",
+    "descr": "**Saving Throw**\nDC 24 Will (see text)\n\n**Effect**\nThe next time you die, you're resurrected after 1 minute, as a critical success on _resurrect_. This curse can be applied if you're already dead, in which case you're immediately resurrected. If you're willing to return to life, you can choose to automatically fail your Will save. In return for your life, you're required to perform a single task of the fey's choice (as [geas](/ritual/geas-player-core)). The fey can make this request at any time and from any distance. In addition, you gain the fadrim versatile heritage, losing any mechanical benefits from your previous heritage. Once the task is complete, the curse ends, although you retain your life and the [fadrim](/heritage/fadrim-feybound-heritage-heritage-484) heritage.",
     "data": {
       "rarity": "common",
       "traits": [

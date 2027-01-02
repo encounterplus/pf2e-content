@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "Dragonfly Swoop",
     "slug": "dragonfly-swoop-feybound-action-action-4544",
-    "descr": "---\n\nThe giant dragonfly [Flies](/action/fly-player-core) and makes a mandible Strike at any point during its movement.",
+    "descr": "**Cost** Two Actions\n\nThe [giant dragonfly](/rule/giant-dragonfly-feybound-animal-companion-animal-companion-138) [Flies](/action/fly-player-core) and makes a mandible [Strike](/action/strike-player-core) at any point during its movement.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -45,7 +45,7 @@
     "systemVersion": "1.2.10",
     "name": "Echoing Call",
     "slug": "echoing-call-feybound-action-action-4546",
-    "descr": "**Frequency** once per day\n\nYour voice or music echoes farther than others. If your next action has the [auditory](/trait/auditory) trait, increase its range by 30 feet.",
+    "descr": "**Cost** Free Action\n\n**Frequency** once per day\n\nYour voice or music echoes farther than others. If your next action has the [auditory](/trait/auditory) trait, increase its range by 30 feet.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -92,7 +92,7 @@
     "systemVersion": "1.2.10",
     "name": "Green Thumb",
     "slug": "green-thumb-feybound-action-action-4554",
-    "descr": "**Frequency** once per day\n\nYou touch an adjacent plant, causing it to grow rapidly and flower. Petals and spores fill the air around you, causing you to become [concealed](/condition/concealed-player-core) until the start of your next turn. As the nature of this effect still leaves your location obvious, you can't use this concealment to [Hide](/action/hide-player-core) or [Sneak](/action/sneak-player-core).",
+    "descr": "**Cost** Single Action\n\n**Frequency** once per day\n\nYou touch an adjacent plant, causing it to grow rapidly and flower. Petals and spores fill the air around you, causing you to become [concealed](/condition/concealed-player-core) until the start of your next turn. As the nature of this effect still leaves your location obvious, you can't use this concealment to [Hide](/action/hide-player-core) or [Sneak](/action/sneak-player-core).",
     "data": {
       "rarity": "common",
       "traits": [
@@ -145,14 +145,14 @@
     "systemVersion": "1.2.10",
     "name": "Gremlin Lice",
     "slug": "gremlin-lice-feybound-action-action-4547",
-    "descr": "**Trigger** A creature touches you, such as by hitting you with an unarmed attack, successfully [Grappling](/action/grapple-player-core) you, or using a touch-range spell against you\n\nSome of the lice infesting you jump to your attacker. The triggering creature must succeed at a Reflex save against the higher of your class DC or spell DC or become [stupefied](/condition/stupefied-player-core) 1 as lice distract it (stupefied 2 on a critical failure). The creature can use an [Interact](/action/interact-player-core) action to scratch itself to suppress the stupefied condition from the lice for 1 round. The infestation ends after 24 hours or if the creature is fully submerged in water or exposed to a severe cold environment, whichever happens first.",
+    "descr": "**Cost** Reaction\n\n**Trigger** A creature touches you, such as by hitting you with an unarmed attack, successfully [Grappling](/action/grapple-player-core) you, or using a touch-range spell against you\n\nSome of the lice infesting you jump to your attacker. The triggering creature must succeed at a Reflex save against the higher of your class DC or spell DC or become [stupefied](/condition/stupefied-player-core) 1 as lice distract it (stupefied 2 on a critical failure). The creature can use an [Interact](/action/interact-player-core) action to scratch itself to suppress the stupefied condition from the lice for 1 round. The infestation ends after 24 hours or if the creature is fully submerged in water or exposed to a severe cold environment, whichever happens first.",
     "data": {
       "rarity": "common",
       "traits": [],
       "category": "action",
       "frequency": "",
       "requirements": "",
-      "trigger": "A creature touches you, such as by hitting you with an unarmed attack, successfully Grappling you, or using a touch-range spell against you",
+      "trigger": "A creature touches you, such as by hitting you with an unarmed attack, successfully [Grappling](/action/grapple-player-core) you, or using a touch-range spell against you",
       "actions": "reaction",
       "traitLinks": []
     },
@@ -184,7 +184,7 @@
     "systemVersion": "1.2.10",
     "name": "Hilarious Insult",
     "slug": "hilarious-insult-feybound-action-action-4548",
-    "descr": "**Frequency** once per day\n\nYou attempt to [Demoralize](/action/demoralize-player-core) a creature. If you succeed, the target spends the first action on its next turn with the [confused](/condition/confused-player-core) condition. If you critically succeed, the creature is instead confused until the end of its next turn.",
+    "descr": "**Cost** Two Actions\n\n**Frequency** once per day\n\nYou attempt to [Demoralize](/action/demoralize-player-core) a creature. If you succeed, the target spends the first action on its next turn with the [confused](/condition/confused-player-core) condition. If you critically succeed, the creature is instead confused until the end of its next turn.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -237,7 +237,7 @@
     "systemVersion": "1.2.10",
     "name": "Invigorating Nobility",
     "slug": "invigorating-nobility-feybound-action-action-4545",
-    "descr": "---\n\nThe unicorn touches their horn to the virtuous fallen, bringing them away from death's brink. The unicorn heals an adjacent creature an amount of Hit Points equal to your 2d8 + your level. If the target is [prone](/condition/prone-player-core), it can [Stand](/action/stand-player-core) as a free action. The creature then becomes immune to Invigorating Nobility for 10 minutes.",
+    "descr": "**Cost** Single Action\n\nThe [unicorn](/rule/unicorn-feybound-animal-companion-animal-companion-139) touches their horn to the virtuous fallen, bringing them away from death's brink. The unicorn heals an adjacent creature an amount of Hit Points equal to your 2d8 + your level. If the target is [prone](/condition/prone-player-core), it can [Stand](/action/stand-player-core) as a free action. The creature then becomes immune to Invigorating Nobility for 10 minutes.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -302,7 +302,7 @@
     "systemVersion": "1.2.10",
     "name": "Invoke Blessing",
     "slug": "invoke-blessing-feybound-action-action-4553",
-    "descr": "**Frequency** once per day\n\n**Trigger** You’re about to attempt a saving throw\n\nYou silently request the blessing of your fairy godparent, and they use their magic to twist fate in your favor. Roll your check twice and take the better result.",
+    "descr": "**Cost** Reaction\n\n**Frequency** once per day\n\n**Trigger** You’re about to attempt a saving throw\n\nYou silently request the blessing of your fairy godparent, and they use their magic to twist fate in your favor. Roll your check twice and take the better result.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -355,7 +355,7 @@
     "systemVersion": "1.2.10",
     "name": "Unluck",
     "slug": "unluck-feybound-action-action-4549",
-    "descr": "**Frequency** once per day\n\nYou impose some distinct bad luck on everyone around you. Each creature except for animals, gremlins, and kholos in a 10-foot emanation must attempt a Will saving throw against the higher of your class DC or spell DC. If the creature fails, it must roll twice and take the worse result on the next check it attempts within the next minute.",
+    "descr": "**Cost** Two Actions\n\n**Frequency** once per day\n\nYou impose some distinct bad luck on everyone around you. Each creature except for animals, gremlins, and kholos in a 10-foot emanation must attempt a Will saving throw against the higher of your class DC or spell DC. If the creature fails, it must roll twice and take the worse result on the next check it attempts within the next minute.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -414,7 +414,7 @@
     "systemVersion": "1.2.10",
     "name": "Witticism",
     "slug": "witticism-feybound-action-action-4550",
-    "descr": "**Frequency** once per hour\n\nYou make a cutting comment about a foe, making it difficult for them to concentrate. Attempt a Performance check against the Will DC of a creature within 30 feet. On a success, that creature is [stupefied](/condition/stupefied-player-core) 1 until the end of its next turn or until it damages you, whichever comes first.",
+    "descr": "**Cost** Single Action\n\n**Frequency** once per hour\n\nYou make a cutting comment about a foe, making it difficult for them to concentrate. Attempt a [Performance](/rule/performance-skill-player-core) check against the Will DC of a creature within 30 feet. On a success, that creature is [stupefied](/condition/stupefied-player-core) 1 until the end of its next turn or until it damages you, whichever comes first.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -479,7 +479,7 @@
     "systemVersion": "1.2.10",
     "name": "Worrying Doom",
     "slug": "worrying-doom-feybound-action-action-4543",
-    "descr": "---\n\nThe cu sith tears into a creature they have [grabbed](/condition/grabbed-player-core) or [restrained](/condition/restrained-player-core), dragging it closer to its demise. The creature becomes [frightened](/condition/frightened-player-core) 1 and can't reduce its frightened condition below 1 until the beginning of your next turn.",
+    "descr": "**Cost** Single Action\n\nThe [cu sith](/rule/cu-sith-feybound-animal-companion-animal-companion-137) tears into a creature they have [grabbed](/condition/grabbed-player-core) or [restrained](/condition/restrained-player-core), dragging it closer to its demise. The creature becomes [frightened](/condition/frightened-player-core) 1 and can't reduce its frightened condition below 1 until the beginning of your next turn.",
     "data": {
       "rarity": "common",
       "traits": [

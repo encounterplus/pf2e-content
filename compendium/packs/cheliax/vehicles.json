@@ -22,7 +22,7 @@
       },
       "crew": "1 pilot, 8 crew",
       "passengers": "10",
-      "pilotingCheck": "Arcana (DC 29) or Sailing Lore (DC 27)",
+      "pilotingCheck": "[Arcana](/rule/arcana-skill-player-core) (DC 29) or [Sailing Lore](/rule/lore-skill-player-core) (DC 27)",
       "speed": "swim 15 feet (magical)",
       "ac": {
         "value": 26,
@@ -43,6 +43,12 @@
           "actions": "three",
           "traits": [],
           "text": "The pilot deploys steel walls that extend from the hull of the ship by 50 feet in each direction, increasing its length to 250 feet. The _sea fort_ can Extend Blockade only while its swim Speed is 0, and Extend Blockade can't be active at the same time as Raise Ramparts."
+        },
+        {
+          "name": "Hunker Down",
+          "actions": "three",
+          "traits": [],
+          "text": "The pilot drops the sea fort's anchor, reducing its swim Speed to 0 and securing it to its current position in the sea. While anchored, it gains a +2 circumstance bonus to its AC and Fortitude saving throws. The pilot can use this activity again to raise the anchor."
         },
         {
           "name": "Raise Ramparts",
@@ -106,7 +112,7 @@
       },
       "crew": "1 pilot, 4 crew",
       "passengers": "4",
-      "pilotingCheck": "Arcana (DC 24), Sailing Lore (DC 22), or Stealth (DC 24)",
+      "pilotingCheck": "[Arcana](/rule/arcana-skill-player-core) (DC 24), [Sailing Lore](/rule/lore-skill-player-core) (DC 22), or [Stealth](/rule/stealth-skill-player-core) (DC 24)",
       "speed": "swim 40 feet (magical)",
       "ac": {
         "value": 18,
@@ -132,7 +138,7 @@
           "name": "Submerge",
           "actions": "three",
           "traits": [],
-          "text": "The shadow chaser sinks 20 feet below the water's surface, becoming concealed to all creatures and objects on the surface. This activity can be used again to return to the surface, and if the vehicle is below another creature or object, the contact is treated as a collision."
+          "text": "The shadow chaser sinks 20 feet below the water's surface, becoming [concealed](/condition/concealed-player-core) to all creatures and objects on the surface. This activity can be used again to return to the surface, and if the vehicle is below another creature or object, the contact is treated as a collision."
         }
       ],
       "immunities": [

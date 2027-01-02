@@ -108,7 +108,7 @@
     "systemVersion": "1.2.10",
     "name": "Dryad Nymph",
     "slug": "dryad-nymph-feybound-heritage-heritage-470",
-    "descr": "Before becoming an adventurer, you were bonded to a single, great tree that's the source of your bonded item. You gain the [plant](/trait/plant) and [wood](/domain/wood-divine-mysteries-domain-domain-124) traits. In addition, you gain a +1 circumstance bonus to saving throws against poisons and diseases.\n\n## Feats that require Dryad Nymph...\n\n[One With The Earth](/feat/one-with-the-earth-feybound-feat-feat-9630), [Sickening Pollen](/feat/sickening-pollen-feybound-feat-feat-9624)",
+    "descr": "Before becoming an adventurer, you were bonded to a single, great tree that's the source of your bonded item. You gain the [plant](/trait/plant) and [wood](/domain/wood-divine-mysteries-domain-domain-124) traits. In addition, you gain a +1 circumstance bonus to saving throws against [poisons](/trait/poison) and [diseases](/trait/disease).\n\n## Feats that require Dryad Nymph...\n\n[One With The Earth](/feat/one-with-the-earth-feybound-feat-feat-9630), [Sickening Pollen](/feat/sickening-pollen-feybound-feat-feat-9624)",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -142,7 +142,7 @@
     "systemVersion": "1.2.10",
     "name": "Echoing Faun",
     "slug": "echoing-faun-feybound-heritage-heritage-457",
-    "descr": "You gain the Echoing Call free action.",
+    "descr": "You gain the [Echoing Call](/action/echoing-call-feybound-action-action-4546) free action.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -176,7 +176,7 @@
     "systemVersion": "1.2.10",
     "name": "Fadrim",
     "slug": "fadrim-feybound-heritage-heritage-484",
-    "descr": "You gain the [fadrim](/trait/fadrim) trait. You gain a weakness to cold iron equal to half your level (minimum 1). You can cast [light](/spell/light-player-core) as a primal innate spell at will, though this spell might change if you select a lineage feat. A cantrip is heightened to half your level rounded up. You also gain low-light vision, or you gain darkvision if your ancestry already has low-light vision. You can select from fadrim feats and feats from your ancestry whenever you gain an ancestry feat.",
+    "descr": "You gain the [fadrim](/trait/fadrim) trait. You gain a weakness to cold iron equal to half your level (minimum 1). You can cast [light](/spell/light-player-core) as a primal innate spell at will, though this spell might change if you select a lineage feat. A cantrip is heightened to half your level rounded up. You also gain [low-light vision](/action/low-light-vision-monster-core), or you gain [darkvision](/action/darkvision-monster-core) if your ancestry already has low-light vision. You can select from fadrim feats and feats from your ancestry whenever you gain an ancestry feat.",
     "data": {
       "rarity": "uncommon",
       "traits": [
@@ -286,7 +286,7 @@
     "systemVersion": "1.2.10",
     "name": "Gazing Faun",
     "slug": "gazing-faun-feybound-heritage-heritage-458",
-    "descr": "You gain a +2 circumstance bonus to checks to [Sense Motive](/action/sense-motive-player-core) or disbelieve visual illusions, and when you Avert your Gaze, you gain a +4 circumstance bonus instead of +2.",
+    "descr": "You gain a +2 circumstance bonus to checks to [Sense Motive](/action/sense-motive-player-core) or disbelieve visual illusions, and when you [Avert your Gaze](/action/avert-gaze-player-core), you gain a +4 circumstance bonus instead of +2.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -320,7 +320,7 @@
     "systemVersion": "1.2.10",
     "name": "Grimple Gremlin",
     "slug": "grimple-gremlin-feybound-heritage-heritage-464",
-    "descr": "Some grimples have wide flaps of skin between their limbs that allow them to fly (with the [Gremlin Flight](/feat/gremlin-flight-feybound-feat-feat-9594) feat). You gain the Gremlin Lice reaction.\n\n## Feats that require Grimple Gremlin...\n\n[Climbing Gremlin](/feat/climbing-gremlin-feybound-feat-feat-9609), Gremlin Flight, [Really Itchy Lice](/feat/really-itchy-lice-feybound-feat-feat-9607)",
+    "descr": "Some grimples have wide flaps of skin between their limbs that allow them to fly (with the [Gremlin Flight](/feat/gremlin-flight-feybound-feat-feat-9594) feat). You gain the [Gremlin Lice](/action/gremlin-lice-feybound-action-action-4547) reaction.\n\n## Feats that require Grimple Gremlin...\n\n[Climbing Gremlin](/feat/climbing-gremlin-feybound-feat-feat-9609), Gremlin Flight, [Really Itchy Lice](/feat/really-itchy-lice-feybound-feat-feat-9607)",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -354,7 +354,7 @@
     "systemVersion": "1.2.10",
     "name": "Handcrafting Faun",
     "slug": "handcrafting-faun-feybound-heritage-heritage-459",
-    "descr": "If at least one creature watches you while you [Craft](/action/craft-player-core) or [Repair](/action/repair-player-core), you gain a +1 circumstance bonus to your Crafting check, and if you roll a critical failure, you get a failure instead. Your watcher can attempt their own downtime or exploration activities while observing you but must remain in the same location as you for the duration of your activity.",
+    "descr": "If at least one creature watches you while you [Craft](/action/craft-player-core) or [Repair](/action/repair-player-core), you gain a +1 circumstance bonus to your [Crafting](/rule/crafting-skill-player-core) check, and if you roll a critical failure, you get a failure instead. Your watcher can attempt their own downtime or exploration activities while observing you but must remain in the same location as you for the duration of your activity.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -422,7 +422,7 @@
     "systemVersion": "1.2.10",
     "name": "Hesperid Nymph",
     "slug": "hesperid-nymph-feybound-heritage-heritage-471",
-    "descr": "Your bonded item is equally unique, representing your relationship with sunsets and the passage of time, rather than the literal sun. Once per day, you can store a non-magical object of 5 Bulk or less by weaving it into a golden apple of light as a 3-action activity. The apple is an object with light Bulk. The object reverts to its original state when this ability is used to store a new object, when you Dismiss the effect, or a creature touching the item Interacts to end the effect. It appears in the hand or hands of someone holding the apple if possible, or in the nearest unoccupied space if it isn't being held or is too large to hold.\n\n## Feats that require Hesperid Nymph...\n\n[Healing Flame](/feat/healing-flame-feybound-feat-feat-9622)",
+    "descr": "Your bonded item is equally unique, representing your relationship with sunsets and the passage of time, rather than the literal sun. Once per day, you can store a non-magical object of 5 Bulk or less by weaving it into a golden apple of light as a 3-action activity. The apple is an object with light Bulk. The object reverts to its original state when this ability is used to store a new object, when you [Dismiss](/action/dismiss-player-core) the effect, or a creature touching the item [Interacts](/action/interact-player-core) to end the effect. It appears in the hand or hands of someone holding the apple if possible, or in the nearest unoccupied space if it isn't being held or is too large to hold.\n\n## Feats that require Hesperid Nymph...\n\n[Healing Flame](/feat/healing-flame-feybound-feat-feat-9622)",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -490,7 +490,7 @@
     "systemVersion": "1.2.10",
     "name": "Jinkin Gremlin",
     "slug": "jinkin-gremlin-feybound-heritage-heritage-466",
-    "descr": "You become trained in Crafting (or another skill if you're already trained in Crafting). You gain the [Snare Crafting](/feat/snare-crafting-player-core-2) feat, and you learn the formulas for six common 1st-level snares instead of four and can remember snare formulas without needing a formula book for them.\n\n## Feats that require Jinkin Gremlin...\n\n[Snare Genius (Gremlin)](/feat/snare-genius-gremlin-feybound-feat-feat-9603)",
+    "descr": "You become trained in [Crafting](/rule/crafting-skill-player-core) (or another skill if you're already trained in Crafting). You gain the [Snare Crafting](/feat/snare-crafting-player-core-2) feat, and you learn the formulas for six common 1st-level snares instead of four and can remember snare formulas without needing a formula book for them.\n\n## Feats that require Jinkin Gremlin...\n\n[Snare Genius (Gremlin)](/feat/snare-genius-gremlin-feybound-feat-feat-9603)",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -558,7 +558,7 @@
     "systemVersion": "1.2.10",
     "name": "Kirakor Sprite",
     "slug": "kirakor-sprite-feybound-heritage-heritage-478",
-    "descr": "Your cricket legs grant you a +2 circumstance bonus to Athletics checks to [High Jump](/action/high-jump-player-core) or [Long Jump](/action/long-jump-player-core). You also gain [figment](/spell/figment-player-core) as a primal innate cantrip, though you can use it only to create illusory sounds, not visions. A cantrip is heightened to a spell rank equal to half your level rounded up.\n\n## Feats that require Kirakor Sprite...\n\n[Cavorting Accompaniment](/feat/cavorting-accompaniment-feybound-feat-feat-9654)",
+    "descr": "Your cricket legs grant you a +2 circumstance bonus to [Athletics](/rule/athletics-skill-player-core) checks to [High Jump](/action/high-jump-player-core) or [Long Jump](/action/long-jump-player-core). You also gain [figment](/spell/figment-player-core) as a primal innate cantrip, though you can use it only to create illusory sounds, not visions. A cantrip is heightened to a spell rank equal to half your level rounded up.\n\n## Feats that require Kirakor Sprite...\n\n[Cavorting Accompaniment](/feat/cavorting-accompaniment-feybound-feat-feat-9654)",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -626,7 +626,7 @@
     "systemVersion": "1.2.10",
     "name": "Melixie Sprite",
     "slug": "melixie-sprite-feybound-heritage-heritage-479",
-    "descr": "You can ask questions of, receive answers from, and use the Diplomacy skill with arthropods (including insects, spiders, scorpions, crabs, and similar invertebrate animals). In most cases, wild arthropods will give you time to make your case. You gain a +1 circumstance bonus to [Make an Impression](/action/make-an-impression-player-core) on arthropods.",
+    "descr": "You can ask questions of, receive answers from, and use the [Diplomacy](/rule/diplomacy-skill-player-core) skill with arthropods (including insects, spiders, scorpions, crabs, and similar invertebrate animals). In most cases, wild arthropods will give you time to make your case. You gain a +1 circumstance bonus to [Make an Impression](/action/make-an-impression-player-core) on arthropods.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -864,7 +864,7 @@
     "systemVersion": "1.2.10",
     "name": "Prancing Faun",
     "slug": "prancing-faun-feybound-heritage-heritage-461",
-    "descr": "You gain a +2 circumstance bonus to Athletics checks to [High Jump](/action/high-jump-player-core) and [Long Jump](/action/long-jump-player-core). Increase the distance that you [Leap](/action/leap-player-core) horizontally by 5 feet.",
+    "descr": "You gain a +2 circumstance bonus to [Athletics](/rule/athletics-skill-player-core) checks to [High Jump](/action/high-jump-player-core) and [Long Jump](/action/long-jump-player-core). Increase the distance that you [Leap](/action/leap-player-core) horizontally by 5 feet.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -966,7 +966,7 @@
     "systemVersion": "1.2.10",
     "name": "Veredram Sprite",
     "slug": "veredram-sprite-feybound-heritage-heritage-483",
-    "descr": "You gain a prickly vine unarmed attack that deals 1d6 piercing damage. Your prickly vine is in the brawling group and has the [finesse](/trait/finesse) and [unarmed](/trait/unarmed) traits. You can apply injury poisons to your prickly vine as though it were a weapon without risk of poisoning yourself.",
+    "descr": "You gain a prickly vine unarmed attack that deals 1d6 piercing damage. Your prickly vine is in the brawling group and has the [finesse](/trait/finesse) and [unarmed](/trait/unarmed) traits. You can apply [injury poisons](/trait/injury) to your prickly vine as though it were a weapon without risk of poisoning yourself.",
     "data": {
       "rarity": "common",
       "traits": [],

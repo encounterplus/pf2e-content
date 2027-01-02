@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "Lived Through Hell",
     "slug": "lived-through-hell-cheliax-background-background-686",
-    "descr": "Choose two attribute boosts. One must be to Wisdom\nor Constitution, and one is a free attribute boost.\n\nYou're trained in the Occultism skill, and the Devil Lore skill. You gain the [Schooled in Secrets](/feat/schooled-in-secrets-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to Wisdom\nor Constitution, and one is a free attribute boost.\n\nYou're trained in the [Occultism](/rule/occultism-skill-player-core) skill, and the [Devil Lore](/rule/lore-skill-player-core) skill. You gain the [Schooled in Secrets](/feat/schooled-in-secrets-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -40,7 +40,7 @@
     "systemVersion": "1.2.10",
     "name": "Secret Scion",
     "slug": "secret-scion-cheliax-background-background-692",
-    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the Devil Lore skill. You gain the Hellish Impression reaction.\n\n**Hellish Impression** **Reaction****Trigger** You fail a Diplomacy check to [Make an Impression](/action/make-an-impression-player-core); **Frequency** once per day; **Effect** You cast 1st-rank [_charm_](/spell/charm-player-core) as a divine innate spell on the target of the triggering action.",
+    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the [Devil Lore](/rule/lore-skill-player-core) skill. You gain the Hellish Impression reaction.\n\n**Hellish Impression** **Reaction****Trigger** You fail a [Diplomacy](/rule/diplomacy-skill-player-core) check to [Make an Impression](/action/make-an-impression-player-core); **Frequency** once per day; **Effect** You cast 1st-rank [_charm_](/spell/charm-player-core) as a divine innate spell on the target of the triggering action.",
     "data": {
       "rarity": "rare",
       "traits": [],

@@ -25,7 +25,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "tools"))
-from publication import add_source_name, pack_counts, sort_key
+from publication import add_ancestry_tip, add_source_name, pack_counts, sort_key
 
 PACKS = REPO / "compendium" / "packs"
 FIXED_TIME = (2020, 1, 1, 0, 0, 0)
@@ -143,6 +143,7 @@ def load_collections(system_version: str) -> dict[str, list[dict]]:
             for record in records:
                 accept(path, record)
                 add_source_name(record)
+                add_ancestry_tip(record)
                 add_creature_damage_parts(record)
             collections[path.name].extend(records)
 
