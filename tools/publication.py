@@ -6,6 +6,7 @@ ROUTE_BY_KIND = {
     "Action": "action",
     "Affliction": "affliction",
     "Ancestry": "ancestry",
+    "AnimalCompanion": "animal-companion",
     "Archetype": "archetype",
     "Background": "background",
     "Class": "class",

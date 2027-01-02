@@ -26,6 +26,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "tools"))
+from animal_companions import format_companions
 from display_links import add_display_links
 from page_links import link_pages
 from publication import add_ancestry_tip, add_source_name, pack_counts, sort_key
@@ -156,6 +157,7 @@ def load_collections(system_version: str) -> dict[str, list[dict]]:
             raise BuildError(f"{TOOL_FILE}: every tool must carry the Project-Code marker")
         collections[TOOL_FILE].append(accept(tools_path, record))
 
+    format_companions(collections)
     link_pages(collections)
     add_display_links(collections)
     for records in collections.values():
