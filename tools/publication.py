@@ -74,6 +74,23 @@ def add_ancestry_tip(record: dict) -> None:
         record["data"]["summary"] = ANCESTRY_TIPS[record["slug"]]
 
 
+def organize_ancestry(record: dict) -> None:
+    """Move imported choice rows to their editable fields before publication."""
+    if record["kind"] != "Ancestry":
+        return
+    data = record["data"]
+    abilities = []
+    for ability in data.get("abilities", []):
+        name = ability["name"]
+        if name in ("Free Attribute Boost", "Free Attribute Boosts"):
+            data.setdefault("freeBoosts", "one" if name == "Free Attribute Boost" else "two")
+        elif name == "Additional Languages":
+            data.setdefault("additionalLanguages", ability["text"])
+        else:
+            abilities.append(ability)
+    data["abilities"] = abilities
+
+
 def add_source_name(record: dict) -> None:
     names = []
     for source in record.get("sources", []):
