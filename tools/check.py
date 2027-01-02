@@ -35,6 +35,7 @@ SYSTEM_ID = "pf2e"
 VALIDATORS = (
     "validate_public_orc_compendium.py",
     "test_public_source.py",
+    "test_page_links.py",
     "test_display_links.py",
     "test_recovered_mechanics.py",
     "test_library_mechanics.py",
