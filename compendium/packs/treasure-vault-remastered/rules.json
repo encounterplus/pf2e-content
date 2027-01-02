@@ -993,6 +993,49 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "2A2B131E-3318-5CC7-ADB2-CA611BB497D0",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Crafting Quest — Three Components",
+    "slug": "crafting-quest-three-components-treasure-vault-remastered",
+    "type": "other",
+    "descr": "**Worked example, levels 13–14** Start with a 4,500 gp item. Three encounters recover three components. At 10% off the base cost per encounter, the reduction totals 30% (1,350 gp). The resulting cost is 3,150 gp, or 1,050 gp per component if split evenly.",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [
+        "Secrets of Crafting",
+        "Story-Based Crafting",
+        "Example Quests"
+      ],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=1952"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "example-quests",
+      "other",
+      "remaster",
+      "rule",
+      "secrets-of-crafting",
+      "story-based-crafting",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 173,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=1952"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "8BD9F2BD-BF63-5E2C-B82F-2538758F2506",
     "kind": "Rule",
     "system": "pf2e",
@@ -1333,6 +1376,51 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "FFB6E708-8156-5017-B2FF-534A1DEE1B92",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Forging the Treasure",
+    "slug": "forging-the-treasure-rules-1949",
+    "type": "other",
+    "descr": "Once the character has gathered every component, decide whether assembly needs a check.\n\n**Longer quest** After at least three encounters spread across different locations, bringing the pieces together can be enough. The completed item is immediately usable.\n\n**Shorter quest** If the quest took place in one location, the GM can call for a check, usually Crafting or another skill suited to the item and circumstances. Set the DC using the item’s level, rarity and other circumstances.\n\n**Success** The item works as intended.\n\n**Failure** It might have a quirk.\n\n**Critical Failure** It might be destroyed or become cursed.",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [
+        "Secrets of Crafting",
+        "Story-Based Crafting",
+        "Crafting by Questing",
+        "Crafting Quests"
+      ],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=1949"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "crafting-by-questing",
+      "crafting-quests",
+      "other",
+      "remaster",
+      "rule",
+      "secrets-of-crafting",
+      "story-based-crafting",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 172,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=1949"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "154E28A2-0840-5EE1-A1FF-73C49F17B232",
     "kind": "Rule",
     "system": "pf2e",
@@ -1448,6 +1536,49 @@
         "name": "Treasure Vault (Remastered)",
         "page": 172,
         "url": "https://2e.aonprd.com/Rules.aspx?ID=1948"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "DE772143-42EB-578E-A955-981F521A579F",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Growing Armor — Worked Example",
+    "slug": "growing-armor-worked-example-treasure-vault-remastered",
+    "type": "other",
+    "descr": "**Example: leaf weave armor** Pay 2 gp for nutrients, allow 4 days of growth and attempt a DC 14 Crafting check. On success, finish with accelerants or spend more downtime tending the armor.\n\n**Critical success in this example** A level-0 task allows 2 sp of progress each additional day. Five more days save 10 sp (1 gp). Pay the remaining 1 gp for the growth additive.",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [
+        "Secrets of Crafting",
+        "Nature Crafting",
+        "Growing Items"
+      ],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=1927"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "growing-items",
+      "nature-crafting",
+      "other",
+      "remaster",
+      "rule",
+      "secrets-of-crafting",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 165,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=1927"
       }
     ],
     "modifiers": [],

@@ -24,11 +24,14 @@ from eplus_dev import validate_form_definition  # noqa: E402
 
 
 REPO = Path(__file__).resolve().parents[1]
-EXPECTED_AREA_SPELLS = 292
-EXPECTED_CONFIGURED = 269
-EXPECTED_SKIPPED = 23
+EXPECTED_AREA_SPELLS = 298
+EXPECTED_CONFIGURED = 272
+EXPECTED_SKIPPED = 26
 
 PILOT_SPELLS = {
+    "shared-harvest-rival-academies": ("10-foot emanation", "sphere", 10),
+    "whispers-of-a-dead-goddess-high-seas-spell-spell-2625": ("15-foot burst", "sphere", 15),
+    "sacred-beasts-howl-of-the-wild": ("5-foot burst", "sphere", 5),
     "saturate-cheliax-spell-spell-2935": ("all squares in a 20-foot burst", "sphere", 20),
     "breathe-fire-player-core": ("15-foot cone", "cone", 15),
     "detect-magic-player-core": ("30-foot emanation", "sphere", 30),
@@ -205,7 +208,7 @@ process.stdout.write(JSON.stringify(fixtures));
         "touch-of-undeath-player-core": "varies",
     }.items():
         assert records[slug]["data"]["durationText"] == printed, f"{slug}: lost printed duration"
-    assert manual_reminders == 559, f"unexpected manual reminder count: {manual_reminders}"
+    assert manual_reminders == 564, f"unexpected manual reminder count: {manual_reminders}"
     # A missing or empty expiry type cannot turn a manual marker into a timer,
     # even when switching a GM-authored timed spell to manual leaves an amount.
     for original, result in zip(fixtures, converted):

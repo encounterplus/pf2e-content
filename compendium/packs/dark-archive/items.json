@@ -849,6 +849,43 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "2DC8D0D1-45C9-5EB1-B6D2-4FF70C45299C",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "False-Bottomed Mug",
+    "slug": "false-bottomed-mug-dark-archive",
+    "descr": "**Access** Membership in the organization specified for this item (Dark Archive (Remastered), p. 82).\n\n---\n\nThis mug looks like any other; however, the bottom part unscrews to reveal a velvet-lined chamber. The Perception DC to discover the false bottom is 15 if someone specifically examines the mug.",
+    "data": {
+      "level": 0,
+      "rarity": "uncommon",
+      "traits": [],
+      "category": "held",
+      "price": "5 sp",
+      "usage": "held-in-one-hand",
+      "bulk": "L",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "dark-archive",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "dark-archive",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Dark Archive (Remastered)",
+        "page": 82
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "03A6AE44-693E-5B93-BE71-29E9DE890BE0",
     "kind": "Item",
     "system": "pf2e",
@@ -925,7 +962,7 @@
     "systemVersion": "1.2.10",
     "name": "Gift of the Poisoned Heart",
     "slug": "gift-of-the-poisoned-heart-dark-archive",
-    "descr": "---\n\nThose who fail to see the curse view this object as a priceless gift, capable of restoring life to the deceased, but deep in the heart of this diamond lies a single flaw: a fissured occlusion of sickly, tainted red. To activate the diamond, place it on the relatively intact body of a creature that died within the past year. The stone shatters, restoring the recipient to life with the effects of a successful Resurrect ritual, except there's no limit to the level of the creature that can be revived.\n\nThis gift of life comes with a terrible cost: the recipient believes you—and anyone else who aided in the resurrection—deliberately caused their death and revived them only in furtherance of some nefarious scheme. Having a proxy activate the *gift of the poisoned heart* is of no use, as the item's magic sniffs out all coconspirators and uses your attempt to avoid the drawback to feed the resurrected creature's paranoia.\n\nNo amount of information or persuasion can alleviate this mistrust, as the cursed creature twists the facts endlessly to fit their delusion. Only magic such as [Cleanse Affliction](/spell/cleanse-affliction-player-core) can neutralize this effect, and the subject resists any attempt to alter their beliefs by magic.",
+    "descr": "---\n\nThose who fail to see the curse view this object as a priceless gift, capable of restoring life to the deceased, but deep in the heart of this diamond lies a single flaw: a fissured occlusion of sickly, tainted red. To activate the diamond, place it on the relatively intact body of a creature that died within the past year. The stone shatters, restoring the recipient to life with the effects of a successful [Resurrect](/ritual/resurrect-player-core) ritual, except there's no limit to the level of the creature that can be revived.\n\nThis gift of life comes with a terrible cost: the recipient believes you—and anyone else who aided in the resurrection—deliberately caused their death and revived them only in furtherance of some nefarious scheme. Having a proxy activate the *gift of the poisoned heart* is of no use, as the item's magic sniffs out all coconspirators and uses your attempt to avoid the drawback to feed the resurrected creature's paranoia.\n\nNo amount of information or persuasion can alleviate this mistrust, as the cursed creature twists the facts endlessly to fit their delusion. Only magic such as [Cleanse Affliction](/spell/cleanse-affliction-player-core) can neutralize this effect, and the subject resists any attempt to alter their beliefs by magic.",
     "data": {
       "level": 16,
       "rarity": "rare",
@@ -978,6 +1015,43 @@
       {
         "name": "Dark Archive (Remastered)",
         "page": 160
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "D28D9868-EBEF-5D13-B66C-109E0ED941B9",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Glittering Scarab",
+    "slug": "glittering-scarab-dark-archive",
+    "descr": "**Access** Membership in the organization specified for this item (Dark Archive (Remastered), p. 82).\n\n---\n\nSqueezing the pin reveals an eye hidden beneath the wings. A creature specifically examining the scarab can spot the hidden eye with a DC 20 Perception check. A creature familiar with these pins can simply squeeze the scarab to check.",
+    "data": {
+      "level": 1,
+      "rarity": "uncommon",
+      "traits": [],
+      "category": "worn",
+      "price": "10 gp",
+      "usage": "worn",
+      "bulk": "—",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "dark-archive",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "dark-archive",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Dark Archive (Remastered)",
+        "page": 82
       }
     ],
     "modifiers": [],
@@ -2343,6 +2417,70 @@
       {
         "name": "Dark Archive (Remastered)",
         "page": 72
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "4510A9C7-6499-5A26-95B3-B71AD8D7393E",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Tablet of Chained Souls",
+    "slug": "tablet-of-chained-souls-dark-archive",
+    "descr": "Half-formed, unreadable runes drift across this weathered stone tablet, which resembles a tombstone too eroded to be legible. *Tablet of chained souls* can be a powerful tool in laying uneasy spirits to rest, but its magic exacts a heavy cost.",
+    "data": {
+      "level": 8,
+      "rarity": "rare",
+      "traits": [
+        "cursed",
+        "magical"
+      ],
+      "category": "held",
+      "price": "",
+      "usage": "held-in-two-hands",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "cursed",
+          "slug": "cursed"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "three",
+          "traits": [
+            "concentrate",
+            "manipulate"
+          ],
+          "name": "Spirit Carving",
+          "text": "---\n\n**Effect** You present the tablet to a ghost or lay it on a haunted site. The tablet's words resolve into a cryptic but accurate clue about the spirit's unfinished business. Upon reading the tablet's words, you're subject to a Geas that requires you to right that wrong and lay the ghost to rest. If you die without completing the task, you become a ghost, cursed to remain until another recovers the tablet and discharges your duty.",
+          "effect": "You present the tablet to a ghost or lay it on a haunted site. The tablet's words resolve into a cryptic but accurate clue about the spirit's unfinished business. Upon reading the tablet's words, you're subject to a Geas that requires you to right that wrong and lay the ghost to rest. If you die without completing the task, you become a ghost, cursed to remain until another recovers the tablet and discharges your duty.",
+          "description": "---"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "dark-archive",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "cursed",
+      "dark-archive",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Dark Archive (Remastered)",
+        "page": 161
       }
     ],
     "modifiers": [],

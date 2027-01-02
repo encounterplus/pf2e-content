@@ -459,6 +459,38 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "37511441-3703-51A0-99EB-9186EAE688B0",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Fey-Touched Gnome",
+    "slug": "fey-touched-gnome-player-core",
+    "descr": "The blood of the fey flows through your veins, saturating you with their magic and making you truly one of them. You gain the [fey](/trait/fey) trait, in addition to the gnome and [humanoid](/trait/humanoid) traits. Choose one cantrip from the primal spell list. You can cast this spell as a primal innate spell at will. A cantrip is heightened to a spell rank equal to half your level rounded up. You can change this cantrip to a different one from the same list once per day by meditating to realign yourself with the realm of the fey; this is a 10-minute activity that has the [concentrate](/trait/concentrate) trait.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Player Core",
+        "page": 51
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "8CE4DD8A-17EF-5716-B30E-B92FACCE3CF4",
     "kind": "Heritage",
     "system": "pf2e",

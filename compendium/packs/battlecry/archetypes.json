@@ -51,6 +51,59 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "C19D6D98-6E68-5BCC-A9CE-13DFB898E4C7",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Combat Choirmaster",
+    "slug": "combat-choirmaster-battlecry",
+    "descr": "**Dedication** [Combat Choirmaster Dedication](/feat/combat-choirmaster-dedication-battlecry)\n\n**Special** Your student can't be the student of another character with the Combat Choirmaster Dedication, and if your student takes the Combat Choirmaster Dedication, they must choose you to be their student.\n\n**Related feats**\n- 4 · [Lesson of the Broken Wing](/feat/lesson-of-the-broken-wing-battlecry)\n- 4 · [Lesson of the Circling Gale](/feat/lesson-of-the-circling-gale-battlecry)\n- 6 · [Ensnaring Disarm](/feat/ensnaring-disarm-battlecry)\n- 6 · [Lesson of Bonded Eyes](/feat/lesson-of-bonded-eyes-battlecry)\n- 6 · [Repeat Lesson](/feat/repeat-lesson-battlecry)\n- 8 · [Lesson of Mutual Gambits](/feat/lesson-of-mutual-gambits-battlecry)\n- 8 · [Lesson of Sympathetic Vulnerability](/feat/lesson-of-sympathetic-vulnerability-battlecry)\n- 10 · [Lesson of the Splintered Aegis](/feat/lesson-of-the-splintered-aegis-battlecry)\n- 10 · [Seize Advantage](/feat/seize-advantage-battlecry)\n- 12 · [Lesson of Unified Elusion](/feat/lesson-of-unified-elusion-battlecry)\n- 12 · [Pupil's Guard](/feat/pupil-s-guard-battlecry)\n- 14 · [Simultaneous Strike](/feat/simultaneous-strike-battlecry)\n- 16 · [Shared Mind, Shared Heart](/feat/shared-mind-shared-heart-battlecry)",
+    "data": {
+      "level": 2,
+      "rarity": "uncommon",
+      "traits": [
+        "archetype",
+        "dedication"
+      ],
+      "prerequisites": "trained in Occultism",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Dedication** Combat Choirmaster Dedication\n\n**Special** Your student can't be the student of another character with the Combat Choirmaster Dedication, and if your student takes the Combat Choirmaster Dedication, they must choose you to be their student.\n\n**Related feats**\n- 4 · Lesson of the Broken Wing\n- 4 · Lesson of the Circling Gale\n- 6 · Ensnaring Disarm\n- 6 · Lesson of Bonded Eyes\n- 6 · Repeat Lesson\n- 8 · Lesson of Mutual Gambits\n- 8 · Lesson of Sympathetic Vulnerability\n- 10 · Lesson of the Splintered Aegis\n- 10 · Seize Advantage\n- 12 · Lesson of Unified Elusion\n- 12 · Pupil's Guard\n- 14 · Simultaneous Strike\n- 16 · Shared Mind, Shared Heart",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "dedication",
+          "slug": "dedication"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "battlecry",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "battlecry",
+      "dedication",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Battlecry!",
+        "page": 62,
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=328"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "BF9CC1FB-DA45-5FAB-9C2E-09E05E052FBF",
     "kind": "Archetype",
     "system": "pf2e",
@@ -419,6 +472,59 @@
     "sources": [
       {
         "name": "Battlecry!"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "ECEB423D-A9DB-53A4-B7F8-E7E8CF2AC899",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "School Duelist",
+    "slug": "school-duelist-battlecry",
+    "descr": "**Access** You are from the specified dueling region.\n\n**Dedication** [School Duelist Dedication](/feat/school-duelist-dedication-battlecry)\n\nYour School Duelist training teaches you martial techniques and increases your dedication to the academy dueling sword. You become trained in your choice of Acrobatics or Athletics; if you were already trained in that skill, you become an expert instead. You gain the [Additional Lore](/feat/additional-lore-player-core) feat for Dueling Lore; if you were already trained in Dueling Lore, you also become trained in a Lore skill of your choice.\n\nYou have familiarity with Academy Dueling Swords, treating them as martial weapons for the purposes of proficiency. You gain access to [Academy Dueling Swords](/item/academy-dueling-sword-battlecry).\n\n**Related feats**\n- 2 · [Dueling Acumen](/feat/dueling-acumen-battlecry)\n- 4 · [Dueling Sword Parry](/feat/dueling-sword-parry-battlecry)\n- 4 · [Duelist's Edge](/feat/duelist-s-edge-battlecry)\n- 6 · [Unnerving Prowess](/feat/unnerving-prowess-battlecry)\n- 10 · [Saving Slash](/feat/saving-slash-battlecry)\n- 12 · [One-On-One](/feat/one-on-one-battlecry)\n- 14 · [Duelist's Retort](/feat/duelist-s-retort-battlecry)\n- 16 · [Duelist's Form](/feat/duelist-s-form-battlecry)\n- 16 · [Tempo Duelist](/feat/tempo-duelist-battlecry)\n- 18 · [Devastating Duelist](/feat/devastating-duelist-battlecry)\n- 20 · [Academy Swordmaster](/feat/academy-swordmaster-battlecry)\n- 20 · [Swordlord Exile](/feat/swordlord-exile-battlecry)",
+    "data": {
+      "level": 2,
+      "rarity": "uncommon",
+      "traits": [
+        "archetype",
+        "dedication"
+      ],
+      "prerequisites": "trained in martial weapons",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Access** You are from the specified dueling region.\n\n**Dedication** School Duelist Dedication\n\nYour School Duelist training teaches you martial techniques and increases your dedication to the academy dueling sword. You become trained in your choice of Acrobatics or Athletics; if you were already trained in that skill, you become an expert instead. You gain the Additional Lore feat for Dueling Lore; if you were already trained in Dueling Lore, you also become trained in a Lore skill of your choice.\n\nYou have familiarity with Academy Dueling Swords, treating them as martial weapons for the purposes of proficiency. You gain access to Academy Dueling Swords.\n\n**Related feats**\n- 2 · Dueling Acumen\n- 4 · Dueling Sword Parry\n- 4 · Duelist's Edge\n- 6 · Unnerving Prowess\n- 10 · Saving Slash\n- 12 · One-On-One\n- 14 · Duelist's Retort\n- 16 · Duelist's Form\n- 16 · Tempo Duelist\n- 18 · Devastating Duelist\n- 20 · Academy Swordmaster\n- 20 · Swordlord Exile",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "dedication",
+          "slug": "dedication"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "battlecry",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "battlecry",
+      "dedication",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Battlecry!",
+        "page": 54,
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=324"
       }
     ],
     "modifiers": [],

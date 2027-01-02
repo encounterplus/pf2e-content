@@ -327,6 +327,101 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "2D1E52E2-15BF-539A-B200-22A0C0168CD9",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Adjustable Star Gun",
+    "slug": "adjustable-star-gun-treasure-vault-remastered",
+    "descr": "The legendary weapon is a +3 major striking quickstrike advanced firearm with a range increment of 90 feet. It deals 4d6 force damage (with the major [striking](/item/striking-gm-core) rune included) and has the concealable, concussive, and [fatal d10](/trait/fatal) traits. You don't take a penalty when dealing nonlethal damage with the weapon. Like most star guns, *Adjustable Star Gun* uses magic to function and doesn't require ammunition or black powder.\n\nIf you use *Adjustable Star Gun* as part of a duel in which all parties are in agreement on the terms, the gun's supernatural instincts help you make the quickest draw. You roll twice and take the higher result on your initiative roll for the duel; this is a fortune effect. In addition, you can draw *Adjustable Star Gun* as a free action at the start of your turn during the duel. If you attempt to fire the star gun in bad faith at a dueling opponent once they have surrendered, been defeated, or the duel is over, *Adjustable Star Gun* flies out of your hand and you can't pick it up, hold it, or wield it for 10 minutes.\n\n---\n\n**Effect** You adjust the damage that *Adjustable Star Gun* deals before firing. *Adjustable Star Gun*'s damage type changes to either electricity, fire, or force until you change the type again.",
+    "data": {
+      "level": 20,
+      "rarity": "unique",
+      "traits": [
+        "concealable",
+        "concussive",
+        "fatal-d10"
+      ],
+      "category": "weapon",
+      "price": "",
+      "usage": "held-in-one-hand",
+      "bulk": "L",
+      "damage": "1d6 force",
+      "range": 90,
+      "hands": "one",
+      "weaponType": "ranged",
+      "weaponCategory": "advanced",
+      "weaponGroup": "firearm",
+      "traitLinks": [
+        {
+          "label": "concealable",
+          "slug": "concealable"
+        },
+        {
+          "label": "concussive",
+          "slug": "concussive"
+        },
+        {
+          "label": "fatal-d10",
+          "slug": "fatal"
+        }
+      ],
+      "activation": {
+        "actions": "free",
+        "traits": [
+          "concentrate"
+        ],
+        "text": "**Trigger** You target a creature with an attack"
+      },
+      "activations": [
+        {
+          "actions": "two",
+          "traits": [
+            "concentrate",
+            "manipulate"
+          ],
+          "name": "Activation 1",
+          "text": "**Frequency** once per minute\n\n---\n\n**Effect** You leave *Adjustable Star Gun* to fire on its own. You release the star gun and it begins to move independently, flying through the air and firing. You still gain the benefits of the gun's [quickstrike](/item/quickstrike-gm-core) rune while it's moving independently. It has a space of 5 feet but doesn't block or impede enemies attempting to move through that space. It always remains within 30 feet of you and intentionally resists being taken or otherwise moved; all attempts to Grab it fail. *Adjustable Star Gun* moves this way for 3 rounds, after which it returns to your hand. If you don't have a free hand to hold it, the gun instead holsters itself on your person.\n\nWhile *Adjustable Star Gun* is moving independently, you can Sustain the activation to have it make a Strike against a creature. It makes a ranged Strike using your attack modifier while wielding it or a +31 bonus, whichever is higher. This attack increases your multiple attack penalty as normal, and the gun uses your multiple attack penalty when determining its attack bonus. Since the star gun is constantly moving and attempting to line up the appropriate shot, creatures it targets are Off Guard to the gun's attacks.",
+          "effect": "You leave *Adjustable Star Gun* to fire on its own. You release the star gun and it begins to move independently, flying through the air and firing. You still gain the benefits of the gun's [quickstrike](/item/quickstrike-gm-core) rune while it's moving independently. It has a space of 5 feet but doesn't block or impede enemies attempting to move through that space. It always remains within 30 feet of you and intentionally resists being taken or otherwise moved; all attempts to Grab it fail. *Adjustable Star Gun* moves this way for 3 rounds, after which it returns to your hand. If you don't have a free hand to hold it, the gun instead holsters itself on your person.\n\nWhile *Adjustable Star Gun* is moving independently, you can Sustain the activation to have it make a Strike against a creature. It makes a ranged Strike using your attack modifier while wielding it or a +31 bonus, whichever is higher. This attack increases your multiple attack penalty as normal, and the gun uses your multiple attack penalty when determining its attack bonus. Since the star gun is constantly moving and attempting to line up the appropriate shot, creatures it targets are Off Guard to the gun's attacks.",
+          "description": "**Frequency** once per minute\n\n---"
+        },
+        {
+          "actions": "three",
+          "traits": [
+            "concentrate",
+            "manipulate"
+          ],
+          "name": "Activation 2",
+          "text": "---\n\n**Effect** You unleash a barrage of attacks in an instant. You deal Strike damage to all creatures in a 30-foot cone (basic Reflex DC 45 save). This barrage counts as three attacks for your multiple attack penalty.",
+          "effect": "You unleash a barrage of attacks in an instant. You deal Strike damage to all creatures in a 30-foot cone (basic Reflex DC 45 save). This barrage counts as three attacks for your multiple attack penalty.",
+          "description": "---"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "concealable",
+      "concussive",
+      "fatal-d10",
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 38,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=1890"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "89A97819-3898-5D96-9EB3-F397703363CD",
     "kind": "Item",
     "system": "pf2e",
@@ -2987,6 +3082,77 @@
       {
         "name": "Treasure Vault (Remastered)",
         "page": 103
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "9695D0B4-7EDA-50C5-A584-503C7250B974",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Assassin’s Kiss",
+    "slug": "assassin-s-kiss-treasure-vault-remastered",
+    "descr": "**Access** member of the specified assassins’ order\n\n---\n\nIf the victim dies while affected by this poison, its body decomposes to nothing in 1 minute, leaving only its gear behind. Non-magical preservation can't protect the tainted corpse. [Peaceful Rest](/spell/peaceful-rest-player-core) works on the poisoned body only if cast as a 5th-rank spell and the caster succeeds at a counteract check against the poison's saving throw DC when casting the spell. Even if cast successfully, *peaceful rest* only works as if it had been cast at 2nd rank.\n\n---\n\n**Saving Throw** Fortitude DC 42\n\n**Maximum Duration** 6 rounds\n\n**Stage 1** 7d12 poison damage and [Doomed 1](/condition/doomed-player-core) (1 round)\n\n**Stage 2** 9d12 poison damage and Doomed 2 (1 round)\n\n**Stage 3** 11d12 poison damage and Doomed 3 (1 round)",
+    "data": {
+      "level": 20,
+      "rarity": "rare",
+      "traits": [
+        "alchemical",
+        "consumable",
+        "injury",
+        "poison"
+      ],
+      "category": "consumable",
+      "price": "13000 gp",
+      "usage": "held-in-two-hands",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "alchemical",
+          "slug": "alchemical"
+        },
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "injury",
+          "slug": "injury"
+        },
+        {
+          "label": "poison",
+          "slug": "poison"
+        }
+      ],
+      "activation": {
+        "actions": "two",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "alchemical",
+      "consumable",
+      "injury",
+      "poison",
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 66,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=1988"
       }
     ],
     "modifiers": [],
@@ -8397,6 +8563,70 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "D995B10D-E2BA-5B67-A5CC-7B921AF086D7",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Bower Fruit",
+    "slug": "bower-fruit-treasure-vault-remastered",
+    "descr": "She uses these cursed fruits to keep mortals in her thrall, but it's unknown whether she created them or simply popularized their use.\n\nA *bower fruit* condemns a non-fey who tastes it to never again be satisfied with the fare found in the mundane Universe. Any fruit can be cursed in this manner, but stone fruits such as peaches, plums, mangoes, and lychees are most common. Upon activating a *bower fruit* by eating it, you're afflicted with the curse of decadence. You can't recover from stage 1 of the curse naturally, even if you succeed at the save to do so.\n\n---\n\n**Curse of Decadence** (curse)\n\n**Saving Throw** Fortitude DC 30\n\n**Stage 1** You're afflicted by hunger as if you hadn't eaten food in days. You become [Fatigued](/condition/fatigued-player-core) and take 1d4 untyped damage each day that can't be healed until you sate your hunger. No amount of eating food can sate your hunger during the spell's duration, with one exception—food from the primordial realm of the fey sates your hunger and suppresses the effects, but permanently increases the save DC by 1 (to a maximum of DC 35). After the week ends, if your hunger is still not sated, you take damage from starvation. (1 week)\n\n**Stage 2** As stage 1, plus you're [Sickened 1](/condition/sickened-player-core)\n\n**Stage 3** As stage 1, plus you're [Drained 1](/condition/drained-player-core) and sickened 1\n\n**Stage 4** As stage 1, plus you're Drained 2, Sickened 2, and [Stupefied 2](/condition/stupefied-player-core).",
+    "data": {
+      "level": 13,
+      "rarity": "rare",
+      "traits": [
+        "consumable",
+        "cursed",
+        "primal"
+      ],
+      "category": "consumable",
+      "price": "",
+      "usage": "held-in-one-hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "cursed",
+          "slug": "cursed"
+        },
+        {
+          "label": "primal",
+          "slug": "primal"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "consumable",
+      "cursed",
+      "primal",
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 191
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "1E12C067-F889-55EF-985D-C42E73A90D76",
     "kind": "Item",
     "system": "pf2e",
@@ -11703,6 +11933,78 @@
     "sources": [
       {
         "name": "Treasure Vault (Remastered)"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "39A58AB7-1E0D-58AE-AC1A-D5115DA063A1",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Codex of Destruction and Renewal",
+    "slug": "codex-of-destruction-and-renewal-treasure-vault-remastered",
+    "descr": "An unsmiling mask, half obsidian and half ivory, is embossed on the cover of this weighty tome, the opposite color forming the background of each half. \n\n---\n\n**Effect** If your next action is to cast a damage-dealing spell prepared from this grimoire, the spell wreaks even greater destruction. The spell ignores 10 resistance and you reroll any damage dice that roll a 1. If the spell reduces a creature to 0 Hit Points, they're torn apart at an infinitesimal level, not even leaving a fine ash; this is a death effect.",
+    "data": {
+      "level": 20,
+      "rarity": "rare",
+      "traits": [
+        "grimoire",
+        "magical"
+      ],
+      "category": "held",
+      "price": "70000 gp",
+      "usage": "held-in-one-hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "grimoire",
+          "slug": "grimoire"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "concentrate",
+          "spellshape"
+        ],
+        "text": "**Frequency** once per day"
+      },
+      "activations": [
+        {
+          "actions": "one",
+          "traits": [
+            "concentrate",
+            "spellshape"
+          ],
+          "name": "Activation 1",
+          "text": "**Frequency** once per day\n\n---\n\n**Effect** If your next action is to cast a healing spell prepared from this grimoire that restores Hit Points, the spell renews the target constantly and perfectly. The spell grants the target regeneration 20, restoring 20 Hit Points at the start of its turn and preventing the target both from dying due to damage and from its [dying](/condition/dying-player-core) condition increasing to a value that would result in its death. Each time the creature regains Hit Points from regeneration, it regrows all damaged or ruined organs; it can also regrow any severed body parts as a free action immediately after the body part is severed, with the original crumbling to ash. The effect lasts for 4 rounds.",
+          "effect": "If your next action is to cast a healing spell prepared from this grimoire that restores Hit Points, the spell renews the target constantly and perfectly. The spell grants the target regeneration 20, restoring 20 Hit Points at the start of its turn and preventing the target both from dying due to damage and from its [dying](/condition/dying-player-core) condition increasing to a value that would result in its death. Each time the creature regains Hit Points from regeneration, it regrows all damaged or ruined organs; it can also regrow any severed body parts as a free action immediately after the body part is severed, with the original crumbling to ash. The effect lasts for 4 rounds.",
+          "description": "**Frequency** once per day\n\n---"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "grimoire",
+      "magical",
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 112
       }
     ],
     "modifiers": [],
@@ -15548,6 +15850,189 @@
     "sources": [
       {
         "name": "Treasure Vault (Remastered)"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "FE1B79A6-5987-5FD8-95D8-9899A2D09386",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Destructive Mud",
+    "slug": "destructive-mud-treasure-vault-remastered",
+    "descr": "Destructive Mud smells and tastes like wet, sour earth. For 1 hour after you drink it, you have a +2 item bonus to saving throws against incapacitation effects. Also, you can use a single action to breathe out a 20-foot cone of bitter vapor that causes an earth-shaking rumble that can be heard for 100 feet. Creatures and objects in the area take 5d6 untyped damage (basic Fortitude DC 30), decreasing Hardness by 5. An object's Hardness remains lowered for 1d4 rounds, and you can't use this breath again for the same amount of time.\n\n[Effect: Destructive Mud](/condition/effect-destructive-mud-treasure-vault-remastered)",
+    "data": {
+      "level": 13,
+      "rarity": "common",
+      "traits": [
+        "consumable",
+        "magical",
+        "potion"
+      ],
+      "category": "potion",
+      "price": "600 gp",
+      "usage": "held-in-one-hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        },
+        {
+          "label": "potion",
+          "slug": "potion"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "consumable",
+      "magical",
+      "potion",
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 90,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2092"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "D3801C1C-92BA-5E7A-A610-206FC715F6EC",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Destructive Mud (Greater)",
+    "slug": "destructive-mud-greater-treasure-vault-remastered",
+    "descr": "Destructive Mud smells and tastes like wet, sour earth. For 1 hour after you drink it, you have a +2 item bonus to saving throws against incapacitation effects. Also, you can use a single action to breathe out a 20-foot cone of bitter vapor that causes an earth-shaking rumble that can be heard for 100 feet. Creatures and objects in the area take 8d6 untyped damage (basic Fortitude DC 38), decreasing Hardness by 10. An object's Hardness remains lowered for 1d4 rounds, and you can't use this breath again for the same amount of time.\n\n[Effect: Destructive Mud](/condition/effect-destructive-mud-treasure-vault-remastered)",
+    "data": {
+      "level": 18,
+      "rarity": "common",
+      "traits": [
+        "consumable",
+        "magical",
+        "potion"
+      ],
+      "category": "potion",
+      "price": "4800 gp",
+      "usage": "held-in-one-hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        },
+        {
+          "label": "potion",
+          "slug": "potion"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "consumable",
+      "magical",
+      "potion",
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 90,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2092"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "4240E224-E0CA-5FA5-A133-51148C1EA28A",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Devil's Bargain",
+    "slug": "devil-s-bargain-treasure-vault-remastered",
+    "descr": "This *+1 studded leather* is lacquered in red and black.",
+    "data": {
+      "level": 6,
+      "rarity": "uncommon",
+      "traits": [],
+      "category": "armor",
+      "price": "250 gp",
+      "usage": "",
+      "bulk": "L",
+      "ac": 2,
+      "dexCap": 3,
+      "checkPenalty": -1,
+      "speedPenalty": 0,
+      "str": 1,
+      "armorCategory": "light",
+      "armorGroup": "leather",
+      "traitLinks": [],
+      "activation": {
+        "actions": "reaction",
+        "traits": [
+          "concentrate",
+          "fortune"
+        ],
+        "text": "**Frequency** once per day\n\n**Trigger** You critically fail an attack roll, check, or saving throw\n\n**Effect** The bargain carries a reciprocal condition. Reroll the triggering roll with a +2 circumstance bonus and use the higher result.\n\nIf this reroll improves your degree of success, the GM can later reroll one Strike against you, one saving throw against your abilities, or one secret check or saving throw you make. This is a fortune effect if used on a Strike or save against you, or a misfortune effect if used on your secret check or saving throw. The GM must use this reroll before the end of the last day you activated the armor."
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 15,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=1844"
       }
     ],
     "modifiers": [],
@@ -20518,6 +21003,79 @@
       {
         "name": "Treasure Vault (Remastered)",
         "page": 69
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "83387C92-CDD3-53A2-B556-07900FE25FA4",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Explorer's Mentor",
+    "slug": "explorer-s-mentor-treasure-vault-remastered",
+    "descr": "**Perception** +15; precise vision 30 feet, imprecise hearing 30 feet\n\n**Communication** [telepathy](/action/telepathy-monster-core) ([Common](/language/common) and two other [common](/trait/common) languages)\n\n**Skills** [Explorers’ Society Lore](/rule/lore-skill-player-core) +15, [Society](/rule/society-skill-player-core) +13, [Survival](/rule/survival-skill-player-core) +13\n\n**Int** +3, **Wis** +3, **Cha** +1\n\n**Will** +14\n\n---\n\nA *Explorer's Mentor* is a [wayfinder](/item/wayfinder-gm-core) that has developed sapience. It has two *aeon stone* slots, and both stones grant their resonant powers without interfering with each other. If both slots are filled, the *wayfinder* and two stones count as two items toward your investiture limit. Most Explorer's Mentors are eager explorers that object to staying in one location for long, urging their bearers toward ancient ruins to explore, relics to study, and discoveries to make. To this end, the wayfinder acts as a guide, making Survival checks on your behalf during your travels. A *Explorer's Mentor* also has the following activations.",
+    "data": {
+      "level": 6,
+      "rarity": "rare",
+      "traits": [
+        "intelligent",
+        "invested",
+        "magical"
+      ],
+      "category": "worn",
+      "price": "",
+      "usage": "worn",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "intelligent",
+          "slug": "intelligent"
+        },
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "actions": "two",
+        "traits": [
+          "concentrate"
+        ],
+        "text": "**Effect** The wayfinder casts [know the way](/spell/know-the-way-player-core) on you."
+      },
+      "activations": [
+        {
+          "name": "Activation 1",
+          "text": "1 minute (concentrate, manipulate)\n\n**Frequency** once per day\n\n**Effect** The wayfinder casts [wanderer's guide](/spell/wanderer-s-guide-player-core-2) on you.",
+          "effect": "The wayfinder casts [wanderer's guide](/spell/wanderer-s-guide-player-core-2) on you.",
+          "description": "1 minute (concentrate, manipulate)\n\n**Frequency** once per day"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "intelligent",
+      "invested",
+      "magical",
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 196,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2399"
       }
     ],
     "modifiers": [],
@@ -26517,7 +27075,7 @@
       ],
       "activation": {
         "type": "Cast a Spell",
-        "text": "**Effect** You expend a number of charges from the staff to cast a spell from its list.\n\n**Cantrip** [Divine Lance](/spell/divine-lance-player-core)**1st** [Protection](/spell/protection-player-core), Summon Lesser Servitor**2nd** [Darkvision](/spell/darkvision-player-core), Summon Lesser Servitor**3rd** [Chilling Darkness](/spell/chilling-darkness-player-core), Darkvision, Summon Lesser Servitor**4th** [Divine Wrath](/spell/divine-wrath-player-core), Summon Lesser Servitor**5th** Darkvision, [Divine Immolation](/spell/divine-immolation-player-core), [Summon Fiend](/spell/summon-fiend-player-core)**6th** [Devil Form](/spell/devil-form-impossible-magic-spell-spell-2675), Summon Fiend**7th** [Divine Decree](/spell/divine-decree-player-core), Summon Fiend\n\n---"
+        "text": "**Effect** You expend a number of charges from the staff to cast a spell from its list.\n\n**Cantrip** [Divine Lance](/spell/divine-lance-player-core)**1st** [Protection](/spell/protection-player-core), [Summon Lesser Servitor](/spell/summon-lesser-servitor-player-core-2)**2nd** [Darkvision](/spell/darkvision-player-core), Summon Lesser Servitor**3rd** [Chilling Darkness](/spell/chilling-darkness-player-core), Darkvision, Summon Lesser Servitor**4th** [Divine Wrath](/spell/divine-wrath-player-core), Summon Lesser Servitor**5th** Darkvision, [Divine Immolation](/spell/divine-immolation-player-core), [Summon Fiend](/spell/summon-fiend-player-core)**6th** [Devil Form](/spell/devil-form-impossible-magic-spell-spell-2675), Summon Fiend**7th** [Divine Decree](/spell/divine-decree-player-core), Summon Fiend\n\n---"
       },
       "craftRequirements": "You're unholy. Supply one casting of all listed ranks of all listed spells."
     },
@@ -27309,6 +27867,65 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "98E4F4A6-C4B4-51EC-B15B-B6F9EA527B54",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Hunter's Arrowhead",
+    "slug": "hunter-s-arrowhead-treasure-vault-remastered",
+    "descr": "A *hunter's arrowhead* is meant to be worn as a charm, such as a pendant, or carried in a pocket or quiver. The arrowhead is etched with images sacred to the elven god the specified divine hunter. While you wear or carry the arrowhead, it infuses you with great skill at hunting, and you gain a +1 item bonus to Survival checks and attack rolls against any creature you've currently designated as your prey with [Hunt Prey](/action/hunt-prey-player-core). A hunter's arrowhead is also a religious symbol of the specified divine hunter.",
+    "data": {
+      "level": 4,
+      "rarity": "rare",
+      "traits": [
+        "invested",
+        "magical"
+      ],
+      "category": "worn",
+      "price": "80 gp",
+      "usage": "worn",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "actions": "reaction",
+        "traits": [
+          "concentrate"
+        ],
+        "text": "**Frequency** once per day\n\n**Trigger** You would miss with an attack made with a bow\n\n**Effect** You gain a +2 circumstance bonus to your attack roll, possibly turning a miss into a hit."
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "invested",
+      "magical",
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 153,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2343"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "62D264E2-4DBF-5529-BA00-F17B9159F575",
     "kind": "Item",
     "system": "pf2e",
@@ -27842,6 +28459,149 @@
     "sources": [
       {
         "name": "Treasure Vault (Remastered)"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "2E259EFC-4103-515A-871E-09A45F00C86E",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Infernal Knight Breastplate",
+    "slug": "infernal-knight-breastplate-treasure-vault-remastered",
+    "descr": "A character who is a member of the infernal knights has access to these uncommon armors.",
+    "data": {
+      "level": 1,
+      "rarity": "uncommon",
+      "traits": [],
+      "category": "armor",
+      "price": "10 gp",
+      "usage": "",
+      "bulk": "2",
+      "ac": 4,
+      "dexCap": 1,
+      "checkPenalty": -2,
+      "speedPenalty": -5,
+      "str": 3,
+      "armorCategory": "medium",
+      "armorGroup": "plate",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 10,
+        "url": "https://2e.aonprd.com/Armor.aspx?ID=23"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "8588EFD7-3E84-54C7-A5C2-3FDE002CD327",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Infernal Knight Half Plate",
+    "slug": "infernal-knight-half-plate-treasure-vault-remastered",
+    "descr": "A character who is a member of the infernal knights has access to these uncommon armors.",
+    "data": {
+      "level": 1,
+      "rarity": "uncommon",
+      "traits": [],
+      "category": "armor",
+      "price": "20 gp",
+      "usage": "",
+      "bulk": "3",
+      "ac": 5,
+      "dexCap": 1,
+      "checkPenalty": -3,
+      "speedPenalty": -10,
+      "str": 3,
+      "armorCategory": "heavy",
+      "armorGroup": "plate",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 10,
+        "url": "https://2e.aonprd.com/Armor.aspx?ID=24"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "3B54E54E-7726-57DD-B7C0-2AE1EC6695A6",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Infernal Knight Plate",
+    "slug": "infernal-knight-plate-treasure-vault-remastered",
+    "descr": "A character who is a member of the infernal knights has access to these uncommon armors.",
+    "data": {
+      "level": 2,
+      "rarity": "uncommon",
+      "traits": [
+        "bulwark"
+      ],
+      "category": "armor",
+      "price": "35 gp",
+      "usage": "",
+      "bulk": "4",
+      "ac": 6,
+      "dexCap": 0,
+      "checkPenalty": -3,
+      "speedPenalty": -10,
+      "str": 4,
+      "armorCategory": "heavy",
+      "armorGroup": "plate",
+      "traitLinks": [
+        {
+          "label": "bulwark",
+          "slug": "bulwark"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "bulwark",
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 10,
+        "url": "https://2e.aonprd.com/Armor.aspx?ID=25"
       }
     ],
     "modifiers": [],
@@ -29731,6 +30491,79 @@
       {
         "name": "Treasure Vault (Remastered)",
         "page": 20
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "F20A6E5A-7658-5205-94DE-A6BA57DF4258",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Knight's Bastion",
+    "slug": "knight-s-bastion-treasure-vault-remastered",
+    "descr": "Worn by the ascended patron of valor's prestigious knights, this *+2 resilient bastion plate* is emblazoned with the patron of valor’s religious symbol and sports a white cloak. While the cloak is white, this armor grants you a +2 item bonus to Diplomacy checks to [Make An Impression](/action/make-an-impression-player-core), provided your target has no enmity toward the ascended patron of valor.",
+    "data": {
+      "level": 12,
+      "rarity": "uncommon",
+      "traits": [
+        "bulwark",
+        "entrench-melee",
+        "hindering"
+      ],
+      "category": "armor",
+      "price": "1750 gp",
+      "usage": "",
+      "bulk": "5",
+      "ac": 6,
+      "dexCap": 0,
+      "checkPenalty": -3,
+      "speedPenalty": -10,
+      "str": 4,
+      "armorCategory": "heavy",
+      "armorGroup": "plate",
+      "traitLinks": [
+        {
+          "label": "bulwark",
+          "slug": "bulwark"
+        },
+        {
+          "label": "entrench-melee",
+          "slug": "entrench"
+        },
+        {
+          "label": "hindering",
+          "slug": "hindering"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "concentrate"
+        ],
+        "text": "**Effect** The armor's cloak becomes red for 1 minute. As long as the cloak is red, you gain the benefits of the armor's deflect melee trait without needing to spend an additional action to activate it during each turn."
+      },
+      "craftRequirements": "You worship the ascended patron of valor."
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "bulwark",
+      "entrench-melee",
+      "hindering",
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 15,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=1841"
       }
     ],
     "modifiers": [],
@@ -32959,6 +33792,59 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "BE390B4B-1CDB-53C2-8C38-45FFF66B79BD",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Mantis Shell",
+    "slug": "mantis-shell-treasure-vault-remastered",
+    "descr": "Mantis shell comes with the [weapon harness](/item/weapon-harness-treasure-vault-remastered) adjustment, though these special vambraces are meant to hold [sawtooth sabers](/item/sawtooth-saber-player-core), and attaching anything else is an insult to the specified assassins’ order. A character who is a member of the specified assassins’ order has access to this uncommon armor.",
+    "data": {
+      "level": 1,
+      "rarity": "uncommon",
+      "traits": [
+        "adjusted"
+      ],
+      "category": "armor",
+      "price": "10 gp",
+      "usage": "",
+      "bulk": "1",
+      "ac": 2,
+      "dexCap": 3,
+      "checkPenalty": -1,
+      "speedPenalty": 0,
+      "str": 1,
+      "armorCategory": "light",
+      "armorGroup": "skeletal",
+      "traitLinks": [
+        {
+          "label": "adjusted",
+          "slug": "adjusted"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "adjusted",
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 11,
+        "url": "https://2e.aonprd.com/Armor.aspx?ID=30"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "EC17F627-8E73-5A96-A13F-7E6E096FE848",
     "kind": "Item",
     "system": "pf2e",
@@ -33300,6 +34186,82 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "1189BD40-5EFB-5BE4-B656-ADABA2066A64",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Maw of Hungry Shadows",
+    "slug": "maw-of-hungry-shadows-treasure-vault-remastered",
+    "descr": "Shadows swirl around this soot-black tome, swallowing up any light that touches them. A faint whispering emanates from the grimoire's pages when opened.\n\n---\n\n**Effect** Your shadow, and that of the tome, elongates and reaches hungrily for one foe within 30 feet, who must attempt a Fortitude save.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is [Blinded](/condition/blinded-player-core) for 1 round and [Drained 1](/condition/drained-player-core) as the shadows scrape across it.\n\n**Failure** The creature is blinded for 1 minute and Drained 2 as the shadows seize it.\n\n**Critical Failure** As failure, but the shadows also pull the creature into the tome, teleporting it to the plane of shadow.",
+    "data": {
+      "level": 18,
+      "rarity": "common",
+      "traits": [
+        "grimoire",
+        "incapacitation",
+        "magical",
+        "shadow",
+        "teleportation"
+      ],
+      "category": "held",
+      "price": "21000 gp",
+      "usage": "held-in-one-hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "grimoire",
+          "slug": "grimoire"
+        },
+        {
+          "label": "incapacitation",
+          "slug": "incapacitation"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        },
+        {
+          "label": "shadow",
+          "slug": "shadow"
+        },
+        {
+          "label": "teleportation",
+          "slug": "teleportation"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "concentrate"
+        ],
+        "text": "**Frequency** once per day\n\n**Trigger** Your last action was to cast a spell prepared from this grimoire that has the [shadow](/trait/shadow) trait"
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "grimoire",
+      "incapacitation",
+      "magical",
+      "remaster",
+      "shadow",
+      "teleportation",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 112
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "1E1FE3D1-A347-5075-8B81-2CE22B8DD39C",
     "kind": "Item",
     "system": "pf2e",
@@ -33506,6 +34468,58 @@
     "sources": [
       {
         "name": "Treasure Vault (Remastered)"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "2B488B37-C604-550C-833E-DA617F7AC693",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Merchant's Grace",
+    "slug": "merchant-s-grace-treasure-vault-remastered",
+    "descr": "While invested, the ring grants a +2 item bonus to saving throws while you are in an urban setting, and this increases to a +3 item bonus if you have legendary proficiency in Guild Lore, [Lore of the ring’s home city](/rule/lore-skill-player-core), Mercantile Lore, or Society. You also gain a +3 item bonus to Mercantile Lore checks while wearing the ring, and you can attempt checks that require a proficiency rank of master in Society.",
+    "data": {
+      "level": 14,
+      "rarity": "uncommon",
+      "traits": [
+        "invested",
+        "magical"
+      ],
+      "category": "worn",
+      "price": "4000 gp",
+      "usage": "worn",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "invested",
+      "magical",
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 153,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2344"
       }
     ],
     "modifiers": [],
@@ -34554,6 +35568,181 @@
       {
         "name": "Treasure Vault (Remastered)",
         "page": 49
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "E881A00C-F998-562C-8004-8258CB3A2040",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Mist Mask",
+    "slug": "mist-mask-treasure-vault-remastered",
+    "descr": "This mask protects your vision in fog, smoke and other obscuring vapors when activated.",
+    "data": {
+      "level": 2,
+      "rarity": "common",
+      "traits": [
+        "invested",
+        "magical"
+      ],
+      "category": "worn",
+      "price": "30 gp",
+      "usage": "wornmask",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": "**Frequency** once per day\n\n**Effect** You ignore [Concealment](/condition/concealed-player-core) caused by fog, smoke, and other obscuring vapors for 1 minute."
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "invested",
+      "magical",
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 155,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2348"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "1ADDBFF7-F906-572B-BB8D-7118AF7CA241",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Mist Mask (Greater)",
+    "slug": "mist-mask-greater-treasure-vault-remastered",
+    "descr": "This mask protects your vision in fog, smoke and other obscuring vapors when activated.",
+    "data": {
+      "level": 6,
+      "rarity": "common",
+      "traits": [
+        "invested",
+        "magical"
+      ],
+      "category": "worn",
+      "price": "240 gp",
+      "usage": "wornmask",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": "**Frequency** once per day\n\n**Effect** You ignore [Concealment](/condition/concealed-player-core) caused by fog, smoke, and other obscuring vapors for 10 minutes."
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "invested",
+      "magical",
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 154,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2348"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "B2677840-C3B4-5708-8D0A-3E74BAF6A5C6",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Mist Mask (Major)",
+    "slug": "mist-mask-major-treasure-vault-remastered",
+    "descr": "This mask protects your vision in fog, smoke and other obscuring vapors when activated.",
+    "data": {
+      "level": 12,
+      "rarity": "common",
+      "traits": [
+        "invested",
+        "magical"
+      ],
+      "category": "worn",
+      "price": "1900 gp",
+      "usage": "wornmask",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "type": "Interact",
+        "text": "**Frequency** once per day\n\n**Effect** The mask gives you darkvision and allows you to ignore all [Concealment](/condition/concealed-player-core) from any environmental effects for 1 hour.\n\nEffect: Mist Mask (Major)"
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "invested",
+      "magical",
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 154,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2348"
       }
     ],
     "modifiers": [],
@@ -37310,6 +38499,86 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "A58F4F5A-389A-5D28-AB96-088DA3874909",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Ouroboros Buckles",
+    "slug": "ouroboros-buckles-treasure-vault-remastered",
+    "descr": "This ominous-looking *+3 greater resilient greater acid-resistant buckle armor* is deep red in color, and if unfastened, the many belts and buckles writhe like living snakes. Its form and abilities were inspired by ouroboros, embodiments of eternity that continually consume and regenerate their bodies and appear to be formed from masses of snakes. *Ouroboros buckles* have the [comfort](/trait/comfort) trait. However, while wearing *ouroboros buckles*, the unfathomable concept of infinity pulls at your mind, and each time you awaken, you'd swear the armor hissed into your ear while you were asleep. The hissing suggested secret wisdom to you in Aklo, though you only ever remember it vaguely, like a fading dream.",
+    "data": {
+      "level": 19,
+      "rarity": "rare",
+      "traits": [
+        "adjusted",
+        "comfort"
+      ],
+      "category": "armor",
+      "price": "40000 gp",
+      "usage": "",
+      "bulk": "1",
+      "ac": 2,
+      "dexCap": 3,
+      "checkPenalty": -1,
+      "speedPenalty": 0,
+      "str": 1,
+      "armorCategory": "light",
+      "armorGroup": "leather",
+      "traitLinks": [
+        {
+          "label": "adjusted",
+          "slug": "adjusted"
+        },
+        {
+          "label": "comfort",
+          "slug": "comfort"
+        }
+      ],
+      "activation": {
+        "actions": "two",
+        "traits": [
+          "concentrate",
+          "manipulate"
+        ],
+        "text": "**Frequency** once per day\n\n**Effect** You call forth the cursed regenerative blood of an ouroboros to recover from your wounds. You gain regeneration 15 for 1 minute; fire damage deactivates this regeneration. Each time you regain Hit Points from this regeneration, if you're in your normal form, you collapse into a Large swarm of Tiny snakes. This is a polymorph effect that changes you into a battle form.\n\nWhen you're a swarm of snakes, you gain low-light vision, imprecise scent (30 feet), a Speed of 20 feet, a climb Speed of 20 feet, and a swim Speed of 20 feet. You have an AC of 16 + your level and ignore your armor's check penalty and Speed reduction. Also, you gain resistance 5 to physical damage and weakness 5 to area damage and splash damage. You can use none of your normal Strikes. Instead, you can use Swarming Bites, a single action that deals 4d4 piercing,2d6 poison damage to creatures in your space with a basic Reflex DC 41 save.\n\nIf you're in this battle form and are already at full HP when your regeneration occurs, the snakes instantaneously slither together, and you transform into your original form.\n\nEffect: Ouroboros Buckles\n\nEffect: Ouroboros Buckles (Swarm Of Snakes)\n\n---"
+      },
+      "activations": [
+        {
+          "actions": "reaction",
+          "traits": [
+            "concentrate"
+          ],
+          "name": "Activation 1",
+          "text": "**Frequency** once per minute\n\n**Trigger** A foe within 15 feet hits you with a Strike that deals slashing or piercing damage\n\n**Effect** Your *ouroboros buckles* spray acidic blood in a 15-foot cone toward the foe, dealing 5d6 acid damage with a basic Reflex DC 41 save.",
+          "effect": "Your *ouroboros buckles* spray acidic blood in a 15-foot cone toward the foe, dealing 5d6 acid damage with a basic Reflex DC 41 save.",
+          "trigger": "A foe within 15 feet hits you with a Strike that deals slashing or piercing damage",
+          "triggerBeforeDescription": false,
+          "description": "**Frequency** once per minute"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "adjusted",
+      "comfort",
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 19
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "57432450-CFDC-574F-96FD-EC594D47E411",
     "kind": "Item",
     "system": "pf2e",
@@ -37568,6 +38837,84 @@
     "sources": [
       {
         "name": "Treasure Vault (Remastered)"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "F4C4F199-5CAE-5ADD-A114-44ABE27434D6",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Perfected Robes",
+    "slug": "perfected-robes-treasure-vault-remastered",
+    "descr": "These unadorned white robes, fastened with simple brass pins in the shape of a human hand, can't be soiled or blemished. While wearing *perfected robes*, you don't need to eat, sleep, or drink, but you can if you choose to. The robes bless you with constant [Truesight](/spell/truesight-player-core) (+32 counteract bonus). A creature who dons these robes without earning them is [Clumsy 3](/condition/clumsy-player-core), [Enfeebled 3](/condition/enfeebled-player-core), and [Stupefied 3](/condition/stupefied-player-core) while wearing them, gaining the true seeing but otherwise unable to use the robes' magic.",
+    "data": {
+      "level": 22,
+      "rarity": "rare",
+      "traits": [
+        "artifact",
+        "divine",
+        "invested"
+      ],
+      "category": "worn",
+      "price": "",
+      "usage": "worngarment",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "artifact",
+          "slug": "artifact"
+        },
+        {
+          "label": "divine",
+          "slug": "divine"
+        },
+        {
+          "label": "invested",
+          "slug": "invested"
+        }
+      ],
+      "activation": {
+        "actions": "free",
+        "traits": [
+          "concentrate",
+          "fortune"
+        ],
+        "text": "**Frequency** once per minute\n\n**Effect** If your next action is to attempt a d20 roll with which you have legendary proficiency, roll twice and take the better result. This is a fortune effect.\n\n---"
+      },
+      "activations": [
+        {
+          "actions": "two",
+          "traits": [
+            "concentrate"
+          ],
+          "name": "Activation 1",
+          "text": "**Frequency** once per day\n\n**Effect** You cast [Avatar](/spell/avatar-player-core), gaining the abilities for the specified patron of perfection.\n\n---\n\n**Destruction** If the wearer ever willingly turns from the path of self-perfection into corruption or overindulgence, their *perfected robes* crumble to nothing.",
+          "effect": "You cast [Avatar](/spell/avatar-player-core), gaining the abilities for the specified patron of perfection.\n\n---\n\n**Destruction** If the wearer ever willingly turns from the path of self-perfection into corruption or overindulgence, their *perfected robes* crumble to nothing.",
+          "description": "**Frequency** once per day"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "artifact",
+      "divine",
+      "invested",
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 179,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2364"
       }
     ],
     "modifiers": [],
@@ -38981,6 +40328,63 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "566004D8-F00C-5BAC-8E7E-35579B0CD762",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Polytool",
+    "slug": "polytool-treasure-vault-remastered",
+    "descr": "The polytool is a small metal rod with a number of simple tools folded inside. The user can extend a long ceramic blade, as well as an awl, chisel, file, flint and steel, hook, inkpen, magnifying glass, pliers, scissors, and a small saw. The flint and steel can be used up to 10 times before needing to be replaced.",
+    "data": {
+      "level": 1,
+      "rarity": "uncommon",
+      "traits": [
+        "agile",
+        "modular"
+      ],
+      "category": "weapon",
+      "price": "10 gp",
+      "usage": "held-in-one-hand",
+      "bulk": "1",
+      "damage": "1d6 bludgeoning",
+      "hands": "one",
+      "weaponType": "melee",
+      "weaponCategory": "martial",
+      "weaponGroup": "sword",
+      "traitLinks": [
+        {
+          "label": "agile",
+          "slug": "agile"
+        },
+        {
+          "label": "modular",
+          "slug": "modular"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "agile",
+      "modular",
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 27,
+        "url": "https://2e.aonprd.com/Weapons.aspx?ID=300"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "20CE12A0-D735-5AF6-838E-4E9D9F443E0C",
     "kind": "Item",
     "system": "pf2e",
@@ -39467,6 +40871,210 @@
     "sources": [
       {
         "name": "Treasure Vault (Remastered)"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "36FEB794-47F6-54C5-B4BC-9DC46E88F747",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Prismatic Spellheart",
+    "slug": "prismatic-spellheart-treasure-vault-remastered",
+    "descr": "Any armor or weapon the prism is affixed to glows softly with colored lights. The spell DC of any spell cast by activating this item is 35.\n\n**Armor** (light) After you cast a non-cantrip spell by activating the prism, you glow with dim light in a multitude of shimmering hues, shedding light like a [Torch](/item/torch-player-core) and making you [Concealed](/condition/concealed-player-core) until the end of your next turn.\n\n**Weapon** After you cast a non-cantrip spell by activating the prism, your Strikes with the weapon gain the [Brilliant](/item/brilliant-gm-core) property rune until the end of your next turn.\n\n---\n\n**Effect** You cast [Light](/spell/light-player-core).",
+    "data": {
+      "level": 16,
+      "rarity": "common",
+      "traits": [
+        "magical",
+        "spellheart"
+      ],
+      "category": "spellheart",
+      "price": "8600 gp",
+      "usage": "affixed-to-armor-or-a-weapon",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "magical",
+          "slug": "magical"
+        },
+        {
+          "label": "spellheart",
+          "slug": "spellheart"
+        }
+      ],
+      "activation": {
+        "type": "Cast a Spell",
+        "text": ""
+      },
+      "activations": [
+        {
+          "name": "Activation 1",
+          "text": "Cast a Spell\n\n**Frequency** once per day\n\n---\n\n**Effect** You cast [Fiery Body](/spell/fiery-body-player-core)",
+          "effect": "You cast [Fiery Body](/spell/fiery-body-player-core)",
+          "description": "Cast a Spell\n\n**Frequency** once per day\n\n---"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "magical",
+      "remaster",
+      "spellheart",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 127,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2236"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "3B2289FF-8BB1-56D6-A765-B29930E85259",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Prismatic Spellheart (Greater)",
+    "slug": "prismatic-spellheart-greater-treasure-vault-remastered",
+    "descr": "Any armor or weapon the prism is affixed to glows softly with colored lights. The spell DC of any spell cast by activating this item is 38.\n\n**Armor** (light) After you cast a non-cantrip spell by activating the prism, you glow with dim light in a multitude of shimmering hues, shedding light like a [Torch](/item/torch-player-core) and making you [Concealed](/condition/concealed-player-core) for 2 rounds.\n\n**Weapon** After you cast a non-cantrip spell by activating the prism, your Strikes with the weapon gain the [Brilliant](/item/brilliant-gm-core) property rune until the end of your next turn. The damage from the *brilliant* rune increases to 2d4 of each type.\n\n---\n\n**Effect** You cast [Light](/spell/light-player-core).",
+    "data": {
+      "level": 18,
+      "rarity": "common",
+      "traits": [
+        "magical",
+        "spellheart"
+      ],
+      "category": "spellheart",
+      "price": "20500 gp",
+      "usage": "affixed-to-armor-or-a-weapon",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "magical",
+          "slug": "magical"
+        },
+        {
+          "label": "spellheart",
+          "slug": "spellheart"
+        }
+      ],
+      "activation": {
+        "type": "Cast a Spell",
+        "text": ""
+      },
+      "activations": [
+        {
+          "name": "Activation 1",
+          "text": "Cast a Spell\n\n**Frequency** once per day\n\n---\n\n**Effect** You cast [Fiery Body](/spell/fiery-body-player-core).\n\n---",
+          "effect": "You cast [Fiery Body](/spell/fiery-body-player-core).\n\n---",
+          "description": "Cast a Spell\n\n**Frequency** once per day\n\n---"
+        },
+        {
+          "name": "Activation 2",
+          "text": "Cast a Spell\n\n**Frequency** once per day\n\n---\n\n**Effect** You cast [Confusing Colors](/spell/confusing-colors-player-core-2).",
+          "effect": "You cast [Confusing Colors](/spell/confusing-colors-player-core-2).",
+          "description": "Cast a Spell\n\n**Frequency** once per day\n\n---"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "magical",
+      "remaster",
+      "spellheart",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 127,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2236"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "D0E73AEA-1D33-58DB-ACD8-52E5C4BA9DB8",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Prismatic Spellheart (Major)",
+    "slug": "prismatic-spellheart-major-treasure-vault-remastered",
+    "descr": "Any armor or weapon the prism is affixed to glows softly with colored lights. The spell DC of any spell cast by activating this item is 43.\n\n**Armor** (light) After you cast a non-cantrip spell by activating the prism, you glow with dim light in a multitude of shimmering hues, shedding light like a [Torch](/item/torch-player-core) and making you [Concealed](/condition/concealed-player-core) for 2 rounds.\n\n**Weapon** After you cast a non-cantrip spell by activating the prism, your Strikes with the weapon gain the [Greater Brilliant](/item/brilliant-greater-gm-core) property rune until the end of your next turn. The damage from the *greater [brilliant](/item/brilliant-gm-core)* rune increases to 3d4 of each type.\n\n---\n\n**Effect** You cast [Light](/spell/light-player-core).",
+    "data": {
+      "level": 20,
+      "rarity": "common",
+      "traits": [
+        "magical",
+        "spellheart"
+      ],
+      "category": "spellheart",
+      "price": "64000 gp",
+      "usage": "affixed-to-armor-or-a-weapon",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "magical",
+          "slug": "magical"
+        },
+        {
+          "label": "spellheart",
+          "slug": "spellheart"
+        }
+      ],
+      "activation": {
+        "type": "Cast a Spell",
+        "text": ""
+      },
+      "activations": [
+        {
+          "name": "Activation 1",
+          "text": "Cast a Spell\n\n**Frequency** once per day\n\n---\n\n**Effect** You cast [Fiery Body](/spell/fiery-body-player-core).\n\n---",
+          "effect": "You cast [Fiery Body](/spell/fiery-body-player-core).\n\n---",
+          "description": "Cast a Spell\n\n**Frequency** once per day\n\n---"
+        },
+        {
+          "name": "Activation 2",
+          "text": "Cast a Spell\n\n**Frequency** once per day\n\n---\n\n**Effect** You cast [Falling Stars](/spell/falling-stars-player-core).",
+          "effect": "You cast [Falling Stars](/spell/falling-stars-player-core).",
+          "description": "Cast a Spell\n\n**Frequency** once per day\n\n---"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "magical",
+      "remaster",
+      "spellheart",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 127,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2236"
       }
     ],
     "modifiers": [],
@@ -40475,6 +42083,82 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "920B2979-18AC-5206-BCF2-48625504F7FB",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Reflected Moonlight Fulu",
+    "slug": "reflected-moonlight-fulu-treasure-vault-remastered",
+    "descr": "When you Activate this fulu, you reroll your saving throw against the triggering effect and take the better result. If this new roll is a critical success, the effect is reflected on its creator, who's treated as the effect's target, with any void damage converted to vitality damage. A reflected effect or spell affects only the original creator, even if it was an area spell or one that affects more than one creature.",
+    "data": {
+      "level": 14,
+      "rarity": "common",
+      "traits": [
+        "consumable",
+        "fortune",
+        "fulu",
+        "magical",
+        "talisman"
+      ],
+      "category": "talisman",
+      "price": "750 gp",
+      "usage": "affixed-to-armor",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "fortune",
+          "slug": "fortune"
+        },
+        {
+          "label": "fulu",
+          "slug": "fulu"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        },
+        {
+          "label": "talisman",
+          "slug": "talisman"
+        }
+      ],
+      "activation": {
+        "actions": "reaction",
+        "traits": [
+          "concentrate"
+        ],
+        "text": "**Trigger** You fail to save against a death or void effect."
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "consumable",
+      "fortune",
+      "fulu",
+      "magical",
+      "remaster",
+      "talisman",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 79
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "DDE96F33-788B-5CC5-96D3-0C5AA0AFE55E",
     "kind": "Item",
     "system": "pf2e",
@@ -40978,6 +42662,319 @@
     "sources": [
       {
         "name": "Treasure Vault (Remastered)"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "26DBFC8E-181D-5C4F-ACA5-91CAB98754CB",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Reveler's Brew",
+    "slug": "reveler-s-brew-treasure-vault-remastered",
+    "descr": "Reveler's Brew is like rich beer or ale, with a golden-brown color and foamy head. For 1 hour after you drink it, you have a +1 item bonus to saving throws against fear effects. Also, you can use a single action to breathe out a 15-foot cone of intoxicating vapor with a burp that can be heard for 100 feet. Any creature in the vapor must attempt a Fortitude DC 25 saving throw. After you unleash this magical burp, you can't do so again for 1d4 rounds.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is Clumsy 1 and Stupefied 1 for 1 round.\n\n**Failure** The creature is clumsy 1 and stupefied 1 for 1d4 rounds.\n\n**Critical Failure** The creature becomes Clumsy 2, Stupefied 2, and Sickened 1. The clumsy and [stupefied](/condition/stupefied-player-core) conditions last until 1d4 rounds after the [sickened](/condition/sickened-player-core) condition ends.\n\n[Effect: Reveler's Brew](/condition/effect-reveler-s-brew-treasure-vault-remastered)",
+    "data": {
+      "level": 8,
+      "rarity": "common",
+      "traits": [
+        "consumable",
+        "magical",
+        "poison",
+        "potion"
+      ],
+      "category": "potion",
+      "price": "80 gp",
+      "usage": "held-in-one-hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        },
+        {
+          "label": "poison",
+          "slug": "poison"
+        },
+        {
+          "label": "potion",
+          "slug": "potion"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "consumable",
+      "magical",
+      "poison",
+      "potion",
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 88,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2079"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "3CB30826-CE28-5999-A059-AB46AF476F42",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Reveler's Brew (Double)",
+    "slug": "reveler-s-brew-double-treasure-vault-remastered",
+    "descr": "Reveler's Brew is like rich beer or ale, with a golden-brown color and foamy head. For 1 hour after you drink it, you have a +1 item bonus to saving throws against fear effects. Also, you can use a single action to breathe out a 15-foot cone of intoxicating vapor with a burp that can be heard for 100 feet. Any creature in the vapor must attempt a Fortitude DC 31 saving throw. After you use this breath weapon, you can't do so again for 1d4 rounds.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is Clumsy 1 and Stupefied 1 for 1 round.\n\n**Failure** The creature is clumsy 1 and stupefied 1 for 1d4 rounds.\n\n**Critical Failure** The creature becomes Clumsy 2, Stupefied 2, and Sickened 1. The clumsy and [stupefied](/condition/stupefied-player-core) conditions last until 1d4 rounds after the [sickened](/condition/sickened-player-core) condition ends.\n\n[Effect: Reveler's Brew](/condition/effect-reveler-s-brew-treasure-vault-remastered)",
+    "data": {
+      "level": 13,
+      "rarity": "common",
+      "traits": [
+        "consumable",
+        "magical",
+        "poison",
+        "potion"
+      ],
+      "category": "potion",
+      "price": "480 gp",
+      "usage": "held-in-one-hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        },
+        {
+          "label": "poison",
+          "slug": "poison"
+        },
+        {
+          "label": "potion",
+          "slug": "potion"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "consumable",
+      "magical",
+      "poison",
+      "potion",
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 88,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2079"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "3C1331F4-BE49-55BD-961C-C702703E2E37",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Reveler's Brew (Triple)",
+    "slug": "reveler-s-brew-triple-treasure-vault-remastered",
+    "descr": "Reveler's Brew is like rich beer or ale, with a golden-brown color and foamy head. For 1 hour after you drink it, you have a +1 item bonus to saving throws against fear effects. Also, you can use a single action to breathe out a 15-foot cone of intoxicating vapor with a burp that can be heard for 100 feet. Any creature in the vapor must attempt a Fortitude DC 40 saving throw. After you use this breath weapon, you can't do so again for 1d4 rounds.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is Clumsy 1 and Stupefied 1 for 1 round.\n\n**Failure** The creature is clumsy 1 and stupefied 1 for 1d4 rounds.\n\n**Critical Failure** The creature becomes Clumsy 2, Stupefied 2, and Sickened 1. The clumsy and [stupefied](/condition/stupefied-player-core) conditions last until 1d4 rounds after the [sickened](/condition/sickened-player-core) condition ends.\n\n[Effect: Reveler's Brew](/condition/effect-reveler-s-brew-treasure-vault-remastered)",
+    "data": {
+      "level": 18,
+      "rarity": "common",
+      "traits": [
+        "consumable",
+        "magical",
+        "poison",
+        "potion"
+      ],
+      "category": "potion",
+      "price": "3200 gp",
+      "usage": "held-in-one-hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        },
+        {
+          "label": "poison",
+          "slug": "poison"
+        },
+        {
+          "label": "potion",
+          "slug": "potion"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "consumable",
+      "magical",
+      "poison",
+      "potion",
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 88,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2079"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "4D1A8A8A-6320-5D5B-89C6-9BE32B439738",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Reveler's Tankard",
+    "slug": "reveler-s-tankard-treasure-vault-remastered",
+    "descr": "This ordinary-looking silver tankard functions as a *+4 major striking returning shockwave light hammer* when wielded as a weapon. Imbued with the ascended patron of freedom's courage, you are immune to fear effects. Any liquid poured into the tankard transforms into a strong, alcoholic ambrosia that remains contained safely within until you drink it. Drinking the ambrosia Activates the tankard, with one of the following effects. If you aren't the one blessed to borrow the tankard, you are [Drained 4](/condition/drained-player-core) and [Enfeebled 4](/condition/enfeebled-player-core) while holding it, and its magic doesn't function for you.",
+    "data": {
+      "level": 25,
+      "rarity": "unique",
+      "traits": [
+        "agile",
+        "artifact",
+        "divine",
+        "thrown-20"
+      ],
+      "category": "weapon",
+      "price": "",
+      "usage": "held-in-one-hand",
+      "bulk": "L",
+      "damage": "1d6 bludgeoning",
+      "hands": "one",
+      "weaponType": "melee",
+      "weaponCategory": "martial",
+      "weaponGroup": "hammer",
+      "traitLinks": [
+        {
+          "label": "agile",
+          "slug": "agile"
+        },
+        {
+          "label": "artifact",
+          "slug": "artifact"
+        },
+        {
+          "label": "divine",
+          "slug": "divine"
+        },
+        {
+          "label": "thrown-20",
+          "slug": "thrown"
+        }
+      ],
+      "activation": {
+        "actions": "reaction",
+        "traits": [
+          "manipulate"
+        ],
+        "text": "**Trigger** You are targeted or included in the area of a fear effect\n\n**Effect** Calmly swigging a drink on the battlefield turns your foe's attempt to frighten you against them. The fear effect is counteracted for all targets, and the creature that created the effect must attempt a saving throw as if it alone were the original target of the effect.\n\n---"
+      },
+      "activations": [
+        {
+          "actions": "two",
+          "traits": [
+            "concentrate",
+            "manipulate"
+          ],
+          "name": "Activation 1",
+          "text": "**Frequency** once per hour\n\n**Effect** You drink from the tankard, ending the controlled, [Grabbed](/condition/grabbed-player-core), [Immobilized](/condition/immobilized-player-core), [Paralyzed](/condition/paralyzed-player-core), [Restrained](/condition/restrained-player-core), and [slowed](/condition/slowed-player-core) conditions on yourself and creatures of your choice within 120 feet of you, as well as anything giving such targets a circumstance penalty to Speed. Any effect causing these conditions ends, and if the source of the effect is an item, that item can't produce the effect for 1 week, provided it is of a level lower than the tankard's. If a target needs to [Escape](/action/escape-player-core) an effect imposing any of these conditions, it automatically does so on its next attempt. You can Activate this ability even if one of the listed conditions would normally prevent you from doing so (such as paralyzed).\n\n---",
+          "effect": "You drink from the tankard, ending the controlled, [Grabbed](/condition/grabbed-player-core), [Immobilized](/condition/immobilized-player-core), [Paralyzed](/condition/paralyzed-player-core), [Restrained](/condition/restrained-player-core), and [slowed](/condition/slowed-player-core) conditions on yourself and creatures of your choice within 120 feet of you, as well as anything giving such targets a circumstance penalty to Speed. Any effect causing these conditions ends, and if the source of the effect is an item, that item can't produce the effect for 1 week, provided it is of a level lower than the tankard's. If a target needs to [Escape](/action/escape-player-core) an effect imposing any of these conditions, it automatically does so on its next attempt. You can Activate this ability even if one of the listed conditions would normally prevent you from doing so (such as paralyzed).\n\n---",
+          "description": "**Frequency** once per hour"
+        },
+        {
+          "actions": "two",
+          "traits": [
+            "concentrate",
+            "manipulate"
+          ],
+          "name": "Activation 2",
+          "text": "**Frequency** once per day\n\n**Effect** You enhance yourself with a shard of the patron's divine fortune and cast indestructibility.\n\n---\n\n**Destruction** If an unholy creature carries Reveler's Tankard into the ascension stone Cathedral, drinks from it, and returns outside with it, the tankard shatters.",
+          "effect": "You enhance yourself with a shard of the patron's divine fortune and cast indestructibility.\n\n---\n\n**Destruction** If an unholy creature carries Reveler's Tankard into the ascension stone Cathedral, drinks from it, and returns outside with it, the tankard shatters.",
+          "description": "**Frequency** once per day"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "agile",
+      "artifact",
+      "divine",
+      "remaster",
+      "thrown-20",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 178,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2360"
       }
     ],
     "modifiers": [],
@@ -47609,6 +49606,113 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "45AB3838-9750-55E7-82B9-BBD8F9E8798D",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Soul-Harvesting Glaive",
+    "slug": "soul-harvesting-glaive-treasure-vault-remastered",
+    "descr": "This *+4 major striking greater brilliant keen glaive* binds the souls of powerful creatures it slays. The soul can't be returned to life by any means while imprisoned within the glaive and can be freed only by a deed of great benevolence or selflessness. While using the glaive as a weapon, whenever you reduce a sapient creature of 18th level or higher to 0 Hit Points or roll a critical success with a Strike against such a target, the creature must attempt a Fortitude DC 50 save.\n\n**Critical Success** No additional effect.\n\n**Success** The glaive siphons the creature's essence, rendering it [Drained 1](/condition/drained-player-core). If the creature dies from the Strike or while drained in this way, the creature's soul is bound in the glaive.\n\n**Failure** As success, but the creature is Drained 2.\n\n**Critical Failure** As success, but the creature is Drained 4.\n\nThe glaive also has the following activations.",
+    "data": {
+      "level": 28,
+      "rarity": "unique",
+      "traits": [
+        "artifact",
+        "deadly-d8",
+        "divine",
+        "forceful",
+        "reach"
+      ],
+      "category": "weapon",
+      "price": "",
+      "usage": "held-in-two-hands",
+      "bulk": "2",
+      "damage": "1d8 slashing",
+      "hands": "twos",
+      "weaponType": "melee",
+      "weaponCategory": "martial",
+      "weaponGroup": "polearm",
+      "traitLinks": [
+        {
+          "label": "artifact",
+          "slug": "artifact"
+        },
+        {
+          "label": "deadly-d8",
+          "slug": "deadly"
+        },
+        {
+          "label": "divine",
+          "slug": "divine"
+        },
+        {
+          "label": "forceful",
+          "slug": "forceful"
+        },
+        {
+          "label": "reach",
+          "slug": "reach"
+        }
+      ],
+      "activation": {
+        "actions": "free",
+        "traits": [
+          "concentrate"
+        ],
+        "text": "**Trigger** You Strike with the Soul-Harvesting Glaive\n\n**Effect** You choose whether the Strike deals lethal or nonlethal damage. If the glaive has a reason for doing so, such as slaying a creature whose soul the glaive can absorb, it can defy your choice if you fail a Will DC 50 save.\n\n---"
+      },
+      "activations": [
+        {
+          "actions": "free",
+          "traits": [
+            "concentrate"
+          ],
+          "name": "Activation 1",
+          "text": "**Trigger** You attempt an Occultism check to [Decipher Writing](/action/decipher-writing-player-core), [Identify Magic](/action/identify-magic-player-core), [Learn A Spell](/action/learn-a-spell-player-core), or [Recall Knowledge](/action/recall-knowledge-player-core)\n\n**Effect** You listen to eldritch secrets the weapon whispers, gaining a +4 item bonus to the triggering check.\n\n---",
+          "effect": "You listen to eldritch secrets the weapon whispers, gaining a +4 item bonus to the triggering check.\n\n---",
+          "trigger": "You attempt an Occultism check to [Decipher Writing](/action/decipher-writing-player-core), [Identify Magic](/action/identify-magic-player-core), [Learn A Spell](/action/learn-a-spell-player-core), or [Recall Knowledge](/action/recall-knowledge-player-core)",
+          "triggerBeforeDescription": true,
+          "description": ""
+        },
+        {
+          "actions": "three",
+          "traits": [
+            "concentrate",
+            "manipulate"
+          ],
+          "name": "Activation 2",
+          "text": "**Frequency** once per week\n\n**Effect** Attempt an Occultism check as if you cast the [Collective Memories](/ritual/collective-memories-player-core) ritual about a subject. If you roll a success or critical success, you can repeat what the *Soul-Harvesting Glaive* relates to you about the subject. On a critical failure, you and the glaive are drawn into a murmuring void of cold, where your mind is assaulted by strange visions for an entire week. At the end of this time, you reappear and must attempt a Will DC 50 save.\n\n**Success** When you return, you can retrain one of your skills into a Lore skill about evil creatures or places, as if you had spent 1 week retraining.\n\n**Failure** As success, but you are [Stupefied 2](/condition/stupefied-player-core) for 1 week.\n\n**Critical Failure** As success, but your alignment moves one step toward evil and you must retrain one of your skills into a Lore about evil creatures or places. You become obsessed with increasing your forbidden knowledge, turning to wicked forces that offer such secrets and compromising your morals further if you must.\n\n---\n\n**Destruction** If the *Soul-Harvesting Glaive* is used to slay the specified patron of beauty's herald, it disintegrates, bringing about great evil in its wake.",
+          "effect": "Attempt an Occultism check as if you cast the [Collective Memories](/ritual/collective-memories-player-core) ritual about a subject. If you roll a success or critical success, you can repeat what the *Soul-Harvesting Glaive* relates to you about the subject. On a critical failure, you and the glaive are drawn into a murmuring void of cold, where your mind is assaulted by strange visions for an entire week. At the end of this time, you reappear and must attempt a Will DC 50 save.\n\n**Success** When you return, you can retrain one of your skills into a Lore skill about evil creatures or places, as if you had spent 1 week retraining.\n\n**Failure** As success, but you are [Stupefied 2](/condition/stupefied-player-core) for 1 week.\n\n**Critical Failure** As success, but your alignment moves one step toward evil and you must retrain one of your skills into a Lore about evil creatures or places. You become obsessed with increasing your forbidden knowledge, turning to wicked forces that offer such secrets and compromising your morals further if you must.\n\n---\n\n**Destruction** If the *Soul-Harvesting Glaive* is used to slay the specified patron of beauty's herald, it disintegrates, bringing about great evil in its wake.",
+          "description": "**Frequency** once per week"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "artifact",
+      "deadly-d8",
+      "divine",
+      "forceful",
+      "reach",
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 180,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2367"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "CEC23E5E-EC05-5A26-8C52-F7FB7116E31A",
     "kind": "Item",
     "system": "pf2e",
@@ -47904,6 +50008,71 @@
     "sources": [
       {
         "name": "Treasure Vault (Remastered)"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "A931BCFB-FE40-577F-A64B-E121D538E219",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Sparkler",
+    "slug": "sparkler-treasure-vault-remastered",
+    "descr": "**Access** Sparklers are common in the designated continent and the designated nation and can be Crafted by those who can specifically Craft fireworks.\n\n---\n\nA sparkler gives off colorful sparks, burning for 1 minute. It provides bright light in a 10-foot radius (and dim light for the next 10 feet). While the *sparkler* burns, you can use it as an improvised weapon, dealing 1 fire on a hit. On a critical hit, you cause the target to become [Dazzled](/condition/dazzled-player-core) for 1 round.\n\nYou can touch a *sparkler* to a flammable object as part of the action you spend Activating it or as a separate [Interact](/action/interact-player-core) action while the sparkler is already activated. If you do so, the sparkler can ignite flammable objects the way a [Matchstick](/item/matchstick-gm-core) does.\n\n[Effect: Sparkler](/condition/effect-sparkler-treasure-vault-remastered)",
+    "data": {
+      "level": 1,
+      "rarity": "uncommon",
+      "traits": [
+        "alchemical",
+        "consumable",
+        "fire"
+      ],
+      "category": "consumable",
+      "price": "4 sp",
+      "usage": "held-in-one-hand",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "alchemical",
+          "slug": "alchemical"
+        },
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "fire",
+          "slug": "fire"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "alchemical",
+      "consumable",
+      "fire",
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 55,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=1946"
       }
     ],
     "modifiers": [],
@@ -51523,6 +53692,82 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "993AD4C8-D9B6-583D-9ED6-0B416A033D58",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Sun Patron Beads",
+    "slug": "sun-patron-beads-treasure-vault-remastered",
+    "descr": "**Perception** +20; precise vision 30 feet, imprecise hearing 30 feet\n\n**Communication** speech (Common, Empyreal, and two other [common](/language/common) languages)\n\n**Skills** Diplomacy +21, Medicine +22, Religion +19, Lore of the specified sun patron +23\n\n**Int** +2, **Wis** +5, **Cha** +4\n\n**Will** +20\n\n---\n\n*Sun Patron Beads* function as a greater shining symbol. They don't re-attune to other deities but allow any divine spellcaster who isn't unholy to use them, though they attempt to talk their wielder out of morally questionable acts. Sun Patron Beads have the following additional activations.",
+    "data": {
+      "level": 11,
+      "rarity": "rare",
+      "traits": [
+        "divine",
+        "healing",
+        "intelligent",
+        "vitality"
+      ],
+      "category": "held",
+      "price": "1400 gp",
+      "usage": "held-in-one-hand",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "divine",
+          "slug": "divine"
+        },
+        {
+          "label": "healing",
+          "slug": "healing"
+        },
+        {
+          "label": "intelligent",
+          "slug": "intelligent"
+        },
+        {
+          "label": "vitality",
+          "slug": "vitality"
+        }
+      ],
+      "activation": {
+        "type": "Cast a Spell",
+        "text": "**Effect** The beads cast 4th-rank Light.\n\n---"
+      },
+      "activations": [
+        {
+          "name": "Activation 1",
+          "text": "Cast a Spell\n\n**Frequency** once per day\n\n**Effect** The beads cast 5th-rank Vital Luminance.",
+          "effect": "The beads cast 5th-rank Vital Luminance.",
+          "description": "Cast a Spell\n\n**Frequency** once per day"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "divine",
+      "healing",
+      "intelligent",
+      "remaster",
+      "treasure-vault-remastered",
+      "vitality"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 195,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2394"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "F947E0DE-3854-5859-8248-D65DD88D03B8",
     "kind": "Item",
     "system": "pf2e",
@@ -54240,6 +56485,57 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "F508BE62-8360-5371-8981-7553E2F1586D",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Toolkit of Bronze Whispers",
+    "slug": "toolkit-of-bronze-whispers-treasure-vault-remastered",
+    "descr": "**Perception** +12; precise vision 30 feet, imprecise hearing 30 feet\n\n**Communication** telepathy (Common and two other [common](/language/common) languages)\n\n**Skills** Clockwork Lore +15, Crafting +13, Religion +11\n\n**Int** +4, **Wis** +3, **Cha** +0\n\n**Will** +12\n\n---\n\nThis toolkit is intelligent. A toolkit of bronze whispers functions as a set of Artisan's Tools (Sterling). Such toolkits focus on new creations and enthusiastically suggest crafting techniques to wielders. A toolkit of bronze whispers knows common item formulas of its level or lower and any other formulas the GM chooses. It can teach these formulas. You must still spend the time to copy a formula before you can use it.",
+    "data": {
+      "level": 5,
+      "rarity": "rare",
+      "traits": [
+        "divine",
+        "intelligent"
+      ],
+      "category": "held",
+      "price": "50 gp",
+      "usage": "held-in-two-hands",
+      "bulk": "2",
+      "traitLinks": [
+        {
+          "label": "divine",
+          "slug": "divine"
+        },
+        {
+          "label": "intelligent",
+          "slug": "intelligent"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "divine",
+      "intelligent",
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 198
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "62C0B04D-3655-5289-A55C-23DCAB557EAE",
     "kind": "Item",
     "system": "pf2e",
@@ -56072,7 +58368,7 @@
         },
         {
           "label": "shadow",
-          "slug": ""
+          "slug": "shadow"
         }
       ],
       "activation": {
@@ -56226,6 +58522,445 @@
       {
         "name": "Treasure Vault (Remastered)",
         "page": 194
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "ACB7D281-CF4B-5549-95D8-587B9A18F5CD",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Unifying Emblem (Cleanse Cuisine)",
+    "slug": "unifying-emblem-cleanse-cuisine-treasure-vault-remastered",
+    "descr": "The tattoo allows you to understand and speak [Shoanti](/language/shoanti). If you already know that language, you instead gain a +1 item bonus on [Diplomacy](/rule/diplomacy-skill-player-core) checks you make when speaking Shoanti to someone who understands it.\n\n**Effect** The tattoo casts [Cleanse Cuisine](/spell/cleanse-cuisine-player-core).",
+    "data": {
+      "level": 3,
+      "rarity": "common",
+      "traits": [
+        "invested",
+        "magical",
+        "tattoo"
+      ],
+      "category": "other",
+      "price": "60 gp",
+      "usage": "tattooed-on-the-body",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        },
+        {
+          "label": "tattoo",
+          "slug": "tattoo"
+        }
+      ],
+      "activation": {
+        "actions": "two",
+        "text": "**Frequency** once per day"
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "invested",
+      "magical",
+      "remaster",
+      "tattoo",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 123,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2223"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "4D21C7E2-3915-59F8-9FD7-BC95BF9F6AA5",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Unifying Emblem (Concordant Choir)",
+    "slug": "unifying-emblem-concordant-choir-treasure-vault-remastered",
+    "descr": "The tattoo allows you to understand and speak [Shoanti](/language/shoanti). If you already know that language, you instead gain a +1 item bonus on [Diplomacy](/rule/diplomacy-skill-player-core) checks you make when speaking Shoanti to someone who understands it.\n\n**Effect** The tattoo casts [Concordant Choir](/spell/concordant-choir-player-core-2).",
+    "data": {
+      "level": 3,
+      "rarity": "common",
+      "traits": [
+        "invested",
+        "magical",
+        "tattoo"
+      ],
+      "category": "other",
+      "price": "60 gp",
+      "usage": "tattooed-on-the-body",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        },
+        {
+          "label": "tattoo",
+          "slug": "tattoo"
+        }
+      ],
+      "activation": {
+        "text": "1 – 3\n\n**Frequency** once per day"
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "invested",
+      "magical",
+      "remaster",
+      "tattoo",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 123,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2223"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "8EDCB256-818F-50AA-BF08-C6E69B39A420",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Unifying Emblem (Liberating Command)",
+    "slug": "unifying-emblem-liberating-command-treasure-vault-remastered",
+    "descr": "The tattoo allows you to understand and speak [Shoanti](/language/shoanti). If you already know that language, you instead gain a +1 item bonus on [Diplomacy](/rule/diplomacy-skill-player-core) checks you make when speaking Shoanti to someone who understands it.\n\n**Effect** The tattoo casts [Liberating Command](/spell/liberating-command-divine-mysteries-spell-spell-2354).",
+    "data": {
+      "level": 3,
+      "rarity": "common",
+      "traits": [
+        "invested",
+        "magical",
+        "tattoo"
+      ],
+      "category": "other",
+      "price": "60 gp",
+      "usage": "tattooed-on-the-body",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        },
+        {
+          "label": "tattoo",
+          "slug": "tattoo"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "text": "**Frequency** once per day"
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "invested",
+      "magical",
+      "remaster",
+      "tattoo",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 123,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2223"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "EB94918A-6A43-5A62-8D62-235F05F69FEB",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Unifying Emblem (Tailwind)",
+    "slug": "unifying-emblem-tailwind-treasure-vault-remastered",
+    "descr": "The tattoo allows you to understand and speak [Shoanti](/language/shoanti). If you already know that language, you instead gain a +1 item bonus on [Diplomacy](/rule/diplomacy-skill-player-core) checks you make when speaking Shoanti to someone who understands it.\n\n**Effect** The tattoo casts [Tailwind](/spell/tailwind-player-core).",
+    "data": {
+      "level": 3,
+      "rarity": "common",
+      "traits": [
+        "invested",
+        "magical",
+        "tattoo"
+      ],
+      "category": "other",
+      "price": "60 gp",
+      "usage": "tattooed-on-the-body",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        },
+        {
+          "label": "tattoo",
+          "slug": "tattoo"
+        }
+      ],
+      "activation": {
+        "actions": "two",
+        "text": "**Frequency** once per day"
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "invested",
+      "magical",
+      "remaster",
+      "tattoo",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 123,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2223"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "FCA5B4E5-4E83-5A04-AB1B-49BFC49A46C3",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Unifying Emblem (Thoughtful Gift)",
+    "slug": "unifying-emblem-thoughtful-gift-treasure-vault-remastered",
+    "descr": "The tattoo allows you to understand and speak [Shoanti](/language/shoanti). If you already know that language, you instead gain a +1 item bonus on [Diplomacy](/rule/diplomacy-skill-player-core) checks you make when speaking Shoanti to someone who understands it.\n\n**Effect** The tattoo casts [Thoughtful Gift](/spell/thoughtful-gift-player-core-2).",
+    "data": {
+      "level": 3,
+      "rarity": "common",
+      "traits": [
+        "invested",
+        "magical",
+        "tattoo"
+      ],
+      "category": "other",
+      "price": "60 gp",
+      "usage": "tattooed-on-the-body",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        },
+        {
+          "label": "tattoo",
+          "slug": "tattoo"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "text": "**Frequency** once per day"
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "invested",
+      "magical",
+      "remaster",
+      "tattoo",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 123,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2223"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "2A27EDA0-2253-52A6-8D7E-2F3CE6E9E456",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Unifying Emblem (Vanishing Tracks)",
+    "slug": "unifying-emblem-vanishing-tracks-treasure-vault-remastered",
+    "descr": "The tattoo allows you to understand and speak [Shoanti](/language/shoanti). If you already know that language, you instead gain a +1 item bonus on [Diplomacy](/rule/diplomacy-skill-player-core) checks you make when speaking Shoanti to someone who understands it.\n\n**Effect** The tattoo casts [Vanishing Tracks](/spell/vanishing-tracks-player-core).",
+    "data": {
+      "level": 3,
+      "rarity": "common",
+      "traits": [
+        "invested",
+        "magical",
+        "tattoo"
+      ],
+      "category": "other",
+      "price": "60 gp",
+      "usage": "tattooed-on-the-body",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        },
+        {
+          "label": "tattoo",
+          "slug": "tattoo"
+        }
+      ],
+      "activation": {
+        "actions": "two",
+        "text": "**Frequency** once per day"
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "invested",
+      "magical",
+      "remaster",
+      "tattoo",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 123,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2223"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "BE422071-8285-5531-A131-A03B562FF04D",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Unifying Emblem (Ventriloquism)",
+    "slug": "unifying-emblem-ventriloquism-treasure-vault-remastered",
+    "descr": "The tattoo allows you to understand and speak [Shoanti](/language/shoanti). If you already know that language, you instead gain a +1 item bonus on [Diplomacy](/rule/diplomacy-skill-player-core) checks you make when speaking Shoanti to someone who understands it.\n\n**Effect** The tattoo casts [Ventriloquism](/spell/ventriloquism-player-core).",
+    "data": {
+      "level": 3,
+      "rarity": "common",
+      "traits": [
+        "illusion",
+        "invested",
+        "magical",
+        "tattoo"
+      ],
+      "category": "other",
+      "price": "60 gp",
+      "usage": "tattooed-on-the-body",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "illusion",
+          "slug": "illusion"
+        },
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        },
+        {
+          "label": "tattoo",
+          "slug": "tattoo"
+        }
+      ],
+      "activation": {
+        "actions": "two",
+        "text": "**Frequency** once per day"
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "illusion",
+      "invested",
+      "magical",
+      "remaster",
+      "tattoo",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 123,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2223"
       }
     ],
     "modifiers": [],
@@ -65002,6 +67737,58 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "C4690406-4E05-5EFA-A793-F426D84D464A",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Wasp Guard",
+    "slug": "wasp-guard-treasure-vault-remastered",
+    "descr": "*Wasp guard* is *+1 studded leather* studded with the carapaces of wasps, subtly diverting swarms away and granting a +1 status bonus to Reflex saving throws against Swarming Bites, Swarming Stings, and similar abilities from swarms.",
+    "data": {
+      "level": 8,
+      "rarity": "common",
+      "traits": [],
+      "category": "armor",
+      "price": "487 gp",
+      "usage": "",
+      "bulk": "1",
+      "ac": 2,
+      "dexCap": 3,
+      "checkPenalty": -1,
+      "speedPenalty": 0,
+      "str": 1,
+      "armorCategory": "light",
+      "armorGroup": "leather",
+      "traitLinks": [],
+      "activation": {
+        "actions": "reaction",
+        "traits": [
+          "concentrate"
+        ],
+        "text": "**Frequency** once per day\n\n**Trigger** An enemy within 30 feet Strikes you with an attack\n\n**Effect** You animate the exoskeletons of the *wasp guard* armor into a spectral swarm of wasps that seeks revenge for the slight. The swarm flies to the triggering enemy's space and swarms about them, dealing 1d8 persistent poison damage. If the affected enemy has any allies within 30 feet, the enemy can spend a single action, which has the [manipulate](/trait/manipulate) trait, to shoo the swarm away. This ends the persistent damage on that enemy automatically, but the swarm instead moves to affect the enemy's ally.\n\n---"
+      },
+      "craftRequirements": "The initial raw materials must include 1 Bulk of wasp exoskeletons."
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 20
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "574E24E1-0DC8-5D87-BF70-23732D1076D7",
     "kind": "Item",
     "system": "pf2e",
@@ -67132,6 +69919,86 @@
     "sources": [
       {
         "name": "Treasure Vault (Remastered)"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "C1504E17-30B8-5A11-BD47-CFBEED5D9744",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Zealot Staff",
+    "slug": "zealot-staff-treasure-vault-remastered",
+    "descr": "A *zealot staff*'s color, iconography, and materials vary depending on the faith it's dedicated to. Used as a weapon, the staff is a *+3 greater striking staff*. The staff represents vehement support of the deity to whom the staff is dedicated, punishing defiance. When you prepare this staff, if you don't worship its deity, you become [Drained 1](/condition/drained-player-core) until your next daily preparations.\n\n---\n\n**Effect** A vicious blast of deific power explodes as you hit. You deal an additional 1d4 spirit damage per damage die of the staff to the target of your Strike.",
+    "data": {
+      "level": 17,
+      "rarity": "common",
+      "traits": [
+        "divine",
+        "staff",
+        "two-hand-d8"
+      ],
+      "category": "weapon",
+      "price": "13000 gp",
+      "usage": "held-in-one-hand",
+      "bulk": "1",
+      "damage": "1d4 bludgeoning",
+      "hands": "one",
+      "weaponType": "melee",
+      "weaponCategory": "simple",
+      "weaponGroup": "club",
+      "traitLinks": [
+        {
+          "label": "divine",
+          "slug": "divine"
+        },
+        {
+          "label": "staff",
+          "slug": "staff"
+        },
+        {
+          "label": "two-hand-d8",
+          "slug": "two-hand"
+        }
+      ],
+      "activation": {
+        "actions": "free",
+        "traits": [
+          "concentrate",
+          "sanctified",
+          "spirit"
+        ],
+        "text": "**Frequency** once per 10 minutes\n\n**Trigger** You hit with a Strike using the staff"
+      },
+      "activations": [
+        {
+          "name": "Activation 1",
+          "text": "Cast a Spell\n\n---\n\n**Effect** You expend a number of charges from the staff to cast a spell from its list. Add the cleric spells granted by your deity to the list for their rank and each higher rank.\n\n**Cantrip** [Divine Lance](/spell/divine-lance-player-core)**1st** [Bane](/spell/bane-player-core)**2nd** [Augury](/spell/augury-player-core)**3rd** [Warding Aggression](/spell/warding-aggression-impossible-magic-spell-spell-2860)**4th** [Divine Wrath](/spell/divine-wrath-player-core)**5th** [Crisis Of Faith](/spell/crisis-of-faith-player-core), Divine Wrath**6th** [Spiritual Armament](/spell/spiritual-armament-player-core), [Zealous Conviction](/spell/zealous-conviction-player-core)**7th** Crisis Of Faith, [Divine Decree](/spell/divine-decree-player-core)\n\n---",
+          "effect": "You expend a number of charges from the staff to cast a spell from its list. Add the cleric spells granted by your deity to the list for their rank and each higher rank.\n\n**Cantrip** [Divine Lance](/spell/divine-lance-player-core)**1st** [Bane](/spell/bane-player-core)**2nd** [Augury](/spell/augury-player-core)**3rd** [Warding Aggression](/spell/warding-aggression-impossible-magic-spell-spell-2860)**4th** [Divine Wrath](/spell/divine-wrath-player-core)**5th** [Crisis Of Faith](/spell/crisis-of-faith-player-core), Divine Wrath**6th** [Spiritual Armament](/spell/spiritual-armament-player-core), [Zealous Conviction](/spell/zealous-conviction-player-core)**7th** Crisis Of Faith, [Divine Decree](/spell/divine-decree-player-core)\n\n---",
+          "description": "Cast a Spell\n\n---"
+        }
+      ],
+      "craftRequirements": "You worship the deity to which the staff is dedicated. Supply one casting of all listed spells, including your deity's cleric spells."
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "divine",
+      "remaster",
+      "staff",
+      "treasure-vault-remastered",
+      "two-hand-d8"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 136
       }
     ],
     "modifiers": [],

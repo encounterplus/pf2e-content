@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "Captivator",
     "slug": "captivator-impossible-magic-archetype-archetype-390",
-    "descr": "Others find you inherently fascinating. You possess a facility with words that draws others in, and you’ve always found it easy to sway others to your point of view. This ability has grown to the point where you’re capable of innate magic. You can bend others’ wills to your own by weaving enchantments and distracting with illusions. Perhaps this comes from a touch of fey or draconic blood in your family’s distant past, or perhaps it’s the work of some special boon or curse placed on you. Your abilities might have grown over time or manifested more fully after some specific event, but they’ve likely always been a part of you. As a captivator, you’re a potent blend of insight and personal magnetism. This is nothing like mere physical beauty but instead a blend of traits that makes others want to listen to what you have to say.\n\nCaptivators come from all areas of the world and all walks of life. A farm boy with the right gifts who’s sent to the market every week to hawk his garden’s bounty might find himself on the path to becoming a captivator. An urchin, who must extract sympathy from others simply to survive, might become a captivator out of necessity, and a noble, born into a deadly game of luxury and influence, might find themself forced onto the path. Regardless of their background, most captivators use their abilities to advance their station in life, make things easier for themselves, and befriend those who can help them achieve their goals.\n\nVirtuous captivators use their gifts to bring people together. They might talk the would-be tavern brawler into sharing drinks and stories. They might offer encouragement to those facing depression or doubt. They excel in ending conflict as peacefully and efficiently as possible and leave almost everyone around them happier. When faced with violence, they use their magic to quickly subdue or enthrall enemies and minimize harm to their companions.\n\nWicked captivators manipulate others to achieve status, wealth, and power. They’ve no qualms about deceiving anyone or using their magic to cause harm, so long as they get what they want. These captivators are dangerous foes who often seem like friends, tricksters whose charms and illusions make sure they appear neither important nor dangerous. The slick politician, the devious con artist, the cunning courtier—these are all roles that an evil captivator can easily assume.",
+    "descr": "Others find you inherently fascinating. You possess a facility with words that draws others in, and you’ve always found it easy to sway others to your point of view. This ability has grown to the point where you’re capable of innate magic. You can bend others’ wills to your own by weaving enchantments and distracting with illusions. Perhaps this comes from a touch of [fey](/trait/fey) or draconic blood in your family’s distant past, or perhaps it’s the work of some special boon or curse placed on you. Your abilities might have grown over time or manifested more fully after some specific event, but they’ve likely always been a part of you. As a captivator, you’re a potent blend of insight and personal magnetism. This is nothing like mere physical beauty but instead a blend of traits that makes others want to listen to what you have to say.\n\nCaptivators come from all areas of the world and all walks of life. A farm boy with the right gifts who’s sent to the market every week to hawk his garden’s bounty might find himself on the path to becoming a captivator. An urchin, who must extract sympathy from others simply to survive, might become a captivator out of necessity, and a noble, born into a deadly game of luxury and influence, might find themself forced onto the path. Regardless of their background, most captivators use their abilities to advance their station in life, make things easier for themselves, and befriend those who can help them achieve their goals.\n\nVirtuous captivators use their gifts to bring people together. They might talk the would-be tavern brawler into sharing drinks and stories. They might offer encouragement to those facing depression or doubt. They excel in ending conflict as peacefully and efficiently as possible and leave almost everyone around them happier. When faced with violence, they use their magic to quickly subdue or enthrall enemies and minimize harm to their companions.\n\nWicked captivators manipulate others to achieve status, wealth, and power. They’ve no qualms about deceiving anyone or using their magic to cause harm, so long as they get what they want. These captivators are dangerous foes who often seem like friends, tricksters whose charms and illusions make sure they appear neither important nor dangerous. The slick politician, the devious con artist, the cunning courtier—these are all roles that an evil captivator can easily assume.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -317,6 +317,42 @@
         "name": "Impossible Magic",
         "url": "https://2e.aonprd.com/Archetypes.aspx?ID=389",
         "page": 91
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "A6103E8E-A7D3-5183-A1D9-9A47EF913695",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Veil Dancer",
+    "slug": "veil-dancer-impossible-magic-archetype-archetype-395",
+    "descr": "**Dedication** [Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "level": 2,
+      "prerequisites": "Trained in Stealth",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "impossible-magic",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "impossible-magic",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Impossible Magic",
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=395",
+        "page": 104
       }
     ],
     "modifiers": [],

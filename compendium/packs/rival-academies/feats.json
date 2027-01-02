@@ -1,5 +1,193 @@
 [
   {
+    "id": "3307ED80-10B5-59EE-82E4-1C916976ACE5",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "A Miracle of Science!",
+    "slug": "a-miracle-of-science-rival-academies",
+    "descr": "**Prerequisites** [Behold My Creation!](/feat/behold-my-creation-rival-academies)\n\nOnce, you dreamed of creating life. Now you know that merely creating life lacks ambition. No, you have taken life and improved upon it. Your construct companion becomes a paragon construct companion.",
+    "data": {
+      "level": 14,
+      "rarity": "common",
+      "traits": [
+        "archetype"
+      ],
+      "prerequisites": "Behold My Creation!",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** Behold My Creation!\n\nOnce, you dreamed of creating life. Now you know that merely creating life lacks ambition. No, you have taken life and improved upon it. Your construct companion becomes a paragon construct companion.",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 95,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7481"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "07C5458E-2C50-5314-AD65-D63578F04EF5",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Aeon Resonance",
+    "slug": "aeon-resonance-rival-academies",
+    "descr": "**Prerequisites** [Embed Aeon Stone](/feat/embed-aeon-stone-rival-academies)\n\nYou gain the resonant power of one embedded aeon stone as if it were placed in a [Wayfinder](/item/wayfinder-gm-core). While you can embed multiple aeon stones in your flesh, you can gain the resonance power from only one embedded stone at a time, selected each day when you make your daily preparations.\n\n---\n\n**Special** At 8th level, you can take this feat again. If you do, you gain the resonance powers of up to four invested aeon stones instead of only one.",
+    "data": {
+      "level": 4,
+      "rarity": "common",
+      "traits": [
+        "archetype"
+      ],
+      "prerequisites": "Embed Aeon Stone",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** Embed Aeon Stone\n\nYou gain the resonant power of one embedded aeon stone as if it were placed in a Wayfinder. While you can embed multiple aeon stones in your flesh, you can gain the resonance power from only one embedded stone at a time, selected each day when you make your daily preparations.\n\n---\n\n**Special** At 8th level, you can take this feat again. If you do, you gain the resonance powers of up to four invested aeon stones instead of only one.",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 116,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7484"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "7FB72379-1079-5CF2-9F56-00C7268FEA1D",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Animal Actor",
+    "slug": "animal-actor-rival-academies",
+    "descr": "**Prerequisites** [Classical Actor Dedication](/feat/classical-actor-dedication-rival-academies)\n\nYou become trained in Nature and a Lore skill related to a particular type of animal commonly used in show business (such as Canine Lore, Ursine Lore, or Primate Lore); if you were already trained in either, you become an expert in that skill instead. You gain a +2 circumstance bonus to all checks to Command an Animal and [Recall Knowledge](/action/recall-knowledge-player-core) about creatures with the [animal](/trait/animal) trait. You can use your chosen animal Lore to Command an Animal of that type.",
+    "data": {
+      "level": 4,
+      "rarity": "common",
+      "traits": [
+        "archetype"
+      ],
+      "prerequisites": "Classical Actor Dedication",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** Classical Actor Dedication\n\nYou become trained in Nature and a Lore skill related to a particular type of animal commonly used in show business (such as Canine Lore, Ursine Lore, or Primate Lore); if you were already trained in either, you become an expert in that skill instead. You gain a +2 circumstance bonus to all checks to Command an Animal and Recall Knowledge about creatures with the animal trait. You can use your chosen animal Lore to Command an Animal of that type.",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 58,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7457"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "251E4B0A-1BB4-585C-899D-39E15A143906",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Artery Map",
+    "slug": "artery-map-rival-academies",
+    "descr": "**Prerequisites** [Galvanic Surgeon Dedication](/feat/galvanic-surgeon-dedication-rival-academies)\n\nWhile you've learned all the places a scalpel can cause extensive bleeding to avoid disasters in surgery, such knowledge can serve other purposes. When you Strike an [Off Guard](/condition/off-guard-player-core) creature with a weapon from the knife group, you deal 1d6 persistent bleed damage. The damage increases to 1d10 when you are legendary in Medicine.",
+    "data": {
+      "level": 6,
+      "rarity": "common",
+      "traits": [
+        "archetype"
+      ],
+      "prerequisites": "Galvanic Surgeon Dedication",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** Galvanic Surgeon Dedication\n\nWhile you've learned all the places a scalpel can cause extensive bleeding to avoid disasters in surgery, such knowledge can serve other purposes. When you Strike an Off Guard creature with a weapon from the knife group, you deal 1d6 persistent bleed damage. The damage increases to 1d10 when you are legendary in Medicine.",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 94,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7475"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "2FD93985-2BCA-548F-BE9B-EAD3309DB961",
     "kind": "Feat",
     "system": "pf2e",
@@ -38,6 +226,184 @@
     "sources": [
       {
         "name": "Lost Omens: Rival Academies"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "060B055B-5908-5194-92A8-C529D286F8C9",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Beautiful Knifework",
+    "slug": "beautiful-knifework-rival-academies",
+    "descr": "**Prerequisites** [Galvanic Surgeon Dedication](/feat/galvanic-surgeon-dedication-rival-academies); master in Medicine\n\nYou perform surgical adjustments to disguise a willing ally or your construct companion. This counts as preparing a disguise to Impersonate, taking 10 minutes and requiring a healer's toolkit instead of a disguise kit. The DC to see through the deception with [Seek](/action/seek-player-core) is your Medicine DC (Perception) unless the disguised character's Deception DC is higher. If the target directly interacts with someone while disguised, they gain a +2 circumstance bonus to their Deception check.\n\nYou can reverse this effect with another 10-minute surgery. The disguised character can also end it as a free action when they receive any healing effect.",
+    "data": {
+      "level": 7,
+      "rarity": "common",
+      "traits": [
+        "archetype",
+        "exploration",
+        "manipulate",
+        "skill"
+      ],
+      "prerequisites": "Galvanic Surgeon Dedication; master in Medicine",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** Galvanic Surgeon Dedication; master in Medicine\n\nYou perform surgical adjustments to disguise a willing ally or your construct companion. This counts as preparing a disguise to Impersonate, taking 10 minutes and requiring a healer's toolkit instead of a disguise kit. The DC to see through the deception with Seek is your Medicine DC (Perception) unless the disguised character's Deception DC is higher. If the target directly interacts with someone while disguised, they gain a +2 circumstance bonus to their Deception check.\n\nYou can reverse this effect with another 10-minute surgery. The disguised character can also end it as a free action when they receive any healing effect.",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "exploration",
+          "slug": "exploration"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "skill",
+          "slug": "skill"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "exploration",
+      "manipulate",
+      "remaster",
+      "rival-academies",
+      "skill"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 95,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7477"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "D7ACFFAD-AF8E-5F95-BB87-D521D78D5792",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Behold My Creation!",
+    "slug": "behold-my-creation-rival-academies",
+    "descr": "**Prerequisites** [Let My Creature Live!](/feat/let-my-creature-live-rival-academies)\n\nYou have rebuilt your creation once more. It is greater now, more than it once was. Soon, it shall be greater still. Your construct companion becomes an incredible construct companion.",
+    "data": {
+      "level": 8,
+      "rarity": "common",
+      "traits": [
+        "archetype"
+      ],
+      "prerequisites": "Let My Creature Live!",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** Let My Creature Live!\n\nYou have rebuilt your creation once more. It is greater now, more than it once was. Soon, it shall be greater still. Your construct companion becomes an incredible construct companion.",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 95,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7478"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "97A5CA3A-5CFA-5EBE-9E15-1B393267682A",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Bleak Humorist",
+    "slug": "bleak-humorist-rival-academies",
+    "descr": "**Prerequisites** [Classical Actor Dedication](/feat/classical-actor-dedication-rival-academies)\n\n**Frequency** once per day\n\n**Trigger** You are reduced to 0 Hit Points by a creature within 30 feet, but not immediately killed\n\n---\n\nYou murmur a bleak joke to the creature that reduced you to 0 Hit Points. The creature must attempt a Will save against your class DC.\n\n---\n\n**Critical Success** The target is unaffected.\n\n**Success** The target is distracted by giggles and can't use reactions until the beginning of your next turn.\n\n**Failure** The target laughs uncontrollably. It can't use reactions until the beginning of your next turn and is [Slowed 1](/condition/slowed-player-core).\n\n**Critical Failure** As failure, but the target also immediately falls [Prone](/condition/prone-player-core).",
+    "data": {
+      "level": 12,
+      "rarity": "common",
+      "traits": [
+        "archetype",
+        "emotion",
+        "linguistic",
+        "mental"
+      ],
+      "prerequisites": "Classical Actor Dedication",
+      "frequency": "once per day",
+      "requirements": "",
+      "trigger": "You are reduced to 0 Hit Points by a creature within 30 feet, but not immediately killed",
+      "benefits": "**Prerequisites** Classical Actor Dedication\n\n**Frequency** once per day\n\n**Trigger** You are reduced to 0 Hit Points by a creature within 30 feet, but not immediately killed\n\n---\n\nYou murmur a bleak joke to the creature that reduced you to 0 Hit Points. The creature must attempt a Will save against your class DC.\n\n---\n\n**Critical Success** The target is unaffected.\n\n**Success** The target is distracted by giggles and can't use reactions until the beginning of your next turn.\n\n**Failure** The target laughs uncontrollably. It can't use reactions until the beginning of your next turn and is Slowed 1.\n\n**Critical Failure** As failure, but the target also immediately falls Prone.",
+      "actions": "reaction",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "emotion",
+          "slug": "emotion"
+        },
+        {
+          "label": "linguistic",
+          "slug": "linguistic"
+        },
+        {
+          "label": "mental",
+          "slug": "mental"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "emotion",
+      "linguistic",
+      "mental",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 58,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7463"
       }
     ],
     "modifiers": [],
@@ -89,6 +455,159 @@
     "sources": [
       {
         "name": "Lost Omens: Rival Academies"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "41D13379-FBDB-5DBC-AB81-E1E174F89D6E",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Classical Actor Dedication",
+    "slug": "classical-actor-dedication-rival-academies",
+    "descr": "**Prerequisites** trained in Performance\n\n**Access** You are from the specified country or have attended the designated drama academy.\n\n---\n\nYou've studied classic classical theater and learned to embody various roles to a sublime degree. You become trained in Society and in Theater Lore; if you were already trained in either, you become an expert in that skill instead. In addition, when you attempt a Deception or Performance check to portray a famous figure, you gain a +2 circumstance bonus to your check. This bonus changes to +3 at 10th level and +4 at 17th level. However, you don't gain this bonus while Impersonating a figure whose death is common knowledge (as determined by the GM).\n\nClassical Actor",
+    "data": {
+      "level": 2,
+      "rarity": "rare",
+      "traits": [
+        "archetype",
+        "dedication"
+      ],
+      "prerequisites": "trained in Performance",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** trained in Performance\n\n**Access** You are from the specified country or have attended the designated drama academy.\n\n---\n\nYou've studied classic classical theater and learned to embody various roles to a sublime degree. You become trained in Society and in Theater Lore; if you were already trained in either, you become an expert in that skill instead. In addition, when you attempt a Deception or Performance check to portray a famous figure, you gain a +2 circumstance bonus to your check. This bonus changes to +3 at 10th level and +4 at 17th level. However, you don't gain this bonus while Impersonating a figure whose death is common knowledge (as determined by the GM).\n\nClassical Actor",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "dedication",
+          "slug": "dedication"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "dedication",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 58,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7456"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "65C2864B-D055-5173-B3C5-D4A9553C6E0E",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Clean Take",
+    "slug": "clean-take-rival-academies",
+    "descr": "**Prerequisites** [Classical Actor Dedication](/feat/classical-actor-dedication-rival-academies)\n\n**Trigger** You fail, but don't critically fail, a Deception or Performance check to portray a famous figure.\n\n---\n\nThanks to many long hours of rehearsals, your acting skill is infinitely adaptable. Even when your impressions don't quite hit the mark, you're able to refine and tweak your performance on the spot. Reroll the triggering check and take the second result.",
+    "data": {
+      "level": 6,
+      "rarity": "common",
+      "traits": [
+        "archetype",
+        "fortune"
+      ],
+      "prerequisites": "Classical Actor Dedication",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "You fail, but don't critically fail, a Deception or Performance check to portray a famous figure",
+      "benefits": "**Prerequisites** Classical Actor Dedication\n\n**Trigger** You fail, but don't critically fail, a Deception or Performance check to portray a famous figure.\n\n---\n\nThanks to many long hours of rehearsals, your acting skill is infinitely adaptable. Even when your impressions don't quite hit the mark, you're able to refine and tweak your performance on the spot. Reroll the triggering check and take the second result.",
+      "actions": "reaction",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "fortune",
+          "slug": "fortune"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "fortune",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 58,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7459"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "2A138F9C-6942-59F7-BFF6-BEDDDF0DDA47",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Combat Magic Branch",
+    "slug": "combat-magic-branch-rival-academies",
+    "descr": "**Additional Curriculum**\n\n**cantrips:** [Ignition](/spell/ignition-player-core)\n\n**1st:** [Breathe Fire](/spell/breathe-fire-player-core), [Fleet Step](/spell/fleet-step-player-core)\n\n**2nd:** [Blazing Bolt](/spell/blazing-bolt-player-core)\n\n**3rd:** [Fireball](/spell/fireball-player-core)\n\n**4th:** [Fly](/spell/fly-player-core)\n\n**5th:** [Elemental Form](/spell/elemental-form-player-core)\n\n**6th:** [Wall of Force](/spell/wall-of-force-player-core)\n\n**7th:** [Fiery Body](/spell/fiery-body-player-core)\n\n**8th:** [Monstrosity Form](/spell/monstrosity-form-player-core)\n\n**9th:** [Implosion](/spell/implosion-player-core)",
+    "data": {
+      "level": 1,
+      "rarity": "uncommon",
+      "traits": [
+        "wizard"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Additional Curriculum**\n\n**cantrips:** Ignition\n\n**1st:** Breathe Fire, Fleet Step\n\n**2nd:** Blazing Bolt\n\n**3rd:** Fireball\n\n**4th:** Fly\n\n**5th:** Elemental Form\n\n**6th:** Wall of Force\n\n**7th:** Fiery Body\n\n**8th:** Monstrosity Form\n\n**9th:** Implosion",
+      "traitLinks": [
+        {
+          "label": "wizard",
+          "slug": "wizard"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "rival-academies",
+      "wizard"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 68
       }
     ],
     "modifiers": [],
@@ -268,6 +787,52 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "55FC2BBD-942E-55E4-BDDB-346FE8F4230E",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Cultural Studies Branch",
+    "slug": "cultural-studies-branch-rival-academies",
+    "descr": "**Additional Curriculum**\n\n**cantrips:** [Summon Instrument](/spell/summon-instrument-player-core)\n\n**1st:** [Charm](/spell/charm-player-core), [Disguise Magic](/spell/disguise-magic-player-core)\n\n**2nd:** [Revealing Light](/spell/revealing-light-player-core)\n\n**3rd:** [Hypnotize](/spell/hypnotize-player-core)\n\n**4th:** [Confusion](/spell/confusion-player-core)\n\n**5th:** [Scouting Eye](/spell/scouting-eye-player-core)\n\n**6th:** [Scrying](/spell/scrying-player-core)\n\n**7th:** [True Target](/spell/true-target-player-core)\n\n**8th:** [Disappearance](/spell/disappearance-player-core)\n\n**9th:** [Foresight](/spell/foresight-player-core)",
+    "data": {
+      "level": 1,
+      "rarity": "uncommon",
+      "traits": [
+        "wizard"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Additional Curriculum**\n\n**cantrips:** Summon Instrument\n\n**1st:** Charm, Disguise Magic\n\n**2nd:** Revealing Light\n\n**3rd:** Hypnotize\n\n**4th:** Confusion\n\n**5th:** Scouting Eye\n\n**6th:** Scrying\n\n**7th:** True Target\n\n**8th:** Disappearance\n\n**9th:** Foresight",
+      "traitLinks": [
+        {
+          "label": "wizard",
+          "slug": "wizard"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "rival-academies",
+      "wizard"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 68
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "B881B38D-E86B-5518-8E9E-9186CC598F23",
     "kind": "Feat",
     "system": "pf2e",
@@ -366,6 +931,65 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "8205C1C5-4B96-5E90-865B-28007F01CAC1",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Embed Aeon Stone",
+    "slug": "embed-aeon-stone-rival-academies",
+    "descr": "**Prerequisites** [Sin Rune Specialist Dedication](/feat/sin-rune-specialist-dedication-rival-academies); trained in Crafting\n\nYou discover the secrets to embedding aeon stones into your flesh. You spend 1 day attuning to an aeon stone and physically embedding it in your skin. While the stone is embedded this way, you gain the benefits of the aeon stone as if it were orbiting above your head, but it protects the stone from being noticed or stolen as easily. Aeon stones in your flesh must be invested to function, as usual.\n\nYou can also use this activity to safely remove an embedded aeon stone in 1 day. Someone without this feat can attempt to surgically remove it safely by spending 1 day and succeeding at a Medicine DC 30 check, or hastily by simply ripping it from a corpse.",
+    "data": {
+      "level": 2,
+      "rarity": "common",
+      "traits": [
+        "archetype",
+        "downtime",
+        "skill"
+      ],
+      "prerequisites": "Sin Rune Specialist Dedication; trained in Crafting",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** Sin Rune Specialist Dedication; trained in Crafting\n\nYou discover the secrets to embedding aeon stones into your flesh. You spend 1 day attuning to an aeon stone and physically embedding it in your skin. While the stone is embedded this way, you gain the benefits of the aeon stone as if it were orbiting above your head, but it protects the stone from being noticed or stolen as easily. Aeon stones in your flesh must be invested to function, as usual.\n\nYou can also use this activity to safely remove an embedded aeon stone in 1 day. Someone without this feat can attempt to surgically remove it safely by spending 1 day and succeeding at a Medicine DC 30 check, or hastily by simply ripping it from a corpse.",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "downtime",
+          "slug": "downtime"
+        },
+        {
+          "label": "skill",
+          "slug": "skill"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "downtime",
+      "remaster",
+      "rival-academies",
+      "skill"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 116,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7483"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "3C0A09A6-98B4-57E7-B675-ED28ABDAE69F",
     "kind": "Feat",
     "system": "pf2e",
@@ -411,13 +1035,59 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "B482BAE8-C52A-5305-AE93-C4624D8E14F9",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Exploration Branch",
+    "slug": "exploration-branch-rival-academies",
+    "descr": "**Additional Curriculum**\n\n**cantrips:** [Light](/spell/light-player-core)\n\n**1st:** [Mending](/spell/mending-player-core), [Summon Animal](/spell/summon-animal-player-core)\n\n**2nd:** [Shape Wood](/spell/shape-wood-player-core)\n\n**3rd:** [Cozy Cabin](/spell/cozy-cabin-player-core)\n\n**4th:** [Liminal Doorway](/spell/liminal-doorway-player-core), [Unfettered Movement](/spell/unfettered-movement-player-core)\n\n**5th:** [Magic Passage](/spell/magic-passage-player-core), [Summon Dragon](/spell/summon-dragon-player-core)\n\n**6th:** [Chain Lightning](/spell/chain-lightning-player-core)\n\n**7th:** [Planar Palace](/spell/planar-palace-player-core)\n\n**8th:** [Earthquake](/spell/earthquake-player-core)\n\n**9th:** [Metamorphosis](/spell/metamorphosis-player-core)",
+    "data": {
+      "level": 1,
+      "rarity": "uncommon",
+      "traits": [
+        "wizard"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Additional Curriculum**\n\n**cantrips:** Light\n\n**1st:** Mending, Summon Animal\n\n**2nd:** Shape Wood\n\n**3rd:** Cozy Cabin\n\n**4th:** Liminal Doorway, Unfettered Movement\n\n**5th:** Magic Passage, Summon Dragon\n\n**6th:** Chain Lightning\n\n**7th:** Planar Palace\n\n**8th:** Earthquake\n\n**9th:** Metamorphosis",
+      "traitLinks": [
+        {
+          "label": "wizard",
+          "slug": "wizard"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "rival-academies",
+      "wizard"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 68
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "14B7919B-7D7A-5C3F-99F2-17DD33871229",
     "kind": "Feat",
     "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Flickering Stories",
     "slug": "flickering-stories-rival-academies",
-    "descr": "Stories, like fires, can create shadows as much as they illuminate. When you Offer a Story, you can become [Concealed](/condition/concealed-player-core) by shifting shadows for the duration instead of the normal benefits. The action then gains the shadow trait. You can't use this concealment to [Hide](/action/hide-player-core), as normal for concealing effects that leave your location obvious. The creature you share a story with can choose this benefit even if you did not.",
+    "descr": "Stories, like fires, can create shadows as much as they illuminate. When you Offer a Story, you can become [Concealed](/condition/concealed-player-core) by shifting shadows for the duration instead of the normal benefits. The action then gains the [shadow](/trait/shadow) trait. You can't use this concealment to [Hide](/action/hide-player-core), as normal for concealing effects that leave your location obvious. The creature you share a story with can choose this benefit even if you did not.",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -520,6 +1190,106 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "CC1158FC-346D-569C-8D32-C28F8085CE3D",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Galvanic Charge",
+    "slug": "galvanic-charge-rival-academies",
+    "descr": "**Prerequisites** [In Lightning, Life](/feat/in-lightning-life-rival-academies)\n\nCharging a living body with electricity may seem like a bad idea, but you know better. When a creature gains temporary Hit Points from your In Lightning, Life, they gain the [Quickened](/condition/quickened-player-core) condition until the end of their next turn. They can use the extra action only for Stride and [Strike](/action/strike-player-core) actions.",
+    "data": {
+      "level": 8,
+      "rarity": "common",
+      "traits": [
+        "archetype"
+      ],
+      "prerequisites": "In Lightning, Life",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** In Lightning, Life\n\nCharging a living body with electricity may seem like a bad idea, but you know better. When a creature gains temporary Hit Points from your In Lightning, Life, they gain the Quickened condition until the end of their next turn. They can use the extra action only for Stride and Strike actions.",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 95,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7479"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "5B128F3C-CB10-5C18-BAF6-315431B55BEF",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Galvanic Surgeon Dedication",
+    "slug": "galvanic-surgeon-dedication-rival-academies",
+    "descr": "**Prerequisites** trained in Medicine; attended the specified university\n\nBefore everything else, before the blood and the monsters and the galvanic technology and the horror, you are a doctor. You are, in fact, an exceptionally good doctor. You become an expert in Medicine.\n\nWhen you successfully [Administer First Aid](/action/administer-first-aid-player-core) to stabilize a [dying](/condition/dying-player-core) creature that doesn't yet have the [Wounded](/condition/wounded-player-core) condition, it regains 2d8 healing Hit Points; this healing increases by 10 when you are a master of Medicine and by another 10 when you are legendary in Medicine.\n\nWhen you successfully Administer First Aid to stop bleeding, the target rolls the flat check (with lowered DC for an assisted recovery) twice and takes the better result; this is a fortune effect.\n\n[Effect: Galvanic Surgeon Dedication (Stop Bleeding)](/condition/effect-galvanic-surgeon-dedication-stop-bleeding-rival-academies)\n\nGalvanic Surgeon",
+    "data": {
+      "level": 2,
+      "rarity": "uncommon",
+      "traits": [
+        "archetype",
+        "dedication"
+      ],
+      "prerequisites": "trained in Medicine; attended the specified university",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** trained in Medicine; attended the specified university\n\nBefore everything else, before the blood and the monsters and the galvanic technology and the horror, you are a doctor. You are, in fact, an exceptionally good doctor. You become an expert in Medicine.\n\nWhen you successfully Administer First Aid to stabilize a dying creature that doesn't yet have the Wounded condition, it regains 2d8 healing Hit Points; this healing increases by 10 when you are a master of Medicine and by another 10 when you are legendary in Medicine.\n\nWhen you successfully Administer First Aid to stop bleeding, the target rolls the flat check (with lowered DC for an assisted recovery) twice and takes the better result; this is a fortune effect.\n\nEffect: Galvanic Surgeon Dedication (Stop Bleeding)\n\nGalvanic Surgeon",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "dedication",
+          "slug": "dedication"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "dedication",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 94,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7472"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "8FE98296-F1D4-53A8-99A9-690B89BBF36B",
     "kind": "Feat",
     "system": "pf2e",
@@ -610,6 +1380,54 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "4E1E304B-09D6-501B-8587-D4CCECD8373B",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Heaven's Step Offense",
+    "slug": "heaven-s-step-offense-rival-academies",
+    "descr": "**Prerequisites** [Classical Actor Dedication](/feat/classical-actor-dedication-rival-academies)\n\n**Trigger** Your melee Strike reduces a creature to 0 Hit Points\n\n---\n\nWith a theatrical flourish, the Strike becomes nonlethal, and you can Stride up to half your Speed in a straight line toward another enemy. This attention-arresting movement does not provoke reactions from enemies unless they are immune to mental effects.",
+    "data": {
+      "level": 4,
+      "rarity": "common",
+      "traits": [
+        "archetype"
+      ],
+      "prerequisites": "Classical Actor Dedication",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "Your melee Strike reduces a creature to 0 Hit Points",
+      "benefits": "**Prerequisites** Classical Actor Dedication\n\n**Trigger** Your melee Strike reduces a creature to 0 Hit Points\n\n---\n\nWith a theatrical flourish, the Strike becomes nonlethal, and you can Stride up to half your Speed in a straight line toward another enemy. This attention-arresting movement does not provoke reactions from enemies unless they are immune to mental effects.",
+      "actions": "reaction",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 58,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7458"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "94C0C10C-74A3-5859-852D-7CEF350E883E",
     "kind": "Feat",
     "system": "pf2e",
@@ -654,6 +1472,78 @@
     "sources": [
       {
         "name": "Lost Omens: Rival Academies"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "E18E5939-0097-5CDA-899C-28CA1C05008A",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "In Lightning, Life",
+    "slug": "in-lightning-life-rival-academies",
+    "descr": "**Prerequisites** [Galvanic Surgeon Dedication](/feat/galvanic-surgeon-dedication-rival-academies)\n\n**Frequency** once per 10 minutes\n\n**Requirements** You're wearing or holding a [Healer'S Toolkit](/item/healer-s-toolkit-player-core).\n\n---\n\n\"In lightning, there is life.\" This lesson is whispered throughout galvanic, and you can put it to practical use. You have integrated a miniature galvanic coil into your healer's toolkit. You use the coil to gently shock a willing or [Unconscious](/condition/unconscious-player-core) ally within your reach, who gains 2d4 temporary Hit Points from the jolt. These temporary Hit Points last for 1 minute. These temporary Hit Points increase by 1d4 at 8th level and every 4 levels thereafter.\n\n[Effect: In Lightning, Life](/condition/effect-in-lightning-life-rival-academies)\n\nA creature that has resistance or immunity to electricity is immune to this ability, and a creature that received temporary Hit Points from In Lightning, Life is temporarily immune to it for 24 hours.",
+    "data": {
+      "level": 4,
+      "rarity": "common",
+      "traits": [
+        "archetype",
+        "concentrate",
+        "electricity",
+        "healing",
+        "manipulate"
+      ],
+      "prerequisites": "Galvanic Surgeon Dedication",
+      "frequency": "once per 10 minutes",
+      "requirements": "You're wearing or holding a Healer'S Toolkit",
+      "trigger": "",
+      "benefits": "**Prerequisites** Galvanic Surgeon Dedication\n\n**Frequency** once per 10 minutes\n\n**Requirements** You're wearing or holding a Healer'S Toolkit.\n\n---\n\n\"In lightning, there is life.\" This lesson is whispered throughout galvanic, and you can put it to practical use. You have integrated a miniature galvanic coil into your healer's toolkit. You use the coil to gently shock a willing or Unconscious ally within your reach, who gains 2d4 temporary Hit Points from the jolt. These temporary Hit Points last for 1 minute. These temporary Hit Points increase by 1d4 at 8th level and every 4 levels thereafter.\n\nEffect: In Lightning, Life\n\nA creature that has resistance or immunity to electricity is immune to this ability, and a creature that received temporary Hit Points from In Lightning, Life is temporarily immune to it for 24 hours.",
+      "actions": "one",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "electricity",
+          "slug": "electricity"
+        },
+        {
+          "label": "healing",
+          "slug": "healing"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "concentrate",
+      "electricity",
+      "healing",
+      "manipulate",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 94,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7473"
       }
     ],
     "modifiers": [],
@@ -804,6 +1694,53 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "9A396C05-628C-5542-A5D2-DAB996D3BC33",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Let My Creature Live!",
+    "slug": "let-my-creature-live-rival-academies",
+    "descr": "**Prerequisites** [Rise, My Creature!](/feat/rise-my-creature-rival-academies)\n\nYou continue to tinker with your creation's muscles and rudimentary mind, granting it a limited form of autonomy. Your construct companion becomes an advanced construct companion. During an encounter, even if you don't use the Command a Minion action, your construct companion can still use 1 action on your turn that round to Stride or Strike.",
+    "data": {
+      "level": 6,
+      "rarity": "common",
+      "traits": [
+        "archetype"
+      ],
+      "prerequisites": "Rise, My Creature!",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** Rise, My Creature!\n\nYou continue to tinker with your creation's muscles and rudimentary mind, granting it a limited form of autonomy. Your construct companion becomes an advanced construct companion. During an encounter, even if you don't use the Command a Minion action, your construct companion can still use 1 action on your turn that round to Stride or Strike.",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 95,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7476"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "E8396326-0817-5528-BC58-16BA14A548B1",
     "kind": "Feat",
     "system": "pf2e",
@@ -842,6 +1779,52 @@
     "sources": [
       {
         "name": "Lost Omens: Rival Academies"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "5277641C-C9A6-5E48-B37F-BA6D9A1D6241",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Lust",
+    "slug": "lust-rival-academies",
+    "descr": "**Anathema** Use your magic to meddle with physical forms or invoke the void.\n\n**Sin Spells**\n\n**cantrips:** [Daze](/spell/daze-player-core), [Message](/spell/message-player-core)\n\n**1st:** [Charm](/spell/charm-player-core), [Command](/spell/command-player-core)\n\n**2nd:** [Charitable Urge](/spell/charitable-urge-player-core-2), [Stupefy](/spell/stupefy-player-core)\n\n**3rd:** [Dream Message](/spell/dream-message-player-core), [Enthrall](/spell/enthrall-player-core)\n\n**4th:** [Confusion](/spell/confusion-player-core), [Suggestion](/spell/suggestion-player-core)\n\n**5th:** [Mind Probe](/spell/mind-probe-player-core), [Subconscious Suggestion](/spell/subconscious-suggestion-player-core)\n\n**6th:** [Dominate](/spell/dominate-player-core), [Never Mind](/spell/never-mind-player-core)\n\n**7th:** [Love's Sacrifice](/spell/love-s-sacrifice-rival-academies), [Warp Mind](/spell/warp-mind-player-core)\n\n**8th:** [Uncontrollable Dance](/spell/uncontrollable-dance-player-core)\n\n**9th:** [Telepathic Demand](/spell/telepathic-demand-player-core-2)\n\n**Initial School Spell** [Heart's Hook](/spell/heart-s-hook-rival-academies)",
+    "data": {
+      "level": 1,
+      "rarity": "rare",
+      "traits": [
+        "wizard"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Anathema** Use your magic to meddle with physical forms or invoke the void.\n\n**Sin Spells**\n\n**cantrips:** Daze, Message\n\n**1st:** Charm, Command\n\n**2nd:** Charitable Urge, Stupefy\n\n**3rd:** Dream Message, Enthrall\n\n**4th:** Confusion, Suggestion\n\n**5th:** Mind Probe, Subconscious Suggestion\n\n**6th:** Dominate, Never Mind\n\n**7th:** Love's Sacrifice, Warp Mind\n\n**8th:** Uncontrollable Dance\n\n**9th:** Telepathic Demand\n\n**Initial School Spell** Heart's Hook",
+      "traitLinks": [
+        {
+          "label": "wizard",
+          "slug": "wizard"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "rival-academies",
+      "wizard"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 114
       }
     ],
     "modifiers": [],
@@ -896,6 +1879,352 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "BB133721-B4EE-5520-8F57-91DE9A0F834B",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Magical Research Branch",
+    "slug": "magical-research-branch-rival-academies",
+    "descr": "**Additional Curriculum**\n\n**cantrips:** [Telekinetic Projectile](/spell/telekinetic-projectile-player-core)\n\n**1st:** [Force Barrage](/spell/force-barrage-player-core), [Mystic Armor](/spell/mystic-armor-player-core)\n\n**2nd:** [Telekinetic Maneuver](/spell/telekinetic-maneuver-player-core)\n\n**3rd:** [Levitate](/spell/levitate-player-core)\n\n**4th:** [Flicker](/spell/flicker-player-core)\n\n**5th:** [Telekinetic Haul](/spell/telekinetic-haul-player-core)\n\n**6th:** [Cursed Metamorphosis](/spell/cursed-metamorphosis-player-core)\n\n**7th:** [Contingency](/spell/contingency-player-core), [Project Image](/spell/project-image-player-core)\n\n**8th:** [Pinpoint](/spell/pinpoint-player-core)\n\n**9th:** [Detonate Magic](/spell/detonate-magic-player-core)",
+    "data": {
+      "level": 1,
+      "rarity": "uncommon",
+      "traits": [
+        "wizard"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Additional Curriculum**\n\n**cantrips:** Telekinetic Projectile\n\n**1st:** Force Barrage, Mystic Armor\n\n**2nd:** Telekinetic Maneuver\n\n**3rd:** Levitate\n\n**4th:** Flicker\n\n**5th:** Telekinetic Haul\n\n**6th:** Cursed Metamorphosis\n\n**7th:** Contingency, Project Image\n\n**8th:** Pinpoint\n\n**9th:** Detonate Magic",
+      "traitLinks": [
+        {
+          "label": "wizard",
+          "slug": "wizard"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "rival-academies",
+      "wizard"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 68
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "DBE5DA02-053D-5549-872A-FE110B516432",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Monumental Maestro",
+    "slug": "monumental-maestro-rival-academies",
+    "descr": "**Prerequisites** [Classical Actor Dedication](/feat/classical-actor-dedication-rival-academies)\n\nYou gain a +2 circumstance bonus to Performance checks to [Perform](/action/perform-player-core) with a musical instrument or sing. If you succeed, the DCs of subsequent Diplomacy checks against any creature who observed your performance are reduced by 2 for the next 24 hours.",
+    "data": {
+      "level": 8,
+      "rarity": "common",
+      "traits": [
+        "archetype"
+      ],
+      "prerequisites": "Classical Actor Dedication",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** Classical Actor Dedication\n\nYou gain a +2 circumstance bonus to Performance checks to Perform with a musical instrument or sing. If you succeed, the DCs of subsequent Diplomacy checks against any creature who observed your performance are reduced by 2 for the next 24 hours.",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 58,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7460"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "72FFBC61-76CF-551D-9928-87F928E6F1D6",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Of Lions and Wyrms",
+    "slug": "of-lions-and-wyrms-rival-academies",
+    "descr": "**Prerequisites** [Classical Actor Dedication](/feat/classical-actor-dedication-rival-academies)\n\nYou gain a +2 circumstance bonus to saving throws against effects from beasts and dragons.",
+    "data": {
+      "level": 14,
+      "rarity": "common",
+      "traits": [
+        "archetype"
+      ],
+      "prerequisites": "Classical Actor Dedication",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** Classical Actor Dedication\n\nYou gain a +2 circumstance bonus to saving throws against effects from beasts and dragons.",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 58,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7464"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "333B6D6E-5005-5023-BA1A-58BFD89EF516",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Orichalcum Bond",
+    "slug": "orichalcum-bond-rival-academies",
+    "descr": "**Prerequisites** [Rod of Rule](/feat/rod-of-rule-rival-academies)\n\nThe ancient ancient runes associated sins with different skymetals, and you've adapted that theory to empower your bonded weapon beyond its normal limits. When your personal rune is placed on a weapon during your daily preparations, choose a weapon property rune of up to your level that is common or you otherwise have access to. That rune is also added to the weapon until your next daily preparations. This rune counts against your weapon's limit as normal.",
+    "data": {
+      "level": 18,
+      "rarity": "common",
+      "traits": [
+        "archetype"
+      ],
+      "prerequisites": "Rod of Rule",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** Rod of Rule\n\nThe ancient ancient runes associated sins with different skymetals, and you've adapted that theory to empower your bonded weapon beyond its normal limits. When your personal rune is placed on a weapon during your daily preparations, choose a weapon property rune of up to your level that is common or you otherwise have access to. That rune is also added to the weapon until your next daily preparations. This rune counts against your weapon's limit as normal.",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 117,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7489"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "C6918C2A-D385-5F28-B360-031B1E94CC18",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Ouroboric Pact",
+    "slug": "ouroboric-pact-rival-academies",
+    "descr": "**Prerequisites** Pactbinder Dedication; master in Occultism\n\nYou study the pact as a separate entity at the listed academy or under someone who trained there. You gain the [Entreat Pact](/action/entreat-pact-rival-academies) action, which you can use in association with any pact from the [pactbinder](/archetype/pactbinder-dark-archive) archetype. For example, if you have the [Pact Of Draconic Fury](/feat/pact-of-draconic-fury-dark-archive), you could Entreat Pact to aid a skill check to obtain an item the dragon desires.\n\n---\n\n**Special** Your pacts continually enforce themselves in a circular magical loop. You lose the ability to retrain out of any feats from the pactbinder archetype.",
+    "data": {
+      "level": 8,
+      "rarity": "uncommon",
+      "traits": [
+        "archetype",
+        "occult"
+      ],
+      "prerequisites": "Pactbinder Dedication; master in Occultism",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** Pactbinder Dedication; master in Occultism\n\nYou study the pact as a separate entity at the listed academy or under someone who trained there. You gain the Entreat Pact action, which you can use in association with any pact from the pactbinder archetype. For example, if you have the Pact Of Draconic Fury, you could Entreat Pact to aid a skill check to obtain an item the dragon desires.\n\n---\n\n**Special** Your pacts continually enforce themselves in a circular magical loop. You lose the ability to retrain out of any feats from the pactbinder archetype.",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "occult",
+          "slug": "occult"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "occult",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 46,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7448"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "2EA492CA-DE50-5579-931A-5C0BF18262B7",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Pact of Huldra's Renewal",
+    "slug": "pact-of-huldra-s-renewal-rival-academies",
+    "descr": "**Prerequisites** Pactbinder Dedication\n\nYou swear the listed pact with a huldra to renew the patron’s homeland. You can cast [entangling flora](/spell/entangling-flora-player-core) as a primal innate spell once per day. After the spell ends, the flowers and vines become mundane plants that can continue surviving if the natural environment can support them. They're no longer difficult terrain, and don't have the other effects of the spell. Fiends that fail a save against this spell or another plant spell you cast become [Sickened 1](/condition/sickened-player-core) in addition to the normal effects.\n\nIn exchange for her boon, the pact’s huldra patron requires that you never knowingly aid demons or their allies, nor despoil a natural environment. If you do either, you lose the benefits of this feat until you atone. If you comment on his bovine tail or imply the huldras are connected to trolls, the pact’s huldra patron revokes the benefits of this feat for 1 week or until you sincerely apologize.",
+    "data": {
+      "level": 4,
+      "rarity": "rare",
+      "traits": [
+        "archetype",
+        "primal"
+      ],
+      "prerequisites": "Pactbinder Dedication",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** Pactbinder Dedication\n\nYou swear the listed pact with a huldra to renew the patron’s homeland. You can cast entangling flora as a primal innate spell once per day. After the spell ends, the flowers and vines become mundane plants that can continue surviving if the natural environment can support them. They're no longer difficult terrain, and don't have the other effects of the spell. Fiends that fail a save against this spell or another plant spell you cast become Sickened 1 in addition to the normal effects.\n\nIn exchange for her boon, the pact’s huldra patron requires that you never knowingly aid demons or their allies, nor despoil a natural environment. If you do either, you lose the benefits of this feat until you atone. If you comment on his bovine tail or imply the huldras are connected to trolls, the pact’s huldra patron revokes the benefits of this feat for 1 week or until you sincerely apologize.",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "primal",
+          "slug": "primal"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "primal",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 46,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7447"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "8C0CC345-D231-5AE9-A498-0BC307FA920A",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Pact of the Crossroads",
+    "slug": "pact-of-the-crossroads-rival-academies",
+    "descr": "**Prerequisites** Pactbinder Dedication\n\nYou swear the listed pact with the patron of crossroads. Anyone tracking you must succeed at a Survival check against the higher of your class DC and spell DC. Creatures attempting to remember your features after the first time meeting you must succeed at a Will save against the same DC. If they fail, they recall the meeting but none of your features.\n\nIn exchange, you must continue your wanderings, never settling in one place for longer than one month, or you lose the benefits of this feat until you begin your travels again. If you ever willingly tell anyone you've formed a pact with the pact’s patron, you lose the benefits of this feat permanently, though you can share vague information about the pact's effects.",
+    "data": {
+      "level": 12,
+      "rarity": "uncommon",
+      "traits": [
+        "archetype",
+        "primal"
+      ],
+      "prerequisites": "Pactbinder Dedication",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** Pactbinder Dedication\n\nYou swear the listed pact with the patron of crossroads. Anyone tracking you must succeed at a Survival check against the higher of your class DC and spell DC. Creatures attempting to remember your features after the first time meeting you must succeed at a Will save against the same DC. If they fail, they recall the meeting but none of your features.\n\nIn exchange, you must continue your wanderings, never settling in one place for longer than one month, or you lose the benefits of this feat until you begin your travels again. If you ever willingly tell anyone you've formed a pact with the pact’s patron, you lose the benefits of this feat permanently, though you can share vague information about the pact's effects.",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "primal",
+          "slug": "primal"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "primal",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 47,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7450"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "0FFC3D95-5E41-5F36-B5B6-7958386B6E39",
     "kind": "Feat",
     "system": "pf2e",
@@ -940,6 +2269,59 @@
     "sources": [
       {
         "name": "Lost Omens: Rival Academies"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "E1D8A86E-F1CD-5D48-9352-753135E022EB",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Pact of the Fey Paths",
+    "slug": "pact-of-the-fey-paths-rival-academies",
+    "descr": "**Prerequisites** Pactbinder Dedication\n\nYou've sworn a pact with a powerful fey creature that longs to see the wonders of the Universe. You gain the [Fey Jump](/action/fey-jump-rival-academies) ability. In exchange, you can no longer see the moon or stars as the fey steals those wonders from your eyes, and you must gaze at the empty sky for at least 10 minutes each night. If you do not, the fey revokes your benefits for the next day. If you go a week without gazing, the fey revokes your benefits until you atone.",
+    "data": {
+      "level": 14,
+      "rarity": "uncommon",
+      "traits": [
+        "archetype",
+        "primal"
+      ],
+      "prerequisites": "Pactbinder Dedication",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** Pactbinder Dedication\n\nYou've sworn a pact with a powerful fey creature that longs to see the wonders of the Universe. You gain the Fey Jump ability. In exchange, you can no longer see the moon or stars as the fey steals those wonders from your eyes, and you must gaze at the empty sky for at least 10 minutes each night. If you do not, the fey revokes your benefits for the next day. If you go a week without gazing, the fey revokes your benefits until you atone.",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "primal",
+          "slug": "primal"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "primal",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 47,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7452"
       }
     ],
     "modifiers": [],
@@ -1088,6 +2470,52 @@
       {
         "name": "Lost Omens: Rival Academies",
         "page": 47
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "AAD68293-3F7D-522F-8558-1AE8515CBC2B",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Patron of Bargains",
+    "slug": "patron-of-bargains-rival-academies",
+    "descr": "**Spell List** occult;\n\n**Patron Skill** Occultism\n\n**Lesson of Wandering Mind** Patron of Bargains has taught you to keep an open mind and seek knowledge in all things, sifting through an array of facts that others would find bewildering. You gain the [Information Overload](/spell/information-overload-rival-academies) hex cantrip and your familiar learns [Déjà Vu](/spell/deja-vu-player-core-2).\n\n**Familiar of Insightful Observation** Your familiar boasts a third eye upon their head or body, resembling the one set in Patron of Bargains's forehead. When you Cast or Sustain a hex, your familiar can attempt a check to Recall Knowledge as a free action with any skill in which you are trained or better, using your bonus, and psychically transmit the information to you.",
+    "data": {
+      "level": 1,
+      "rarity": "rare",
+      "traits": [
+        "witch"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Spell List** occult;\n\n**Patron Skill** Occultism\n\n**Lesson of Wandering Mind** Patron of Bargains has taught you to keep an open mind and seek knowledge in all things, sifting through an array of facts that others would find bewildering. You gain the Information Overload hex cantrip and your familiar learns Déjà Vu.\n\n**Familiar of Insightful Observation** Your familiar boasts a third eye upon their head or body, resembling the one set in Patron of Bargains's forehead. When you Cast or Sustain a hex, your familiar can attempt a check to Recall Knowledge as a free action with any skill in which you are trained or better, using your bonus, and psychically transmit the information to you.",
+      "traitLinks": [
+        {
+          "label": "witch",
+          "slug": "witch"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "rival-academies",
+      "witch"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 44
       }
     ],
     "modifiers": [],
@@ -1410,6 +2838,264 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "4F0A1F85-076F-5D16-91FE-92B18B90F380",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Rise, My Creature!",
+    "slug": "rise-my-creature-rival-academies",
+    "descr": "**Prerequisites** [Galvanic Surgeon Dedication](/feat/galvanic-surgeon-dedication-rival-academies)\n\nYou have created life! You have usurped the power of the gods themselves! You gain a prototype construct companion pieced together from corpses and animated by chemicals or galvanic technology. You use Medicine in place of Crafting to Repair your construct or rebuild it if it's been destroyed.\n\nYour creation has an affinity for the lightning that brought it to life. When your construct companion takes electricity damage, it gains a +1 circumstance bonus to its Athletics skill checks until the end of its next turn.\n\nAlthough the coils or alchemical residue make it obvious to you and those with similar training that your creation is not undead, others must generally succeed at a Crafting DC 15, Medicine DC 15, or Religion DC 15 check to verify those claims with [Recall Knowledge](/action/recall-knowledge-player-core).",
+    "data": {
+      "level": 4,
+      "rarity": "common",
+      "traits": [
+        "archetype"
+      ],
+      "prerequisites": "Galvanic Surgeon Dedication",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** Galvanic Surgeon Dedication\n\nYou have created life! You have usurped the power of the gods themselves! You gain a prototype construct companion pieced together from corpses and animated by chemicals or galvanic technology. You use Medicine in place of Crafting to Repair your construct or rebuild it if it's been destroyed.\n\nYour creation has an affinity for the lightning that brought it to life. When your construct companion takes electricity damage, it gains a +1 circumstance bonus to its Athletics skill checks until the end of its next turn.\n\nAlthough the coils or alchemical residue make it obvious to you and those with similar training that your creation is not undead, others must generally succeed at a Crafting DC 15, Medicine DC 15, or Religion DC 15 check to verify those claims with Recall Knowledge.",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 94,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7474"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "453EEEB9-96F4-5957-BC87-1D9499DA2299",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Rod of Rule",
+    "slug": "rod-of-rule-rival-academies",
+    "descr": "**Prerequisites** [Sin Rune Specialist Dedication](/feat/sin-rune-specialist-dedication-rival-academies)\n\nYour personal rune is connected more closely to your arcane bond. You gain the critical specialization effects of your arcane bonded weapon. In addition, whenever you critically hit a creature with your arcane bonded weapon, they begin to feel the pull of your sin, imposing a –2 circumstance penalty to saves against any of your curriculum or sin spells until the end of your next turn.\n\n[Effect: Rod Of Rule](/condition/effect-rod-of-rule-rival-academies)",
+    "data": {
+      "level": 6,
+      "rarity": "common",
+      "traits": [
+        "archetype"
+      ],
+      "prerequisites": "Sin Rune Specialist Dedication",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** Sin Rune Specialist Dedication\n\nYour personal rune is connected more closely to your arcane bond. You gain the critical specialization effects of your arcane bonded weapon. In addition, whenever you critically hit a creature with your arcane bonded weapon, they begin to feel the pull of your sin, imposing a –2 circumstance penalty to saves against any of your curriculum or sin spells until the end of your next turn.\n\nEffect: Rod Of Rule",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 116,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7485"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "94FE5DE7-5F18-5D31-B0D8-7A394E3AE6AE",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Ruthless Orator",
+    "slug": "ruthless-orator-rival-academies",
+    "descr": "**Prerequisites** [Classical Actor Dedication](/feat/classical-actor-dedication-rival-academies)\n\n**Frequency** once per hour\n\n---\n\nYou attempt a Performance check to launch into a powerful monologue, pulling lines from a dramatic monologue to win respect from everyone around you, even your enemies. The DC of this check is a hard difficulty DC of your level. On a success, any [hostile](/condition/hostile-player-core) creatures within 20 feet take a –2 circumstance penalty to attack rolls and spell attack rolls that target you until the beginning of your next turn, and any allies within 20 feet are [Quickened](/condition/quickened-player-core) until the beginning of your next turn. The additional action can be only used to Strike or Stride.",
+    "data": {
+      "level": 16,
+      "rarity": "common",
+      "traits": [
+        "archetype",
+        "auditory",
+        "emotion",
+        "linguistic",
+        "mental"
+      ],
+      "prerequisites": "Classical Actor Dedication",
+      "frequency": "once per hour",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** Classical Actor Dedication\n\n**Frequency** once per hour\n\n---\n\nYou attempt a Performance check to launch into a powerful monologue, pulling lines from a dramatic monologue to win respect from everyone around you, even your enemies. The DC of this check is a hard difficulty DC of your level. On a success, any hostile creatures within 20 feet take a –2 circumstance penalty to attack rolls and spell attack rolls that target you until the beginning of your next turn, and any allies within 20 feet are Quickened until the beginning of your next turn. The additional action can be only used to Strike or Stride.",
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "auditory",
+          "slug": "auditory"
+        },
+        {
+          "label": "emotion",
+          "slug": "emotion"
+        },
+        {
+          "label": "linguistic",
+          "slug": "linguistic"
+        },
+        {
+          "label": "mental",
+          "slug": "mental"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "auditory",
+      "emotion",
+      "linguistic",
+      "mental",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 59,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7465"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "0E6A9C37-4274-5474-94E6-9C5AFB438CFD",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "School of Rooted Wisdom",
+    "slug": "school-of-rooted-wisdom-rival-academies",
+    "descr": "Study at the listed academy or under one of its traveling professors. Your curriculum is self-directed, allowing you to choose a branch of study and personalize your learning. If you choose the School of Rooted Wisdom, you gain the below curriculum and school spells.\n\n**Curriculum**\n\n**cantrips:** [Detect Magic](/spell/detect-magic-player-core)\n\n**1st:** [Alarm](/spell/alarm-player-core)\n\n**2nd:** [Dispel Magic](/spell/dispel-magic-player-core)\n\n**3rd:** [Safe Passage](/spell/safe-passage-player-core)\n\n**4th:** [Mountain Resilience](/spell/mountain-resilience-player-core)\n\n**5th:** [Control Water](/spell/control-water-player-core)\n\n**6th:** [Truesight](/spell/truesight-player-core)\n\n**7th:** [Energy Aegis](/spell/energy-aegis-player-core)\n\n**8th:** [Quandary](/spell/quandary-player-core)\n\n**9th:**—\n\n**School Spells** initial: [Halcyon Mists](/spell/halcyon-mists-rival-academies); advanced: [Call the Ten](/spell/call-the-ten-rival-academies)\n\nThis is your primary trunk of study, to which you add one of the following five secondary branches, granting you additional curriculum spells.\n\n**[Magical Research Branch](/feat/magical-research-branch-rival-academies)**\n\n**[Cultural Studies Branch](/feat/cultural-studies-branch-rival-academies)**\n\n**[Exploration Branch](/feat/exploration-branch-rival-academies)**\n\n**[Combat Magic Branch](/feat/combat-magic-branch-rival-academies)**\n\n**[Storytelling Branch](/feat/storytelling-branch-rival-academies)**",
+    "data": {
+      "level": 1,
+      "rarity": "uncommon",
+      "traits": [
+        "wizard"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "Study at the listed academy or under one of its traveling professors. Your curriculum is self-directed, allowing you to choose a branch of study and personalize your learning. If you choose the School of Rooted Wisdom, you gain the below curriculum and school spells.\n\n**Curriculum**\n\n**cantrips:** Detect Magic\n\n**1st:** Alarm\n\n**2nd:** Dispel Magic\n\n**3rd:** Safe Passage\n\n**4th:** Mountain Resilience\n\n**5th:** Control Water\n\n**6th:** Truesight\n\n**7th:** Energy Aegis\n\n**8th:** Quandary\n\n**9th:**—\n\n**School Spells** initial: Halcyon Mists; advanced: Call the Ten\n\nThis is your primary trunk of study, to which you add one of the following five secondary branches, granting you additional curriculum spells.\n\n**Magical Research Branch**\n\n**Cultural Studies Branch**\n\n**Exploration Branch**\n\n**Combat Magic Branch**\n\n**Storytelling Branch**",
+      "traitLinks": [
+        {
+          "label": "wizard",
+          "slug": "wizard"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "rival-academies",
+      "wizard"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 68
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "BA1C94C9-D0AE-52A1-B5C3-7661C3FDEA1D",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "School of Sin Rune Magic",
+    "slug": "school-of-sin-rune-magic-rival-academies",
+    "descr": "This curriculum can be learned only by wizards with the sin rune specialist class archetype. You have begun to study one of the seven runes of sin, granting you great power but at the cost of anathematic magic. All sin rune specialists gain the below curriculum and school spells.\n\nIn addition, you must choose one of the seven sins to specialize in. You add your sin's spells and initial school spells to your curriculum. The addictive nature of sin magic prevents you from using magic in ways aligned with other sins, represented by that sin's anathema. Casting a sin spell never invokes the anathema of its school of sin.\n\nUnlike other wizards, some of your curriculum spells may be spells that don't typically appear on the arcane spell list (marked with an asterisk). You still cast these spells as arcane spells, the unifying knowledge of sin bridging the gap between disparate magics.\n\n**Curriculum**\n\n**cantrips:** [Detect Magic](/spell/detect-magic-player-core), [Sigil](/spell/sigil-player-core)\n\n**1st:** [Mystic Armor](/spell/mystic-armor-player-core), [Runic Body](/spell/runic-body-player-core), [Runic Weapon](/spell/runic-weapon-player-core), [Sure Strike](/spell/sure-strike-player-core)\n\n**2nd:** [Darkvision](/spell/darkvision-player-core), [See The Unseen](/spell/see-the-unseen-player-core)\n\n**3rd:** [Clairaudience](/spell/clairaudience-player-core), [Veil Of Privacy](/spell/veil-of-privacy-player-core)\n\n**4th:** [Clairvoyance](/spell/clairvoyance-player-core), [Fly](/spell/fly-player-core)\n\n**5th:** [Mind Probe](/spell/mind-probe-player-core), [Sending](/spell/sending-player-core)\n\n**6th:** [Scrying](/spell/scrying-player-core), [Truesight](/spell/truesight-player-core)\n\n**7th:** [Contingency](/spell/contingency-player-core), [Spell Riposte](/spell/spell-riposte-player-core-2)\n\n**8th:** [Unrelenting Observation](/spell/unrelenting-observation-player-core), [Hidden Mind](/spell/hidden-mind-gm-core)\n\n**9th:** [Foresight](/spell/foresight-player-core)\n\n**Advanced School Spell** [Personal Runewell](/spell/personal-runewell-rival-academies)\n\n---\n\n**[Envy](/feat/envy-rival-academies)**\n\n**[Gluttony](/feat/gluttony-rival-academies)**\n\n**[Greed](/feat/greed-rival-academies)**\n\n**[Lust](/feat/lust-rival-academies)**\n\n**[Pride](/feat/pride-rival-academies)**\n\n**[Sloth](/feat/sloth-rival-academies)**\n\n**[Wrath](/feat/wrath-rival-academies)**",
+    "data": {
+      "level": 1,
+      "rarity": "rare",
+      "traits": [
+        "wizard"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "This curriculum can be learned only by wizards with the sin rune specialist class archetype. You have begun to study one of the seven runes of sin, granting you great power but at the cost of anathematic magic. All sin rune specialists gain the below curriculum and school spells.\n\nIn addition, you must choose one of the seven sins to specialize in. You add your sin's spells and initial school spells to your curriculum. The addictive nature of sin magic prevents you from using magic in ways aligned with other sins, represented by that sin's anathema. Casting a sin spell never invokes the anathema of its school of sin.\n\nUnlike other wizards, some of your curriculum spells may be spells that don't typically appear on the arcane spell list (marked with an asterisk). You still cast these spells as arcane spells, the unifying knowledge of sin bridging the gap between disparate magics.\n\n**Curriculum**\n\n**cantrips:** Detect Magic, Sigil\n\n**1st:** Mystic Armor, Runic Body, Runic Weapon, Sure Strike\n\n**2nd:** Darkvision, See The Unseen\n\n**3rd:** Clairaudience, Veil Of Privacy\n\n**4th:** Clairvoyance, Fly\n\n**5th:** Mind Probe, Sending\n\n**6th:** Scrying, Truesight\n\n**7th:** Contingency, Spell Riposte\n\n**8th:** Unrelenting Observation, Hidden Mind\n\n**9th:** Foresight\n\n**Advanced School Spell** Personal Runewell\n\n---\n\n**Envy**\n\n**Gluttony**\n\n**Greed**\n\n**Lust**\n\n**Pride**\n\n**Sloth**\n\n**Wrath**",
+      "traitLinks": [
+        {
+          "label": "wizard",
+          "slug": "wizard"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "rival-academies",
+      "wizard"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 114
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "1D79A01E-B2BA-5D8F-9B1D-14D9CEA4F3DE",
     "kind": "Feat",
     "system": "pf2e",
@@ -1508,6 +3194,305 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "BBA3AE6E-F38E-59B9-8420-3FD2895F4144",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Sin Counterspell",
+    "slug": "sin-counterspell-rival-academies",
+    "descr": "**Prerequisites** [Sin Rune Specialist Dedication](/feat/sin-rune-specialist-dedication-rival-academies); Counterspell\n\nYour deep connection to a specific sin allows you to easily negate spells that sin opposes. Instead of being able to counter a foe's spell with Counterspell only if you have the same spell prepared, you can Counterspell it with any of your curriculum spells if the spell cast would violate your sin's anathema.",
+    "data": {
+      "level": 10,
+      "rarity": "common",
+      "traits": [
+        "archetype"
+      ],
+      "prerequisites": "Sin Rune Specialist Dedication; Counterspell",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** Sin Rune Specialist Dedication; Counterspell\n\nYour deep connection to a specific sin allows you to easily negate spells that sin opposes. Instead of being able to counter a foe's spell with Counterspell only if you have the same spell prepared, you can Counterspell it with any of your curriculum spells if the spell cast would violate your sin's anathema.",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 117,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7488"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "B2697964-45C4-56EB-834D-EEA140E530F2",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Sin Reservoir",
+    "slug": "sin-reservoir-rival-academies",
+    "descr": "**Prerequisites** [Sin Rune Specialist Dedication](/feat/sin-rune-specialist-dedication-rival-academies)\n\nDuring your daily preparations, you can indulge in your associated sin or meditate on its values (and risks). When you do, you gain one additional spell slot of any spell level up to two levels below the highest-level wizard spell you can cast. You can prepare only one of your curriculum spells in this slot.",
+    "data": {
+      "level": 8,
+      "rarity": "common",
+      "traits": [
+        "archetype"
+      ],
+      "prerequisites": "Sin Rune Specialist Dedication",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** Sin Rune Specialist Dedication\n\nDuring your daily preparations, you can indulge in your associated sin or meditate on its values (and risks). When you do, you gain one additional spell slot of any spell level up to two levels below the highest-level wizard spell you can cast. You can prepare only one of your curriculum spells in this slot.",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 117,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7487"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "210F0560-03C8-550C-A5CE-05CEE24892B5",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Sin Rune Specialist",
+    "slug": "sin-rune-specialist-rival-academies",
+    "descr": "You draw untold power from runes, sometimes called sin magic. You associate with one of the seven sins, also known as the seven rewards of rule: envy, gluttony, greed, lust, pride, sloth, and wrath. If you choose this class archetype, you must select Sin Rune Specialist Dedication as your 2nd-level class feat.\n\n**Prerequisites:** You must be a wizard.\n\n**Sin Rune Specialist Adjustments:** You become trained in martial polearms and spears. When your proficiency for simple weapons increases, your proficiencies in these weapons increases as well. You learn the [ancient rune](/language/thassilonian) language.\n\nInstead of an arcane thesis, you gain a personal rune. Your personal rune also affects your arcane bond.\n\nYou must select the School of Sin Rune Magic as your arcane school, and you must choose one sin to specialize in. When you cast any curriculum spell or school spell from the School of Sin Rune Magic, you do so simply by tracing runes of power in the air. This removes the need to speak incantations aloud. When you Refocus, you do so by contemplating or indulging in your sin.\n\nEach sin is opposed by two others. The incompatibility of these sins means that casting magic philosophically appropriate to those opposing sins, as represented by each school's anathema, interrupts your connection to your own sin and personal rune. If you violate your sin's anathema, you lose the benefits of your personal rune, and whenever you attempt to cast a curriculum spell or school spell, you must succeed at a Flat DC 15 or the spell is lost. This disruption lasts until you complete an [Atone](/ritual/atone-player-core) ritual; unlike a normal atone ritual, Arcana can be used for both the primary and secondary checks. Your curriculum spells (including spells of your own sin) never violate this anathema, sometimes providing alternatives to prohibited magic.\n\nYou gain Advanced School Spell as a bonus feat at 8th level, gaining the advanced school spell for the School of Sin Rune Magic; once you've begun your studies of sin magic, there is no turning back from its allure.\n\n### School of Sin Rune Magic\n\n### **Arcane Bond and Personal Rune**\n\nSin Rune Specialists hail from an era where even a scholar was expected to be able to defend themself with arms if necessary, leading to the practice of attaching a blade to the typical wizard's staff. You must choose a polearm or spear as your arcane bond. In place of an arcane thesis, you have a personal rune, which appears on your bonded weapon. The weapon functions as a staff only you can prepare and contains the sin spells from your sin up to the highest rank of spell you can cast (including your cantrips). Your personal rune isn't a property rune and doesn't count against the weapon's limit of such runes.\n\nWhen you prepare your bonded weapon as a staff, you can physically merge one other staff in your possession into it, adding the staff's spells to your bonded weapon until your next daily preparations. While merged, the weapons haft takes on aesthetic aspects of the staff.",
+    "data": {
+      "level": 1,
+      "rarity": "rare",
+      "traits": [
+        "wizard"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "You draw untold power from runes, sometimes called sin magic. You associate with one of the seven sins, also known as the seven rewards of rule: envy, gluttony, greed, lust, pride, sloth, and wrath. If you choose this class archetype, you must select Sin Rune Specialist Dedication as your 2nd-level class feat.\n\n**Prerequisites:** You must be a wizard.\n\n**Sin Rune Specialist Adjustments:** You become trained in martial polearms and spears. When your proficiency for simple weapons increases, your proficiencies in these weapons increases as well. You learn the ancient rune language.\n\nInstead of an arcane thesis, you gain a personal rune. Your personal rune also affects your arcane bond.\n\nYou must select the School of Sin Rune Magic as your arcane school, and you must choose one sin to specialize in. When you cast any curriculum spell or school spell from the School of Sin Rune Magic, you do so simply by tracing runes of power in the air. This removes the need to speak incantations aloud. When you Refocus, you do so by contemplating or indulging in your sin.\n\nEach sin is opposed by two others. The incompatibility of these sins means that casting magic philosophically appropriate to those opposing sins, as represented by each school's anathema, interrupts your connection to your own sin and personal rune. If you violate your sin's anathema, you lose the benefits of your personal rune, and whenever you attempt to cast a curriculum spell or school spell, you must succeed at a Flat DC 15 or the spell is lost. This disruption lasts until you complete an Atone ritual; unlike a normal atone ritual, Arcana can be used for both the primary and secondary checks. Your curriculum spells (including spells of your own sin) never violate this anathema, sometimes providing alternatives to prohibited magic.\n\nYou gain Advanced School Spell as a bonus feat at 8th level, gaining the advanced school spell for the School of Sin Rune Magic; once you've begun your studies of sin magic, there is no turning back from its allure.\n\n### School of Sin Rune Magic\n\n### **Arcane Bond and Personal Rune**\n\nSin Rune Specialists hail from an era where even a scholar was expected to be able to defend themself with arms if necessary, leading to the practice of attaching a blade to the typical wizard's staff. You must choose a polearm or spear as your arcane bond. In place of an arcane thesis, you have a personal rune, which appears on your bonded weapon. The weapon functions as a staff only you can prepare and contains the sin spells from your sin up to the highest rank of spell you can cast (including your cantrips). Your personal rune isn't a property rune and doesn't count against the weapon's limit of such runes.\n\nWhen you prepare your bonded weapon as a staff, you can physically merge one other staff in your possession into it, adding the staff's spells to your bonded weapon until your next daily preparations. While merged, the weapons haft takes on aesthetic aspects of the staff.",
+      "traitLinks": [
+        {
+          "label": "wizard",
+          "slug": "wizard"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "rival-academies",
+      "wizard"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 114
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "16D5576D-C80B-5549-AC18-501D5E505C49",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Sin Rune Specialist Dedication",
+    "slug": "sin-rune-specialist-dedication-rival-academies",
+    "descr": "**Prerequisites** [sin rune specialist](/feat/sin-rune-specialist-rival-academies)\n\nYour connection to your sin suffuses all magic you use. When you contemplate or indulge in your sin to Refocus, you can also exchange one spell you have prepared for one of your curriculum or sin spells of the same rank.\n\nSin Rune Specialist (Class Archetype)",
+    "data": {
+      "level": 2,
+      "rarity": "rare",
+      "traits": [
+        "archetype",
+        "class",
+        "dedication"
+      ],
+      "prerequisites": "sin rune specialist",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** sin rune specialist\n\nYour connection to your sin suffuses all magic you use. When you contemplate or indulge in your sin to Refocus, you can also exchange one spell you have prepared for one of your curriculum or sin spells of the same rank.\n\nSin Rune Specialist (Class Archetype)",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "class",
+          "slug": "class"
+        },
+        {
+          "label": "dedication",
+          "slug": "dedication"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "class",
+      "dedication",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 116,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7482"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "9428E68F-430E-552B-B3BA-731566AA5EA3",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Sinbladed Spell",
+    "slug": "sinbladed-spell-rival-academies",
+    "descr": "**Prerequisites** [Sin Rune Specialist Dedication](/feat/sin-rune-specialist-dedication-rival-academies)\n\n**Requirements** You are holding a weapon in the polearm or spear group.\n\n---\n\nYou punctuate your spellcasting with a flourish of your weapon, imparting physical force to your magic. If the next spell you cast is a non-cantrip sin or curriculum spell that affects a single target, and you either succeed on your attack roll or the target fails its saving throw against the spell, a wound in the shape of your personal rune appears on the target, dealing additional persistent bleed damage equal to the spell's rank, in addition to its regular effects.",
+    "data": {
+      "level": 6,
+      "rarity": "common",
+      "traits": [
+        "archetype",
+        "spellshape"
+      ],
+      "prerequisites": "Sin Rune Specialist Dedication",
+      "frequency": "",
+      "requirements": "You are holding a weapon in the polearm or spear group",
+      "trigger": "",
+      "benefits": "**Prerequisites** Sin Rune Specialist Dedication\n\n**Requirements** You are holding a weapon in the polearm or spear group.\n\n---\n\nYou punctuate your spellcasting with a flourish of your weapon, imparting physical force to your magic. If the next spell you cast is a non-cantrip sin or curriculum spell that affects a single target, and you either succeed on your attack roll or the target fails its saving throw against the spell, a wound in the shape of your personal rune appears on the target, dealing additional persistent bleed damage equal to the spell's rank, in addition to its regular effects.",
+      "actions": "one",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "spellshape",
+          "slug": "spellshape"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "remaster",
+      "rival-academies",
+      "spellshape"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 116,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7486"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "90E16F46-BA81-568D-9635-B04493259101",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Sloth",
+    "slug": "sloth-rival-academies",
+    "descr": "**Anathema** Use your magic to manipulate appearances or directly cause harm with the elements.\n\n**Sin Spells**\n\n**cantrips:** [Telekinetic Hand](/spell/telekinetic-hand-player-core), [Telekinetic Projectile](/spell/telekinetic-projectile-player-core)\n\n**1st:** [Sleep](/spell/sleep-player-core), [Enfeeble](/spell/enfeeble-player-core)\n\n**2nd:** [Ghostly Carrier](/spell/ghostly-carrier-player-core), [Summon Elemental](/spell/summon-elemental-player-core)\n\n**3rd:** [Cozy Cabin](/spell/cozy-cabin-player-core), [Slow](/spell/slow-player-core)\n\n**4th:** [Dull Ambition](/spell/dull-ambition-player-core-2), [Translocate](/spell/translocate-player-core)\n\n**5th:** [Summon Dragon](/spell/summon-dragon-player-core), [Telekinetic Haul](/spell/telekinetic-haul-player-core)\n\n**6th:** [Collective Transposition](/spell/collective-transposition-player-core-2)\n\n**7th:** [Indolent Haze](/spell/indolent-haze-rival-academies), [Planar Palace](/spell/planar-palace-player-core)\n\n**8th:** [Quandary](/spell/quandary-player-core)\n\n**9th:** [Resplendent Mansion](/spell/resplendent-mansion-player-core-2)\n\n**Initial School Spell** [Reclined Apport](/spell/reclined-apport-rival-academies)",
+    "data": {
+      "level": 1,
+      "rarity": "rare",
+      "traits": [
+        "wizard"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Anathema** Use your magic to manipulate appearances or directly cause harm with the elements.\n\n**Sin Spells**\n\n**cantrips:** Telekinetic Hand, Telekinetic Projectile\n\n**1st:** Sleep, Enfeeble\n\n**2nd:** Ghostly Carrier, Summon Elemental\n\n**3rd:** Cozy Cabin, Slow\n\n**4th:** Dull Ambition, Translocate\n\n**5th:** Summon Dragon, Telekinetic Haul\n\n**6th:** Collective Transposition\n\n**7th:** Indolent Haze, Planar Palace\n\n**8th:** Quandary\n\n**9th:** Resplendent Mansion\n\n**Initial School Spell** Reclined Apport",
+      "traitLinks": [
+        {
+          "label": "wizard",
+          "slug": "wizard"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "rival-academies",
+      "wizard"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 114
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "5BE2B041-70DB-552A-B0D3-29C38BEA79EB",
     "kind": "Feat",
     "system": "pf2e",
@@ -1565,6 +3550,54 @@
     "sources": [
       {
         "name": "Lost Omens: Rival Academies"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "CE8BF085-C99B-5DE6-81DF-70EF91975FEC",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Stand Back, I'm A Doctor!",
+    "slug": "stand-back-i-m-a-doctor-rival-academies",
+    "descr": "**Prerequisites** [Galvanic Surgeon Dedication](/feat/galvanic-surgeon-dedication-rival-academies); master in Medicine\n\n**Requirements** You are holding healer's tools, or you are wearing them and have a hand free; a creature with the [Dying](/condition/dying-player-core) condition is in your reach.\n\n---\n\nYou have mastered techniques to aid those at the brink of death, even if they use dangerous galvanic technology. Attempt a Medicine check on the dying creature as you deliver it a powerful shock. The DC is usually a standard-difficulty DC of a level equal to the target. On a success, the creature's dying condition is reduced by 1 (or 2 on a critical success); if this reduces the value of the dying condition to 0, the creature regains (2d8+10) healing Hit Points, its [wounded](/condition/wounded-player-core) condition doesn't increase, and it can Stand as a free action. Each creature except you adjacent to the target takes 8d6 electricity damage (basic Reflex save against your class DC or spell DC); instead of attempting this save, a creature can Step as a free action and if they end this movement not adjacent to the target, they take no damage.",
+    "data": {
+      "level": 12,
+      "rarity": "common",
+      "traits": [
+        "archetype"
+      ],
+      "prerequisites": "Galvanic Surgeon Dedication; master in Medicine",
+      "frequency": "",
+      "requirements": "You are holding healer's tools, or you are wearing them and have a hand free; a creature with the Dying condition is in your reach",
+      "trigger": "",
+      "benefits": "**Prerequisites** Galvanic Surgeon Dedication; master in Medicine\n\n**Requirements** You are holding healer's tools, or you are wearing them and have a hand free; a creature with the Dying condition is in your reach.\n\n---\n\nYou have mastered techniques to aid those at the brink of death, even if they use dangerous galvanic technology. Attempt a Medicine check on the dying creature as you deliver it a powerful shock. The DC is usually a standard-difficulty DC of a level equal to the target. On a success, the creature's dying condition is reduced by 1 (or 2 on a critical success); if this reduces the value of the dying condition to 0, the creature regains (2d8+10) healing Hit Points, its wounded condition doesn't increase, and it can Stand as a free action. Each creature except you adjacent to the target takes 8d6 electricity damage (basic Reflex save against your class DC or spell DC); instead of attempting this save, a creature can Step as a free action and if they end this movement not adjacent to the target, they take no damage.",
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 95,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7480"
       }
     ],
     "modifiers": [],
@@ -1653,6 +3686,52 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "2DCBFEC7-6262-5473-9B8D-6F1E0B14F6CC",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Storytelling Branch",
+    "slug": "storytelling-branch-rival-academies",
+    "descr": "**Additional Curriculum**\n\n**cantrips:** [Daze](/spell/daze-player-core)\n\n**1st:** [Mindlink](/spell/mindlink-player-core), [Ventriloquism](/spell/ventriloquism-player-core)\n\n**2nd:** [Hero's Axes](/spell/hero-s-axes-rival-academies)\n\n**3rd:** [Shared Harvest](/spell/shared-harvest-rival-academies)\n\n**4th:** [Telepathy](/spell/telepathy-player-core)\n\n**5th:** [Mind Probe](/spell/mind-probe-player-core), [Truespeech](/spell/truespeech-player-core)\n\n**6th:** [Mislead](/spell/mislead-player-core)\n\n**7th:** [Retrocognition](/spell/retrocognition-player-core)\n\n**8th:** [Hidden Mind](/spell/hidden-mind-gm-core)\n\n**9th:** [Phantasmagoria](/spell/phantasmagoria-player-core)",
+    "data": {
+      "level": 1,
+      "rarity": "uncommon",
+      "traits": [
+        "wizard"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Additional Curriculum**\n\n**cantrips:** Daze\n\n**1st:** Mindlink, Ventriloquism\n\n**2nd:** Hero's Axes\n\n**3rd:** Shared Harvest\n\n**4th:** Telepathy\n\n**5th:** Mind Probe, Truespeech\n\n**6th:** Mislead\n\n**7th:** Retrocognition\n\n**8th:** Hidden Mind\n\n**9th:** Phantasmagoria",
+      "traitLinks": [
+        {
+          "label": "wizard",
+          "slug": "wizard"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "rival-academies",
+      "wizard"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 68
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "78EC8E13-0996-5D1D-8646-494C29A811CC",
     "kind": "Feat",
     "system": "pf2e",
@@ -1697,6 +3776,60 @@
     "sources": [
       {
         "name": "Lost Omens: Rival Academies"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "C7C2D60F-2EBC-521F-9D79-7AE4D28CEDC2",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Stunt Performer Stance",
+    "slug": "stunt-performer-stance-rival-academies",
+    "descr": "**Prerequisites** [Classical Actor Dedication](/feat/classical-actor-dedication-rival-academies)\n\n**Requirements** You are unarmored.\n\n---\n\nWhile in this stance, you gain a +2 circumstance bonus to Reflex saving throws and skill checks to [Escape](/action/escape-player-core), as well as resistance 2 to all physical damage.",
+    "data": {
+      "level": 10,
+      "rarity": "common",
+      "traits": [
+        "archetype",
+        "stance"
+      ],
+      "prerequisites": "Classical Actor Dedication",
+      "frequency": "",
+      "requirements": "You are unarmored",
+      "trigger": "",
+      "benefits": "**Prerequisites** Classical Actor Dedication\n\n**Requirements** You are unarmored.\n\n---\n\nWhile in this stance, you gain a +2 circumstance bonus to Reflex saving throws and skill checks to Escape, as well as resistance 2 to all physical damage.",
+      "actions": "one",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "stance",
+          "slug": "stance"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "remaster",
+      "rival-academies",
+      "stance"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 58,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7461"
       }
     ],
     "modifiers": [],
@@ -1750,6 +3883,53 @@
       {
         "name": "Lost Omens: Rival Academies",
         "page": 83
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "A21F99D2-5744-53E3-9532-ADBB4A74C60B",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Sympathetic Portrayal",
+    "slug": "sympathetic-portrayal-rival-academies",
+    "descr": "**Prerequisites** [Classical Actor Dedication](/feat/classical-actor-dedication-rival-academies)\n\nWhenever you succeed at a Deception or Performance check to portray a famous figure, you can select one creature within 60 feet who observed your performance. As long as this creature isn't hostile, its attitude toward you automatically improves by two steps (three steps if your check was a critical success). If it's hostile, it's [Stupefied 2](/condition/stupefied-player-core) for 1 minute as it tries to reconcile its desire to harm you with its newfound sympathy for you.",
+    "data": {
+      "level": 12,
+      "rarity": "common",
+      "traits": [
+        "archetype"
+      ],
+      "prerequisites": "Classical Actor Dedication",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** Classical Actor Dedication\n\nWhenever you succeed at a Deception or Performance check to portray a famous figure, you can select one creature within 60 feet who observed your performance. As long as this creature isn't hostile, its attitude toward you automatically improves by two steps (three steps if your check was a critical success). If it's hostile, it's Stupefied 2 for 1 minute as it tries to reconcile its desire to harm you with its newfound sympathy for you.",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 59,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7462"
       }
     ],
     "modifiers": [],
@@ -1853,6 +4033,59 @@
       {
         "name": "Lost Omens: Rival Academies",
         "page": 35
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "62CD3020-5A4E-5232-8B99-D62E2D925699",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "The Dead Tell Tales",
+    "slug": "the-dead-tell-tales-rival-academies",
+    "descr": "**Prerequisites** Campfire Chronicler Dedication\n\nYou have resistance equal to your level to spirit and void damage caused by a haunt, spirit, or incorporeal undead. The first time you take damage from a haunt or spirit, you learn the general story of its origin (such as the type of tragedy that caused a ghost to linger or what a spirit represents).",
+    "data": {
+      "level": 4,
+      "rarity": "common",
+      "traits": [
+        "archetype",
+        "divine"
+      ],
+      "prerequisites": "Campfire Chronicler Dedication",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** Campfire Chronicler Dedication\n\nYou have resistance equal to your level to spirit and void damage caused by a haunt, spirit, or incorporeal undead. The first time you take damage from a haunt or spirit, you learn the general story of its origin (such as the type of tragedy that caused a ghost to linger or what a spirit represents).",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "divine",
+          "slug": "divine"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "divine",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 35,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=7439"
       }
     ],
     "modifiers": [],

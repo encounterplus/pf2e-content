@@ -2904,6 +2904,88 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
+    "id": "41FD045F-DC7F-5E00-9146-2D9D383282BA",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Call of the Quenching",
+    "slug": "call-of-the-quenching-impossible-magic-spell-spell-2870",
+    "descr": "**Area** 1-mile [burst](/rule/burst-rules-2385) centered on you\n\n---\n\nUsing yourself as the planar key, you blow the conch to call forth a boundless sea and its inhabitants to aid you. Water falls as a torrential shower, making the area of the spell [difficult terrain](/rule/difficult-terrain-rules-2366) for all enemies. You and all allies within the area gain resistance 15 to fire and are [concealed](/condition/concealed-player-core). Countless sea creatures swim through the sky and attack your foes. An enemy that ends its turn within the area takes 7d4 piercing and 7d4 bludgeoning damage ([basic](/rule/basic-saving-throws-rules-2297) Reflex save). When you Fuel _Call of the Quenching_, you cast an 8th-rank _[summon animal](/spell/summon-animal-player-core)_ spell without expending a spell slot. The animal you summon must have the amphibious or [aquatic](/trait/aquatic) trait and gains a fly Speed equal to its swim Speed. You can Sustain any number of animals created this way whenever you Sustain this spell.\n\n---\n\n**Lethologic Mark** You become closely aligned with elemental water and constantly feel sluggish while away from it. You take a –5-foot status penalty to your land Speed that's suppressed when you're within 1 mile of an ocean or a portal to the Plane of Water. You heal the mark if you take damage from dragon breath from three different [dragons](/trait/dragon) with the [primal](/trait/primal) or [water](/trait/water) trait.\n\n---\n**Heightened (+1)** The bludgeoning and piercing damage both increase by 1d4. The rank of the _summon animal_ spell increases by 1.",
+    "data": {
+      "rank": 7,
+      "rarity": "unique",
+      "traits": [
+        "concentrate",
+        "impossible",
+        "manipulate",
+        "water"
+      ],
+      "cost": "a conch from the Plane of Water worth 1,000 gp × the spell’s rank",
+      "cast": "Three Actions",
+      "range": "",
+      "targets": "",
+      "requirements": "",
+      "trigger": "",
+      "defense": "reflex",
+      "traditions": [
+        "primal"
+      ],
+      "traditionsText": "Primal",
+      "type": "spell",
+      "area": "1-mile burst centered on you",
+      "castActions": [
+        "three"
+      ],
+      "actions": "three",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "impossible",
+          "slug": "impossible"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "water",
+          "slug": "water"
+        }
+      ],
+      "durationText": "1 minute",
+      "duration": 1,
+      "durationType": "time",
+      "durationUnit": "minute"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "impossible-magic",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "concentrate",
+      "impossible",
+      "impossible-magic",
+      "manipulate",
+      "remaster",
+      "spell",
+      "water"
+    ],
+    "sources": [
+      {
+        "name": "Impossible Magic",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2870",
+        "page": 175
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "00BC0B53-0A14-5090-A6AA-BD9FFBD4CF00",
     "kind": "Spell",
     "system": "pf2e",
@@ -3467,7 +3549,7 @@
         },
         {
           "label": "shadow",
-          "slug": ""
+          "slug": "shadow"
         }
       ],
       "durationText": "1 minute",
@@ -11152,6 +11234,81 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
+    "id": "B6A2C9E9-8A7B-5A5D-B7DA-FD230A68FC60",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Incarnate Kaiju",
+    "slug": "incarnate-kaiju-impossible-magic-spell-spell-2741",
+    "descr": "Choose one of these kaiju when you Cast this Spell. The summoned creature occupies a Gargantuan space.\n\n- **Form 1** Speed 100 feet, climb 50 feet; **Arrive** ([void](/trait/void)) _Channel Void_ Each foe in a 100-foot emanation takes 16d8 void damage ([basic](/rule/basic-saving-throws-rules-2297) Fortitude save); **Depart** _Gravitic Repulsion_ Each foe in a 50-foot emanation is pushed 100 feet away unless it succeeds at a Fortitude save.\n\n- **Form 2** Speed 80 feet, fly 200 feet; **Arrive** ([electricity](/trait/electricity)) _Breath of a Thousand Storms_ the kaiju shoots two 1,200-foot lines of electricity, one from each of her heads. The lines can't overlap. Each creature along one of the lines takes 6d12 electricity damage with a basic Reflex save. On a failure, the creature is also [slowed 1](/condition/slowed-player-core) for 1 round (for 1 minute on a critical failure); **Depart** ([sonic](/trait/sonic)) _Thunderous Blast_ Each creature within a 100-foot emanation takes 6d10 sonic damage with a basic Reflex save and is also knocked [prone](/condition/prone-player-core) on a failed save.\n\n- **Form 3** Speed 100 feet, burrow 100 feet; **Arrive** ([earth](/trait/earth)) _Burrow from the Earth's Heart_ the kaiju explodes from the ground where it was summoned, causing all creatures in a 50-foot emanation to take 8d12 bludgeoning damage with a basic Reflex save. This potentially collapses structures with the collapse effect of the _[_earthquake_](/spell/earthquake-player-core)_ spell, except there's no chance of falling into a fissure; **Depart** _Web Hurricane_ the kaiju departs with a hurricane of webbing. All creatures within a 50-foot emanation must succeed at a Reflex save or take a –20-foot circumstance penalty to their Speeds until they [Escape](/action/escape-player-core) (or are [immobilized](/condition/immobilized-player-core) until they Escape on a critical failure). The Escape DC is your spell DC.\n\n- **Form 4** Speed 75 feet, fly 100 feet; **Arrive** ([teleportation](/trait/teleportation)) _Planar Draw_ Each foe in a 100-foot emanation is [pulled](/rule/pulled-rules-3123) 50 feet toward the center, unless it succeeds at a Fortitude save. Creatures that fail and reach the center take 10d6 bludgeoning damage; **Depart** (electricity) _Storm Discharge_ All creatures in a 240-foot line takes 12d8 electricity damage with a basic Reflex save.\n\n- **Form 5** Speed 100 feet, swim 100 feet; **Arrive** ([auditory](/trait/auditory), [mental](/trait/mental)) _Trance of the King's Melody_ the kaiju manifests with a burst of the song that summoned him, requiring all foes within 60 feet who can hear him to attempt a Will save, leaving them [stunned 3](/condition/stunned-player-core) on a failure; **Depart** ([fire](/trait/fire)) _Volcanic Breath_ the kaiju unleashes his scorching breath in a 120-foot cone. Each creature in the area takes 10d6 fire damage with a basic Reflex save. On a failure, it also takes 4d6 [persistent fire damage](/condition/persistent-damage-player-core).\n\n- **Form 6** Speed 50 feet, climb 50 feet, swim 100 feet; **Arrive** _Pollute Magic_ the kaiju's foul presence pollutes magic around her. Each enemy within a 60-foot emanation that's under the effects of a spell must attempt a Fortitude save. On a failure, the creature is [sickened 2](/condition/sickened-player-core). Any of your enemies that Casts a Spell within 60 feet of the kaiju must attempt a Fortitude save with the same effects unless it's already sickened; **Depart** ([acid](/trait/acid)) _Beam of Purest Vitriol_ Each creature in a 1,200-foot line takes 10d6 acid damage and 10d6 bludgeoning damage with a basic Fortitude save.\n\n- **Form 7** Speed 60 feet, burrow 100 feet, fly 100 feet, swim 100 feet; **Arrive** ([cold](/trait/cold)) _Algid Beam Barrage_ the kaiju fires countless beams, targeting each of your enemies within 200 feet of it. The beams deal 10d6 cold damage with a basic Reflex save; **Depart** (cold, [water](/trait/water)) _Frostbite Mist_ Chilling mist surges out in a 100-foot burst centered on the kaiju and remains for 1 minute. This mist has the effects of _[_mist_](/spell/mist-player-core)_, plus any creature within the area at the end of its turn takes 5d6 cold damage (basic Fortitude save).",
+    "data": {
+      "rank": 10,
+      "rarity": "rare",
+      "traits": [
+        "concentrate",
+        "incarnate",
+        "manipulate"
+      ],
+      "cost": "",
+      "cast": "Three Actions",
+      "range": "500 feet",
+      "targets": "",
+      "requirements": "",
+      "trigger": "",
+      "defense": "",
+      "traditions": [
+        "primal"
+      ],
+      "traditionsText": "Primal",
+      "type": "spell",
+      "castActions": [
+        "three"
+      ],
+      "actions": "three",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "incarnate",
+          "slug": "incarnate"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        }
+      ],
+      "durationText": "until the end of your next turn",
+      "duration": 1,
+      "durationType": "sourceEndNextTurn",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "impossible-magic",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "concentrate",
+      "impossible-magic",
+      "incarnate",
+      "manipulate",
+      "remaster",
+      "spell"
+    ],
+    "sources": [
+      {
+        "name": "Impossible Magic",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2741",
+        "page": 146
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "79697976-BEC8-5AA3-B517-8197B1246D6D",
     "kind": "Spell",
     "system": "pf2e",
@@ -11200,7 +11357,7 @@
         },
         {
           "label": "shadow",
-          "slug": ""
+          "slug": "shadow"
         }
       ],
       "durationText": "until the end of your next turn",
@@ -17659,7 +17816,7 @@
         },
         {
           "label": "shadow",
-          "slug": ""
+          "slug": "shadow"
         },
         {
           "label": "visual",
@@ -17746,7 +17903,7 @@
         },
         {
           "label": "shadow",
-          "slug": ""
+          "slug": "shadow"
         },
         {
           "label": "visual",
@@ -17831,7 +17988,7 @@
         },
         {
           "label": "shadow",
-          "slug": ""
+          "slug": "shadow"
         }
       ],
       "areaEffectShape": "sphere",
@@ -21681,6 +21838,90 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
+    "id": "4DBF3A21-13B5-5F57-AD87-00A2CAE70A2C",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Under Sunless Skies",
+    "slug": "under-sunless-skies-impossible-magic-spell-spell-2873",
+    "descr": "**Area** 1-mile [burst](/rule/burst-rules-2385) centered on you\n\n---\n\nThe sun goes dark across the entire area of the spell, manipulating your enemies and giving your allies great resilience. The spell’s area comes under a 9th-rank _[darkness](/spell/darkness-player-core)_ spell. You and all allies in the area gain greater darkvision, 40 temporary Hit Points, and a +3 status bonus to saving throws for the spell’s duration. Enemies within the area take a –3 status penalty to Will saving throws. Whenever you Fuel _Under Sunless Skies_, you cast a 9th-rank _[command](/spell/command-player-core)_ spell without expending a spell slot, targeting all enemies within the area. You must give the same command to all enemies.\n\n---\n\n**Lethologic Mark** Your sight becomes easily affected by light. When first exposed to [bright light](/rule/bright-light-rules-2402), you become [blinded](/condition/blinded-player-core) until the end of your next turn. After this exposure, light doesn't blind you again until after you spend 1 hour in [darkness](/rule/darkness-rules-2404). To heal this mark, you must drink a potion created with a vial of black blood created by the specific hags named in the mark’s cure on p. 176.",
+    "data": {
+      "rank": 9,
+      "rarity": "unique",
+      "traits": [
+        "concentrate",
+        "darkness",
+        "impossible",
+        "manipulate"
+      ],
+      "cost": "obsidian and sunstone from the specified subterranean region worth 25,000 gp each",
+      "cast": "Three Actions",
+      "range": "",
+      "targets": "",
+      "requirements": "",
+      "trigger": "",
+      "defense": "",
+      "traditions": [
+        "arcane",
+        "divine",
+        "occult"
+      ],
+      "traditionsText": "Arcane, Divine, Occult",
+      "type": "spell",
+      "area": "1-mile burst centered on you",
+      "castActions": [
+        "three"
+      ],
+      "actions": "three",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "darkness",
+          "slug": "darkness"
+        },
+        {
+          "label": "impossible",
+          "slug": "impossible"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        }
+      ],
+      "durationText": "1 minute",
+      "duration": 1,
+      "durationType": "time",
+      "durationUnit": "minute"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "impossible-magic",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "concentrate",
+      "darkness",
+      "impossible",
+      "impossible-magic",
+      "manipulate",
+      "remaster",
+      "spell"
+    ],
+    "sources": [
+      {
+        "name": "Impossible Magic",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2873",
+        "page": 176
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "241BF49E-9BE1-512B-826D-0F473BF47D81",
     "kind": "Spell",
     "system": "pf2e",
@@ -22230,6 +22471,90 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
+    "id": "A0B489EB-4ED6-51B8-8A98-18FFE4EB1B67",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Veil of Broken Reality",
+    "slug": "veil-of-broken-reality-impossible-magic-spell-spell-2874",
+    "descr": "**Area** 100-mile [burst](/rule/burst-rules-2385)\n\n---\n\nYou conceal reality, letting time proceed, though none perceive it. Whenever a creature enters the area or starts its turn in the area, the creature must attempt a Will saving throw. A creature of 16th level or lower automatically critically fails. You can designate up to 10 creatures to be immune from this part of the spell. Regardless of the result, the creature becomes temporarily immune for the remainder of the duration. When this spell ends, all events that took place within the area are wiped from the memories of all creatures everywhere (including yourself and other excluded creatures), all records of the events are erased, and all attempts to receive any information about the events are automatically negated. Only an impossible spell specifically crafted for seeing a particular event can retrieve any knowledge of the events that took place.\n\n---\n\n**Lethologic Mark** You become unremarkable in presence and sometimes slip outside of reality altogether. Those you meet forget your name and identity 1 hour after they leave your presence. Those who already knew you must succeed at a DC 5 flat check each morning; on a failure, they forget you and your identity until the next morning. If they forget you 3 days in a row, the effect lasts until the lethologic mark is removed. To heal this mark, you—or those willing to assist you—must learn and speak five of your true names successively, knowledge that has been scattered to the far corners of the dimension of time.\n\n**Critical Success** The creature automatically learns you’re the spell’s caster, your current location, and the effect of the spell.\n\n**Success** The creature is [slowed](/condition/slowed-player-core) 1 and knows you’re the spell’s caster.\n\n**Failure** The creature is slowed 1 and can’t use reactions.\n\n**Critical Failure** The creature is slowed 3 and can’t use reactions.\n\nWhen you Fuel Veil of Broken Reality, you cast freeze time without expending a spell slot.",
+    "data": {
+      "rank": 10,
+      "rarity": "unique",
+      "traits": [
+        "concentrate",
+        "impossible",
+        "manipulate",
+        "mental"
+      ],
+      "cost": "a mile-long length of dream spider silk infused with the essence of the plane of primordial chaos",
+      "cast": "Three Actions",
+      "range": "5 feet",
+      "targets": "",
+      "requirements": "",
+      "trigger": "",
+      "defense": "will",
+      "traditions": [
+        "arcane",
+        "divine",
+        "occult"
+      ],
+      "traditionsText": "Arcane, Divine, Occult",
+      "type": "spell",
+      "area": "100-mile burst",
+      "castActions": [
+        "three"
+      ],
+      "actions": "three",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "impossible",
+          "slug": "impossible"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "mental",
+          "slug": "mental"
+        }
+      ],
+      "durationText": "24 hours",
+      "duration": 24,
+      "durationType": "time",
+      "durationUnit": "hour"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "impossible-magic",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "concentrate",
+      "impossible",
+      "impossible-magic",
+      "manipulate",
+      "mental",
+      "remaster",
+      "spell"
+    ],
+    "sources": [
+      {
+        "name": "Impossible Magic",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2874",
+        "page": 177
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "D27561E2-24F5-50C1-B23F-E4298C7F5CB8",
     "kind": "Spell",
     "system": "pf2e",
@@ -22563,6 +22888,85 @@
       {
         "name": "Impossible Magic",
         "url": "https://2e.aonprd.com/Spells.aspx?ID=2861",
+        "page": 171
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "B98342CC-C8DF-59A3-BEC8-75BDE61F95E3",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Warshard Shot",
+    "slug": "warshard-shot-impossible-magic-spell-spell-2862",
+    "descr": "**Defense**\nAC\n\n---\n\nYou conjure a razor-sharp shard of scrap metal and imbue it with spirit energy before launching it at a foe. Make a spell attack roll against the target. The warshard deals 5d6 piercing damage and 5d6 spirit damage, depending on your ranged spell attack roll against the target’s AC.\n\n**Critical Success** The target takes double damage and 5 [persistent spirit damage](/condition/persistent-damage-player-core). As long as the target is taking this persistent spirit damage, it takes a –1 status penalty to its AC.\n\n**Success** The target takes full damage.\n\n**Failure** The target takes the spirit damage, but not the piercing damage.\n\n**Critical Failure** The target is unaffected.\n\n---\n**Heightened (+1)** The piercing damage and initial spirit damage each increase by 1d6. The persistent spirit damage on a critical hit increases by 1.",
+    "data": {
+      "rank": 5,
+      "rarity": "common",
+      "traits": [
+        "attack",
+        "concentrate",
+        "manipulate",
+        "spirit"
+      ],
+      "cost": "",
+      "cast": "Two Actions",
+      "range": "60 feet",
+      "targets": "1 creature",
+      "requirements": "",
+      "trigger": "",
+      "defense": "",
+      "traditions": [
+        "divine"
+      ],
+      "traditionsText": "Divine",
+      "type": "spell",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "attack",
+          "slug": "attack"
+        },
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "spirit",
+          "slug": "spirit"
+        }
+      ],
+      "durationText": "",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "impossible-magic",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "attack",
+      "concentrate",
+      "impossible-magic",
+      "manipulate",
+      "remaster",
+      "spell",
+      "spirit"
+    ],
+    "sources": [
+      {
+        "name": "Impossible Magic",
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2862",
         "page": 171
       }
     ],

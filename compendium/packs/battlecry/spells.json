@@ -1,5 +1,78 @@
 [
   {
+    "id": "13F6A6F3-7D92-57EB-816F-EA00BB52B5DB",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Automaton Allegiance",
+    "slug": "automaton-allegiance-battlecry",
+    "descr": "You summon a Gargantuan automaton with a Speed of 60 feet.\n\n**Arrive** (fire) *Eyes of Fire* the automaton emerges from the ground and glares at your enemies, a fearsome look forming on a face of ancient metal and glass. He shoots an energy beam in a 60-foot line, dealing 5d12 fire damage and 5d12 piercing damage (basic Reflex save). Enemies that critically fail are Drained 2.\n\n**Depart** ([metal](/trait/metal)) *Heart of Rust* the automaton takes a metal piece from his chest and holds it out, crushing it in his fist and allowing the powder to spread across a 60-foot emanation. These particles deal 10d6 slashing damage to all creatures and unattended objects within the area (basic Fortitude save). A metal creature that fails its save also takes 2d8 persistent slashing damage. A non-metal creature that fails this save is also Sickened 2.",
+    "data": {
+      "rank": 10,
+      "rarity": "rare",
+      "traits": [
+        "concentrate",
+        "incarnate",
+        "manipulate"
+      ],
+      "cost": "",
+      "cast": "3",
+      "range": "500 feet",
+      "targets": "",
+      "requirements": "",
+      "traditions": [
+        "arcane",
+        "occult"
+      ],
+      "traditionsText": "Arcane, Occult",
+      "type": "spell",
+      "castActions": [
+        "three"
+      ],
+      "actions": "three",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "incarnate",
+          "slug": "incarnate"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        }
+      ],
+      "durationText": "until the end of your next turn",
+      "duration": 1,
+      "durationType": "sourceEndNextTurn",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "battlecry",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "battlecry",
+      "concentrate",
+      "incarnate",
+      "manipulate",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Battlecry!",
+        "page": 88,
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2510"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "5623FA0F-A161-54ED-AA05-87D8CDDD608B",
     "kind": "Spell",
     "system": "pf2e",

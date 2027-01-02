@@ -6,7 +6,9 @@ publication decisions.
 
 - Excluded material includes the named deity catalog, selected setting text,
   entries with unresolved source credits, and options that require excluded
-  records. Some entries retain only a reviewed excerpt.
+  records. Some entries retain only a reviewed excerpt. Descriptive titles
+  replace some setting names. Where an option specifies a particular patron,
+  organization, or location, check the cited source for eligibility.
 - Some labels remain plain text when the target is absent. The separate
   *Rage of Elements* module can resolve optional links. Its records are
   outside these packs.
@@ -21,7 +23,7 @@ publication decisions.
 
 The PF2e lead confirmed the Beginner Box Remaster’s ORC status, consistent
 with [Paizo’s listing](https://store.paizo.com/pathfinder-beginner-box-pdf/).
-All 25 included entries cite printed pages in its Game Master’s Guide.
+All 26 included entries cite printed pages in its Game Master’s Guide.
 The five Kobold Mage variants share the entry on page 69. The two guides provide writer credits on PDF page 3.
 The 17 supplied PDFs contain no separate ORC notice that we could locate.
 Retain the guides’ credits and page citations. No additional grant or

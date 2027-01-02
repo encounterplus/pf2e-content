@@ -72,6 +72,113 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
+    "id": "E16D48CE-9895-5D42-AE1F-A4A7A252E0B9",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Fan Dancer",
+    "slug": "fan-dancer-tian-xia-character-guide-archetype-archetype-276",
+    "descr": "**Access** Origin in the continent covered by Tian Xia Character Guide.\n\n---\n\nSome abilities require one or more fans. A fighting fan or an ordinary fan used as an improvised weapon qualifies.\n\n[Fan Dancer Dedication](/feat/fan-dancer-dedication-tian-xia-character-guide-feat-feat-7039)",
+    "data": {
+      "rarity": "uncommon",
+      "traits": [],
+      "level": 2,
+      "prerequisites": "Trained in Performance",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "tian-xia-character-guide",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "remaster",
+      "tian-xia-character-guide"
+    ],
+    "sources": [
+      {
+        "name": "Tian Xia Character Guide",
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=276",
+        "page": 98
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "3C3A9963-AB80-5931-86BA-7A1DD202703B",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Five-breath Vanguard",
+    "slug": "five-breath-vanguard-tian-xia-character-guide-archetype-archetype-272",
+    "descr": "**Access** Origin in the continent covered by Tian Xia Character Guide or exposure to that region’s elemental tradition.\n\n---\n\nThe five elemental stances are Ironblood Stance (metal), Mountain Stance (earth), Reflective Ripple Stance (water), Stoked Flame Stance (fire) and Tangled Forest Stance (wood).\n\n[Five-breath Vanguard Dedication](/feat/five-breath-vanguard-dedication-tian-xia-character-guide-feat-feat-7011)",
+    "data": {
+      "rarity": "uncommon",
+      "traits": [],
+      "level": 6,
+      "prerequisites": "Two of the five elemental stances (Ironblood Stance, Mountain Stance, Reflective Ripple Stance, Stoked Flame Stance, and Tangled Forest Stance)",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "tian-xia-character-guide",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "remaster",
+      "tian-xia-character-guide"
+    ],
+    "sources": [
+      {
+        "name": "Tian Xia Character Guide",
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=272",
+        "page": 90
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "97F89D45-1ED6-5BAF-A115-9D1DEDB99FCC",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Spirit Warrior",
+    "slug": "spirit-warrior-tian-xia-character-guide-archetype-archetype-274",
+    "descr": "**Access** Origin in the continent covered by Tian Xia Character Guide.\n\n---\n\nCombine a favored weapon and unarmed techniques to channel spiritual energy.\n\n[Spirit Warrior Dedication](/feat/spirit-warrior-dedication-tian-xia-character-guide-feat-feat-7020)",
+    "data": {
+      "rarity": "uncommon",
+      "traits": [],
+      "level": 2,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "tian-xia-character-guide",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "remaster",
+      "tian-xia-character-guide"
+    ],
+    "sources": [
+      {
+        "name": "Tian Xia Character Guide",
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=274",
+        "page": 92
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "A2269431-B99E-5D67-B623-E08406DFAEBC",
     "kind": "Archetype",
     "system": "pf2e",

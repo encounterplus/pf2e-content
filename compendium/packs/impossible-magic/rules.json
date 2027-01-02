@@ -1,5 +1,42 @@
 [
   {
+    "id": "9B5534C5-6BCE-58CC-A7D5-C8287706AB3D",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Aberrant",
+    "slug": "aberrant-impossible-magic-eidolon-eidolon-14",
+    "descr": "**Tradition** Occult\n\n**Home Plane** The plane of dreams or the Universe\n\n---\n\n**Size** Medium or Small\n\n**Suggested Attacks** claw (slashing), jaws (piercing), tentacle (bludgeoning)\n\n**Eidolon Attributes** Con +2, Int +1, Wis +1, Cha -1\n\n**Skills** Athletics, Occultism\n\n**Senses** darkvision\n\n**Language** [Aklo](/language/aklo)\n\n**Speed** 25 feet\n\n---\n\n**Eidolon Abilities**\n\n- **Initial** Surprising Anatomy **Reaction**\n- **Symbiosis** Unfathomable Mind\n- **Transcendence** Maddening Whispers\n\n## Surprising Anatomy **Reaction**\n\n**Trigger** An enemy adjacent to your eidolon deals damage to your eidolon; **Effect** Your eidolon's form shifts horribly to retaliate against the attacker. Your eidolon makes a melee unarmed Strike against the triggering enemy.\n\n## Unfathomable Mind\n\nThose who try to touch your eidolon's mind find their own minds shattered. When your eidolon succeeds at a saving throw against a mental effect from a creature, that creature takes 4d6 mental damage with a basic Will save against your spell DC. A creature who fails this save is also [stupefied](/condition/stupefied-player-core) 1 (stupefied 2 on a critical failure). At 9th level and every 2 levels thereafter, the damage increases by 1d6.\n\n## Maddening Whispers\n\nYour aberrant eidolon utters terrible secrets about the true nature of the universe. They can cast [_unfathomable song_](/spell/unfathomable-song-player-core) once per day as an innate occult spell. Your eidolon can Sustain this spell as a free action if they spend at least one action Striding toward one of the targets.",
+    "data": {
+      "type": "other",
+      "category": "Summoner Eidolon",
+      "breadcrumbs": [],
+      "referenceUrl": "https://2e.aonprd.com/Eidolons.aspx?ID=14"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "impossible-magic",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "aberration",
+      "eidolon",
+      "impossible-magic",
+      "remaster",
+      "summoner-eidolon"
+    ],
+    "sources": [
+      {
+        "name": "Impossible Magic",
+        "url": "https://2e.aonprd.com/Eidolons.aspx?ID=14",
+        "page": 70
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "034A9301-A33B-5A77-A851-70ECD800496B",
     "kind": "Rule",
     "system": "pf2e",
@@ -384,6 +421,45 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
+    "id": "3EC121C3-8F93-5EE4-AE2A-FFE78BA0E800",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Binding Seal Rune",
+    "slug": "binding-seal-rune-impossible-magic",
+    "descr": "**Usage** drawn on a creature\n\n---\n\nThe creature takes a –20-foot status penalty to its land Speed and a –40-foot status penalty to all other Speeds as the rune attempts to bind the creature. If a creature's [fly Speed](/rule/fly-speed-rules-2350) is reduced to 0 this way, it can't take the [Fly](/action/fly-player-core) or [Arrest a Fall](/action/arrest-a-fall-player-core) actions.\n\n**Invocation**\n([incapacitation](/trait/incapacitation)) The ground in the rune-bearer's space and in a 10-foot [emanation](/rule/emanation-rules-2387) becomes [difficult terrain](/rule/difficult-terrain-rules-2366) permanently, and the rune-bearer must attempt a Fortitude saving throw as the earth around it attempts to surround and imprison it. The rune-bearer is then immune to your _binding seal_ runes for 24 hours.\n\n**Critical Success** The bearer is unaffected.\n\n**Success** The rune-bearer becomes slowed 1 for 1 round.\n\n**Failure** The rune-bearer becomes slowed 2 for 1 round.\n\n**Critical Failure** The bearer becomes restrained and blinded as it is trapped in a massive, compressed sphere of earth. While restrained, the bearer is also slowed 2. If the bearer is unable to [escape](/action/escape-player-core) the sphere within 3 rounds, it becomes petrified. Over the course of a year, the sphere forms a small hill around it, hiding its buried prisoner. At the top of the hill, a stone with the image of this rune remains. Counteracting the stone frees the prisoner.",
+    "data": {
+      "type": "other",
+      "category": "Runesmith Rune",
+      "breadcrumbs": [],
+      "referenceUrl": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=43"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "impossible-magic",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "divine",
+      "earth",
+      "impossible-magic",
+      "remaster",
+      "rune",
+      "runesmith",
+      "runesmith-rune"
+    ],
+    "sources": [
+      {
+        "name": "Impossible Magic",
+        "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=43",
+        "page": 61
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "E1C11F3D-3338-5874-831F-C98DB167D53F",
     "kind": "Rule",
     "system": "pf2e",
@@ -639,6 +715,45 @@
         "name": "Impossible Magic",
         "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=26",
         "page": 59
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "1975ED55-18A0-5303-9DDF-7A5A3EAA1300",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Demon",
+    "slug": "demon-impossible-magic-eidolon-eidolon-19",
+    "descr": "Choose a sin associated with your [demon](/trait/demon) eidolon. Its bond with a mortal prevents it from casting the [demonic pact](/ritual/demonic-pact-monster-core) ritual even if it learns it.\n\n**Tradition** Divine\n\n**Home Plane** The demonic home plane\n\n---\n\n**Size** Medium or Small\n\n**Suggested Attacks** claw (slashing), horn (piercing), jaws (piercing), tail (bludgeoning), tentacle (bludgeoning), wing (bludgeoning)\n\n**Eidolon Attributes** Con +3, Int +0, Wis -1, Cha +1\n\n**Skills** Intimidation, Religion\n\n**Senses** darkvision\n\n**Language** [Chthonian](/language/chthonian)\n\n**Speed** 25 feet\n\n---\n\n**Eidolon Abilities**\n\n- **Initial** Demonic Strikes\n- **Symbiosis** Visions of Sin **Two Actions**\n- **Transcendence** Blasphemous Decree\n\n## Demonic Strikes\n\nYour eidolon's attacks are corrupted by the demonic home plane and imbued with pure malice and shifting chaos. Your eidolon's unarmed Strikes gain the [unholy](/trait/unholy) trait and deal an additional 1 spirit damage to holy creatures and creatures with weakness to unholy. Additionally, choose one of your eidolon's unarmed attacks that deals physical damage; it gains your choice of [versatile](/trait/versatile) B, versatile P, or versatile S.\n\n## Visions of Sin **Two Actions**\n\n**Frequency** once per 10 minutes; **Effect** Your eidolon summons images of their sin into the mind of a target creature within 30 feet, tormenting and confusing the target. The target must attempt a Will save against your spell DC with the following effects. The effects last until the end of your next turn, but your eidolon can Sustain the effects to a maximum duration of 1 minute. If the target is unholy, it takes a –2 circumstance penalty to its save. Regardless of whether it succeeds, the target becomes temporarily immune for 1 day.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target can't use reactions.\n\n**Failure** The target is slowed 1 and can't use reactions.\n\n**Critical Failure** As failure, and the target is also confused for 1 round. The confusion can't be extended, but the other effects can.\n\n## Blasphemous Decree\n\nYour demon utters indescribable words writhing with their associated sin. They can cast [_divine decree_](/spell/divine-decree-player-core) once per day as a 9th-rank spell. You are unaffected by this decree. At 19th level, this becomes a 10th-rank _divine decree_ instead.",
+    "data": {
+      "type": "other",
+      "category": "Summoner Eidolon",
+      "breadcrumbs": [],
+      "referenceUrl": "https://2e.aonprd.com/Eidolons.aspx?ID=19"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "impossible-magic",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "demon",
+      "eidolon",
+      "fiend",
+      "impossible-magic",
+      "remaster",
+      "summoner-eidolon",
+      "unholy"
+    ],
+    "sources": [
+      {
+        "name": "Impossible Magic",
+        "url": "https://2e.aonprd.com/Eidolons.aspx?ID=19",
+        "page": 74
       }
     ],
     "modifiers": [],
@@ -978,6 +1093,43 @@
         "name": "Impossible Magic",
         "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=27",
         "page": 59
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "3593EADE-E5F2-5D28-8854-CD9748A09235",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Fey",
+    "slug": "fey-impossible-magic-eidolon-eidolon-22",
+    "descr": "**Tradition** Primal\n\n**Home Plane** The primordial plane of the fey\n\n---\n\n**Size** Small or Medium\n\n**Suggested Attacks** fist (bludgeoning), wing (bludgeoning), attacks shaped like a weapon\n\n**Eidolon Attributes** Con +0, Int +1, Wis -1, Cha +3\n\n**Skills** Deception, Nature\n\n**Senses** low-light vision\n\n**Language** [Fey](/language/fey)\n\n**Speed** 25 feet\n\n---\n\n**Eidolon Abilities**\n\n- **Initial** Fey Gift Spells\n- **Symbiosis** Fey Mischief\n- **Transcendence** Fey Chicanery\n\n## Fey Gift Spells\n\nYour eidolon expands your primal magic with illusion and mental magic, allowing both of you to wield the power of fey glamour. When you add spells to your repertoire, you can choose from the primal list as well as from spells that have the [illusion](/trait/illusion) or [mental](/trait/mental) traits that appear on the arcane spell list. As usual for when you add spells of a different tradition to your spell list, you're still a primal spellcaster, so all your spells are primal spells. Your eidolon gains the [Magical Understudy](/feat/magical-understudy-impossible-magic-feat-feat-9231) summoner feat, despite not meeting the prerequisite level, and can choose fey gift cantrips in addition to primal cantrips. As normal for a feat you are granted by name, you can't retrain Magical Understudy into another feat.\n\n## Fey Mischief\n\nYour eidolon's fey magic becomes more powerful and mischievous. Your eidolon gains the [Magical Adept](/feat/magical-adept-impossible-magic-feat-feat-9255) feat, despite not meeting the prerequisite level, and can choose from fey gift spells in addition to primal spells.\n\n## Fey Chicanery\n\nEver full of tricks, your fey eidolon twists magical protections into your shared life force, granting them a [_contingency_](/spell/contingency-player-core) in their back pocket for desperate situations. During your daily preparations, your eidolon can cast a _contingency_ spell. The 4th-rank spell they choose must come from the primal or fey gift list, and must either be common or be another spell you have access to.",
+    "data": {
+      "type": "other",
+      "category": "Summoner Eidolon",
+      "breadcrumbs": [],
+      "referenceUrl": "https://2e.aonprd.com/Eidolons.aspx?ID=22"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "impossible-magic",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "eidolon",
+      "fey",
+      "impossible-magic",
+      "remaster",
+      "summoner-eidolon"
+    ],
+    "sources": [
+      {
+        "name": "Impossible Magic",
+        "url": "https://2e.aonprd.com/Eidolons.aspx?ID=22",
+        "page": 75
       }
     ],
     "modifiers": [],
@@ -1897,6 +2049,44 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
+    "id": "AF56A1D3-9563-5A8C-A379-4CD1682CC547",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Psychopomp",
+    "slug": "psychopomp-impossible-magic-eidolon-eidolon-25",
+    "descr": "**Tradition** Divine\n\n**Home Plane** The plane where souls are judged\n\n---\n\n**Size** Medium\n\n**Suggested Attacks** beak (piercing), claw (slashing), fist (bludgeoning), jaws (piercing), unarmed attacks shaped like a weapon\n\n**Eidolon Attributes** Con +3, Int +0, Wis +1, Cha -1\n\n**Skills** Intimidation, Religion\n\n**Senses** darkvision\n\n**Language** [Requian](/language/requian)\n\n**Speed** 25 feet\n\n---\n\n**Eidolon Abilities**\n\n- **Initial** Shepherd’s Touch\n- **Symbiosis** Hidden Watcher\n- **Transcendence** Spirit Taker\n\n## Shepherd’s Touch\n\nYour eidolon's attacks possess a psychopomp's ability to harm the living and the dead. Your eidolon's unarmed Strikes affect incorporeal creatures as though etched with a _[ghost touch](/item/ghost-touch-gm-core)_ property rune and deal an extra 1 void damage to living creatures and an extra 1 vitality damage to undead.\n\n## Hidden Watcher\n\nYour eidolon can render both of you unseen. Once per hour, they can cast [_invisibility_](/spell/invisibility-player-core) as a divine innate spell targeting you, them, or both of you at once. If the spell targeted both of you, the spell ends for both of you if either of you uses a hostile action.\n\n## Spirit Taker\n\nYour eidolon is particularly capable when it comes to handling bodiless spirits and putting undead to their final rest. Your eidolon can see incorporeal creatures inside of solid objects and can attack them with Strikes without penalty; an incorporeal creature in a solid object that takes damage from your eidolon's Strike is expelled from the object to the nearest available space, moving closer to your eidolon if possible.\n\n Additionally, your eidolon can target or affect a creature projecting its consciousness (such as via project image) or possessing another creature, even if its body is elsewhere, though your eidolon must know about the possession or projection and choose to do so.\n\n Finally, the spirit of an undead destroyed by your eidolon's Strikes is sent directly to the plane where souls are judged for judgment; an undead with an ability to avoid such a fate automatically, such as a ghost's rejuvenation, can attempt a [counteract](/rule/counteracting-rules-3280) check against your spell DC to return via that ability as normal. In that case, the enemy uses its Will save modifier as its counteract modifier. When your eidolon destroys an undead (even if the undead later returns), they gain temporary Hit Points equal to your level that last for 1 minute.",
+    "data": {
+      "type": "other",
+      "category": "Summoner Eidolon",
+      "breadcrumbs": [],
+      "referenceUrl": "https://2e.aonprd.com/Eidolons.aspx?ID=25"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "impossible-magic",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "eidolon",
+      "impossible-magic",
+      "monitor",
+      "psychopomp",
+      "remaster",
+      "summoner-eidolon"
+    ],
+    "sources": [
+      {
+        "name": "Impossible Magic",
+        "url": "https://2e.aonprd.com/Eidolons.aspx?ID=25",
+        "page": 77
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "B74E7D9A-C4BE-57D4-B5D6-F8A6FE288A4C",
     "kind": "Rule",
     "system": "pf2e",
@@ -2122,6 +2312,44 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
+    "id": "3EF8D926-C6DE-5A48-93F5-5D005DCD7037",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Rune of Virtues",
+    "slug": "rune-of-virtues-impossible-magic",
+    "descr": "**Usage** drawn on an unoccupied square\n\n---\n\nWhen drawn, it creates a well of glowing energy that occupies the square it's drawn on and creates an aura of swirling, virtuous runes in a 30-foot [emanation](/rule/emanation-rules-2387). While in the aura, you or any of your allies gain a +1 status bonus to AC against magic, a +1 status bonus to saving throws against magic, and [resistance](/rule/resistance-rules-2318) 10 to damage from magical effects.\n\n**Invocation**\n([healing](/trait/healing), [vitality](/trait/vitality)) The well explodes outward with invigorating force. The well heals any number of creatures in its area for a total of 70 Hit Points divided as you choose, and you and each of your allies in the area gain a +20-foot status bonus to your Speeds and are [quickened](/condition/quickened-player-core) for 1 round. The extra action from quickened can be used only to [Stride](/action/stride-player-core) or [Strike](/action/strike-player-core).",
+    "data": {
+      "type": "other",
+      "category": "Runesmith Rune",
+      "breadcrumbs": [],
+      "referenceUrl": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=44"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "impossible-magic",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "impossible-magic",
+      "magical",
+      "remaster",
+      "rune",
+      "runesmith",
+      "runesmith-rune"
+    ],
+    "sources": [
+      {
+        "name": "Impossible Magic",
+        "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=44",
+        "page": 61
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "97509CB5-F163-5659-8F84-1C7416382335",
     "kind": "Rule",
     "system": "pf2e",
@@ -2190,6 +2418,42 @@
       {
         "name": "Impossible Magic",
         "url": "https://2e.aonprd.com/ArcaneSchools.aspx?ID=31",
+        "page": 108
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "6F0FC089-1FD8-56E4-A13B-9E6011E1D5C9",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "School of Demiplanes",
+    "slug": "school-of-demiplanes-impossible-magic",
+    "descr": "**Curriculum**\n- Cantrips:\n[Phase Bolt](/spell/phase-bolt-dark-archive), [Warp Step](/spell/warp-step-dark-archive)\n- 1st:\n[Alarm](/spell/alarm-player-core), [Pet Cache](/spell/pet-cache-player-core), [Thoughtful Gift](/spell/thoughtful-gift-player-core-2)\n- 2nd:\n[Dimensional Drop](/spell/dimensional-drop-impossible-magic-spell-spell-2676), [Vanish Weapon](/spell/vanish-weapon-impossible-magic-spell-spell-2857)\n- 3rd:\n[Cozy Cabin](/spell/cozy-cabin-player-core), [Far Reach](/spell/far-reach-impossible-magic-spell-spell-2698)\n- 4th:\n[Flicker](/spell/flicker-player-core), [Liminal Doorway](/spell/liminal-doorway-player-core)\n- 5th:\n[Banishment](/spell/banishment-player-core), [Space Fold Gate](/spell/space-fold-gate-impossible-magic-spell-spell-2822)\n- 6th:\n[Collective Transposition](/spell/collective-transposition-player-core-2), [Proximal Shift](/spell/proximal-shift-impossible-magic-spell-spell-2794)\n- 7th:\n[Interplanar Teleport](/spell/interplanar-teleport-player-core), [Planar Palace](/spell/planar-palace-player-core)\n- 8th:\n[Quandary](/spell/quandary-player-core), [Stars of Another Sky](/spell/stars-of-another-sky-impossible-magic-spell-spell-2828)\n- 9th:\n[Resplendent Mansion](/spell/resplendent-mansion-player-core-2)\n\n**School Spells**\n- Initial: [Extradimensional Cover](/spell/extradimensional-cover-impossible-magic-spell-spell-2924)\n- Advanced: [Unbounded Sphere](/spell/unbounded-sphere-impossible-magic-spell-spell-2925)",
+    "data": {
+      "type": "other",
+      "category": "Wizard Arcane School",
+      "breadcrumbs": [],
+      "referenceUrl": "https://2e.aonprd.com/ArcaneSchools.aspx?ID=33"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "impossible-magic",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "arcane-school",
+      "impossible-magic",
+      "remaster",
+      "wizard-arcane-school"
+    ],
+    "sources": [
+      {
+        "name": "Impossible Magic",
+        "url": "https://2e.aonprd.com/ArcaneSchools.aspx?ID=33",
         "page": 108
       }
     ],

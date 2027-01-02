@@ -36,6 +36,42 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
+    "id": "B16131B6-7D17-5E07-B643-3EB1117DEEF8",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Mask Priest",
+    "slug": "mask-priest-divine-mysteries",
+    "descr": "**Dedication** [Mask Priest Dedication](/feat/mask-priest-dedication-divine-mysteries)\n\n**Equipment** [Priest's Ritual Mask](/item/priest-s-ritual-mask-divine-mysteries)\n\n**Related feats**\n- 6 · [Perfect Truths](/feat/perfect-truths-divine-mysteries-feat-feat-7567)\n- 10 · [Mask of The 12th Step](/feat/mask-of-the-12th-step-divine-mysteries-feat-feat-7568)\n- 14 · [Mask of The 15th Step](/feat/mask-of-the-15th-step-divine-mysteries-feat-feat-7569)\n- 20 · [Living God](/feat/living-god-divine-mysteries-feat-feat-7570)",
+    "data": {
+      "rarity": "uncommon",
+      "traits": [],
+      "level": 2,
+      "prerequisites": "Trained in Crafting; Trained in Deception",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "divine-mysteries",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "divine-mysteries",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Divine Mysteries",
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=307",
+        "page": 290
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "03E096F6-2F86-5F39-BBEB-A638A56BDF09",
     "kind": "Archetype",
     "system": "pf2e",
@@ -65,6 +101,150 @@
         "name": "Divine Mysteries",
         "url": "https://2e.aonprd.com/Archetypes.aspx?ID=305",
         "page": 279
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "72838849-0AA5-5039-937B-FAC7464853B6",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Palatine Detective",
+    "slug": "palatine-detective-divine-mysteries-archetype-archetype-306",
+    "descr": "**Class archetype** You must be an investigator affiliated with the order identified on p. 288. Use the [esoterica](/rule/esoterica-divine-mysteries-methodology-methodology-9) methodology in place of the usual methodology choices and take this dedication as your 2nd-level class feat.\n\n**Dedication** [Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)",
+    "data": {
+      "rarity": "uncommon",
+      "traits": [],
+      "level": 2,
+      "prerequisites": "investigator",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "divine-mysteries",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "divine-mysteries",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Divine Mysteries",
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=306",
+        "page": 288
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "C59BC81E-8D0F-528B-BFD8-3BDA206B1BA3",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Spirit Emissary",
+    "slug": "spirit-emissary-divine-mysteries",
+    "descr": "**Access** Followers of the specified spirit tradition have access to this feat.\n\n**Dedication** [Spirit Emissary Dedication](/feat/spirit-emissary-dedication-divine-mysteries)\n\n**Related feats**\n- 4 · [Emissary Familiar](/feat/emissary-familiar-divine-mysteries-feat-feat-7572)\n- 6 · [Domain Spirit](/feat/domain-spirit-divine-mysteries-feat-feat-7573)\n- 8 · [Kaleidoscopic Entreaty](/feat/kaleidoscopic-entreaty-divine-mysteries-feat-feat-7574)\n- 8 · [Spirit Tradition Devotion](/feat/spirit-tradition-devotion-divine-mysteries)\n- 10 · [Advanced Domain Spirit](/feat/advanced-domain-spirit-divine-mysteries-feat-feat-7576)\n- 12 · [Consult the Spirits (Spirit Emissary)](/feat/consult-the-spirits-spirit-emissary-divine-mysteries)\n- 12 · [Manifold Conduit](/feat/manifold-conduit-divine-mysteries-feat-feat-7578)\n- 16 · [Spirit Tradition Adept](/feat/spirit-tradition-adept-divine-mysteries)\n- 18 · [Embolded With Glorious Purpose](/feat/embolded-with-glorious-purpose-divine-mysteries-feat-feat-7580)",
+    "data": {
+      "rarity": "uncommon",
+      "traits": [],
+      "level": 2,
+      "prerequisites": "Trained in Diplomacy; Trained in Religion",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "divine-mysteries",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "divine-mysteries",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Divine Mysteries",
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=308",
+        "page": 292
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "C918575E-0168-53BA-86DC-1F6075C904E9",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Spirit Invoker",
+    "slug": "spirit-invoker-divine-mysteries",
+    "descr": "**Access** Followers of the specified spirit tradition have access to this feat.\n\n**Dedication** [Spirit Invoker Dedication](/feat/spirit-invoker-dedication-divine-mysteries)\n\n**Related feats**\n- 4 · [Invoke Offense](/feat/invoke-offense-divine-mysteries-feat-feat-7582)\n- 6 · [Leverage Anguish](/feat/leverage-anguish-divine-mysteries-feat-feat-7583)\n- 8 · [Invoke Defense](/feat/invoke-defense-divine-mysteries-feat-feat-7584)\n- 10 · [Defy Sorrow](/feat/defy-sorrow-divine-mysteries-feat-feat-7585)\n- 12 · [Invoke Movement](/feat/invoke-movement-divine-mysteries-feat-feat-7586)\n- 16 · [One with the Spirits](/feat/one-with-the-spirits-divine-mysteries-feat-feat-7587)",
+    "data": {
+      "rarity": "uncommon",
+      "traits": [],
+      "level": 2,
+      "prerequisites": "Trained in Athletics; Trained in Religion",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "divine-mysteries",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "divine-mysteries",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Divine Mysteries",
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=309",
+        "page": 294
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "187CACB4-FC5A-5CD1-A3CE-37543F3CE792",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Spirit Involutionist",
+    "slug": "spirit-involutionist-divine-mysteries",
+    "descr": "**Access** Followers of the specified spirit tradition have access to this feat.\n\n**Dedication** [Spirit Involutionist Dedication](/feat/spirit-involutionist-dedication-divine-mysteries)\n\n**Related feats**\n- 4 · [Basic Spirit Tradition Spellcasting](/feat/basic-spirit-tradition-spellcasting-divine-mysteries)\n- 4 · [Spirit Companion](/feat/spirit-companion-divine-mysteries-feat-feat-7590)\n- 12 · [Expert Spirit Tradition Spellcasting](/feat/expert-spirit-tradition-spellcasting-divine-mysteries)\n- 14 · [Specialized Spirit Companion](/feat/specialized-spirit-companion-divine-mysteries-feat-feat-7592)\n- 18 · [Master Spirit Tradition Spellcasting](/feat/master-spirit-tradition-spellcasting-divine-mysteries)",
+    "data": {
+      "rarity": "uncommon",
+      "traits": [],
+      "level": 2,
+      "prerequisites": "Trained in Nature; Trained in Religion",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "divine-mysteries",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "divine-mysteries",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Divine Mysteries",
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=310",
+        "page": 295
       }
     ],
     "modifiers": [],

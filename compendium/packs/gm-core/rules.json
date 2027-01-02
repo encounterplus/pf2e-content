@@ -45,6 +45,90 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "0112AB5F-BE22-55BA-BB0C-3FBF04D6D5C2",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "A Welcoming Environment",
+    "slug": "a-welcoming-environment-rules-2469",
+    "type": "other",
+    "descr": "Before play, invite everyone to share what helps them participate and what could get in the way. Agree on table expectations, give each player time to contribute and check in when someone seems uncomfortable. Adjust the game or take a break if needed.",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [
+        "Chapter 1: Running the Game"
+      ],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=2469"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "chapter-1-running-the-game",
+      "gm-core",
+      "other",
+      "remaster",
+      "rule"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 6,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=2469"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "C568E41A-72E5-5228-858D-1EBBD08E62E2",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Access Entries",
+    "slug": "access-entries-rules-2534",
+    "type": "other",
+    "descr": "A character who meets an **Access** entry may select that [uncommon](/trait/uncommon) option as freely as a common one. Access often reflects background, such as membership in a school or training in a particular place.\n\n**Access is not a prerequisite.** The GM can adapt access to the campaign without changing the way the option functions. The character must still meet all listed prerequisites. See [Rarity](/rule/rarity-rules-2530).",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [
+        "Chapter 1: Running the Game",
+        "Special Considerations",
+        "Rarity",
+        "Different Contexts"
+      ],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=2534"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "chapter-1-running-the-game",
+      "different-contexts",
+      "gm-core",
+      "other",
+      "rarity",
+      "remaster",
+      "rule",
+      "special-considerations"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 23,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=2534"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "881A5567-6402-59AE-B710-36880BABF5E6",
     "kind": "Rule",
     "system": "pf2e",
@@ -4299,6 +4383,42 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "50D0660F-F047-51A6-AD5B-756A9F372E7C",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Calendar Example",
+    "slug": "calendar-example-gm-core",
+    "type": "other",
+    "descr": "**Example setting calendar** A day lasts about 24 hours. A week has 7 days and a year spans 52 weeks. Every fourth year adds a leap day to the second month. Use the campaign’s own calendar when it differs.",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=2989"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "gm-core",
+      "other",
+      "remaster",
+      "rule"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 143,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=2989"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "B564E55A-6432-53B3-95EA-4443BF44570C",
     "kind": "Rule",
     "system": "pf2e",
@@ -7023,6 +7143,47 @@
         "name": "GM Core",
         "page": 253,
         "url": "https://2e.aonprd.com/Rules.aspx?ID=3191"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "60C9F844-F22B-548C-BF40-C8F207BE4FDB",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Creating an Artifact",
+    "slug": "creating-an-artifact-rules-3233",
+    "type": "other",
+    "descr": "Start with what the artifact should let the characters do. Design its powers around those moments. It can exceed normal item design limits and have several related abilities, but otherwise functions as an item.\n\n**Traits and level** Give it the [artifact](/trait/artifact) trait and either [unique](/trait/unique) for a single creation or [rare](/trait/rare) for multiple copies. Apply other traits normally. Artifacts are usually level 20 or higher; consider the creator’s power when setting the level.\n\n**Balance** Favor exceptional power in a narrow situation over an answer to every encounter. When the party is much lower level, consider lowering attack modifiers, DCs and offensive spell ranks, especially for at-will powers. Using the wielder’s spell DC instead of a fixed DC can keep the effect viable across levels.",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [
+        "Chapter 5: Treasure Trove",
+        "Artifacts"
+      ],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=3233"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "artifacts",
+      "chapter-5-treasure-trove",
+      "gm-core",
+      "other",
+      "remaster",
+      "rule"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 300,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=3233"
       }
     ],
     "modifiers": [],
@@ -11158,6 +11319,51 @@
         "name": "GM Core",
         "page": 11,
         "url": "https://2e.aonprd.com/Rules.aspx?ID=2485"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "EC3D27E3-7799-5C36-9CDA-DEDFEA3D50DB",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "False Information",
+    "slug": "false-information-rules-2488",
+    "type": "other",
+    "descr": "On a critical failure to [Recall Knowledge](/action/recall-knowledge-player-core), the GM can give a plausible but mistaken answer. Keep it close enough to the truth that the error is believable.\n\nPrefer a mistake with an immediate consequence that the group can recognize and correct. For example, a character could misidentify a guild’s badge and address a courier as an officer. Avoid an answer that diverts the adventure or causes a lasting setback.",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [
+        "Chapter 1: Running the Game",
+        "Running a Session",
+        "Stakes and Consequences",
+        "Improvisation"
+      ],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=2488"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "chapter-1-running-the-game",
+      "gm-core",
+      "improvisation",
+      "other",
+      "remaster",
+      "rule",
+      "running-a-session",
+      "stakes-and-consequences"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 12,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=2488"
       }
     ],
     "modifiers": [],
@@ -18459,6 +18665,45 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "876EDB9A-23D0-5972-BA43-57275DC00BAB",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Nations",
+    "slug": "nations-rules-2996",
+    "type": "other",
+    "descr": "When preparing a nation, identify its government, capital, population, languages, religions and exports. Note enemies, internal factions and threats. Use those details to decide who might aid visiting characters, what languages they encounter and what obligations could follow a character from home.",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [
+        "Calendar Example"
+      ],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=2996"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "chapter-3-age-of-lost-omens",
+      "gm-core",
+      "other",
+      "remaster",
+      "rule"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 166,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=2996"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "A3545A2B-331B-5966-9353-ADFA350F2492",
     "kind": "Rule",
     "system": "pf2e",
@@ -18759,6 +19004,47 @@
         "name": "GM Core",
         "page": 74,
         "url": "https://2e.aonprd.com/Rules.aspx?ID=2711"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "EC8F6CA9-5BE6-532B-AE66-11FCAC5BEB2F",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Objectionable Content",
+    "slug": "objectionable-content-rules-2470",
+    "type": "other",
+    "descr": "Discuss boundaries before the campaign starts. Ask which subjects should stay out of play and which may occur offscreen. Give players a way to pause or redirect a scene without requiring an explanation. Revisit the agreement as the game develops.",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [
+        "Chapter 1: Running the Game",
+        "A Welcoming Environment"
+      ],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=2470"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "a-welcoming-environment",
+      "chapter-1-running-the-game",
+      "gm-core",
+      "other",
+      "remaster",
+      "rule"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 7,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=2470"
       }
     ],
     "modifiers": [],
@@ -20082,6 +20368,47 @@
         "name": "GM Core",
         "page": 71,
         "url": "https://2e.aonprd.com/Rules.aspx?ID=2701"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "9D466E90-F1BC-5AD7-A32D-E24819843934",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Planar Essence Traits",
+    "slug": "planar-essence-traits-rules-3020",
+    "type": "other",
+    "descr": "A plane’s essence affects travel, survival and sometimes magic. See [Planar Traits](/rule/planar-traits-rules-3015) and [Environmental Damage](/rule/environmental-damage-rules-2769).\n\n**Air** Open air is usually breathable, but watch for turbulence or clouds of poisonous or corrosive gas. Solid ground is scarce, which can hinder earth creatures.\n\n**Earth** Arriving in solid matter risks suffocation. Creatures without a burrow Speed must dig toward a cavity with air. Even large passages can restrict air creatures.\n\n**Fire** Unprotected flammable materials ignite almost immediately. Burning clothing typically deals 1d6 persistent fire damage. At the end of each round, extraplanar creatures take moderate environmental fire damage; this can be minor in sheltered areas or major or massive in intense heat.\n\n**Metal** Shifting metal often leaves air pockets, but a creature trapped in solid metal risks suffocation if it cannot pass through the metal. Unstable ground and lack of soil hinder wood creatures.\n\n**Water** Visitors unable to breathe water need air pockets to avoid drowning. [Aquatic combat](/rule/aquatic-combat-rules-2438) usually applies, including restrictions on spells and actions with the [fire](/trait/fire) trait. At the end of each round, a creature with weakness to water takes damage equal to twice that weakness.\n\n**Wood** Interwoven plants generally present no inherent danger to visitors.\n\n**Shadow** Illumination is murky. On the plane of shadow itself, halve the radius of light sources and the areas of spells with the [light](/trait/light) trait.\n\n**Void** At the end of each round, living creatures take minor environmental void damage, increasing to moderate or major in stronger areas. The damage has the [death](/trait/death) trait. A living creature killed when it drops to 0 HP from this damage crumbles to ash and can become a [wraith](/creature/wraith-monster-core).\n\n**Vitality** At the end of each round, undead take minor environmental vitality damage, increasing to moderate or major in stronger areas. Living creatures regain the same amount of HP each round. Excess healing becomes [temporary HP](/rule/temporary-hit-points-rules-2321). These temporary HP stack with each other and last until the creature leaves the plane. If this pool exceeds the creature’s maximum HP, the creature explodes in a burst of vitality.",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [
+        "The Planes",
+        "Planar Traits"
+      ],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=3020"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "gm-core",
+      "other",
+      "planar-traits",
+      "remaster",
+      "rule",
+      "the-planes"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 173,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=3020"
       }
     ],
     "modifiers": [],
@@ -25392,6 +25719,49 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "2C4A188B-3A7E-52FE-B6BA-8B777D6D3C0F",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Settlement Benefits and Attitudes",
+    "slug": "settlement-benefits-and-attitudes-gm-core",
+    "type": "other",
+    "descr": "**Two independent settlement examples**\n\n**Pirate port** Illegal goods are easier to buy or sell. NPCs begin one attitude step worse than usual toward characters openly displaying law enforcement insignia, the religious symbols of law-enforcing deities, or allegiance to a nation known for pursuing pirates.\n\n**Adventuring supply town** Its market sells consumables through level 10. This local exception does not change normal settlement availability elsewhere.",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [
+        "Calendar Example",
+        "Settlements",
+        "Settlement Stat Block"
+      ],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=3013"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "chapter-3-age-of-lost-omens",
+      "gm-core",
+      "other",
+      "remaster",
+      "rule",
+      "settlement-stat-block",
+      "settlements"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 171,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=3013"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "AF965073-F81D-5BB2-AA62-F7DD8036A066",
     "kind": "Rule",
     "system": "pf2e",
@@ -25903,7 +26273,7 @@
     "name": "Size and Traits",
     "slug": "size-and-traits-rules-2880",
     "type": "other",
-    "descr": "Fill out the trait line of your creature's stat block. Creatures can be whatever size you need them to be, though you seldom find Large creatures below 1st level, Huge creatures below 5th level, or Gargantuan creatures below 10th level. Generally, you don't automatically adjust statistics for size, except to Strength modifiers for Large and bigger creatures, which you'll find in the following [Attribute Modifiers](/rule/attribute-modifiers-rules-2881) section.\n\nYour creature will almost certainly have one of the following traits to define its type: [aberration](/trait/aberration), [animal](/trait/animal), [astral](/trait/astral), [beast](/trait/beast), celestial, [construct](/trait/construct), [dragon](/trait/dragon), [elemental](/trait/elemental), [ethereal](/trait/ethereal), fey, fiend, [fungus](/trait/fungus), [giant](/trait/giant), [humanoid](/trait/humanoid), monitor, [ooze](/trait/ooze), [plant](/trait/plant), or [undead](/trait/undead). If you're making a creature from an existing category of a type, such as demon, it also has that category as a trait. Creatures with a close affinity to elements—[air](/trait/air), [earth](/trait/earth), [fire](/trait/fire), [metal](/trait/metal), [water](/trait/water) and [wood](/trait/wood)—or types of energy—like [acid](/trait/acid), [cold](/trait/cold), and [electricity](/trait/electricity)—have those traits.\n\nSome abilities that are typical of creatures with the traits listed here can be found in [Trait Abilities](/rule/trait-abilities-rules-2918). As with the other steps, looking at similar creatures will give you an idea of what traits to use.\n\nAdd any traits that have detailed rules attached to them, like [amphibious](/trait/amphibious), [aquatic](/trait/aquatic), [incorporeal](/trait/incorporeal), [mindless](/trait/mindless), and [swarm](/trait/swarm). You can add traits related to the creature category, such as [dinosaur](/trait/dinosaur) or [werecreature](/trait/werecreature), but most of these traits are pretty self-evident in play. If at any point you realize during play that you didn't add a trait the creature really should have, you can usually apply it retroactively.",
+    "descr": "Fill out the trait line of your creature's stat block. Creatures can be whatever size you need them to be, though you seldom find Large creatures below 1st level, Huge creatures below 5th level, or Gargantuan creatures below 10th level. Generally, you don't automatically adjust statistics for size, except to Strength modifiers for Large and bigger creatures, which you'll find in the following [Attribute Modifiers](/rule/attribute-modifiers-rules-2881) section.\n\nYour creature will almost certainly have one of the following traits to define its type: [aberration](/trait/aberration), [animal](/trait/animal), [astral](/trait/astral), [beast](/trait/beast), [celestial](/trait/celestial), [construct](/trait/construct), [dragon](/trait/dragon), [elemental](/trait/elemental), [ethereal](/trait/ethereal), [fey](/trait/fey), [fiend](/trait/fiend), [fungus](/trait/fungus), [giant](/trait/giant), [humanoid](/trait/humanoid), [monitor](/trait/monitor), [ooze](/trait/ooze), [plant](/trait/plant), or [undead](/trait/undead). If you're making a creature from an existing category of a type, such as [demon](/trait/demon), it also has that category as a trait. Creatures with a close affinity to elements—[air](/trait/air), [earth](/trait/earth), [fire](/trait/fire), [metal](/trait/metal), [water](/trait/water) and [wood](/trait/wood)—or types of energy—like [acid](/trait/acid), [cold](/trait/cold), and [electricity](/trait/electricity)—have those traits.\n\nSome abilities that are typical of creatures with the traits listed here can be found in [Trait Abilities](/rule/trait-abilities-rules-2918). As with the other steps, looking at similar creatures will give you an idea of what traits to use.\n\nAdd any traits that have detailed rules attached to them, like [amphibious](/trait/amphibious), [aquatic](/trait/aquatic), [incorporeal](/trait/incorporeal), [mindless](/trait/mindless), and [swarm](/trait/swarm). You can add traits related to the creature category, such as [dinosaur](/trait/dinosaur) or [werecreature](/trait/werecreature), but most of these traits are pretty self-evident in play. If at any point you realize during play that you didn't add a trait the creature really should have, you can usually apply it retroactively.",
     "data": {
       "type": "other",
       "breadcrumbs": [
@@ -29351,6 +29721,45 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "F9599A18-E198-5283-B1A6-3CE6C529A525",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "The Game Master",
+    "slug": "the-game-master-rules-2461",
+    "type": "other",
+    "descr": "Prepare the situations the characters face, portray the other inhabitants of the world and explain what the characters perceive. Ask the players how they respond. Adjudicate uncertain outcomes using the rules, describe the consequences and return the choice to the players.",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [
+        "Introduction"
+      ],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=2461"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "gm-core",
+      "introduction",
+      "other",
+      "remaster",
+      "rule"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 4,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=2461"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "50515EC9-03AD-5B4A-90CD-FEE6D522695C",
     "kind": "Rule",
     "system": "pf2e",
@@ -29905,7 +30314,7 @@
     "name": "Time Traits",
     "slug": "time-traits-rules-3018",
     "type": "other",
-    "descr": "Time flows differently on many planes.\n\n**Normal:** Time passes the same way it does in the Universe. One hour on a plane with normal time equals 1 hour in the Universe.\n\n**Erratic:** Time slows down and speeds up, so an individual might lose or gain time as they move between planes. When a creature moves from a plane with erratic time to one with normal time, roll a DC 11 flat check. Creatures that leave an erratic time plane together share the same result.\n**Success** Time passed normally on the erratic time plane.\n**Failure** For each hour spent on the erratic time plane, 1 day passed on the normal time plane.\n**Critical Failure** For each round spent on the erratic time plane, 1 day passed on the normal time plane.\n\n**Flowing:** The flow of time is consistently faster or slower. A creature might travel to one of these planes, spend a year there, and find that only an hour passed in the Universe; alternatively, they might spend a minute on this plane and find out an hour passed in the Universe.\n\n**Timeless:** Time still passes, but the effects of time are diminished. Creatures on these planes don't feel hunger, thirst, or the effects of aging or natural healing. The effects of poison, diseases, and other kinds of healing might also be diminished on certain timeless planes. Spell energy and other effects still dissipate, so the durations of spells and other effects function as normal. The danger of this trait is that when a creature leaves a timeless plane and enters a plane with another time trait, the effects of hunger, thirst, aging, and other effects slowed or arrested by the [timeless](/trait/timeless) trait occur retroactively in the instant of transition, possibly causing the creature to immediately starve or die of old age.",
+    "descr": "Time flows differently on many planes.\n\n**Normal:** Time passes the same way it does in the Universe. One hour on a plane with normal time equals 1 hour in the Universe.\n\n**Erratic:** Time slows down and speeds up, so an individual might lose or gain time as they move between planes. When a creature moves from a plane with erratic time to one with normal time, roll a DC 11 flat check. Creatures that leave an erratic time plane together share the same result.\n**Success** Time passed normally on the erratic time plane.\n**Failure** For each hour spent on the erratic time plane, 1 day passed on the normal time plane.\n**Critical Failure** For each round spent on the erratic time plane, 1 day passed on the normal time plane.\n\n**Flowing:** The flow of time is consistently faster or slower. A creature might travel to one of these planes, spend a year there, and find that only an hour passed in the Universe; alternatively, they might spend a minute on this plane and find out an hour passed in the Universe.\n\n**Timeless:** Time still passes, but the effects of time are diminished. Creatures on these planes don't feel hunger, thirst, or the effects of aging or natural healing. The effects of poison, diseases, and other kinds of healing might also be diminished on certain timeless planes. Spell energy and other effects still dissipate, so the durations of spells and other effects function as normal. The danger of this trait is that when a creature leaves a timeless plane and enters a plane with another [time](/trait/time) trait, the effects of hunger, thirst, aging, and other effects slowed or arrested by the [timeless](/trait/timeless) trait occur retroactively in the instant of transition, possibly causing the creature to immediately starve or die of old age.",
     "data": {
       "type": "other",
       "breadcrumbs": [

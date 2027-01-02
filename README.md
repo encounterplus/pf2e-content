@@ -16,7 +16,7 @@ heritages, backgrounds, classes, archetypes, feats, spells, rituals, items,
 creatures, hazards, vehicles, domains, languages and reference tables, along
 with the GM Operations Center and Encounter XP Planner.
 
-The public packs contain 16,374 rules records. The installer adds the XP
+The public packs contain 17,402 rules records. The installer adds the XP
 Planner and 64 Operations Center pages. The [review scope](LEGAL-REVIEW.md)
 explains the exclusions, including the named deity catalog.
 The game system still supports custom deities and character deity fields.

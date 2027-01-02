@@ -160,6 +160,87 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "1A2F7455-13EC-5CAB-917C-C4A35D5D3375",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Beseech the Magic Herald",
+    "slug": "beseech-the-magic-herald-war-of-immortals",
+    "descr": "You conjure a Medium herald with Speed 40 feet and fly Speed 60 feet.\n\n**Arrive** (sonic) *Storm's Unbridled Destruction* the herald arrives with a flash of light and a cacophonous crash of colliding magic. All enemies in a 60-foot emanation take 8d12 sonic damage with a basic Reflex save. A creature that critically fails is additionally [Deafened](/condition/deafened-player-core) for 10 minutes.\n\n**Depart** (electricity, healing) *Flash of Brilliance* the herald fires a powerful arcane blast at one target within 100 feet, dealing 5d12 electricity damage with a basic Reflex save, and a powerful divine blast at one ally, healing 5d12 Hit Points. Then, the herald asks for payment in the form of a fond memory. If you pay this cost, you lose this memory, the herald gains this memory, and the herald whispers a secret into your mind; you can immediately [Recall Knowledge](/action/recall-knowledge-player-core) on any subject at mythic proficiency.",
+    "data": {
+      "rank": 9,
+      "rarity": "rare",
+      "traits": [
+        "concentrate",
+        "incarnate",
+        "manipulate",
+        "mythic"
+      ],
+      "cost": "",
+      "cast": "3",
+      "range": "100 feet",
+      "targets": "",
+      "requirements": "",
+      "traditions": [
+        "arcane",
+        "divine",
+        "occult",
+        "primal"
+      ],
+      "traditionsText": "Arcane, Divine, Occult, Primal",
+      "type": "spell",
+      "castActions": [
+        "three"
+      ],
+      "actions": "three",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "incarnate",
+          "slug": "incarnate"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "mythic",
+          "slug": "mythic"
+        }
+      ],
+      "durationText": "until the end of your next turn",
+      "duration": 1,
+      "durationType": "sourceEndNextTurn",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "war-of-immortals",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "concentrate",
+      "incarnate",
+      "manipulate",
+      "mythic",
+      "remaster",
+      "war-of-immortals"
+    ],
+    "sources": [
+      {
+        "name": "War of Immortals",
+        "page": 154,
+        "url": "https://2e.aonprd.com/MythicSpells.aspx?ID=2153"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "213CC489-4356-5D7E-8014-044C7A175914",
     "kind": "Spell",
     "system": "pf2e",
@@ -1737,6 +1818,85 @@
       {
         "name": "War of Immortals",
         "page": 18
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "EEE8FEEF-7EAB-5441-853C-D8325EBC20C3",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Summon the Planar Behemoth",
+    "slug": "summon-the-planar-behemoth-war-of-immortals",
+    "descr": "You summon a Gargantuan behemoth with Speed 200 feet.\n\n**Arrive** *(force) Devastating Displacement* Using hidden magics and long-lost techniques, you conjure an immense gate to its home plane, compelling the behemoth to step through. The behemoth arrives in a 60-foot burst. Each creature in the area takes 8d10 force damage (basic Reflex save). On a failure, the creature is also pushed 60 feet away from the behemoth.\n\n**Depart** *Annihilating Trample* The behemoth summons another enormous gate to its home plane 200 feet in front of it. The behemoth then rages forward through the gate, crushing everything in its path, before closing the gate behind it and disappearing. The behemoth creates an 80-foot-wide path of devastation that extends 200 feet. Each creature and vehicle in the area takes 8d8 bludgeoning damage (basic Fortitude save). A creature or vehicle reduced to 0 Hit Points is smashed into fine powder; its gear, passengers, and cargo remain. An unattended object in the area is destroyed unless it succeeds at a Fortitude save, regardless of Hardness, or unless it's an artifact or similarly hard to destroy. This trample automatically destroys any force effect, such as a [wall of force](/spell/wall-of-force-player-core).",
+    "data": {
+      "rank": 10,
+      "rarity": "rare",
+      "traits": [
+        "concentrate",
+        "incarnate",
+        "manipulate",
+        "mythic"
+      ],
+      "cost": "",
+      "cast": "3",
+      "range": "500 feet",
+      "targets": "",
+      "requirements": "",
+      "traditions": [
+        "arcane",
+        "occult"
+      ],
+      "traditionsText": "Arcane, Occult",
+      "type": "spell",
+      "castActions": [
+        "three"
+      ],
+      "actions": "three",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "incarnate",
+          "slug": "incarnate"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "mythic",
+          "slug": "mythic"
+        }
+      ],
+      "durationText": "until the end of your next turn",
+      "duration": 1,
+      "durationType": "sourceEndNextTurn",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "war-of-immortals",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "concentrate",
+      "incarnate",
+      "manipulate",
+      "mythic",
+      "remaster",
+      "war-of-immortals"
+    ],
+    "sources": [
+      {
+        "name": "War of Immortals",
+        "page": 157,
+        "url": "https://2e.aonprd.com/MythicSpells.aspx?ID=2162"
       }
     ],
     "modifiers": [],

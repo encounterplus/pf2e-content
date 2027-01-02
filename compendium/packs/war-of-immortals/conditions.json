@@ -957,6 +957,40 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "04C83882-8BAB-5A4A-ACCB-41B71738F328",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Embody the Storm",
+    "slug": "effect-embody-the-storm-war-of-immortals",
+    "descr": "Granted by [Storm Scalecloak](/item/storm-scalecloak-war-of-immortals)\n\nSpend a Mythic Point; a nimbus of crackling electricity surrounds you for 1 minute. You gain a +4 status bonus to AC against ranged projectiles that are at least partly made of metal. If a foe attempts to Strike you with an unarmed attack or melee attack with a weapon at least partly made of metal, that creature takes 3d10 electricity damage (basic Reflex DC 40 save).",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "war-of-immortals",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "war-of-immortals"
+    ],
+    "sources": [
+      {
+        "name": "War of Immortals",
+        "page": 151
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "4290EF86-8E3D-52B2-A4B2-1315A22AC91F",
     "kind": "StatusEffect",
     "system": "pf2e",
@@ -1280,6 +1314,40 @@
     "sources": [
       {
         "name": "War of Immortals"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "FEEB4969-E4C6-55F0-AB7A-1C234A1F4B46",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Living Epic",
+    "slug": "effect-living-epic-war-of-immortals",
+    "descr": "Granted by [Living Epic](/feat/living-epic-war-of-immortals)\n\nHowever, if a stranger speaks your name, you return to life with full Hit Points and you gain a +1 status bonus to attack rolls, Perception, saving throws, and skill checks for 1 week.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 7,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "war-of-immortals",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "war-of-immortals"
+    ],
+    "sources": [
+      {
+        "name": "War of Immortals",
+        "page": 129
       }
     ],
     "modifiers": [],
@@ -1907,6 +1975,40 @@
     "sources": [
       {
         "name": "War of Immortals"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "012F02B9-6C0F-5D05-AF5B-A695B7DEB647",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Smoky Protections",
+    "slug": "effect-smoky-protections-war-of-immortals",
+    "descr": "Granted by [Smoke-Wreathed Pipe](/item/smoke-wreathed-pipe-war-of-immortals)\n\nFor the next 10 minutes, smoke gathers around you buoying your steps and protecting you. For the duration of this effect, you gain a [fly Speed](/rule/fly-speed-rules-2350) equal to your land Speed and automatically hover in place, and you have [concealment](/condition/concealed-player-core) from ranged attacks.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 10,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "war-of-immortals",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "war-of-immortals"
+    ],
+    "sources": [
+      {
+        "name": "War of Immortals",
+        "page": 184
       }
     ],
     "modifiers": [],

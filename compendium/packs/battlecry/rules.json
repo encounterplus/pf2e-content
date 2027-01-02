@@ -481,6 +481,47 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "CCB4487C-9A5B-5740-BF0C-472E2BF76513",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Clash of Steel (Level 6)",
+    "slug": "clash-of-steel-level-6-rules-3472",
+    "type": "other",
+    "descr": "**Threat** Moderate (70 XP)\n\n**Player Troops** 2 dwarf battalions (40 XP each), heavy cavalry (60 XP), line infantry (40 XP)\n\n**Enemy Commanders** hobgoblin archer (20 XP), 2 hobgoblin generals (40 XP each);\n\n**Enemy Troops** goblin get gang (30 XP), 2 hobgoblin battalions (40 XP each), Desert Camel Corps (40 XP)",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [
+        "Skirmish Units",
+        "Quick Skirmish Groups"
+      ],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=3472"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "battlecry",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "battlecry",
+      "other",
+      "quick-skirmish-groups",
+      "remaster",
+      "rule",
+      "skirmish-units"
+    ],
+    "sources": [
+      {
+        "name": "Battlecry!",
+        "page": 169,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=3472"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "89B2A313-3FAF-53CF-8D44-2A62EB7D6CA7",
     "kind": "Rule",
     "system": "pf2e",
@@ -1398,6 +1439,47 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "F82FDD17-7D52-5048-A6ED-33A89202950A",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Opening the Gates (Level 9)",
+    "slug": "opening-the-gates-level-9-battlecry",
+    "type": "other",
+    "descr": "**Threat** Severe (110 XP)\n\n**PC Troops** [mercenary band](/creature/mercenary-band-npc-core) (40 XP), [watchmage squadron](/creature/watchmage-squadron-npc-core) (60 XP), 2 [woodland scouts](/creature/woodland-scouts-npc-core) (30 XP each)\n\n**Enemy Commanders** [greater the infernal plane hound](/creature/greater-hell-hound-monster-core) (40 XP), 2 [phistophiluses](/creature/phistophilus-monster-core) (60 XP each)\n\n**Enemy Troops** [the infernal plane hound pack](/creature/hell-hound-pack-battlecry) (30 XP), [Infernal Knight Cavalry Brigade](/creature/infernal-knight-cavalry-brigade-npc-core) (30 XP), [vordine legion](/creature/vordine-legion-battlecry) (60 XP)",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [
+        "Skirmish Units",
+        "Quick Skirmish Groups"
+      ],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=3474"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "battlecry",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "battlecry",
+      "other",
+      "quick-skirmish-groups",
+      "remaster",
+      "rule",
+      "skirmish-units"
+    ],
+    "sources": [
+      {
+        "name": "Battlecry!",
+        "page": 169,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=3474"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "C634A251-9D1E-58B2-A8B3-5E363DAAC24A",
     "kind": "Rule",
     "system": "pf2e",
@@ -2181,6 +2263,45 @@
         "name": "Battlecry!",
         "page": 199,
         "url": "https://2e.aonprd.com/Rules.aspx?ID=3434"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "E57185BD-1EC4-5FA3-B084-59481BC444B9",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Where Are the Heroes?",
+    "slug": "where-are-the-heroes-rules-3435",
+    "type": "other",
+    "descr": "Decide where the party has authority. At the strategic level they set the war’s goals and allocate resources. At the operational level they coordinate forces to accomplish a campaign objective. At the tactical level they resolve a particular engagement. Show how a decision at one level changes the next mission.",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [
+        "How to Have a War"
+      ],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=3435"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "battlecry",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "battlecry",
+      "how-to-have-a-war",
+      "other",
+      "remaster",
+      "rule"
+    ],
+    "sources": [
+      {
+        "name": "Battlecry!",
+        "page": 200,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=3435"
       }
     ],
     "modifiers": [],

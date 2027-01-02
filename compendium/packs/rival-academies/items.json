@@ -491,6 +491,58 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "9D4243FA-AC8F-534A-A561-2290C4FDF713",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Branch Attendant's Mask",
+    "slug": "branch-attendant-s-mask-rival-academies",
+    "descr": "Although not all attendants' masks are enchanted, many apply a first enchantment to celebrate their acceptance into a branch of the academy. While you wear the mask or have it as your bonded item, add the associated cantrip to your prepared cantrips. This has no effect if you do not prepare cantrips from the arcane or primal lists.\n\n**[Magical Research Branch](/feat/magical-research-branch-rival-academies)** [Read Aura](/spell/read-aura-player-core)\n\n**[Cultural Studies Branch](/feat/cultural-studies-branch-rival-academies)** [Root Reading](/spell/root-reading-rage-of-elements)\n\n**[Exploration Branch](/feat/exploration-branch-rival-academies)** [Deep Breath](/spell/deep-breath-rage-of-elements)\n\n**[Combat Magic Branch](/feat/combat-magic-branch-rival-academies)** [Electric Arc](/spell/electric-arc-player-core)\n\n**[Storytelling Branch](/feat/storytelling-branch-rival-academies)** [Prestidigitation](/spell/prestidigitation-player-core)",
+    "data": {
+      "level": 2,
+      "rarity": "uncommon",
+      "traits": [
+        "invested",
+        "magical"
+      ],
+      "category": "worn",
+      "price": "25 gp",
+      "usage": "worn",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "invested",
+      "magical",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 69,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3561"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "E2A16063-23B4-548C-AD8E-4F93C410786B",
     "kind": "Item",
     "system": "pf2e",
@@ -1028,6 +1080,68 @@
     "sources": [
       {
         "name": "Lost Omens: Rival Academies"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "AC19EBEE-BB47-54E4-B595-FF323DC75460",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Echo Token",
+    "slug": "echo-token-rival-academies",
+    "descr": "This silver coin stores a fragment of lost knowledge.",
+    "data": {
+      "level": 1,
+      "rarity": "rare",
+      "traits": [
+        "consumable",
+        "magical"
+      ],
+      "category": "consumable",
+      "price": "3 gp",
+      "usage": "held-in-one-hand",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "one",
+          "traits": [
+            "manipulate"
+          ],
+          "name": "Flip a Coin",
+          "text": "**Effect** When flipped, the coin disintegrates into a glittery mist. You learn and memorize one random fact about a specific type of [Lore](/rule/lore-skill-player-core) (such as Architecture Lore, Elf Lore) that you didn't previously know, chosen by the GM. The next time you attempt a check to [Recall Knowledge](/action/recall-knowledge-player-core) on this type of Lore within the next year, you gain a +1 status bonus on the check. You can benefit from only one *echo token* at a time in this way; if you Flip another *echo token*, the Lore skill changes. However, the memorized fact will remain perfectly in your memory forever unless magically altered or removed.",
+          "effect": "When flipped, the coin disintegrates into a glittery mist. You learn and memorize one random fact about a specific type of [Lore](/rule/lore-skill-player-core) (such as Architecture Lore, Elf Lore) that you didn't previously know, chosen by the GM. The next time you attempt a check to [Recall Knowledge](/action/recall-knowledge-player-core) on this type of Lore within the next year, you gain a +1 status bonus on the check. You can benefit from only one *echo token* at a time in this way; if you Flip another *echo token*, the Lore skill changes. However, the memorized fact will remain perfectly in your memory forever unless magically altered or removed."
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "consumable",
+      "magical",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 29
       }
     ],
     "modifiers": [],
@@ -2992,6 +3106,72 @@
       {
         "name": "Lost Omens: Rival Academies",
         "page": 93
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "56AE1D14-A9F6-5013-AAAB-DAFE6BC5154C",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Storytelling Amulet",
+    "slug": "storytelling-amulet-rival-academies",
+    "descr": "While wearing the amulet, you gain a +1 item bonus to Performance checks.",
+    "data": {
+      "level": 5,
+      "rarity": "rare",
+      "traits": [
+        "invested",
+        "magical"
+      ],
+      "category": "worn",
+      "price": "145 gp",
+      "usage": "worn",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "free",
+          "traits": [
+            "concentrate"
+          ],
+          "name": "Enamoring Story",
+          "text": "**Frequency** once per day\n\n**Trigger** The perfect anecdote or story to impress your interlocutor comes floating to your memory.\n\n**Effect** You attempt to [Make an Impression](/action/make-an-impression-player-core) or [Request](/action/request-player-core), using a Performance check instead of a Diplomacy check.",
+          "effect": "You attempt to [Make an Impression](/action/make-an-impression-player-core) or [Request](/action/request-player-core), using a Performance check instead of a Diplomacy check.",
+          "trigger": "The perfect anecdote or story to impress your interlocutor comes floating to your memory.",
+          "triggerBeforeDescription": false,
+          "description": "**Frequency** once per day"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "invested",
+      "magical",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 67,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3560"
       }
     ],
     "modifiers": [],

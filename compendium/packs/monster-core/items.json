@@ -150,6 +150,112 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "1B29898D-72F6-51A1-A1CC-8C73F9A33D58",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Obsidian Greataxe",
+    "slug": "obsidian-greataxe-monster-core",
+    "descr": "This potent weapon used by the specific original wielder is a *+4 greater corrosive major striking obsidian greataxe* that grants a +4 item bonus to attack rolls, deals an extra 2d6 damage to plants, and has the properties of adamantine. It deals an additional die of damage when wielded by the specific original wielder.",
+    "data": {
+      "level": 25,
+      "rarity": "unique",
+      "traits": [
+        "artifact",
+        "cursed",
+        "primal",
+        "sweep",
+        "unholy"
+      ],
+      "category": "weapon",
+      "price": "",
+      "usage": "held-in-two-hands",
+      "bulk": "2",
+      "damage": "1d12 slashing",
+      "hands": "twos",
+      "weaponType": "melee",
+      "weaponCategory": "martial",
+      "weaponGroup": "axe",
+      "traitLinks": [
+        {
+          "label": "artifact",
+          "slug": "artifact"
+        },
+        {
+          "label": "cursed",
+          "slug": "cursed"
+        },
+        {
+          "label": "primal",
+          "slug": "primal"
+        },
+        {
+          "label": "sweep",
+          "slug": "sweep"
+        },
+        {
+          "label": "unholy",
+          "slug": "unholy"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "one",
+          "traits": [
+            "concentrate",
+            "scrying"
+          ],
+          "name": "Owner's Authority",
+          "text": "**Requirements** You aren't wielding Obsidian Greataxe and you are its true owner\n\n---\n\n**Effect** You sense the world around Obsidian Greataxe as though you were in its location and can use any of your innate spells through the link as if it were the source of the spell. If another creature is wielding Obsidian Greataxe, it must succeed at a Will DC 50 save or be [Slowed 2](/condition/slowed-player-core) until it relinquishes the weapon.\n\n---",
+          "effect": "You sense the world around Obsidian Greataxe as though you were in its location and can use any of your innate spells through the link as if it were the source of the spell. If another creature is wielding Obsidian Greataxe, it must succeed at a Will DC 50 save or be [Slowed 2](/condition/slowed-player-core) until it relinquishes the weapon.\n\n---",
+          "description": "**Requirements** You aren't wielding Obsidian Greataxe and you are its true owner\n\n---"
+        },
+        {
+          "actions": "free",
+          "traits": [
+            "concentrate",
+            "teleportation"
+          ],
+          "name": "Owner's Reclamation",
+          "text": "**Requirements** You aren't wielding Obsidian Greataxe and you are its true owner\n\n---\n\n**Effect** Obsidian Greataxe appears in your hands, teleporting instantly from its prior location.\n\n---",
+          "effect": "Obsidian Greataxe appears in your hands, teleporting instantly from its prior location.\n\n---",
+          "description": "**Requirements** You aren't wielding Obsidian Greataxe and you are its true owner\n\n---"
+        },
+        {
+          "actions": "one",
+          "name": "Rejuvenating Deforestation",
+          "text": "(concentrate, death, healing, positive)\n\n**Frequency** once per minute\n\n---\n\n**Effect** Make a Strike against a living tree with Obsidian Greataxe. If it hits, the tree withers to ash and you heal 250 Hit Points and gain the benefit of a 6th-rank Restoration (6th) and [Sound Body](/spell/sound-body-player-core) spell.\n\n---\n\n**Destruction** Chop a powerful magical tree with Obsidian Greataxe, and while the sap is still fresh, sever one of the specific demon patron’s limbs named in the destruction instructions. This makes Obsidian Greataxe explode violently.",
+          "effect": "Make a Strike against a living tree with Obsidian Greataxe. If it hits, the tree withers to ash and you heal 250 Hit Points and gain the benefit of a 6th-rank Restoration (6th) and [Sound Body](/spell/sound-body-player-core) spell.\n\n---\n\n**Destruction** Chop a powerful magical tree with Obsidian Greataxe, and while the sap is still fresh, sever one of the specific demon patron’s limbs named in the destruction instructions. This makes Obsidian Greataxe explode violently.",
+          "description": "(concentrate, death, healing, positive)\n\n**Frequency** once per minute\n\n---"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "monster-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "artifact",
+      "cursed",
+      "monster-core",
+      "primal",
+      "remaster",
+      "sweep",
+      "unholy"
+    ],
+    "sources": [
+      {
+        "name": "Monster Core",
+        "page": 329,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3176"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "61AFFA97-A187-52A7-B435-5599AD84261D",
     "kind": "Item",
     "system": "pf2e",

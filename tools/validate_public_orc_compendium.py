@@ -354,12 +354,6 @@ def main() -> int:
         if family and slug != family:
             errors.append(f"parameterized trait was not consolidated: {trait.get('name')}")
 
-    # These items retain their printed trait labels without a released target.
-    unlinked_items = {
-        ("fairy-bullet-guns-and-gears-remastered", "fey"),
-        ("gloaming-shard-impossible-magic-equipment-equipment-5018", "shadow"),
-        ("undertaker-s-manifest-treasure-vault-remastered", "shadow"),
-    }
     for _, record in linked_records:
         data = record.get("data")
         if not isinstance(data, dict) or not isinstance(data.get("traits"), list):
@@ -378,8 +372,7 @@ def main() -> int:
             if link.get("label") != raw_trait or link.get("slug") != expected_slug:
                 errors.append(f"{record.get('name')}: trait label or destination was altered")
                 break
-            if (record.get("kind") == "Item" and not link.get("slug")
-                    and (record["slug"], raw_trait) not in unlinked_items):
+            if record.get("kind") == "Item" and not link.get("slug"):
                 errors.append(f"{record.get('name')}: item trait links to a missing entry")
                 break
 

@@ -937,6 +937,42 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "A26A50E9-7B51-5D9B-8374-7FD1D9BAF800",
+    "kind": "Language",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Jistka",
+    "slug": "jistka",
+    "descr": "With GM approval, an [automaton](/ancestry/automaton-guns-and-gears-remastered) who retains memories of the civilization that created it may speak Jistka instead of [Common](/language/common).",
+    "data": {
+      "traits": [],
+      "category": "rare",
+      "code": "jistka",
+      "rarity": "rare",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "language",
+      "player-core",
+      "rare",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Guns & Gears (Remastered)",
+        "page": 37
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "CAEB63C7-7ADE-58AA-A3D9-EEC17EC9FE28",
     "kind": "Language",
     "system": "pf2e",
@@ -1633,6 +1669,46 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "F8333542-677F-50FE-8C79-0C8E0505C4B1",
+    "kind": "Language",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Shoanti",
+    "slug": "shoanti",
+    "descr": "[Regional languages](/rule/regional-languages-rules-2070) are uncommon. Characters from a listed region have access to choose the language at character creation.",
+    "data": {
+      "traits": [],
+      "category": "uncommon",
+      "code": "shoanti",
+      "rarity": "uncommon",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "language",
+      "player-core",
+      "remaster",
+      "uncommon"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 159
+      },
+      {
+        "name": "Player Core",
+        "page": 34
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "F6E6EA2B-8BCA-58CB-B176-799FD0452066",
     "kind": "Language",
     "system": "pf2e",
@@ -2136,6 +2212,46 @@
       {
         "name": "Monster Core 2",
         "page": 367
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "6BA05CCE-23D7-5A8D-9CFF-84496124F877",
+    "kind": "Language",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Varisian",
+    "slug": "varisian",
+    "descr": "[Regional languages](/rule/regional-languages-rules-2070) are uncommon. Characters from a listed region have access to choose the language at character creation.",
+    "data": {
+      "traits": [],
+      "category": "uncommon",
+      "code": "varisian",
+      "rarity": "uncommon",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "language",
+      "player-core",
+      "remaster",
+      "uncommon"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 159
+      },
+      {
+        "name": "Player Core",
+        "page": 34
       }
     ],
     "modifiers": [],
