@@ -31,8 +31,16 @@
       ],
       "abilities": [
         {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Additional languages equal to your Intelligence modifier (if it's positive). Choose from [Chthonian](/language/chthonian), [Draconic](/language/draconic), [Elven](/language/elven), [Jotun](/language/jotun), [Kholo](/language/kholo), [Orcish](/language/orcish), and any other languages to which you have access (such as the languages prevalent in your region)."
+        },
+        {
           "name": "Darkvision",
-          "text": "You can see in darkness and dim light just as well as you can see in bright light, though your vision in darkness is in black and white."
+          "text": "You can see in [darkness](/rule/darkness-rules-2404) and [dim light](/rule/dim-light-rules-2403) just as well as you can see in [bright light](/rule/bright-light-rules-2402), though your vision in darkness is in black and white."
         }
       ],
       "summary": "",
@@ -99,8 +107,16 @@
       ],
       "abilities": [
         {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Additional languages equal to your Intelligence modifier (if it's positive). Choose from [Aklo](/language/aklo), [Draconic](/language/draconic), [D'ziriak](/language/dziriak), [Necril](/language/necril), [Sakvroth](/language/sakvroth), and any other languages to which you have access (such as the languages prevalent in your region)."
+        },
+        {
           "name": "Darkvision",
-          "text": "You can see in darkness and dim light just as well as you can see in bright light."
+          "text": "You can see in [darkness](/rule/darkness-rules-2404) and [dim light](/rule/dim-light-rules-2403) just as well as you can see in [bright light](/rule/bright-light-rules-2402)."
         }
       ],
       "summary": "",
@@ -167,12 +183,20 @@
       ],
       "abilities": [
         {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Additional languages equal to your Intelligence modifier (if positive). Choose from [Diabolic](/language/diabolic), [Draconic](/language/draconic), [Giant](/language/jotun), [Gnome](/language/gnomish), and any other languages to which you have access (such as the languages prevalent in your region)."
+        },
+        {
           "name": "Wings",
-          "text": "All strix possess powerful wings. While not all strix focus on honing their flying skills, a strong flap of their wings allows strix to travel longer distances when jumping. When Leaping horizontally, you move an additional 5 feet. You don't automatically fail your checks to High Jump or Long Jump if you don't Stride at least 10 feet first. In addition, when you make a Long Jump, you can jump a distance up to 10 feet further than your Athletics check result, though still with the normal maximum of your Speed. Additionally, you take no damage from falling, no matter what distance you fall."
+          "text": "All strix possess powerful wings. While not all strix focus on honing their flying skills, a strong flap of their wings allows strix to travel longer distances when jumping. When [Leaping](/action/leap-player-core) horizontally, you move an additional 5 feet. You don't automatically fail your checks to [High Jump](/action/high-jump-player-core) or [Long Jump](/action/long-jump-player-core) if you don't [Stride](/action/stride-player-core) at least 10 feet first. In addition, when you make a Long Jump, you can jump a distance up to 10 feet further than your [Athletics](/rule/athletics-skill-player-core) check result, though still with the normal maximum of your Speed. Additionally, you take no [damage from falling](/rule/falling-rules-2352), no matter what distance you fall."
         },
         {
           "name": "Low-Light Vision",
-          "text": "You can see in dim light as though it were bright light, so you ignore the [concealed](/condition/concealed-player-core) condition due to dim light."
+          "text": "You can see in [dim light](/rule/dim-light-rules-2403) as though it were [bright light](/rule/bright-light-rules-2402), so you ignore the [concealed](/condition/concealed-player-core) condition due to dim light."
         }
       ],
       "summary": "",

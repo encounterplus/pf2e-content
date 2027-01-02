@@ -89,24 +89,22 @@
         "interaction": [
           {
             "name": "Echolocation",
-            "text": "90 feet\n\n**Languages**\n\n**Skills**\nAcrobatics +20, Athletics +18, Performance +22, Stealth +16\n\n**Str** +5\n\n**Dex** +6\n\n**Con** +1\n\n**Int** -5\n\n**Wis** +0\n\n**Cha** -5\n\n**Echolocation** An animate aria can use its hearing as a precise sense at the listed range.",
-            "traits": [
-              "precise"
-            ],
-            "description": "90 feet\n\n**Languages**\n\n**Skills**\nAcrobatics +20, Athletics +18, Performance +22, Stealth +16\n\n**Str** +5\n\n**Dex** +6\n\n**Con** +1\n\n**Int** -5\n\n**Wis** +0\n\n**Cha** -5\n\n**Echolocation** An animate aria can use its hearing as a precise sense at the listed range."
+            "text": "An animate aria can use its hearing as a [precise sense](/rule/senses-rules-2405) at the listed range.",
+            "traits": [],
+            "description": "An animate aria can use its hearing as a [precise sense](/rule/senses-rules-2405) at the listed range."
           }
         ],
         "defensive": [
           {
             "name": "Aura Forte",
-            "text": "30 feet. The aria emanates an inspirational song, bolstering its compatriots. Allies within the aura that can hear gain a +1 circumstance bonus to saving throws against emotion effects and to attack rolls and weapon damage rolls.",
+            "text": "30 feet. The aria emanates an inspirational song, bolstering its compatriots. Allies within the aura that can hear gain a +1 circumstance bonus to saving throws against [emotion](/trait/emotion) effects and to attack rolls and weapon damage rolls.",
             "traits": [
               "auditory",
               "aura",
               "mental",
               "sonic"
             ],
-            "description": "30 feet. The aria emanates an inspirational song, bolstering its compatriots. Allies within the aura that can hear gain a +1 circumstance bonus to saving throws against emotion effects and to attack rolls and weapon damage rolls."
+            "description": "30 feet. The aria emanates an inspirational song, bolstering its compatriots. Allies within the aura that can hear gain a +1 circumstance bonus to saving throws against [emotion](/trait/emotion) effects and to attack rolls and weapon damage rolls."
           },
           {
             "name": "Dissonance",
@@ -116,9 +114,9 @@
           },
           {
             "name": "Natural Invisibility",
-            "text": "The animate aria is permanently invisible, but it's hidden rather than undetected to any creatures within 30 feet that can hear. It can Sustain this effect to suppress or reactivate its invisibility.",
+            "text": "The animate aria is permanently [invisible](/condition/invisible-player-core), but it's [hidden](/condition/hidden-player-core) rather than [undetected](/condition/undetected-player-core) to any creatures within 30 feet that can hear. It can [Sustain](/action/sustain-player-core) this effect to suppress or reactivate its invisibility.",
             "traits": [],
-            "description": "The animate aria is permanently invisible, but it's hidden rather than undetected to any creatures within 30 feet that can hear. It can Sustain this effect to suppress or reactivate its invisibility."
+            "description": "The animate aria is permanently [invisible](/condition/invisible-player-core), but it's [hidden](/condition/hidden-player-core) rather than [undetected](/condition/undetected-player-core) to any creatures within 30 feet that can hear. It can [Sustain](/action/sustain-player-core) this effect to suppress or reactivate its invisibility."
           }
         ],
         "offensive": [
@@ -134,13 +132,13 @@
           },
           {
             "name": "Crescendo",
-            "text": "**Frequency** once per day; **Effect** The animate aria unleashes a cacophony of sound, dealing 8d8 sonic damage to all enemies within 30 feet with a DC 28 [basic Fortitude save](/rule/basic-saving-throws-rules-2297). A creature that fails the save is also deafened for 1 minute. After using Crescendo, the animate aria’s natural invisibility is suppressed until the start of its next turn. It can’t use Crescendo again for 1d4 rounds.",
+            "text": "**Frequency** once per day; **Effect** The animate aria unleashes a cacophony of sound, dealing 8d8 sonic damage to all enemies within 30 feet with a DC 28 [basic Fortitude save](/rule/basic-saving-throws-rules-2297). A creature that fails the save is also [deafened](/condition/deafened-player-core) for 1 minute. After using Crescendo, the animate aria’s natural invisibility is suppressed until the start of its next turn. It can’t use Crescendo again for 1d4 rounds.",
             "traits": [
               "auditory",
               "sonic"
             ],
             "actions": "two",
-            "effect": "The animate aria unleashes a cacophony of sound, dealing 8d8 sonic damage to all enemies within 30 feet with a DC 28 [basic Fortitude save](/rule/basic-saving-throws-rules-2297). A creature that fails the save is also deafened for 1 minute. After using Crescendo, the animate aria’s natural invisibility is suppressed until the start of its next turn. It can’t use Crescendo again for 1d4 rounds.",
+            "effect": "The animate aria unleashes a cacophony of sound, dealing 8d8 sonic damage to all enemies within 30 feet with a DC 28 [basic Fortitude save](/rule/basic-saving-throws-rules-2297). A creature that fails the save is also [deafened](/condition/deafened-player-core) for 1 minute. After using Crescendo, the animate aria’s natural invisibility is suppressed until the start of its next turn. It can’t use Crescendo again for 1d4 rounds.",
             "description": "**Frequency** once per day"
           }
         ]
@@ -356,12 +354,9 @@
         "holy": 5
       },
       "resistances": {
-        "bludgeoning": 5,
         "fire": 5,
-        "physical": 5,
-        "piercing": 5,
-        "poison": 5,
-        "slashing": 5
+        "physical": "5 (except silver)",
+        "poison": 5
       },
       "movement": {
         "walk": 25
@@ -397,29 +392,25 @@
         "interaction": [
           {
             "name": "Echolocation",
-            "text": "40 feet,",
-            "traits": [
-              "precise"
-            ],
-            "description": "40 feet,"
+            "text": "A cephalophix can use their hearing as a [precise sense](/rule/senses-rules-2405) at the listed range.",
+            "traits": [],
+            "description": "A cephalophix can use their hearing as a [precise sense](/rule/senses-rules-2405) at the listed range."
           },
           {
             "name": "Magic Sense",
-            "text": "100 feet, no vision\n\n**Languages**\n[Common](/language/common), Diabolic; telepathy 100 feet\n\n**Skills**\nAcrobatics +9, Arcana +13, Athletics +12, Intimidation +9, Nature +13, Occultism +13, Religion +13\n\n**Str** +5\n\n**Dex** +2\n\n**Con** +3\n\n**Int** +4\n\n**Wis** +4\n\n**Cha** +2",
-            "traits": [
-              "precise"
-            ],
-            "description": "100 feet, no vision\n\n**Languages**\n[Common](/language/common), Diabolic; telepathy 100 feet\n\n**Skills**\nAcrobatics +9, Arcana +13, Athletics +12, Intimidation +9, Nature +13, Occultism +13, Religion +13\n\n**Str** +5\n\n**Dex** +2\n\n**Con** +3\n\n**Int** +4\n\n**Wis** +4\n\n**Cha** +2"
+            "text": "A cephalophix can detect the source of any magic within range as a [precise sense](/rule/senses-rules-2405).",
+            "traits": [],
+            "description": "A cephalophix can detect the source of any magic within range as a [precise sense](/rule/senses-rules-2405)."
           }
         ],
         "defensive": [
           {
             "name": "Hateful Counteract",
-            "text": "**Frequency** once per day; **Trigger** A creature the cephalophix perceives with a precise sense Casts a Spell; **Effect** The cephalophix attempts to counteract the triggering spell. Their counteract rank is 3, and their counteract modifier is +13. If they succeed, the triggering creature takes mental damage equal to twice the counteracted spell’s rank.",
+            "text": "**Frequency** once per day; **Trigger** A creature the cephalophix perceives with a [precise sense](/rule/senses-rules-2405) Casts a Spell; **Effect** The cephalophix attempts to [counteract](/rule/counteracting-rules-3280) the triggering spell. Their counteract rank is 3, and their counteract modifier is +13. If they succeed, the triggering creature takes mental damage equal to twice the counteracted spell’s rank.",
             "traits": [],
             "actions": "reaction",
-            "effect": "The cephalophix attempts to counteract the triggering spell. Their counteract rank is 3, and their counteract modifier is +13. If they succeed, the triggering creature takes mental damage equal to twice the counteracted spell’s rank.",
-            "trigger": "A creature the cephalophix perceives with a precise sense Casts a Spell",
+            "effect": "The cephalophix attempts to [counteract](/rule/counteracting-rules-3280) the triggering spell. Their counteract rank is 3, and their counteract modifier is +13. If they succeed, the triggering creature takes mental damage equal to twice the counteracted spell’s rank.",
+            "trigger": "A creature the cephalophix perceives with a [precise sense](/rule/senses-rules-2405) Casts a Spell",
             "triggerBeforeDescription": false,
             "description": "**Frequency** once per day"
           },
@@ -437,20 +428,20 @@
         "offensive": [
           {
             "name": "Tar Vomit",
-            "text": "Creatures hit by a cephalophix’s Strikes are covered in black tar suffused with [unholy](/trait/unholy) energy. They take a –5-foot status penalty to their Speeds until the end of their next turn (or a –10-foot status penalty on a critical hit), and they must succeed at a DC 22 Will save or be stupefied 1 for the same duration (stupefied 2 on a critical failure).",
+            "text": "Creatures hit by a cephalophix’s [Strikes](/action/strike-player-core) are covered in black tar suffused with [unholy](/trait/unholy) energy. They take a –5-foot status penalty to their Speeds until the end of their next turn (or a –10-foot status penalty on a critical hit), and they must succeed at a DC 22 Will save or be [stupefied](/condition/stupefied-player-core) 1 for the same duration (stupefied 2 on a critical failure).",
             "traits": [
               "unholy"
             ],
-            "description": "Creatures hit by a cephalophix’s Strikes are covered in black tar suffused with [unholy](/trait/unholy) energy. They take a –5-foot status penalty to their Speeds until the end of their next turn (or a –10-foot status penalty on a critical hit), and they must succeed at a DC 22 Will save or be stupefied 1 for the same duration (stupefied 2 on a critical failure)."
+            "description": "Creatures hit by a cephalophix’s [Strikes](/action/strike-player-core) are covered in black tar suffused with [unholy](/trait/unholy) energy. They take a –5-foot status penalty to their Speeds until the end of their next turn (or a –10-foot status penalty on a critical hit), and they must succeed at a DC 22 Will save or be [stupefied](/condition/stupefied-player-core) 1 for the same duration (stupefied 2 on a critical failure)."
           },
           {
             "name": "Tortured Shriek",
-            "text": "The cephalophix unleashes a deafening shriek, dealing 2d10 sonic damage to all creatures in a 30-foot [cone](/rule/cone-rules-2386) with a DC 19 [basic Fortitude save](/rule/basic-saving-throws-rules-2297). Creatures that fail are also deafened until the start of the cephalophix’s next turn, or for 1 minute on a critical failure.",
+            "text": "The cephalophix unleashes a deafening shriek, dealing 2d10 sonic damage to all creatures in a 30-foot [cone](/rule/cone-rules-2386) with a DC 19 [basic Fortitude save](/rule/basic-saving-throws-rules-2297). Creatures that fail are also [deafened](/condition/deafened-player-core) until the start of the cephalophix’s next turn, or for 1 minute on a critical failure.",
             "traits": [
               "sonic"
             ],
             "actions": "two",
-            "description": "The cephalophix unleashes a deafening shriek, dealing 2d10 sonic damage to all creatures in a 30-foot [cone](/rule/cone-rules-2386) with a DC 19 [basic Fortitude save](/rule/basic-saving-throws-rules-2297). Creatures that fail are also deafened until the start of the cephalophix’s next turn, or for 1 minute on a critical failure."
+            "description": "The cephalophix unleashes a deafening shriek, dealing 2d10 sonic damage to all creatures in a 30-foot [cone](/rule/cone-rules-2386) with a DC 19 [basic Fortitude save](/rule/basic-saving-throws-rules-2297). Creatures that fail are also [deafened](/condition/deafened-player-core) until the start of the cephalophix’s next turn, or for 1 minute on a critical failure."
           }
         ]
       },
@@ -568,27 +559,15 @@
       ],
       "resistanceEntries": [
         {
-          "type": "bludgeoning",
-          "value": 5
-        },
-        {
           "type": "fire",
           "value": 5
         },
         {
           "type": "physical",
-          "value": 5
-        },
-        {
-          "type": "piercing",
-          "value": 5
+          "value": "5 (except silver)"
         },
         {
           "type": "poison",
-          "value": 5
-        },
-        {
-          "type": "slashing",
           "value": 5
         }
       ],
@@ -714,9 +693,9 @@
         "interaction": [
           {
             "name": "Soul Scent",
-            "text": "The cerberus can Track even undead that are incorporeal or otherwise wouldn't leave a trace.",
+            "text": "The cerberus can [Track](/action/track-player-core) even [undead](/trait/undead) that are [incorporeal](/trait/incorporeal) or otherwise wouldn't leave a trace.",
             "traits": [],
-            "description": "The cerberus can Track even undead that are incorporeal or otherwise wouldn't leave a trace."
+            "description": "The cerberus can [Track](/action/track-player-core) even [undead](/trait/undead) that are [incorporeal](/trait/incorporeal) or otherwise wouldn't leave a trace."
           }
         ],
         "defensive": [
@@ -741,7 +720,7 @@
           },
           {
             "name": "Hellish Gaze",
-            "text": "The cerberus stares into the soul of their prey, striking fear into its heart. The cerberus targets up to three creatures within 30 feet that must each attempt a DC 24 Will save.\n **Critical Success** The creature is unaffected.\n **Success** The creature is frightened 1.\n **Failure** The creature is stunned 1 for 1 round and frightened 2.\n **Critical Failure** The creature is stunned 1 for 1 round and frightened 4.",
+            "text": "The cerberus stares into the soul of their prey, striking fear into its heart. The cerberus targets up to three creatures within 30 feet that must each attempt a DC 24 Will save.\n **Critical Success** The creature is unaffected.\n **Success** The creature is [frightened](/condition/frightened-player-core) 1.\n **Failure** The creature is [stunned](/condition/stunned-player-core) 1 for 1 round and frightened 2.\n **Critical Failure** The creature is stunned 1 for 1 round and frightened 4.",
             "traits": [
               "divine",
               "emotion",
@@ -751,17 +730,17 @@
               "unholy"
             ],
             "actions": "two",
-            "description": "The cerberus stares into the soul of their prey, striking fear into its heart. The cerberus targets up to three creatures within 30 feet that must each attempt a DC 24 Will save.\n **Critical Success** The creature is unaffected.\n **Success** The creature is frightened 1.\n **Failure** The creature is stunned 1 for 1 round and frightened 2.\n **Critical Failure** The creature is stunned 1 for 1 round and frightened 4."
+            "description": "The cerberus stares into the soul of their prey, striking fear into its heart. The cerberus targets up to three creatures within 30 feet that must each attempt a DC 24 Will save.\n **Critical Success** The creature is unaffected.\n **Success** The creature is [frightened](/condition/frightened-player-core) 1.\n **Failure** The creature is [stunned](/condition/stunned-player-core) 1 for 1 round and frightened 2.\n **Critical Failure** The creature is stunned 1 for 1 round and frightened 4."
           },
           {
             "name": "Inescapable Jaws",
-            "text": "A bite from the cerberus prevents creatures from escaping Hell. The target must succeed at a DC 24 Fortitude saving throw or be unable to use teleportation effects or leave the plane in any other way for 1 minute. A [holy](/trait/holy) creature takes a –2 circumstance penalty to this save. On a success, the target is temporarily immune to this curse for 24 hours.",
+            "text": "A bite from the cerberus prevents creatures from escaping Hell. The target must succeed at a DC 24 Fortitude saving throw or be unable to use [teleportation](/trait/teleportation) effects or leave the plane in any other way for 1 minute. A [holy](/trait/holy) creature takes a –2 circumstance penalty to this save. On a success, the target is temporarily immune to this curse for 24 hours.",
             "traits": [
               "curse",
               "divine",
               "unholy"
             ],
-            "description": "A bite from the cerberus prevents creatures from escaping Hell. The target must succeed at a DC 24 Fortitude saving throw or be unable to use teleportation effects or leave the plane in any other way for 1 minute. A [holy](/trait/holy) creature takes a –2 circumstance penalty to this save. On a success, the target is temporarily immune to this curse for 24 hours."
+            "description": "A bite from the cerberus prevents creatures from escaping Hell. The target must succeed at a DC 24 Fortitude saving throw or be unable to use [teleportation](/trait/teleportation) effects or leave the plane in any other way for 1 minute. A [holy](/trait/holy) creature takes a –2 circumstance penalty to this save. On a success, the target is temporarily immune to this curse for 24 hours."
           }
         ]
       },
@@ -932,11 +911,8 @@
         "holy": 10
       },
       "resistances": {
-        "bludgeoning": 10,
-        "physical": 10,
-        "piercing": 10,
-        "poison": 10,
-        "slashing": 10
+        "physical": "10 (except silver)",
+        "poison": 10
       },
       "movement": {
         "walk": 40
@@ -961,10 +937,10 @@
         "defensive": [
           {
             "name": "Silencing Stab",
-            "text": "**Trigger** A creature within the enfiron's reach speaks; **Effect** The enfiron makes a spike [Strike](/action/strike-player-core) against the triggering creature. If the enfiron is under the effects of Change Shape, the Strike deals piercing damage regardless of their appearance. If the target fails the saving throw against enfiron venom, it's afflicted at stage 2. The enfiron also attempts a Deception check, comparing the result to the Perception DCs of all creatures that can see the attack (excluding the target). On a success, that creature is unaware of the attack.",
+            "text": "**Trigger** A creature within the enfiron's reach speaks; **Effect** The enfiron makes a spike [Strike](/action/strike-player-core) against the triggering creature. If the enfiron is under the effects of [Change Shape](/action/change-shape-monster-core), the Strike deals piercing damage regardless of their appearance. If the target fails the saving throw against enfiron venom, it's afflicted at stage 2. The enfiron also attempts a [Deception](/rule/deception-skill-player-core) check, comparing the result to the Perception DCs of all creatures that can see the attack (excluding the target). On a success, that creature is unaware of the attack.",
             "traits": [],
             "actions": "reaction",
-            "effect": "The enfiron makes a spike [Strike](/action/strike-player-core) against the triggering creature. If the enfiron is under the effects of Change Shape, the Strike deals piercing damage regardless of their appearance. If the target fails the saving throw against enfiron venom, it's afflicted at stage 2. The enfiron also attempts a Deception check, comparing the result to the Perception DCs of all creatures that can see the attack (excluding the target). On a success, that creature is unaware of the attack.",
+            "effect": "The enfiron makes a spike [Strike](/action/strike-player-core) against the triggering creature. If the enfiron is under the effects of [Change Shape](/action/change-shape-monster-core), the Strike deals piercing damage regardless of their appearance. If the target fails the saving throw against enfiron venom, it's afflicted at stage 2. The enfiron also attempts a [Deception](/rule/deception-skill-player-core) check, comparing the result to the Perception DCs of all creatures that can see the attack (excluding the target). On a success, that creature is unaware of the attack.",
             "trigger": "A creature within the enfiron's reach speaks",
             "triggerBeforeDescription": true,
             "description": ""
@@ -973,7 +949,7 @@
         "offensive": [
           {
             "name": "Change Shape",
-            "text": "The enfiron can take the appearance of any Small or Medium humanoid. This doesn't change their Speed or their attack and damage modifiers with their Strikes but might change the damage type their Strikes deal (typically to bludgeoning).",
+            "text": "The enfiron can take the appearance of any Small or Medium humanoid. This doesn't change their Speed or their attack and damage modifiers with their [Strikes](/action/strike-player-core) but might change the damage type their Strikes deal (typically to bludgeoning).",
             "traits": [
               "concentrate",
               "divine",
@@ -981,24 +957,24 @@
             ],
             "actions": "one",
             "reference": "/action/change-shape-monster-core",
-            "description": "The enfiron can take the appearance of any Small or Medium humanoid. This doesn't change their Speed or their attack and damage modifiers with their Strikes but might change the damage type their Strikes deal (typically to bludgeoning)."
+            "description": "The enfiron can take the appearance of any Small or Medium humanoid. This doesn't change their Speed or their attack and damage modifiers with their [Strikes](/action/strike-player-core) but might change the damage type their Strikes deal (typically to bludgeoning)."
           },
           {
             "name": "Enfiron Venom",
-            "text": "**Saving Throw** DC 34 Fortitude; **Maximum Duration** 6 rounds; **Stage 1** 6d6 poison damage and stupefied 1 (1 round); **Stage 2** 7d6 poison damage, stupefied 2, and unable to speak (1 round); **Stage 3** 8d6 poison damage, stupefied 2, unable to speak, and must hold its breath or suffocate (1 round)",
+            "text": "**Saving Throw** DC 34 Fortitude; **Maximum Duration** 6 rounds; **Stage 1** 6d6 poison damage and [stupefied](/condition/stupefied-player-core) 1 (1 round); **Stage 2** 7d6 poison damage, stupefied 2, and unable to speak (1 round); **Stage 3** 8d6 poison damage, stupefied 2, unable to speak, and must hold its breath or [suffocate](/rule/drowning-and-suffocating-rules-2439) (1 round)",
             "traits": [
               "poison"
             ],
-            "description": "**Saving Throw** DC 34 Fortitude; **Maximum Duration** 6 rounds; **Stage 1** 6d6 poison damage and stupefied 1 (1 round); **Stage 2** 7d6 poison damage, stupefied 2, and unable to speak (1 round); **Stage 3** 8d6 poison damage, stupefied 2, unable to speak, and must hold its breath or suffocate (1 round)"
+            "description": "**Saving Throw** DC 34 Fortitude; **Maximum Duration** 6 rounds; **Stage 1** 6d6 poison damage and [stupefied](/condition/stupefied-player-core) 1 (1 round); **Stage 2** 7d6 poison damage, stupefied 2, and unable to speak (1 round); **Stage 3** 8d6 poison damage, stupefied 2, unable to speak, and must hold its breath or [suffocate](/rule/drowning-and-suffocating-rules-2439) (1 round)"
           },
           {
             "name": "Hidden Wounds",
-            "text": "Any wounds the enfiron inflicts, even from spells, appear to be instantly but superficially mended, as if no violence took place against the target. A creature attempting to Treat Wounds on a victim must first disbelieve the illusion (DC 31 Perception check) or take a –2 circumstance penalty to the check. If a creature fails a check to Treat Wounds without first disbelieving the illusion, they get a critical failure instead.",
+            "text": "Any wounds the enfiron inflicts, even from spells, appear to be instantly but superficially mended, as if no violence took place against the target. A creature attempting to [Treat Wounds](/action/treat-wounds-player-core) on a victim must first disbelieve the illusion (DC 31 Perception check) or take a –2 circumstance penalty to the check. If a creature fails a check to Treat Wounds without first disbelieving the illusion, they get a critical failure instead.",
             "traits": [
               "divine",
               "illusion"
             ],
-            "description": "Any wounds the enfiron inflicts, even from spells, appear to be instantly but superficially mended, as if no violence took place against the target. A creature attempting to Treat Wounds on a victim must first disbelieve the illusion (DC 31 Perception check) or take a –2 circumstance penalty to the check. If a creature fails a check to Treat Wounds without first disbelieving the illusion, they get a critical failure instead."
+            "description": "Any wounds the enfiron inflicts, even from spells, appear to be instantly but superficially mended, as if no violence took place against the target. A creature attempting to [Treat Wounds](/action/treat-wounds-player-core) on a victim must first disbelieve the illusion (DC 31 Perception check) or take a –2 circumstance penalty to the check. If a creature fails a check to Treat Wounds without first disbelieving the illusion, they get a critical failure instead."
           }
         ]
       },
@@ -1226,23 +1202,11 @@
       ],
       "resistanceEntries": [
         {
-          "type": "bludgeoning",
-          "value": 10
-        },
-        {
           "type": "physical",
-          "value": 10
-        },
-        {
-          "type": "piercing",
-          "value": 10
+          "value": "10 (except silver)"
         },
         {
           "type": "poison",
-          "value": 10
-        },
-        {
-          "type": "slashing",
           "value": 10
         }
       ],
@@ -1353,7 +1317,7 @@
         "holy": 10
       },
       "resistances": {
-        "poison": "10"
+        "poison": 10
       },
       "movement": {
         "fly": 40,
@@ -1412,10 +1376,10 @@
         "defensive": [
           {
             "name": "Retributive Glare",
-            "text": "**Trigger** A creature within 60 feet damages the erinys; **Effect** With a glance, the erinys burns the one that dared hurt them. The erinys makes a flaming gaze [Strike](/action/strike-player-core) against the triggering creature, dealing an additional 1d8 persistent fire damage on a critical hit. This attack doesn’t trigger reactions.",
+            "text": "**Trigger** A creature within 60 feet damages the erinys; **Effect** With a glance, the erinys burns the one that dared hurt them. The erinys makes a flaming gaze [Strike](/action/strike-player-core) against the triggering creature, dealing an additional 1d8 [persistent fire damage](/condition/persistent-damage-player-core) on a critical hit. This attack doesn’t trigger reactions.",
             "traits": [],
             "actions": "reaction",
-            "effect": "With a glance, the erinys burns the one that dared hurt them. The erinys makes a flaming gaze [Strike](/action/strike-player-core) against the triggering creature, dealing an additional 1d8 persistent fire damage on a critical hit. This attack doesn’t trigger reactions.",
+            "effect": "With a glance, the erinys burns the one that dared hurt them. The erinys makes a flaming gaze [Strike](/action/strike-player-core) against the triggering creature, dealing an additional 1d8 [persistent fire damage](/condition/persistent-damage-player-core) on a critical hit. This attack doesn’t trigger reactions.",
             "trigger": "A creature within 60 feet damages the erinys",
             "triggerBeforeDescription": true,
             "description": ""
@@ -1432,14 +1396,14 @@
           },
           {
             "name": "Furious Fangs",
-            "text": "**Requirements** The erinys’s last action was a scourge of snakes [Strike](/action/strike-player-core) that dealt damage; **Effect** One of the snakes that makes up the erinys’s scourge bites at the same target as the required Strike. The target takes 3d6 poison damage (DC 26 [basic Fortitude save](/rule/basic-saving-throws-rules-2297)). On a failure, the target also becomes sickened 1 (sickened 2 on a critical failure) as they’re wracked with terrible pain.",
+            "text": "**Requirements** The erinys’s last action was a scourge of snakes [Strike](/action/strike-player-core) that dealt damage; **Effect** One of the snakes that makes up the erinys’s scourge bites at the same target as the required Strike. The target takes 3d6 poison damage (DC 26 [basic Fortitude save](/rule/basic-saving-throws-rules-2297)). On a failure, the target also becomes [sickened](/condition/sickened-player-core) 1 (sickened 2 on a critical failure) as they’re wracked with terrible pain.",
             "traits": [
               "magical",
               "poison",
               "unholy"
             ],
             "actions": "one",
-            "effect": "One of the snakes that makes up the erinys’s scourge bites at the same target as the required Strike. The target takes 3d6 poison damage (DC 26 [basic Fortitude save](/rule/basic-saving-throws-rules-2297)). On a failure, the target also becomes sickened 1 (sickened 2 on a critical failure) as they’re wracked with terrible pain.",
+            "effect": "One of the snakes that makes up the erinys’s scourge bites at the same target as the required Strike. The target takes 3d6 poison damage (DC 26 [basic Fortitude save](/rule/basic-saving-throws-rules-2297)). On a failure, the target also becomes [sickened](/condition/sickened-player-core) 1 (sickened 2 on a critical failure) as they’re wracked with terrible pain.",
             "description": "**Requirements** The erinys’s last action was a scourge of snakes [Strike](/action/strike-player-core) that dealt damage"
           }
         ]
@@ -1566,7 +1530,7 @@
       "resistanceEntries": [
         {
           "type": "poison",
-          "value": "10"
+          "value": 10
         }
       ]
     },
@@ -1662,16 +1626,14 @@
         "fire": 10
       },
       "resistances": {
-        "bludgeoning": 10,
         "cold": 10,
         "electricity": 10,
-        "physical": 10,
-        "piercing": 10,
-        "slashing": 10
+        "physical": "10 (except adamantine)"
       },
       "movement": {
         "burrow": 20,
-        "walk": 25
+        "walk": 25,
+        "other": "earth glide, forest passage"
       },
       "attacks": [
         {
@@ -1683,7 +1645,13 @@
             "magical",
             "reach-20"
           ],
-          "damage": "2d8+13 bludgeoning plus Grab"
+          "damage": "2d8+13 bludgeoning",
+          "effects": [
+            {
+              "name": "Grab",
+              "reference": "/action/grab-monster-core"
+            }
+          ]
         }
       ],
       "abilities": {
@@ -1698,21 +1666,21 @@
         "defensive": [
           {
             "name": "Ensnaring Vines",
-            "text": "30 feet. Twisted vines lash around the effigy, hampering its opponents. Spaces within the aura are difficult terrain. A creature that ends its turn in the area must succeed at a DC 30 Fortitude save or treat squares in the area as greater difficult terrain instead until the end of its next turn. The effigy can activate or deactivate this aura using a single action, which has the [concentrate](/trait/concentrate) trait.",
+            "text": "30 feet. Twisted vines lash around the effigy, hampering its opponents. Spaces within the aura are difficult terrain. A creature that ends its turn in the area must succeed at a DC 30 Fortitude save or treat squares in the area as [greater difficult terrain](/rule/difficult-terrain-rules-2366) instead until the end of its next turn. The effigy can activate or deactivate this aura using a single action, which has the [concentrate](/trait/concentrate) trait.",
             "traits": [
               "aura",
               "primal"
             ],
-            "description": "30 feet. Twisted vines lash around the effigy, hampering its opponents. Spaces within the aura are difficult terrain. A creature that ends its turn in the area must succeed at a DC 30 Fortitude save or treat squares in the area as greater difficult terrain instead until the end of its next turn. The effigy can activate or deactivate this aura using a single action, which has the [concentrate](/trait/concentrate) trait."
+            "description": "30 feet. Twisted vines lash around the effigy, hampering its opponents. Spaces within the aura are difficult terrain. A creature that ends its turn in the area must succeed at a DC 30 Fortitude save or treat squares in the area as [greater difficult terrain](/rule/difficult-terrain-rules-2366) instead until the end of its next turn. The effigy can activate or deactivate this aura using a single action, which has the [concentrate](/trait/concentrate) trait."
           }
         ],
         "offensive": [
           {
             "name": "Constricting Roots",
-            "text": "The effigy deals 3d6 bludgeoning damage (DC 30 [basic Fortitude save](/rule/basic-saving-throws-rules-2297)) to up to five creatures [grabbed](/condition/grabbed-player-core) or restrained by it, in a space of its _wall of thorns_, or prevented from flying by its _earthbind_.",
+            "text": "The effigy deals 3d6 bludgeoning damage (DC 30 [basic Fortitude save](/rule/basic-saving-throws-rules-2297)) to up to five creatures [grabbed](/condition/grabbed-player-core) or [restrained](/condition/restrained-player-core) by it, in a space of its _[wall of thorns](/spell/wall-of-thorns-player-core)_, or prevented from flying by its _[earthbind](/spell/earthbind-player-core)_.",
             "traits": [],
             "actions": "one",
-            "description": "The effigy deals 3d6 bludgeoning damage (DC 30 [basic Fortitude save](/rule/basic-saving-throws-rules-2297)) to up to five creatures [grabbed](/condition/grabbed-player-core) or restrained by it, in a space of its _wall of thorns_, or prevented from flying by its _earthbind_."
+            "description": "The effigy deals 3d6 bludgeoning damage (DC 30 [basic Fortitude save](/rule/basic-saving-throws-rules-2297)) to up to five creatures [grabbed](/condition/grabbed-player-core) or [restrained](/condition/restrained-player-core) by it, in a space of its _[wall of thorns](/spell/wall-of-thorns-player-core)_, or prevented from flying by its _[earthbind](/spell/earthbind-player-core)_."
           },
           {
             "name": "Earth Glide",
@@ -1722,16 +1690,16 @@
           },
           {
             "name": "Forest Passage",
-            "text": "The effigy ignores difficult terrain caused by plants and fungi, such as bushes, vines, and undergrowth.",
+            "text": "The effigy ignores [difficult terrain](/rule/difficult-terrain-rules-2366) caused by plants and fungi, such as bushes, vines, and undergrowth.",
             "traits": [],
-            "description": "The effigy ignores difficult terrain caused by plants and fungi, such as bushes, vines, and undergrowth."
+            "description": "The effigy ignores [difficult terrain](/rule/difficult-terrain-rules-2366) caused by plants and fungi, such as bushes, vines, and undergrowth."
           },
           {
             "name": "Hidden Avalanche",
-            "text": "The effigy plunges through the ground, forcefully expelling rocks and other debris along its path. The effigy Burrows twice. Any creature that's adjacent to it during this movement takes 4d10 bludgeoning damage (DC 30 [basic Fortitude save](/rule/basic-saving-throws-rules-2297)). On a critical failure, the creature is also knocked prone. A creature can only take this damage once per turn.",
+            "text": "The effigy plunges through the ground, forcefully expelling rocks and other debris along its path. The effigy [Burrows](/action/burrow-player-core) twice. Any creature that's adjacent to it during this movement takes 4d10 bludgeoning damage (DC 30 [basic Fortitude save](/rule/basic-saving-throws-rules-2297)). On a critical failure, the creature is also knocked [prone](/condition/prone-player-core). A creature can only take this damage once per turn.",
             "traits": [],
             "actions": "three",
-            "description": "The effigy plunges through the ground, forcefully expelling rocks and other debris along its path. The effigy Burrows twice. Any creature that's adjacent to it during this movement takes 4d10 bludgeoning damage (DC 30 [basic Fortitude save](/rule/basic-saving-throws-rules-2297)). On a critical failure, the creature is also knocked prone. A creature can only take this damage once per turn."
+            "description": "The effigy plunges through the ground, forcefully expelling rocks and other debris along its path. The effigy [Burrows](/action/burrow-player-core) twice. Any creature that's adjacent to it during this movement takes 4d10 bludgeoning damage (DC 30 [basic Fortitude save](/rule/basic-saving-throws-rules-2297)). On a critical failure, the creature is also knocked [prone](/condition/prone-player-core). A creature can only take this damage once per turn."
           }
         ]
       },
@@ -1887,10 +1855,6 @@
       ],
       "resistanceEntries": [
         {
-          "type": "bludgeoning",
-          "value": 10
-        },
-        {
           "type": "cold",
           "value": 10
         },
@@ -1900,15 +1864,7 @@
         },
         {
           "type": "physical",
-          "value": 10
-        },
-        {
-          "type": "piercing",
-          "value": 10
-        },
-        {
-          "type": "slashing",
-          "value": 10
+          "value": "10 (except adamantine)"
         }
       ]
     },
@@ -1997,10 +1953,7 @@
         "holy": 10
       },
       "resistances": {
-        "bludgeoning": 10,
-        "physical": 10,
-        "piercing": 10,
-        "slashing": 10
+        "physical": "10 (except silver)"
       },
       "movement": {
         "fly": 40,
@@ -2055,10 +2008,10 @@
         "defensive": [
           {
             "name": "No Escape",
-            "text": "**Trigger** A foe within reach moves away from the munagola; **Effect** The munagola Strides or Flies up to their Speed, following the retreating foe and keeping it in reach until the foe stops moving or the munagola has moved their full Speed.",
+            "text": "**Trigger** A foe within reach moves away from the munagola; **Effect** The munagola [Strides](/action/stride-player-core) or Flies up to their Speed, following the retreating foe and keeping it in reach until the foe stops moving or the munagola has moved their full Speed.",
             "traits": [],
             "actions": "reaction",
-            "effect": "The munagola Strides or Flies up to their Speed, following the retreating foe and keeping it in reach until the foe stops moving or the munagola has moved their full Speed.",
+            "effect": "The munagola [Strides](/action/stride-player-core) or Flies up to their Speed, following the retreating foe and keeping it in reach until the foe stops moving or the munagola has moved their full Speed.",
             "trigger": "A foe within reach moves away from the munagola",
             "triggerBeforeDescription": true,
             "description": ""
@@ -2067,9 +2020,9 @@
         "offensive": [
           {
             "name": "Felling Assault",
-            "text": "When a munagola hits with a melee [Strike](/action/strike-player-core), they gain Improved Knockdown on all subsequent melee Strikes against that target until the end of the munagola's turn.",
+            "text": "When a munagola hits with a melee [Strike](/action/strike-player-core), they gain [Improved Knockdown](/action/improved-knockdown-monster-core) on all subsequent melee Strikes against that target until the end of the munagola's turn.",
             "traits": [],
-            "description": "When a munagola hits with a melee [Strike](/action/strike-player-core), they gain Improved Knockdown on all subsequent melee Strikes against that target until the end of the munagola's turn."
+            "description": "When a munagola hits with a melee [Strike](/action/strike-player-core), they gain [Improved Knockdown](/action/improved-knockdown-monster-core) on all subsequent melee Strikes against that target until the end of the munagola's turn."
           },
           {
             "name": "Flames of Fury",
@@ -2220,20 +2173,8 @@
       ],
       "resistanceEntries": [
         {
-          "type": "bludgeoning",
-          "value": 10
-        },
-        {
           "type": "physical",
-          "value": 10
-        },
-        {
-          "type": "piercing",
-          "value": 10
-        },
-        {
-          "type": "slashing",
-          "value": 10
+          "value": "10 (except silver)"
         }
       ],
       "ritualcasting": [
@@ -2332,10 +2273,7 @@
       ],
       "weaknesses": {},
       "resistances": {
-        "bludgeoning": 5,
-        "physical": 5,
-        "piercing": 5,
-        "slashing": 5
+        "physical": "5 (except ghost touch)"
       },
       "movement": {
         "walk": 40
@@ -2371,27 +2309,27 @@
         "offensive": [
           {
             "name": "Gallop",
-            "text": "The shadowbound mare Strides twice. It has a +10-foot circumstance bonus to its Speed during these Strides.",
+            "text": "The shadowbound mare [Strides](/action/stride-player-core) twice. It has a +10-foot circumstance bonus to its Speed during these Strides.",
             "traits": [],
             "actions": "two",
-            "description": "The shadowbound mare Strides twice. It has a +10-foot circumstance bonus to its Speed during these Strides."
+            "description": "The shadowbound mare [Strides](/action/stride-player-core) twice. It has a +10-foot circumstance bonus to its Speed during these Strides."
           },
           {
             "name": "Shadow Form",
-            "text": "A shadowbound mare can assume a shadowy form. In this state, the creature gains the [incorporeal](/trait/incorporeal) trait. It has resistance 10 to all damage (except force, _ghost touch_, spirit, or vitality; double resistance vs. non-magical), is immune to precision damage, and can't use any actions with the attack or [manipulate](/trait/manipulate) trait. It has a [fly Speed](/rule/fly-speed-rules-2350) of 15 feet and can slip through tiny cracks. The shadowbound creature can Dismiss this effect to become solid again, but if it does so in an area of bright light, it's stunned 1 for 1 round.",
+            "text": "A shadowbound mare can assume a shadowy form. In this state, the creature gains the [incorporeal](/trait/incorporeal) trait. It has resistance 10 to all damage (except [force](/trait/force), _[ghost touch](/item/ghost-touch-gm-core)_, [spirit](/trait/spirit), or [vitality](/trait/vitality); double resistance vs. non-magical), is immune to precision damage, and can't use any actions with the [attack](/trait/attack) or [manipulate](/trait/manipulate) trait. It has a [fly Speed](/rule/fly-speed-rules-2350) of 15 feet and can slip through tiny cracks. The shadowbound creature can [Dismiss](/action/dismiss-player-core) this effect to become solid again, but if it does so in an area of bright light, it's [stunned](/condition/stunned-player-core) 1 for 1 round.",
             "traits": [
               "concentrate",
               "polymorph",
               "shadow"
             ],
             "actions": "three",
-            "description": "A shadowbound mare can assume a shadowy form. In this state, the creature gains the [incorporeal](/trait/incorporeal) trait. It has resistance 10 to all damage (except force, _ghost touch_, spirit, or vitality; double resistance vs. non-magical), is immune to precision damage, and can't use any actions with the attack or [manipulate](/trait/manipulate) trait. It has a [fly Speed](/rule/fly-speed-rules-2350) of 15 feet and can slip through tiny cracks. The shadowbound creature can Dismiss this effect to become solid again, but if it does so in an area of bright light, it's stunned 1 for 1 round."
+            "description": "A shadowbound mare can assume a shadowy form. In this state, the creature gains the [incorporeal](/trait/incorporeal) trait. It has resistance 10 to all damage (except [force](/trait/force), _[ghost touch](/item/ghost-touch-gm-core)_, [spirit](/trait/spirit), or [vitality](/trait/vitality); double resistance vs. non-magical), is immune to precision damage, and can't use any actions with the [attack](/trait/attack) or [manipulate](/trait/manipulate) trait. It has a [fly Speed](/rule/fly-speed-rules-2350) of 15 feet and can slip through tiny cracks. The shadowbound creature can [Dismiss](/action/dismiss-player-core) this effect to become solid again, but if it does so in an area of bright light, it's [stunned](/condition/stunned-player-core) 1 for 1 round."
           },
           {
             "name": "Shadow Touch",
-            "text": "The creature's Strikes affect incorporeal creatures with the effects of a _ghost touch_\t property rune.",
+            "text": "The creature's [Strikes](/action/strike-player-core) affect [incorporeal](/trait/incorporeal) creatures with the effects of a _[ghost touch](/item/ghost-touch-gm-core)_\t property rune.",
             "traits": [],
-            "description": "The creature's Strikes affect incorporeal creatures with the effects of a _ghost touch_\t property rune."
+            "description": "The creature's [Strikes](/action/strike-player-core) affect [incorporeal](/trait/incorporeal) creatures with the effects of a _[ghost touch](/item/ghost-touch-gm-core)_\t property rune."
           },
           {
             "name": "Trample",
@@ -2459,20 +2397,8 @@
       },
       "resistanceEntries": [
         {
-          "type": "bludgeoning",
-          "value": 5
-        },
-        {
           "type": "physical",
-          "value": 5
-        },
-        {
-          "type": "piercing",
-          "value": 5
-        },
-        {
-          "type": "slashing",
-          "value": 5
+          "value": "5 (except ghost touch)"
         }
       ]
     },
@@ -2605,36 +2531,36 @@
         "offensive": [
           {
             "name": "Darting Swap",
-            "text": "The strix hunter Strides or Flies once, then Interacts to swap weapons.",
+            "text": "The strix hunter [Strides](/action/stride-player-core) or Flies once, then [Interacts](/action/interact-player-core) to swap weapons.",
             "traits": [],
             "actions": "one",
-            "description": "The strix hunter Strides or Flies once, then Interacts to swap weapons."
+            "description": "The strix hunter [Strides](/action/stride-player-core) or Flies once, then [Interacts](/action/interact-player-core) to swap weapons."
           },
           {
             "name": "Intimidating Dive",
-            "text": "The strix hunter Flies downward up to twice their Speed and then makes a [Strike](/action/strike-player-core). If the Strike hits and the hunter moved at least 20 feet downward, the hunter attempts to Demoralize the target.",
+            "text": "The strix hunter Flies downward up to twice their Speed and then makes a [Strike](/action/strike-player-core). If the Strike hits and the hunter moved at least 20 feet downward, the hunter attempts to [Demoralize](/action/demoralize-player-core) the target.",
             "traits": [],
             "actions": "three",
-            "description": "The strix hunter Flies downward up to twice their Speed and then makes a [Strike](/action/strike-player-core). If the Strike hits and the hunter moved at least 20 feet downward, the hunter attempts to Demoralize the target."
+            "description": "The strix hunter Flies downward up to twice their Speed and then makes a [Strike](/action/strike-player-core). If the Strike hits and the hunter moved at least 20 feet downward, the hunter attempts to [Demoralize](/action/demoralize-player-core) the target."
           },
           {
             "name": "Singing Shot",
-            "text": "**Requirements** The hunter is holding a ranged weapon and their prey is within their first range increment; **Effect** The strix hunter sings out, calling for a tandem attack. The strix hunter makes a ranged [Strike](/action/strike-player-core) against their prey, and a single ally within 30 feet can use their reaction to make a Strike against the same target. If both attacks hit, the target is off-guard until the start of the hunter’s next turn.",
+            "text": "**Requirements** The hunter is holding a ranged weapon and their prey is within their first range increment; **Effect** The strix hunter sings out, calling for a tandem attack. The strix hunter makes a ranged [Strike](/action/strike-player-core) against their prey, and a single ally within 30 feet can use their reaction to make a Strike against the same target. If both attacks hit, the target is [off-guard](/condition/off-guard-player-core) until the start of the hunter’s next turn.",
             "traits": [
               "auditory"
             ],
             "actions": "two",
-            "effect": "The strix hunter sings out, calling for a tandem attack. The strix hunter makes a ranged [Strike](/action/strike-player-core) against their prey, and a single ally within 30 feet can use their reaction to make a Strike against the same target. If both attacks hit, the target is off-guard until the start of the hunter’s next turn.",
+            "effect": "The strix hunter sings out, calling for a tandem attack. The strix hunter makes a ranged [Strike](/action/strike-player-core) against their prey, and a single ally within 30 feet can use their reaction to make a Strike against the same target. If both attacks hit, the target is [off-guard](/condition/off-guard-player-core) until the start of the hunter’s next turn.",
             "description": "**Requirements** The hunter is holding a ranged weapon and their prey is within their first range increment"
           },
           {
             "name": "Stalk Prey",
-            "text": "The strix hunter designates a single creature they can see and hear, or one they’re Tracking, as their prey. The hunter gains a +2 circumstance bonus to Perception checks to [Seek](/action/seek-player-core) the prey and to Survival checks to Track the prey. The first time the hunter hits their prey in a round, they deal an additional 1d8 precision damage. These effects last until the hunter uses Stalk Prey again.",
+            "text": "The strix hunter designates a single creature they can see and hear, or one they’re Tracking, as their prey. The hunter gains a +2 circumstance bonus to Perception checks to [Seek](/action/seek-player-core) the prey and to [Survival](/rule/survival-skill-player-core) checks to [Track](/action/track-player-core) the prey. The first time the hunter hits their prey in a round, they deal an additional 1d8 precision damage. These effects last until the hunter uses Stalk Prey again.",
             "traits": [
               "concentrate"
             ],
             "actions": "one",
-            "description": "The strix hunter designates a single creature they can see and hear, or one they’re Tracking, as their prey. The hunter gains a +2 circumstance bonus to Perception checks to [Seek](/action/seek-player-core) the prey and to Survival checks to Track the prey. The first time the hunter hits their prey in a round, they deal an additional 1d8 precision damage. These effects last until the hunter uses Stalk Prey again."
+            "description": "The strix hunter designates a single creature they can see and hear, or one they’re Tracking, as their prey. The hunter gains a +2 circumstance bonus to Perception checks to [Seek](/action/seek-player-core) the prey and to [Survival](/rule/survival-skill-player-core) checks to [Track](/action/track-player-core) the prey. The first time the hunter hits their prey in a round, they deal an additional 1d8 precision damage. These effects last until the hunter uses Stalk Prey again."
           }
         ]
       },
@@ -2802,12 +2728,12 @@
         "defensive": [
           {
             "name": "Pungent Aura",
-            "text": "10 feet. Creatures other than yzobus or hobgoblins that enter or start their turn in the yzobu’s aura must succeed at a DC 17 Fortitude save or become sickened 1 (sickened 2 on a critical failure). A creature that succeeds at its save or recovers from being sickened is temporarily immune to all yzobus’ auras for 1 minute.",
+            "text": "10 feet. Creatures other than yzobus or hobgoblins that enter or start their turn in the yzobu’s aura must succeed at a DC 17 Fortitude save or become [sickened](/condition/sickened-player-core) 1 (sickened 2 on a critical failure). A creature that succeeds at its save or recovers from being sickened is temporarily immune to all yzobus’ auras for 1 minute.",
             "traits": [
               "aura",
               "olfactory"
             ],
-            "description": "10 feet. Creatures other than yzobus or hobgoblins that enter or start their turn in the yzobu’s aura must succeed at a DC 17 Fortitude save or become sickened 1 (sickened 2 on a critical failure). A creature that succeeds at its save or recovers from being sickened is temporarily immune to all yzobus’ auras for 1 minute."
+            "description": "10 feet. Creatures other than yzobus or hobgoblins that enter or start their turn in the yzobu’s aura must succeed at a DC 17 Fortitude save or become [sickened](/condition/sickened-player-core) 1 (sickened 2 on a critical failure). A creature that succeeds at its save or recovers from being sickened is temporarily immune to all yzobus’ auras for 1 minute."
           },
           {
             "name": "Bucking Blow",

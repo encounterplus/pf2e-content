@@ -6,18 +6,18 @@
     "systemVersion": "1.2.10",
     "name": "Abrasive Drag",
     "slug": "abrasive-drag-cheliax-feat-feat-9517",
-    "descr": "**Archetype** [Cavalier](/archetype/cavalier-player-core-2)\n\n**Prerequisites**\n[Cavalier Dedication](/feat/cavalier-dedication-player-core-2)\n\n**Requirements**\nYou are mounted and have a creature [grabbed](/condition/grabbed-player-core) or [restrained](/condition/restrained-player-core).\n\n---\n\nYour mount attempts an Athletics check to [Trip](/action/trip-player-core) the creature you’ve grabbed or restrained, then Strides. The grabbed or restrained creature keeps that condition and is pulled to a space within your reach. This is forced movement. If the grabbed or restrained creature is [prone](/condition/prone-player-core), it takes 2 slashing damage for every 5 feet it moved.",
+    "descr": "**Archetype** [Cavalier](/archetype/cavalier-player-core-2)\n\n**Requirements**\nYou are mounted and have a creature [grabbed](/condition/grabbed-player-core) or [restrained](/condition/restrained-player-core).\n\n---\n\nYour mount attempts an [Athletics](/rule/athletics-skill-player-core) check to [Trip](/action/trip-player-core) the creature you’ve grabbed or restrained, then [Strides](/action/stride-player-core). The grabbed or restrained creature keeps that condition and is pulled to a space within your reach. This is forced movement. If the grabbed or restrained creature is [prone](/condition/prone-player-core), it takes 2 slashing damage for every 5 feet it moved.",
     "data": {
       "level": 12,
       "rarity": "uncommon",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Cavalier Dedication",
+      "prerequisites": "[Cavalier Dedication](/feat/cavalier-dedication-player-core-2)",
       "frequency": "",
-      "requirements": "You are mounted and have a creature grabbed or restrained.",
+      "requirements": "You are mounted and have a creature [grabbed](/condition/grabbed-player-core) or [restrained](/condition/restrained-player-core).",
       "trigger": "",
-      "benefits": "**Archetype** Cavalier\n\n**Prerequisites**\nCavalier Dedication\n\n**Requirements**\nYou are mounted and have a creature grabbed or restrained.\n\n---\n\nYour mount attempts an Athletics check to Trip the creature you’ve grabbed or restrained, then Strides. The grabbed or restrained creature keeps that condition and is pulled to a space within your reach. This is forced movement. If the grabbed or restrained creature is prone, it takes 2 slashing damage for every 5 feet it moved.",
+      "benefits": "**Archetype** Cavalier\n\n**Requirements**\nYou are mounted and have a creature grabbed or restrained.\n\n---\n\nYour mount attempts an Athletics check to Trip the creature you’ve grabbed or restrained, then Strides. The grabbed or restrained creature keeps that condition and is pulled to a space within your reach. This is forced movement. If the grabbed or restrained creature is prone, it takes 2 slashing damage for every 5 feet it moved.",
       "actions": "two",
       "traitLinks": [
         {
@@ -55,7 +55,7 @@
     "systemVersion": "1.2.10",
     "name": "Ancestor's Transformation",
     "slug": "ancestor-s-transformation-cheliax-feat-feat-9474",
-    "descr": "---\n\nYou can commune with ancestor spirits to assume the form of an enormous primeval strix. You can cast 5th-rank _[aerial form](/spell/aerial-form-player-core)_ as a primal innate spell once per day, but you take the form of a primeval strix, using the statistics for a bird form.",
+    "descr": "You can commune with ancestor spirits to assume the form of an enormous primeval strix. You can cast 5th-rank _[aerial form](/spell/aerial-form-player-core)_ as a primal innate spell once per day, but you take the form of a primeval strix, using the statistics for a bird form.",
     "data": {
       "level": 13,
       "rarity": "common",
@@ -66,7 +66,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nYou can commune with ancestor spirits to assume the form of an enormous primeval strix. You can cast 5th-rank _aerial form_ as a primal innate spell once per day, but you take the form of a primeval strix, using the statistics for a bird form.",
+      "benefits": "You can commune with ancestor spirits to assume the form of an enormous primeval strix. You can cast 5th-rank _aerial form_ as a primal innate spell once per day, but you take the form of a primeval strix, using the statistics for a bird form.",
       "traitLinks": [
         {
           "label": "strix",
@@ -103,7 +103,7 @@
     "systemVersion": "1.2.10",
     "name": "Balm Bomb",
     "slug": "balm-bomb-cheliax-feat-feat-9535",
-    "descr": "**Prerequisites**\nchirurgeon research field\n\n---\n\nYou can incorporate healing elixirs into your alchemical bombs as submunitions. As part of Quick Alchemy to create the bomb, you expend a second versatile vial to create a common alchemical elixir with the [healing](/trait/healing) trait that you could create with Quick Alchemy. If you succeed at a Strike with the bomb, a willing ally within 5 feet of the target gains the benefits of activating the elixir and is temporarily immune to [splash](/trait/splash) damage from the bomb for that Strike.",
+    "descr": "You can incorporate healing elixirs into your alchemical bombs as submunitions. As part of [Quick Alchemy](/action/quick-alchemy-player-core-2) to create the bomb, you expend a second versatile vial to create a common alchemical elixir with the [healing](/trait/healing) trait that you could create with Quick Alchemy. If you succeed at a [Strike](/action/strike-player-core) with the bomb, a willing ally within 5 feet of the target gains the benefits of activating the elixir and is temporarily immune to [splash](/trait/splash) damage from the bomb for that Strike.",
     "data": {
       "level": 12,
       "rarity": "uncommon",
@@ -115,7 +115,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Prerequisites**\nchirurgeon research field\n\n---\n\nYou can incorporate healing elixirs into your alchemical bombs as submunitions. As part of Quick Alchemy to create the bomb, you expend a second versatile vial to create a common alchemical elixir with the healing trait that you could create with Quick Alchemy. If you succeed at a Strike with the bomb, a willing ally within 5 feet of the target gains the benefits of activating the elixir and is temporarily immune to splash damage from the bomb for that Strike.",
+      "benefits": "You can incorporate healing elixirs into your alchemical bombs as submunitions. As part of Quick Alchemy to create the bomb, you expend a second versatile vial to create a common alchemical elixir with the healing trait that you could create with Quick Alchemy. If you succeed at a Strike with the bomb, a willing ally within 5 feet of the target gains the benefits of activating the elixir and is temporarily immune to splash damage from the bomb for that Strike.",
       "traitLinks": [
         {
           "label": "additive",
@@ -157,7 +157,7 @@
     "systemVersion": "1.2.10",
     "name": "Become As Shadow",
     "slug": "become-as-shadow-cheliax-feat-feat-9460",
-    "descr": "**Frequency**\nonce per day\n\n---\n\nFor 1 minute, you become as insubstantial as shadow. You gain the [incorporeal](/trait/incorporeal) trait and resistance 10 to all damage except force, spirit, and damage from Strikes with weapons with the _[ghost touch](/item/ghost-touch-gm-core)_ property; double this resistance against non-magical damage. However, whenever you are in an area of bright light, you are [enfeebled](/condition/enfeebled-player-core) 3 and [off-guard](/condition/off-guard-player-core); you can't remove these conditions for as long as you remain in bright light. You can [Dismiss](/action/dismiss-player-core) this ability, returning to your solid form.",
+    "descr": "**Frequency**\nonce per day\n\n---\n\nFor 1 minute, you become as insubstantial as shadow. You gain the [incorporeal](/trait/incorporeal) trait and resistance 10 to all damage except force, spirit, and damage from [Strikes](/action/strike-player-core) with weapons with the _[ghost touch](/item/ghost-touch-gm-core)_ property; double this resistance against non-magical damage. However, whenever you are in an area of bright light, you are [enfeebled](/condition/enfeebled-player-core) 3 and [off-guard](/condition/off-guard-player-core); you can't remove these conditions for as long as you remain in bright light. You can [Dismiss](/action/dismiss-player-core) this ability, returning to your solid form.",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -224,7 +224,7 @@
     "systemVersion": "1.2.10",
     "name": "Blazing Mutagen",
     "slug": "blazing-mutagen-cheliax-feat-feat-9533",
-    "descr": "**Prerequisites**\nmutagenist research field\n\n---\n\nYou can adulterate alchemical mutagens with volatile goblin oils that spill from your pores, coating your weapons and skin. While under the effects of the mutagen, your melee Strikes deal 1d4 additional [persistent fire damage](/condition/persistent-damage-player-core). When you drink the mutagen, you take 2d4 persistent fire damage, which ignores resistances and immunities to fire. If your persistent fire damage ends, you no longer deal persistent fire damage with your Strikes.",
+    "descr": "You can adulterate alchemical mutagens with volatile goblin oils that spill from your pores, coating your weapons and skin. While under the effects of the mutagen, your melee [Strikes](/action/strike-player-core) deal 1d4 additional [persistent fire damage](/condition/persistent-damage-player-core). When you drink the mutagen, you take 2d4 persistent fire damage, which ignores resistances and immunities to fire. If your persistent fire damage ends, you no longer deal persistent fire damage with your Strikes.",
     "data": {
       "level": 8,
       "rarity": "uncommon",
@@ -236,7 +236,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Prerequisites**\nmutagenist research field\n\n---\n\nYou can adulterate alchemical mutagens with volatile goblin oils that spill from your pores, coating your weapons and skin. While under the effects of the mutagen, your melee Strikes deal 1d4 additional persistent fire damage. When you drink the mutagen, you take 2d4 persistent fire damage, which ignores resistances and immunities to fire. If your persistent fire damage ends, you no longer deal persistent fire damage with your Strikes.",
+      "benefits": "You can adulterate alchemical mutagens with volatile goblin oils that spill from your pores, coating your weapons and skin. While under the effects of the mutagen, your melee Strikes deal 1d4 additional persistent fire damage. When you drink the mutagen, you take 2d4 persistent fire damage, which ignores resistances and immunities to fire. If your persistent fire damage ends, you no longer deal persistent fire damage with your Strikes.",
       "traitLinks": [
         {
           "label": "additive",
@@ -278,7 +278,7 @@
     "systemVersion": "1.2.10",
     "name": "Bugbear Lore",
     "slug": "bugbear-lore-cheliax-feat-feat-9421",
-    "descr": "---\n\nYou gain the trained proficiency rank in Intimidation and Stealth. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Bugbear Lore.",
+    "descr": "You gain the trained proficiency rank in [Intimidation](/rule/intimidation-skill-player-core) and [Stealth](/rule/stealth-skill-player-core). If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Bugbear Lore.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -289,7 +289,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nYou gain the trained proficiency rank in Intimidation and Stealth. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the Additional Lore general feat for Bugbear Lore.",
+      "benefits": "You gain the trained proficiency rank in Intimidation and Stealth. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the Additional Lore general feat for Bugbear Lore.",
       "traitLinks": [
         {
           "label": "bugbear",
@@ -326,7 +326,7 @@
     "systemVersion": "1.2.10",
     "name": "Bugbear Weapon Familiarity",
     "slug": "bugbear-weapon-familiarity-cheliax-feat-feat-9422",
-    "descr": "---\n\nYou gain access to the capturing spetum. You have familiarity with the [bastard sword](/item/bastard-sword-player-core), [capturing spetum](/item/capturing-spetum-player-core-2), [falchion](/item/falchion-player-core), [scourge](/item/scourge-battlecry), [scythe](/item/scythe-player-core), and [whip](/item/whip-player-core)—for the purpose of proficiency, you treat any of these that are martial weapons as simple weapons and any that are advanced weapons as martial weapons.\n\nAt 5th level, whenever you get a critical hit with one of these weapons, you get its critical specialization effect.",
+    "descr": "You gain access to the capturing spetum. You have familiarity with the [bastard sword](/item/bastard-sword-player-core), [capturing spetum](/item/capturing-spetum-player-core-2), [falchion](/item/falchion-player-core), [scourge](/item/scourge-battlecry), [scythe](/item/scythe-player-core), and [whip](/item/whip-player-core)—for the purpose of proficiency, you treat any of these that are martial weapons as simple weapons and any that are advanced weapons as martial weapons.\n\nAt 5th level, whenever you get a critical hit with one of these weapons, you get its critical specialization effect.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -337,7 +337,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nYou gain access to the capturing spetum. You have familiarity with the bastard sword, capturing spetum, falchion, scourge, scythe, and whip—for the purpose of proficiency, you treat any of these that are martial weapons as simple weapons and any that are advanced weapons as martial weapons.\n\nAt 5th level, whenever you get a critical hit with one of these weapons, you get its critical specialization effect.",
+      "benefits": "You gain access to the capturing spetum. You have familiarity with the bastard sword, capturing spetum, falchion, scourge, scythe, and whip—for the purpose of proficiency, you treat any of these that are martial weapons as simple weapons and any that are advanced weapons as martial weapons.\n\nAt 5th level, whenever you get a critical hit with one of these weapons, you get its critical specialization effect.",
       "traitLinks": [
         {
           "label": "bugbear",
@@ -374,18 +374,18 @@
     "systemVersion": "1.2.10",
     "name": "Bushwhack",
     "slug": "bushwhack-cheliax-feat-feat-9423",
-    "descr": "**Prerequisites**\nTrained in Stealth\n\n**Requirements**\nYou are [undetected](/condition/undetected-player-core) by a creature.\n\n---\n\nYou appear from seemingly nowhere to grab an unsuspecting victim. Stride up to 10 feet and attempt to [Grapple](/action/grapple-player-core) a creature you are undetected by. If you succeed, you deal bludgeoning damage equal to your Strength modifier to the target (double damage if you critically succeed).",
+    "descr": "**Requirements**\nYou are [undetected](/condition/undetected-player-core) by a creature.\n\n---\n\nYou appear from seemingly nowhere to grab an unsuspecting victim. [Stride](/action/stride-player-core) up to 10 feet and attempt to [Grapple](/action/grapple-player-core) a creature you are undetected by. If you succeed, you deal bludgeoning damage equal to your Strength modifier to the target (double damage if you critically succeed).",
     "data": {
       "level": 1,
       "rarity": "common",
       "traits": [
         "bugbear"
       ],
-      "prerequisites": "Trained in Stealth",
+      "prerequisites": "Trained in [Stealth](/rule/stealth-skill-player-core)",
       "frequency": "",
-      "requirements": "You are undetected by a creature.",
+      "requirements": "You are [undetected](/condition/undetected-player-core) by a creature.",
       "trigger": "",
-      "benefits": "**Prerequisites**\nTrained in Stealth\n\n**Requirements**\nYou are undetected by a creature.\n\n---\n\nYou appear from seemingly nowhere to grab an unsuspecting victim. Stride up to 10 feet and attempt to Grapple a creature you are undetected by. If you succeed, you deal bludgeoning damage equal to your Strength modifier to the target (double damage if you critically succeed).",
+      "benefits": "**Requirements**\nYou are undetected by a creature.\n\n---\n\nYou appear from seemingly nowhere to grab an unsuspecting victim. Stride up to 10 feet and attempt to Grapple a creature you are undetected by. If you succeed, you deal bludgeoning damage equal to your Strength modifier to the target (double damage if you critically succeed).",
       "actions": "one",
       "traitLinks": [
         {
@@ -423,7 +423,7 @@
     "systemVersion": "1.2.10",
     "name": "Call Hellfire",
     "slug": "call-hellfire-cheliax-feat-feat-9483",
-    "descr": "**Archetype** [Hellbound Aspirant](/archetype/hellbound-aspirant-cheliax-archetype-archetype-397)\n\n**Frequency**\nonce per 10 minutes\n\n**Prerequisites**\n[Hellbound Aspirant Dedication](/feat/hellbound-aspirant-dedication-cheliax-feat-feat-9478)\n\n---\n\nYou unleash a blast of hellish fire. Each creature in a 10-foot emanation around you takes 6d6 fire damage and 1d4 [persistent spirit damage](/condition/persistent-damage-player-core), with a basic Reflex save against the higher of your class DC or spell DC. This damage increases by 2d6 at 10th level and every 2 levels thereafter.",
+    "descr": "**Archetype** [Hellbound Aspirant](/archetype/hellbound-aspirant-cheliax-archetype-archetype-397)\n\n**Frequency**\nonce per 10 minutes\n\n---\n\nYou unleash a blast of hellish fire. Each creature in a 10-foot emanation around you takes 6d6 fire damage and 1d4 [persistent spirit damage](/condition/persistent-damage-player-core), with a [basic](/rule/basic-saving-throws-rules-2297) Reflex save against the higher of your class DC or spell DC. This damage increases by 2d6 at 10th level and every 2 levels thereafter.",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -432,11 +432,11 @@
         "fire",
         "unholy"
       ],
-      "prerequisites": "Hellbound Aspirant Dedication",
+      "prerequisites": "[Hellbound Aspirant Dedication](/feat/hellbound-aspirant-dedication-cheliax-feat-feat-9478)",
       "frequency": "once per 10 minutes",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Archetype** Hellbound Aspirant\n\n**Frequency**\nonce per 10 minutes\n\n**Prerequisites**\nHellbound Aspirant Dedication\n\n---\n\nYou unleash a blast of hellish fire. Each creature in a 10-foot emanation around you takes 6d6 fire damage and 1d4 persistent spirit damage, with a basic Reflex save against the higher of your class DC or spell DC. This damage increases by 2d6 at 10th level and every 2 levels thereafter.",
+      "benefits": "**Archetype** Hellbound Aspirant\n\n**Frequency**\nonce per 10 minutes\n\n---\n\nYou unleash a blast of hellish fire. Each creature in a 10-foot emanation around you takes 6d6 fire damage and 1d4 persistent spirit damage, with a basic Reflex save against the higher of your class DC or spell DC. This damage increases by 2d6 at 10th level and every 2 levels thereafter.",
       "actions": "two",
       "traitLinks": [
         {
@@ -484,7 +484,7 @@
     "systemVersion": "1.2.10",
     "name": "Clever Shadow",
     "slug": "clever-shadow-cheliax-feat-feat-9450",
-    "descr": "---\n\nYou can perform simple [Interact](/action/interact-player-core) actions with your shadow, such as opening an unlocked door. Anything your shadow Interacts with must be within your reach. Your shadow can’t [perform](/action/perform-player-core) actions that require significant manual dexterity, including any action that would require a check to accomplish, and you can’t use it to hold items.\n\n## Clever Shadow leads to...\n\n[Hefting Shadow](/feat/hefting-shadow-cheliax-feat-feat-9454)",
+    "descr": "You can perform simple [Interact](/action/interact-player-core) actions with your shadow, such as opening an unlocked door. Anything your shadow Interacts with must be within your reach. Your shadow can’t [perform](/action/perform-player-core) actions that require significant manual dexterity, including any action that would require a check to accomplish, and you can’t use it to hold items.\n\n## Clever Shadow leads to...\n\n[Hefting Shadow](/feat/hefting-shadow-cheliax-feat-feat-9454)",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -497,7 +497,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nYou can perform simple Interact actions with your shadow, such as opening an unlocked door. Anything your shadow Interacts with must be within your reach. Your shadow can’t perform actions that require significant manual dexterity, including any action that would require a check to accomplish, and you can’t use it to hold items.\n\n## Clever Shadow leads to...\n\nHefting Shadow",
+      "benefits": "You can perform simple Interact actions with your shadow, such as opening an unlocked door. Anything your shadow Interacts with must be within your reach. Your shadow can’t perform actions that require significant manual dexterity, including any action that would require a check to accomplish, and you can’t use it to hold items.\n\n## Clever Shadow leads to...\n\nHefting Shadow",
       "traitLinks": [
         {
           "label": "fetchling",
@@ -544,7 +544,7 @@
     "systemVersion": "1.2.10",
     "name": "Combustible Poison",
     "slug": "combustible-poison-cheliax-feat-feat-9532",
-    "descr": "**Prerequisites**\ntoxicologist research field\n\n---\n\nWhy should bombs get to have all the fun setting things on fire? You can add a combustible additive to an alchemical poison. If a creature fails its initial saving throw against the poison, it also takes 1d4 [persistent fire damage](/condition/persistent-damage-player-core). If a creature is already taking persistent fire damage, it instead takes a –1 circumstance penalty to its initial saving throw against the poison.",
+    "descr": "Why should bombs get to have all the fun setting things on fire? You can add a combustible additive to an alchemical poison. If a creature fails its initial saving throw against the poison, it also takes 1d4 [persistent fire damage](/condition/persistent-damage-player-core). If a creature is already taking persistent fire damage, it instead takes a –1 circumstance penalty to its initial saving throw against the poison.",
     "data": {
       "level": 6,
       "rarity": "uncommon",
@@ -556,7 +556,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Prerequisites**\ntoxicologist research field\n\n---\n\nWhy should bombs get to have all the fun setting things on fire? You can add a combustible additive to an alchemical poison. If a creature fails its initial saving throw against the poison, it also takes 1d4 persistent fire damage. If a creature is already taking persistent fire damage, it instead takes a –1 circumstance penalty to its initial saving throw against the poison.",
+      "benefits": "Why should bombs get to have all the fun setting things on fire? You can add a combustible additive to an alchemical poison. If a creature fails its initial saving throw against the poison, it also takes 1d4 persistent fire damage. If a creature is already taking persistent fire damage, it instead takes a –1 circumstance penalty to its initial saving throw against the poison.",
       "traitLinks": [
         {
           "label": "additive",
@@ -598,7 +598,7 @@
     "systemVersion": "1.2.10",
     "name": "Coursing Weave",
     "slug": "coursing-weave-cheliax-feat-feat-9476",
-    "descr": "**Trigger**\nA creature misses you with a ranged attack.\n\n---\n\nStride up to your Speed. If you have a fly Speed, you can instead Fly up to your fly Speed.",
+    "descr": "**Trigger**\nA creature misses you with a ranged attack.\n\n---\n\n[Stride](/action/stride-player-core) up to your Speed. If you have a fly Speed, you can instead [Fly](/action/fly-player-core) up to your fly Speed.",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -647,18 +647,18 @@
     "systemVersion": "1.2.10",
     "name": "Crush Their Spirits",
     "slug": "crush-their-spirits-cheliax-feat-feat-9439",
-    "descr": "**Prerequisites**\nExpert in Intimidation\n\n---\n\nOne foe or many, you can break their morale all the same. When you [Demoralize](/action/demoralize-player-core), you can target up to 2 creatures within 30 feet of you. If you’re a master in Intimidation, you can Demoralize up to 4 creatures instead, or 8 creatures if you’re legendary.",
+    "descr": "One foe or many, you can break their morale all the same. When you [Demoralize](/action/demoralize-player-core), you can target up to 2 creatures within 30 feet of you. If you’re a master in [Intimidation](/rule/intimidation-skill-player-core), you can Demoralize up to 4 creatures instead, or 8 creatures if you’re legendary.",
     "data": {
       "level": 13,
       "rarity": "common",
       "traits": [
         "bugbear"
       ],
-      "prerequisites": "Expert in Intimidation",
+      "prerequisites": "Expert in [Intimidation](/rule/intimidation-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Prerequisites**\nExpert in Intimidation\n\n---\n\nOne foe or many, you can break their morale all the same. When you Demoralize, you can target up to 2 creatures within 30 feet of you. If you’re a master in Intimidation, you can Demoralize up to 4 creatures instead, or 8 creatures if you’re legendary.",
+      "benefits": "One foe or many, you can break their morale all the same. When you Demoralize, you can target up to 2 creatures within 30 feet of you. If you’re a master in Intimidation, you can Demoralize up to 4 creatures instead, or 8 creatures if you’re legendary.",
       "traitLinks": [
         {
           "label": "bugbear",
@@ -762,18 +762,18 @@
     "systemVersion": "1.2.10",
     "name": "Devil In Disguise",
     "slug": "devil-in-disguise-cheliax-feat-feat-9481",
-    "descr": "**Archetype** [Hellbound Aspirant](/archetype/hellbound-aspirant-cheliax-archetype-archetype-397)\n\n**Prerequisites**\n[Hellbound Aspirant Dedication](/feat/hellbound-aspirant-dedication-cheliax-feat-feat-9478); Trained in Deception\n\n---\n\nIf you are [doomed](/condition/doomed-player-core) when you assemble a disguise to [Impersonate](/action/impersonate-player-core), you gain a +2 circumstance bonus to your Deception checks to interact with someone while disguised and to the DC for observers to detect your disguise. Additionally, you can cast 3rd-rank _[illusory disguise](/spell/illusory-disguise-player-core)_ as a divine innate spell once per day.",
+    "descr": "**Archetype** [Hellbound Aspirant](/archetype/hellbound-aspirant-cheliax-archetype-archetype-397)\n\n---\n\nIf you are [doomed](/condition/doomed-player-core) when you assemble a disguise to [Impersonate](/action/impersonate-player-core), you gain a +2 circumstance bonus to your [Deception](/rule/deception-skill-player-core) checks to interact with someone while disguised and to the DC for observers to detect your disguise. Additionally, you can cast 3rd-rank _[illusory disguise](/spell/illusory-disguise-player-core)_ as a divine innate spell once per day.",
     "data": {
       "level": 6,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Hellbound Aspirant Dedication; Trained in Deception",
+      "prerequisites": "[Hellbound Aspirant Dedication](/feat/hellbound-aspirant-dedication-cheliax-feat-feat-9478); Trained in [Deception](/rule/deception-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Archetype** Hellbound Aspirant\n\n**Prerequisites**\nHellbound Aspirant Dedication; Trained in Deception\n\n---\n\nIf you are doomed when you assemble a disguise to Impersonate, you gain a +2 circumstance bonus to your Deception checks to interact with someone while disguised and to the DC for observers to detect your disguise. Additionally, you can cast 3rd-rank _illusory disguise_ as a divine innate spell once per day.",
+      "benefits": "**Archetype** Hellbound Aspirant\n\n---\n\nIf you are doomed when you assemble a disguise to Impersonate, you gain a +2 circumstance bonus to your Deception checks to interact with someone while disguised and to the DC for observers to detect your disguise. Additionally, you can cast 3rd-rank _illusory disguise_ as a divine innate spell once per day.",
       "traitLinks": [
         {
           "label": "archetype",
@@ -810,18 +810,18 @@
     "systemVersion": "1.2.10",
     "name": "Devil's Wings",
     "slug": "devil-s-wings-cheliax-feat-feat-9487",
-    "descr": "**Archetype** [Hellbound Aspirant](/archetype/hellbound-aspirant-cheliax-archetype-archetype-397)\n\n**Prerequisites**\n[Hellbound Aspirant Dedication](/feat/hellbound-aspirant-dedication-cheliax-feat-feat-9478)\n\n---\n\nA pair of leathery wings emerges from your back. You gain a fly Speed equal to your Speed.",
+    "descr": "**Archetype** [Hellbound Aspirant](/archetype/hellbound-aspirant-cheliax-archetype-archetype-397)\n\n---\n\nA pair of leathery wings emerges from your back. You gain a fly Speed equal to your Speed.",
     "data": {
       "level": 16,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Hellbound Aspirant Dedication",
+      "prerequisites": "[Hellbound Aspirant Dedication](/feat/hellbound-aspirant-dedication-cheliax-feat-feat-9478)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Archetype** Hellbound Aspirant\n\n**Prerequisites**\nHellbound Aspirant Dedication\n\n---\n\nA pair of leathery wings emerges from your back. You gain a fly Speed equal to your Speed.",
+      "benefits": "**Archetype** Hellbound Aspirant\n\n---\n\nA pair of leathery wings emerges from your back. You gain a fly Speed equal to your Speed.",
       "traitLinks": [
         {
           "label": "archetype",
@@ -858,7 +858,7 @@
     "systemVersion": "1.2.10",
     "name": "Dispute Terms",
     "slug": "dispute-terms-cheliax-feat-feat-9485",
-    "descr": "**Archetype** [Hellbound Aspirant](/archetype/hellbound-aspirant-cheliax-archetype-archetype-397)\n\n**Prerequisites**\n[Hellbound Aspirant Dedication](/feat/hellbound-aspirant-dedication-cheliax-feat-feat-9478)\n\n**Trigger**\nYour turn begins.\n\n**Requirements**\nYou are [doomed](/condition/doomed-player-core).\n\n---\n\nBy questioning the terms of your contract, you temporarily stave off your doom at the cost of fiendish misfortune. Reduce the value of your doomed condition by 1. You roll your next attack roll, skill check, or saving throw twice and take the worse result.",
+    "descr": "**Archetype** [Hellbound Aspirant](/archetype/hellbound-aspirant-cheliax-archetype-archetype-397)\n\n**Trigger**\nYour turn begins.\n\n**Requirements**\nYou are [doomed](/condition/doomed-player-core).\n\n---\n\nBy questioning the terms of your contract, you temporarily stave off your doom at the cost of fiendish misfortune. Reduce the value of your doomed condition by 1. You roll your next attack roll, skill check, or saving throw twice and take the worse result.",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -866,11 +866,11 @@
         "archetype",
         "misfortune"
       ],
-      "prerequisites": "Hellbound Aspirant Dedication",
+      "prerequisites": "[Hellbound Aspirant Dedication](/feat/hellbound-aspirant-dedication-cheliax-feat-feat-9478)",
       "frequency": "",
-      "requirements": "You are doomed.",
+      "requirements": "You are [doomed](/condition/doomed-player-core).",
       "trigger": "Your turn begins.",
-      "benefits": "**Archetype** Hellbound Aspirant\n\n**Prerequisites**\nHellbound Aspirant Dedication\n\n**Trigger**\nYour turn begins.\n\n**Requirements**\nYou are doomed.\n\n---\n\nBy questioning the terms of your contract, you temporarily stave off your doom at the cost of fiendish misfortune. Reduce the value of your doomed condition by 1. You roll your next attack roll, skill check, or saving throw twice and take the worse result.",
+      "benefits": "**Archetype** Hellbound Aspirant\n\n**Trigger**\nYour turn begins.\n\n**Requirements**\nYou are doomed.\n\n---\n\nBy questioning the terms of your contract, you temporarily stave off your doom at the cost of fiendish misfortune. Reduce the value of your doomed condition by 1. You roll your next attack roll, skill check, or saving throw twice and take the worse result.",
       "actions": "free",
       "traitLinks": [
         {
@@ -913,7 +913,7 @@
     "systemVersion": "1.2.10",
     "name": "Extinguish Light",
     "slug": "extinguish-light-cheliax-feat-feat-9451",
-    "descr": "**Frequency**\nonce every 10 minutes\n\n---\n\nYou wrap shadow around a single unattended light source within 120 feet that’s no larger than a torch. Any non-magical light source you target is automatically extinguished. For magical light sources, attempt a counteract check using your Fortitude or Thievery modifier against the target’s DC. Your counteract rank is equal to half your level rounded up. Successfully counteracting the light source suppresses its ability to produce light for 1 minute, but not any other effects. If you’re in dim light or darkness when you Extinguish Light, its range is 240 feet.",
+    "descr": "**Frequency**\nonce every 10 minutes\n\n---\n\nYou wrap shadow around a single unattended light source within 120 feet that’s no larger than a torch. Any non-magical light source you target is automatically extinguished. For magical light sources, attempt a [counteract](/rule/counteracting-rules-3280) check using your Fortitude or [Thievery](/rule/thievery-skill-player-core) modifier against the target’s DC. Your counteract rank is equal to half your level rounded up. Successfully counteracting the light source suppresses its ability to produce light for 1 minute, but not any other effects. If you’re in dim light or darkness when you Extinguish Light, its range is 240 feet.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -974,7 +974,7 @@
     "systemVersion": "1.2.10",
     "name": "Fearsense",
     "slug": "fearsense-cheliax-feat-feat-9424",
-    "descr": "---\n\nYour sense of smell is so great you can smell fear, and it smells sweet and inviting. You gain scent as an imprecise sense with a range of 30 feet. When used to locate [frightened](/condition/frightened-player-core) creatures, the range increases to 60 feet.",
+    "descr": "Your sense of smell is so great you can smell fear, and it smells sweet and inviting. You gain scent as an [imprecise sense](/rule/senses-rules-2405) with a range of 30 feet. When used to locate [frightened](/condition/frightened-player-core) creatures, the range increases to 60 feet.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -985,7 +985,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nYour sense of smell is so great you can smell fear, and it smells sweet and inviting. You gain scent as an imprecise sense with a range of 30 feet. When used to locate frightened creatures, the range increases to 60 feet.",
+      "benefits": "Your sense of smell is so great you can smell fear, and it smells sweet and inviting. You gain scent as an imprecise sense with a range of 30 feet. When used to locate frightened creatures, the range increases to 60 feet.",
       "traitLinks": [
         {
           "label": "bugbear",
@@ -1022,7 +1022,7 @@
     "systemVersion": "1.2.10",
     "name": "Feathered Cloak",
     "slug": "feathered-cloak-cheliax-feat-feat-9466",
-    "descr": "---\n\nTo blend in with the grounded and wingless, you fold your wings just so on your back, creating the illusion of a feathered cloak. You receive a +2 circumstance bonus to Deception checks to Impersonate a version of yourself who is not a strix.\n\nAdditionally, your folded wings help you obscure objects on your person, providing a +2 circumstance bonus to Stealth checks to [Conceal an Object](/action/conceal-an-object-player-core).",
+    "descr": "To blend in with the grounded and wingless, you fold your wings just so on your back, creating the illusion of a feathered cloak. You receive a +2 circumstance bonus to [Deception](/rule/deception-skill-player-core) checks to Impersonate a version of yourself who is not a strix.\n\nAdditionally, your folded wings help you obscure objects on your person, providing a +2 circumstance bonus to [Stealth](/rule/stealth-skill-player-core) checks to [Conceal an Object](/action/conceal-an-object-player-core).",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -1033,7 +1033,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nTo blend in with the grounded and wingless, you fold your wings just so on your back, creating the illusion of a feathered cloak. You receive a +2 circumstance bonus to Deception checks to Impersonate a version of yourself who is not a strix.\n\nAdditionally, your folded wings help you obscure objects on your person, providing a +2 circumstance bonus to Stealth checks to Conceal an Object.",
+      "benefits": "To blend in with the grounded and wingless, you fold your wings just so on your back, creating the illusion of a feathered cloak. You receive a +2 circumstance bonus to Deception checks to Impersonate a version of yourself who is not a strix.\n\nAdditionally, your folded wings help you obscure objects on your person, providing a +2 circumstance bonus to Stealth checks to Conceal an Object.",
       "traitLinks": [
         {
           "label": "strix",
@@ -1185,18 +1185,18 @@
     "systemVersion": "1.2.10",
     "name": "Fiendish Arms",
     "slug": "fiendish-arms-cheliax-feat-feat-9479",
-    "descr": "**Archetype** [Hellbound Aspirant](/archetype/hellbound-aspirant-cheliax-archetype-archetype-397)\n\n**Prerequisites**\n[Hellbound Aspirant Dedication](/feat/hellbound-aspirant-dedication-cheliax-feat-feat-9478)\n\n---\n\nYour devilish features develop, mutating your body. You gain a hoof unarmed attack that deals 1d4 bludgeoning damage and a horn unarmed attack that deals 1d6 piercing damage. Both attacks are in the brawling group and have the [finesse](/trait/finesse) and [unarmed](/trait/unarmed) traits, and the hoof also has the [agile](/trait/agile) trait. Strikes with these unarmed attacks gain the [sanctified](/trait/sanctified) trait. You also gain the Invoke Infernal Flames action.\n**Invoke Infernal Flames** **Free Action** **Trigger** You critically hit a creature with an unarmed attack granted by this feat; **Requirements** You are [doomed](/condition/doomed-player-core); **Effect** You deal an additional die of weapon damage and 1d4 [persistent fire damage](/condition/persistent-damage-player-core). Then, increase the value of your doomed condition by 1.",
+    "descr": "**Archetype** [Hellbound Aspirant](/archetype/hellbound-aspirant-cheliax-archetype-archetype-397)\n\n---\n\nYour devilish features develop, mutating your body. You gain a hoof unarmed attack that deals 1d4 bludgeoning damage and a horn unarmed attack that deals 1d6 piercing damage. Both attacks are in the brawling group and have the [finesse](/trait/finesse) and [unarmed](/trait/unarmed) traits, and the hoof also has the [agile](/trait/agile) trait. [Strikes](/action/strike-player-core) with these unarmed attacks gain the [sanctified](/trait/sanctified) trait. You also gain the Invoke Infernal Flames action.\n**Invoke Infernal Flames** **Free Action** **Trigger** You critically hit a creature with an unarmed attack granted by this feat; **Requirements** You are [doomed](/condition/doomed-player-core); **Effect** You deal an additional die of weapon damage and 1d4 [persistent fire damage](/condition/persistent-damage-player-core). Then, increase the value of your doomed condition by 1.",
     "data": {
       "level": 4,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Hellbound Aspirant Dedication",
+      "prerequisites": "[Hellbound Aspirant Dedication](/feat/hellbound-aspirant-dedication-cheliax-feat-feat-9478)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Archetype** Hellbound Aspirant\n\n**Prerequisites**\nHellbound Aspirant Dedication\n\n---\n\nYour devilish features develop, mutating your body. You gain a hoof unarmed attack that deals 1d4 bludgeoning damage and a horn unarmed attack that deals 1d6 piercing damage. Both attacks are in the brawling group and have the finesse and unarmed traits, and the hoof also has the agile trait. Strikes with these unarmed attacks gain the sanctified trait. You also gain the Invoke Infernal Flames action.\n**Invoke Infernal Flames** **Free Action** **Trigger** You critically hit a creature with an unarmed attack granted by this feat; **Requirements** You are doomed; **Effect** You deal an additional die of weapon damage and 1d4 persistent fire damage. Then, increase the value of your doomed condition by 1.",
+      "benefits": "**Archetype** Hellbound Aspirant\n\n---\n\nYour devilish features develop, mutating your body. You gain a hoof unarmed attack that deals 1d4 bludgeoning damage and a horn unarmed attack that deals 1d6 piercing damage. Both attacks are in the brawling group and have the finesse and unarmed traits, and the hoof also has the agile trait. Strikes with these unarmed attacks gain the sanctified trait. You also gain the Invoke Infernal Flames action.\n**Invoke Infernal Flames** **Free Action** **Trigger** You critically hit a creature with an unarmed attack granted by this feat; **Requirements** You are doomed; **Effect** You deal an additional die of weapon damage and 1d4 persistent fire damage. Then, increase the value of your doomed condition by 1.",
       "traitLinks": [
         {
           "label": "archetype",
@@ -1233,7 +1233,7 @@
     "systemVersion": "1.2.10",
     "name": "Fledgling Flight",
     "slug": "fledgling-flight-cheliax-feat-feat-9462",
-    "descr": "**Frequency**\nonce per round\n\n---\n\nYou can fly through the air in short bursts. You Fly. If you don’t normally have a fly Speed, you gain a fly Speed of 15 feet for this movement. If you aren’t on solid ground at the end of this movement, you fall.\n\n## Fledgling Flight leads to...\n\n[Juvenile Flight](/feat/juvenile-flight-cheliax-feat-feat-9467)",
+    "descr": "**Frequency**\nonce per round\n\n---\n\nYou can fly through the air in short bursts. You [Fly](/action/fly-player-core). If you don’t normally have a fly Speed, you gain a fly Speed of 15 feet for this movement. If you aren’t on solid ground at the end of this movement, you fall.\n\n## Fledgling Flight leads to...\n\n[Juvenile Flight](/feat/juvenile-flight-cheliax-feat-feat-9467)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -1282,7 +1282,7 @@
     "systemVersion": "1.2.10",
     "name": "Flock As One",
     "slug": "flock-as-one-cheliax-feat-feat-9477",
-    "descr": "**Frequency**\nonce per week\n\n---\n\nCalling up deep primal magic, you and a small chosen few are remade into a flock of small birds. In a ceremony that takes 10 minutes to perform, you and up to 5 willing creatures within 15 feet of you are transformed into Tiny birds whose feathers resemble your own. They remain in this form for 8 hours, but an individual target can use the [Sustain](/action/sustain-player-core) action to resume its normal shape or return to its bird form. While in this bird form, a target has a land Speed of 15 feet and a fly Speed of 40 feet; in exploration mode, a target can travel 20 miles per hour. A transformed target can’t Strike, cast spells, or use most manipulate actions.",
+    "descr": "**Frequency**\nonce per week\n\n---\n\nCalling up deep primal magic, you and a small chosen few are remade into a flock of small birds. In a ceremony that takes 10 minutes to perform, you and up to 5 willing creatures within 15 feet of you are transformed into Tiny birds whose feathers resemble your own. They remain in this form for 8 hours, but an individual target can use the [Sustain](/action/sustain-player-core) action to resume its normal shape or return to its bird form. While in this bird form, a target has a land Speed of 15 feet and a fly Speed of 40 feet; in exploration mode, a target can travel 20 miles per hour. A transformed target can’t [Strike](/action/strike-player-core), cast spells, or use most manipulate actions.",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -1342,7 +1342,7 @@
     "systemVersion": "1.2.10",
     "name": "Friend Of Fear",
     "slug": "friend-of-fear-cheliax-feat-feat-9429",
-    "descr": "---\n\nAnytime you gain the [frightened](/condition/frightened-player-core) condition, reduce its value by 1.\n\n## Friend Of Fear leads to...\n\n[Unfaltering Ranks](/feat/unfaltering-ranks-cheliax-feat-feat-9443)",
+    "descr": "Anytime you gain the [frightened](/condition/frightened-player-core) condition, reduce its value by 1.\n\n## Friend Of Fear leads to...\n\n[Unfaltering Ranks](/feat/unfaltering-ranks-cheliax-feat-feat-9443)",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -1353,7 +1353,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nAnytime you gain the frightened condition, reduce its value by 1.\n\n## Friend Of Fear leads to...\n\nUnfaltering Ranks",
+      "benefits": "Anytime you gain the frightened condition, reduce its value by 1.\n\n## Friend Of Fear leads to...\n\nUnfaltering Ranks",
       "traitLinks": [
         {
           "label": "bugbear",
@@ -1390,7 +1390,7 @@
     "systemVersion": "1.2.10",
     "name": "Frightful Figment",
     "slug": "frightful-figment-cheliax-feat-feat-9426",
-    "descr": "---\n\nYou can cast _[figment](/spell/figment-player-core)_ as an occult innate cantrip at will. A cantrip is heightened to a spell rank equal to half your level rounded up. When you cast or sustain _figment_ this way, you can attempt to [Demoralize](/action/demoralize-player-core) with it, instead of Creating a Diversion, and the +2 circumstance bonus applies to your Intimidation check instead of Deception.",
+    "descr": "You can cast _[figment](/spell/figment-player-core)_ as an occult innate cantrip at will. A cantrip is heightened to a spell rank equal to half your level rounded up. When you cast or sustain _figment_ this way, you can attempt to [Demoralize](/action/demoralize-player-core) with it, instead of [Creating a Diversion](/action/create-a-diversion-player-core), and the +2 circumstance bonus applies to your [Intimidation](/rule/intimidation-skill-player-core) check instead of [Deception](/rule/deception-skill-player-core).",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -1401,7 +1401,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nYou can cast _figment_ as an occult innate cantrip at will. A cantrip is heightened to a spell rank equal to half your level rounded up. When you cast or sustain _figment_ this way, you can attempt to Demoralize with it, instead of Creating a Diversion, and the +2 circumstance bonus applies to your Intimidation check instead of Deception.",
+      "benefits": "You can cast _figment_ as an occult innate cantrip at will. A cantrip is heightened to a spell rank equal to half your level rounded up. When you cast or sustain _figment_ this way, you can attempt to Demoralize with it, instead of Creating a Diversion, and the +2 circumstance bonus applies to your Intimidation check instead of Deception.",
       "traitLinks": [
         {
           "label": "bugbear",
@@ -1438,18 +1438,18 @@
     "systemVersion": "1.2.10",
     "name": "Fully Flighted",
     "slug": "fully-flighted-cheliax-feat-feat-9471",
-    "descr": "**Prerequisites**\n[Juvenile Flight](/feat/juvenile-flight-cheliax-feat-feat-9467)\n\n---\n\nYou can take to the skies at any time. You have a fly Speed of 25 feet at all times.\n\n**Special** You can take this feat a second time. If you do, your fly Speed increases to 35 feet.",
+    "descr": "You can take to the skies at any time. You have a fly Speed of 25 feet at all times.\n\n**Special** You can take this feat a second time. If you do, your fly Speed increases to 35 feet.",
     "data": {
       "level": 9,
       "rarity": "common",
       "traits": [
         "strix"
       ],
-      "prerequisites": "Juvenile Flight",
+      "prerequisites": "[Juvenile Flight](/feat/juvenile-flight-cheliax-feat-feat-9467)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Prerequisites**\nJuvenile Flight\n\n---\n\nYou can take to the skies at any time. You have a fly Speed of 25 feet at all times.\n\n**Special** You can take this feat a second time. If you do, your fly Speed increases to 35 feet.",
+      "benefits": "You can take to the skies at any time. You have a fly Speed of 25 feet at all times.\n\n**Special** You can take this feat a second time. If you do, your fly Speed increases to 35 feet.",
       "traitLinks": [
         {
           "label": "strix",
@@ -1486,7 +1486,7 @@
     "systemVersion": "1.2.10",
     "name": "Galloping Launch",
     "slug": "galloping-launch-cheliax-feat-feat-9511",
-    "descr": "**Archetype** [Cavalier](/archetype/cavalier-player-core-2) (Level 6)\n\n**Requirements**\nYou’re mounted, and your mount moved closer to your prey this round.\n\n---\n\nYou use your mount’s momentum to hurl your weapon beyond normal limits. Make a ranged Strike with a thrown weapon. The weapon’s range increment increases by 15 feet for this attack, or 20 feet if your mount’s Speed is 40 feet or greater.",
+    "descr": "**Archetype** [Cavalier](/archetype/cavalier-player-core-2) (Level 6)\n\n**Requirements**\nYou’re mounted, and your mount moved closer to your prey this round.\n\n---\n\nYou use your mount’s momentum to hurl your weapon beyond normal limits. Make a ranged [Strike](/action/strike-player-core) with a thrown weapon. The weapon’s range increment increases by 15 feet for this attack, or 20 feet if your mount’s Speed is 40 feet or greater.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -1541,7 +1541,7 @@
     "systemVersion": "1.2.10",
     "name": "Hard To Fool",
     "slug": "hard-to-fool-cheliax-feat-feat-9445",
-    "descr": "---\n\nYou gain a +1 circumstance bonus to Perception checks against illusions as well as to Will saves against illusions and shadow effects.",
+    "descr": "You gain a +1 circumstance bonus to Perception checks against illusions as well as to Will saves against [illusions](/trait/illusion) and shadow effects.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -1552,7 +1552,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nYou gain a +1 circumstance bonus to Perception checks against illusions as well as to Will saves against illusions and shadow effects.",
+      "benefits": "You gain a +1 circumstance bonus to Perception checks against illusions as well as to Will saves against illusions and shadow effects.",
       "traitLinks": [
         {
           "label": "fetchling",
@@ -1589,18 +1589,18 @@
     "systemVersion": "1.2.10",
     "name": "Hardening Necrosis",
     "slug": "hardening-necrosis-cheliax-feat-feat-9435",
-    "descr": "**Frequency**\nonce per hour\n\n**Prerequisites**\n[Koblak Bugbear](/heritage/koblak-bugbear-cheliax-heritage-heritage-441) heritage\n\n**Trigger**\nYou would take a critical hit that deals physical damage.\n\n---\n\nYour partly undead flesh becomes resistant to the strongest physical attacks. You gain resistance 6 to the triggering damage; this resistance increases to 8 at 13th level, and to 10 at 17th level. However, you are [slowed](/condition/slowed-player-core) 1 for 1 round as your joints seize up and your hardened flesh makes it difficult to move.",
+    "descr": "**Frequency**\nonce per hour\n\n**Trigger**\nYou would take a critical hit that deals physical damage.\n\n---\n\nYour partly undead flesh becomes resistant to the strongest physical attacks. You gain resistance 6 to the triggering damage; this resistance increases to 8 at 13th level, and to 10 at 17th level. However, you are [slowed](/condition/slowed-player-core) 1 for 1 round as your joints seize up and your hardened flesh makes it difficult to move.",
     "data": {
       "level": 9,
       "rarity": "common",
       "traits": [
         "bugbear"
       ],
-      "prerequisites": "Koblak Bugbear heritage",
+      "prerequisites": "[Koblak Bugbear](/heritage/koblak-bugbear-cheliax-heritage-heritage-441) heritage",
       "frequency": "once per hour",
       "requirements": "",
       "trigger": "You would take a critical hit that deals physical damage.",
-      "benefits": "**Frequency**\nonce per hour\n\n**Prerequisites**\nKoblak Bugbear heritage\n\n**Trigger**\nYou would take a critical hit that deals physical damage.\n\n---\n\nYour partly undead flesh becomes resistant to the strongest physical attacks. You gain resistance 6 to the triggering damage; this resistance increases to 8 at 13th level, and to 10 at 17th level. However, you are slowed 1 for 1 round as your joints seize up and your hardened flesh makes it difficult to move.",
+      "benefits": "**Frequency**\nonce per hour\n\n**Trigger**\nYou would take a critical hit that deals physical damage.\n\n---\n\nYour partly undead flesh becomes resistant to the strongest physical attacks. You gain resistance 6 to the triggering damage; this resistance increases to 8 at 13th level, and to 10 at 17th level. However, you are slowed 1 for 1 round as your joints seize up and your hardened flesh makes it difficult to move.",
       "actions": "reaction",
       "traitLinks": [
         {
@@ -1638,7 +1638,7 @@
     "systemVersion": "1.2.10",
     "name": "Hefting Shadow",
     "slug": "hefting-shadow-cheliax-feat-feat-9454",
-    "descr": "**Prerequisites**\n[Clever Shadow](/feat/clever-shadow-cheliax-feat-feat-9450)\n\n---\n\nYour shadow can contain objects. You can Interact with your shadow to store or retrieve objects, just like you would a mundane container (meaning you spend two [Interact](/action/interact-player-core) actions total to store and then retrieve the object, for example). Your shadow can contain 2 Bulk of objects, which don’t count toward the Bulk you’re carrying. The items remain solid but take on a shadowy patina while stored this way. Though the items are in your shadow and can be detected normally, you gain a +2 circumstance bonus to Stealth checks to Conceal the Objects unless someone knows to check your shadow for items.",
+    "descr": "Your shadow can contain objects. You can Interact with your shadow to store or retrieve objects, just like you would a mundane container (meaning you spend two [Interact](/action/interact-player-core) actions total to store and then retrieve the object, for example). Your shadow can contain 2 Bulk of objects, which don’t count toward the Bulk you’re carrying. The items remain solid but take on a shadowy patina while stored this way. Though the items are in your shadow and can be detected normally, you gain a +2 circumstance bonus to [Stealth](/rule/stealth-skill-player-core) checks to Conceal the Objects unless someone knows to check your shadow for items.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -1647,11 +1647,11 @@
         "occult",
         "shadow"
       ],
-      "prerequisites": "Clever Shadow",
+      "prerequisites": "[Clever Shadow](/feat/clever-shadow-cheliax-feat-feat-9450)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Prerequisites**\nClever Shadow\n\n---\n\nYour shadow can contain objects. You can Interact with your shadow to store or retrieve objects, just like you would a mundane container (meaning you spend two Interact actions total to store and then retrieve the object, for example). Your shadow can contain 2 Bulk of objects, which don’t count toward the Bulk you’re carrying. The items remain solid but take on a shadowy patina while stored this way. Though the items are in your shadow and can be detected normally, you gain a +2 circumstance bonus to Stealth checks to Conceal the Objects unless someone knows to check your shadow for items.",
+      "benefits": "Your shadow can contain objects. You can Interact with your shadow to store or retrieve objects, just like you would a mundane container (meaning you spend two Interact actions total to store and then retrieve the object, for example). Your shadow can contain 2 Bulk of objects, which don’t count toward the Bulk you’re carrying. The items remain solid but take on a shadowy patina while stored this way. Though the items are in your shadow and can be detected normally, you gain a +2 circumstance bonus to Stealth checks to Conceal the Objects unless someone knows to check your shadow for items.",
       "traitLinks": [
         {
           "label": "fetchling",
@@ -1698,7 +1698,7 @@
     "systemVersion": "1.2.10",
     "name": "Hellbound Aspirant Dedication",
     "slug": "hellbound-aspirant-dedication-cheliax-feat-feat-9478",
-    "descr": "**Archetype** [Hellbound Aspirant](/archetype/hellbound-aspirant-cheliax-archetype-archetype-397)\n\n**Prerequisites**\nYou do not have the [holy](/trait/holy) trait.\n\n---\n\nYou’ve acquired a taste of infernal power at a very high price: When you die, your soul belongs to Hell. When you take this dedication, you are branded by your benefactor’s influence with a permanent mark. The mark usually appears on your hand and can be [concealed](/condition/concealed-player-core) by mundane or magical means.\n\nYou gain resistance to fire equal to half your level and the Invoke Infernal Bargain action.\n**Invoke Infernal Bargain** **Free Action** **Requirements** You are not [doomed](/condition/doomed-player-core); **Effect** You call upon your infernal pact to surge with devilish power. You gain a +2 status bonus to the next attack roll, skill check, or saving throw you attempt before the end of your next turn. You then become doomed 1.\n\n**Special** You can’t retrain out of this feat unless you are able to terminate the agreement that gives you power, usually a contract with a devil. This requires a Diplomacy check against a very hard DC of your level, though the GM might set a higher DC depending on how many feats you’ve taken from this dedication. On a failure, you can’t attempt to retrain out of this feat for 1 year. On a critical failure, a clause in your contract invokes an additional penalty, usually causing you to become doomed 1 for the next year, although the GM might determine a more appropriate punishment.",
+    "descr": "**Archetype** [Hellbound Aspirant](/archetype/hellbound-aspirant-cheliax-archetype-archetype-397)\n\n---\n\nYou’ve acquired a taste of infernal power at a very high price: When you die, your soul belongs to Hell. When you take this dedication, you are branded by your benefactor’s influence with a permanent mark. The mark usually appears on your hand and can be [concealed](/condition/concealed-player-core) by mundane or magical means.\n\nYou gain resistance to fire equal to half your level and the Invoke Infernal Bargain action.\n**Invoke Infernal Bargain** **Free Action** **Requirements** You are not [doomed](/condition/doomed-player-core); **Effect** You call upon your infernal pact to surge with devilish power. You gain a +2 status bonus to the next attack roll, skill check, or saving throw you attempt before the end of your next turn. You then become doomed 1.\n\n**Special** You can’t retrain out of this feat unless you are able to terminate the agreement that gives you power, usually a contract with a devil. This requires a [Diplomacy](/rule/diplomacy-skill-player-core) check against a very hard DC of your level, though the GM might set a higher DC depending on how many feats you’ve taken from this dedication. On a failure, you can’t attempt to retrain out of this feat for 1 year. On a critical failure, a clause in your contract invokes an additional penalty, usually causing you to become doomed 1 for the next year, although the GM might determine a more appropriate punishment.",
     "data": {
       "level": 2,
       "rarity": "rare",
@@ -1706,11 +1706,11 @@
         "archetype",
         "dedication"
       ],
-      "prerequisites": "You do not have the holy trait.",
+      "prerequisites": "You do not have the [holy](/trait/holy) trait.",
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Archetype** Hellbound Aspirant\n\n**Prerequisites**\nYou do not have the holy trait.\n\n---\n\nYou’ve acquired a taste of infernal power at a very high price: When you die, your soul belongs to Hell. When you take this dedication, you are branded by your benefactor’s influence with a permanent mark. The mark usually appears on your hand and can be concealed by mundane or magical means.\n\nYou gain resistance to fire equal to half your level and the Invoke Infernal Bargain action.\n**Invoke Infernal Bargain** **Free Action** **Requirements** You are not doomed; **Effect** You call upon your infernal pact to surge with devilish power. You gain a +2 status bonus to the next attack roll, skill check, or saving throw you attempt before the end of your next turn. You then become doomed 1.\n\n**Special** You can’t retrain out of this feat unless you are able to terminate the agreement that gives you power, usually a contract with a devil. This requires a Diplomacy check against a very hard DC of your level, though the GM might set a higher DC depending on how many feats you’ve taken from this dedication. On a failure, you can’t attempt to retrain out of this feat for 1 year. On a critical failure, a clause in your contract invokes an additional penalty, usually causing you to become doomed 1 for the next year, although the GM might determine a more appropriate punishment.",
+      "benefits": "**Archetype** Hellbound Aspirant\n\n---\n\nYou’ve acquired a taste of infernal power at a very high price: When you die, your soul belongs to Hell. When you take this dedication, you are branded by your benefactor’s influence with a permanent mark. The mark usually appears on your hand and can be concealed by mundane or magical means.\n\nYou gain resistance to fire equal to half your level and the Invoke Infernal Bargain action.\n**Invoke Infernal Bargain** **Free Action** **Requirements** You are not doomed; **Effect** You call upon your infernal pact to surge with devilish power. You gain a +2 status bonus to the next attack roll, skill check, or saving throw you attempt before the end of your next turn. You then become doomed 1.\n\n**Special** You can’t retrain out of this feat unless you are able to terminate the agreement that gives you power, usually a contract with a devil. This requires a Diplomacy check against a very hard DC of your level, though the GM might set a higher DC depending on how many feats you’ve taken from this dedication. On a failure, you can’t attempt to retrain out of this feat for 1 year. On a critical failure, a clause in your contract invokes an additional penalty, usually causing you to become doomed 1 for the next year, although the GM might determine a more appropriate punishment.",
       "traitLinks": [
         {
           "label": "archetype",
@@ -1752,18 +1752,18 @@
     "systemVersion": "1.2.10",
     "name": "Icy Influence",
     "slug": "icy-influence-cheliax-feat-feat-9427",
-    "descr": "**Prerequisites**\n[Wikkawak Bugbear](/heritage/wikkawak-bugbear-cheliax-heritage-heritage-445) heritage\n\n---\n\nYour connection to your icy homeland is so great, you can use it to assault your prey. You can cast _[frostbite](/spell/frostbite-player-core)_ as a primal innate cantrip at will. A cantrip is heightened to a spell rank equal to half your level rounded up.",
+    "descr": "Your connection to your icy homeland is so great, you can use it to assault your prey. You can cast _[frostbite](/spell/frostbite-player-core)_ as a primal innate cantrip at will. A cantrip is heightened to a spell rank equal to half your level rounded up.",
     "data": {
       "level": 1,
       "rarity": "common",
       "traits": [
         "bugbear"
       ],
-      "prerequisites": "Wikkawak Bugbear heritage",
+      "prerequisites": "[Wikkawak Bugbear](/heritage/wikkawak-bugbear-cheliax-heritage-heritage-445) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Prerequisites**\nWikkawak Bugbear heritage\n\n---\n\nYour connection to your icy homeland is so great, you can use it to assault your prey. You can cast _frostbite_ as a primal innate cantrip at will. A cantrip is heightened to a spell rank equal to half your level rounded up.",
+      "benefits": "Your connection to your icy homeland is so great, you can use it to assault your prey. You can cast _frostbite_ as a primal innate cantrip at will. A cantrip is heightened to a spell rank equal to half your level rounded up.",
       "traitLinks": [
         {
           "label": "bugbear",
@@ -1800,18 +1800,18 @@
     "systemVersion": "1.2.10",
     "name": "Infernal Anguish",
     "slug": "infernal-anguish-cheliax-feat-feat-9484",
-    "descr": "**Archetype** [Hellbound Aspirant](/archetype/hellbound-aspirant-cheliax-archetype-archetype-397)\n\n**Prerequisites**\n[Hellbound Aspirant Dedication](/feat/hellbound-aspirant-dedication-cheliax-feat-feat-9478)\n\n**Requirements**\nYou are [doomed](/condition/doomed-player-core), and your last action was a successful [Demoralize](/action/demoralize-player-core) action.\n\n---\n\nThe creature you successfully Demoralized takes 4d6 mental damage or 8d6 mental damage if you’re legendary in Intimidation. You then increase the value of your doomed condition by 1.",
+    "descr": "**Archetype** [Hellbound Aspirant](/archetype/hellbound-aspirant-cheliax-archetype-archetype-397)\n\n**Requirements**\nYou are [doomed](/condition/doomed-player-core), and your last action was a successful [Demoralize](/action/demoralize-player-core) action.\n\n---\n\nThe creature you successfully Demoralized takes 4d6 mental damage or 8d6 mental damage if you’re legendary in [Intimidation](/rule/intimidation-skill-player-core). You then increase the value of your doomed condition by 1.",
     "data": {
       "level": 8,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Hellbound Aspirant Dedication",
+      "prerequisites": "[Hellbound Aspirant Dedication](/feat/hellbound-aspirant-dedication-cheliax-feat-feat-9478)",
       "frequency": "",
-      "requirements": "You are doomed, and your last action was a successful Demoralize action.",
+      "requirements": "You are [doomed](/condition/doomed-player-core), and your last action was a successful [Demoralize](/action/demoralize-player-core) action.",
       "trigger": "",
-      "benefits": "**Archetype** Hellbound Aspirant\n\n**Prerequisites**\nHellbound Aspirant Dedication\n\n**Requirements**\nYou are doomed, and your last action was a successful Demoralize action.\n\n---\n\nThe creature you successfully Demoralized takes 4d6 mental damage or 8d6 mental damage if you’re legendary in Intimidation. You then increase the value of your doomed condition by 1.",
+      "benefits": "**Archetype** Hellbound Aspirant\n\n**Requirements**\nYou are doomed, and your last action was a successful Demoralize action.\n\n---\n\nThe creature you successfully Demoralized takes 4d6 mental damage or 8d6 mental damage if you’re legendary in Intimidation. You then increase the value of your doomed condition by 1.",
       "actions": "one",
       "traitLinks": [
         {
@@ -1849,18 +1849,18 @@
     "systemVersion": "1.2.10",
     "name": "Infernal Magic",
     "slug": "infernal-magic-cheliax-feat-feat-9482",
-    "descr": "**Archetype** [Hellbound Aspirant](/archetype/hellbound-aspirant-cheliax-archetype-archetype-397)\n\n**Prerequisites**\n[Hellbound Aspirant Dedication](/feat/hellbound-aspirant-dedication-cheliax-feat-feat-9478)\n\n---\n\nYou have a few pieces of devilish magic at your disposal. You can cast _[divine lance](/spell/divine-lance-player-core)_ as a divine innate spell at will, heightened to half your level rounded up. Additionally, you can cast 1st-rank _[fear](/spell/fear-player-core)_ and 2nd-rank _[spiritual armament](/spell/spiritual-armament-player-core)_ as divine innate spells once per day each. You also gain the Invoke Infernal Potency action.\n**Invoke Infernal Potency** **Free Action** ([concentrate](/trait/concentrate), [spellshape](/trait/spellshape)) **Requirements** You are [doomed](/condition/doomed-player-core); **Effect** If your next action is to cast either _fear_ or _spiritual armament_ as an innate spell, you can heighten the spell to a rank 1 lower than half your level rounded up. You then increase the value of your doomed condition by 1.",
+    "descr": "**Archetype** [Hellbound Aspirant](/archetype/hellbound-aspirant-cheliax-archetype-archetype-397)\n\n---\n\nYou have a few pieces of devilish magic at your disposal. You can cast _[divine lance](/spell/divine-lance-player-core)_ as a divine innate spell at will, heightened to half your level rounded up. Additionally, you can cast 1st-rank _[fear](/spell/fear-player-core)_ and 2nd-rank _[spiritual armament](/spell/spiritual-armament-player-core)_ as divine innate spells once per day each. You also gain the Invoke Infernal Potency action.\n**Invoke Infernal Potency** **Free Action** ([concentrate](/trait/concentrate), [spellshape](/trait/spellshape)) **Requirements** You are [doomed](/condition/doomed-player-core); **Effect** If your next action is to cast either _fear_ or _spiritual armament_ as an innate spell, you can heighten the spell to a rank 1 lower than half your level rounded up. You then increase the value of your doomed condition by 1.",
     "data": {
       "level": 6,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Hellbound Aspirant Dedication",
+      "prerequisites": "[Hellbound Aspirant Dedication](/feat/hellbound-aspirant-dedication-cheliax-feat-feat-9478)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Archetype** Hellbound Aspirant\n\n**Prerequisites**\nHellbound Aspirant Dedication\n\n---\n\nYou have a few pieces of devilish magic at your disposal. You can cast _divine lance_ as a divine innate spell at will, heightened to half your level rounded up. Additionally, you can cast 1st-rank _fear_ and 2nd-rank _spiritual armament_ as divine innate spells once per day each. You also gain the Invoke Infernal Potency action.\n**Invoke Infernal Potency** **Free Action** (concentrate, spellshape) **Requirements** You are doomed; **Effect** If your next action is to cast either _fear_ or _spiritual armament_ as an innate spell, you can heighten the spell to a rank 1 lower than half your level rounded up. You then increase the value of your doomed condition by 1.",
+      "benefits": "**Archetype** Hellbound Aspirant\n\n---\n\nYou have a few pieces of devilish magic at your disposal. You can cast _divine lance_ as a divine innate spell at will, heightened to half your level rounded up. Additionally, you can cast 1st-rank _fear_ and 2nd-rank _spiritual armament_ as divine innate spells once per day each. You also gain the Invoke Infernal Potency action.\n**Invoke Infernal Potency** **Free Action** (concentrate, spellshape) **Requirements** You are doomed; **Effect** If your next action is to cast either _fear_ or _spiritual armament_ as an innate spell, you can heighten the spell to a rank 1 lower than half your level rounded up. You then increase the value of your doomed condition by 1.",
       "traitLinks": [
         {
           "label": "archetype",
@@ -1897,18 +1897,18 @@
     "systemVersion": "1.2.10",
     "name": "Juvenile Flight",
     "slug": "juvenile-flight-cheliax-feat-feat-9467",
-    "descr": "**Prerequisites**\n[Fledgling Flight](/feat/fledgling-flight-cheliax-feat-feat-9462)\n\n---\n\nThe fly Speed you gain from Fledgling Flight increases to 25 feet.\n\n## Juvenile Flight leads to...\n\n[Fully Flighted](/feat/fully-flighted-cheliax-feat-feat-9471)",
+    "descr": "The fly Speed you gain from [Fledgling Flight](/feat/fledgling-flight-cheliax-feat-feat-9462) increases to 25 feet.\n\n## Juvenile Flight leads to...\n\n[Fully Flighted](/feat/fully-flighted-cheliax-feat-feat-9471)",
     "data": {
       "level": 5,
       "rarity": "common",
       "traits": [
         "strix"
       ],
-      "prerequisites": "Fledgling Flight",
+      "prerequisites": "[Fledgling Flight](/feat/fledgling-flight-cheliax-feat-feat-9462)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Prerequisites**\nFledgling Flight\n\n---\n\nThe fly Speed you gain from Fledgling Flight increases to 25 feet.\n\n## Juvenile Flight leads to...\n\nFully Flighted",
+      "benefits": "The fly Speed you gain from Fledgling Flight increases to 25 feet.\n\n## Juvenile Flight leads to...\n\nFully Flighted",
       "actions": "two",
       "traitLinks": [
         {
@@ -1946,7 +1946,7 @@
     "systemVersion": "1.2.10",
     "name": "Know I Approach",
     "slug": "know-i-approach-cheliax-feat-feat-9440",
-    "descr": "---\n\nYou can enact a short ritual to haunt prey you’ve singled out. Once per day during your daily preparations, you can take 10 minutes to target a creature whose name you know (and who is within 100 miles). Upon completion of the ritual, the target immediately knows you are seeking them out and must attempt a Will save against your class DC or spell DC, whichever is higher. If you have never met the target, it gains a +4 circumstance bonus to the save.\n\n**Critical Success** The target knows of your intent, but is otherwise unaffected. The target becomes temporarily immune to this ritual for 1 week.\n\n**Success** The target is wracked by a sense of dread at your approach. The next time the target sees you before your next daily preparations, they become [frightened](/condition/frightened-player-core) 1.\n\n**Failure** As success, but the target becomes frightened 2 when they see you. They also become [fatigued](/condition/fatigued-player-core) by the impending terror for 10 minutes after you perform this ritual.\n\n**Critical Failure** As failure, but the target is [drained](/condition/drained-player-core) 1 for as long as it is fatigued.",
+    "descr": "You can enact a short ritual to haunt prey you’ve singled out. Once per day during your daily preparations, you can take 10 minutes to target a creature whose name you know (and who is within 100 miles). Upon completion of the ritual, the target immediately knows you are seeking them out and must attempt a Will save against your class DC or spell DC, whichever is higher. If you have never met the target, it gains a +4 circumstance bonus to the save.\n\n**Critical Success** The target knows of your intent, but is otherwise unaffected. The target becomes temporarily immune to this ritual for 1 week.\n\n**Success** The target is wracked by a sense of dread at your approach. The next time the target sees you before your next daily preparations, they become [frightened](/condition/frightened-player-core) 1.\n\n**Failure** As success, but the target becomes frightened 2 when they see you. They also become [fatigued](/condition/fatigued-player-core) by the impending terror for 10 minutes after you perform this ritual.\n\n**Critical Failure** As failure, but the target is [drained](/condition/drained-player-core) 1 for as long as it is fatigued.",
     "data": {
       "level": 13,
       "rarity": "common",
@@ -1961,7 +1961,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nYou can enact a short ritual to haunt prey you’ve singled out. Once per day during your daily preparations, you can take 10 minutes to target a creature whose name you know (and who is within 100 miles). Upon completion of the ritual, the target immediately knows you are seeking them out and must attempt a Will save against your class DC or spell DC, whichever is higher. If you have never met the target, it gains a +4 circumstance bonus to the save.\n\n**Critical Success** The target knows of your intent, but is otherwise unaffected. The target becomes temporarily immune to this ritual for 1 week.\n\n**Success** The target is wracked by a sense of dread at your approach. The next time the target sees you before your next daily preparations, they become frightened 1.\n\n**Failure** As success, but the target becomes frightened 2 when they see you. They also become fatigued by the impending terror for 10 minutes after you perform this ritual.\n\n**Critical Failure** As failure, but the target is drained 1 for as long as it is fatigued.",
+      "benefits": "You can enact a short ritual to haunt prey you’ve singled out. Once per day during your daily preparations, you can take 10 minutes to target a creature whose name you know (and who is within 100 miles). Upon completion of the ritual, the target immediately knows you are seeking them out and must attempt a Will save against your class DC or spell DC, whichever is higher. If you have never met the target, it gains a +4 circumstance bonus to the save.\n\n**Critical Success** The target knows of your intent, but is otherwise unaffected. The target becomes temporarily immune to this ritual for 1 week.\n\n**Success** The target is wracked by a sense of dread at your approach. The next time the target sees you before your next daily preparations, they become frightened 1.\n\n**Failure** As success, but the target becomes frightened 2 when they see you. They also become fatigued by the impending terror for 10 minutes after you perform this ritual.\n\n**Critical Failure** As failure, but the target is drained 1 for as long as it is fatigued.",
       "traitLinks": [
         {
           "label": "bugbear",
@@ -2018,7 +2018,7 @@
     "systemVersion": "1.2.10",
     "name": "Leave No Trace",
     "slug": "leave-no-trace-cheliax-feat-feat-9430",
-    "descr": "---\n\nYou can move without leaving tracks. You can cast _[vanishing tracks](/spell/vanishing-tracks-player-core)_ as a primal innate spell once per day.",
+    "descr": "You can move without leaving tracks. You can cast _[vanishing tracks](/spell/vanishing-tracks-player-core)_ as a primal innate spell once per day.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -2029,7 +2029,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nYou can move without leaving tracks. You can cast _vanishing tracks_ as a primal innate spell once per day.",
+      "benefits": "You can move without leaving tracks. You can cast _vanishing tracks_ as a primal innate spell once per day.",
       "traitLinks": [
         {
           "label": "bugbear",
@@ -2066,7 +2066,7 @@
     "systemVersion": "1.2.10",
     "name": "Lightless Litheness",
     "slug": "lightless-litheness-cheliax-feat-feat-9452",
-    "descr": "---\n\nWhen you critically fail at Squeezing, you get a failure instead. Additionally, when you roll a success on an [Escape](/action/escape-player-core) check, you get a critical success instead; if you roll a critical success, you can [Step](/action/step-player-core) instead of Striding up to 5 feet.",
+    "descr": "When you critically fail at Squeezing, you get a failure instead. Additionally, when you roll a success on an [Escape](/action/escape-player-core) check, you get a critical success instead; if you roll a critical success, you can [Step](/action/step-player-core) instead of Striding up to 5 feet.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -2077,7 +2077,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nWhen you critically fail at Squeezing, you get a failure instead. Additionally, when you roll a success on an Escape check, you get a critical success instead; if you roll a critical success, you can Step instead of Striding up to 5 feet.",
+      "benefits": "When you critically fail at Squeezing, you get a failure instead. Additionally, when you roll a success on an Escape check, you get a critical success instead; if you roll a critical success, you can Step instead of Striding up to 5 feet.",
       "traitLinks": [
         {
           "label": "fetchling",
@@ -2114,7 +2114,7 @@
     "systemVersion": "1.2.10",
     "name": "Lingering Bomb",
     "slug": "lingering-bomb-cheliax-feat-feat-9534",
-    "descr": "**Prerequisites**\nbomber research field\n\n---\n\nYou can mix slow-burning fuels into your alchemical bombs that deal [persistent damage](/condition/persistent-damage-player-core), making their effects linger. When you Strike with the bomb, it deals no damage on a direct hit (though it still deals [splash](/trait/splash) damage and applies other effects such as saving throws); you can also Strike an empty space with the bomb, automatically succeeding on your attack roll. On a failure, success, or critical success, the bomb’s contents spread in the target’s space, creating a lingering alchemical flame. The first time a creature enters the flame on its turn or starts its turn in the flame, it takes damage of the same amount and type as the bomb’s persistent damage. The flame lasts for 1 minute or until an adjacent creature uses an [Interact](/action/interact-player-core) action to smother it.",
+    "descr": "You can mix slow-burning fuels into your alchemical bombs that deal [persistent damage](/condition/persistent-damage-player-core), making their effects linger. When you [Strike](/action/strike-player-core) with the bomb, it deals no damage on a direct hit (though it still deals [splash](/trait/splash) damage and applies other effects such as saving throws); you can also Strike an empty space with the bomb, automatically succeeding on your attack roll. On a failure, success, or critical success, the bomb’s contents spread in the target’s space, creating a lingering alchemical flame. The first time a creature enters the flame on its turn or starts its turn in the flame, it takes damage of the same amount and type as the bomb’s persistent damage. The flame lasts for 1 minute or until an adjacent creature uses an [Interact](/action/interact-player-core) action to smother it.",
     "data": {
       "level": 10,
       "rarity": "uncommon",
@@ -2126,7 +2126,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Prerequisites**\nbomber research field\n\n---\n\nYou can mix slow-burning fuels into your alchemical bombs that deal persistent damage, making their effects linger. When you Strike with the bomb, it deals no damage on a direct hit (though it still deals splash damage and applies other effects such as saving throws); you can also Strike an empty space with the bomb, automatically succeeding on your attack roll. On a failure, success, or critical success, the bomb’s contents spread in the target’s space, creating a lingering alchemical flame. The first time a creature enters the flame on its turn or starts its turn in the flame, it takes damage of the same amount and type as the bomb’s persistent damage. The flame lasts for 1 minute or until an adjacent creature uses an Interact action to smother it.",
+      "benefits": "You can mix slow-burning fuels into your alchemical bombs that deal persistent damage, making their effects linger. When you Strike with the bomb, it deals no damage on a direct hit (though it still deals splash damage and applies other effects such as saving throws); you can also Strike an empty space with the bomb, automatically succeeding on your attack roll. On a failure, success, or critical success, the bomb’s contents spread in the target’s space, creating a lingering alchemical flame. The first time a creature enters the flame on its turn or starts its turn in the flame, it takes damage of the same amount and type as the bomb’s persistent damage. The flame lasts for 1 minute or until an adjacent creature uses an Interact action to smother it.",
       "traitLinks": [
         {
           "label": "additive",
@@ -2168,7 +2168,7 @@
     "systemVersion": "1.2.10",
     "name": "Longshanks Slam",
     "slug": "longshanks-slam-cheliax-feat-feat-9531",
-    "descr": "**Requirements**\nYou’re adjacent to an enemy larger than you.\n\n---\n\nUsing a technique pioneered by goblins, you conceal your movements from a larger creature and hit them where it hurts. You use Quick Alchemy to create a bomb or quick vial, then Strike an adjacent creature that’s larger than you with it; neither action triggers reactions from the target of your Strike. The creature is [off-guard](/condition/off-guard-player-core) to your Strike, but the bomb doesn’t deal its [splash](/trait/splash) damage.\n\n**Special** If you have the [Quick Bomber](/feat/quick-bomber-player-core-2) feat, you can [Step](/action/step-player-core) after making the Strike, though you must remain adjacent to the required creature.",
+    "descr": "**Requirements**\nYou’re adjacent to an enemy larger than you.\n\n---\n\nUsing a technique pioneered by goblins, you conceal your movements from a larger creature and hit them where it hurts. You use [Quick Alchemy](/action/quick-alchemy-player-core-2) to create a bomb or quick vial, then [Strike](/action/strike-player-core) an adjacent creature that’s larger than you with it; neither action triggers reactions from the target of your Strike. The creature is [off-guard](/condition/off-guard-player-core) to your Strike, but the bomb doesn’t deal its [splash](/trait/splash) damage.\n\n**Special** If you have the [Quick Bomber](/feat/quick-bomber-player-core-2) feat, you can [Step](/action/step-player-core) after making the Strike, though you must remain adjacent to the required creature.",
     "data": {
       "level": 4,
       "rarity": "uncommon",
@@ -2217,18 +2217,18 @@
     "systemVersion": "1.2.10",
     "name": "Looming Gait",
     "slug": "looming-gait-cheliax-feat-feat-9431",
-    "descr": "**Frequency**\nonce per 10 minutes\n\n**Prerequisites**\n[Towering Bugbear](/heritage/towering-bugbear-cheliax-heritage-heritage-444) heritage\n\n---\n\nYou move in long and deliberate steps that take advantage of your height, and transfer that momentum to swing down at targets farther away. You Stride and then Strike. If you move half your Speed or less, this movement doesn’t trigger reactions. If your weapon for that Strike doesn’t have reach, it gains a reach of 10 feet for that Strike.",
+    "descr": "**Frequency**\nonce per 10 minutes\n\n---\n\nYou move in long and deliberate steps that take advantage of your height, and transfer that momentum to swing down at targets farther away. You [Stride](/action/stride-player-core) and then [Strike](/action/strike-player-core). If you move half your Speed or less, this movement doesn’t trigger reactions. If your weapon for that Strike doesn’t have reach, it gains a reach of 10 feet for that Strike.",
     "data": {
       "level": 5,
       "rarity": "common",
       "traits": [
         "bugbear"
       ],
-      "prerequisites": "Towering Bugbear heritage",
+      "prerequisites": "[Towering Bugbear](/heritage/towering-bugbear-cheliax-heritage-heritage-444) heritage",
       "frequency": "once per 10 minutes",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Frequency**\nonce per 10 minutes\n\n**Prerequisites**\nTowering Bugbear heritage\n\n---\n\nYou move in long and deliberate steps that take advantage of your height, and transfer that momentum to swing down at targets farther away. You Stride and then Strike. If you move half your Speed or less, this movement doesn’t trigger reactions. If your weapon for that Strike doesn’t have reach, it gains a reach of 10 feet for that Strike.",
+      "benefits": "**Frequency**\nonce per 10 minutes\n\n---\n\nYou move in long and deliberate steps that take advantage of your height, and transfer that momentum to swing down at targets farther away. You Stride and then Strike. If you move half your Speed or less, this movement doesn’t trigger reactions. If your weapon for that Strike doesn’t have reach, it gains a reach of 10 feet for that Strike.",
       "actions": "two",
       "traitLinks": [
         {
@@ -2266,7 +2266,7 @@
     "systemVersion": "1.2.10",
     "name": "Mocking Invisibility",
     "slug": "mocking-invisibility-cheliax-feat-feat-9436",
-    "descr": "---\n\nYou are the relentless pursuer of your prey that nobody else can see. You can cast 4th-rank _[invisibility](/spell/invisibility-player-core)_ as an occult innate spell once per day. When you cast _invisibility_ this way, you select one foe within line of sight. They can see you as if you weren't [invisible](/condition/invisible-player-core), but they also take a –2 circumstance penalty to their Will saves and Will DC for as long as you are invisible and within their line of sight. If there is no foe within line of sight when you cast _invisibility_ this way, the spell fails.",
+    "descr": "You are the relentless pursuer of your prey that nobody else can see. You can cast 4th-rank _[invisibility](/spell/invisibility-player-core)_ as an occult innate spell once per day. When you cast _invisibility_ this way, you select one foe within line of sight. They can see you as if you weren't [invisible](/condition/invisible-player-core), but they also take a –2 circumstance penalty to their Will saves and Will DC for as long as you are invisible and within their line of sight. If there is no foe within line of sight when you cast _invisibility_ this way, the spell fails.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -2277,7 +2277,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nYou are the relentless pursuer of your prey that nobody else can see. You can cast 4th-rank _invisibility_ as an occult innate spell once per day. When you cast _invisibility_ this way, you select one foe within line of sight. They can see you as if you weren't invisible, but they also take a –2 circumstance penalty to their Will saves and Will DC for as long as you are invisible and within their line of sight. If there is no foe within line of sight when you cast _invisibility_ this way, the spell fails.",
+      "benefits": "You are the relentless pursuer of your prey that nobody else can see. You can cast 4th-rank _invisibility_ as an occult innate spell once per day. When you cast _invisibility_ this way, you select one foe within line of sight. They can see you as if you weren't invisible, but they also take a –2 circumstance penalty to their Will saves and Will DC for as long as you are invisible and within their line of sight. If there is no foe within line of sight when you cast _invisibility_ this way, the spell fails.",
       "traitLinks": [
         {
           "label": "bugbear",
@@ -2314,18 +2314,18 @@
     "systemVersion": "1.2.10",
     "name": "Plan The Hunt",
     "slug": "plan-the-hunt-cheliax-feat-feat-9432",
-    "descr": "**Prerequisites**\nExpert in Survival\n\n---\n\nYou gain the [Battle Planner](/feat/battle-planner-player-core-2) feat, even if you don’t meet its prerequisites, but you use Survival in place of Warfare Lore. Additionally, you gain the [Prescient Planner](/feat/prescient-planner-player-core) feat.",
+    "descr": "You gain the [Battle Planner](/feat/battle-planner-player-core-2) feat, even if you don’t meet its prerequisites, but you use [Survival](/rule/survival-skill-player-core) in place of Warfare Lore. Additionally, you gain the [Prescient Planner](/feat/prescient-planner-player-core) feat.",
     "data": {
       "level": 5,
       "rarity": "common",
       "traits": [
         "bugbear"
       ],
-      "prerequisites": "Expert in Survival",
+      "prerequisites": "Expert in [Survival](/rule/survival-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Prerequisites**\nExpert in Survival\n\n---\n\nYou gain the Battle Planner feat, even if you don’t meet its prerequisites, but you use Survival in place of Warfare Lore. Additionally, you gain the Prescient Planner feat.",
+      "benefits": "You gain the Battle Planner feat, even if you don’t meet its prerequisites, but you use Survival in place of Warfare Lore. Additionally, you gain the Prescient Planner feat.",
       "traitLinks": [
         {
           "label": "bugbear",
@@ -2362,7 +2362,7 @@
     "systemVersion": "1.2.10",
     "name": "Prey Disguise",
     "slug": "prey-disguise-cheliax-feat-feat-9433",
-    "descr": "---\n\nYou envelop yourself in a magical disguise to blend in among others. You can cast _[illusory disguise](/spell/illusory-disguise-player-core)_ as an innate occult spell once per day, but you can target only yourself.",
+    "descr": "You envelop yourself in a magical disguise to blend in among others. You can cast _[illusory disguise](/spell/illusory-disguise-player-core)_ as an innate occult spell once per day, but you can target only yourself.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -2373,7 +2373,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nYou envelop yourself in a magical disguise to blend in among others. You can cast _illusory disguise_ as an innate occult spell once per day, but you can target only yourself.",
+      "benefits": "You envelop yourself in a magical disguise to blend in among others. You can cast _illusory disguise_ as an innate occult spell once per day, but you can target only yourself.",
       "traitLinks": [
         {
           "label": "bugbear",
@@ -2410,18 +2410,18 @@
     "systemVersion": "1.2.10",
     "name": "Reckless Riding Lunge",
     "slug": "reckless-riding-lunge-cheliax-feat-feat-9515",
-    "descr": "**Archetype** [Cavalier](/archetype/cavalier-player-core-2)\n\n**Prerequisites**\n[Cavalier Dedication](/feat/cavalier-dedication-player-core-2); Trained in Acrobatics\n\n**Requirements**\nYou’re mounted and wielding a melee weapon.\n\n---\n\nYou leap up to stand on your mount and dig your heels in for stability, allowing you to lean horizontally to attack while remaining mounted. Until the end of your current turn, your reach with melee weapons increases by 5 feet.",
+    "descr": "**Archetype** [Cavalier](/archetype/cavalier-player-core-2)\n\n**Requirements**\nYou’re mounted and wielding a melee weapon.\n\n---\n\nYou leap up to stand on your mount and dig your heels in for stability, allowing you to lean horizontally to attack while remaining mounted. Until the end of your current turn, your reach with melee weapons increases by 5 feet.",
     "data": {
       "level": 4,
       "rarity": "uncommon",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Cavalier Dedication; Trained in Acrobatics",
+      "prerequisites": "[Cavalier Dedication](/feat/cavalier-dedication-player-core-2); Trained in [Acrobatics](/rule/acrobatics-skill-player-core)",
       "frequency": "",
       "requirements": "You’re mounted and wielding a melee weapon.",
       "trigger": "",
-      "benefits": "**Archetype** Cavalier\n\n**Prerequisites**\nCavalier Dedication; Trained in Acrobatics\n\n**Requirements**\nYou’re mounted and wielding a melee weapon.\n\n---\n\nYou leap up to stand on your mount and dig your heels in for stability, allowing you to lean horizontally to attack while remaining mounted. Until the end of your current turn, your reach with melee weapons increases by 5 feet.",
+      "benefits": "**Archetype** Cavalier\n\n**Requirements**\nYou’re mounted and wielding a melee weapon.\n\n---\n\nYou leap up to stand on your mount and dig your heels in for stability, allowing you to lean horizontally to attack while remaining mounted. Until the end of your current turn, your reach with melee weapons increases by 5 feet.",
       "actions": "one",
       "traitLinks": [
         {
@@ -2459,18 +2459,18 @@
     "systemVersion": "1.2.10",
     "name": "Ride-by Recovery",
     "slug": "ride-by-recovery-cheliax-feat-feat-9516",
-    "descr": "**Archetype** [Cavalier](/archetype/cavalier-player-core-2)\n\n**Prerequisites**\n[Cavalier Dedication](/feat/cavalier-dedication-player-core-2)\n\n**Trigger**\nYour mount moves within reach of an unattended item of 1 Bulk or less.\n\n**Requirements**\nYou’re mounted.\n\n---\n\nAs you race past, you kick a fallen spear or other item up off the ground. You Interact to either pick the item up or bounce it off the ground into a sheath or other container on your person. You don’t need a free hand to do the latter.",
+    "descr": "**Archetype** [Cavalier](/archetype/cavalier-player-core-2)\n\n**Trigger**\nYour mount moves within reach of an unattended item of 1 Bulk or less.\n\n**Requirements**\nYou’re mounted.\n\n---\n\nAs you race past, you kick a fallen spear or other item up off the ground. You [Interact](/action/interact-player-core) to either pick the item up or bounce it off the ground into a sheath or other container on your person. You don’t need a free hand to do the latter.",
     "data": {
       "level": 4,
       "rarity": "uncommon",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Cavalier Dedication",
+      "prerequisites": "[Cavalier Dedication](/feat/cavalier-dedication-player-core-2)",
       "frequency": "",
       "requirements": "You’re mounted.",
       "trigger": "Your mount moves within reach of an unattended item of 1 Bulk or less.",
-      "benefits": "**Archetype** Cavalier\n\n**Prerequisites**\nCavalier Dedication\n\n**Trigger**\nYour mount moves within reach of an unattended item of 1 Bulk or less.\n\n**Requirements**\nYou’re mounted.\n\n---\n\nAs you race past, you kick a fallen spear or other item up off the ground. You Interact to either pick the item up or bounce it off the ground into a sheath or other container on your person. You don’t need a free hand to do the latter.",
+      "benefits": "**Archetype** Cavalier\n\n**Trigger**\nYour mount moves within reach of an unattended item of 1 Bulk or less.\n\n**Requirements**\nYou’re mounted.\n\n---\n\nAs you race past, you kick a fallen spear or other item up off the ground. You Interact to either pick the item up or bounce it off the ground into a sheath or other container on your person. You don’t need a free hand to do the latter.",
       "actions": "reaction",
       "traitLinks": [
         {
@@ -2508,7 +2508,7 @@
     "systemVersion": "1.2.10",
     "name": "Rokoan Arts",
     "slug": "rokoan-arts-cheliax-feat-feat-9472",
-    "descr": "---\n\nYou can cast _[speak with animals](/spell/speak-with-animals-player-core)_ and _[status](/spell/status-player-core)_ as primal innate spells once per day each.",
+    "descr": "You can cast _[speak with animals](/spell/speak-with-animals-player-core)_ and _[status](/spell/status-player-core)_ as primal innate spells once per day each.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -2519,7 +2519,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nYou can cast _speak with animals_ and _status_ as primal innate spells once per day each.",
+      "benefits": "You can cast _speak with animals_ and _status_ as primal innate spells once per day each.",
       "traitLinks": [
         {
           "label": "strix",
@@ -2566,7 +2566,7 @@
       "prerequisites": "",
       "frequency": "once per hour",
       "requirements": "",
-      "trigger": "You cause a creature you can see to become frightened.",
+      "trigger": "You cause a creature you can see to become [frightened](/condition/frightened-player-core).",
       "benefits": "**Frequency**\nonce per hour\n\n**Trigger**\nYou cause a creature you can see to become frightened.\n\n---\n\nWatching horror take hold of your victims is a delicious sustenance to you. You gain temporary Hit Points equal to half your level rounded up, which last until the start of your next turn.",
       "actions": "reaction",
       "traitLinks": [
@@ -2605,7 +2605,7 @@
     "systemVersion": "1.2.10",
     "name": "Sculpt Shadows",
     "slug": "sculpt-shadows-cheliax-feat-feat-9455",
-    "descr": "---\n\nYou coax nearby shadows into the shape of a simple weapon or a simple tool or item, using a tiny piece of your shadow to make it solid; in doing so, you lose 1 Hit Point. You can create only level-0 common, non-consumable weapons, or adventuring gear with no intricate parts, written text, or other complicated components. The item lasts until used for a single activity, until you Sculpt Shadows again, or for 1 minute, whichever comes first. Once the duration expires, the object dissipates, and you regain the lost Hit Point unless the item was broken or destroyed. As the object holds a tiny sliver of your shadow, you can’t recover the lost Hit Point until after the object dissipates.",
+    "descr": "You coax nearby shadows into the shape of a simple weapon or a simple tool or item, using a tiny piece of your shadow to make it solid; in doing so, you lose 1 Hit Point. You can create only level-0 common, non-consumable weapons, or adventuring gear with no intricate parts, written text, or other complicated components. The item lasts until used for a single activity, until you Sculpt Shadows again, or for 1 minute, whichever comes first. Once the duration expires, the object dissipates, and you regain the lost Hit Point unless the item was broken or destroyed. As the object holds a tiny sliver of your shadow, you can’t recover the lost Hit Point until after the object dissipates.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -2618,7 +2618,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nYou coax nearby shadows into the shape of a simple weapon or a simple tool or item, using a tiny piece of your shadow to make it solid; in doing so, you lose 1 Hit Point. You can create only level-0 common, non-consumable weapons, or adventuring gear with no intricate parts, written text, or other complicated components. The item lasts until used for a single activity, until you Sculpt Shadows again, or for 1 minute, whichever comes first. Once the duration expires, the object dissipates, and you regain the lost Hit Point unless the item was broken or destroyed. As the object holds a tiny sliver of your shadow, you can’t recover the lost Hit Point until after the object dissipates.",
+      "benefits": "You coax nearby shadows into the shape of a simple weapon or a simple tool or item, using a tiny piece of your shadow to make it solid; in doing so, you lose 1 Hit Point. You can create only level-0 common, non-consumable weapons, or adventuring gear with no intricate parts, written text, or other complicated components. The item lasts until used for a single activity, until you Sculpt Shadows again, or for 1 minute, whichever comes first. Once the duration expires, the object dissipates, and you regain the lost Hit Point unless the item was broken or destroyed. As the object holds a tiny sliver of your shadow, you can’t recover the lost Hit Point until after the object dissipates.",
       "actions": "three",
       "traitLinks": [
         {
@@ -2679,7 +2679,7 @@
       "prerequisites": "",
       "frequency": "",
       "requirements": "",
-      "trigger": "A creature attempts a flat check to target you while you’re concealed or hidden due to dim light or darkness.",
+      "trigger": "A creature attempts a flat check to target you while you’re [concealed](/condition/concealed-player-core) or [hidden](/condition/hidden-player-core) due to dim light or darkness.",
       "benefits": "**Trigger**\nA creature attempts a flat check to target you while you’re concealed or hidden due to dim light or darkness.\n\n---\n\nYou draw shadows close to create a shroud. Increase the DC of the flat check by 2.",
       "actions": "reaction",
       "traitLinks": [
@@ -2733,7 +2733,7 @@
     "systemVersion": "1.2.10",
     "name": "Shadow Sight",
     "slug": "shadow-sight-cheliax-feat-feat-9456",
-    "descr": "**Frequency**\nonce per hour\n\n---\n\nYou gain greater darkvision for 1 minute.",
+    "descr": "**Frequency**\nonce per hour\n\n---\n\nYou gain [greater darkvision](/action/greater-darkvision-monster-core) for 1 minute.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -2788,7 +2788,7 @@
     "systemVersion": "1.2.10",
     "name": "Shadow's Assault",
     "slug": "shadow-s-assault-cheliax-feat-feat-9457",
-    "descr": "---\n\nYour shadow assaults your foes. You can cast _[shadow blast](/spell/shadow-blast-player-core)_ as a 5th-rank occult innate spell once per day. At 17th level, your _shadow blast_ is heightened to 6th rank.",
+    "descr": "Your shadow assaults your foes. You can cast _[shadow blast](/spell/shadow-blast-player-core)_ as a 5th-rank occult innate spell once per day. At 17th level, your _shadow blast_ is heightened to 6th rank.",
     "data": {
       "level": 13,
       "rarity": "common",
@@ -2799,7 +2799,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nYour shadow assaults your foes. You can cast _shadow blast_ as a 5th-rank occult innate spell once per day. At 17th level, your _shadow blast_ is heightened to 6th rank.",
+      "benefits": "Your shadow assaults your foes. You can cast _shadow blast_ as a 5th-rank occult innate spell once per day. At 17th level, your _shadow blast_ is heightened to 6th rank.",
       "traitLinks": [
         {
           "label": "fetchling",
@@ -2836,7 +2836,7 @@
     "systemVersion": "1.2.10",
     "name": "Shadowy Disguise",
     "slug": "shadowy-disguise-cheliax-feat-feat-9453",
-    "descr": "---\n\nYou wrap yourself in shadow to change your appearance. You can cast _[illusory disguise](/spell/illusory-disguise-player-core)_ as a 1st-level occult innate spell once per day. This spell gains the shadow trait.",
+    "descr": "You wrap yourself in shadow to change your appearance. You can cast _[illusory disguise](/spell/illusory-disguise-player-core)_ as a 1st-level occult innate spell once per day. This spell gains the shadow trait.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -2847,7 +2847,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nYou wrap yourself in shadow to change your appearance. You can cast _illusory disguise_ as a 1st-level occult innate spell once per day. This spell gains the shadow trait.",
+      "benefits": "You wrap yourself in shadow to change your appearance. You can cast _illusory disguise_ as a 1st-level occult innate spell once per day. This spell gains the shadow trait.",
       "traitLinks": [
         {
           "label": "fetchling",
@@ -2884,7 +2884,7 @@
     "systemVersion": "1.2.10",
     "name": "Shrouded Magic",
     "slug": "shrouded-magic-cheliax-feat-feat-9447",
-    "descr": "---\n\nChoose one cantrip from the occult spell list. You can cast this cantrip as an occult innate spell at will, heightened to a spell rank equal to half your level rounded up.",
+    "descr": "Choose one cantrip from the occult spell list. You can cast this cantrip as an occult innate spell at will, heightened to a spell rank equal to half your level rounded up.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -2895,7 +2895,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nChoose one cantrip from the occult spell list. You can cast this cantrip as an occult innate spell at will, heightened to a spell rank equal to half your level rounded up.",
+      "benefits": "Choose one cantrip from the occult spell list. You can cast this cantrip as an occult innate spell at will, heightened to a spell rank equal to half your level rounded up.",
       "traitLinks": [
         {
           "label": "fetchling",
@@ -2932,7 +2932,7 @@
     "systemVersion": "1.2.10",
     "name": "Shrouded Mien",
     "slug": "shrouded-mien-cheliax-feat-feat-9448",
-    "descr": "---\n\nYou become trained in Deception (or another skill of your choice, if you're already trained in Deception), and you gain the [Lengthy Diversion](/feat/lengthy-diversion-player-core) skill feat.",
+    "descr": "You become trained in [Deception](/rule/deception-skill-player-core) (or another skill of your choice, if you're already trained in Deception), and you gain the [Lengthy Diversion](/feat/lengthy-diversion-player-core) skill feat.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -2943,7 +2943,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nYou become trained in Deception (or another skill of your choice, if you're already trained in Deception), and you gain the Lengthy Diversion skill feat.",
+      "benefits": "You become trained in Deception (or another skill of your choice, if you're already trained in Deception), and you gain the Lengthy Diversion skill feat.",
       "traitLinks": [
         {
           "label": "fetchling",
@@ -2980,7 +2980,7 @@
     "systemVersion": "1.2.10",
     "name": "Slink",
     "slug": "slink-cheliax-feat-feat-9449",
-    "descr": "---\n\nYou pass through gloom with the speed of darkness. You can move 5 feet farther when you take the [Sneak](/action/sneak-player-core) action, up to your Speed. In addition, as long as you continue to use Sneak actions and succeed at your Stealth check, you don’t become observed if you end a Sneak action in dim light or darkness, as long as you have cover or greater cover or are [concealed](/condition/concealed-player-core) at the end of your turn.",
+    "descr": "You pass through gloom with the speed of darkness. You can move 5 feet farther when you take the [Sneak](/action/sneak-player-core) action, up to your Speed. In addition, as long as you continue to use Sneak actions and succeed at your [Stealth](/rule/stealth-skill-player-core) check, you don’t become observed if you end a Sneak action in dim light or darkness, as long as you have cover or greater cover or are [concealed](/condition/concealed-player-core) at the end of your turn.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -2991,7 +2991,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nYou pass through gloom with the speed of darkness. You can move 5 feet farther when you take the Sneak action, up to your Speed. In addition, as long as you continue to use Sneak actions and succeed at your Stealth check, you don’t become observed if you end a Sneak action in dim light or darkness, as long as you have cover or greater cover or are concealed at the end of your turn.",
+      "benefits": "You pass through gloom with the speed of darkness. You can move 5 feet farther when you take the Sneak action, up to your Speed. In addition, as long as you continue to use Sneak actions and succeed at your Stealth check, you don’t become observed if you end a Sneak action in dim light or darkness, as long as you have cover or greater cover or are concealed at the end of your turn.",
       "traitLinks": [
         {
           "label": "fetchling",
@@ -3028,7 +3028,7 @@
     "systemVersion": "1.2.10",
     "name": "Story Crooner",
     "slug": "story-crooner-cheliax-feat-feat-9463",
-    "descr": "---\n\nYou are trained in Performance. If you would automatically become trained in Performance, you instead become trained in a skill of your choice. You also gain the Impressive Performance skill feat and gain a +1 circumstance bonus when Performing for an audience of strix.",
+    "descr": "You are trained in [Performance](/rule/performance-skill-player-core). If you would automatically become trained in Performance, you instead become trained in a skill of your choice. You also gain the Impressive Performance skill feat and gain a +1 circumstance bonus when Performing for an audience of strix.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -3039,7 +3039,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nYou are trained in Performance. If you would automatically become trained in Performance, you instead become trained in a skill of your choice. You also gain the Impressive Performance skill feat and gain a +1 circumstance bonus when Performing for an audience of strix.",
+      "benefits": "You are trained in Performance. If you would automatically become trained in Performance, you instead become trained in a skill of your choice. You also gain the Impressive Performance skill feat and gain a +1 circumstance bonus when Performing for an audience of strix.",
       "traitLinks": [
         {
           "label": "strix",
@@ -3076,7 +3076,7 @@
     "systemVersion": "1.2.10",
     "name": "Stranglehold",
     "slug": "stranglehold-cheliax-feat-feat-9437",
-    "descr": "**Frequency**\nonce per round\n\n**Prerequisites**\nMaster in Athletics\n\n**Requirements**\nYou have a creature [grabbed](/condition/grabbed-player-core) or [restrained](/condition/restrained-player-core).\n\n---\n\nYou choke a victim so that they can barely speak. The creature you have grabbed or restrained takes bludgeoning damage equal to twice your Strength modifier and it can barely speak until the start of your next turn or until it [Escapes](/action/escape-player-core), whichever comes first. While it can barely speak, the target can’t vocalize above a hoarse whisper, and it must succeed at a DC 10 flat check or lose any action that requires speech. For an action requiring speech that is also a [manipulate](/trait/manipulate) action, like Casting a Spell with the concentrate and manipulate trait, the target just rolls a single DC 10 flat check, rather than an additional DC 5 flat check for being grabbed.",
+    "descr": "**Frequency**\nonce per round\n\n**Requirements**\nYou have a creature [grabbed](/condition/grabbed-player-core) or [restrained](/condition/restrained-player-core).\n\n---\n\nYou choke a victim so that they can barely speak. The creature you have grabbed or restrained takes bludgeoning damage equal to twice your Strength modifier and it can barely speak until the start of your next turn or until it [Escapes](/action/escape-player-core), whichever comes first. While it can barely speak, the target can’t vocalize above a hoarse whisper, and it must succeed at a DC 10 flat check or lose any action that requires speech. For an action requiring speech that is also a [manipulate](/trait/manipulate) action, like Casting a Spell with the concentrate and manipulate trait, the target just rolls a single DC 10 flat check, rather than an additional DC 5 flat check for being grabbed.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -3084,11 +3084,11 @@
         "attack",
         "bugbear"
       ],
-      "prerequisites": "Master in Athletics",
+      "prerequisites": "Master in [Athletics](/rule/athletics-skill-player-core)",
       "frequency": "once per round",
-      "requirements": "You have a creature grabbed or restrained.",
+      "requirements": "You have a creature [grabbed](/condition/grabbed-player-core) or [restrained](/condition/restrained-player-core).",
       "trigger": "",
-      "benefits": "**Frequency**\nonce per round\n\n**Prerequisites**\nMaster in Athletics\n\n**Requirements**\nYou have a creature grabbed or restrained.\n\n---\n\nYou choke a victim so that they can barely speak. The creature you have grabbed or restrained takes bludgeoning damage equal to twice your Strength modifier and it can barely speak until the start of your next turn or until it Escapes, whichever comes first. While it can barely speak, the target can’t vocalize above a hoarse whisper, and it must succeed at a DC 10 flat check or lose any action that requires speech. For an action requiring speech that is also a manipulate action, like Casting a Spell with the concentrate and manipulate trait, the target just rolls a single DC 10 flat check, rather than an additional DC 5 flat check for being grabbed.",
+      "benefits": "**Frequency**\nonce per round\n\n**Requirements**\nYou have a creature grabbed or restrained.\n\n---\n\nYou choke a victim so that they can barely speak. The creature you have grabbed or restrained takes bludgeoning damage equal to twice your Strength modifier and it can barely speak until the start of your next turn or until it Escapes, whichever comes first. While it can barely speak, the target can’t vocalize above a hoarse whisper, and it must succeed at a DC 10 flat check or lose any action that requires speech. For an action requiring speech that is also a manipulate action, like Casting a Spell with the concentrate and manipulate trait, the target just rolls a single DC 10 flat check, rather than an additional DC 5 flat check for being grabbed.",
       "actions": "one",
       "traitLinks": [
         {
@@ -3131,7 +3131,7 @@
     "systemVersion": "1.2.10",
     "name": "Strix Defender",
     "slug": "strix-defender-cheliax-feat-feat-9464",
-    "descr": "---\n\nYou gain a +1 circumstance bonus to Intimidation, Perception, and Survival checks against humans, as well as to damage rolls against humans with weapons and unarmed attacks. However, your hatred of humans is immediately obvious, giving you a –2 circumstance penalty to Diplomacy checks against them and usually starting their attitude one step worse toward you.",
+    "descr": "You gain a +1 circumstance bonus to [Intimidation](/rule/intimidation-skill-player-core), Perception, and [Survival](/rule/survival-skill-player-core) checks against humans, as well as to damage rolls against humans with weapons and unarmed attacks. However, your hatred of humans is immediately obvious, giving you a –2 circumstance penalty to [Diplomacy](/rule/diplomacy-skill-player-core) checks against them and usually starting their attitude one step worse toward you.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -3142,7 +3142,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nYou gain a +1 circumstance bonus to Intimidation, Perception, and Survival checks against humans, as well as to damage rolls against humans with weapons and unarmed attacks. However, your hatred of humans is immediately obvious, giving you a –2 circumstance penalty to Diplomacy checks against them and usually starting their attitude one step worse toward you.",
+      "benefits": "You gain a +1 circumstance bonus to Intimidation, Perception, and Survival checks against humans, as well as to damage rolls against humans with weapons and unarmed attacks. However, your hatred of humans is immediately obvious, giving you a –2 circumstance penalty to Diplomacy checks against them and usually starting their attitude one step worse toward you.",
       "traitLinks": [
         {
           "label": "strix",
@@ -3179,7 +3179,7 @@
     "systemVersion": "1.2.10",
     "name": "Strix Lore",
     "slug": "strix-lore-cheliax-feat-feat-9465",
-    "descr": "---\n\nYou gain the trained proficiency rank in Acrobatics and Nature. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice. You also gain the [Additional Lore](/feat/additional-lore-player-core) feat for Strix Lore.",
+    "descr": "You gain the trained proficiency rank in [Acrobatics](/rule/acrobatics-skill-player-core) and [Nature](/rule/nature-skill-player-core). If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice. You also gain the [Additional Lore](/feat/additional-lore-player-core) feat for Strix Lore.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -3190,7 +3190,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nYou gain the trained proficiency rank in Acrobatics and Nature. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice. You also gain the Additional Lore feat for Strix Lore.",
+      "benefits": "You gain the trained proficiency rank in Acrobatics and Nature. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice. You also gain the Additional Lore feat for Strix Lore.",
       "traitLinks": [
         {
           "label": "strix",
@@ -3227,7 +3227,7 @@
     "systemVersion": "1.2.10",
     "name": "Strix Vengeance",
     "slug": "strix-vengeance-cheliax-feat-feat-9468",
-    "descr": "**Frequency**\nonce per 10 minutes\n\n**Trigger**\nYou, or a strix ally you can see, are damaged by an enemy’s critical hit.\n\n---\n\nUntil the end of your next turn, you deal an additional 1d6 precision damage on Strikes against the triggering enemy. The bonus increases to 2d6 if you use a _[striking](/item/striking-gm-core)_ weapon or unarmed attack and 3d6 if you use a _major striking_ weapon or unarmed attack.",
+    "descr": "**Frequency**\nonce per 10 minutes\n\n**Trigger**\nYou, or a strix ally you can see, are damaged by an enemy’s critical hit.\n\n---\n\nUntil the end of your next turn, you deal an additional 1d6 precision damage on [Strikes](/action/strike-player-core) against the triggering enemy. The bonus increases to 2d6 if you use a _[striking](/item/striking-gm-core)_ weapon or unarmed attack and 3d6 if you use a _major striking_ weapon or unarmed attack.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -3288,18 +3288,18 @@
     "systemVersion": "1.2.10",
     "name": "Swamp Gas Form",
     "slug": "swamp-gas-form-cheliax-feat-feat-9441",
-    "descr": "**Prerequisites**\n[Murd Bugbear](/heritage/murd-bugbear-cheliax-heritage-heritage-442) heritage\n\n---\n\nYou can cast _[vapor form](/spell/vapor-form-player-core)_ as an occult innate spell once per day, but you can target only yourself. While under the effects of _vapor form_, you increase the granted fly Speed to 20 feet. You also gain weakness to fire equal to your level, and upon taking fire damage, you deal an equal amount of fire damage (including damage from your weakness) to all creatures in a 10-foot emanation around you.",
+    "descr": "You can cast _[vapor form](/spell/vapor-form-player-core)_ as an occult innate spell once per day, but you can target only yourself. While under the effects of _vapor form_, you increase the granted fly Speed to 20 feet. You also gain weakness to fire equal to your level, and upon taking fire damage, you deal an equal amount of fire damage (including damage from your weakness) to all creatures in a 10-foot emanation around you.",
     "data": {
       "level": 13,
       "rarity": "common",
       "traits": [
         "bugbear"
       ],
-      "prerequisites": "Murd Bugbear heritage",
+      "prerequisites": "[Murd Bugbear](/heritage/murd-bugbear-cheliax-heritage-heritage-442) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Prerequisites**\nMurd Bugbear heritage\n\n---\n\nYou can cast _vapor form_ as an occult innate spell once per day, but you can target only yourself. While under the effects of _vapor form_, you increase the granted fly Speed to 20 feet. You also gain weakness to fire equal to your level, and upon taking fire damage, you deal an equal amount of fire damage (including damage from your weakness) to all creatures in a 10-foot emanation around you.",
+      "benefits": "You can cast _vapor form_ as an occult innate spell once per day, but you can target only yourself. While under the effects of _vapor form_, you increase the granted fly Speed to 20 feet. You also gain weakness to fire equal to your level, and upon taking fire damage, you deal an equal amount of fire damage (including damage from your weakness) to all creatures in a 10-foot emanation around you.",
       "traitLinks": [
         {
           "label": "bugbear",
@@ -3336,7 +3336,7 @@
     "systemVersion": "1.2.10",
     "name": "Terrorize",
     "slug": "terrorize-cheliax-feat-feat-9438",
-    "descr": "---\n\nYou can tap into any latent collective anxiety and twist it into utter terror. You can cast [fear](/spell/fear-player-core) as a 3rd-rank primal innate spell once per hour.",
+    "descr": "You can tap into any latent collective anxiety and twist it into utter terror. You can cast [fear](/spell/fear-player-core) as a 3rd-rank primal innate spell once per hour.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -3347,7 +3347,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nYou can tap into any latent collective anxiety and twist it into utter terror. You can cast fear as a 3rd-rank primal innate spell once per hour.",
+      "benefits": "You can tap into any latent collective anxiety and twist it into utter terror. You can cast fear as a 3rd-rank primal innate spell once per hour.",
       "traitLinks": [
         {
           "label": "bugbear",
@@ -3384,18 +3384,18 @@
     "systemVersion": "1.2.10",
     "name": "The Devil Inside",
     "slug": "the-devil-inside-cheliax-feat-feat-9486",
-    "descr": "**Archetype** [Hellbound Aspirant](/archetype/hellbound-aspirant-cheliax-archetype-archetype-397)\n\n**Prerequisites**\n[Hellbound Aspirant Dedication](/feat/hellbound-aspirant-dedication-cheliax-feat-feat-9478)\n\n---\n\nOnce per day, you can cast 6th-rank _[devil form](/spell/devil-form-impossible-magic-spell-spell-2675)_ as a divine innate spell. When you cast _devil form_, you add the fire resistance you gain from Hellbound Aspirant Dedication to the fire resistance granted by the spell.",
+    "descr": "**Archetype** [Hellbound Aspirant](/archetype/hellbound-aspirant-cheliax-archetype-archetype-397)\n\n---\n\nOnce per day, you can cast 6th-rank _[devil form](/spell/devil-form-impossible-magic-spell-spell-2675)_ as a divine innate spell. When you cast _devil form_, you add the fire resistance you gain from [Hellbound Aspirant Dedication](/feat/hellbound-aspirant-dedication-cheliax-feat-feat-9478) to the fire resistance granted by the spell.",
     "data": {
       "level": 12,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Hellbound Aspirant Dedication",
+      "prerequisites": "[Hellbound Aspirant Dedication](/feat/hellbound-aspirant-dedication-cheliax-feat-feat-9478)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Archetype** Hellbound Aspirant\n\n**Prerequisites**\nHellbound Aspirant Dedication\n\n---\n\nOnce per day, you can cast 6th-rank _devil form_ as a divine innate spell. When you cast _devil form_, you add the fire resistance you gain from Hellbound Aspirant Dedication to the fire resistance granted by the spell.",
+      "benefits": "**Archetype** Hellbound Aspirant\n\n---\n\nOnce per day, you can cast 6th-rank _devil form_ as a divine innate spell. When you cast _devil form_, you add the fire resistance you gain from Hellbound Aspirant Dedication to the fire resistance granted by the spell.",
       "traitLinks": [
         {
           "label": "archetype",
@@ -3432,7 +3432,7 @@
     "systemVersion": "1.2.10",
     "name": "Thrown Voice",
     "slug": "thrown-voice-cheliax-feat-feat-9469",
-    "descr": "---\n\nYou've learned how to throw your voice through the winds, tricking others as to your location. You can cast _[ventriloquism](/spell/ventriloquism-player-core)_ as a primal innate spell once per day. If you're a songbird strix, you can cast it twice per day instead.",
+    "descr": "You've learned how to throw your voice through the winds, tricking others as to your location. You can cast _[ventriloquism](/spell/ventriloquism-player-core)_ as a primal innate spell once per day. If you're a [songbird strix](/heritage/songbird-strix-cheliax-heritage-heritage-455), you can cast it twice per day instead.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -3443,7 +3443,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nYou've learned how to throw your voice through the winds, tricking others as to your location. You can cast _ventriloquism_ as a primal innate spell once per day. If you're a songbird strix, you can cast it twice per day instead.",
+      "benefits": "You've learned how to throw your voice through the winds, tricking others as to your location. You can cast _ventriloquism_ as a primal innate spell once per day. If you're a songbird strix, you can cast it twice per day instead.",
       "traitLinks": [
         {
           "label": "strix",
@@ -3480,7 +3480,7 @@
     "systemVersion": "1.2.10",
     "name": "Umbra Ally",
     "slug": "umbra-ally-cheliax-feat-feat-9459",
-    "descr": "**Frequency**\nonce per hour\n\n---\n\nRegardless of the prevailing light conditions, your shadow begins to dance around your enemies, flummoxing their ability to defend themselves. Until the start of your next turn, your shadow darts around your foes, providing flanking for you against all enemies within your reach. Flanking with your shadow is the same as flanking with an ally and so is subject to effects like all-around vision or the deny advantage class feature.",
+    "descr": "**Frequency**\nonce per hour\n\n---\n\nRegardless of the prevailing light conditions, your shadow begins to dance around your enemies, flummoxing their ability to defend themselves. Until the start of your next turn, your shadow darts around your foes, providing flanking for you against all enemies within your reach. Flanking with your shadow is the same as flanking with an ally and so is subject to effects like [all-around vision](/action/all-around-vision-monster-core) or the deny advantage class feature.",
     "data": {
       "level": 13,
       "rarity": "common",
@@ -3541,7 +3541,7 @@
     "systemVersion": "1.2.10",
     "name": "Unfaltering Ranks",
     "slug": "unfaltering-ranks-cheliax-feat-feat-9443",
-    "descr": "**Prerequisites**\n[Friend Of Fear](/feat/friend-of-fear-cheliax-feat-feat-9429)\n\n---\n\nAttempt an Intimidation check, comparing it to the Will DC of allies in a 60-foot emanation who can hear you. Each of them is temporarily immune to this ability for 10 minutes.\n\n**Critical Success** The ally gains temporary Hit Points equal to twice your level that remain for 1 round. The ally gains a +10-foot circumstance bonus to their Speeds for 1 round. Reduce the ally’s [frightened](/condition/frightened-player-core) value by 2. If the ally wasn’t frightened, they instead gain a +1 circumstance bonus to saving throws against fear for 1 minute.\n\n**Success** The ally gains temporary Hit Points equal to your level that remain for 1 round. The ally gains a +5-foot circumstance bonus to their Speeds for 1 round. Reduce the ally’s frightened value by 1. If the ally wasn’t frightened, they instead gain a +1 circumstance bonus to their next saving throw against fear they attempt within the next minute.",
+    "descr": "Attempt an [Intimidation](/rule/intimidation-skill-player-core) check, comparing it to the Will DC of allies in a 60-foot emanation who can hear you. Each of them is temporarily immune to this ability for 10 minutes.\n\n**Critical Success** The ally gains temporary Hit Points equal to twice your level that remain for 1 round. The ally gains a +10-foot circumstance bonus to their Speeds for 1 round. Reduce the ally’s [frightened](/condition/frightened-player-core) value by 2. If the ally wasn’t frightened, they instead gain a +1 circumstance bonus to saving throws against fear for 1 minute.\n\n**Success** The ally gains temporary Hit Points equal to your level that remain for 1 round. The ally gains a +5-foot circumstance bonus to their Speeds for 1 round. Reduce the ally’s frightened value by 1. If the ally wasn’t frightened, they instead gain a +1 circumstance bonus to their next saving throw against fear they attempt within the next minute.",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -3553,11 +3553,11 @@
         "linguistic",
         "mental"
       ],
-      "prerequisites": "Friend Of Fear",
+      "prerequisites": "[Friend Of Fear](/feat/friend-of-fear-cheliax-feat-feat-9429)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Prerequisites**\nFriend Of Fear\n\n---\n\nAttempt an Intimidation check, comparing it to the Will DC of allies in a 60-foot emanation who can hear you. Each of them is temporarily immune to this ability for 10 minutes.\n\n**Critical Success** The ally gains temporary Hit Points equal to twice your level that remain for 1 round. The ally gains a +10-foot circumstance bonus to their Speeds for 1 round. Reduce the ally’s frightened value by 2. If the ally wasn’t frightened, they instead gain a +1 circumstance bonus to saving throws against fear for 1 minute.\n\n**Success** The ally gains temporary Hit Points equal to your level that remain for 1 round. The ally gains a +5-foot circumstance bonus to their Speeds for 1 round. Reduce the ally’s frightened value by 1. If the ally wasn’t frightened, they instead gain a +1 circumstance bonus to their next saving throw against fear they attempt within the next minute.",
+      "benefits": "Attempt an Intimidation check, comparing it to the Will DC of allies in a 60-foot emanation who can hear you. Each of them is temporarily immune to this ability for 10 minutes.\n\n**Critical Success** The ally gains temporary Hit Points equal to twice your level that remain for 1 round. The ally gains a +10-foot circumstance bonus to their Speeds for 1 round. Reduce the ally’s frightened value by 2. If the ally wasn’t frightened, they instead gain a +1 circumstance bonus to saving throws against fear for 1 minute.\n\n**Success** The ally gains temporary Hit Points equal to your level that remain for 1 round. The ally gains a +5-foot circumstance bonus to their Speeds for 1 round. Reduce the ally’s frightened value by 1. If the ally wasn’t frightened, they instead gain a +1 circumstance bonus to their next saving throw against fear they attempt within the next minute.",
       "actions": "two",
       "traitLinks": [
         {
@@ -3620,7 +3620,7 @@
     "systemVersion": "1.2.10",
     "name": "Unrelenting Terror",
     "slug": "unrelenting-terror-cheliax-feat-feat-9434",
-    "descr": "---\n\nA creature you successfully [Demoralize](/action/demoralize-player-core) becomes temporarily immune to your further attempts to Demoralize for only 1 round, instead of 10 minutes. If you fail to Demoralize, they are temporarily immune for 10 minutes as normal.",
+    "descr": "A creature you successfully [Demoralize](/action/demoralize-player-core) becomes temporarily immune to your further attempts to Demoralize for only 1 round, instead of 10 minutes. If you fail to Demoralize, they are temporarily immune for 10 minutes as normal.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -3631,7 +3631,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nA creature you successfully Demoralize becomes temporarily immune to your further attempts to Demoralize for only 1 round, instead of 10 minutes. If you fail to Demoralize, they are temporarily immune for 10 minutes as normal.",
+      "benefits": "A creature you successfully Demoralize becomes temporarily immune to your further attempts to Demoralize for only 1 round, instead of 10 minutes. If you fail to Demoralize, they are temporarily immune for 10 minutes as normal.",
       "traitLinks": [
         {
           "label": "bugbear",
@@ -3668,7 +3668,7 @@
     "systemVersion": "1.2.10",
     "name": "Wing Step",
     "slug": "wing-step-cheliax-feat-feat-9473",
-    "descr": "---\n\nWith a sharp flap of your wings, you stay light on your feet as you move. You [Step](/action/step-player-core) twice.",
+    "descr": "With a sharp flap of your wings, you stay light on your feet as you move. You [Step](/action/step-player-core) twice.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -3679,7 +3679,7 @@
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "---\n\nWith a sharp flap of your wings, you stay light on your feet as you move. You Step twice.",
+      "benefits": "With a sharp flap of your wings, you stay light on your feet as you move. You Step twice.",
       "actions": "one",
       "traitLinks": [
         {
@@ -3717,7 +3717,7 @@
     "systemVersion": "1.2.10",
     "name": "Winged Mantle",
     "slug": "winged-mantle-cheliax-feat-feat-9475",
-    "descr": "**Requirements**\nYou have the [wounded](/condition/wounded-player-core) condition.\n\n---\n\nThough you are hurt, you return to the fight with your wings protecting you from reprisals. You [Stand](/action/stand-player-core) and Interact to pick up a weapon from the ground or draw a weapon. Neither action triggers reactions.",
+    "descr": "**Requirements**\nYou have the [wounded](/condition/wounded-player-core) condition.\n\n---\n\nThough you are hurt, you return to the fight with your wings protecting you from reprisals. You [Stand](/action/stand-player-core) and [Interact](/action/interact-player-core) to pick up a weapon from the ground or draw a weapon. Neither action triggers reactions.",
     "data": {
       "level": 13,
       "rarity": "common",
@@ -3726,7 +3726,7 @@
       ],
       "prerequisites": "",
       "frequency": "",
-      "requirements": "You have the wounded condition.",
+      "requirements": "You have the [wounded](/condition/wounded-player-core) condition.",
       "trigger": "",
       "benefits": "**Requirements**\nYou have the wounded condition.\n\n---\n\nThough you are hurt, you return to the fight with your wings protecting you from reprisals. You Stand and Interact to pick up a weapon from the ground or draw a weapon. Neither action triggers reactions.",
       "actions": "one",

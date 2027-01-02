@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "Accursed Fame",
     "slug": "accursed-fame-cheliax-equipment-equipment-5231",
-    "descr": "---\n\nCreatures that would have an initial attitude toward you other than hostile have their attitude improved by one step. Once per day, from any distance, the devil who holds your _bargained contract_ can cite a defamation clause, rendering you unable to speak for 1 hour.",
+    "descr": "Creatures that would have an initial attitude toward you other than hostile have their attitude improved by one step. Once per day, from any distance, the devil who holds your _bargained contract_ can cite a defamation clause, rendering you unable to speak for 1 hour.",
     "data": {
       "level": 16,
       "rarity": "rare",
@@ -42,8 +42,8 @@
             "subtle"
           ],
           "name": "Entreat Crowd",
-          "text": "**Frequency** once per day; **Effect** You invoke a due diligence stipulation in your contract. Attempt a Diplomacy check to make a [Request](/action/request-player-core) of the creature with the highest Will DC within 100 feet who isn't your ally; the GM might have you make a Request of the most influential creature instead. The result applies to all creatures within 100 feet that can understand you.",
-          "effect": "You invoke a due diligence stipulation in your contract. Attempt a Diplomacy check to make a [Request](/action/request-player-core) of the creature with the highest Will DC within 100 feet who isn't your ally; the GM might have you make a Request of the most influential creature instead. The result applies to all creatures within 100 feet that can understand you.",
+          "text": "**Frequency** once per day; **Effect** You invoke a due diligence stipulation in your contract. Attempt a [Diplomacy](/rule/diplomacy-skill-player-core) check to make a [Request](/action/request-player-core) of the creature with the highest Will DC within 100 feet who isn't your ally; the GM might have you make a Request of the most influential creature instead. The result applies to all creatures within 100 feet that can understand you.",
+          "effect": "You invoke a due diligence stipulation in your contract. Attempt a [Diplomacy](/rule/diplomacy-skill-player-core) check to make a [Request](/action/request-player-core) of the creature with the highest Will DC within 100 feet who isn't your ally; the GM might have you make a Request of the most influential creature instead. The result applies to all creatures within 100 feet that can understand you.",
           "description": "**Frequency** once per day"
         }
       ]
@@ -80,7 +80,7 @@
     "systemVersion": "1.2.10",
     "name": "Armorskin Robes Of Air",
     "slug": "armorskin-robes-of-air-cheliax-equipment-equipment-5241-4738",
-    "descr": "**Price** 700 gp\n\n**Usage** worn garment\n\n**Bulk** L\n\n**Base Armor** [Explorer's Clothing](/item/explorer-s-clothing-player-core)\n\n---\n\n_[+1 resilient](/item/resilient-gm-core) explorer's clothing_. You gain resistance 5 to a type of damage based on the robe's type.",
+    "descr": "**Base Armor** [Explorer's Clothing](/item/explorer-s-clothing-player-core)\n\n---\n\n_[+1 resilient](/item/resilient-gm-core) explorer's clothing_. You gain resistance 5 to [electricity](/trait/electricity) damage.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -109,8 +109,8 @@
             "manipulate"
           ],
           "name": "Elemental Sheath",
-          "text": "**Frequency** once per day; **Effect** The elemental threads cover your skin, further protecting you but limiting mobility. For 10 minutes, you gain resistance 5 to slashing and piercing damage but take a –5-foot status penalty to all Speeds. You also gain additional benefits based on the robe’s type.\n\nA strong breeze wafts from the thread, blowing attacks off course. You gain resistance 5 to electricity damage. While activated, you gain a +1 status bonus to your AC against physical ranged attacks.",
-          "effect": "The elemental threads cover your skin, further protecting you but limiting mobility. For 10 minutes, you gain resistance 5 to slashing and piercing damage but take a –5-foot status penalty to all Speeds. You also gain additional benefits based on the robe’s type.\n\nA strong breeze wafts from the thread, blowing attacks off course. You gain resistance 5 to electricity damage. While activated, you gain a +1 status bonus to your AC against physical ranged attacks.",
+          "text": "**Frequency** once per day; **Effect** The elemental threads cover your skin, further protecting you but limiting mobility. For 10 minutes, you gain resistance 5 to slashing and piercing damage but take a –5-foot status penalty to all Speeds. While activated, you gain a +1 status bonus to your AC against physical ranged attacks.",
+          "effect": "The elemental threads cover your skin, further protecting you but limiting mobility. For 10 minutes, you gain resistance 5 to slashing and piercing damage but take a –5-foot status penalty to all Speeds. While activated, you gain a +1 status bonus to your AC against physical ranged attacks.",
           "description": "**Frequency** once per day"
         }
       ]
@@ -146,7 +146,7 @@
     "systemVersion": "1.2.10",
     "name": "Armorskin Robes Of Fire",
     "slug": "armorskin-robes-of-fire-cheliax-equipment-equipment-5241-4739",
-    "descr": "**Price** 700 gp\n\n**Usage** worn garment\n\n**Bulk** L\n\n**Base Armor** [Explorer's Clothing](/item/explorer-s-clothing-player-core)\n\n---\n\n_[+1 resilient](/item/resilient-gm-core) explorer's clothing_. You gain resistance 5 to a type of damage based on the robe's type.",
+    "descr": "**Base Armor** [Explorer's Clothing](/item/explorer-s-clothing-player-core)\n\n---\n\n_[+1 resilient](/item/resilient-gm-core) explorer's clothing_. You gain resistance 5 to [fire](/trait/fire) damage.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -175,8 +175,8 @@
             "manipulate"
           ],
           "name": "Elemental Sheath",
-          "text": "**Frequency** once per day; **Effect** The elemental threads cover your skin, further protecting you but limiting mobility. For 10 minutes, you gain resistance 5 to slashing and piercing damage but take a –5-foot status penalty to all Speeds. You also gain additional benefits based on the robe’s type.\n\nThe thread is hot as fire. You gain resistance 5 to fire damage. While activated, any creature that touches you or damages you with an unarmed attack or melee weapon without the [reach](/trait/reach) trait takes 1d6 fire damage.",
-          "effect": "The elemental threads cover your skin, further protecting you but limiting mobility. For 10 minutes, you gain resistance 5 to slashing and piercing damage but take a –5-foot status penalty to all Speeds. You also gain additional benefits based on the robe’s type.\n\nThe thread is hot as fire. You gain resistance 5 to fire damage. While activated, any creature that touches you or damages you with an unarmed attack or melee weapon without the [reach](/trait/reach) trait takes 1d6 fire damage.",
+          "text": "**Frequency** once per day; **Effect** The elemental threads cover your skin, further protecting you but limiting mobility. For 10 minutes, you gain resistance 5 to slashing and piercing damage but take a –5-foot status penalty to all Speeds. While activated, any creature that touches you or damages you with an unarmed attack or melee weapon without the [reach](/trait/reach) trait takes 1d6 fire damage.",
+          "effect": "The elemental threads cover your skin, further protecting you but limiting mobility. For 10 minutes, you gain resistance 5 to slashing and piercing damage but take a –5-foot status penalty to all Speeds. While activated, any creature that touches you or damages you with an unarmed attack or melee weapon without the [reach](/trait/reach) trait takes 1d6 fire damage.",
           "description": "**Frequency** once per day"
         }
       ]
@@ -212,7 +212,7 @@
     "systemVersion": "1.2.10",
     "name": "Armorskin Robes Of Water",
     "slug": "armorskin-robes-of-water-cheliax-equipment-equipment-5241-4740",
-    "descr": "**Price** 700 gp\n\n**Usage** worn garment\n\n**Bulk** L\n\n**Base Armor** [Explorer's Clothing](/item/explorer-s-clothing-player-core)\n\n---\n\n_[+1 resilient](/item/resilient-gm-core) explorer's clothing_. You gain resistance 5 to a type of damage based on the robe's type.",
+    "descr": "**Base Armor** [Explorer's Clothing](/item/explorer-s-clothing-player-core)\n\n---\n\n_[+1 resilient](/item/resilient-gm-core) explorer's clothing_. You gain resistance 5 to [cold](/trait/cold) damage.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -241,8 +241,8 @@
             "manipulate"
           ],
           "name": "Elemental Sheath",
-          "text": "**Frequency** once per day; **Effect** The elemental threads cover your skin, further protecting you but limiting mobility. For 10 minutes, you gain resistance 5 to slashing and piercing damage but take a –5-foot status penalty to all Speeds. You also gain additional benefits based on the robe’s type.\n\nThe thread is slippery to the touch. You gain resistance 5 to cold damage. While activated, you gain a +1 item bonus to Acrobatics checks to [Escape](/action/escape-player-core) and [Squeeze](/action/squeeze-player-core).",
-          "effect": "The elemental threads cover your skin, further protecting you but limiting mobility. For 10 minutes, you gain resistance 5 to slashing and piercing damage but take a –5-foot status penalty to all Speeds. You also gain additional benefits based on the robe’s type.\n\nThe thread is slippery to the touch. You gain resistance 5 to cold damage. While activated, you gain a +1 item bonus to Acrobatics checks to [Escape](/action/escape-player-core) and [Squeeze](/action/squeeze-player-core).",
+          "text": "**Frequency** once per day; **Effect** The elemental threads cover your skin, further protecting you but limiting mobility. For 10 minutes, you gain resistance 5 to slashing and piercing damage but take a –5-foot status penalty to all Speeds. While activated, you gain a +1 item bonus to [Acrobatics](/rule/acrobatics-skill-player-core) checks to [Escape](/action/escape-player-core) and [Squeeze](/action/squeeze-player-core).",
+          "effect": "The elemental threads cover your skin, further protecting you but limiting mobility. For 10 minutes, you gain resistance 5 to slashing and piercing damage but take a –5-foot status penalty to all Speeds. While activated, you gain a +1 item bonus to [Acrobatics](/rule/acrobatics-skill-player-core) checks to [Escape](/action/escape-player-core) and [Squeeze](/action/squeeze-player-core).",
           "description": "**Frequency** once per day"
         }
       ]
@@ -278,7 +278,7 @@
     "systemVersion": "1.2.10",
     "name": "Blast-off Bottle (Greater)",
     "slug": "blast-off-bottle-greater-cheliax-equipment-equipment-5253-4752",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nEach creature in a 5-foot emanation from you takes the listed fire damage with a basic Reflex save against the listed DC; a creature who fails the save is also knocked [prone](/condition/prone-player-core). Then, you [Fly](/action/fly-player-core) up to the listed Speed and land prone; this movement doesn't trigger reactions.\n\nThe bottle deals 4d6 fire damage with a DC 34 basic Reflex save and allows you to Fly 30 feet.",
+    "descr": "Each creature in a 5-foot emanation from you takes the listed fire damage with a [basic](/rule/basic-saving-throws-rules-2297) Reflex save against the listed DC; a creature who fails the save is also knocked [prone](/condition/prone-player-core). Then, you [Fly](/action/fly-player-core) up to the listed Speed and land prone; this movement doesn't trigger reactions.\n\nThe bottle deals 4d6 fire damage with a DC 34 basic Reflex save and allows you to Fly 30 feet.",
     "data": {
       "level": 15,
       "rarity": "common",
@@ -287,7 +287,7 @@
         "consumable",
         "fire"
       ],
-      "category": "held",
+      "category": "consumable",
       "price": "1,000 gp",
       "usage": "held in 1 hand",
       "bulk": "L",
@@ -345,7 +345,7 @@
     "systemVersion": "1.2.10",
     "name": "Blast-off Bottle (Lesser)",
     "slug": "blast-off-bottle-lesser-cheliax-equipment-equipment-5253-4750",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nEach creature in a 5-foot emanation from you takes the listed fire damage with a basic Reflex save against the listed DC; a creature who fails the save is also knocked [prone](/condition/prone-player-core). Then, you [Fly](/action/fly-player-core) up to the listed Speed and land prone; this movement doesn't trigger reactions.\n\nThe bottle deals 2d6 fire damage with a DC 20 basic Reflex save and allows you to Fly 15 feet.",
+    "descr": "Each creature in a 5-foot emanation from you takes the listed fire damage with a [basic](/rule/basic-saving-throws-rules-2297) Reflex save against the listed DC; a creature who fails the save is also knocked [prone](/condition/prone-player-core). Then, you [Fly](/action/fly-player-core) up to the listed Speed and land prone; this movement doesn't trigger reactions.\n\nThe bottle deals 2d6 fire damage with a DC 20 basic Reflex save and allows you to Fly 15 feet.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -354,7 +354,7 @@
         "consumable",
         "fire"
       ],
-      "category": "held",
+      "category": "consumable",
       "price": "30 gp",
       "usage": "held in 1 hand",
       "bulk": "L",
@@ -412,7 +412,7 @@
     "systemVersion": "1.2.10",
     "name": "Blast-off Bottle (Moderate)",
     "slug": "blast-off-bottle-moderate-cheliax-equipment-equipment-5253-4751",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nEach creature in a 5-foot emanation from you takes the listed fire damage with a basic Reflex save against the listed DC; a creature who fails the save is also knocked [prone](/condition/prone-player-core). Then, you [Fly](/action/fly-player-core) up to the listed Speed and land prone; this movement doesn't trigger reactions.\n\nThe bottle deals 3d6 fire damage with a DC 26 basic Reflex save and allows you to Fly 20 feet.",
+    "descr": "Each creature in a 5-foot emanation from you takes the listed fire damage with a [basic](/rule/basic-saving-throws-rules-2297) Reflex save against the listed DC; a creature who fails the save is also knocked [prone](/condition/prone-player-core). Then, you [Fly](/action/fly-player-core) up to the listed Speed and land prone; this movement doesn't trigger reactions.\n\nThe bottle deals 3d6 fire damage with a DC 26 basic Reflex save and allows you to Fly 20 feet.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -421,7 +421,7 @@
         "consumable",
         "fire"
       ],
-      "category": "held",
+      "category": "consumable",
       "price": "135 gp",
       "usage": "held in 1 hand",
       "bulk": "L",
@@ -479,7 +479,7 @@
     "systemVersion": "1.2.10",
     "name": "Bracelet Of Buoyancy",
     "slug": "bracelet-of-buoyancy-cheliax-equipment-equipment-5237",
-    "descr": "**Price** 50 gp\n\n**Usage** worn\n\n**Bulk** L\n\n---\n\nWhile wearing the bracelet, you gain a +1 item bonus to Athletics checks to Swim.",
+    "descr": "While wearing the bracelet, you gain a +1 item bonus to [Athletics](/rule/athletics-skill-player-core) checks to [Swim](/action/swim-player-core).",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -508,8 +508,8 @@
             "concentrate"
           ],
           "name": "Float",
-          "text": "**Frequency** once per day; **Requirements** You’re submerged in water or another liquid; **Effect** You rapidly surface, rising 60 feet at the end of each of your turns. Once you reach the liquid’s surface, you can’t dive or sink for the next 10 minutes, and a creature that attempts to pull you beneath the surface must first succeed at a DC 17 Athletics check.",
-          "effect": "You rapidly surface, rising 60 feet at the end of each of your turns. Once you reach the liquid’s surface, you can’t dive or sink for the next 10 minutes, and a creature that attempts to pull you beneath the surface must first succeed at a DC 17 Athletics check.",
+          "text": "**Frequency** once per day; **Requirements** You’re submerged in water or another liquid; **Effect** You rapidly surface, rising 60 feet at the end of each of your turns. Once you reach the liquid’s surface, you can’t dive or sink for the next 10 minutes, and a creature that attempts to pull you beneath the surface must first succeed at a DC 17 [Athletics](/rule/athletics-skill-player-core) check.",
+          "effect": "You rapidly surface, rising 60 feet at the end of each of your turns. Once you reach the liquid’s surface, you can’t dive or sink for the next 10 minutes, and a creature that attempts to pull you beneath the surface must first succeed at a DC 17 [Athletics](/rule/athletics-skill-player-core) check.",
           "description": "**Frequency** once per day; **Requirements** You’re submerged in water or another liquid"
         }
       ]
@@ -545,7 +545,7 @@
     "systemVersion": "1.2.10",
     "name": "Crown Of The New Moon",
     "slug": "crown-of-the-new-moon-cheliax-equipment-equipment-5246",
-    "descr": "**Price** 1,200 gp\n\n**Usage** worn headwear\n\n**Bulk** L\n\n---\n\nWhile wearing this crown, you can't contract the curse of the werecreature, and the curse is suppressed if you already have it.",
+    "descr": "While wearing this crown, you can't contract the curse of the werecreature, and the curse is suppressed if you already have it.",
     "data": {
       "level": 11,
       "rarity": "uncommon",
@@ -613,7 +613,7 @@
     "systemVersion": "1.2.10",
     "name": "Devil's Trap",
     "slug": "devil-s-trap-cheliax-equipment-equipment-5247",
-    "descr": "**Price** 40 gp\n\n**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nThe powder is activated by scattering it in an unoccupied adjacent square. If a devil attempts to _[translocate](/spell/translocate-player-core)_ to a destination within 30 feet of this square, the powder attempts to counteract the spell with a counteract rank of 3 and a counteract modifier of +13. Regardless of the result, the _devil's trap_ is consumed, but if it succeeds at the counteract attempt, the affected devil can't use actions with the [teleportation](/trait/teleportation) trait for 1 minute.",
+    "descr": "The powder is activated by scattering it in an unoccupied adjacent square. If a devil attempts to _[translocate](/spell/translocate-player-core)_ to a destination within 30 feet of this square, the powder attempts to [counteract](/rule/counteracting-rules-3280) the spell with a counteract rank of 3 and a counteract modifier of +13. Regardless of the result, the _devil's trap_ is consumed, but if it succeeds at the counteract attempt, the affected devil can't use actions with the [teleportation](/trait/teleportation) trait for 1 minute.",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -673,7 +673,7 @@
     "systemVersion": "1.2.10",
     "name": "Embedded Eye",
     "slug": "embedded-eye-cheliax-equipment-equipment-5242",
-    "descr": "**Price** 50 gp\n\n**Usage** held in 1 hand\n\n**Bulk** L",
+    "descr": "",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -739,7 +739,7 @@
     "systemVersion": "1.2.10",
     "name": "Energy Ointment (Greater)",
     "slug": "energy-ointment-greater-cheliax-equipment-equipment-5254-4755",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nThis thick grease can be applied to up to 5 willing creatures to protect them from dangerous energies. This oil is attuned to one of four energy types (acid, cold, electricity, or fire), chosen when created. When applied, it grants the listed resistance to the attuned energy type and reduces the DC for the flat check to end [persistent damage](/condition/persistent-damage-player-core) of the attuned energy type.\n\nThe ointment grants resistance 15, the DC is reduced by 5, and the duration is 8 hours.",
+    "descr": "This thick grease can be applied to up to 5 willing creatures to protect them from dangerous energies. This oil is attuned to one of four energy types (acid, cold, electricity, or fire), chosen when created. When applied, it grants the listed resistance to the attuned energy type and reduces the DC for the flat check to end [persistent damage](/condition/persistent-damage-player-core) of the attuned energy type.\n\nThe ointment grants resistance 15, the DC is reduced by 5, and the duration is 8 hours.",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -747,7 +747,7 @@
         "alchemical",
         "consumable"
       ],
-      "category": "held",
+      "category": "consumable",
       "price": "2,750 gp",
       "usage": "held in 1 hand",
       "bulk": "L",
@@ -796,7 +796,7 @@
     "systemVersion": "1.2.10",
     "name": "Energy Ointment (Lesser)",
     "slug": "energy-ointment-lesser-cheliax-equipment-equipment-5254-4753",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nThis thick grease can be applied to up to 5 willing creatures to protect them from dangerous energies. This oil is attuned to one of four energy types (acid, cold, electricity, or fire), chosen when created. When applied, it grants the listed resistance to the attuned energy type and reduces the DC for the flat check to end [persistent damage](/condition/persistent-damage-player-core) of the attuned energy type.\n\nThe ointment grants resistance 5, the DC is reduced by 2, and the duration is 10 minutes.",
+    "descr": "This thick grease can be applied to up to 5 willing creatures to protect them from dangerous energies. This oil is attuned to one of four energy types (acid, cold, electricity, or fire), chosen when created. When applied, it grants the listed resistance to the attuned energy type and reduces the DC for the flat check to end [persistent damage](/condition/persistent-damage-player-core) of the attuned energy type.\n\nThe ointment grants resistance 5, the DC is reduced by 2, and the duration is 10 minutes.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -804,7 +804,7 @@
         "alchemical",
         "consumable"
       ],
-      "category": "held",
+      "category": "consumable",
       "price": "11 gp",
       "usage": "held in 1 hand",
       "bulk": "L",
@@ -853,7 +853,7 @@
     "systemVersion": "1.2.10",
     "name": "Energy Ointment (Moderate)",
     "slug": "energy-ointment-moderate-cheliax-equipment-equipment-5254-4754",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nThis thick grease can be applied to up to 5 willing creatures to protect them from dangerous energies. This oil is attuned to one of four energy types (acid, cold, electricity, or fire), chosen when created. When applied, it grants the listed resistance to the attuned energy type and reduces the DC for the flat check to end [persistent damage](/condition/persistent-damage-player-core) of the attuned energy type.\n\nThe ointment grants resistance 10, the DC is reduced by 3, and the duration is 1 hour.",
+    "descr": "This thick grease can be applied to up to 5 willing creatures to protect them from dangerous energies. This oil is attuned to one of four energy types (acid, cold, electricity, or fire), chosen when created. When applied, it grants the listed resistance to the attuned energy type and reduces the DC for the flat check to end [persistent damage](/condition/persistent-damage-player-core) of the attuned energy type.\n\nThe ointment grants resistance 10, the DC is reduced by 3, and the duration is 1 hour.",
     "data": {
       "level": 11,
       "rarity": "common",
@@ -861,7 +861,7 @@
         "alchemical",
         "consumable"
       ],
-      "category": "held",
+      "category": "consumable",
       "price": "275 gp",
       "usage": "held in 1 hand",
       "bulk": "L",
@@ -910,7 +910,7 @@
     "systemVersion": "1.2.10",
     "name": "Exploitative Wealth",
     "slug": "exploitative-wealth-cheliax-equipment-equipment-5232",
-    "descr": "---\n\nYou can Earn Income at the same time as you perform another downtime activity. Once per week, from any distance, the devil who holds your _bargained contract_ can invoke a non-compete clause, imposing a –4 circumstance penalty to your checks to Earn Income for 1 week.",
+    "descr": "You can [Earn Income](/action/earn-income-player-core) at the same time as you perform another downtime activity. Once per week, from any distance, the devil who holds your _bargained contract_ can invoke a non-compete clause, imposing a –4 circumstance penalty to your checks to Earn Income for 1 week.",
     "data": {
       "level": 5,
       "rarity": "rare",
@@ -980,7 +980,7 @@
     "systemVersion": "1.2.10",
     "name": "Flask Of Elemental Air",
     "slug": "flask-of-elemental-air-cheliax-equipment-equipment-5243-4741",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nYou activate a _flask of elements_ by removing a wax seal from the stopper. If you or anyone else hurls the flask (another Interact action), it explodes where it lands. Your toss can place the center of the explosion—a 20-foot burst—anywhere within 60 feet, though at the GM’s discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the flask by the start of your next turn, it shatters harmlessly. The effect of the explosion depends on the type of flask.\n\nThe flask explodes in a swirl of frigid air, which has the air and [cold](/trait/cold) traits. Creatures within the area take 4d6 cold damage with a DC 23 basic Reflex save. The ground in the area is coated with ice and becomes [difficult terrain](/rule/difficult-terrain-rules-2366) for 1 hour.",
+    "descr": "You activate a _flask of elements_ by removing a wax seal from the stopper. If you or anyone else hurls the flask (another [Interact](/action/interact-player-core) action), it explodes where it lands. Your toss can place the center of the explosion—a 20-foot burst—anywhere within 60 feet, though at the GM’s discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the flask by the start of your next turn, it shatters harmlessly. The effect of the explosion depends on the type of flask.\n\nThe flask explodes in a swirl of frigid air, which has the air and [cold](/trait/cold) traits. Creatures within the area take 4d6 cold damage with a DC 23 [basic](/rule/basic-saving-throws-rules-2297) Reflex save. The ground in the area is coated with ice and becomes [difficult terrain](/rule/difficult-terrain-rules-2366) for 1 hour.",
     "data": {
       "level": 7,
       "rarity": "common",
@@ -1037,7 +1037,7 @@
     "systemVersion": "1.2.10",
     "name": "Flask Of Elemental Earth",
     "slug": "flask-of-elemental-earth-cheliax-equipment-equipment-5243-4742",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nYou activate a _flask of elements_ by removing a wax seal from the stopper. If you or anyone else hurls the flask (another Interact action), it explodes where it lands. Your toss can place the center of the explosion—a 20-foot burst—anywhere within 60 feet, though at the GM’s discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the flask by the start of your next turn, it shatters harmlessly. The effect of the explosion depends on the type of flask.\n\nThe flask explodes in shards of glass that grow into sharp spikes; this explosion has the [earth](/trait/earth) trait. Creatures within the area take 3d6 piercing damage with a DC 23 basic Reflex save. The ground in the area becomes hazardous terrain for 1 hour, and any creature that moves into one of these squares or ends its turn in one takes 1d6 [persistent bleed damage](/condition/persistent-damage-player-core). A creature can take this damage only once per turn.",
+    "descr": "You activate a _flask of elements_ by removing a wax seal from the stopper. If you or anyone else hurls the flask (another [Interact](/action/interact-player-core) action), it explodes where it lands. Your toss can place the center of the explosion—a 20-foot burst—anywhere within 60 feet, though at the GM’s discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the flask by the start of your next turn, it shatters harmlessly. The effect of the explosion depends on the type of flask.\n\nThe flask explodes in shards of glass that grow into sharp spikes; this explosion has the [earth](/trait/earth) trait. Creatures within the area take 3d6 piercing damage with a DC 23 [basic](/rule/basic-saving-throws-rules-2297) Reflex save. The ground in the area becomes hazardous terrain for 1 hour, and any creature that moves into one of these squares or ends its turn in one takes 1d6 [persistent bleed damage](/condition/persistent-damage-player-core). A creature can take this damage only once per turn.",
     "data": {
       "level": 7,
       "rarity": "common",
@@ -1094,7 +1094,7 @@
     "systemVersion": "1.2.10",
     "name": "Flask Of Elemental Water",
     "slug": "flask-of-elemental-water-cheliax-equipment-equipment-5243-4743",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nYou activate a _flask of elements_ by removing a wax seal from the stopper. If you or anyone else hurls the flask (another Interact action), it explodes where it lands. Your toss can place the center of the explosion—a 20-foot burst—anywhere within 60 feet, though at the GM’s discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the flask by the start of your next turn, it shatters harmlessly. The effect of the explosion depends on the type of flask.\n\nThe flask explodes in a thick cloud that unleashes a downpour, which has the [water](/trait/water) trait. Creatures within the area take 3d6 bludgeoning damage with a DC 23 basic Reflex save. The rain extinguishes all non-magical fires in the area, and the ground becomes a [quicksand](/hazard/quicksand-gm-core) hazard as large as the area.",
+    "descr": "You activate a _flask of elements_ by removing a wax seal from the stopper. If you or anyone else hurls the flask (another [Interact](/action/interact-player-core) action), it explodes where it lands. Your toss can place the center of the explosion—a 20-foot burst—anywhere within 60 feet, though at the GM’s discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the flask by the start of your next turn, it shatters harmlessly. The effect of the explosion depends on the type of flask.\n\nThe flask explodes in a thick cloud that unleashes a downpour, which has the [water](/trait/water) trait. Creatures within the area take 3d6 bludgeoning damage with a DC 23 [basic](/rule/basic-saving-throws-rules-2297) Reflex save. The rain extinguishes all non-magical fires in the area, and the ground becomes a [quicksand](/hazard/quicksand-gm-core) hazard as large as the area.",
     "data": {
       "level": 7,
       "rarity": "common",
@@ -1151,7 +1151,7 @@
     "systemVersion": "1.2.10",
     "name": "Gleaming Cuirass",
     "slug": "gleaming-cuirass-cheliax-equipment-equipment-5248",
-    "descr": "**Price** 2,500 gp\n\n**Usage** worn armor\n\n**Bulk** 4\n\n**Base Armor** [Full Plate](/item/full-plate-player-core)\n\n---\n\n_[+2 resilient](/item/resilient-gm-core) standard-grade silver full plate_. While wearing the armor, you gain a +1 circumstance bonus to saving throws against [emotion](/trait/emotion) or [possession](/trait/possession) effects.",
+    "descr": "**Base Armor** [Full Plate](/item/full-plate-player-core)\n\n---\n\n_[+2 resilient](/item/resilient-gm-core) standard-grade silver full plate_. While wearing the armor, you gain a +1 circumstance bonus to saving throws against [emotion](/trait/emotion) or [possession](/trait/possession) effects.",
     "data": {
       "level": 13,
       "rarity": "common",
@@ -1218,7 +1218,7 @@
     "systemVersion": "1.2.10",
     "name": "Heat-seeking Harpoon",
     "slug": "heat-seeking-harpoon-cheliax-equipment-equipment-5238",
-    "descr": "**Price** 150 gp\n\n**Usage** held in 2 hands\n\n**Bulk** 1\n\n**Base Weapon** [Harpoon](/item/harpoon-treasure-vault-remastered)\n\n---\n\n_[+1 striking](/item/striking-gm-core) harpoon_. As long as the target is warm-blooded, has the [fire](/trait/fire) trait, or otherwise has an unusual heat signature, attacks with the _heat-seeking harpoon_ don't take the normal penalties and restrictions for being used in water or underwater. They also ignore any concealment granted by smoke, darkness, or other visual barriers.",
+    "descr": "**Base Weapon** [Harpoon](/item/harpoon-treasure-vault-remastered)\n\n---\n\n_[+1 striking](/item/striking-gm-core) harpoon_. As long as the target is warm-blooded, has the [fire](/trait/fire) trait, or otherwise has an unusual heat signature, attacks with the _heat-seeking harpoon_ don't take the normal penalties and restrictions for being used in water or underwater. They also ignore any concealment granted by smoke, darkness, or other visual barriers.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -1266,7 +1266,7 @@
     "systemVersion": "1.2.10",
     "name": "Illicit Knowledge",
     "slug": "illicit-knowledge-cheliax-equipment-equipment-5233",
-    "descr": "---\n\nYou gain the [Additional Lore](/feat/additional-lore-player-core) feat for Devil Lore, and during your daily preparations, you become trained in two Lore skills of your choice. Since these effects are temporary, you can't use them as prerequisites. Once per day, from any distance, the devil who holds your _bargained contract_ can invoke an evidence concealment clause as a single action with the [concentrate](/trait/concentrate) trait, leaving you [stupefied](/condition/stupefied-player-core) 2 for 1 hour; you can't reduce the value of this condition by any means.",
+    "descr": "You gain the [Additional Lore](/feat/additional-lore-player-core) feat for Devil Lore, and during your daily preparations, you become trained in two Lore skills of your choice. Since these effects are temporary, you can't use them as prerequisites. Once per day, from any distance, the devil who holds your _bargained contract_ can invoke an evidence concealment clause as a single action with the [concentrate](/trait/concentrate) trait, leaving you [stupefied](/condition/stupefied-player-core) 2 for 1 hour; you can't reduce the value of this condition by any means.",
     "data": {
       "level": 7,
       "rarity": "rare",
@@ -1336,7 +1336,7 @@
     "systemVersion": "1.2.10",
     "name": "Liar's Bangle",
     "slug": "liar-s-bangle-cheliax-equipment-equipment-5249",
-    "descr": "**Price** 1,750 gp\n\n**Usage** worn\n\n---\n\nYou gain a +2 item bonus to Perception checks to [Sense Motive](/action/sense-motive-player-core) and to your Perception DCs to notice spoken lies.",
+    "descr": "You gain a +2 item bonus to Perception checks to [Sense Motive](/action/sense-motive-player-core) and to your Perception DCs to notice spoken lies.",
     "data": {
       "level": 12,
       "rarity": "uncommon",
@@ -1404,7 +1404,7 @@
     "systemVersion": "1.2.10",
     "name": "Lily Pad Platform",
     "slug": "lily-pad-platform-cheliax-equipment-equipment-5239",
-    "descr": "**Price** 215 gp\n\n**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nThis item expands into a floating platform on command.",
+    "descr": "This item expands into a floating platform on command.",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -1482,7 +1482,7 @@
     "systemVersion": "1.2.10",
     "name": "Limitless Power",
     "slug": "limitless-power-cheliax-equipment-equipment-5234",
-    "descr": "---\n\nWhen you gain this contract, select one weapon in your possession, a common divine cantrip, and one common divine spell of each spell rank except 10th. The weapon becomes a _[+4 greater striking](/item/striking-gm-core)_ weapon. Once per day, from any distance, when you Activate this contract or Strike with the selected weapon, the devil who holds your _bargained contract_ can call upon their divine right as a free action to have the spell or Strike target you or have its area centered on you instead of its intended targets.",
+    "descr": "When you gain this contract, select one weapon in your possession, a common divine cantrip, and one common divine spell of each spell rank except 10th. The weapon becomes a _[+4 greater striking](/item/striking-gm-core)_ weapon. Once per day, from any distance, when you Activate this contract or [Strike](/action/strike-player-core) with the selected weapon, the devil who holds your _bargained contract_ can call upon their divine right as a free action to have the spell or Strike target you or have its area centered on you instead of its intended targets.",
     "data": {
       "level": 24,
       "rarity": "rare",
@@ -1525,9 +1525,9 @@
         },
         {
           "name": "Unleash Power",
-          "text": "**Single Action to Three Actions** (concentrate, manipulate) **Effect** The contract casts one of the selected spells (spell attack modifier +30, DC 40). The contract can cast each non-cantrip spell only once per day. You use the same number of actions for this activation as the selected spell normally takes.\n\n**Destruction** The contract bursts into flame if the devil who signed it is slain and a celestial of equal or higher level declares it void.",
+          "text": "**Single Action to Three Actions** ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate)) **Effect** The contract casts one of the selected spells (spell attack modifier +30, DC 40). The contract can cast each non-cantrip spell only once per day. You use the same number of actions for this activation as the selected spell normally takes.\n\n**Destruction** The contract bursts into flame if the devil who signed it is slain and a celestial of equal or higher level declares it void.",
           "effect": "The contract casts one of the selected spells (spell attack modifier +30, DC 40). The contract can cast each non-cantrip spell only once per day. You use the same number of actions for this activation as the selected spell normally takes.\n\n**Destruction** The contract bursts into flame if the devil who signed it is slain and a celestial of equal or higher level declares it void.",
-          "description": "**Single Action to Three Actions** (concentrate, manipulate)"
+          "description": "**Single Action to Three Actions** ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))"
         }
       ]
     },
@@ -1564,7 +1564,7 @@
     "systemVersion": "1.2.10",
     "name": "Martial Mayhem Mutagen (Greater)",
     "slug": "martial-mayhem-mutagen-greater-cheliax-equipment-equipment-5255-4758",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\n**Benefit** You gain an item bonus to skill checks to [Disarm](/action/disarm-player-core), [Grapple](/action/grapple-player-core), [Reposition](/action/reposition-player-core), [Shove](/action/shove-player-core), and [Trip](/action/trip-player-core), and your melee Strikes deal additional precision damage to [off-guard](/condition/off-guard-player-core) creatures. When you succeed at a melee attack roll, the target is off-guard to your next attack roll against it before the start of your next turn.\n**Drawback** You take a –2 penalty to Will saves, Intelligence-based skill checks, and skill checks to [Sense Motive](/action/sense-motive-player-core). When you fail at a melee attack roll, you are [clumsy](/condition/clumsy-player-core) 1 until the end of your next turn.\n\nYou gain a +3 item bonus, your Strikes deal 1d6 additional precision damage, and the duration is 1 hour.",
+    "descr": "**Benefit** You gain an item bonus to skill checks to [Disarm](/action/disarm-player-core), [Grapple](/action/grapple-player-core), [Reposition](/action/reposition-player-core), [Shove](/action/shove-player-core), and [Trip](/action/trip-player-core), and your melee [Strikes](/action/strike-player-core) deal additional precision damage to [off-guard](/condition/off-guard-player-core) creatures. When you succeed at a melee attack roll, the target is off-guard to your next attack roll against it before the start of your next turn.\n**Drawback** You take a –2 penalty to Will saves, Intelligence-based skill checks, and skill checks to [Sense Motive](/action/sense-motive-player-core). When you fail at a melee attack roll, you are [clumsy](/condition/clumsy-player-core) 1 until the end of your next turn.\n\nYou gain a +3 item bonus, your Strikes deal 1d6 additional precision damage, and the duration is 1 hour.",
     "data": {
       "level": 11,
       "rarity": "common",
@@ -1575,7 +1575,7 @@
         "mutagen",
         "polymorph"
       ],
-      "category": "held",
+      "category": "consumable",
       "price": "300 gp",
       "usage": "held in 1 hand",
       "bulk": "L",
@@ -1643,7 +1643,7 @@
     "systemVersion": "1.2.10",
     "name": "Martial Mayhem Mutagen (Lesser)",
     "slug": "martial-mayhem-mutagen-lesser-cheliax-equipment-equipment-5255-4756",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\n**Benefit** You gain an item bonus to skill checks to [Disarm](/action/disarm-player-core), [Grapple](/action/grapple-player-core), [Reposition](/action/reposition-player-core), [Shove](/action/shove-player-core), and [Trip](/action/trip-player-core), and your melee Strikes deal additional precision damage to [off-guard](/condition/off-guard-player-core) creatures. When you succeed at a melee attack roll, the target is off-guard to your next attack roll against it before the start of your next turn.\n**Drawback** You take a –2 penalty to Will saves, Intelligence-based skill checks, and skill checks to [Sense Motive](/action/sense-motive-player-core). When you fail at a melee attack roll, you are [clumsy](/condition/clumsy-player-core) 1 until the end of your next turn.\n\nYou gain a +1 item bonus, your Strikes deal 1 additional precision damage, and the duration is 1 minute.",
+    "descr": "**Benefit** You gain an item bonus to skill checks to [Disarm](/action/disarm-player-core), [Grapple](/action/grapple-player-core), [Reposition](/action/reposition-player-core), [Shove](/action/shove-player-core), and [Trip](/action/trip-player-core), and your melee [Strikes](/action/strike-player-core) deal additional precision damage to [off-guard](/condition/off-guard-player-core) creatures. When you succeed at a melee attack roll, the target is off-guard to your next attack roll against it before the start of your next turn.\n**Drawback** You take a –2 penalty to Will saves, Intelligence-based skill checks, and skill checks to [Sense Motive](/action/sense-motive-player-core). When you fail at a melee attack roll, you are [clumsy](/condition/clumsy-player-core) 1 until the end of your next turn.\n\nYou gain a +1 item bonus, your Strikes deal 1 additional precision damage, and the duration is 1 minute.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -1654,7 +1654,7 @@
         "mutagen",
         "polymorph"
       ],
-      "category": "held",
+      "category": "consumable",
       "price": "4 gp",
       "usage": "held in 1 hand",
       "bulk": "L",
@@ -1722,7 +1722,7 @@
     "systemVersion": "1.2.10",
     "name": "Martial Mayhem Mutagen (Major)",
     "slug": "martial-mayhem-mutagen-major-cheliax-equipment-equipment-5255-4759",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\n**Benefit** You gain an item bonus to skill checks to [Disarm](/action/disarm-player-core), [Grapple](/action/grapple-player-core), [Reposition](/action/reposition-player-core), [Shove](/action/shove-player-core), and [Trip](/action/trip-player-core), and your melee Strikes deal additional precision damage to [off-guard](/condition/off-guard-player-core) creatures. When you succeed at a melee attack roll, the target is off-guard to your next attack roll against it before the start of your next turn.\n**Drawback** You take a –2 penalty to Will saves, Intelligence-based skill checks, and skill checks to [Sense Motive](/action/sense-motive-player-core). When you fail at a melee attack roll, you are [clumsy](/condition/clumsy-player-core) 1 until the end of your next turn.\n\nYou gain a +4 item bonus, your Strikes deal 2d6 additional precision damage, and the duration is 1 hour. When you critically succeed at a melee attack roll, the target is also clumsy 1 until the beginning of your next turn.",
+    "descr": "**Benefit** You gain an item bonus to skill checks to [Disarm](/action/disarm-player-core), [Grapple](/action/grapple-player-core), [Reposition](/action/reposition-player-core), [Shove](/action/shove-player-core), and [Trip](/action/trip-player-core), and your melee [Strikes](/action/strike-player-core) deal additional precision damage to [off-guard](/condition/off-guard-player-core) creatures. When you succeed at a melee attack roll, the target is off-guard to your next attack roll against it before the start of your next turn.\n**Drawback** You take a –2 penalty to Will saves, Intelligence-based skill checks, and skill checks to [Sense Motive](/action/sense-motive-player-core). When you fail at a melee attack roll, you are [clumsy](/condition/clumsy-player-core) 1 until the end of your next turn.\n\nYou gain a +4 item bonus, your Strikes deal 2d6 additional precision damage, and the duration is 1 hour. When you critically succeed at a melee attack roll, the target is also clumsy 1 until the beginning of your next turn.",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -1733,7 +1733,7 @@
         "mutagen",
         "polymorph"
       ],
-      "category": "held",
+      "category": "consumable",
       "price": "3,000 gp",
       "usage": "held in 1 hand",
       "bulk": "L",
@@ -1801,7 +1801,7 @@
     "systemVersion": "1.2.10",
     "name": "Martial Mayhem Mutagen (Moderate)",
     "slug": "martial-mayhem-mutagen-moderate-cheliax-equipment-equipment-5255-4757",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\n**Benefit** You gain an item bonus to skill checks to [Disarm](/action/disarm-player-core), [Grapple](/action/grapple-player-core), [Reposition](/action/reposition-player-core), [Shove](/action/shove-player-core), and [Trip](/action/trip-player-core), and your melee Strikes deal additional precision damage to [off-guard](/condition/off-guard-player-core) creatures. When you succeed at a melee attack roll, the target is off-guard to your next attack roll against it before the start of your next turn.\n**Drawback** You take a –2 penalty to Will saves, Intelligence-based skill checks, and skill checks to [Sense Motive](/action/sense-motive-player-core). When you fail at a melee attack roll, you are [clumsy](/condition/clumsy-player-core) 1 until the end of your next turn.\n\nYou gain a +2 item bonus, your Strikes deal 1d4 additional precision damage, and the duration is 10 minutes.",
+    "descr": "**Benefit** You gain an item bonus to skill checks to [Disarm](/action/disarm-player-core), [Grapple](/action/grapple-player-core), [Reposition](/action/reposition-player-core), [Shove](/action/shove-player-core), and [Trip](/action/trip-player-core), and your melee [Strikes](/action/strike-player-core) deal additional precision damage to [off-guard](/condition/off-guard-player-core) creatures. When you succeed at a melee attack roll, the target is off-guard to your next attack roll against it before the start of your next turn.\n**Drawback** You take a –2 penalty to Will saves, Intelligence-based skill checks, and skill checks to [Sense Motive](/action/sense-motive-player-core). When you fail at a melee attack roll, you are [clumsy](/condition/clumsy-player-core) 1 until the end of your next turn.\n\nYou gain a +2 item bonus, your Strikes deal 1d4 additional precision damage, and the duration is 10 minutes.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -1812,7 +1812,7 @@
         "mutagen",
         "polymorph"
       ],
-      "category": "held",
+      "category": "consumable",
       "price": "12 gp",
       "usage": "held in 1 hand",
       "bulk": "L",
@@ -1880,7 +1880,7 @@
     "systemVersion": "1.2.10",
     "name": "Megaphone Mutagen (Greater)",
     "slug": "megaphone-mutagen-greater-cheliax-equipment-equipment-5256-4762",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\n**Benefit** You gain an item bonus to skill checks you make as part of auditory actions, except Deception and Diplomacy checks. The range of your actions and spells with the [auditory](/trait/auditory) trait increases by the listed amount.\n**Drawback** You take a –2 penalty to Fortitude saves, as well as Deception, Diplomacy, and Stealth checks.\n\nYou gain a +3 item bonus, your range increases by 20 feet, and the duration is 1 hour.",
+    "descr": "**Benefit** You gain an item bonus to skill checks you make as part of auditory actions, except [Deception](/rule/deception-skill-player-core) and [Diplomacy](/rule/diplomacy-skill-player-core) checks. The range of your actions and spells with the [auditory](/trait/auditory) trait increases by the listed amount.\n**Drawback** You take a –2 penalty to Fortitude saves, as well as Deception, Diplomacy, and [Stealth](/rule/stealth-skill-player-core) checks.\n\nYou gain a +3 item bonus, your range increases by 20 feet, and the duration is 1 hour.",
     "data": {
       "level": 11,
       "rarity": "common",
@@ -1891,7 +1891,7 @@
         "mutagen",
         "polymorph"
       ],
-      "category": "held",
+      "category": "consumable",
       "usage": "held in 1 hand",
       "bulk": "L",
       "price": "300 gp",
@@ -1959,7 +1959,7 @@
     "systemVersion": "1.2.10",
     "name": "Megaphone Mutagen (Lesser)",
     "slug": "megaphone-mutagen-lesser-cheliax-equipment-equipment-5256-4760",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\n**Benefit** You gain an item bonus to skill checks you make as part of auditory actions, except Deception and Diplomacy checks. The range of your actions and spells with the [auditory](/trait/auditory) trait increases by the listed amount.\n**Drawback** You take a –2 penalty to Fortitude saves, as well as Deception, Diplomacy, and Stealth checks.\n\nYou gain a +1 item bonus, your range increases by 10 feet, and the duration is 1 minute.",
+    "descr": "**Benefit** You gain an item bonus to skill checks you make as part of auditory actions, except [Deception](/rule/deception-skill-player-core) and [Diplomacy](/rule/diplomacy-skill-player-core) checks. The range of your actions and spells with the [auditory](/trait/auditory) trait increases by the listed amount.\n**Drawback** You take a –2 penalty to Fortitude saves, as well as Deception, Diplomacy, and [Stealth](/rule/stealth-skill-player-core) checks.\n\nYou gain a +1 item bonus, your range increases by 10 feet, and the duration is 1 minute.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -1970,7 +1970,7 @@
         "mutagen",
         "polymorph"
       ],
-      "category": "held",
+      "category": "consumable",
       "price": "4 gp",
       "usage": "held in 1 hand",
       "bulk": "L",
@@ -2038,7 +2038,7 @@
     "systemVersion": "1.2.10",
     "name": "Megaphone Mutagen (Major)",
     "slug": "megaphone-mutagen-major-cheliax-equipment-equipment-5256-4763",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\n**Benefit** You gain an item bonus to skill checks you make as part of auditory actions, except Deception and Diplomacy checks. The range of your actions and spells with the [auditory](/trait/auditory) trait increases by the listed amount.\n**Drawback** You take a –2 penalty to Fortitude saves, as well as Deception, Diplomacy, and Stealth checks.\n\nYou gain a +4 item bonus, your range increases by 40 feet, and the duration is 1 hour.",
+    "descr": "**Benefit** You gain an item bonus to skill checks you make as part of auditory actions, except [Deception](/rule/deception-skill-player-core) and [Diplomacy](/rule/diplomacy-skill-player-core) checks. The range of your actions and spells with the [auditory](/trait/auditory) trait increases by the listed amount.\n**Drawback** You take a –2 penalty to Fortitude saves, as well as Deception, Diplomacy, and [Stealth](/rule/stealth-skill-player-core) checks.\n\nYou gain a +4 item bonus, your range increases by 40 feet, and the duration is 1 hour.",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -2049,7 +2049,7 @@
         "mutagen",
         "polymorph"
       ],
-      "category": "held",
+      "category": "consumable",
       "price": "3,000 gp",
       "usage": "held in 1 hand",
       "bulk": "L",
@@ -2117,7 +2117,7 @@
     "systemVersion": "1.2.10",
     "name": "Megaphone Mutagen (Moderate)",
     "slug": "megaphone-mutagen-moderate-cheliax-equipment-equipment-5256-4761",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\n**Benefit** You gain an item bonus to skill checks you make as part of auditory actions, except Deception and Diplomacy checks. The range of your actions and spells with the [auditory](/trait/auditory) trait increases by the listed amount.\n**Drawback** You take a –2 penalty to Fortitude saves, as well as Deception, Diplomacy, and Stealth checks.\n\nYou gain a +2 item bonus, your range increases by 15 feet, and the duration is 10 minutes.",
+    "descr": "**Benefit** You gain an item bonus to skill checks you make as part of auditory actions, except [Deception](/rule/deception-skill-player-core) and [Diplomacy](/rule/diplomacy-skill-player-core) checks. The range of your actions and spells with the [auditory](/trait/auditory) trait increases by the listed amount.\n**Drawback** You take a –2 penalty to Fortitude saves, as well as Deception, Diplomacy, and [Stealth](/rule/stealth-skill-player-core) checks.\n\nYou gain a +2 item bonus, your range increases by 15 feet, and the duration is 10 minutes.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -2128,7 +2128,7 @@
         "mutagen",
         "polymorph"
       ],
-      "category": "held",
+      "category": "consumable",
       "price": "12 gp",
       "usage": "held in 1 hand",
       "bulk": "L",
@@ -2196,7 +2196,7 @@
     "systemVersion": "1.2.10",
     "name": "Night Sky Elixir (Greater)",
     "slug": "night-sky-elixir-greater-cheliax-equipment-equipment-5250-4749",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nFor the listed duration, you gain an item bonus to saving throws against effects created by devils and divine spells cast by devils.\n\nYou gain a +3 item bonus, and the duration is 8 hours.",
+    "descr": "For the listed duration, you gain an item bonus to saving throws against effects created by devils and divine spells cast by devils.\n\nYou gain a +3 item bonus, and the duration is 8 hours.",
     "data": {
       "level": 15,
       "rarity": "uncommon",
@@ -2205,7 +2205,7 @@
         "consumable",
         "elixir"
       ],
-      "category": "held",
+      "category": "consumable",
       "price": "1,300 gp",
       "usage": "held in 1 hand",
       "bulk": "L",
@@ -2263,7 +2263,7 @@
     "systemVersion": "1.2.10",
     "name": "Night Sky Elixir (Lesser)",
     "slug": "night-sky-elixir-lesser-cheliax-equipment-equipment-5250-4747",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nFor the listed duration, you gain an item bonus to saving throws against effects created by devils and divine spells cast by devils.\n\nYou gain a +1 item bonus, and the duration is 10 minutes.",
+    "descr": "For the listed duration, you gain an item bonus to saving throws against effects created by devils and divine spells cast by devils.\n\nYou gain a +1 item bonus, and the duration is 10 minutes.",
     "data": {
       "level": 3,
       "rarity": "uncommon",
@@ -2272,7 +2272,7 @@
         "consumable",
         "elixir"
       ],
-      "category": "held",
+      "category": "consumable",
       "price": "12 gp",
       "usage": "held in 1 hand",
       "bulk": "L",
@@ -2330,7 +2330,7 @@
     "systemVersion": "1.2.10",
     "name": "Night Sky Elixir (Moderate)",
     "slug": "night-sky-elixir-moderate-cheliax-equipment-equipment-5250-4748",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nFor the listed duration, you gain an item bonus to saving throws against effects created by devils and divine spells cast by devils.\n\nYou gain a +2 item bonus, and the duration is 1 hour.",
+    "descr": "For the listed duration, you gain an item bonus to saving throws against effects created by devils and divine spells cast by devils.\n\nYou gain a +2 item bonus, and the duration is 1 hour.",
     "data": {
       "level": 9,
       "rarity": "uncommon",
@@ -2339,7 +2339,7 @@
         "consumable",
         "elixir"
       ],
-      "category": "held",
+      "category": "consumable",
       "price": "150 gp",
       "usage": "held in 1 hand",
       "bulk": "L",
@@ -2397,7 +2397,7 @@
     "systemVersion": "1.2.10",
     "name": "Pike Of The Monster Slayer",
     "slug": "pike-of-the-monster-slayer-cheliax-equipment-equipment-5245",
-    "descr": "**Price** 3,000 gp\n\n**Usage** held in 2 hands\n\n**Bulk** 2\n\n**Base Weapon** [Longspear](/item/longspear-player-core)\n\n---\n\n_[+2 greater striking](/item/striking-gm-core) longspear_ with a skull mounted on the crossbar. During your daily preparations, you can douse the skull in the blood of a monster; the weapon gains the effects of a _[bane](/item/bane-impossible-magic-equipment-equipment-4986)_ rune until your next daily preparations, targeting a trait of the creature which supplied the blood.",
+    "descr": "**Base Weapon** [Longspear](/item/longspear-player-core)\n\n---\n\n_[+2 greater striking](/item/striking-gm-core) longspear_ with a skull mounted on the crossbar. During your daily preparations, you can douse the skull in the blood of a monster; the weapon gains the effects of a _[bane](/item/bane-impossible-magic-equipment-equipment-4986)_ rune until your next daily preparations, targeting a trait of the creature which supplied the blood.",
     "data": {
       "level": 13,
       "rarity": "uncommon",
@@ -2421,8 +2421,8 @@
             "manipulate"
           ],
           "name": "Blood of the Beast",
-          "text": "**Trigger** You reduce a non-humanoid creature or giant to 0 Hit Points; **Effect** You impale the creature’s heart, thrusting it through the beast’s back and exploding it in a shower of blood. Creatures within a 15-foot cone originating from the creature take 10d6 acid damage with a DC 30 basic Reflex save. On a critical failure, they’re also [blinded](/condition/blinded-player-core) until the end of their next turn as they’re coated in blood.",
-          "effect": "You impale the creature’s heart, thrusting it through the beast’s back and exploding it in a shower of blood. Creatures within a 15-foot cone originating from the creature take 10d6 acid damage with a DC 30 basic Reflex save. On a critical failure, they’re also [blinded](/condition/blinded-player-core) until the end of their next turn as they’re coated in blood.",
+          "text": "**Trigger** You reduce a non-humanoid creature or giant to 0 Hit Points; **Effect** You impale the creature’s heart, thrusting it through the beast’s back and exploding it in a shower of blood. Creatures within a 15-foot cone originating from the creature take 10d6 acid damage with a DC 30 [basic](/rule/basic-saving-throws-rules-2297) Reflex save. On a critical failure, they’re also [blinded](/condition/blinded-player-core) until the end of their next turn as they’re coated in blood.",
+          "effect": "You impale the creature’s heart, thrusting it through the beast’s back and exploding it in a shower of blood. Creatures within a 15-foot cone originating from the creature take 10d6 acid damage with a DC 30 [basic](/rule/basic-saving-throws-rules-2297) Reflex save. On a critical failure, they’re also [blinded](/condition/blinded-player-core) until the end of their next turn as they’re coated in blood.",
           "trigger": "You reduce a non-humanoid creature or giant to 0 Hit Points",
           "triggerBeforeDescription": true,
           "description": ""
@@ -2459,7 +2459,7 @@
     "systemVersion": "1.2.10",
     "name": "Pit's Protection",
     "slug": "pit-s-protection-cheliax-equipment-equipment-5235",
-    "descr": "---\n\nYou gain resistance 5 to non-magical physical damage (except silver). Once per day, at any distance, the devil who holds this _bargained contract_ can invoke a punitive damages clause as a single action with the [concentrate](/trait/concentrate) trait to deal fire damage to you equal to twice your level, ignoring resistances, and gain half that many Hit Points.",
+    "descr": "You gain resistance 5 to non-magical physical damage (except silver). Once per day, at any distance, the devil who holds this _bargained contract_ can invoke a punitive damages clause as a single action with the [concentrate](/trait/concentrate) trait to deal fire damage to you equal to twice your level, ignoring resistances, and gain half that many Hit Points.",
     "data": {
       "level": 15,
       "rarity": "rare",
@@ -2491,8 +2491,8 @@
             "manipulate"
           ],
           "name": "Reasonable Force",
-          "text": "**Frequency** once per day; **Effect** You cite a right of self-defense article in your contract. The contract casts _diabolical mantle_, and you can then Shove or Demoralize an adjacent creature.",
-          "effect": "You cite a right of self-defense article in your contract. The contract casts _diabolical mantle_, and you can then Shove or Demoralize an adjacent creature.",
+          "text": "**Frequency** once per day; **Effect** You cite a right of self-defense article in your contract. The contract casts _[diabolical mantle](/spell/diabolical-mantle-cheliax-spell-spell-2929)_, and you can then [Shove](/action/shove-player-core) or [Demoralize](/action/demoralize-player-core) an adjacent creature.",
+          "effect": "You cite a right of self-defense article in your contract. The contract casts _[diabolical mantle](/spell/diabolical-mantle-cheliax-spell-spell-2929)_, and you can then [Shove](/action/shove-player-core) or [Demoralize](/action/demoralize-player-core) an adjacent creature.",
           "description": "**Frequency** once per day"
         }
       ]
@@ -2529,7 +2529,7 @@
     "systemVersion": "1.2.10",
     "name": "Sea Retrieval Line",
     "slug": "sea-retrieval-line-cheliax-equipment-equipment-5240",
-    "descr": "**Price** 50 gp\n\n**Usage** held in 1 hand\n\n**Bulk** L",
+    "descr": "",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -2584,7 +2584,7 @@
     "systemVersion": "1.2.10",
     "name": "Soulpiercer",
     "slug": "soulpiercer-cheliax-equipment-equipment-5251",
-    "descr": "**Price** 1,900 gp\n\n**Usage** held in 1 hand\n\n**Bulk** 1\n\n**Base Weapon** [Rapier](/item/rapier-player-core)\n\n---\n\n_+2 [astral](/item/astral-gm-core) striking low-grade silver rapier_.",
+    "descr": "**Base Weapon** [Rapier](/item/rapier-player-core)\n\n---\n\n_+2 [astral](/item/astral-gm-core) striking low-grade silver rapier_.",
     "data": {
       "level": 12,
       "rarity": "common",
@@ -2613,8 +2613,8 @@
             "concentrate"
           ],
           "name": "Extend",
-          "text": "**Frequency** once per 10 minutes; **Effect** You swing the _soulpiercer_ in a wide arc, extending its quicksilver blade. Your Strikes with the _soulpiercer_ have a reach of 15 feet until the end of your next turn.",
-          "effect": "You swing the _soulpiercer_ in a wide arc, extending its quicksilver blade. Your Strikes with the _soulpiercer_ have a reach of 15 feet until the end of your next turn.",
+          "text": "**Frequency** once per 10 minutes; **Effect** You swing the _soulpiercer_ in a wide arc, extending its quicksilver blade. Your [Strikes](/action/strike-player-core) with the _soulpiercer_ have a reach of 15 feet until the end of your next turn.",
+          "effect": "You swing the _soulpiercer_ in a wide arc, extending its quicksilver blade. Your [Strikes](/action/strike-player-core) with the _soulpiercer_ have a reach of 15 feet until the end of your next turn.",
           "description": "**Frequency** once per 10 minutes"
         },
         {
@@ -2661,7 +2661,7 @@
     "systemVersion": "1.2.10",
     "name": "Unholy Skill",
     "slug": "unholy-skill-cheliax-equipment-equipment-5236",
-    "descr": "---\n\nWhen you gain this contract, choose a skill. You gain a +2 item bonus to checks with that skill. Once per week, at any distance, the devil who holds your _bargained contract_ can cite a royalties clause, taking from you the amount of currency you'd gain from Earning Income on an expert-rank task of your level. The currency teleports directly from your possessions to the devil's vaults. If you're unable to pay, the devil instead takes the item with a value higher than, but closest to, the amount you owe from your possessions as collateral, returning it when you pay the required amount.",
+    "descr": "When you gain this contract, choose a skill. You gain a +2 item bonus to checks with that skill. Once per week, at any distance, the devil who holds your _bargained contract_ can cite a royalties clause, taking from you the amount of currency you'd gain from [Earning Income](/action/earn-income-player-core) on an expert-rank task of your level. The currency teleports directly from your possessions to the devil's vaults. If you're unable to pay, the devil instead takes the item with a value higher than, but closest to, the amount you owe from your possessions as collateral, returning it when you pay the required amount.",
     "data": {
       "level": 5,
       "rarity": "rare",
@@ -2738,7 +2738,7 @@
     "systemVersion": "1.2.10",
     "name": "Wind-up Widget (Hand-powered Digger)",
     "slug": "wind-up-widget-hand-powered-digger-cheliax-equipment-equipment-5244-4744",
-    "descr": "**Usage** held in 2 hands\n\n**Bulk** L\n\n---\n\nWind up the magical widget before use.",
+    "descr": "Wind up the magical widget before use.",
     "data": {
       "level": 5,
       "rarity": "uncommon",
@@ -2789,7 +2789,7 @@
     "systemVersion": "1.2.10",
     "name": "Wind-up Widget (Thieves' Friend)",
     "slug": "wind-up-widget-thieves-friend-cheliax-equipment-equipment-5244-4745",
-    "descr": "**Usage** held in 2 hands\n\n**Bulk** L\n\n---\n\nWind up the magical widget before use.",
+    "descr": "Wind up the magical widget before use.",
     "data": {
       "level": 4,
       "rarity": "uncommon",
@@ -2807,7 +2807,7 @@
         }
       ],
       "activation": {
-        "text": "1 minute ([manipulate](/trait/manipulate)) **Frequency** once per day; **Effect** You turn the widget’s crank for 1 minute, and it comes to life. The widget operates autonomously—as described in its entry—for 10 minutes, then curls into a small metal ball until your next daily preparations.\n\nThe _thieves’ friend_ resembles a small thieves’ toolkit with clockwork legs. Once activated, at the start of each of your turns, it moves up to 30 feet in a straight line toward the nearest locked object within 120 feet of it, then attempts to [Pick a Lock](/action/pick-a-lock-player-core) with a +10 Thievery modifier. The _thieves’ friend_ can detect locked objects [hidden](/condition/hidden-player-core) in mundane ways but not those [concealed](/condition/concealed-player-core) by magic."
+        "text": "1 minute ([manipulate](/trait/manipulate)) **Frequency** once per day; **Effect** You turn the widget’s crank for 1 minute, and it comes to life. The widget operates autonomously—as described in its entry—for 10 minutes, then curls into a small metal ball until your next daily preparations.\n\nThe _thieves’ friend_ resembles a small thieves’ toolkit with clockwork legs. Once activated, at the start of each of your turns, it moves up to 30 feet in a straight line toward the nearest locked object within 120 feet of it, then attempts to [Pick a Lock](/action/pick-a-lock-player-core) with a +10 [Thievery](/rule/thievery-skill-player-core) modifier. The _thieves’ friend_ can detect locked objects [hidden](/condition/hidden-player-core) in mundane ways but not those [concealed](/condition/concealed-player-core) by magic."
       }
     },
     "attributes": {
@@ -2840,7 +2840,7 @@
     "systemVersion": "1.2.10",
     "name": "Wind-up Widget (Wind-up Spy)",
     "slug": "wind-up-widget-wind-up-spy-cheliax-equipment-equipment-5244-4746",
-    "descr": "**Usage** held in 2 hands\n\n**Bulk** L\n\n---\n\nWind up the magical widget before use.",
+    "descr": "Wind up the magical widget before use.",
     "data": {
       "level": 3,
       "rarity": "uncommon",
@@ -2858,7 +2858,7 @@
         }
       ],
       "activation": {
-        "text": "1 minute ([manipulate](/trait/manipulate)) **Frequency** once per day; **Effect** You turn the widget’s crank for 1 minute, and it comes to life. The widget operates autonomously—as described in its entry—for 10 minutes, then curls into a small metal ball until your next daily preparations.\n\nThe _wind-up spy_ resembles a small toy soldier in uniform. When activated, you choose a distance up to 80 feet, and the spy moves that far in a straight line. At the start of each of your turns, it records the next 6 seconds of sounds from within 25 feet, overwriting the previous 6 seconds. You can use a single action with the [auditory](/trait/auditory) trait to have it save the current recording and walk the same distance backward, ending the activation early. You can Interact with the spy to play back its current recording."
+        "text": "1 minute ([manipulate](/trait/manipulate)) **Frequency** once per day; **Effect** You turn the widget’s crank for 1 minute, and it comes to life. The widget operates autonomously—as described in its entry—for 10 minutes, then curls into a small metal ball until your next daily preparations.\n\nThe _wind-up spy_ resembles a small toy soldier in uniform. When activated, you choose a distance up to 80 feet, and the spy moves that far in a straight line. At the start of each of your turns, it records the next 6 seconds of sounds from within 25 feet, overwriting the previous 6 seconds. You can use a single action with the [auditory](/trait/auditory) trait to have it save the current recording and walk the same distance backward, ending the activation early. You can [Interact](/action/interact-player-core) with the spy to play back its current recording."
       }
     },
     "attributes": {

@@ -48,7 +48,7 @@
     "systemVersion": "1.2.10",
     "name": "Faun",
     "slug": "faun",
-    "descr": "A creature with this trait is a member of the [faun](/ancestry/faun-feybound-ancestry-ancestry-102) ancestry. They typically have low-light vision. An ability with this trait can be used or selected only by fauns.",
+    "descr": "A creature with this trait is a member of the [faun](/ancestry/faun-feybound-ancestry-ancestry-102) ancestry. They typically have [low-light vision](/action/low-light-vision-monster-core). An ability with this trait can be used or selected only by fauns.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -132,7 +132,7 @@
     "systemVersion": "1.2.10",
     "name": "Wild Hunt",
     "slug": "wild-hunt",
-    "descr": "Creatures with the wild hunt trait are never below 14th level. They possess greater darkvision, greensight, planar acclimation, wild gaze, instinctive cooperation, weakness to cold iron, the ability to [_speak with plants_](/spell/speak-with-plants-player-core) and _animals_, and their own specific wild hunt link.",
+    "descr": "Creatures with the wild hunt trait are never below 14th level. They possess [greater darkvision](/action/greater-darkvision-monster-core), greensight, planar acclimation, wild gaze, instinctive cooperation, weakness to cold iron, the ability to [_speak with plants_](/spell/speak-with-plants-player-core) and _animals_, and their own specific wild hunt link.",
     "data": {
       "rarity": "common",
       "traits": [

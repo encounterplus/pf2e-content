@@ -210,7 +210,7 @@
     "systemVersion": "1.2.10",
     "name": "Nightglider Strix",
     "slug": "nightglider-strix-cheliax-heritage-heritage-451",
-    "descr": "You gain darkvision.",
+    "descr": "You gain [darkvision](/action/darkvision-monster-core).",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -312,7 +312,7 @@
     "systemVersion": "1.2.10",
     "name": "Scavenger Strix",
     "slug": "scavenger-strix-cheliax-heritage-heritage-453",
-    "descr": "You are trained in Survival. You gain the [Forager](/feat/forager-player-core) skill feat as a bonus feat. Your thoroughness when gathering food provides you a +1 circumstance bonus to Survival checks to [Subsist](/action/subsist-player-core).",
+    "descr": "You are trained in [Survival](/rule/survival-skill-player-core). You gain the [Forager](/feat/forager-player-core) skill feat as a bonus feat. Your thoroughness when gathering food provides you a +1 circumstance bonus to Survival checks to [Subsist](/action/subsist-player-core).",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -346,7 +346,7 @@
     "systemVersion": "1.2.10",
     "name": "Shoreline Strix",
     "slug": "shoreline-strix-cheliax-heritage-heritage-454",
-    "descr": "You are trained in Athletics, and you gain the [Underwater Marauder](/feat/underwater-marauder-player-core) skill feat as a bonus skill feat.",
+    "descr": "You are trained in [Athletics](/rule/athletics-skill-player-core), and you gain the [Underwater Marauder](/feat/underwater-marauder-player-core) skill feat as a bonus skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -414,7 +414,7 @@
     "systemVersion": "1.2.10",
     "name": "Songbird Strix",
     "slug": "songbird-strix-cheliax-heritage-heritage-455",
-    "descr": "You receive a +1 circumstance bonus to Deception checks to [Impersonate](/action/impersonate-player-core) a mimicked voice, where the sound of the voice is the only factor; if you are a master in Deception, you gain a +2 circumstance bonus instead. You also gain a +1 circumstance bonus to Performance checks to sing; if you are a master in Performance, you gain a +2 circumstance bonus instead.",
+    "descr": "You receive a +1 circumstance bonus to [Deception](/rule/deception-skill-player-core) checks to [Impersonate](/action/impersonate-player-core) a mimicked voice, where the sound of the voice is the only factor; if you are a master in Deception, you gain a +2 circumstance bonus instead. You also gain a +1 circumstance bonus to [Performance](/rule/performance-skill-player-core) checks to sing; if you are a master in Performance, you gain a +2 circumstance bonus instead.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -448,7 +448,7 @@
     "systemVersion": "1.2.10",
     "name": "Towering Bugbear",
     "slug": "towering-bugbear-cheliax-heritage-heritage-444",
-    "descr": "You are Large instead of Medium (as usual for Large ancestries, this does not increase your reach). Enemies within your reach take a –1 circumstance penalty to saves against your [fear](/trait/fear) effects.\n\n## Feats that require Towering Bugbear...\n\n[Looming Gait](/feat/looming-gait-cheliax-feat-feat-9431)",
+    "descr": "You are Large instead of Medium (as usual for Large ancestries, this does not increase your [reach](/rule/range-and-reach-rules-2379)). Enemies within your reach take a –1 circumstance penalty to saves against your [fear](/trait/fear) effects.\n\n## Feats that require Towering Bugbear...\n\n[Looming Gait](/feat/looming-gait-cheliax-feat-feat-9431)",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -516,7 +516,7 @@
     "systemVersion": "1.2.10",
     "name": "Wisp Fetchling",
     "slug": "wisp-fetchling-cheliax-heritage-heritage-450",
-    "descr": "You're Small instead of Medium. You gain the trained proficiency rank in Acrobatics, the [Quick Squeeze](/feat/quick-squeeze-player-core) skill feat, and a +1 circumstance bonus to Acrobatics checks to [Tumble Through](/action/tumble-through-player-core). If you would automatically become trained in Acrobatics (from your background or class, for example), you instead become trained in a skill of your choice.",
+    "descr": "You're Small instead of Medium. You gain the trained proficiency rank in [Acrobatics](/rule/acrobatics-skill-player-core), the [Quick Squeeze](/feat/quick-squeeze-player-core) skill feat, and a +1 circumstance bonus to Acrobatics checks to [Tumble Through](/action/tumble-through-player-core). If you would automatically become trained in Acrobatics (from your background or class, for example), you instead become trained in a skill of your choice.",
     "data": {
       "rarity": "common",
       "traits": [],

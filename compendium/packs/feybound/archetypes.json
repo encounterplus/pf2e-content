@@ -11,7 +11,7 @@
       "rarity": "uncommon",
       "traits": [],
       "level": 2,
-      "prerequisites": "Trained in Diplomacy; can't be an aberration, undead, or unholy",
+      "prerequisites": "Trained in [Diplomacy](/rule/diplomacy-skill-player-core); can't be an aberration, undead, or unholy",
       "traitLinks": []
     },
     "attributes": {
@@ -47,7 +47,7 @@
       "rarity": "uncommon",
       "traits": [],
       "level": 8,
-      "prerequisites": "expert in Perception; Expert in Nature, Expert in Stealth, or Expert in Survival",
+      "prerequisites": "expert in Perception; Expert in [Nature](/rule/nature-skill-player-core), Expert in [Stealth](/rule/stealth-skill-player-core), or Expert in [Survival](/rule/survival-skill-player-core)",
       "traitLinks": []
     },
     "attributes": {

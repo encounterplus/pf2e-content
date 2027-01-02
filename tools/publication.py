@@ -43,6 +43,37 @@ def has_list(record):
     return heading and any(heading.match(line.lstrip()) for line in record.get("descr", "").splitlines())
 
 
+# Original play tips, separate from the source books' excluded ancestry prose.
+ANCESTRY_TIPS = {
+    "bugbear-cheliax-ancestry-ancestry-99": (
+        "Strength and Charisma are your fixed boosts. With darkvision, you can navigate in darkness without a light source."
+    ),
+    "fetchling-cheliax-ancestry-ancestry-100": (
+        "Pair your Dexterity boost with a free boost. With darkvision, you can move through unlit spaces without carrying a light."
+    ),
+    "strix-cheliax-ancestry-ancestry-101": (
+        "Your wings improve your jumps and protect you from falling damage. They don’t give you a fly Speed on their own."
+    ),
+    "faun-feybound-ancestry-ancestry-102": (
+        "You have a 30-foot Speed and low-light vision, with boosts to Dexterity, Charisma, and one other attribute."
+    ),
+    "gremlin-feybound-ancestry-ancestry-103": (
+        "You’re a Tiny fey with darkvision. Your fixed boosts are Dexterity and Intelligence."
+    ),
+    "nymph-feybound-ancestry-ancestry-104": (
+        "Your bond to a natural feature travels with you in a magical object. If it’s lost or destroyed, you become drained 1 until you finish a 24-hour ritual to replace it."
+    ),
+    "sprite-feybound-ancestry-ancestry-105": (
+        "Even an ordinary weapon delivers magical Strikes in your hands. This also applies to your unarmed attacks."
+    ),
+}
+
+
+def add_ancestry_tip(record: dict) -> None:
+    if record["kind"] == "Ancestry" and record["slug"] in ANCESTRY_TIPS:
+        record["data"]["summary"] = ANCESTRY_TIPS[record["slug"]]
+
+
 def add_source_name(record: dict) -> None:
     names = []
     for source in record.get("sources", []):
