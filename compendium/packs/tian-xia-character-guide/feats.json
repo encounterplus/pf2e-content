@@ -61,7 +61,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Martial Artist Dedication",
+      "prerequisites": "[Martial Artist Dedication](/feat/martial-artist-dedication-player-core-2)",
       "frequency": "",
       "requirements": "",
       "trigger": "An attack or effect would deal damage to you.",
@@ -157,14 +157,14 @@
     "systemVersion": "1.2.10",
     "name": "Additional Servings",
     "slug": "additional-servings-tian-xia-character-guide-feat-feat-7055",
-    "descr": "**Archetype** [Wandering Chef](/archetype/wandering-chef-tian-xia-character-guide-archetype-archetype-277)\n\n**Prerequisites**\n[Wandering Chef Dedication](/feat/wandering-chef-dedication-tian-xia-character-guide-feat-feat-7053); Expert in Crafting or Cooking Lore\n\n---\n\nYour number of versatile vials per day increases to 5.\n\n**Special** At 12th level or higher, you can select this feat a second time to increase your number of versatile vials per day to 6. At 18th level or higher, you can select this feat a third time to increase your number of versatile vials per day to 7.",
+    "descr": "**Archetype** [Wandering Chef](/archetype/wandering-chef-tian-xia-character-guide-archetype-archetype-277)\n\n**Prerequisites**\n[Wandering Chef Dedication](/feat/wandering-chef-dedication-tian-xia-character-guide-feat-feat-7053); Expert in [Crafting](/rule/crafting-skill-player-core) or Cooking Lore\n\n---\n\nYour number of versatile vials per day increases to 5.\n\n**Special** At 12th level or higher, you can select this feat a second time to increase your number of versatile vials per day to 6. At 18th level or higher, you can select this feat a third time to increase your number of versatile vials per day to 7.",
     "data": {
       "level": 6,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Wandering Chef Dedication; Expert in Crafting or Cooking Lore",
+      "prerequisites": "[Wandering Chef Dedication](/feat/wandering-chef-dedication-tian-xia-character-guide-feat-feat-7053); Expert in [Crafting](/rule/crafting-skill-player-core) or Cooking Lore",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -212,7 +212,7 @@
       "traits": [
         "monk"
       ],
-      "prerequisites": "Monastic Weaponry",
+      "prerequisites": "[Monastic Weaponry](/feat/monastic-weaponry-player-core-2)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -478,7 +478,7 @@
       "traits": [
         "lizardfolk"
       ],
-      "prerequisites": "Bakuwa Lizardfolk heritage or Makari Lizardfolk heritage",
+      "prerequisites": "[Bakuwa Lizardfolk](/heritage/bakuwa-lizardfolk-tian-xia-character-guide-heritage-heritage-377) heritage or [Makari Lizardfolk](/heritage/makari-lizardfolk-tian-xia-character-guide-heritage-heritage-378) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -526,7 +526,7 @@
       "traits": [
         "sarangay"
       ],
-      "prerequisites": "Awakened Jewel",
+      "prerequisites": "[Awakened Jewel](/feat/awakened-jewel-tian-xia-character-guide-feat-feat-6912)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -574,7 +574,7 @@
       "traits": [
         "samsaran"
       ],
-      "prerequisites": "All This Will Happen Again",
+      "prerequisites": "[All This Will Happen Again](/feat/all-this-will-happen-again-tian-xia-character-guide-feat-feat-6894)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -663,7 +663,7 @@
     "systemVersion": "1.2.10",
     "name": "Avowed Insight",
     "slug": "avowed-insight-tian-xia-character-guide-feat-feat-6968",
-    "descr": "**Prerequisites**\nYaksha heritage with an edict that requires you to confront a certain type of creature.\n\n---\n\nYou become trained in the Lore skill corresponding to one creature type mentioned by your vow (for example, Fey Lore if your heritage is deny the firstborn pursuit). Whenever you successfully [Recall Knowledge](/action/recall-knowledge-player-core) about this type of creature, you gain a +1 circumstance bonus to AC and saving throws against that creature’s attacks and abilities for 1 round.",
+    "descr": "**Prerequisites**\nYaksha heritage with an edict that requires you to confront a certain type of creature.\n\n---\n\nYou become trained in the [Lore](/rule/lore-skill-player-core) skill corresponding to one creature type mentioned by your vow (for example, Fey Lore if your heritage is deny the firstborn pursuit). Whenever you successfully [Recall Knowledge](/action/recall-knowledge-player-core) about this type of creature, you gain a +1 circumstance bonus to AC and saving throws against that creature’s attacks and abilities for 1 round.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -718,7 +718,7 @@
       "traits": [
         "poppet"
       ],
-      "prerequisites": "Tsukumogami Poppet heritage",
+      "prerequisites": "[Tsukumogami Poppet](/heritage/tsukumogami-poppet-tian-xia-character-guide-heritage-heritage-383) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -917,7 +917,7 @@
         "archetype",
         "emotion"
       ],
-      "prerequisites": "Starlit Sentinel Dedication",
+      "prerequisites": "[Starlit Sentinel Dedication](/feat/starlit-sentinel-dedication-tian-xia-character-guide-feat-feat-7033)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1211,14 +1211,14 @@
     "systemVersion": "1.2.10",
     "name": "Briny Beverage",
     "slug": "briny-beverage-tian-xia-character-guide-feat-feat-6844",
-    "descr": "**Prerequisites**\n[Kijimuna Gnome](/heritage/kijimuna-gnome-tian-xia-character-guide-heritage-heritage-372) heritage\n\n---\n\nYou can survive off the sea as well as gain insight from its waters. You can drink saltwater and quench your thirst as though it’s freshwater. In addition, once per day, you can take a gulp of seawater using an [Interact](/action/interact-player-core) action to gain imprecise wavesense with a range of 20 feet, which lasts for 1 minute. This wavesense functions only within the body of water you drank from.",
+    "descr": "**Prerequisites**\n[Kijimuna Gnome](/heritage/kijimuna-gnome-tian-xia-character-guide-heritage-heritage-372) heritage\n\n---\n\nYou can survive off the sea as well as gain insight from its waters. You can drink saltwater and quench your thirst as though it’s freshwater. In addition, once per day, you can take a gulp of seawater using an [Interact](/action/interact-player-core) action to gain imprecise [wavesense](/action/wavesense-monster-core) with a range of 20 feet, which lasts for 1 minute. This wavesense functions only within the body of water you drank from.",
     "data": {
       "level": 5,
       "rarity": "common",
       "traits": [
         "gnome"
       ],
-      "prerequisites": "Kijimuna Gnome heritage",
+      "prerequisites": "[Kijimuna Gnome](/heritage/kijimuna-gnome-tian-xia-character-guide-heritage-heritage-372) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1307,14 +1307,14 @@
     "systemVersion": "1.2.10",
     "name": "Childlike Plant",
     "slug": "childlike-plant-tian-xia-character-guide-feat-feat-6853",
-    "descr": "**Prerequisites**\n[Chrysanthemum Leshy](/heritage/chrysanthemum-leshy-tian-xia-character-guide-heritage-heritage-375) heritage or [Peachchild Leshy](/heritage/peachchild-leshy-tian-xia-character-guide-heritage-heritage-376) heritage\n\n---\n\nYou’re adept at hiding your plantlike features to pass as a human. You become trained in Deception (or another skill if you’re already trained in Deception). You don’t require a disguise kit when attempting Deception checks to [Impersonate](/action/impersonate-player-core) a human. In addition, you gain a +4 circumstance bonus to Impersonate checks to pretend that you’re a human version of yourself, rather than a leshy. This bonus doesn’t apply to other checks to Impersonate humans.",
+    "descr": "**Prerequisites**\n[Chrysanthemum Leshy](/heritage/chrysanthemum-leshy-tian-xia-character-guide-heritage-heritage-375) heritage or [Peachchild Leshy](/heritage/peachchild-leshy-tian-xia-character-guide-heritage-heritage-376) heritage\n\n---\n\nYou’re adept at hiding your plantlike features to pass as a human. You become trained in [Deception](/rule/deception-skill-player-core) (or another skill if you’re already trained in Deception). You don’t require a disguise kit when attempting Deception checks to [Impersonate](/action/impersonate-player-core) a human. In addition, you gain a +4 circumstance bonus to Impersonate checks to pretend that you’re a human version of yourself, rather than a leshy. This bonus doesn’t apply to other checks to Impersonate humans.",
     "data": {
       "level": 1,
       "rarity": "common",
       "traits": [
         "leshy"
       ],
-      "prerequisites": "Chrysanthemum Leshy heritage or Peachchild Leshy heritage",
+      "prerequisites": "[Chrysanthemum Leshy](/heritage/chrysanthemum-leshy-tian-xia-character-guide-heritage-heritage-375) heritage or [Peachchild Leshy](/heritage/peachchild-leshy-tian-xia-character-guide-heritage-heritage-376) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1531,14 +1531,14 @@
     "systemVersion": "1.2.10",
     "name": "Cosmic Cocktail",
     "slug": "cosmic-cocktail-tian-xia-character-guide-feat-feat-7059",
-    "descr": "**Archetype** [Wandering Chef](/archetype/wandering-chef-tian-xia-character-guide-archetype-archetype-277)\n\n**Frequency**\nonce per day\n\n**Prerequisites**\n[Wandering Chef Dedication](/feat/wandering-chef-dedication-tian-xia-character-guide-feat-feat-7053)\n\n---\n\nUsing the liquors, vinegars, and fruits or herbs at your disposal, you spend 1 minute to create a cocktail with colors reminiscent of space and its stars. If immediately consumed after creation, you temporarily see everything all at once, and you gain a new understanding of the universe. You gain the effects of a [_truesight_](/spell/truesight-player-core) spell for 10 minutes. Use your Crafting or Cooking Lore for any counteract checks.",
+    "descr": "**Archetype** [Wandering Chef](/archetype/wandering-chef-tian-xia-character-guide-archetype-archetype-277)\n\n**Frequency**\nonce per day\n\n**Prerequisites**\n[Wandering Chef Dedication](/feat/wandering-chef-dedication-tian-xia-character-guide-feat-feat-7053)\n\n---\n\nUsing the liquors, vinegars, and fruits or herbs at your disposal, you spend 1 minute to create a cocktail with colors reminiscent of space and its stars. If immediately consumed after creation, you temporarily see everything all at once, and you gain a new understanding of the universe. You gain the effects of a [_truesight_](/spell/truesight-player-core) spell for 10 minutes. Use your [Crafting](/rule/crafting-skill-player-core) or Cooking [Lore](/rule/lore-skill-player-core) for any counteract checks.",
     "data": {
       "level": 14,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Wandering Chef Dedication",
+      "prerequisites": "[Wandering Chef Dedication](/feat/wandering-chef-dedication-tian-xia-character-guide-feat-feat-7053)",
       "frequency": "once per day",
       "requirements": "",
       "trigger": "",
@@ -1586,7 +1586,7 @@
       "traits": [
         "yaoguai"
       ],
-      "prerequisites": "Born of Animal heritage or Born of Celestial heritage",
+      "prerequisites": "[Born of Animal](/heritage/born-of-animal-tian-xia-character-guide-heritage-heritage-412) heritage or [Born of Celestial](/heritage/born-of-celestial-tian-xia-character-guide-heritage-heritage-413) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1634,7 +1634,7 @@
       "traits": [
         "lizardfolk"
       ],
-      "prerequisites": "Bakuwa Lizardfolk heritage or Makari Lizardfolk heritage",
+      "prerequisites": "[Bakuwa Lizardfolk](/heritage/bakuwa-lizardfolk-tian-xia-character-guide-heritage-heritage-377) heritage or [Makari Lizardfolk](/heritage/makari-lizardfolk-tian-xia-character-guide-heritage-heritage-378) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1723,7 +1723,7 @@
     "systemVersion": "1.2.10",
     "name": "Cultivator Dedication",
     "slug": "cultivator-dedication-tian-xia-character-guide-feat-feat-7085",
-    "descr": "**Archetype** [Cultivator](/archetype/cultivator-tian-xia-character-guide-archetype-archetype-278)\n\n**Prerequisites**\nTrained in Occultism\n\n---\n\nThrough an esoteric, often exacting, regimen of meditation, diet, and exercise, you’ve learned to transform your body’s inner workings into a crucible of planar and spiritual energies. These austerities allow you to refine your body’s vitality into qi, the foundation of all cultivation.\n\nYou become an expert in Occultism. In addition, you gain the [_adapt self_](/spell/adapt-self-divine-mysteries-spell-spell-2377) domain spell as a [focus](/trait/focus) spell. It costs 1 Focus Point to cast a focus spell, and you start with a focus pool of 1 Focus Point. You refill your focus pool during your daily preparations, and you can regain 1 Focus Point by spending 10 minutes using the [Refocus](/action/refocus-player-core) activity meditating to refine essence into qi, which circulates and refills your focus pool. Your cultivator focus spells are occult spells. You’re trained in spell attack modifier and spell DC. Your key spellcasting attribute for these spells is Wisdom.\n\nCultivator focus spells are treated as qi spells for prerequisites, counting the number of qi spells you possess and their effects, such as a jiang-shi’s Drain Qi.\n\n## Cultivator Dedication leads to...\n\n[Cultivator's Keen Eye](/feat/cultivator-s-keen-eye-tian-xia-character-guide-feat-feat-7090), Ghost-path Epiphany, [Immortal Lightness](/feat/immortal-lightness-tian-xia-character-guide-feat-feat-7086), [Three Clear Breaths](/feat/three-clear-breaths-tian-xia-character-guide-feat-feat-7088), [Three Pecks of Dew](/feat/three-pecks-of-dew-tian-xia-character-guide-feat-feat-7092), [Wisteria-and-Peony Reunion](/feat/wisteria-and-peony-reunion-tian-xia-character-guide-feat-feat-7089)",
+    "descr": "**Archetype** [Cultivator](/archetype/cultivator-tian-xia-character-guide-archetype-archetype-278)\n\n**Prerequisites**\nTrained in [Occultism](/rule/occultism-skill-player-core)\n\n---\n\nThrough an esoteric, often exacting, regimen of meditation, diet, and exercise, you’ve learned to transform your body’s inner workings into a crucible of planar and spiritual energies. These austerities allow you to refine your body’s vitality into qi, the foundation of all cultivation.\n\nYou become an expert in Occultism. In addition, you gain the [_adapt self_](/spell/adapt-self-divine-mysteries-spell-spell-2377) domain spell as a [focus](/trait/focus) spell. It costs 1 Focus Point to cast a focus spell, and you start with a focus pool of 1 Focus Point. You refill your focus pool during your daily preparations, and you can regain 1 Focus Point by spending 10 minutes using the [Refocus](/action/refocus-player-core) activity meditating to refine essence into qi, which circulates and refills your focus pool. Your cultivator focus spells are occult spells. You’re trained in spell attack modifier and spell DC. Your key spellcasting attribute for these spells is Wisdom.\n\nCultivator focus spells are treated as qi spells for prerequisites, counting the number of qi spells you possess and their effects, such as a jiang-shi’s Drain Qi.\n\n## Cultivator Dedication leads to...\n\n[Cultivator's Keen Eye](/feat/cultivator-s-keen-eye-tian-xia-character-guide-feat-feat-7090), Ghost-path Epiphany, [Immortal Lightness](/feat/immortal-lightness-tian-xia-character-guide-feat-feat-7086), [Three Clear Breaths](/feat/three-clear-breaths-tian-xia-character-guide-feat-feat-7088), [Three Pecks of Dew](/feat/three-pecks-of-dew-tian-xia-character-guide-feat-feat-7092), [Wisteria-and-Peony Reunion](/feat/wisteria-and-peony-reunion-tian-xia-character-guide-feat-feat-7089)",
     "data": {
       "level": 2,
       "rarity": "rare",
@@ -1731,7 +1731,7 @@
         "archetype",
         "dedication"
       ],
-      "prerequisites": "Trained in Occultism",
+      "prerequisites": "Trained in [Occultism](/rule/occultism-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1777,7 +1777,7 @@
     "systemVersion": "1.2.10",
     "name": "Cultivator's Keen Eye",
     "slug": "cultivator-s-keen-eye-tian-xia-character-guide-feat-feat-7090",
-    "descr": "**Archetype** [Cultivator](/archetype/cultivator-tian-xia-character-guide-archetype-archetype-278)\n\n**Prerequisites**\n[Cultivator Dedication](/feat/cultivator-dedication-tian-xia-character-guide-feat-feat-7085)\n\n---\n\nAttuned to all arrangements of qi, you gain lifesense as an [imprecise](/rule/imprecise-senses-rules-2407) sense with a range of 30 feet. You can also sense the presence of precious materials in the same range, which cultivators refer to as “cultivation materials.”\n\nWhen you participate in rituals, you can substitute all or part of the ritual’s cost with an equivalent value of precious materials. This applies only to costs in valuable substances like diamonds, not to rituals that require specific items to function; the GM makes the call if it’s unclear.",
+    "descr": "**Archetype** [Cultivator](/archetype/cultivator-tian-xia-character-guide-archetype-archetype-278)\n\n**Prerequisites**\n[Cultivator Dedication](/feat/cultivator-dedication-tian-xia-character-guide-feat-feat-7085)\n\n---\n\nAttuned to all arrangements of qi, you gain [lifesense](/action/lifesense-monster-core) as an [imprecise](/rule/imprecise-senses-rules-2407) sense with a range of 30 feet. You can also sense the presence of precious materials in the same range, which cultivators refer to as “cultivation materials.”\n\nWhen you participate in rituals, you can substitute all or part of the ritual’s cost with an equivalent value of precious materials. This applies only to costs in valuable substances like diamonds, not to rituals that require specific items to function; the GM makes the call if it’s unclear.",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -1785,7 +1785,7 @@
         "archetype",
         "occult"
       ],
-      "prerequisites": "Cultivator Dedication",
+      "prerequisites": "[Cultivator Dedication](/feat/cultivator-dedication-tian-xia-character-guide-feat-feat-7085)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1831,7 +1831,7 @@
     "systemVersion": "1.2.10",
     "name": "Dalang's Ally",
     "slug": "dalang-s-ally-tian-xia-character-guide-feat-feat-6961",
-    "descr": "**Frequency**\nonce per hour\n\n---\n\nYou move your shadow as a master puppeteer, allowing it to dance around your enemies and serve you in combat. Until the start of your next turn, your shadow darts around with your foes, providing [flanking](/rule/flanking-rules-2375) for you against all enemies within your reach. Flanking with your shadow is the same as flanking with an ally and so is subject to effects like all-around vision or the deny advantage class feature.",
+    "descr": "**Frequency**\nonce per hour\n\n---\n\nYou move your shadow as a master puppeteer, allowing it to dance around your enemies and serve you in combat. Until the start of your next turn, your shadow darts around with your foes, providing [flanking](/rule/flanking-rules-2375) for you against all enemies within your reach. Flanking with your shadow is the same as flanking with an ally and so is subject to effects like [all-around vision](/action/all-around-vision-monster-core) or the deny advantage class feature.",
     "data": {
       "level": 13,
       "rarity": "common",
@@ -1892,7 +1892,7 @@
     "systemVersion": "1.2.10",
     "name": "Dance of the Jester",
     "slug": "dance-of-the-jester-tian-xia-character-guide-feat-feat-6962",
-    "descr": "---\n\nThrough your incredible dance skill, you can embody the character of the Jester, able to take control of the shadows of other players on stage (much to your amusement). Attempt a Performance check against the Fortitude DC of a single enemy within 30 feet.\n\n**Critical Success** Your shadow and the opponent’s synchronize, forcing your target to match your movements step for step. You perform any two of the following actions: [Drop Prone](/action/drop-prone-player-core), [Release](/action/release-player-core) an object, [Stand](/action/stand-player-core), [Step](/action/step-player-core), or Stride. You must perform two different actions. Your opponent also takes these actions, moving in the same direction as you (for instance, if you Stride north, so does your opponent) or Releasing an object when you do. The target is then temporarily immune to your Dance of the Jester for 1 day.\n\n**Success** As critical success, except you can take only one action, not two, before your target becomes temporarily immune to your dance, and you cannot move the target into [hazardous terrain](/rule/hazardous-terrain-rules-2587).",
+    "descr": "---\n\nThrough your incredible dance skill, you can embody the character of the Jester, able to take control of the shadows of other players on stage (much to your amusement). Attempt a [Performance](/rule/performance-skill-player-core) check against the Fortitude DC of a single enemy within 30 feet.\n\n**Critical Success** Your shadow and the opponent’s synchronize, forcing your target to match your movements step for step. You perform any two of the following actions: [Drop Prone](/action/drop-prone-player-core), [Release](/action/release-player-core) an object, [Stand](/action/stand-player-core), [Step](/action/step-player-core), or Stride. You must perform two different actions. Your opponent also takes these actions, moving in the same direction as you (for instance, if you Stride north, so does your opponent) or Releasing an object when you do. The target is then temporarily immune to your Dance of the Jester for 1 day.\n\n**Success** As critical success, except you can take only one action, not two, before your target becomes temporarily immune to your dance, and you cannot move the target into [hazardous terrain](/rule/hazardous-terrain-rules-2587).",
     "data": {
       "level": 13,
       "rarity": "common",
@@ -1941,7 +1941,7 @@
     "systemVersion": "1.2.10",
     "name": "Dance of the Mousedeer",
     "slug": "dance-of-the-mousedeer-tian-xia-character-guide-feat-feat-6950",
-    "descr": "---\n\nYou move your body in a pattern that evokes the small and clever Sister Mousedeer, misdirecting enemies and filling their vision with shadows to hide behind. Attempt a Performance check against the [Perception](/rule/perception-rules-2298) DC of a single enemy within 30 feet. This has all the usual traits and restrictions of a Performance check. You can affect up to two targets within range if you have expert proficiency in Performance, four if you have master proficiency, and eight if you have legendary proficiency.\n\n**Critical Success** Imaginary shadows rise up in the target’s vision, hiding you from sight. You gain [greater cover](/rule/cover-rules-2559) against that enemy, which provides a +4 circumstance bonus to AC and to Stealth checks to [Hide](/action/hide-player-core), [Sneak](/action/sneak-player-core), or otherwise avoid detection. As the shadows are illusory, you don’t gain the typical bonus to Reflex saves from greater cover. These benefits last until the beginning of your next turn, or until you move from your current space, use an [attack](/trait/attack) action, or become [unconscious](/condition/unconscious-player-core), whichever comes first.\n\n**Success** As critical success, except you gain only standard cover (a +2 circumstance bonus instead).\n\n**Critical Failure** The opponent grasps the movements of your dance, becoming temporarily immune to your Dance of the Mousedeer for 1 day.",
+    "descr": "---\n\nYou move your body in a pattern that evokes the small and clever Sister Mousedeer, misdirecting enemies and filling their vision with shadows to hide behind. Attempt a [Performance](/rule/performance-skill-player-core) check against the [Perception](/rule/perception-rules-2298) DC of a single enemy within 30 feet. This has all the usual traits and restrictions of a Performance check. You can affect up to two targets within range if you have expert proficiency in Performance, four if you have master proficiency, and eight if you have legendary proficiency.\n\n**Critical Success** Imaginary shadows rise up in the target’s vision, hiding you from sight. You gain [greater cover](/rule/cover-rules-2559) against that enemy, which provides a +4 circumstance bonus to AC and to [Stealth](/rule/stealth-skill-player-core) checks to [Hide](/action/hide-player-core), [Sneak](/action/sneak-player-core), or otherwise avoid detection. As the shadows are illusory, you don’t gain the typical bonus to Reflex saves from greater cover. These benefits last until the beginning of your next turn, or until you move from your current space, use an [attack](/trait/attack) action, or become [unconscious](/condition/unconscious-player-core), whichever comes first.\n\n**Success** As critical success, except you gain only standard cover (a +2 circumstance bonus instead).\n\n**Critical Failure** The opponent grasps the movements of your dance, becoming temporarily immune to your Dance of the Mousedeer for 1 day.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -2014,7 +2014,7 @@
     "systemVersion": "1.2.10",
     "name": "Dance of the Tiger",
     "slug": "dance-of-the-tiger-tian-xia-character-guide-feat-feat-6957",
-    "descr": "---\n\nTales tell of the Tiger stalking the Mousedeer for days, hidden and instilling dread upon its prey. Your dance embodies the character role so well you can trail an opponent from its own shadow. Attempt a Performance check against the Will DC of a single adjacent enemy.\n\n**Critical Success** You step on the foe’s shadow, bringing a cold dread. The opponent is [frightened](/condition/frightened-player-core) 2; its shadow remains pinned underfoot, stretching and deforming to remain connected to your square, and indicates where it has gone even if you lose sight of the foe. The creature can’t reduce its frightened condition below 1 as long as you remain on its shadow. Your connection to its shadow breaks if the distance between you and the target exceeds 120 feet or if you don’t end your turn adjacent to the target. Once your connection to its shadow breaks, the enemy is immune to Dance of the Tiger for 1 hour.\n\n**Success** As critical success, except the creature is only frightened 1 and your connection to its shadow breaks at 60 feet instead of 120.",
+    "descr": "---\n\nTales tell of the Tiger stalking the Mousedeer for days, hidden and instilling dread upon its prey. Your dance embodies the character role so well you can trail an opponent from its own shadow. Attempt a [Performance](/rule/performance-skill-player-core) check against the Will DC of a single adjacent enemy.\n\n**Critical Success** You step on the foe’s shadow, bringing a cold dread. The opponent is [frightened](/condition/frightened-player-core) 2; its shadow remains pinned underfoot, stretching and deforming to remain connected to your square, and indicates where it has gone even if you lose sight of the foe. The creature can’t reduce its frightened condition below 1 as long as you remain on its shadow. Your connection to its shadow breaks if the distance between you and the target exceeds 120 feet or if you don’t end your turn adjacent to the target. Once your connection to its shadow breaks, the enemy is immune to Dance of the Tiger for 1 hour.\n\n**Success** As critical success, except the creature is only frightened 1 and your connection to its shadow breaks at 60 feet instead of 120.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -2149,7 +2149,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Starlit Sentinel Dedication",
+      "prerequisites": "[Starlit Sentinel Dedication](/feat/starlit-sentinel-dedication-tian-xia-character-guide-feat-feat-7033)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2350,7 +2350,7 @@
         "arcane",
         "magus"
       ],
-      "prerequisites": "aloof firmament hybrid study; Spellstrike",
+      "prerequisites": "aloof firmament hybrid study; [Spellstrike](/action/spellstrike-impossible-magic-action-action-4260)",
       "frequency": "",
       "requirements": "",
       "trigger": "You hit a target with a Spellstrike.",
@@ -2404,7 +2404,7 @@
       "traits": [
         "goblin"
       ],
-      "prerequisites": "Dokkaebi Goblin heritage",
+      "prerequisites": "[Dokkaebi Goblin](/heritage/dokkaebi-goblin-tian-xia-character-guide-heritage-heritage-370) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2551,7 +2551,7 @@
         "death",
         "incapacitation"
       ],
-      "prerequisites": "Martial Artist Dedication",
+      "prerequisites": "[Martial Artist Dedication](/feat/martial-artist-dedication-player-core-2)",
       "frequency": "once per minute",
       "requirements": "",
       "trigger": "You critically succeed with an unarmed Strike against an opponent.",
@@ -2658,7 +2658,7 @@
       "traits": [
         "yaoguai"
       ],
-      "prerequisites": "Brilliant Vision",
+      "prerequisites": "[Brilliant Vision](/feat/brilliant-vision-tian-xia-character-guide-feat-feat-7002)",
       "frequency": "",
       "requirements": "",
       "trigger": "You succeed at a saving throw to disbelieve an illusion.",
@@ -2748,14 +2748,14 @@
     "systemVersion": "1.2.10",
     "name": "False Priest Form",
     "slug": "false-priest-form-tian-xia-character-guide-feat-feat-6935",
-    "descr": "**Prerequisites**\n[Everyday Form](/feat/everyday-form-tian-xia-character-guide-feat-feat-6930)\n\n---\n\nNobody respects tanuki, but most everyone respects an esteemed priest, so what better form to take if you want to get by a little easier? When you Change Shape, you can assume the shape of a priest or other religious official from a religion of your choosing. While in your false priest form, you can attempt Deception checks to [Recall Knowledge](/action/recall-knowledge-player-core) about Religion, and you can cast [_divine lance_](/spell/divine-lance-player-core) and [_haunting hymn_](/spell/haunting-hymn-player-core-2) as primal [innate](/rule/innate-spells-rules-2901) cantrips. If you critically fail at a Deception check while in your false priest form, your transformation is broken, returning you to your tanuki form, and you’re so embarrassed that you can’t resume your False Priest Form until your next daily preparations, after you’ve taken a night to sleep on it.",
+    "descr": "**Prerequisites**\n[Everyday Form](/feat/everyday-form-tian-xia-character-guide-feat-feat-6930)\n\n---\n\nNobody respects tanuki, but most everyone respects an esteemed priest, so what better form to take if you want to get by a little easier? When you Change Shape, you can assume the shape of a priest or other religious official from a religion of your choosing. While in your false priest form, you can attempt [Deception](/rule/deception-skill-player-core) checks to [Recall Knowledge](/action/recall-knowledge-player-core) about Religion, and you can cast [_divine lance_](/spell/divine-lance-player-core) and [_haunting hymn_](/spell/haunting-hymn-player-core-2) as primal [innate](/rule/innate-spells-rules-2901) cantrips. If you critically fail at a Deception check while in your false priest form, your transformation is broken, returning you to your tanuki form, and you’re so embarrassed that you can’t resume your False Priest Form until your next daily preparations, after you’ve taken a night to sleep on it.",
     "data": {
       "level": 5,
       "rarity": "common",
       "traits": [
         "tanuki"
       ],
-      "prerequisites": "Everyday Form",
+      "prerequisites": "[Everyday Form](/feat/everyday-form-tian-xia-character-guide-feat-feat-6930)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2803,7 +2803,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Familiar Sage Dedication; ability to cast a ritual",
+      "prerequisites": "[Familiar Sage Dedication](/feat/familiar-sage-dedication-tian-xia-character-guide-feat-feat-7095); ability to cast a ritual",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2906,7 +2906,7 @@
         "archetype",
         "spellshape"
       ],
-      "prerequisites": "Familiar Sage Dedication",
+      "prerequisites": "[Familiar Sage Dedication](/feat/familiar-sage-dedication-tian-xia-character-guide-feat-feat-7095)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2953,14 +2953,14 @@
     "systemVersion": "1.2.10",
     "name": "Feast Planner",
     "slug": "feast-planner-tian-xia-character-guide-feat-feat-7057",
-    "descr": "**Archetype** [Wandering Chef](/archetype/wandering-chef-tian-xia-character-guide-archetype-archetype-277)\n\n**Prerequisites**\n[Wandering Chef Dedication](/feat/wandering-chef-dedication-tian-xia-character-guide-feat-feat-7053)\n\n---\n\nYou learn the [fortifying brew](/ritual/fortifying-brew-player-core-2) ritual, but you instead prepare dishes for a lavish meal that have the same effect as the drinks from the normal version of the ritual. You perform both aspects of the ritual yourself, acting as both primary and a secondary caster. You must still attempt the secondary check normally performed by a secondary caster. In addition, you can use Crafting or Cooking Lore for both the primary and secondary checks. The ritual gains the [primal](/trait/primal) trait as nature spirits attend to you and your guests.",
+    "descr": "**Archetype** [Wandering Chef](/archetype/wandering-chef-tian-xia-character-guide-archetype-archetype-277)\n\n**Prerequisites**\n[Wandering Chef Dedication](/feat/wandering-chef-dedication-tian-xia-character-guide-feat-feat-7053)\n\n---\n\nYou learn the [fortifying brew](/ritual/fortifying-brew-player-core-2) ritual, but you instead prepare dishes for a lavish meal that have the same effect as the drinks from the normal version of the ritual. You perform both aspects of the ritual yourself, acting as both primary and a secondary caster. You must still attempt the secondary check normally performed by a secondary caster. In addition, you can use [Crafting](/rule/crafting-skill-player-core) or Cooking [Lore](/rule/lore-skill-player-core) for both the primary and secondary checks. The ritual gains the [primal](/trait/primal) trait as nature spirits attend to you and your guests.",
     "data": {
       "level": 10,
       "rarity": "uncommon",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Wandering Chef Dedication",
+      "prerequisites": "[Wandering Chef Dedication](/feat/wandering-chef-dedication-tian-xia-character-guide-feat-feat-7053)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3001,7 +3001,7 @@
     "systemVersion": "1.2.10",
     "name": "Fermenting Liquors",
     "slug": "fermenting-liquors-tian-xia-character-guide-feat-feat-7062",
-    "descr": "**Frequency**\nonce per day\n\n**Requirements**\nYou have a free hand\n\n---\n\nYou always have a special batch of preserved liquor ready for each day. You serve your liquor to a willing adjacent creature. The creature recovers Hit Points equal to twice your level. Additionally, for 1 hour, all Diplomacy checks to [influence](/action/influence-gm-core) the creature gain a +1 status bonus.",
+    "descr": "**Frequency**\nonce per day\n\n**Requirements**\nYou have a free hand\n\n---\n\nYou always have a special batch of preserved liquor ready for each day. You serve your liquor to a willing adjacent creature. The creature recovers Hit Points equal to twice your level. Additionally, for 1 hour, all [Diplomacy](/rule/diplomacy-skill-player-core) checks to [influence](/action/influence-gm-core) the creature gain a +1 status bonus.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -3062,14 +3062,14 @@
     "systemVersion": "1.2.10",
     "name": "Ferry Through Waves",
     "slug": "ferry-through-waves-tian-xia-character-guide-feat-feat-6865",
-    "descr": "**Prerequisites**\n[River Adaptation](/feat/river-adaptation-tian-xia-character-guide-feat-feat-6864)\n\n**Requirements**\nYou are [swimming](/action/swim-player-core) and have a free hand.\n\n---\n\nThe waters around you permit you passage, a privilege you can share with a willing ally. You hold on to an adjacent ally and Swim, carrying them along with you. If you spend three actions Ferrying through Waves, you instead Swim twice. If your ally would need to attempt any Athletics checks to Swim while you’re Ferrying through Waves, you roll the check and your result applies to them.",
+    "descr": "**Prerequisites**\n[River Adaptation](/feat/river-adaptation-tian-xia-character-guide-feat-feat-6864)\n\n**Requirements**\nYou are [swimming](/action/swim-player-core) and have a free hand.\n\n---\n\nThe waters around you permit you passage, a privilege you can share with a willing ally. You hold on to an adjacent ally and Swim, carrying them along with you. If you spend three actions Ferrying through Waves, you instead Swim twice. If your ally would need to attempt any [Athletics](/rule/athletics-skill-player-core) checks to Swim while you’re Ferrying through Waves, you roll the check and your result applies to them.",
     "data": {
       "level": 13,
       "rarity": "common",
       "traits": [
         "lizardfolk"
       ],
-      "prerequisites": "River Adaptation",
+      "prerequisites": "[River Adaptation](/feat/river-adaptation-tian-xia-character-guide-feat-feat-6864)",
       "frequency": "",
       "requirements": "You are swimming and have a free hand.",
       "trigger": "",
@@ -3165,7 +3165,7 @@
       "traits": [
         "gnome"
       ],
-      "prerequisites": "Kijimuna Gnome heritage",
+      "prerequisites": "[Kijimuna Gnome](/heritage/kijimuna-gnome-tian-xia-character-guide-heritage-heritage-372) heritage",
       "frequency": "once per day",
       "requirements": "",
       "trigger": "",
@@ -3213,7 +3213,7 @@
       "traits": [
         "monk"
       ],
-      "prerequisites": "Rushing Goat Stance",
+      "prerequisites": "[Rushing Goat Stance](/feat/rushing-goat-stance-tian-xia-character-guide-feat-feat-7106)",
       "frequency": "",
       "requirements": "You’re in Rushing Goat Stance.",
       "trigger": "",
@@ -3255,7 +3255,7 @@
     "systemVersion": "1.2.10",
     "name": "Folk Healer",
     "slug": "folk-healer-tian-xia-character-guide-feat-feat-6914",
-    "descr": "---\n\nYour community recognizes you as a shaman or other animist, a status you obtained through lineage, apprenticeship, or a supernatural event. You’re trained in Medicine and Occultism. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice. You gain a +1 circumstance bonus to Medicine checks to [Treat Wounds](/action/treat-wounds-player-core) and [Treat Disease](/action/treat-disease-player-core).",
+    "descr": "---\n\nYour community recognizes you as a shaman or other animist, a status you obtained through lineage, apprenticeship, or a supernatural event. You’re trained in [Medicine](/rule/medicine-skill-player-core) and [Occultism](/rule/occultism-skill-player-core). If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice. You gain a +1 circumstance bonus to Medicine checks to [Treat Wounds](/action/treat-wounds-player-core) and [Treat Disease](/action/treat-disease-player-core).",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -3303,14 +3303,14 @@
     "systemVersion": "1.2.10",
     "name": "Food Preservation",
     "slug": "food-preservation-tian-xia-character-guide-feat-feat-7056",
-    "descr": "**Archetype** [Wandering Chef](/archetype/wandering-chef-tian-xia-character-guide-archetype-archetype-277)\n\n**Prerequisites**\n[Morning Side Dishes](/feat/morning-side-dishes-tian-xia-character-guide-feat-feat-7054)\n\n---\n\nYour techniques extend the storage life for certain ingredients and food through pickling, alcohol, or fermentation. When you use [advanced alchemy](/feat/advanced-alchemy-player-core-2) to create alchemical food, you can designate one infused item to not automatically expire when you next make your daily preparations. When you preserve another item in this way, the previous item becomes inedible.\n\nThe number of items you can preserve during your daily preparation and the maximum number of items you can have preserved before spoiling older items increases to two if you’re an expert in Crafting or Cooking Lore, to three if you’re a master, and to five if you’re legendary.",
+    "descr": "**Archetype** [Wandering Chef](/archetype/wandering-chef-tian-xia-character-guide-archetype-archetype-277)\n\n**Prerequisites**\n[Morning Side Dishes](/feat/morning-side-dishes-tian-xia-character-guide-feat-feat-7054)\n\n---\n\nYour techniques extend the storage life for certain ingredients and food through pickling, alcohol, or fermentation. When you use [advanced alchemy](/feat/advanced-alchemy-player-core-2) to create alchemical food, you can designate one infused item to not automatically expire when you next make your daily preparations. When you preserve another item in this way, the previous item becomes inedible.\n\nThe number of items you can preserve during your daily preparation and the maximum number of items you can have preserved before spoiling older items increases to two if you’re an expert in [Crafting](/rule/crafting-skill-player-core) or Cooking [Lore](/rule/lore-skill-player-core), to three if you’re a master, and to five if you’re legendary.",
     "data": {
       "level": 6,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Morning Side Dishes",
+      "prerequisites": "[Morning Side Dishes](/feat/morning-side-dishes-tian-xia-character-guide-feat-feat-7054)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3358,7 +3358,7 @@
       "traits": [
         "yaoguai"
       ],
-      "prerequisites": "Among Humanity",
+      "prerequisites": "[Among Humanity](/feat/among-humanity-tian-xia-character-guide-feat-feat-6996)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3408,7 +3408,7 @@
         "auditory",
         "flourish"
       ],
-      "prerequisites": "Marshal Dedication",
+      "prerequisites": "[Marshal Dedication](/feat/marshal-dedication-player-core-2)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3575,7 +3575,7 @@
     "systemVersion": "1.2.10",
     "name": "Fox Possession",
     "slug": "fox-possession-tian-xia-character-guide-feat-feat-6885",
-    "descr": "---\n\nYou can project a spiritual form to possess another. You can cast [_possession_](/spell/possession-player-core) as an innate divine spell once per day. The target of your possession assumes one or more unusual quirks, such as more angular features or strange food preferences, giving the target a –1 circumstance penalty to their Deception DC when someone uses [Sense Motive](/action/sense-motive-player-core) to see if they're possessed.",
+    "descr": "---\n\nYou can project a spiritual form to possess another. You can cast [_possession_](/spell/possession-player-core) as an innate divine spell once per day. The target of your possession assumes one or more unusual quirks, such as more angular features or strange food preferences, giving the target a –1 circumstance penalty to their [Deception](/rule/deception-skill-player-core) DC when someone uses [Sense Motive](/action/sense-motive-player-core) to see if they're possessed.",
     "data": {
       "level": 17,
       "rarity": "uncommon",
@@ -3623,14 +3623,14 @@
     "systemVersion": "1.2.10",
     "name": "Friend of the Family",
     "slug": "friend-of-the-family-tian-xia-character-guide-feat-feat-6850",
-    "descr": "**Prerequisites**\n[Heavenscribe Kobold](/heritage/heavenscribe-kobold-tian-xia-character-guide-heritage-heritage-373) heritage\n\n---\n\nYou gain a +2 circumstance bonus to Diplomacy checks to [Make an Impression](/action/make-an-impression-player-core) or [Request](/action/request-player-core) when speaking to politicians or other officials.",
+    "descr": "**Prerequisites**\n[Heavenscribe Kobold](/heritage/heavenscribe-kobold-tian-xia-character-guide-heritage-heritage-373) heritage\n\n---\n\nYou gain a +2 circumstance bonus to [Diplomacy](/rule/diplomacy-skill-player-core) checks to [Make an Impression](/action/make-an-impression-player-core) or [Request](/action/request-player-core) when speaking to politicians or other officials.",
     "data": {
       "level": 5,
       "rarity": "common",
       "traits": [
         "kobold"
       ],
-      "prerequisites": "Heavenscribe Kobold heritage",
+      "prerequisites": "[Heavenscribe Kobold](/heritage/heavenscribe-kobold-tian-xia-character-guide-heritage-heritage-373) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3671,7 +3671,7 @@
     "systemVersion": "1.2.10",
     "name": "Fulu Familiar",
     "slug": "fulu-familiar-tian-xia-character-guide-feat-feat-7097",
-    "descr": "**Archetype** [Familiar Sage](/archetype/familiar-sage-tian-xia-character-guide-archetype-archetype-279)\n\n**Prerequisites**\n[Familiar Sage Dedication](/feat/familiar-sage-dedication-tian-xia-character-guide-feat-feat-7095); Expert in Occultism or Expert in Religion\n\n---\n\nYou can imprint your familiar’s spiritual essence into a [fulu](/trait/fulu), a small paper charm that can be affixed to objects, creatures, or structures. You gain the [Create Familiar Fulu](/action/create-familiar-fulu-tian-xia-character-guide-action-action-2945) action, which you can use once per day; at 12th level, this increases to twice per day, and at 18th level, it increases to three times per day.",
+    "descr": "**Archetype** [Familiar Sage](/archetype/familiar-sage-tian-xia-character-guide-archetype-archetype-279)\n\n**Prerequisites**\n[Familiar Sage Dedication](/feat/familiar-sage-dedication-tian-xia-character-guide-feat-feat-7095); Expert in [Occultism](/rule/occultism-skill-player-core) or Expert in [Religion](/rule/religion-skill-player-core)\n\n---\n\nYou can imprint your familiar’s spiritual essence into a [fulu](/trait/fulu), a small paper charm that can be affixed to objects, creatures, or structures. You gain the [Create Familiar Fulu](/action/create-familiar-fulu-tian-xia-character-guide-action-action-2945) action, which you can use once per day; at 12th level, this increases to twice per day, and at 18th level, it increases to three times per day.",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -3679,7 +3679,7 @@
         "archetype",
         "talisman"
       ],
-      "prerequisites": "Familiar Sage Dedication; Expert in Occultism or Expert in Religion",
+      "prerequisites": "[Familiar Sage Dedication](/feat/familiar-sage-dedication-tian-xia-character-guide-feat-feat-7095); Expert in [Occultism](/rule/occultism-skill-player-core) or Expert in [Religion](/rule/religion-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3725,14 +3725,14 @@
     "systemVersion": "1.2.10",
     "name": "General's Gambit",
     "slug": "general-s-gambit-tian-xia-character-guide-feat-feat-7019",
-    "descr": "**Archetype** [Marshal](/archetype/marshal-player-core-2)\n\n**Prerequisites**\n[Marshal Dedication](/feat/marshal-dedication-player-core-2); [Strategist Stance](/feat/strategist-stance-tian-xia-character-guide-feat-feat-7016)\n\n---\n\nYou move strategically forward to draw the enemy’s attention away from your allies. You Stride toward an enemy and attempt to [Create a Diversion](/action/create-a-diversion-player-core), except you can use Society or Warfare Lore instead of Deception. On a success, in addition to the normal outcome for Creating a Diversion, the enemy becomes [fascinated](/condition/fascinated-player-core) with you until the start of your next turn and can’t use reactions against allies in your aura. On a critical success, the enemy becomes fascinated with you until the end of your next turn.",
+    "descr": "**Archetype** [Marshal](/archetype/marshal-player-core-2)\n\n**Prerequisites**\n[Marshal Dedication](/feat/marshal-dedication-player-core-2); [Strategist Stance](/feat/strategist-stance-tian-xia-character-guide-feat-feat-7016)\n\n---\n\nYou move strategically forward to draw the enemy’s attention away from your allies. You Stride toward an enemy and attempt to [Create a Diversion](/action/create-a-diversion-player-core), except you can use [Society](/rule/society-skill-player-core) or Warfare [Lore](/rule/lore-skill-player-core) instead of [Deception](/rule/deception-skill-player-core). On a success, in addition to the normal outcome for Creating a Diversion, the enemy becomes [fascinated](/condition/fascinated-player-core) with you until the start of your next turn and can’t use reactions against allies in your aura. On a critical success, the enemy becomes fascinated with you until the end of your next turn.",
     "data": {
       "level": 12,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Marshal Dedication; Strategist Stance",
+      "prerequisites": "[Marshal Dedication](/feat/marshal-dedication-player-core-2); Strategist Stance",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3828,7 +3828,7 @@
     "systemVersion": "1.2.10",
     "name": "Germination of Resolve",
     "slug": "germination-of-resolve-tian-xia-character-guide-feat-feat-6986",
-    "descr": "**Frequency**\nonce per day\n\n---\n\nVitality floods your trammeled soul, offering you rejuvenation, if not quite rest. For each effect that causes the [enfeebled](/condition/enfeebled-player-core) or [fatigued](/condition/fatigued-player-core) conditions to affect you, attempt a Nature check to counteract that effect. The counteract rank of Germination of Resolve is equal to half your level rounded up.",
+    "descr": "**Frequency**\nonce per day\n\n---\n\nVitality floods your trammeled soul, offering you rejuvenation, if not quite rest. For each effect that causes the [enfeebled](/condition/enfeebled-player-core) or [fatigued](/condition/fatigued-player-core) conditions to affect you, attempt a [Nature](/rule/nature-skill-player-core) check to counteract that effect. The counteract rank of Germination of Resolve is equal to half your level rounded up.",
     "data": {
       "level": 13,
       "rarity": "common",
@@ -3945,7 +3945,7 @@
         "goblin",
         "occult"
       ],
-      "prerequisites": "Dokkaebi Goblin heritage",
+      "prerequisites": "[Dokkaebi Goblin](/heritage/dokkaebi-goblin-tian-xia-character-guide-heritage-heritage-370) heritage",
       "frequency": "once per day",
       "requirements": "",
       "trigger": "",
@@ -4000,7 +4000,7 @@
         "goblin",
         "occult"
       ],
-      "prerequisites": "Dokkaebi Goblin heritage",
+      "prerequisites": "[Dokkaebi Goblin](/heritage/dokkaebi-goblin-tian-xia-character-guide-heritage-heritage-370) heritage",
       "frequency": "once per day",
       "requirements": "",
       "trigger": "",
@@ -4055,7 +4055,7 @@
         "archetype",
         "spellshape"
       ],
-      "prerequisites": "Familiar Sage Dedication",
+      "prerequisites": "[Familiar Sage Dedication](/feat/familiar-sage-dedication-tian-xia-character-guide-feat-feat-7095)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -4109,7 +4109,7 @@
       "traits": [
         "hungerseed"
       ],
-      "prerequisites": "Oni Form",
+      "prerequisites": "[Oni Form](/feat/oni-form-tian-xia-character-guide-feat-feat-6835)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -4496,7 +4496,7 @@
     "systemVersion": "1.2.10",
     "name": "Hungry Eyes",
     "slug": "hungry-eyes-tian-xia-character-guide-feat-feat-6833",
-    "descr": "---\n\nYour eyes can see through darkness with an oni’s visual acuity. You gain low-light vision, or you gain darkvision if you already have low-light vision.\n\n**Special** You can select this feat twice, once to gain low-light vision and a second time to gain darkvision.",
+    "descr": "---\n\nYour eyes can see through darkness with an oni’s visual acuity. You gain [low-light vision](/action/low-light-vision-monster-core), or you gain [darkvision](/action/darkvision-monster-core) if you already have low-light vision.\n\n**Special** You can select this feat twice, once to gain low-light vision and a second time to gain darkvision.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -4592,14 +4592,14 @@
     "systemVersion": "1.2.10",
     "name": "Immobile Form",
     "slug": "immobile-form-tian-xia-character-guide-feat-feat-6999",
-    "descr": "**Prerequisites**\n[Born of Item](/heritage/born-of-item-tian-xia-character-guide-heritage-heritage-415) heritage, [Born of Elements](/heritage/born-of-elements-tian-xia-character-guide-heritage-heritage-414) heritage, or [Born of Vegetation](/heritage/born-of-vegetation-tian-xia-character-guide-heritage-heritage-416) heritage\n\n---\n\nYou take on the shape you had before you awoke to hide in plain sight. When you Change Shape, you can assume the form of an immobile plant, object, or natural feature of Tiny, Small, or Medium size, as suits your heritage. Using your immobile form counts as setting up a disguise for the [Impersonate](/action/impersonate-player-core) use of Deception, except that you can Impersonate an object instead of a creature, it gives you a +4 status bonus to Deception checks to prevent others from seeing through your disguise, and you add your level even if you’re untrained. You can speak while in immobile form, but you can’t attack, cast spells, or move.",
+    "descr": "**Prerequisites**\n[Born of Item](/heritage/born-of-item-tian-xia-character-guide-heritage-heritage-415) heritage, [Born of Elements](/heritage/born-of-elements-tian-xia-character-guide-heritage-heritage-414) heritage, or [Born of Vegetation](/heritage/born-of-vegetation-tian-xia-character-guide-heritage-heritage-416) heritage\n\n---\n\nYou take on the shape you had before you awoke to hide in plain sight. When you Change Shape, you can assume the form of an immobile plant, object, or natural feature of Tiny, Small, or Medium size, as suits your heritage. Using your immobile form counts as setting up a disguise for the [Impersonate](/action/impersonate-player-core) use of [Deception](/rule/deception-skill-player-core), except that you can Impersonate an object instead of a creature, it gives you a +4 status bonus to Deception checks to prevent others from seeing through your disguise, and you add your level even if you’re untrained. You can speak while in immobile form, but you can’t attack, cast spells, or move.",
     "data": {
       "level": 5,
       "rarity": "common",
       "traits": [
         "yaoguai"
       ],
-      "prerequisites": "Born of Item heritage, Born of Elements heritage, or Born of Vegetation heritage",
+      "prerequisites": "[Born of Item](/heritage/born-of-item-tian-xia-character-guide-heritage-heritage-415) heritage, [Born of Elements](/heritage/born-of-elements-tian-xia-character-guide-heritage-heritage-414) heritage, or [Born of Vegetation](/heritage/born-of-vegetation-tian-xia-character-guide-heritage-heritage-416) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -4647,7 +4647,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Cultivator Dedication",
+      "prerequisites": "[Cultivator Dedication](/feat/cultivator-dedication-tian-xia-character-guide-feat-feat-7085)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -4695,7 +4695,7 @@
       "traits": [
         "kobold"
       ],
-      "prerequisites": "Expert in Crafting; Heavenscribe Kobold heritage",
+      "prerequisites": "Expert in [Crafting](/rule/crafting-skill-player-core); [Heavenscribe Kobold](/heritage/heavenscribe-kobold-tian-xia-character-guide-heritage-heritage-373) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -4743,7 +4743,7 @@
       "traits": [
         "yaoguai"
       ],
-      "prerequisites": "Signature Weapon",
+      "prerequisites": "[Signature Weapon](/feat/signature-weapon-tian-xia-character-guide-feat-feat-7001)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -4784,7 +4784,7 @@
     "systemVersion": "1.2.10",
     "name": "Inherit the Dreaming Heirloom",
     "slug": "inherit-the-dreaming-heirloom-tian-xia-character-guide-feat-feat-6951",
-    "descr": "---\n\nWhether you always carried it or perhaps only recently inherited, you have a pusaka— an heirloom containing a spirit who you communicate with in your dreams. Choose one item of light Bulk to be your pusaka. It becomes a magic item that has the [occult](/trait/occult) trait. As long as you sleep with this item in reach and spend 10 minutes during your daily preparations pampering the spirit within, you can Activate the pusaka that day.\n\n**Activate—Ancestral Recollection** **Single Action** ([concentrate](/trait/concentrate)) **Frequency** once per day; **Effect** The spirit within the pusaka advises you on a subject they knew in life. When you gain this feat, select one Lore skill about a profession and one about a type of environment, such as Accounting Lore and Forest Lore. When you Activate the pusaka, you attempt to Recall Knowledge using one of these skills (you become temporarily trained in these skills for this check). Once you make your choice of Lore skills, they can’t be changed.\n\n**Activate—Guide My Dreams** **Two Actions** (concentrate) **Effect** You ask the spirit within the pusaka to show you the way. You cast [_guidance_](/spell/guidance-player-core) as an occult cantrip. A cantrip is heightened to a spell rank equal to half your level rounded up.\n\n## Inherit the Dreaming Heirloom leads to...\n\n[Rouse the Dreaming Relic](/feat/rouse-the-dreaming-relic-tian-xia-character-guide-feat-feat-6959), [Sever the Dreaming Shadow](/feat/sever-the-dreaming-shadow-tian-xia-character-guide-feat-feat-6966)",
+    "descr": "---\n\nWhether you always carried it or perhaps only recently inherited, you have a pusaka— an heirloom containing a spirit who you communicate with in your dreams. Choose one item of light Bulk to be your pusaka. It becomes a magic item that has the [occult](/trait/occult) trait. As long as you sleep with this item in reach and spend 10 minutes during your daily preparations pampering the spirit within, you can Activate the pusaka that day.\n\n**Activate—Ancestral Recollection** **Single Action** ([concentrate](/trait/concentrate)) **Frequency** once per day; **Effect** The spirit within the pusaka advises you on a subject they knew in life. When you gain this feat, select one Lore skill about a profession and one about a type of environment, such as Accounting [Lore](/rule/lore-skill-player-core) and Forest Lore. When you Activate the pusaka, you attempt to Recall Knowledge using one of these skills (you become temporarily trained in these skills for this check). Once you make your choice of Lore skills, they can’t be changed.\n\n**Activate—Guide My Dreams** **Two Actions** (concentrate) **Effect** You ask the spirit within the pusaka to show you the way. You cast [_guidance_](/spell/guidance-player-core) as an occult cantrip. A cantrip is heightened to a spell rank equal to half your level rounded up.\n\n## Inherit the Dreaming Heirloom leads to...\n\n[Rouse the Dreaming Relic](/feat/rouse-the-dreaming-relic-tian-xia-character-guide-feat-feat-6959), [Sever the Dreaming Shadow](/feat/sever-the-dreaming-shadow-tian-xia-character-guide-feat-feat-6966)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -4887,7 +4887,7 @@
       "traits": [
         "poppet"
       ],
-      "prerequisites": "Tsukumogami Poppet heritage; you have a metal or ceramic body",
+      "prerequisites": "[Tsukumogami Poppet](/heritage/tsukumogami-poppet-tian-xia-character-guide-heritage-heritage-383) heritage; you have a metal or ceramic body",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -5044,7 +5044,7 @@
       "traits": [
         "kobold"
       ],
-      "prerequisites": "Mightyfall Kobold heritage",
+      "prerequisites": "[Mightyfall Kobold](/heritage/mightyfall-kobold-tian-xia-character-guide-heritage-heritage-374) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -5085,14 +5085,14 @@
     "systemVersion": "1.2.10",
     "name": "Kin Hunter",
     "slug": "kin-hunter-tian-xia-character-guide-feat-feat-7000",
-    "descr": "**Prerequisites**\n[Yaoguai Historian](/feat/yaoguai-historian-tian-xia-character-guide-feat-feat-6995)\n\n---\n\nYou’re adept at combating other supernatural creatures. When you succeed at a [Recall Knowledge](/action/recall-knowledge-player-core) check using Occultism or Yaoguai Lore, you gain a +1 circumstance bonus to damage with weapons and unarmed attacks against that creature and all creatures of the exact same type for the next minute. If your attack would deal more than one weapon die of damage (as is common at higher levels than 1st), the bonus is equal to the number of weapon dice or unarmed attack dice. Additionally, you gain a +1 circumstance bonus to saving throws against their abilities for the next minute. For example, if you’re facing three jiang-shi, you would gain these bonuses against all three of them.",
+    "descr": "**Prerequisites**\n[Yaoguai Historian](/feat/yaoguai-historian-tian-xia-character-guide-feat-feat-6995)\n\n---\n\nYou’re adept at combating other supernatural creatures. When you succeed at a [Recall Knowledge](/action/recall-knowledge-player-core) check using [Occultism](/rule/occultism-skill-player-core) or Yaoguai [Lore](/rule/lore-skill-player-core), you gain a +1 circumstance bonus to damage with weapons and unarmed attacks against that creature and all creatures of the exact same type for the next minute. If your attack would deal more than one weapon die of damage (as is common at higher levels than 1st), the bonus is equal to the number of weapon dice or unarmed attack dice. Additionally, you gain a +1 circumstance bonus to saving throws against their abilities for the next minute. For example, if you’re facing three jiang-shi, you would gain these bonuses against all three of them.",
     "data": {
       "level": 5,
       "rarity": "common",
       "traits": [
         "yaoguai"
       ],
-      "prerequisites": "Yaoguai Historian",
+      "prerequisites": "[Yaoguai Historian](/feat/yaoguai-historian-tian-xia-character-guide-feat-feat-6995)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -5201,7 +5201,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Marshal Dedication; Strategist Stance",
+      "prerequisites": "[Marshal Dedication](/feat/marshal-dedication-player-core-2); [Strategist Stance](/feat/strategist-stance-tian-xia-character-guide-feat-feat-7016)",
       "frequency": "",
       "requirements": "Strategist Stance",
       "trigger": "",
@@ -5291,7 +5291,7 @@
     "systemVersion": "1.2.10",
     "name": "Larger than Life (Kitsune)",
     "slug": "larger-than-life-kitsune-tian-xia-character-guide-feat-feat-6884",
-    "descr": "**Prerequisites**\nShifting Faces\n\n---\n\nWhen you [Change Shape](/action/change-shape-monster-core), you can assume the form of a creature that’s Large or Huge in size. In addition to your increased space, you gain a +1 circumstance bonus to Intimidation checks.",
+    "descr": "**Prerequisites**\nShifting Faces\n\n---\n\nWhen you [Change Shape](/action/change-shape-monster-core), you can assume the form of a creature that’s Large or Huge in size. In addition to your increased space, you gain a +1 circumstance bonus to [Intimidation](/rule/intimidation-skill-player-core) checks.",
     "data": {
       "level": 13,
       "rarity": "common",
@@ -5339,7 +5339,7 @@
     "systemVersion": "1.2.10",
     "name": "Leaf Transformation",
     "slug": "leaf-transformation-tian-xia-character-guide-feat-feat-6937",
-    "descr": "---\n\nYou know how to run an enterprise that others would never be able to get off the ground—some say it’s your savvy acumen or jovial manner, but you know it’s because you can cut costs by transforming leaves into money. You can use Deception to [Earn Income](/rule/earn-income-rules-2635), and you gain a +1 status bonus to your check if you do so. The illusion doesn’t hold long, though! The GM rolls a secret d20; that many hours after concluding your check, the money transforms back, likely inviting consequences depending on how far the bills traveled from you in the time they were transformed.",
+    "descr": "---\n\nYou know how to run an enterprise that others would never be able to get off the ground—some say it’s your savvy acumen or jovial manner, but you know it’s because you can cut costs by transforming leaves into money. You can use [Deception](/rule/deception-skill-player-core) to [Earn Income](/rule/earn-income-rules-2635), and you gain a +1 status bonus to your check if you do so. The illusion doesn’t hold long, though! The GM rolls a secret d20; that many hours after concluding your check, the money transforms back, likely inviting consequences depending on how far the bills traveled from you in the time they were transformed.",
     "data": {
       "level": 5,
       "rarity": "uncommon",
@@ -5400,7 +5400,7 @@
       "traits": [
         "yaoguai"
       ],
-      "prerequisites": "Unleash Yaoguai Might",
+      "prerequisites": "[Unleash Yaoguai Might](/feat/unleash-yaoguai-might-tian-xia-character-guide-feat-feat-7005)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -5559,7 +5559,7 @@
         "electricity",
         "manipulate"
       ],
-      "prerequisites": "Familiar Sage Dedication",
+      "prerequisites": "[Familiar Sage Dedication](/feat/familiar-sage-dedication-tian-xia-character-guide-feat-feat-7095)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -5619,7 +5619,7 @@
         "electricity",
         "magical"
       ],
-      "prerequisites": "Familiar Sage Dedication; Lightning Rings' Intervention",
+      "prerequisites": "[Familiar Sage Dedication](/feat/familiar-sage-dedication-tian-xia-character-guide-feat-feat-7095); [Lightning Rings' Intervention](/feat/lightning-rings-intervention-tian-xia-character-guide-feat-feat-7101)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -5677,7 +5677,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Immortal Lightness",
+      "prerequisites": "[Immortal Lightness](/feat/immortal-lightness-tian-xia-character-guide-feat-feat-7086)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -5725,7 +5725,7 @@
       "traits": [
         "poppet"
       ],
-      "prerequisites": "Tsukumogami Poppet heritage",
+      "prerequisites": "[Tsukumogami Poppet](/heritage/tsukumogami-poppet-tian-xia-character-guide-heritage-heritage-383) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -5773,7 +5773,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Starlit Sentinel Dedication",
+      "prerequisites": "[Starlit Sentinel Dedication](/feat/starlit-sentinel-dedication-tian-xia-character-guide-feat-feat-7033)",
       "frequency": "",
       "requirements": "You’re in your sentinel form.",
       "trigger": "",
@@ -5822,7 +5822,7 @@
       "traits": [
         "tanuki"
       ],
-      "prerequisites": "Everyday Form",
+      "prerequisites": "[Everyday Form](/feat/everyday-form-tian-xia-character-guide-feat-feat-6930)",
       "frequency": "three times per day",
       "requirements": "",
       "trigger": "",
@@ -5918,7 +5918,7 @@
       "traits": [
         "samsaran"
       ],
-      "prerequisites": "Memory of Skill",
+      "prerequisites": "[Memory of Skill](/feat/memory-of-skill-tian-xia-character-guide-feat-feat-6906)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -6111,7 +6111,7 @@
       "traits": [
         "monk"
       ],
-      "prerequisites": "Rushing Goat Stance",
+      "prerequisites": "[Rushing Goat Stance](/feat/rushing-goat-stance-tian-xia-character-guide-feat-feat-7106)",
       "frequency": "",
       "requirements": "You’re in Rushing Goat Stance.",
       "trigger": "",
@@ -6161,7 +6161,7 @@
         "lizardfolk",
         "primal"
       ],
-      "prerequisites": "Bakuwa Lizardfolk heritage",
+      "prerequisites": "[Bakuwa Lizardfolk](/heritage/bakuwa-lizardfolk-tian-xia-character-guide-heritage-heritage-377) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -6215,7 +6215,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Wandering Chef Dedication",
+      "prerequisites": "[Wandering Chef Dedication](/feat/wandering-chef-dedication-tian-xia-character-guide-feat-feat-7053)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -6413,7 +6413,7 @@
       "traits": [
         "poppet"
       ],
-      "prerequisites": "Tsukumogami Poppet heritage",
+      "prerequisites": "[Tsukumogami Poppet](/heritage/tsukumogami-poppet-tian-xia-character-guide-heritage-heritage-383) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -6690,7 +6690,7 @@
     "systemVersion": "1.2.10",
     "name": "Oni Form",
     "slug": "oni-form-tian-xia-character-guide-feat-feat-6835",
-    "descr": "**Frequency**\nonce per 10 minutes\n\n---\n\nYour horns flash briefly as you grow in size and ferocity. Your size increases to Large, and you’re [clumsy](/condition/clumsy-player-core) 1. This doesn’t change your Speed, reach, or other statistics except as noted here. Your worn equipment automatically resizes to suit your new form, though it immediately returns to its original size if it leaves your possession. This form is the same age and body type as your true form and has roughly analogous physical traits, such as hair color. Using Oni Form counts as creating a disguise for the [Impersonate](/action/impersonate-player-core) use of Deception. You can [Sustain](/action/sustain-player-core) your Oni Form for up to 10 minutes, though you must then spend at least 10 minutes in your natural form before using Oni Form again.\n\n## Oni Form leads to...\n\n[Greater Transformation](/feat/greater-transformation-tian-xia-character-guide-feat-feat-7118)",
+    "descr": "**Frequency**\nonce per 10 minutes\n\n---\n\nYour horns flash briefly as you grow in size and ferocity. Your size increases to Large, and you’re [clumsy](/condition/clumsy-player-core) 1. This doesn’t change your Speed, reach, or other statistics except as noted here. Your worn equipment automatically resizes to suit your new form, though it immediately returns to its original size if it leaves your possession. This form is the same age and body type as your true form and has roughly analogous physical traits, such as hair color. Using Oni Form counts as creating a disguise for the [Impersonate](/action/impersonate-player-core) use of [Deception](/rule/deception-skill-player-core). You can [Sustain](/action/sustain-player-core) your Oni Form for up to 10 minutes, though you must then spend at least 10 minutes in your natural form before using Oni Form again.\n\n## Oni Form leads to...\n\n[Greater Transformation](/feat/greater-transformation-tian-xia-character-guide-feat-feat-7118)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -6902,14 +6902,14 @@
     "systemVersion": "1.2.10",
     "name": "Packed with Flavor",
     "slug": "packed-with-flavor-tian-xia-character-guide-feat-feat-7058",
-    "descr": "**Archetype** [Wandering Chef](/archetype/wandering-chef-tian-xia-character-guide-archetype-archetype-277)\n\n**Prerequisites**\n[Wandering Chef Dedication](/feat/wandering-chef-dedication-tian-xia-character-guide-feat-feat-7053); Expert in Crafting or Cooking Lore\n\n---\n\nEdible morsels you create are particularly potent and bursting with flavor. When you [Craft](/action/craft-player-core) [alchemical food](/rule/alchemical-foods-rules-1905) or magical morsels that allow a saving throw, or that grants an ability that allows a saving throw, you can change its DC to your class DC or spell DC, whichever is higher. When a creature consumes alchemical food, magical morsels, or potions made by you, it also gains 5 temporary Hit Points that last for 1 hour. If you’re a master in Crafting, it gains 10 temporary Hit Points instead.",
+    "descr": "**Archetype** [Wandering Chef](/archetype/wandering-chef-tian-xia-character-guide-archetype-archetype-277)\n\n**Prerequisites**\n[Wandering Chef Dedication](/feat/wandering-chef-dedication-tian-xia-character-guide-feat-feat-7053); Expert in [Crafting](/rule/crafting-skill-player-core) or Cooking Lore\n\n---\n\nEdible morsels you create are particularly potent and bursting with flavor. When you [Craft](/action/craft-player-core) [alchemical food](/rule/alchemical-foods-rules-1905) or magical morsels that allow a saving throw, or that grants an ability that allows a saving throw, you can change its DC to your class DC or spell DC, whichever is higher. When a creature consumes alchemical food, magical morsels, or potions made by you, it also gains 5 temporary Hit Points that last for 1 hour. If you’re a master in Crafting, it gains 10 temporary Hit Points instead.",
     "data": {
       "level": 12,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Wandering Chef Dedication; Expert in Crafting or Cooking Lore",
+      "prerequisites": "[Wandering Chef Dedication](/feat/wandering-chef-dedication-tian-xia-character-guide-feat-feat-7053); Expert in [Crafting](/rule/crafting-skill-player-core) or Cooking Lore",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -7077,7 +7077,7 @@
     "systemVersion": "1.2.10",
     "name": "Perfected Gamtu",
     "slug": "perfected-gamtu-tian-xia-character-guide-feat-feat-6832",
-    "descr": "**Prerequisites**\n[Glorious Gamtu](/feat/glorious-gamtu-tian-xia-character-guide-feat-feat-6828)\n\n---\n\nYour hat embodies the illusory grandeur of a master dokkaebi. Your gamtu now grants its wearer a +1 item bonus to Stealth checks when worn, and its Hat Trick activation can grant your choice of 2nd-rank [_invisibility_](/spell/invisibility-player-core) or 6th-rank _invisibility_.\n\nIn addition, the gamtu can be removed while Hat Trick is activated. Doing so removes the effects of invisibility from the original wearer, but the spell doesn’t end. Instead, the effect continues to elapse; if another creature puts the gamtu on, they’re immediately affected by _invisibility_, which lasts for the remaining duration of Hat Trick.",
+    "descr": "**Prerequisites**\n[Glorious Gamtu](/feat/glorious-gamtu-tian-xia-character-guide-feat-feat-6828)\n\n---\n\nYour hat embodies the illusory grandeur of a master dokkaebi. Your gamtu now grants its wearer a +1 item bonus to [Stealth](/rule/stealth-skill-player-core) checks when worn, and its Hat Trick activation can grant your choice of 2nd-rank [_invisibility_](/spell/invisibility-player-core) or 6th-rank _invisibility_.\n\nIn addition, the gamtu can be removed while Hat Trick is activated. Doing so removes the effects of invisibility from the original wearer, but the spell doesn’t end. Instead, the effect continues to elapse; if another creature puts the gamtu on, they’re immediately affected by _invisibility_, which lasts for the remaining duration of Hat Trick.",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -7085,7 +7085,7 @@
         "goblin",
         "occult"
       ],
-      "prerequisites": "Glorious Gamtu",
+      "prerequisites": "[Glorious Gamtu](/feat/glorious-gamtu-tian-xia-character-guide-feat-feat-6828)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -7186,7 +7186,7 @@
       "traits": [
         "goblin"
       ],
-      "prerequisites": "Phantom Visage",
+      "prerequisites": "[Phantom Visage](/feat/phantom-visage-tian-xia-character-guide-feat-feat-6825)",
       "frequency": "once per day",
       "requirements": "",
       "trigger": "",
@@ -7237,7 +7237,7 @@
         "occult",
         "visual"
       ],
-      "prerequisites": "Dokkaebi Goblin heritage",
+      "prerequisites": "[Dokkaebi Goblin](/heritage/dokkaebi-goblin-tian-xia-character-guide-heritage-heritage-370) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -7294,7 +7294,7 @@
     "systemVersion": "1.2.10",
     "name": "Phoenix's Flight",
     "slug": "phoenix-s-flight-tian-xia-character-guide-feat-feat-7105",
-    "descr": "**Archetype** [Familiar Sage](/archetype/familiar-sage-tian-xia-character-guide-archetype-archetype-279)\n\n**Prerequisites**\n[Familiar Sage Dedication](/feat/familiar-sage-dedication-tian-xia-character-guide-feat-feat-7095)\n\n**Requirements**\nYou're adjacent to or sharing the same space as your familiar.\n\n---\n\nYou and your familiar learn the secrets of elemental fire, allowing you to merge together to become a legendary creature—a phoenix. You can cast monstrosity form as an innate [occult](/trait/occult) spell once per day, except you can transform only into a phoenix, and your familiar must be adjacent to you before you [Cast the Spell](/action/cast-a-spell-player-core). When you Cast the Spell, your familiar merges into your form. While transformed, you gain the Blazing Conflagration action.\n\n**Activate** **Three Actions** Blazing Conflagration; **Requirements** You’re transformed into phoenix form by the [monstrosity form](/spell/monstrosity-form-player-core) spell granted by this feat; **Effect** ([fire](/trait/fire), [healing](/trait/healing), [light](/trait/light), [visual](/trait/visual)) You dismiss phoenix form while a fiery corona erupts from you as searing light. Each creature in a 10-foot [burst](/rule/burst-rules-2385) takes 16d6 fire damage with a basic Fortitude save against your [spell DC](/rule/spell-dc-rules-2293); creatures that critically fail are [blinded](/condition/blinded-player-core) for 1 round. You gain 8d6 [temporary Hit Points](/rule/temporary-hit-points-rules-2321). At 18th level and again at 20th level, the burst deals an additional 2d6 fire damage, and you gain an additional 1d6 temporary Hit Points.",
+    "descr": "**Archetype** [Familiar Sage](/archetype/familiar-sage-tian-xia-character-guide-archetype-archetype-279)\n\n**Prerequisites**\n[Familiar Sage Dedication](/feat/familiar-sage-dedication-tian-xia-character-guide-feat-feat-7095)\n\n**Requirements**\nYou're adjacent to or sharing the same space as your familiar.\n\n---\n\nYou and your familiar learn the secrets of elemental fire, allowing you to merge together to become a legendary creature—a [phoenix](/creature/phoenix-monster-core). You can cast monstrosity form as an innate [occult](/trait/occult) spell once per day, except you can transform only into a phoenix, and your familiar must be adjacent to you before you [Cast the Spell](/action/cast-a-spell-player-core). When you Cast the Spell, your familiar merges into your form. While transformed, you gain the Blazing Conflagration action.\n\n**Activate** **Three Actions** Blazing Conflagration; **Requirements** You’re transformed into phoenix form by the [monstrosity form](/spell/monstrosity-form-player-core) spell granted by this feat; **Effect** ([fire](/trait/fire), [healing](/trait/healing), [light](/trait/light), [visual](/trait/visual)) You dismiss phoenix form while a fiery corona erupts from you as searing light. Each creature in a 10-foot [burst](/rule/burst-rules-2385) takes 16d6 fire damage with a basic Fortitude save against your [spell DC](/rule/spell-dc-rules-2293); creatures that critically fail are [blinded](/condition/blinded-player-core) for 1 round. You gain 8d6 [temporary Hit Points](/rule/temporary-hit-points-rules-2321). At 18th level and again at 20th level, the burst deals an additional 2d6 fire damage, and you gain an additional 1d6 temporary Hit Points.",
     "data": {
       "level": 16,
       "rarity": "common",
@@ -7304,7 +7304,7 @@
         "magical",
         "polymorph"
       ],
-      "prerequisites": "Familiar Sage Dedication",
+      "prerequisites": "[Familiar Sage Dedication](/feat/familiar-sage-dedication-tian-xia-character-guide-feat-feat-7095)",
       "frequency": "",
       "requirements": "You're adjacent to or sharing the same space as your familiar.",
       "trigger": "",
@@ -7421,7 +7421,7 @@
     "systemVersion": "1.2.10",
     "name": "Ponpoko",
     "slug": "ponpoko-tian-xia-character-guide-feat-feat-6938",
-    "descr": "---\n\nNo true tanuki would ever be caught without a musical instrument to play under the full moon. You can attempt Performance checks and cast spells by drumming on your belly; this requires that you have at least one hand free, and like playing an instrument, it grants the [Perform](/action/perform-player-core) action the [auditory](/trait/auditory) and [manipulate](/trait/manipulate) traits. When [Casting a Spell](/action/cast-a-spell-player-core), your gestures can include drumming your belly. If you do, any attempt to recognize a spell cast this way gains a -2 circumstance penalty.",
+    "descr": "---\n\nNo true tanuki would ever be caught without a musical instrument to play under the full moon. You can attempt [Performance](/rule/performance-skill-player-core) checks and cast spells by drumming on your belly; this requires that you have at least one hand free, and like playing an instrument, it grants the [Perform](/action/perform-player-core) action the [auditory](/trait/auditory) and [manipulate](/trait/manipulate) traits. When [Casting a Spell](/action/cast-a-spell-player-core), your gestures can include drumming your belly. If you do, any attempt to recognize a spell cast this way gains a -2 circumstance penalty.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -7579,7 +7579,7 @@
     "systemVersion": "1.2.10",
     "name": "Refined Motion in Darkness",
     "slug": "refined-motion-in-darkness-tian-xia-character-guide-feat-feat-6952",
-    "descr": "---\n\nYou can move 5 feet farther when you take the [Sneak](/action/sneak-player-core) action, up to your Speed. In addition, as long as you continue to use Sneak actions and succeed at your Stealth check, you don’t become observed if you end a Sneak action in dim light or darkness, as long as you have [cover](/rule/cover-rules-2372) or greater cover or are [concealed](/condition/concealed-player-core) at the end of your turn.",
+    "descr": "---\n\nYou can move 5 feet farther when you take the [Sneak](/action/sneak-player-core) action, up to your Speed. In addition, as long as you continue to use Sneak actions and succeed at your [Stealth](/rule/stealth-skill-player-core) check, you don’t become observed if you end a Sneak action in dim light or darkness, as long as you have [cover](/rule/cover-rules-2372) or greater cover or are [concealed](/condition/concealed-player-core) at the end of your turn.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -7627,14 +7627,14 @@
     "systemVersion": "1.2.10",
     "name": "Regional Specialty",
     "slug": "regional-specialty-tian-xia-character-guide-feat-feat-7060",
-    "descr": "**Archetype** [Wandering Chef](/archetype/wandering-chef-tian-xia-character-guide-archetype-archetype-277)\n\n**Prerequisites**\n[Morning Side Dishes](/feat/morning-side-dishes-tian-xia-character-guide-feat-feat-7054)\n\n---\n\nYou can create dishes that reflect the food sources endemic to your environment and medicinal food techniques utilizing the cycle of the five elements. When you create alchemical food from Morning Side Dishes during your daily preparations, you can add one elemental benefit of your choice to each of the items. This benefit comes in addition to any other effect of consuming the item. Each element has an immediate benefit and a +3 item bonus to certain saves that lasts for 1 hour after the food is consumed. The item bonus increases to +4 if the alchemical item is 18th level or higher.\n\n- **Wood** Remove one source of persistent bleed. For 1 hour, gain a +3 item bonus to saves against [disease](/trait/disease) and [poison](/trait/poison) effects.\n- **Fire** Reduce the [clumsy](/condition/clumsy-player-core) condition by 1. For 1 hour, gain a +3 item bonus to saves against being [doomed](/condition/doomed-player-core) or [frightened](/condition/frightened-player-core)\n- **Earth** Reduce the [drained](/condition/drained-player-core) condition by 1. For 1 hour, gain a +3 item bonus to saves against being [enfeebled](/condition/enfeebled-player-core).\n- **Metal** Reduce the [stupefied](/condition/stupefied-player-core) condition by 1. For 1 hour, gain a +3 item bonus to saves against being stupefied.\n- **Water** Reduce the frightened condition by 2. For 1 hour, gain a +3 item bonus to saves against [deafened](/condition/deafened-player-core) or drained.",
+    "descr": "**Archetype** [Wandering Chef](/archetype/wandering-chef-tian-xia-character-guide-archetype-archetype-277)\n\n**Prerequisites**\n[Morning Side Dishes](/feat/morning-side-dishes-tian-xia-character-guide-feat-feat-7054)\n\n---\n\nYou can create dishes that reflect the food sources endemic to your environment and medicinal food techniques utilizing the cycle of the five elements. When you create alchemical food from Morning Side Dishes during your daily preparations, you can add one elemental benefit of your choice to each of the items. This benefit comes in addition to any other effect of consuming the item. Each element has an immediate benefit and a +3 item bonus to certain saves that lasts for 1 hour after the food is consumed. The item bonus increases to +4 if the alchemical item is 18th level or higher.\n\n- **Wood** Remove one source of [persistent bleed](/condition/persistent-damage-player-core). For 1 hour, gain a +3 item bonus to saves against [disease](/trait/disease) and [poison](/trait/poison) effects.\n- **Fire** Reduce the [clumsy](/condition/clumsy-player-core) condition by 1. For 1 hour, gain a +3 item bonus to saves against being [doomed](/condition/doomed-player-core) or [frightened](/condition/frightened-player-core)\n- **Earth** Reduce the [drained](/condition/drained-player-core) condition by 1. For 1 hour, gain a +3 item bonus to saves against being [enfeebled](/condition/enfeebled-player-core).\n- **Metal** Reduce the [stupefied](/condition/stupefied-player-core) condition by 1. For 1 hour, gain a +3 item bonus to saves against being stupefied.\n- **Water** Reduce the frightened condition by 2. For 1 hour, gain a +3 item bonus to saves against [deafened](/condition/deafened-player-core) or drained.",
     "data": {
       "level": 14,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Morning Side Dishes",
+      "prerequisites": "[Morning Side Dishes](/feat/morning-side-dishes-tian-xia-character-guide-feat-feat-7054)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -7887,7 +7887,7 @@
       "traits": [
         "lizardfolk"
       ],
-      "prerequisites": "Makari Lizardfolk heritage",
+      "prerequisites": "[Makari Lizardfolk](/heritage/makari-lizardfolk-tian-xia-character-guide-heritage-heritage-378) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -7935,7 +7935,7 @@
       "traits": [
         "tanuki"
       ],
-      "prerequisites": "Teakettle Form",
+      "prerequisites": "[Teakettle Form](/feat/teakettle-form-tian-xia-character-guide-feat-feat-6934)",
       "frequency": "",
       "requirements": "",
       "trigger": "You Drop Prone or othwerwise become prone",
@@ -7984,7 +7984,7 @@
       "traits": [
         "wayang"
       ],
-      "prerequisites": "Inherit the Dreaming Heirloom",
+      "prerequisites": "[Inherit the Dreaming Heirloom](/feat/inherit-the-dreaming-heirloom-tian-xia-character-guide-feat-feat-6951)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -8080,7 +8080,7 @@
     "systemVersion": "1.2.10",
     "name": "Sage of Scattered Leaves",
     "slug": "sage-of-scattered-leaves-tian-xia-character-guide-feat-feat-6972",
-    "descr": "---\n\nThe epics of your people’s tragic yet proud history blaze like burning leaves in the forests of ancestral memory. You gain the trained proficiency rank in Nature and Religion. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Yaksha Lore.",
+    "descr": "---\n\nThe epics of your people’s tragic yet proud history blaze like burning leaves in the forests of ancestral memory. You gain the trained proficiency rank in [Nature](/rule/nature-skill-player-core) and [Religion](/rule/religion-skill-player-core). If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Yaksha Lore.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -8128,7 +8128,7 @@
     "systemVersion": "1.2.10",
     "name": "Samsaran Lore",
     "slug": "samsaran-lore-tian-xia-character-guide-feat-feat-6898",
-    "descr": "---\n\nYou have untold ages of knowledge beneath your belt, focused on the pursuit of enlightenment. You gain the trained proficiency rank in Religion and Society. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Samsaran Lore.",
+    "descr": "---\n\nYou have untold ages of knowledge beneath your belt, focused on the pursuit of enlightenment. You gain the trained proficiency rank in [Religion](/rule/religion-skill-player-core) and [Society](/rule/society-skill-player-core). If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Samsaran Lore.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -8224,7 +8224,7 @@
     "systemVersion": "1.2.10",
     "name": "Sarangay Lore",
     "slug": "sarangay-lore-tian-xia-character-guide-feat-feat-6915",
-    "descr": "---\n\nYou listened carefully to the tales passed down among your community. You gain the trained proficiency rank in Nature and Survival. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Sarangay Lore.",
+    "descr": "---\n\nYou listened carefully to the tales passed down among your community. You gain the trained proficiency rank in [Nature](/rule/nature-skill-player-core) and [Survival](/rule/survival-skill-player-core). If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Sarangay Lore.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -8279,7 +8279,7 @@
       "traits": [
         "gnome"
       ],
-      "prerequisites": "Kijimuna Gnome heritage",
+      "prerequisites": "[Kijimuna Gnome](/heritage/kijimuna-gnome-tian-xia-character-guide-heritage-heritage-372) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -8327,7 +8327,7 @@
       "traits": [
         "monk"
       ],
-      "prerequisites": "Twisting Petal Stance;",
+      "prerequisites": "[Twisting Petal Stance](/feat/twisting-petal-stance-tian-xia-character-guide-feat-feat-7107);",
       "frequency": "",
       "requirements": "You’re in Twisting Petal Stance.",
       "trigger": "An enemy within your reach targets you with a melee attack, and you're aware of the attack.",
@@ -8417,7 +8417,7 @@
     "systemVersion": "1.2.10",
     "name": "Seal of the Golden Dragon",
     "slug": "seal-of-the-golden-dragon-tian-xia-character-guide-feat-feat-7102",
-    "descr": "**Archetype** [Familiar Sage](/archetype/familiar-sage-tian-xia-character-guide-archetype-archetype-279)\n\n**Prerequisites**\n[Familiar Sage Dedication](/feat/familiar-sage-dedication-tian-xia-character-guide-feat-feat-7095); [Golden Dragon's Bounty](/feat/golden-dragon-s-bounty-tian-xia-character-guide-feat-feat-7100)\n\n**Trigger**\nYou would take [acid](/trait/acid), [cold](/trait/cold), [electricity](/trait/electricity), [poison](/trait/poison), [fire](/trait/fire), or [sonic](/trait/sonic) damage.\n\n**Requirements**\nYour familiar has the resistance ability and is adjacent to you.\n\n---\n\nYour familiar coils around you, protecting you with its magical resistance. You gain the benefits of your familiar’s resistance ability until the start of your next turn. If your familiar has any upgrades to this ability, such as major resistance, you gain them as well. Once per day, if your familiar’s resistance is a different damage type, your familiar’s resistance ability changes to the appropriate type. If you already have resistance of the same type, choose the higher of the two.",
+    "descr": "**Archetype** [Familiar Sage](/archetype/familiar-sage-tian-xia-character-guide-archetype-archetype-279)\n\n**Prerequisites**\n[Familiar Sage Dedication](/feat/familiar-sage-dedication-tian-xia-character-guide-feat-feat-7095); [Golden Dragon's Bounty](/feat/golden-dragon-s-bounty-tian-xia-character-guide-feat-feat-7100)\n\n**Trigger**\nYou would take [acid](/trait/acid), [cold](/trait/cold), [electricity](/trait/electricity), [poison](/trait/poison), [fire](/trait/fire), or [sonic](/trait/sonic) damage.\n\n**Requirements**\nYour familiar has the resistance ability and is adjacent to you.\n\n---\n\nYour familiar coils around you, protecting you with its magical resistance. You gain the benefits of your familiar’s [resistance](/rule/resistance-rules-2318) ability until the start of your next turn. If your familiar has any upgrades to this ability, such as major resistance, you gain them as well. Once per day, if your familiar’s resistance is a different damage type, your familiar’s resistance ability changes to the appropriate type. If you already have resistance of the same type, choose the higher of the two.",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -8425,7 +8425,7 @@
         "archetype",
         "magical"
       ],
-      "prerequisites": "Familiar Sage Dedication; Golden Dragon's Bounty",
+      "prerequisites": "[Familiar Sage Dedication](/feat/familiar-sage-dedication-tian-xia-character-guide-feat-feat-7095); [Golden Dragon's Bounty](/feat/golden-dragon-s-bounty-tian-xia-character-guide-feat-feat-7100)",
       "frequency": "",
       "requirements": "Your familiar has the resistance ability and is adjacent to you.",
       "trigger": "You would take acid, cold, electricity, poison, fire, or sonic damage.",
@@ -8527,7 +8527,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Starlit Sentinel Dedication",
+      "prerequisites": "[Starlit Sentinel Dedication](/feat/starlit-sentinel-dedication-tian-xia-character-guide-feat-feat-7033)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -8568,14 +8568,14 @@
     "systemVersion": "1.2.10",
     "name": "Seven Changes Performance",
     "slug": "seven-changes-performance-tian-xia-character-guide-feat-feat-6879",
-    "descr": "**Prerequisites**\nTrained in Performance\n\n---\n\nWhile kitsune are known for their magical [illusion](/trait/illusion) powers, you’re skilled at stage magic, especially costuming and quick changes. You gain the [Quick Disguise](/feat/quick-disguise-player-core) feat. You can use Performance in place of Deception for the purposes of [Impersonating](/action/impersonate-player-core) someone.",
+    "descr": "**Prerequisites**\nTrained in [Performance](/rule/performance-skill-player-core)\n\n---\n\nWhile kitsune are known for their magical [illusion](/trait/illusion) powers, you’re skilled at stage magic, especially costuming and quick changes. You gain the [Quick Disguise](/feat/quick-disguise-player-core) feat. You can use Performance in place of [Deception](/rule/deception-skill-player-core) for the purposes of [Impersonating](/action/impersonate-player-core) someone.",
     "data": {
       "level": 1,
       "rarity": "common",
       "traits": [
         "kitsune"
       ],
-      "prerequisites": "Trained in Performance",
+      "prerequisites": "Trained in [Performance](/rule/performance-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -8623,7 +8623,7 @@
       "traits": [
         "wayang"
       ],
-      "prerequisites": "Inherit the Dreaming Heirloom",
+      "prerequisites": "[Inherit the Dreaming Heirloom](/feat/inherit-the-dreaming-heirloom-tian-xia-character-guide-feat-feat-6951)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -8713,7 +8713,7 @@
     "systemVersion": "1.2.10",
     "name": "Shadowplay",
     "slug": "shadowplay-tian-xia-character-guide-feat-feat-6956",
-    "descr": "**Requirements**\nYour last action was a melee [Strike](/action/strike-player-core) that damaged your opponent.\n\n---\n\nAs your blow lands, you detach from your shadow to get the drop on your enemy. You attempt to [Tumble Through](/action/tumble-through-player-core) the opponent’s space, with a +2 circumstance bonus to the Acrobatics check. If you succeed, your shadow rises up from the ground, [flanking](/rule/flanking-rules-2375) your opponent until the beginning of your next turn.",
+    "descr": "**Requirements**\nYour last action was a melee [Strike](/action/strike-player-core) that damaged your opponent.\n\n---\n\nAs your blow lands, you detach from your shadow to get the drop on your enemy. You attempt to [Tumble Through](/action/tumble-through-player-core) the opponent’s space, with a +2 circumstance bonus to the [Acrobatics](/rule/acrobatics-skill-player-core) check. If you succeed, your shadow rises up from the ground, [flanking](/rule/flanking-rules-2375) your opponent until the beginning of your next turn.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -8931,7 +8931,7 @@
       "traits": [
         "sarangay"
       ],
-      "prerequisites": "New Moon Sarangay heritage",
+      "prerequisites": "[New Moon Sarangay](/heritage/new-moon-sarangay-tian-xia-character-guide-heritage-heritage-393) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -8979,7 +8979,7 @@
       "traits": [
         "poppet"
       ],
-      "prerequisites": "Tsukumogami Poppet heritage",
+      "prerequisites": "[Tsukumogami Poppet](/heritage/tsukumogami-poppet-tian-xia-character-guide-heritage-heritage-383) heritage",
       "frequency": "Once per 10 Minutes",
       "requirements": "",
       "trigger": "",
@@ -9088,7 +9088,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Starlit Sentinel Dedication",
+      "prerequisites": "[Starlit Sentinel Dedication](/feat/starlit-sentinel-dedication-tian-xia-character-guide-feat-feat-7033)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -9137,7 +9137,7 @@
         "occult",
         "sarangay"
       ],
-      "prerequisites": "Awakened Jewel",
+      "prerequisites": "[Awakened Jewel](/feat/awakened-jewel-tian-xia-character-guide-feat-feat-6912)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -9231,7 +9231,7 @@
     "systemVersion": "1.2.10",
     "name": "Starlit Sentinel Dedication",
     "slug": "starlit-sentinel-dedication-tian-xia-character-guide-feat-feat-7033",
-    "descr": "**Archetype** [Starlit Sentinel](/archetype/starlit-sentinel-tian-xia-character-guide-archetype-archetype-275)\n\n---\n\nYou’ve been chosen by one of the constellations. You gain a transformation seal: a mundane-seeming item of light Bulk, such as a ring, brooch, or key, that has the [arcane](/trait/arcane) trait. If your seal is ever lost or destroyed, you can gain a replacement by spending 1 week of downtime in introspection to reconnect with your constellation. You, and only you, can transform into your sentinel form by Activating the seal.\n\n**Activate—Starlit Transformation** **Single Action** (arcane) **Frequency** once per hour; **Effect** Light swirls around you, transforming your armor, clothing, and a single weapon in your possession into a specific alternate outfit. While your equipment might look dramatically different, it functions as normal. If someone attempts to discern your identity, they must use a [Seek](/action/seek-player-core) action to attempt a [Perception](/rule/perception-rules-2298) check against your Deception DC, as if you were using the [Impersonate](/action/impersonate-player-core) action. Your Deception DC against such attempts is 20 + your proficiency modifier instead of the normal DC. Unlike with Impersonate, you don’t have to attempt a Deception check to interact with someone to conceal your identity—a check happens only if someone else specifically tries to uncover it. You remain in your sentinel form for 10 minutes or until you use Starlit Transformation again to change back to your normal form.\n\nWhile you're in sentinel form, your transformed weapon shines with starlight and gains a +1 status bonus to damage rolls with the weapon. You can fling bolts of starlight from your weapon with a [Strike](/action/strike-player-core) action, using your melee attack modifier with the weapon. These bolts deal 1d4 force damage, have a range of 60 feet, are affected by your weapon runes, and have the arcane and [force](/trait/force) traits.\n\n## Starlit Sentinel Dedication leads to...\n\n[Blade of the Heart](/feat/blade-of-the-heart-tian-xia-character-guide-feat-feat-7036), [Desperate Wish](/feat/desperate-wish-tian-xia-character-guide-feat-feat-7037), [Majestic Proclamation](/feat/majestic-proclamation-tian-xia-character-guide-feat-feat-6741), [Sentinel's Orbit](/feat/sentinel-s-orbit-tian-xia-character-guide-feat-feat-7038), [Special Sentinel Technique](/feat/special-sentinel-technique-tian-xia-character-guide-feat-feat-7034)",
+    "descr": "**Archetype** [Starlit Sentinel](/archetype/starlit-sentinel-tian-xia-character-guide-archetype-archetype-275)\n\n---\n\nYou’ve been chosen by one of the constellations. You gain a transformation seal: a mundane-seeming item of light Bulk, such as a ring, brooch, or key, that has the [arcane](/trait/arcane) trait. If your seal is ever lost or destroyed, you can gain a replacement by spending 1 week of downtime in introspection to reconnect with your constellation. You, and only you, can transform into your sentinel form by Activating the seal.\n\n**Activate—Starlit Transformation** **Single Action** (arcane) **Frequency** once per hour; **Effect** Light swirls around you, transforming your armor, clothing, and a single weapon in your possession into a specific alternate outfit. While your equipment might look dramatically different, it functions as normal. If someone attempts to discern your identity, they must use a [Seek](/action/seek-player-core) action to attempt a [Perception](/rule/perception-rules-2298) check against your [Deception](/rule/deception-skill-player-core) DC, as if you were using the [Impersonate](/action/impersonate-player-core) action. Your Deception DC against such attempts is 20 + your proficiency modifier instead of the normal DC. Unlike with Impersonate, you don’t have to attempt a Deception check to interact with someone to conceal your identity—a check happens only if someone else specifically tries to uncover it. You remain in your sentinel form for 10 minutes or until you use Starlit Transformation again to change back to your normal form.\n\nWhile you're in sentinel form, your transformed weapon shines with starlight and gains a +1 status bonus to damage rolls with the weapon. You can fling bolts of starlight from your weapon with a [Strike](/action/strike-player-core) action, using your melee attack modifier with the weapon. These bolts deal 1d4 force damage, have a range of 60 feet, are affected by your weapon runes, and have the arcane and [force](/trait/force) traits.\n\n## Starlit Sentinel Dedication leads to...\n\n[Blade of the Heart](/feat/blade-of-the-heart-tian-xia-character-guide-feat-feat-7036), [Desperate Wish](/feat/desperate-wish-tian-xia-character-guide-feat-feat-7037), [Majestic Proclamation](/feat/majestic-proclamation-tian-xia-character-guide-feat-feat-6741), [Sentinel's Orbit](/feat/sentinel-s-orbit-tian-xia-character-guide-feat-feat-7038), [Special Sentinel Technique](/feat/special-sentinel-technique-tian-xia-character-guide-feat-feat-7034)",
     "data": {
       "level": 2,
       "rarity": "rare",
@@ -9334,14 +9334,14 @@
     "systemVersion": "1.2.10",
     "name": "Statue Form",
     "slug": "statue-form-tian-xia-character-guide-feat-feat-6939",
-    "descr": "**Prerequisites**\n[Teakettle Form](/feat/teakettle-form-tian-xia-character-guide-feat-feat-6934)\n\n---\n\nAn inconspicuous statue in front of a shop is the perfect form to wait for things to blow over. When you Change Shape, you can assume the form of a statue, shop sign, or other heavy object of up to Large size. Using statue form counts as setting up a disguise for the [Impersonate](/action/impersonate-player-core) use of Deception, except that you can Impersonate an object instead of a creature, it gives you a +4 status bonus to Deception checks to prevent others from seeing through your disguise, and you add your level even if you’re untrained. Your weight increases to match the object you’re impersonating while in statue form, allowing you to use your spell DC or your class DC instead of the relevant DC to resist forced movement (usually Fortitude), if they’re higher. You can speak while in statue form, but you can’t attack, cast spells, or move.",
+    "descr": "**Prerequisites**\n[Teakettle Form](/feat/teakettle-form-tian-xia-character-guide-feat-feat-6934)\n\n---\n\nAn inconspicuous statue in front of a shop is the perfect form to wait for things to blow over. When you Change Shape, you can assume the form of a statue, shop sign, or other heavy object of up to Large size. Using statue form counts as setting up a disguise for the [Impersonate](/action/impersonate-player-core) use of [Deception](/rule/deception-skill-player-core), except that you can Impersonate an object instead of a creature, it gives you a +4 status bonus to Deception checks to prevent others from seeing through your disguise, and you add your level even if you’re untrained. Your weight increases to match the object you’re impersonating while in statue form, allowing you to use your spell DC or your class DC instead of the relevant DC to resist forced movement (usually Fortitude), if they’re higher. You can speak while in statue form, but you can’t attack, cast spells, or move.",
     "data": {
       "level": 5,
       "rarity": "common",
       "traits": [
         "tanuki"
       ],
-      "prerequisites": "Teakettle Form",
+      "prerequisites": "[Teakettle Form](/feat/teakettle-form-tian-xia-character-guide-feat-feat-6934)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -9491,7 +9491,7 @@
     "systemVersion": "1.2.10",
     "name": "Strategist Stance",
     "slug": "strategist-stance-tian-xia-character-guide-feat-feat-7016",
-    "descr": "**Archetype** [Marshal](/archetype/marshal-player-core-2)\n\n**Prerequisites**\n[Marshal Dedication](/feat/marshal-dedication-player-core-2); Trained in Society or Trained in Warfare Lore\n\n---\n\nYou find the most strategic options for you and your allies. When you use this action, attempt a Society or Warfare Lore check. The DC is usually a standard-difficulty DC of your level, but the GM can assign a different DC based on the circumstances.\n\n**Critical Success** Your marshal’s aura increases to a 20-foot emanation, and it grants you and allies a +1 status bonus to Reflex saving throws. Once per turn, when you succeed or critically succeed at a [Recall Knowledge](/action/recall-knowledge-player-core) check to gain information about an enemy creature, the target of the Recall Knowledge check becomes [off-guard](/condition/off-guard-player-core) to the next attack made against it by you or an ally in your aura.\n\n**Success** As critical success, but your aura’s size doesn’t increase.\n\n**Failure** You fail to enter the stance.\n\n**Critical Failure** You fail to enter the stance and can’t take this action again for 1 minute.\n\n## Strategist Stance leads to...\n\n[General's Gambit](/feat/general-s-gambit-tian-xia-character-guide-feat-feat-7019), [Know Your Enemy](/feat/know-your-enemy-tian-xia-character-guide-feat-feat-7017)",
+    "descr": "**Archetype** [Marshal](/archetype/marshal-player-core-2)\n\n**Prerequisites**\n[Marshal Dedication](/feat/marshal-dedication-player-core-2); Trained in [Society](/rule/society-skill-player-core) or Trained in Warfare Lore\n\n---\n\nYou find the most strategic options for you and your allies. When you use this action, attempt a Society or Warfare [Lore](/rule/lore-skill-player-core) check. The DC is usually a standard-difficulty DC of your level, but the GM can assign a different DC based on the circumstances.\n\n**Critical Success** Your marshal’s aura increases to a 20-foot emanation, and it grants you and allies a +1 status bonus to Reflex saving throws. Once per turn, when you succeed or critically succeed at a [Recall Knowledge](/action/recall-knowledge-player-core) check to gain information about an enemy creature, the target of the Recall Knowledge check becomes [off-guard](/condition/off-guard-player-core) to the next attack made against it by you or an ally in your aura.\n\n**Success** As critical success, but your aura’s size doesn’t increase.\n\n**Failure** You fail to enter the stance.\n\n**Critical Failure** You fail to enter the stance and can’t take this action again for 1 minute.\n\n## Strategist Stance leads to...\n\n[General's Gambit](/feat/general-s-gambit-tian-xia-character-guide-feat-feat-7019), [Know Your Enemy](/feat/know-your-enemy-tian-xia-character-guide-feat-feat-7017)",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -9499,7 +9499,7 @@
         "archetype",
         "stance"
       ],
-      "prerequisites": "Marshal Dedication; Trained in Society or Trained in Warfare Lore",
+      "prerequisites": "[Marshal Dedication](/feat/marshal-dedication-player-core-2); Trained in [Society](/rule/society-skill-player-core) or Trained in Warfare Lore",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -9613,7 +9613,7 @@
       "traits": [
         "poppet"
       ],
-      "prerequisites": "Tsukumogami Poppet heritage",
+      "prerequisites": "[Tsukumogami Poppet](/heritage/tsukumogami-poppet-tian-xia-character-guide-heritage-heritage-383) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -9703,7 +9703,7 @@
     "systemVersion": "1.2.10",
     "name": "Tanuki Lore",
     "slug": "tanuki-lore-tian-xia-character-guide-feat-feat-6933",
-    "descr": "---\n\nTanuki love to play two things: tricks and music. You become trained in Deception and Performance. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Tanuki Lore.",
+    "descr": "---\n\nTanuki love to play two things: tricks and music. You become trained in [Deception](/rule/deception-skill-player-core) and [Performance](/rule/performance-skill-player-core). If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Tanuki Lore.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -9808,7 +9808,7 @@
         "archetype",
         "magical"
       ],
-      "prerequisites": "Familiar Sage Dedication",
+      "prerequisites": "[Familiar Sage Dedication](/feat/familiar-sage-dedication-tian-xia-character-guide-feat-feat-7095)",
       "frequency": "",
       "requirements": "You aren't encumbered.",
       "trigger": "",
@@ -9866,7 +9866,7 @@
       "traits": [
         "hungerseed"
       ],
-      "prerequisites": "Storming Gaze",
+      "prerequisites": "[Storming Gaze](/feat/storming-gaze-tian-xia-character-guide-feat-feat-6838)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -9956,14 +9956,14 @@
     "systemVersion": "1.2.10",
     "name": "The Immortal Attains the Summit",
     "slug": "the-immortal-attains-the-summit-tian-xia-character-guide-feat-feat-7094",
-    "descr": "**Archetype** [Cultivator](/archetype/cultivator-tian-xia-character-guide-archetype-archetype-278)\n\n**Prerequisites**\n[Three Pecks of Dew](/feat/three-pecks-of-dew-tian-xia-character-guide-feat-feat-7092)\n\n---\n\nYour cultivation bearing glorious fruit, you behold Heaven’s will. Returning from your vision of the Holy Mountain, you become an immortal with mystic potency over the terrestrial realms of wind and water.\n\nYou cease aging and, regardless of your actual existential state, now register as a living being to effects that can detect living creatures (such as lifesense or spiritsense).\n\nIn addition, you learn the [_control weather_](/ritual/control-weather-player-core) and [_plant growth_](/ritual/plant-growth-player-core) rituals. You can use Occultism instead of Nature for these rituals. On a success with one of these rituals, you gain the effects of a critical success instead.",
+    "descr": "**Archetype** [Cultivator](/archetype/cultivator-tian-xia-character-guide-archetype-archetype-278)\n\n**Prerequisites**\n[Three Pecks of Dew](/feat/three-pecks-of-dew-tian-xia-character-guide-feat-feat-7092)\n\n---\n\nYour cultivation bearing glorious fruit, you behold Heaven’s will. Returning from your vision of the Holy Mountain, you become an immortal with mystic potency over the terrestrial realms of wind and water.\n\nYou cease aging and, regardless of your actual existential state, now register as a living being to effects that can detect living creatures (such as [lifesense](/action/lifesense-monster-core) or spiritsense).\n\nIn addition, you learn the [_control weather_](/ritual/control-weather-player-core) and [_plant growth_](/ritual/plant-growth-player-core) rituals. You can use [Occultism](/rule/occultism-skill-player-core) instead of [Nature](/rule/nature-skill-player-core) for these rituals. On a success with one of these rituals, you gain the effects of a critical success instead.",
     "data": {
       "level": 16,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Three Pecks of Dew",
+      "prerequisites": "[Three Pecks of Dew](/feat/three-pecks-of-dew-tian-xia-character-guide-feat-feat-7092)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -10059,7 +10059,7 @@
       "traits": [
         "samsaran"
       ],
-      "prerequisites": "And Will Do So Once More",
+      "prerequisites": "[And Will Do So Once More](/feat/and-will-do-so-once-more-tian-xia-character-guide-feat-feat-6901)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -10100,7 +10100,7 @@
     "systemVersion": "1.2.10",
     "name": "Thousand-Year Grudge",
     "slug": "thousand-year-grudge-tian-xia-character-guide-feat-feat-6903",
-    "descr": "**Frequency**\nonce per day\n\n**Trigger**\nYou succeed at a [Demoralize](/action/demoralize-player-core) check.\n\n---\n\nYou can call upon your former lives and project all of your accumulated frustration, failure, and despair through your eyes at a target, overwhelming their senses. One creature you successfully Demoralized becomes [sickened](/condition/sickened-player-core) instead of [frightened](/condition/frightened-player-core), with the same condition value. The DC to recover from the sickened condition is your Intimidation DC.",
+    "descr": "**Frequency**\nonce per day\n\n**Trigger**\nYou succeed at a [Demoralize](/action/demoralize-player-core) check.\n\n---\n\nYou can call upon your former lives and project all of your accumulated frustration, failure, and despair through your eyes at a target, overwhelming their senses. One creature you successfully Demoralized becomes [sickened](/condition/sickened-player-core) instead of [frightened](/condition/frightened-player-core), with the same condition value. The DC to recover from the sickened condition is your [Intimidation](/rule/intimidation-skill-player-core) DC.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -10162,7 +10162,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Cultivator Dedication; Constitution +2",
+      "prerequisites": "[Cultivator Dedication](/feat/cultivator-dedication-tian-xia-character-guide-feat-feat-7085); Constitution +2",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -10203,14 +10203,14 @@
     "systemVersion": "1.2.10",
     "name": "Three Pecks of Dew",
     "slug": "three-pecks-of-dew-tian-xia-character-guide-feat-feat-7092",
-    "descr": "**Archetype** [Cultivator](/archetype/cultivator-tian-xia-character-guide-archetype-archetype-278)\n\n**Prerequisites**\n[Cultivator Dedication](/feat/cultivator-dedication-tian-xia-character-guide-feat-feat-7085); you aren't [unholy](/trait/unholy)\n\n---\n\nAt this stage of cultivation, your body is as much spirit as flesh. While still fettered to the physical realm, your form flourishes without needing conventional food or drink, and your natural healing now rivals that brought by scalpel and suture.\n\nYou become [sanctified](/trait/sanctified) with the [holy](/trait/holy) trait. When you perform the [Subsist](/action/subsist-player-core) downtime activity, you can use Occultism for the skill check (instead of the skills normally associated with your environment). If you do so, this activity gains the [vitality](/trait/vitality) trait as you subsist on ambient qi within your environment’s dew-laden air and create shelter from solidified emanations of qi.\n\nAdditionally, when you [Refocus](/action/refocus-player-core), you can also [Treat Wounds](/action/treat-wounds-player-core) at the same time. If you do so, you can use Occultism for checks to Treat Wounds and disregard the need for a healer’s kit; this activity gains the vitality trait as you circulate healing qi through your own body or transfuse your ally with healing qi.\n\n## Three Pecks of Dew leads to...\n\n[The Immortal Attains the Summit](/feat/the-immortal-attains-the-summit-tian-xia-character-guide-feat-feat-7094)",
+    "descr": "**Archetype** [Cultivator](/archetype/cultivator-tian-xia-character-guide-archetype-archetype-278)\n\n**Prerequisites**\n[Cultivator Dedication](/feat/cultivator-dedication-tian-xia-character-guide-feat-feat-7085); you aren't [unholy](/trait/unholy)\n\n---\n\nAt this stage of cultivation, your body is as much spirit as flesh. While still fettered to the physical realm, your form flourishes without needing conventional food or drink, and your natural healing now rivals that brought by scalpel and suture.\n\nYou become [sanctified](/trait/sanctified) with the [holy](/trait/holy) trait. When you perform the [Subsist](/action/subsist-player-core) downtime activity, you can use [Occultism](/rule/occultism-skill-player-core) for the skill check (instead of the skills normally associated with your environment). If you do so, this activity gains the [vitality](/trait/vitality) trait as you subsist on ambient qi within your environment’s dew-laden air and create shelter from solidified emanations of qi.\n\nAdditionally, when you [Refocus](/action/refocus-player-core), you can also [Treat Wounds](/action/treat-wounds-player-core) at the same time. If you do so, you can use Occultism for checks to Treat Wounds and disregard the need for a healer’s kit; this activity gains the vitality trait as you circulate healing qi through your own body or transfuse your ally with healing qi.\n\n## Three Pecks of Dew leads to...\n\n[The Immortal Attains the Summit](/feat/the-immortal-attains-the-summit-tian-xia-character-guide-feat-feat-7094)",
     "data": {
       "level": 10,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Cultivator Dedication; you aren't unholy",
+      "prerequisites": "[Cultivator Dedication](/feat/cultivator-dedication-tian-xia-character-guide-feat-feat-7085); you aren't [unholy](/trait/unholy)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -10403,14 +10403,14 @@
     "systemVersion": "1.2.10",
     "name": "Traveler's Counsel",
     "slug": "traveler-s-counsel-tian-xia-character-guide-feat-feat-6916",
-    "descr": "**Prerequisites**\n[Half Moon Sarangay](/heritage/half-moon-sarangay-tian-xia-character-guide-heritage-heritage-392) heritage\n\n---\n\nOn your travels, you’ve resolved countless disputes and counseled those in need. You’re trained in Diplomacy. If you would automatically become trained in Diplomacy (from your background or class, for example), you instead become trained in a skill of your choice. The first time each day you would roll a critical failure when Gathering Information or Making an Impression, you get a failure instead.",
+    "descr": "**Prerequisites**\n[Half Moon Sarangay](/heritage/half-moon-sarangay-tian-xia-character-guide-heritage-heritage-392) heritage\n\n---\n\nOn your travels, you’ve resolved countless disputes and counseled those in need. You’re trained in [Diplomacy](/rule/diplomacy-skill-player-core). If you would automatically become trained in Diplomacy (from your background or class, for example), you instead become trained in a skill of your choice. The first time each day you would roll a critical failure when Gathering Information or Making an Impression, you get a failure instead.",
     "data": {
       "level": 1,
       "rarity": "common",
       "traits": [
         "sarangay"
       ],
-      "prerequisites": "Half Moon Sarangay heritage",
+      "prerequisites": "[Half Moon Sarangay](/heritage/half-moon-sarangay-tian-xia-character-guide-heritage-heritage-392) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -10499,7 +10499,7 @@
     "systemVersion": "1.2.10",
     "name": "Twisting Petal Stance",
     "slug": "twisting-petal-stance-tian-xia-character-guide-feat-feat-7107",
-    "descr": "**Archetype** [Martial Artist](/archetype/martial-artist-player-core-2) (Level 4)\n\n**Prerequisites**\nTrained in Deception\n\n**Requirements**\nYou're unarmored.\n\n---\n\nYour body moves like a petal twisting on the wind, confounding your opponents while using their energy against them. You can make gale blossom strikes that deal 1d6 slashing damage. These strikes are in the brawling group and have the [agile](/trait/agile), [finesse](/trait/finesse), [nonlethal](/trait/nonlethal), [shove](/trait/shove), and [unarmed](/trait/unarmed) traits. While in Twisting Petal Stance, you gain a +1 circumstance bonus to Athletics checks to [Shove](/action/shove-player-core) and a +2 circumstance bonus to your Fortitude DC to avoid being Shoved. You also gain a +1 circumstance bonus to Deception checks to [Feint](/action/feint-player-core) and a +2 circumstance bonus to your Perception DC to resist an opponent’s Feint attempt.\n\n## Twisting Petal Stance leads to...\n\n[Scattering in Spring](/feat/scattering-in-spring-tian-xia-character-guide-feat-feat-7111), [Whirling in the Summer Storm](/feat/whirling-in-the-summer-storm-tian-xia-character-guide-feat-feat-7113)",
+    "descr": "**Archetype** [Martial Artist](/archetype/martial-artist-player-core-2) (Level 4)\n\n**Prerequisites**\nTrained in [Deception](/rule/deception-skill-player-core)\n\n**Requirements**\nYou're unarmored.\n\n---\n\nYour body moves like a petal twisting on the wind, confounding your opponents while using their energy against them. You can make gale blossom strikes that deal 1d6 slashing damage. These strikes are in the brawling group and have the [agile](/trait/agile), [finesse](/trait/finesse), [nonlethal](/trait/nonlethal), [shove](/trait/shove), and [unarmed](/trait/unarmed) traits. While in Twisting Petal Stance, you gain a +1 circumstance bonus to [Athletics](/rule/athletics-skill-player-core) checks to [Shove](/action/shove-player-core) and a +2 circumstance bonus to your Fortitude DC to avoid being Shoved. You also gain a +1 circumstance bonus to Deception checks to [Feint](/action/feint-player-core) and a +2 circumstance bonus to your Perception DC to resist an opponent’s Feint attempt.\n\n## Twisting Petal Stance leads to...\n\n[Scattering in Spring](/feat/scattering-in-spring-tian-xia-character-guide-feat-feat-7111), [Whirling in the Summer Storm](/feat/whirling-in-the-summer-storm-tian-xia-character-guide-feat-feat-7113)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -10507,7 +10507,7 @@
         "monk",
         "stance"
       ],
-      "prerequisites": "Trained in Deception",
+      "prerequisites": "Trained in [Deception](/rule/deception-skill-player-core)",
       "frequency": "",
       "requirements": "You're unarmored.",
       "trigger": "",
@@ -10732,7 +10732,7 @@
         "light",
         "magus"
       ],
-      "prerequisites": "aloof firmament hybrid study; Spellstrike",
+      "prerequisites": "aloof firmament hybrid study; [Spellstrike](/action/spellstrike-impossible-magic-action-action-4260)",
       "frequency": "",
       "requirements": "Your Spellstrike is charged, and you're wielding a one-handed weapon in the sword group.",
       "trigger": "",
@@ -10840,7 +10840,7 @@
         "arcane",
         "magus"
       ],
-      "prerequisites": "Arcane Cascade; unfurling brocade hybrid study",
+      "prerequisites": "[Arcane Cascade](/action/arcane-cascade-impossible-magic-action-action-4261); unfurling brocade hybrid study",
       "frequency": "",
       "requirements": "",
       "trigger": "You use Arcane Cascade.",
@@ -10896,7 +10896,7 @@
         "archetype",
         "spellshape"
       ],
-      "prerequisites": "Familiar Sage Dedication; Tempest Cloud's Speed",
+      "prerequisites": "[Familiar Sage Dedication](/feat/familiar-sage-dedication-tian-xia-character-guide-feat-feat-7095); [Tempest Cloud's Speed](/feat/tempest-cloud-s-speed-tian-xia-character-guide-feat-feat-7098)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -10948,7 +10948,7 @@
     "systemVersion": "1.2.10",
     "name": "Vulpine Scamper",
     "slug": "vulpine-scamper-tian-xia-character-guide-feat-feat-6881",
-    "descr": "**Prerequisites**\nfox alternative form\n\n---\n\nYou’re especially nimble while in your full fox shape. While you’ve Changed Shape into a fox, you gain the following benefits.\n\n- You can use your own Speed if it’s higher than 20 feet.\n- You can use your own Athletics modifier for checks to [High Jump](/action/high-jump-player-core) or [Long Jump](/action/long-jump-player-core).\n- You can scale short distances with a bit of a running start. When you attempt to [Climb](/action/climb-player-core), and your previous action was to [Stride](/action/stride-player-core) at least 20 feet along solid ground, you gain a [climb Speed](/rule/climb-speed-rules-2349) of 20 feet for the duration of that Climb action.",
+    "descr": "**Prerequisites**\nfox alternative form\n\n---\n\nYou’re especially nimble while in your full fox shape. While you’ve Changed Shape into a fox, you gain the following benefits.\n\n- You can use your own Speed if it’s higher than 20 feet.\n- You can use your own [Athletics](/rule/athletics-skill-player-core) modifier for checks to [High Jump](/action/high-jump-player-core) or [Long Jump](/action/long-jump-player-core).\n- You can scale short distances with a bit of a running start. When you attempt to [Climb](/action/climb-player-core), and your previous action was to [Stride](/action/stride-player-core) at least 20 feet along solid ground, you gain a [climb Speed](/rule/climb-speed-rules-2349) of 20 feet for the duration of that Climb action.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -11003,7 +11003,7 @@
       "traits": [
         "monk"
       ],
-      "prerequisites": "Kaiju Stance",
+      "prerequisites": "[Kaiju Stance](/feat/kaiju-stance-tian-xia-character-guide-feat-feat-7110)",
       "frequency": "",
       "requirements": "You are in Kaiju Stance and are touching the ground.",
       "trigger": "",
@@ -11044,7 +11044,7 @@
     "systemVersion": "1.2.10",
     "name": "Wandering Chef Dedication",
     "slug": "wandering-chef-dedication-tian-xia-character-guide-feat-feat-7053",
-    "descr": "**Archetype** [Wandering Chef](/archetype/wandering-chef-tian-xia-character-guide-archetype-archetype-277)\n\n---\n\nWhether trained in a noble kitchen or a humble home, you know how to cook delicious dishes and source ingredients from the wilderness or urban settings. You become trained in Crafting; if you were already trained in Crafting, you instead become trained in a skill of your choice. You can use [cookware](/item/cookware-player-core) instead of an [alchemist’s toolkit](/item/alchemist-s-toolkit-player-core) to craft alchemical foods. When using the [Subsist](/action/subsist-player-core) downtime activity, you can use Crafting or Cooking Lore in place of Survival, and if you roll a failure, you get a success instead.\n\nYou gain the [Quick Alchemy](/rule/alchemical-archetypes-rules-3282) benefits, but can use it only to create [consumables](/rule/consumables-rules-2951), and the consumables must be [alchemical food](/rule/alchemical-foods-rules-1905). Any items you choose with Alchemical Crafting must be alchemical food, but they can be 1st level or 2nd level instead of only 1st level.\n\nYou create up to 4 versatile vials during your daily preparations. Typically, a wandering chef’s versatile vials take the form of parcels of foraged ingredients.\n\n## Wandering Chef Dedication leads to...\n\n[Additional Servings](/feat/additional-servings-tian-xia-character-guide-feat-feat-7055), [Cosmic Cocktail](/feat/cosmic-cocktail-tian-xia-character-guide-feat-feat-7059), [Feast Planner](/feat/feast-planner-tian-xia-character-guide-feat-feat-7057), [Morning Side Dishes](/feat/morning-side-dishes-tian-xia-character-guide-feat-feat-7054), [Packed with Flavor](/feat/packed-with-flavor-tian-xia-character-guide-feat-feat-7058)",
+    "descr": "**Archetype** [Wandering Chef](/archetype/wandering-chef-tian-xia-character-guide-archetype-archetype-277)\n\n---\n\nWhether trained in a noble kitchen or a humble home, you know how to cook delicious dishes and source ingredients from the wilderness or urban settings. You become trained in [Crafting](/rule/crafting-skill-player-core); if you were already trained in Crafting, you instead become trained in a skill of your choice. You can use [cookware](/item/cookware-player-core) instead of an [alchemist’s toolkit](/item/alchemist-s-toolkit-player-core) to craft alchemical foods. When using the [Subsist](/action/subsist-player-core) downtime activity, you can use Crafting or Cooking [Lore](/rule/lore-skill-player-core) in place of [Survival](/rule/survival-skill-player-core), and if you roll a failure, you get a success instead.\n\nYou gain the [Quick Alchemy](/rule/alchemical-archetypes-rules-3282) benefits, but can use it only to create [consumables](/rule/consumables-rules-2951), and the consumables must be [alchemical food](/rule/alchemical-foods-rules-1905). Any items you choose with Alchemical Crafting must be alchemical food, but they can be 1st level or 2nd level instead of only 1st level.\n\nYou create up to 4 versatile vials during your daily preparations. Typically, a wandering chef’s versatile vials take the form of parcels of foraged ingredients.\n\n## Wandering Chef Dedication leads to...\n\n[Additional Servings](/feat/additional-servings-tian-xia-character-guide-feat-feat-7055), [Cosmic Cocktail](/feat/cosmic-cocktail-tian-xia-character-guide-feat-feat-7059), [Feast Planner](/feat/feast-planner-tian-xia-character-guide-feat-feat-7057), [Morning Side Dishes](/feat/morning-side-dishes-tian-xia-character-guide-feat-feat-7054), [Packed with Flavor](/feat/packed-with-flavor-tian-xia-character-guide-feat-feat-7058)",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -11200,7 +11200,7 @@
     "systemVersion": "1.2.10",
     "name": "Wayang Lore",
     "slug": "wayang-lore-tian-xia-character-guide-feat-feat-6953",
-    "descr": "---\n\nYou can use your knowledge to enhance your performances or aid you in hiding. You gain the trained proficiency rank in Performance and Stealth. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Wayang Lore.",
+    "descr": "---\n\nYou can use your knowledge to enhance your performances or aid you in hiding. You gain the trained proficiency rank in [Performance](/rule/performance-skill-player-core) and [Stealth](/rule/stealth-skill-player-core). If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Wayang Lore.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -11303,7 +11303,7 @@
       "traits": [
         "monk"
       ],
-      "prerequisites": "Twisting Petal Stance",
+      "prerequisites": "[Twisting Petal Stance](/feat/twisting-petal-stance-tian-xia-character-guide-feat-feat-7107)",
       "frequency": "",
       "requirements": "You’re in Twisting Petal Stance.",
       "trigger": "",
@@ -11352,7 +11352,7 @@
       "traits": [
         "goblin"
       ],
-      "prerequisites": "Dokkaebi Goblin heritage",
+      "prerequisites": "[Dokkaebi Goblin](/heritage/dokkaebi-goblin-tian-xia-character-guide-heritage-heritage-370) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -11450,7 +11450,7 @@
         "healing",
         "vitality"
       ],
-      "prerequisites": "Cultivator Dedication",
+      "prerequisites": "[Cultivator Dedication](/feat/cultivator-dedication-tian-xia-character-guide-feat-feat-7085)",
       "frequency": "once per hour",
       "requirements": "",
       "trigger": "You Cast a focus spell.",
@@ -11612,7 +11612,7 @@
       "traits": [
         "monk"
       ],
-      "prerequisites": "Kaiju Stance",
+      "prerequisites": "[Kaiju Stance](/feat/kaiju-stance-tian-xia-character-guide-feat-feat-7110)",
       "frequency": "",
       "requirements": "You are in Kaiju Stance and are touching the ground.",
       "trigger": "",
@@ -11654,7 +11654,7 @@
     "systemVersion": "1.2.10",
     "name": "World-protector's Hospitality",
     "slug": "world-protector-s-hospitality-tian-xia-character-guide-feat-feat-6984",
-    "descr": "**Prerequisites**\n[Meticulous Restorer](/feat/meticulous-restorer-tian-xia-character-guide-feat-feat-6971)\n\n---\n\nThrough your spiritual power, you impede starvation and restore pantries. You can cast [_create food_](/spell/create-food-player-core) and [_cleanse cuisine_](/spell/cleanse-cuisine-player-core) as 2nd-rank [primal](/trait/primal) innate spells, each once per day. Additionally, when you cast these spells, you instantly restore Hit Points to the containers storing these magical comestibles as though you’ve succeeded at a [Repair](/action/repair-player-core) action using your proficiency in your spell DC in place of your Crafting proficiency.",
+    "descr": "**Prerequisites**\n[Meticulous Restorer](/feat/meticulous-restorer-tian-xia-character-guide-feat-feat-6971)\n\n---\n\nThrough your spiritual power, you impede starvation and restore pantries. You can cast [_create food_](/spell/create-food-player-core) and [_cleanse cuisine_](/spell/cleanse-cuisine-player-core) as 2nd-rank [primal](/trait/primal) innate spells, each once per day. Additionally, when you cast these spells, you instantly restore Hit Points to the containers storing these magical comestibles as though you’ve succeeded at a [Repair](/action/repair-player-core) action using your proficiency in your spell DC in place of your [Crafting](/rule/crafting-skill-player-core) proficiency.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -11662,7 +11662,7 @@
         "primal",
         "yaksha"
       ],
-      "prerequisites": "Meticulous Restorer",
+      "prerequisites": "[Meticulous Restorer](/feat/meticulous-restorer-tian-xia-character-guide-feat-feat-6971)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -11708,7 +11708,7 @@
     "systemVersion": "1.2.10",
     "name": "Yaoguai Historian",
     "slug": "yaoguai-historian-tian-xia-character-guide-feat-feat-6995",
-    "descr": "---\n\nYou know extensively about your own kind. You gain the trained proficiency rank in Occultism. If you would automatically become trained in this skill (from your background or class, for example), you instead become trained in a skill of your choice. You also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Yaoguai Lore.\n\nOnce per day, you can gain the benefits of the [Assurance](/feat/assurance-player-core) feat for either Occultism or Yaoguai Lore. You choose to use this as a free action when you attempt the affected skill check.\n\n## Yaoguai Historian leads to...\n\n[Kin Hunter](/feat/kin-hunter-tian-xia-character-guide-feat-feat-7000)",
+    "descr": "---\n\nYou know extensively about your own kind. You gain the trained proficiency rank in [Occultism](/rule/occultism-skill-player-core). If you would automatically become trained in this skill (from your background or class, for example), you instead become trained in a skill of your choice. You also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Yaoguai Lore.\n\nOnce per day, you can gain the benefits of the [Assurance](/feat/assurance-player-core) feat for either Occultism or Yaoguai Lore. You choose to use this as a free action when you attempt the affected skill check.\n\n## Yaoguai Historian leads to...\n\n[Kin Hunter](/feat/kin-hunter-tian-xia-character-guide-feat-feat-7000)",
     "data": {
       "level": 1,
       "rarity": "common",

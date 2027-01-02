@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "A Tale To Believe In",
     "slug": "a-tale-to-believe-in-battlecry",
-    "descr": "You recite a tale of prowess that rewrites the combat unfolding around you. You can attempt a counteract check against a mental effect that's currently affecting an ally within 30 feet, using Deception for the counteract check and half your level as the counteract rank.",
+    "descr": "You recite a tale of prowess that rewrites the combat unfolding around you. You can attempt a counteract check against a [mental](/trait/mental) effect that's currently affecting an ally within 30 feet, using [Deception](/rule/deception-skill-player-core) for the counteract check and half your level as the counteract rank.",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -17,7 +17,7 @@
         "linguistic",
         "mental"
       ],
-      "prerequisites": "Field Propagandist Dedication",
+      "prerequisites": "[Field Propagandist Dedication](/feat/field-propagandist-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -77,14 +77,14 @@
     "systemVersion": "1.2.10",
     "name": "Acclimated Mount",
     "slug": "acclimated-mount-battlecry",
-    "descr": "By the grace of your god, your mount can overcome the natural challenges and hazards present in a specific terrain. Choose aquatic, arctic, desert, forest, mountain, plains, sky, swamp, or underground. Your mount must have a swim Speed to select aquatic, and a fly Speed to select sky. Your mount ignores the effects of difficult terrain while in the selected terrain.\n\nIf you become an expert in Survival, you can pray during your daily preparations each day to change the type of terrain to which your mount is acclimated.",
+    "descr": "By the grace of your god, your mount can overcome the natural challenges and hazards present in a specific terrain. Choose aquatic, arctic, desert, forest, mountain, plains, sky, swamp, or underground. Your mount must have a swim Speed to select aquatic, and a fly Speed to select sky. Your mount ignores the effects of [difficult terrain](/rule/difficult-terrain-rules-2366) while in the selected terrain.\n\nIf you become an expert in [Survival](/rule/survival-skill-player-core), you can pray during your daily preparations each day to change the type of terrain to which your mount is acclimated.",
     "data": {
       "level": 4,
       "rarity": "common",
       "traits": [
         "champion"
       ],
-      "prerequisites": "Faithful Steed; trained in Survival",
+      "prerequisites": "[Faithful Steed](/feat/faithful-steed-player-core-2); trained in [Survival](/rule/survival-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -177,7 +177,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Captain Dedication",
+      "prerequisites": "[Captain Dedication](/feat/captain-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -267,7 +267,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Basic Defender",
+      "prerequisites": "[Basic Defender](/feat/basic-defender-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -312,7 +312,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Basic Field Training",
+      "prerequisites": "[Basic Field Training](/feat/basic-field-training-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -357,7 +357,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "War Mage Dedication; Bespell Strikes",
+      "prerequisites": "[War Mage Dedication](/feat/war-mage-dedication-battlecry); [Bespell Strikes](/feat/bespell-strikes-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -441,7 +441,7 @@
     "systemVersion": "1.2.10",
     "name": "Armor Break",
     "slug": "armor-break-battlecry",
-    "descr": "**Requirements** You are wearing medium or heavy armor that doesn't have the [broken](/condition/broken-player-core) condition, and your current Hit Points are at half your maximum or lower.\n\n---\n\nYou flex your muscles to crack your damaged armor, blasting jagged shards into nearby enemies. Each enemy in a 10-foot emanation takes 11d6 piercing damage with a Reflex save against your class DC. You can push any enemy that fails its save 5 feet away from you (or up to 10 feet on a critical failure). The damage increases by 1d6 per level beyond 14th.\n\nYour armor gains the broken condition. While your armor remains broken due to Armor Break, you don't take its penalty to Speed. In addition, if the broken armor has the [bulwark](/trait/bulwark) trait, you retain its bonus to Reflex saves, but the bonus is reduced by 1.",
+    "descr": "**Requirements** You are wearing medium or heavy armor that doesn't have the [broken](/condition/broken-player-core) condition, and your current Hit Points are at half your maximum or lower.\n\n---\n\nYou flex your muscles to crack your damaged armor, blasting jagged shards into nearby enemies. Each enemy in a 10-foot [emanation](/rule/emanation-rules-2387) takes 11d6 piercing damage with a Reflex save against your class DC. You can push any enemy that fails its save 5 feet away from you (or up to 10 feet on a critical failure). The damage increases by 1d6 per level beyond 14th.\n\nYour armor gains the broken condition. While your armor remains broken due to Armor Break, you don't take its penalty to Speed. In addition, if the broken armor has the [bulwark](/trait/bulwark) trait, you retain its bonus to Reflex saves, but the bonus is reduced by 1.",
     "data": {
       "level": 12,
       "rarity": "common",
@@ -495,7 +495,7 @@
       "traits": [
         "guardian"
       ],
-      "prerequisites": "Intercept Attack",
+      "prerequisites": "[Intercept Attack](/action/intercept-attack-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "You use Intercept Attack against a melee Strike and are adjacent to the creature that made the Strike",
@@ -535,7 +535,7 @@
     "systemVersion": "1.2.10",
     "name": "Armored Courage",
     "slug": "armored-courage-battlecry",
-    "descr": "**Frequency** once per hour\n\n**Requirements** You are wearing medium or heavy armor.\n\n---\n\nYou take comfort in the safety of your armor. You gain a number of temporary Hit Points equal to your level that last for 1 minute, and you reduce your [Frightened](/condition/frightened-player-core) condition value by 1 (to a minimum of 0).",
+    "descr": "**Frequency** once per hour\n\n**Requirements** You are wearing medium or heavy armor.\n\n---\n\nYou take comfort in the safety of your armor. You gain a number of [temporary Hit Points](/rule/temporary-hit-points-rules-2321) equal to your level that last for 1 minute, and you reduce your [Frightened](/condition/frightened-player-core) condition value by 1 (to a minimum of 0).",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -628,14 +628,14 @@
     "systemVersion": "1.2.10",
     "name": "Armored Resistance",
     "slug": "armored-resistance-battlecry",
-    "descr": "While you are wearing medium or heavy armor, you gain resistance to physical damage equal to half your character level when you use the [Intercept Attack](/action/intercept-attack-battlecry) reaction to take damage instead of your ally.",
+    "descr": "While you are wearing medium or heavy armor, you gain [resistance](/rule/resistance-rules-2318) to physical damage equal to half your character level when you use the [Intercept Attack](/action/intercept-attack-battlecry) reaction to take damage instead of your ally.",
     "data": {
       "level": 8,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Guardian's Intercept",
+      "prerequisites": "[Guardian's Intercept](/feat/guardian-s-intercept-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -815,7 +815,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Guardian Dedication",
+      "prerequisites": "[Guardian Dedication](/feat/guardian-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -860,7 +860,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Commander Dedication",
+      "prerequisites": "[Commander Dedication](/feat/commander-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -905,7 +905,7 @@
       "traits": [
         "commander"
       ],
-      "prerequisites": "Battle-Tested Companion",
+      "prerequisites": "[Battle-Tested Companion](/feat/battle-tested-companion-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -951,7 +951,7 @@
       "traits": [
         "commander"
       ],
-      "prerequisites": "Commander's Companion",
+      "prerequisites": "[Commander's Companion](/feat/commander-s-companion-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -999,7 +999,7 @@
         "concentrate",
         "spellshape"
       ],
-      "prerequisites": "Steady Spellcasting",
+      "prerequisites": "[Steady Spellcasting](/feat/steady-spellcasting-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1017,7 +1017,8 @@
           "label": "spellshape",
           "slug": "spellshape"
         }
-      ]
+      ],
+      "actions": "one"
     },
     "attributes": {
       "remaster": true,
@@ -1093,7 +1094,7 @@
     "systemVersion": "1.2.10",
     "name": "Battlefront Sabotage",
     "slug": "battlefront-sabotage-battlecry",
-    "descr": "**Requirements** You have a free hand.\n\n---\n\nYou know methods of sabotaging your enemy's war machines and weaponry. You can attempt to sabotage a siege weapon or vehicle with a Thievery check against the standard DC of the weapon or vehicle's level.\n\n---\n\n**Critical Success** The next time the weapon is Launched or the vehicle moves, it targets or moves to a square of your choice instead of its intended target.\n\n**Success** As critical success, but the weapon or vehicle targets or moves to a random square.\n\n**Failure** The sabotage fails.\n\nAdditionally, you can use Battlefront Sabotage to sabotage a weapon an enemy is wielding. Choose a creature wielding a melee or ranged weapon within your reach and attempt a Thievery check against their Reflex DC. On a success, the weapon's wielder must succeed at a Flat DC 11 the next time it attempts a Strike with that weapon or the action is disrupted, as part of the weapon's structural integrity falters. The creature is then temporarily immune to Battlefront Sabotage of their weapons for 10 minutes.",
+    "descr": "**Requirements** You have a free hand.\n\n---\n\nYou know methods of sabotaging your enemy's war machines and weaponry. You can attempt to sabotage a siege weapon or vehicle with a [Thievery](/rule/thievery-skill-player-core) check against the standard DC of the weapon or vehicle's level.\n\n---\n\n**Critical Success** The next time the weapon is Launched or the vehicle moves, it targets or moves to a square of your choice instead of its intended target.\n\n**Success** As critical success, but the weapon or vehicle targets or moves to a random square.\n\n**Failure** The sabotage fails.\n\nAdditionally, you can use Battlefront Sabotage to sabotage a weapon an enemy is wielding. Choose a creature wielding a melee or ranged weapon within your reach and attempt a Thievery check against their Reflex DC. On a success, the weapon's wielder must succeed at a Flat DC 11 the next time it attempts a Strike with that weapon or the action is disrupted, as part of the weapon's structural integrity falters. The creature is then temporarily immune to Battlefront Sabotage of their weapons for 10 minutes.",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -1101,7 +1102,7 @@
         "archetype",
         "incapacitation"
       ],
-      "prerequisites": "Guerrilla Dedication",
+      "prerequisites": "[Guerrilla Dedication](/feat/guerrilla-dedication-battlecry)",
       "frequency": "",
       "requirements": "You have a free hand",
       "trigger": "",
@@ -1193,7 +1194,7 @@
     "systemVersion": "1.2.10",
     "name": "Blanket Defense",
     "slug": "blanket-defense-battlecry",
-    "descr": "**Requirements** You are wielding a shield.\n\n---\n\nYou become a bulwark against foes' attacks that target you and your allies. Raise a Shield. Until the start of your next turn or until you no longer have your shield raised, each ally that ends their turn adjacent to you gains the benefits of your raised shield.\n\nEffect: Blanket Defense\n\nYou can Shield Block a hit against any adjacent ally (each one costs you a reaction as normal). If you are wielding a tower shield, fortress shield, or another shield that grants a higher circumstance bonus to AC when you [Take Cover](/action/take-cover-player-core) behind it, any adjacent ally can Take Cover behind your shield to gain the increased bonus to Armor Class.",
+    "descr": "**Requirements** You are wielding a shield.\n\n---\n\nYou become a bulwark against foes' attacks that target you and your allies. [Raise a Shield](/action/raise-a-shield-player-core). Until the start of your next turn or until you no longer have your shield raised, each ally that ends their turn adjacent to you gains the benefits of your raised shield.\n\nEffect: Blanket Defense\n\nYou can [Shield Block](/action/shield-block-monster-core) a hit against any adjacent ally (each one costs you a reaction as normal). If you are wielding a tower shield, fortress shield, or another shield that grants a higher circumstance bonus to AC when you [Take Cover](/action/take-cover-player-core) behind it, any adjacent ally can Take Cover behind your shield to gain the increased bonus to Armor Class.",
     "data": {
       "level": 14,
       "rarity": "common",
@@ -1390,7 +1391,7 @@
     "systemVersion": "1.2.10",
     "name": "Build the First Walls",
     "slug": "build-the-first-walls-battlecry",
-    "descr": "**Frequency** once per day\n\n---\n\nThe powers of creation that run through you allow you to conjure a temporary wall. You create a wall of dirt with the effects of [Wall Of Stone](/spell/wall-of-stone-player-core) with the following exceptions. The wall can be up to 60 feet long and 10 feet high and must stand vertically, preventing you from building other structures with it. Each 10-foot-by-10-foot section of the wall has AC 10, Hardness 10, and 20 Hit Points. The wall remains for 1 hour or until Dismissed.",
+    "descr": "**Frequency** once per day\n\n---\n\nThe powers of creation that run through you allow you to conjure a temporary wall. You create a wall of dirt with the effects of [Wall Of Stone](/spell/wall-of-stone-player-core) with the following exceptions. The wall can be up to 60 feet long and 10 feet high and must stand vertically, preventing you from building other structures with it. Each 10-foot-by-10-foot section of the wall has AC 10, Hardness 10, and 20 Hit Points. The wall remains for 1 hour or until [Dismissed](/action/dismiss-player-core).",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -1468,7 +1469,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Munitions Master Dedication",
+      "prerequisites": "[Munitions Master Dedication](/feat/munitions-master-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1508,7 +1509,7 @@
     "systemVersion": "1.2.10",
     "name": "Cadre",
     "slug": "cadre-battlecry",
-    "descr": "Between your daring adventures, people seek you out. A loyal cadre of retainers joins you. These individuals don't function as followers and won't accompany you into dangerous areas or situations. However, they can train by your side, assist you in creating items, or help you spread your heroic tales.\n\nWhen you are in a place where your cadre could reasonably assist you, you gain a +1 circumstance bonus to all skill checks to Craft, Create a Forgery, [Earn Income](/action/earn-income-player-core), and Subsist, as well as other downtime activities at the GM's discretion. Your cadre also helps you train, making retraining faster than normal. For every 5 days you spend retraining, you make a week's worth of progress.",
+    "descr": "Between your daring adventures, people seek you out. A loyal cadre of retainers joins you. These individuals don't function as followers and won't accompany you into dangerous areas or situations. However, they can train by your side, assist you in creating items, or help you spread your heroic tales.\n\nWhen you are in a place where your cadre could reasonably assist you, you gain a +1 circumstance bonus to all skill checks to [Craft](/action/craft-player-core), Create a Forgery, [Earn Income](/action/earn-income-player-core), and [Subsist](/action/subsist-player-core), as well as other downtime activities at the GM's discretion. Your cadre also helps you train, making [retraining](/action/retraining-player-core) faster than normal. For every 5 days you spend retraining, you make a week's worth of progress.",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -1516,7 +1517,7 @@
         "archetype",
         "skill"
       ],
-      "prerequisites": "Captain Dedication; expert in Diplomacy or Intimidation",
+      "prerequisites": "[Captain Dedication](/feat/captain-dedication-battlecry); expert in [Diplomacy](/rule/diplomacy-skill-player-core) or [Intimidation](/rule/intimidation-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1624,7 +1625,7 @@
     "systemVersion": "1.2.10",
     "name": "Captain Dedication",
     "slug": "captain-dedication-battlecry",
-    "descr": "You become trained in your choice of Diplomacy or Intimidation; if you are already trained in both of these skills, you become trained in a skill of your choice. You also gain your choice of the [Group Impression](/feat/group-impression-player-core) or the [Group Coercion](/feat/group-coercion-player-core) skill feat. If you already have both of these skill feats, you gain another 1st-level skill feat for which you qualify.\n\nYou also gain the assistance of a dedicated follower, who has agreed to accompany you on your journeys. They have the [minion](/trait/minion) trait and begin as a novice follower.\n\n---\n\n**Special** Once you have a follower, you can never take a feat or class feature that grants an animal companion or another companion that prevents you from having an animal companion.",
+    "descr": "You become trained in your choice of [Diplomacy](/rule/diplomacy-skill-player-core) or [Intimidation](/rule/intimidation-skill-player-core); if you are already trained in both of these skills, you become trained in a skill of your choice. You also gain your choice of the [Group Impression](/feat/group-impression-player-core) or the [Group Coercion](/feat/group-coercion-player-core) skill feat. If you already have both of these skill feats, you gain another 1st-level skill feat for which you qualify.\n\nYou also gain the assistance of a dedicated follower, who has agreed to accompany you on your journeys. They have the [minion](/trait/minion) trait and begin as a novice follower.\n\n---\n\n**Special** Once you have a follower, you can never take a feat or class feature that grants an animal companion or another companion that prevents you from having an animal companion.",
     "data": {
       "level": 2,
       "rarity": "uncommon",
@@ -1675,7 +1676,7 @@
     "systemVersion": "1.2.10",
     "name": "Caretaker's Intuition",
     "slug": "caretaker-s-intuition-battlecry",
-    "descr": "Your forebears had a deep understanding of the natural world around them, and you've learned some of their knowledge and techniques. You are trained in Nature. If you would automatically become trained in Nature (from your background or class, for example), you instead become trained in a skill of your choice.\n\nAdditionally, while outdoors, you can spend 10 minutes to read the sky and determine upcoming weather. You get a general impression of weather up to 8 hours in advance. You can use this to determine that clear skies or a rainstorm are ahead, but you can't determine specifics like wind speeds and direction, or that a tornado would be occurring later.",
+    "descr": "Your forebears had a deep understanding of the natural world around them, and you've learned some of their knowledge and techniques. You are trained in [Nature](/rule/nature-skill-player-core). If you would automatically become trained in Nature (from your background or class, for example), you instead become trained in a skill of your choice.\n\nAdditionally, while outdoors, you can spend 10 minutes to read the sky and determine upcoming weather. You get a general impression of weather up to 8 hours in advance. You can use this to determine that clear skies or a rainstorm are ahead, but you can't determine specifics like wind speeds and direction, or that a tornado would be occurring later.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -1766,14 +1767,14 @@
     "systemVersion": "1.2.10",
     "name": "Claim the Field",
     "slug": "claim-the-field-battlecry",
-    "descr": "**Requirements** Your banner is attached to a thrown weapon.\n\n---\n\nYou hurl your banner forward with precision, claiming the battlefield for yourself and your allies. You [Plant the Banner](/feat/plant-banner-battlecry), but you can place it at any corner within the required weapon's first range increment, rather than the corner of your square. The calculated confidence of this brash maneuver unnerves your enemies; any enemy who attempts to damage or remove your banner while it is planted in this way must succeed at a Will save against your class DC or the attempt fails. On a critical failure, the enemy is [Fleeing](/condition/fleeing-player-core) for 1 round. This is an incapacitation and mental effect.",
+    "descr": "**Requirements** Your banner is attached to a thrown weapon.\n\n---\n\nYou hurl your banner forward with precision, claiming the battlefield for yourself and your allies. You [Plant the Banner](/feat/plant-banner-battlecry), but you can place it at any corner within the required weapon's first range increment, rather than the corner of your square. The calculated confidence of this brash maneuver unnerves your enemies; any enemy who attempts to damage or remove your banner while it is planted in this way must succeed at a Will save against your class DC or the attempt fails. On a critical failure, the enemy is [Fleeing](/condition/fleeing-player-core) for 1 round. This is an [incapacitation](/trait/incapacitation) and mental effect.",
     "data": {
       "level": 6,
       "rarity": "common",
       "traits": [
         "commander"
       ],
-      "prerequisites": "Plant Banner",
+      "prerequisites": "[Plant Banner](/feat/plant-banner-battlecry)",
       "frequency": "",
       "requirements": "Your banner is attached to a thrown weapon",
       "trigger": "",
@@ -1858,7 +1859,7 @@
     "systemVersion": "1.2.10",
     "name": "Clobber",
     "slug": "clobber-battlecry",
-    "descr": "**Requirements** You are wearing medium or heavy armor.\n\n---\n\nWith a mighty blow, you send an enemy flying backward and onto the ground. Strike a foe. This Strike deals an extra die of weapon damage. If you hit and deal damage, you can automatically [Shove](/action/shove-player-core) the target, with the same benefits as the Shove action (including the critical success effect, if your Strike was a critical hit). The target then falls [Prone](/condition/prone-player-core). This counts as two attacks when calculating your multiple attack penalty.",
+    "descr": "**Requirements** You are wearing medium or heavy armor.\n\n---\n\nWith a mighty blow, you send an enemy flying backward and onto the ground. Strike a foe. This Strike deals an extra die of weapon damage. If you hit and deal damage, you can automatically [Shove](/action/shove-player-core) the target, with the same benefits as the Shove action (including the critical success effect, if your Strike was a critical hit). The target then falls [Prone](/condition/prone-player-core). This counts as two attacks when calculating your [multiple attack penalty](/rule/multiple-attack-penalty-rules-2289).",
     "data": {
       "level": 16,
       "rarity": "common",
@@ -1905,7 +1906,7 @@
     "systemVersion": "1.2.10",
     "name": "Commander Dedication",
     "slug": "commander-dedication-battlecry",
-    "descr": "You gain the tactics class feature like a commander and gain your own folio; this folio contains two common mobility or offensive tactics of your choosing. You can prepare one of these tactics whenever a commander would be able to prepare tactics. You gain a commander's banner that grants you a 30-foot aura for the purposes of using your tactics, but the banner does not grant the commander's banner bonus to Will saves and DCs against fear effects. You become trained in [commander](/class/commander-battlecry) class DC and Warfare Lore; if you were already trained in Warfare Lore, you become trained in another Lore skill of your choice.\n\nCommander",
+    "descr": "You gain the tactics class feature like a commander and gain your own folio; this folio contains two common mobility or offensive tactics of your choosing. You can prepare one of these tactics whenever a commander would be able to prepare tactics. You gain a commander's banner that grants you a 30-foot [aura](/action/aura-monster-core) for the purposes of using your tactics, but the banner does not grant the commander's banner bonus to Will saves and DCs against fear effects. You become trained in [commander](/class/commander-battlecry) class DC and Warfare [Lore](/rule/lore-skill-player-core); if you were already trained in Warfare Lore, you become trained in another Lore skill of your choice.\n\nCommander",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -1962,7 +1963,7 @@
     "systemVersion": "1.2.10",
     "name": "Commander's Banner",
     "slug": "commander-s-banner-battlecry",
-    "descr": "A commander needs a battle standard to help guide their allies on the field. You start play with a custom banner that you can use to signal allies when using tactics (see below) or to deploy specific abilities. Your banner can be affixed to a weapon or shield you are wielding, attached to a simple pole or handle and held in one hand, or worn affixed to a pole alongside your backpack. Your banner might be a literal flag or pennant, a decorated fan, a personalized totem, or some other highly visible and item of negligible or light Bulk. Your banner requires customization and influences your allies' morale, so you can have only one banner at a time designated as your commander's banner; designating a new banner or standard as your commander's banner takes 1 minute.\n\nAs long as your banner is visible and in your possession, it provides an aura that gives you and all allies in a 30-foot emanation a +1 status bonus to Will saves and DCs against fear effects. You can pause or resume this effect as part of any action you would typically use to stow or retrieve your banner. If your banner is destroyed or stolen, allies currently benefiting from its bonuses become [Frightened 1](/condition/frightened-player-core). This effect has the aura, emotion, mental, and [visual](/trait/visual) traits.\n\nSome abilities allow you to place your banner in a specialized manner, such as the Commander's Companion and [Plant Banner](/feat/plant-banner-battlecry) feats. As long as you have placed your banner in this way, any banner abilities originate from your banner's space instead of your own, and you gain the same basic benefits as when it is in your possession. An unattended banner has the base Hardness and Hit Points of a standard item of its type (usually cloth, thin leather, or thin wood) or the Hardness and Hit Points of the object it is affixed to, whichever is greater.",
+    "descr": "A commander needs a battle standard to help guide their allies on the field. You start play with a custom banner that you can use to signal allies when using tactics (see below) or to deploy specific abilities. Your banner can be affixed to a weapon or shield you are wielding, attached to a simple pole or handle and held in one hand, or worn affixed to a pole alongside your backpack. Your banner might be a literal flag or pennant, a decorated fan, a personalized totem, or some other highly visible and item of negligible or light Bulk. Your banner requires customization and influences your allies' morale, so you can have only one banner at a time designated as your commander's banner; designating a new banner or standard as your commander's banner takes 1 minute.\n\nAs long as your banner is visible and in your possession, it provides an aura that gives you and all allies in a 30-foot [emanation](/rule/emanation-rules-2387) a +1 status bonus to Will saves and DCs against fear effects. You can pause or resume this effect as part of any action you would typically use to stow or retrieve your banner. If your banner is destroyed or stolen, allies currently benefiting from its bonuses become [Frightened 1](/condition/frightened-player-core). This effect has the [aura](/trait/aura), [emotion](/trait/emotion), [mental](/trait/mental), and [visual](/trait/visual) traits.\n\nSome abilities allow you to place your banner in a specialized manner, such as the Commander's Companion and [Plant Banner](/feat/plant-banner-battlecry) feats. As long as you have placed your banner in this way, any banner abilities originate from your banner's space instead of your own, and you gain the same basic benefits as when it is in your possession. An unattended banner has the base Hardness and Hit Points of a standard item of its type (usually cloth, thin leather, or thin wood) or the Hardness and Hit Points of the object it is affixed to, whichever is greater.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -2007,7 +2008,7 @@
     "systemVersion": "1.2.10",
     "name": "Commander's Companion",
     "slug": "commander-s-companion-battlecry",
-    "descr": "You gain the service of a young animal companion. You can affix your banner to your companion's saddle, barding, or a simple harness, determining the effects of your commander's banner and other abilities that use your banner from your companion's space, even if you are not currently riding your companion. A companion granted by this feat always counts as one of your squadmates and does not count against your maximum number of squadmates.\n\n---\n\n**Special** When you use Command an Animal to command the companion granted by this feat, it gains a reaction it can only use in response to your tactics. This reaction is lost if it is not used by the end of your turn.",
+    "descr": "You gain the service of a young animal companion. You can affix your banner to your companion's saddle, barding, or a simple harness, determining the effects of your commander's banner and other abilities that use your banner from your companion's space, even if you are not currently riding your companion. A companion granted by this feat always counts as one of your squadmates and does not count against your maximum number of squadmates.\n\n---\n\n**Special** When you use [Command an Animal](/action/command-an-animal-player-core) to command the companion granted by this feat, it gains a reaction it can only use in response to your tactics. This reaction is lost if it is not used by the end of your turn.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -2106,7 +2107,7 @@
         "commander",
         "mental"
       ],
-      "prerequisites": "Deceptive Tactics",
+      "prerequisites": "[Deceptive Tactics](/feat/deceptive-tactics-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2163,7 +2164,7 @@
       "traits": [
         "commander"
       ],
-      "prerequisites": "Adaptive Stratagem",
+      "prerequisites": "[Adaptive Stratagem](/feat/adaptive-stratagem-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2202,14 +2203,14 @@
     "systemVersion": "1.2.10",
     "name": "Coordinated Tactics",
     "slug": "coordinated-tactics-battlecry",
-    "descr": "You and your follower fight in tandem. Whenever you and your active follower are adjacent to the same foe, you are both flanking that foe with each other, regardless of your actual positions.",
+    "descr": "You and your follower fight in tandem. Whenever you and your active follower are adjacent to the same foe, you are both [flanking](/rule/flanking-rules-2375) that foe with each other, regardless of your actual positions.",
     "data": {
       "level": 12,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Captain Dedication",
+      "prerequisites": "[Captain Dedication](/feat/captain-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2307,7 +2308,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Crossbow Infiltrator Dedication",
+      "prerequisites": "[Crossbow Infiltrator Dedication](/feat/crossbow-infiltrator-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2353,7 +2354,7 @@
         "archetype",
         "dedication"
       ],
-      "prerequisites": "trained in Stealth",
+      "prerequisites": "trained in [Stealth](/rule/stealth-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2404,7 +2405,7 @@
         "archetype",
         "skill"
       ],
-      "prerequisites": "Cavalier Dedication; trained in Nature",
+      "prerequisites": "[Cavalier Dedication](/feat/cavalier-dedication-player-core-2); trained in [Nature](/rule/nature-skill-player-core)",
       "frequency": "",
       "requirements": "Your mount can reach your landing location with a single Stride",
       "trigger": "You fall from a height of 15 feet or higher",
@@ -2460,7 +2461,7 @@
         "manipulate",
         "visual"
       ],
-      "prerequisites": "Necrologist Dedication",
+      "prerequisites": "[Necrologist Dedication](/feat/necrologist-dedication-battlecry)",
       "frequency": "once per 10 minutes",
       "requirements": "Your horde is raised",
       "trigger": "",
@@ -2520,7 +2521,7 @@
     "systemVersion": "1.2.10",
     "name": "Dashing Pickup",
     "slug": "dashing-pickup-battlecry",
-    "descr": "You Command an Animal to order your mount to Stride (or to Burrow, Climb, Fly, or Swim if it has the corresponding movement type). At any point during this movement, it must move adjacent to you. As it passes you, you [Mount](/action/mount-player-core) your mount. You can increase the number of actions you use with Dashing Pickup to 2 to make your mount Stride twice, or to 3 to make your mount Stride four times; you must use enough actions to ensure your mount is able to move adjacent to you at some point during this movement, and you cannot use this activity if it is not possible for your mount to do so.",
+    "descr": "You [Command an Animal](/action/command-an-animal-player-core) to order your mount to Stride (or to Burrow, Climb, Fly, or Swim if it has the corresponding movement type). At any point during this movement, it must move adjacent to you. As it passes you, you [Mount](/action/mount-player-core) your mount. You can increase the number of actions you use with Dashing Pickup to 2 to make your mount Stride twice, or to 3 to make your mount Stride four times; you must use enough actions to ensure your mount is able to move adjacent to you at some point during this movement, and you cannot use this activity if it is not possible for your mount to do so.",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -2528,7 +2529,7 @@
         "archetype",
         "skill"
       ],
-      "prerequisites": "Cavalier Dedication; expert in Acrobatics or Athletics",
+      "prerequisites": "[Cavalier Dedication](/feat/cavalier-dedication-player-core-2); expert in [Acrobatics](/rule/acrobatics-skill-player-core) or [Athletics](/rule/athletics-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2581,7 +2582,7 @@
         "concentrate",
         "magical"
       ],
-      "prerequisites": "Necrologist Dedication",
+      "prerequisites": "[Necrologist Dedication](/feat/necrologist-dedication-battlecry)",
       "frequency": "",
       "requirements": "Your horde is raised",
       "trigger": "",
@@ -2631,14 +2632,14 @@
     "systemVersion": "1.2.10",
     "name": "Deathblow",
     "slug": "deathblow-battlecry",
-    "descr": "Your carefully prepared and placed shot brings instant death to your target. Attempt a Strike with a blowgun or sling using ammunition that you have poisoned with your simple injury poison. If the Strike is successful and you are [Hidden](/condition/hidden-player-core) from the target, or unnoticed or undetected by them, the target must succeed at a Fortitude save against your class DC or die; this is a death and incapacitation effect. A creature that survives is temporarily immune to the instant death effect of Deathblow for 1 day.",
+    "descr": "Your carefully prepared and placed shot brings instant death to your target. Attempt a Strike with a [blowgun](/item/blowgun-player-core) or [sling](/item/sling-player-core) using ammunition that you have poisoned with your simple injury poison. If the Strike is successful and you are [Hidden](/condition/hidden-player-core) from the target, or unnoticed or undetected by them, the target must succeed at a Fortitude save against your class DC or die; this is a [death](/trait/death) and [incapacitation](/trait/incapacitation) effect. A creature that survives is temporarily immune to the instant death effect of Deathblow for 1 day.",
     "data": {
       "level": 16,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Guerrilla Dedication; Poisoned Sticks and Stones",
+      "prerequisites": "[Guerrilla Dedication](/feat/guerrilla-dedication-battlecry); [Poisoned Sticks and Stones](/feat/poisoned-sticks-and-stones-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2685,7 +2686,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Necrologist Dedication",
+      "prerequisites": "[Necrologist Dedication](/feat/necrologist-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2724,7 +2725,7 @@
     "systemVersion": "1.2.10",
     "name": "Deceptive Tactics",
     "slug": "deceptive-tactics-battlecry",
-    "descr": "**Requirements** You can prepare at least three tactics.\n\n---\n\nYour training has taught you that the art of war is the art of deception. You can use your Warfare Lore modifier in place of your Deception modifier for Deception checks to Create A Diversion, Create A Diversion, Create A Diversion, or Feint, and can use your proficiency rank in Warfare Lore instead of your proficiency rank in Deception to meet the prerequisites of feats that modify the [Create A Diversion](/action/create-a-diversion-player-core) or [Feint](/action/feint-player-core) actions (such as [Lengthy Diversion](/feat/lengthy-diversion-player-core)). You gain the Lengthy Diversion feat.",
+    "descr": "**Requirements** You can prepare at least three tactics.\n\n---\n\nYour training has taught you that the art of war is the art of deception. You can use your Warfare Lore modifier in place of your [Deception](/rule/deception-skill-player-core) modifier for Deception checks to Create A Diversion, Create A Diversion, Create A Diversion, or Feint, and can use your proficiency rank in Warfare Lore instead of your proficiency rank in Deception to meet the prerequisites of feats that modify the [Create A Diversion](/action/create-a-diversion-player-core) or [Feint](/action/feint-player-core) actions (such as [Lengthy Diversion](/feat/lengthy-diversion-player-core)). You gain the Lengthy Diversion feat.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -2817,7 +2818,7 @@
     "systemVersion": "1.2.10",
     "name": "Defiant Banner",
     "slug": "defiant-banner-battlecry",
-    "descr": "You vigorously wave your banner to remind yourself and your allies that you can and must endure. You and all allies within the aura of your commander's banner when you use this action gain resistance to bludgeoning, piercing, and slashing damage equal to your Intelligence modifier until the start of your next turn.\n\nEffect: Defiant Banner",
+    "descr": "You vigorously wave your banner to remind yourself and your allies that you can and must endure. You and all allies within the aura of your commander's banner when you use this action gain [resistance](/rule/resistance-rules-2318) to bludgeoning, piercing, and slashing damage equal to your Intelligence modifier until the start of your next turn.\n\nEffect: Defiant Banner",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -2953,7 +2954,7 @@
     "systemVersion": "1.2.10",
     "name": "Demolish Defenses",
     "slug": "demolish-defenses-battlecry",
-    "descr": "With a powerful blow, you crack a foe's armor or tough hide, opening it up for further attacks. Make a melee Strike. This Strike deals one additional weapon die of damage; if the target is your taunted enemy, this increases to two additional weapon die of damage. This counts as two attacks for the purposes of calculating your multiple attack penalty. If you hit and deal damage, the target must attempt a Fortitude saving throw against your class DC.\n\n---\n\n**Critical Success** The target takes no additional effect.\n\n**Success** The target is [Off Guard](/condition/off-guard-player-core) until the end of your next turn.\n\n**Failure** The target is [Clumsy 2](/condition/clumsy-player-core) until the end of your next turn. Once it loses this clumsy condition, it's off-guard for 1 round.\n\n**Critical Failure** As failure, but the target is Clumsy 3.",
+    "descr": "With a powerful blow, you crack a foe's armor or tough hide, opening it up for further attacks. Make a melee Strike. This Strike deals one additional weapon die of damage; if the target is your taunted enemy, this increases to two additional weapon die of damage. This counts as two attacks for the purposes of calculating your [multiple attack penalty](/rule/multiple-attack-penalty-rules-2289). If you hit and deal damage, the target must attempt a Fortitude saving throw against your class DC.\n\n---\n\n**Critical Success** The target takes no additional effect.\n\n**Success** The target is [Off Guard](/condition/off-guard-player-core) until the end of your next turn.\n\n**Failure** The target is [Clumsy 2](/condition/clumsy-player-core) until the end of your next turn. Once it loses this clumsy condition, it's off-guard for 1 round.\n\n**Critical Failure** As failure, but the target is Clumsy 3.",
     "data": {
       "level": 18,
       "rarity": "common",
@@ -3009,7 +3010,7 @@
         "healing",
         "manipulate"
       ],
-      "prerequisites": "master in Medicine; Officer's Medical Training",
+      "prerequisites": "master in [Medicine](/rule/medicine-skill-player-core); [Officer's Medical Training](/feat/officer-s-medical-training-battlecry)",
       "frequency": "",
       "requirements": "You are holding a Healer'S Toolkit or are wearing one and have a free hand; the target's body is mostly intact; the target was not killed by a death effect",
       "trigger": "",
@@ -3059,7 +3060,7 @@
     "systemVersion": "1.2.10",
     "name": "Devastating Shield Wallop",
     "slug": "devastating-shield-wallop-battlecry",
-    "descr": "The impact of your shield sends foes tumbling to the ground. When you use Shield Wallop, after its other effects, the target attempts a Fortitude saving throw against your class DC. If your shield is a tower shield, fortress shield, or another shield that grants a higher circumstance bonus to AC when you [Take Cover](/action/take-cover-player-core) behind it, the target takes a –2 circumstance penalty to this saving throw.\n\n---\n\n**Critical Success** The target takes no additional effect.\n\n**Success** The target is [Off Guard](/condition/off-guard-player-core) to you until the end of the current turn.\n\n**Failure** The target is knocked [Prone](/condition/prone-player-core).\n\n**Critical Failure** The target is knocked prone and [Stunned 1](/condition/stunned-player-core).",
+    "descr": "The impact of your shield sends foes tumbling to the ground. When you use [Shield Wallop](/feat/shield-wallop-battlecry), after its other effects, the target attempts a Fortitude saving throw against your class DC. If your shield is a tower shield, fortress shield, or another shield that grants a higher circumstance bonus to AC when you [Take Cover](/action/take-cover-player-core) behind it, the target takes a –2 circumstance penalty to this saving throw.\n\n---\n\n**Critical Success** The target takes no additional effect.\n\n**Success** The target is [Off Guard](/condition/off-guard-player-core) to you until the end of the current turn.\n\n**Failure** The target is knocked [Prone](/condition/prone-player-core).\n\n**Critical Failure** The target is knocked prone and [Stunned 1](/condition/stunned-player-core).",
     "data": {
       "level": 12,
       "rarity": "common",
@@ -3067,7 +3068,7 @@
         "flourish",
         "guardian"
       ],
-      "prerequisites": "Shield Wallop",
+      "prerequisites": "[Shield Wallop](/feat/shield-wallop-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3118,7 +3119,7 @@
       "traits": [
         "guardian"
       ],
-      "prerequisites": "Intercept Attack",
+      "prerequisites": "[Intercept Attack](/action/intercept-attack-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "You Intercept an Attack that was made with a melee weapon by a creature you're adjacent to",
@@ -3158,7 +3159,7 @@
     "systemVersion": "1.2.10",
     "name": "Dismal Harvest",
     "slug": "dismal-harvest-battlecry",
-    "descr": "**Frequency** once per round\n\n**Trigger** Your last action was a Mobbing Assault made by your horde that reduced at least one living creature to 0 Hit Points.\n\n---\n\nThe expiring breaths of your enemies fuel your power. You gain 15 temporary Hit Points that last for 1 minute. The temporary Hit Points you gain increase by 5 at 10th level and every 2 levels thereafter.",
+    "descr": "**Frequency** once per round\n\n**Trigger** Your last action was a Mobbing Assault made by your horde that reduced at least one living creature to 0 Hit Points.\n\n---\n\nThe expiring breaths of your enemies fuel your power. You gain 15 [temporary Hit Points](/rule/temporary-hit-points-rules-2321) that last for 1 minute. The temporary Hit Points you gain increase by 5 at 10th level and every 2 levels thereafter.",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -3167,7 +3168,7 @@
         "concentrate",
         "magical"
       ],
-      "prerequisites": "Necrologist Dedication",
+      "prerequisites": "[Necrologist Dedication](/feat/necrologist-dedication-battlecry)",
       "frequency": "once per round",
       "requirements": "",
       "trigger": "Your last action was a Mobbing Assault made by your horde that reduced at least one living creature to 0 Hit Points",
@@ -3360,7 +3361,7 @@
       "traits": [
         "guardian"
       ],
-      "prerequisites": "Intercept Attack",
+      "prerequisites": "[Intercept Attack](/action/intercept-attack-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3406,7 +3407,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Veteran Follower",
+      "prerequisites": "[Veteran Follower](/feat/veteran-follower-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3451,7 +3452,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Captain Dedication",
+      "prerequisites": "[Captain Dedication](/feat/captain-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3534,7 +3535,7 @@
     "systemVersion": "1.2.10",
     "name": "Fabricate Truth",
     "slug": "fabricate-truth-battlecry",
-    "descr": "You invent a false truth by fast talking, switching arguments, shifting the standard of evidence, and generally confounding others. Choose a creature within 30 feet that you're aware of. Attempt a Deception check against that target's Will DC. Regardless of your result, the target is temporarily immune to your attempts to Fabricate Truth for 10 minutes.\n\n---\n\n**Critical Success** The target becomes [Stupefied 2](/condition/stupefied-player-core) for 1 round.\n\n**Success** The target becomes Stupefied 1 for 1 round.",
+    "descr": "You invent a false truth by fast talking, switching arguments, shifting the standard of evidence, and generally confounding others. Choose a creature within 30 feet that you're aware of. Attempt a [Deception](/rule/deception-skill-player-core) check against that target's Will DC. Regardless of your result, the target is temporarily immune to your attempts to Fabricate Truth for 10 minutes.\n\n---\n\n**Critical Success** The target becomes [Stupefied 2](/condition/stupefied-player-core) for 1 round.\n\n**Success** The target becomes Stupefied 1 for 1 round.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -3546,7 +3547,7 @@
         "linguistic",
         "mental"
       ],
-      "prerequisites": "Field Propagandist Dedication",
+      "prerequisites": "[Field Propagandist Dedication](/feat/field-propagandist-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3611,7 +3612,7 @@
     "systemVersion": "1.2.10",
     "name": "Faithful Stride",
     "slug": "faithful-stride-battlecry",
-    "descr": "**Requirements** You are riding your mount.\n\n---\n\nConfident in your faith, you Command an Animal to order your mount to Stride up to twice its Speed (or up to three times its Speed if you used 3 actions for Faithful Stride). During this movement, your mount can Stride across liquid and other surfaces that don't support its weight. If your mount ends its movement on a surface that can't support it, your mount (and you) fall in or it collapses as normal.",
+    "descr": "**Requirements** You are riding your mount.\n\n---\n\nConfident in your faith, you [Command an Animal](/action/command-an-animal-player-core) to order your mount to Stride up to twice its Speed (or up to three times its Speed if you used 3 actions for Faithful Stride). During this movement, your mount can Stride across liquid and other surfaces that don't support its weight. If your mount ends its movement on a surface that can't support it, your mount (and you) fall in or it collapses as normal.",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -3619,7 +3620,7 @@
         "champion",
         "magical"
       ],
-      "prerequisites": "Faithful Steed",
+      "prerequisites": "[Faithful Steed](/feat/faithful-steed-player-core-2)",
       "frequency": "",
       "requirements": "You are riding your mount",
       "trigger": "",
@@ -3663,7 +3664,7 @@
     "systemVersion": "1.2.10",
     "name": "Field Propagandist Dedication",
     "slug": "field-propagandist-dedication-battlecry",
-    "descr": "Having devoted your life to crafting propaganda, you know that winning the hearts and minds of soldiers can be a deciding factor in securing the successful outcome of a war. You gain the [Spread Propaganda](/action/spread-propaganda-battlecry) exploration activity.\n\nWhile you are not immune to propaganda, you are resistant to it. You gain a +2 circumstance bonus to your Perception DC against attempts made by others to Lie to you. If you have the Lie to Me skill feat, you gain a +2 circumstance bonus to your Deception DC.\n\nYou become trained in Society. If you were already trained, you become an expert instead.\n\nField Propagandist",
+    "descr": "Having devoted your life to crafting propaganda, you know that winning the hearts and minds of soldiers can be a deciding factor in securing the successful outcome of a war. You gain the [Spread Propaganda](/action/spread-propaganda-battlecry) exploration activity.\n\nWhile you are not immune to propaganda, you are resistant to it. You gain a +2 circumstance bonus to your Perception DC against attempts made by others to Lie to you. If you have the [Lie to Me](/feat/lie-to-me-player-core) skill feat, you gain a +2 circumstance bonus to your Deception DC.\n\nYou become trained in [Society](/rule/society-skill-player-core). If you were already trained, you become an expert instead.\n\nField Propagandist",
     "data": {
       "level": 2,
       "rarity": "uncommon",
@@ -3671,7 +3672,7 @@
         "archetype",
         "dedication"
       ],
-      "prerequisites": "Charisma +2; trained in Deception and Diplomacy",
+      "prerequisites": "Charisma +2; trained in [Deception](/rule/deception-skill-player-core) and Diplomacy",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3723,7 +3724,7 @@
         "flourish",
         "guardian"
       ],
-      "prerequisites": "trained in Athletics",
+      "prerequisites": "trained in [Athletics](/rule/athletics-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3776,7 +3777,7 @@
         "archetype",
         "flourish"
       ],
-      "prerequisites": "Munitions Master Dedication",
+      "prerequisites": "[Munitions Master Dedication](/feat/munitions-master-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3829,7 +3830,7 @@
         "commander",
         "fortune"
       ],
-      "prerequisites": "Guiding Shot or Set-Up Strike",
+      "prerequisites": "[Guiding Shot](/feat/guiding-shot-battlecry) or [Set-Up Strike](/feat/set-up-strike-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3884,7 +3885,7 @@
         "incapacitation",
         "mental"
       ],
-      "prerequisites": "Guerrilla Dedication",
+      "prerequisites": "[Guerrilla Dedication](/feat/guerrilla-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3950,7 +3951,7 @@
       "traits": [
         "guardian"
       ],
-      "prerequisites": "Intercept Attack",
+      "prerequisites": "[Intercept Attack](/action/intercept-attack-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3996,7 +3997,7 @@
         "archetype",
         "magical"
       ],
-      "prerequisites": "Necrologist Dedication",
+      "prerequisites": "[Necrologist Dedication](/feat/necrologist-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -4040,7 +4041,7 @@
     "systemVersion": "1.2.10",
     "name": "Glorious Banner",
     "slug": "glorious-banner-battlecry",
-    "descr": "Your banner is an awesome sight to behold. Your commander's banner now affects a 60-foot emanation (or an 80-foot burst if you are using Plant Banner); the status bonus to Will saves and DCs against fear effects granted to your allies increases to +2; and you and affected allies gain a +1 status bonus to AC, Fortitude saves, and Reflex saves. Enemies within the aura of your commander's banner take a –2 status penalty to Will saves as long as they can see your banner.",
+    "descr": "Your banner is an awesome sight to behold. Your commander's banner now affects a 60-foot [emanation](/rule/emanation-rules-2387) (or an 80-foot [burst](/rule/burst-rules-2385) if you are using Plant Banner); the status bonus to Will saves and DCs against [fear](/trait/fear) effects granted to your allies increases to +2; and you and affected allies gain a +1 status bonus to AC, Fortitude saves, and Reflex saves. Enemies within the aura of your commander's banner take a –2 status penalty to Will saves as long as they can see your banner.",
     "data": {
       "level": 20,
       "rarity": "common",
@@ -4093,7 +4094,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Necrologist Dedication",
+      "prerequisites": "[Necrologist Dedication](/feat/necrologist-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -4271,7 +4272,7 @@
     "systemVersion": "1.2.10",
     "name": "Guardian Dedication",
     "slug": "guardian-dedication-battlecry",
-    "descr": "You become trained in Athletics; if you were already trained in Athletics, you instead become trained in a skill of your choice. You become trained in [guardian](/class/guardian-battlecry) class DC.\n\nYou become trained in light armor and medium armor. If you already were trained in light armor and medium armor, you gain training in heavy armor as well. Whenever you gain a class feature that grants you expert or greater proficiency in any type of armor (but not unarmored defense), you also gain that proficiency in the armor types granted to you by this feat. If you have a class feature that grants you expert proficiency in unarmored defense and you're 13th level or higher, you also become an expert in the armor types granted to you by this feat.\n\nYou can use the [Taunt](/action/taunt-battlecry) action.\n\nGuardian",
+    "descr": "You become trained in [Athletics](/rule/athletics-skill-player-core); if you were already trained in Athletics, you instead become trained in a skill of your choice. You become trained in [guardian](/class/guardian-battlecry) class DC.\n\nYou become trained in light armor and medium armor. If you already were trained in light armor and medium armor, you gain training in heavy armor as well. Whenever you gain a class feature that grants you expert or greater proficiency in any type of armor (but not unarmored defense), you also gain that proficiency in the armor types granted to you by this feat. If you have a class feature that grants you expert proficiency in unarmored defense and you're 13th level or higher, you also become an expert in the armor types granted to you by this feat.\n\nYou can use the [Taunt](/action/taunt-battlecry) action.\n\nGuardian",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -4425,7 +4426,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Guardian Dedication; class granting no more Hit Points per level than 10 + your Constitution modifier",
+      "prerequisites": "[Guardian Dedication](/feat/guardian-dedication-battlecry); class granting no more Hit Points per level than 10 + your Constitution modifier",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -4515,7 +4516,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Guardian Dedication",
+      "prerequisites": "[Guardian Dedication](/feat/guardian-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -4598,7 +4599,7 @@
     "systemVersion": "1.2.10",
     "name": "Guerrilla Dedication",
     "slug": "guerrilla-dedication-battlecry",
-    "descr": "You're skilled in subtle tactics and using the environment against your enemies. You become trained in your choice of Deception or Thievery; if you are already trained in both, you become an expert in one instead. When you take this dedication, choose a single, discrete urban or wilderness location, such as \"Mzali\" or \"the Verduran Forest\"; this becomes your favored location. When you are in this location and undetected by all enemies, you can [Sneak](/action/sneak-player-core) without attempting a Stealth check as long as you move no more than half your Speed. During exploration, this also allows you to automatically approach within 15 feet of other creatures while Avoiding their Notice, as long as they aren't actively Searching or on guard.\n\nYou can change your favored location by spending 1 week of downtime in the new location you would like to set as your favored location.\n\nGuerrilla",
+    "descr": "You're skilled in subtle tactics and using the environment against your enemies. You become trained in your choice of [Deception](/rule/deception-skill-player-core) or [Thievery](/rule/thievery-skill-player-core); if you are already trained in both, you become an expert in one instead. When you take this dedication, choose a single, discrete urban or wilderness location, such as \"Mzali\" or \"the Verduran Forest\"; this becomes your favored location. When you are in this location and [undetected](/condition/undetected-player-core) by all enemies, you can [Sneak](/action/sneak-player-core) without attempting a Stealth check as long as you move no more than half your Speed. During exploration, this also allows you to automatically approach within 15 feet of other creatures while Avoiding their Notice, as long as they aren't actively [Searching](/action/search-player-core) or on guard.\n\nYou can change your favored location by spending 1 week of downtime in the new location you would like to set as your favored location.\n\nGuerrilla",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -4606,7 +4607,7 @@
         "archetype",
         "dedication"
       ],
-      "prerequisites": "trained in Stealth and Survival",
+      "prerequisites": "trained in [Stealth](/rule/stealth-skill-player-core) and Survival",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -4657,7 +4658,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Guerrilla Dedication",
+      "prerequisites": "[Guerrilla Dedication](/feat/guerrilla-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -4696,7 +4697,7 @@
     "systemVersion": "1.2.10",
     "name": "Guiding Shot",
     "slug": "guiding-shot-battlecry",
-    "descr": "**Requirements** You are wielding a ranged weapon.\n\n---\n\nYour ranged attack helps guide your allies into striking your enemy's weak point. Attempt a Strike with the required weapon. If the Strike hits, the next creature other than you to attack the same target before the start of your next turn gains a +1 circumstance bonus to their roll, or a +2 circumstance bonus if your Strike was a critical hit.\n\nEffect: Guiding Shot",
+    "descr": "**Requirements** You are wielding a ranged weapon.\n\n---\n\nYour ranged attack helps guide your allies into striking your enemy's weak point. Attempt a [Strike](/action/strike-player-core) with the required weapon. If the Strike hits, the next creature other than you to attack the same target before the start of your next turn gains a +1 circumstance bonus to their roll, or a +2 circumstance bonus if your Strike was a critical hit.\n\nEffect: Guiding Shot",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -4749,7 +4750,7 @@
     "systemVersion": "1.2.10",
     "name": "Hampering Stance",
     "slug": "hampering-stance-battlecry",
-    "descr": "You make it difficult for enemies to move past you. While you are in this stance, squares in a 5-foot emanation are difficult terrain for your enemies.",
+    "descr": "You make it difficult for enemies to move past you. While you are in this stance, squares in a 5-foot [emanation](/rule/emanation-rules-2387) are [difficult terrain](/rule/difficult-terrain-rules-2366) for your enemies.",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -4808,7 +4809,7 @@
     "systemVersion": "1.2.10",
     "name": "Hit and Run",
     "slug": "hit-and-run-battlecry",
-    "descr": "**Requirements** You are unnoticed or undetected by your target.\n\n---\n\nLeaping from a hiding place, you quickly attack your foe before retreating. You Stride or Step, then attempt a melee or ranged Strike against a creature. After your Strike, you [Sneak](/action/sneak-player-core) away. None of the movement taken as part of this activity triggers reactions.",
+    "descr": "**Requirements** You are [unnoticed](/condition/unnoticed-player-core) or [undetected](/condition/undetected-player-core) by your target.\n\n---\n\nLeaping from a hiding place, you quickly attack your foe before retreating. You Stride or Step, then attempt a melee or ranged Strike against a creature. After your Strike, you [Sneak](/action/sneak-player-core) away. None of the movement taken as part of this activity triggers reactions.",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -4816,7 +4817,7 @@
         "archetype",
         "flourish"
       ],
-      "prerequisites": "Guerrilla Dedication; expert in Stealth",
+      "prerequisites": "[Guerrilla Dedication](/feat/guerrilla-dedication-battlecry); expert in [Stealth](/rule/stealth-skill-player-core)",
       "frequency": "",
       "requirements": "You are unnoticed or undetected by your target",
       "trigger": "",
@@ -4861,7 +4862,7 @@
     "systemVersion": "1.2.10",
     "name": "Iivlar Weaving",
     "slug": "iivlar-weaving-battlecry",
-    "descr": "Planar thread produced by creatures called iivlars is woven into your skin. This thread glows with dim light in a 10-foot emanation. You can Sustain to extinguish, reactivate, or adjust the coloration of this light.",
+    "descr": "Planar thread produced by creatures called iivlars is woven into your skin. This thread glows with [dim light](/rule/dim-light-rules-2403) in a 10-foot [emanation](/rule/emanation-rules-2387). You can Sustain to extinguish, reactivate, or adjust the coloration of this light.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -4906,7 +4907,7 @@
     "systemVersion": "1.2.10",
     "name": "Iivlar's Boundary Break",
     "slug": "iivlar-s-boundary-break-battlecry",
-    "descr": "You can bend the boundary between planes with the natural skill of an iivlar. You can cast [Flicker](/spell/flicker-player-core) as a 4th-rank occult innate spell once per day. When you Sustain the spell, increase the distance you teleport to 15 feet.",
+    "descr": "You can bend the boundary between planes with the natural skill of an iivlar. You can cast [Flicker](/spell/flicker-player-core) as a 4th-rank occult innate spell once per day. When you [Sustain](/action/sustain-player-core) the spell, increase the distance you teleport to 15 feet.",
     "data": {
       "level": 13,
       "rarity": "common",
@@ -4958,7 +4959,7 @@
       "traits": [
         "jotunborn"
       ],
-      "prerequisites": "keeper jotunborn heritage",
+      "prerequisites": "[keeper jotunborn](/heritage/keeper-jotunborn-battlecry) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "You are struck by a critical hit that deals physical damage",
@@ -5058,7 +5059,7 @@
         "concentrate",
         "flourish"
       ],
-      "prerequisites": "Grasping Corpses",
+      "prerequisites": "[Grasping Corpses](/feat/grasping-corpses-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -5107,14 +5108,14 @@
     "systemVersion": "1.2.10",
     "name": "Infiltration Assassination",
     "slug": "infiltration-assassination-battlecry",
-    "descr": "**Requirements** You're wearing a loaded gauntlet bow.\n\n---\n\nWith a high-priority target in reach, you quickly move to eliminate them. Make a melee Strike using your gauntlet bow as a gauntlet. If the Strike is successful, you automatically latch onto the target, giving them the [Grabbed](/condition/grabbed-player-core) condition, then make a ranged Strike against them with your gauntlet bow. This Strike does not trigger reactions normally triggered by ranged attacks. If you are holding or wearing an injury poison, you can apply it to the bolt used in the attack as a free action before making the ranged Strike.",
+    "descr": "**Requirements** You're wearing a loaded [gauntlet bow](/item/gauntlet-bow-battlecry).\n\n---\n\nWith a high-priority target in reach, you quickly move to eliminate them. Make a melee Strike using your gauntlet bow as a gauntlet. If the Strike is successful, you automatically latch onto the target, giving them the [Grabbed](/condition/grabbed-player-core) condition, then make a ranged Strike against them with your gauntlet bow. This Strike does not trigger reactions normally triggered by ranged attacks. If you are holding or wearing an injury poison, you can apply it to the bolt used in the attack as a free action before making the ranged Strike.",
     "data": {
       "level": 10,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Crossbow Infiltrator Dedication",
+      "prerequisites": "[Crossbow Infiltrator Dedication](/feat/crossbow-infiltrator-dedication-battlecry)",
       "frequency": "",
       "requirements": "You're wearing a loaded gauntlet bow",
       "trigger": "",
@@ -5161,7 +5162,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Crossbow Infiltrator Dedication",
+      "prerequisites": "[Crossbow Infiltrator Dedication](/feat/crossbow-infiltrator-dedication-battlecry)",
       "frequency": "",
       "requirements": "You're not Fatigued",
       "trigger": "",
@@ -5200,14 +5201,14 @@
     "systemVersion": "1.2.10",
     "name": "Infiltrator's Reload",
     "slug": "infiltrator-s-reload-battlecry",
-    "descr": "You specialize in reloading while preparing for the next step in your infiltration. Interact to reload a weapon you have familiarity with from this archetype, then either Hide, [Sneak](/action/sneak-player-core), or [Take Cover](/action/take-cover-player-core).",
+    "descr": "You specialize in reloading while preparing for the next step in your infiltration. Interact to reload a weapon you have familiarity with from this archetype, then either [Hide](/action/hide-player-core), [Sneak](/action/sneak-player-core), or [Take Cover](/action/take-cover-player-core).",
     "data": {
       "level": 6,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Crossbow Infiltrator Dedication; expert in Stealth",
+      "prerequisites": "[Crossbow Infiltrator Dedication](/feat/crossbow-infiltrator-dedication-battlecry); expert in [Stealth](/rule/stealth-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -5291,7 +5292,7 @@
     "systemVersion": "1.2.10",
     "name": "Intimidating Spell",
     "slug": "intimidating-spell-battlecry",
-    "descr": "The devastation wrought by your large-scale spells is particularly terrifying. If the next action you use is to Cast a Spell that deals damage in an area, any target who fails their saving throw is also [Frightened 1](/condition/frightened-player-core) (or Frightened 2 on a critical failure).",
+    "descr": "The devastation wrought by your large-scale spells is particularly terrifying. If the next action you use is to [Cast a Spell](/action/cast-a-spell-player-core) that deals damage in an area, any target who fails their saving throw is also [Frightened 1](/condition/frightened-player-core) (or Frightened 2 on a critical failure).",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -5302,7 +5303,7 @@
         "mental",
         "spellshape"
       ],
-      "prerequisites": "War Mage Dedication",
+      "prerequisites": "[War Mage Dedication](/feat/war-mage-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -5362,7 +5363,7 @@
     "systemVersion": "1.2.10",
     "name": "Invented Vulnerability",
     "slug": "invented-vulnerability-battlecry",
-    "descr": "**Frequency** once per round\n\n---\n\nYou list off the potential fears and weaknesses of an enemy you can see or hear, speaking with such certainty that they become real. Attempt a Deception check against the enemy's Will DC. Select bludgeoning, piercing, or slashing damage. Regardless of your result, the target is temporarily immune to Invented Vulnerability for 10 minutes.\n\n---\n\n**Critical Success** The target gains weakness to the selected type of damage equal to 3 + half your level for 1 round.\n\n**Success** The target gains weakness 5 to the selected type of damage for 1 round.\n\nEffect: Invented Vulnerability",
+    "descr": "**Frequency** once per round\n\n---\n\nYou list off the potential fears and weaknesses of an enemy you can see or hear, speaking with such certainty that they become real. Attempt a Deception check against the enemy's Will DC. Select bludgeoning, piercing, or slashing damage. Regardless of your result, the target is temporarily immune to Invented Vulnerability for 10 minutes.\n\n---\n\n**Critical Success** The target gains [weakness](/rule/weakness-rules-2317) to the selected type of damage equal to 3 + half your level for 1 round.\n\n**Success** The target gains weakness 5 to the selected type of damage for 1 round.\n\nEffect: Invented Vulnerability",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -5373,7 +5374,7 @@
         "linguistic",
         "mental"
       ],
-      "prerequisites": "Field Propagandist Dedication",
+      "prerequisites": "[Field Propagandist Dedication](/feat/field-propagandist-dedication-battlecry)",
       "frequency": "once per round",
       "requirements": "",
       "trigger": "",
@@ -5433,7 +5434,7 @@
     "systemVersion": "1.2.10",
     "name": "Invincible Army",
     "slug": "invincible-army-battlecry",
-    "descr": "**Frequency** once per round\n\n---\n\nYou enumerate the many virtues and victories of your chosen allies, creating a story of their invincibility so convincing that it is as good as the truth. Choose an ally you can see and attempt a Deception or Diplomacy check against the hard DC for the target's level. On a success, the target gains resistance 5 to either bludgeoning, piercing, or slashing damage, chosen when you use this ability; the type of damage resisted is usually tied to the story you tell about the character, such as giving them piercing resistance after telling a story about the time they rushed through a rain of arrows to take on an enemy encampment.\n\nYou can instead attempt your check against a very hard DC for the target's level to give them resistance to two damage types, adding acid, fire, cold, electricity, and sonic to the damage types you can grant resistance to.\n\nEffect: Invincible Army",
+    "descr": "**Frequency** once per round\n\n---\n\nYou enumerate the many virtues and victories of your chosen allies, creating a story of their invincibility so convincing that it is as good as the truth. Choose an ally you can see and attempt a [Deception](/rule/deception-skill-player-core) or [Diplomacy](/rule/diplomacy-skill-player-core) check against the hard DC for the target's level. On a success, the target gains [resistance](/rule/resistance-rules-2318) 5 to either bludgeoning, piercing, or slashing damage, chosen when you use this ability; the type of damage resisted is usually tied to the story you tell about the character, such as giving them piercing resistance after telling a story about the time they rushed through a rain of arrows to take on an enemy encampment.\n\nYou can instead attempt your check against a very hard DC for the target's level to give them resistance to two damage types, adding acid, fire, cold, electricity, and sonic to the damage types you can grant resistance to.\n\nEffect: Invincible Army",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -5444,7 +5445,7 @@
         "linguistic",
         "mental"
       ],
-      "prerequisites": "Field Propagandist Dedication",
+      "prerequisites": "[Field Propagandist Dedication](/feat/field-propagandist-dedication-battlecry)",
       "frequency": "once per round",
       "requirements": "",
       "trigger": "",
@@ -5511,7 +5512,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Guardian Dedication; expert in Fortitude saves",
+      "prerequisites": "[Guardian Dedication](/feat/guardian-dedication-battlecry); expert in Fortitude saves",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -5698,14 +5699,14 @@
     "systemVersion": "1.2.10",
     "name": "Jotun's Grasp",
     "slug": "jotun-s-grasp-battlecry",
-    "descr": "You've mastered a technique that allows you to close the gap on foes and wrestle them into submission. You Step and attempt an Athletics check to [Grapple](/action/grapple-player-core) a creature.",
+    "descr": "You've mastered a technique that allows you to close the gap on foes and wrestle them into submission. You [Step](/action/step-player-core) and attempt an [Athletics](/rule/athletics-skill-player-core) check to [Grapple](/action/grapple-player-core) a creature.",
     "data": {
       "level": 5,
       "rarity": "common",
       "traits": [
         "jotunborn"
       ],
-      "prerequisites": "expert in Athletics",
+      "prerequisites": "expert in [Athletics](/rule/athletics-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -5751,7 +5752,7 @@
       "traits": [
         "jotunborn"
       ],
-      "prerequisites": "Jotun's Battle Stance",
+      "prerequisites": "[Jotun's Battle Stance](/feat/jotun-s-battle-stance-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -5796,7 +5797,7 @@
       "traits": [
         "jotunborn"
       ],
-      "prerequisites": "Caretaker's Restoration",
+      "prerequisites": "[Caretaker's Restoration](/feat/caretaker-s-restoration-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -5880,7 +5881,7 @@
     "systemVersion": "1.2.10",
     "name": "Jotunborn Grappler",
     "slug": "jotunborn-grappler-battlecry",
-    "descr": "Wrestling is a common pastime for jotunborn, and you've done your fair share. You are trained in Athletics. If you would automatically become trained in Athletics (from your background or class, for example), you instead become trained in a skill of your choice. You also gain the [Titan Wrestler](/feat/titan-wrestler-player-core) skill feat.",
+    "descr": "Wrestling is a common pastime for jotunborn, and you've done your fair share. You are trained in [Athletics](/rule/athletics-skill-player-core). If you would automatically become trained in Athletics (from your background or class, for example), you instead become trained in a skill of your choice. You also gain the [Titan Wrestler](/feat/titan-wrestler-player-core) skill feat.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -5926,7 +5927,7 @@
     "systemVersion": "1.2.10",
     "name": "Jotunborn Lore",
     "slug": "jotunborn-lore-battlecry",
-    "descr": "You become trained in Occultism and Survival. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice. You also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Jotunborn Lore.\n\n---\n\n**Special** If you have the [Sage Jotunborn](/heritage/sage-jotunborn-battlecry) heritage, you gain the Additional [Lore](/feat/lore-player-core-2) feat a second time for a lore of your choice.",
+    "descr": "You become trained in [Occultism](/rule/occultism-skill-player-core) and [Survival](/rule/survival-skill-player-core). If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice. You also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Jotunborn Lore.\n\n---\n\n**Special** If you have the [Sage Jotunborn](/heritage/sage-jotunborn-battlecry) heritage, you gain the Additional [Lore](/feat/lore-player-core-2) feat a second time for a lore of your choice.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -5972,7 +5973,7 @@
     "systemVersion": "1.2.10",
     "name": "Jotunborn Weapon Familiarity",
     "slug": "jotunborn-weapon-familiarity-battlecry",
-    "descr": "You gain access to all uncommon weapons with the [jotunborn](/trait/jotunborn) trait. You have familiarity with weapons with the jotunborn trait plus the bola, greataxe, halberd, maul, longspear, and war flail—for the purpose of proficiency, you treat any of these that are martial weapons as simple weapons and any that are advanced weapons as martial weapons.",
+    "descr": "You gain access to all uncommon weapons with the [jotunborn](/trait/jotunborn) trait. You have familiarity with weapons with the jotunborn trait plus the [bola](/item/bola-player-core), [greataxe](/item/greataxe-player-core), [halberd](/item/halberd-player-core), [maul](/item/maul-player-core), [longspear](/item/longspear-player-core), and [war flail](/item/war-flail-player-core)—for the purpose of proficiency, you treat any of these that are martial weapons as simple weapons and any that are advanced weapons as martial weapons.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -6018,7 +6019,7 @@
     "systemVersion": "1.2.10",
     "name": "Juggernaut Charge",
     "slug": "juggernaut-charge-battlecry",
-    "descr": "**Requirements** You are wearing medium or heavy armor.\n\n---\n\nAs you move forward in a rush, you put the weight of your armor behind an attack that can drag a foe with you. You Stride. If you end your movement within melee reach of at least one enemy, you can make a melee Strike against that enemy, then Stride again. If your Strike hit and dealt damage, that enemy is pulled with you and is moved the same direction and distance as your second Stride.",
+    "descr": "**Requirements** You are wearing medium or heavy armor.\n\n---\n\nAs you move forward in a rush, you put the weight of your armor behind an attack that can drag a foe with you. You [Stride](/action/stride-player-core). If you end your movement within melee reach of at least one enemy, you can make a melee [Strike](/action/strike-player-core) against that enemy, then Stride again. If your Strike hit and dealt damage, that enemy is pulled with you and is moved the same direction and distance as your second Stride.",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -6071,7 +6072,7 @@
     "systemVersion": "1.2.10",
     "name": "Keep Up the Good Fight",
     "slug": "keep-up-the-good-fight-battlecry",
-    "descr": "**Frequency** once per hour\n\n**Trigger** An enemy reduces you to 0 Hit Points but doesn't kill you.\n\n---\n\nYour commitment to protecting others keeps you going, even against insurmountable odds. Instead of being knocked out, you're reduced to 1 Hit Point. You increase your [Wounded](/condition/wounded-player-core) value by 1 and gain a number of temporary Hit Points equal to your level that last for 1 round.",
+    "descr": "**Frequency** once per hour\n\n**Trigger** An enemy reduces you to 0 Hit Points but doesn't kill you.\n\n---\n\nYour commitment to protecting others keeps you going, even against insurmountable odds. Instead of being knocked out, you're reduced to 1 Hit Point. You increase your [Wounded](/condition/wounded-player-core) value by 1 and gain a number of [temporary Hit Points](/rule/temporary-hit-points-rules-2321) equal to your level that last for 1 round.",
     "data": {
       "level": 14,
       "rarity": "common",
@@ -6118,7 +6119,7 @@
     "systemVersion": "1.2.10",
     "name": "Larger Than Life (Guardian)",
     "slug": "larger-than-life-guardian-battlecry",
-    "descr": "When you're clad in the heaviest of armors, you have an outsized presence. Though you don't get any larger, you're treated as one size larger for the purposes of affecting other creatures with actions like [Disarm](/action/disarm-player-core), [Grapple](/action/grapple-player-core), [Reposition](/action/reposition-player-core), [Shove](/action/shove-player-core), and [Trip](/action/trip-player-core) while wearing heavy armor. Similarly, you're treated as one size larger for the purposes of creatures affecting you with those same actions, as well as with Swallow Whole and similar actions, while wearing heavy armor.",
+    "descr": "When you're clad in the heaviest of armors, you have an outsized presence. Though you don't get any larger, you're treated as one size larger for the purposes of affecting other creatures with actions like [Disarm](/action/disarm-player-core), [Grapple](/action/grapple-player-core), [Reposition](/action/reposition-player-core), [Shove](/action/shove-player-core), and [Trip](/action/trip-player-core) while wearing heavy armor. Similarly, you're treated as one size larger for the purposes of creatures affecting you with those same actions, as well as with [Swallow Whole](/action/swallow-whole-monster-core) and similar actions, while wearing heavy armor.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -6170,7 +6171,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Captain Dedication",
+      "prerequisites": "[Captain Dedication](/feat/captain-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -6216,7 +6217,7 @@
         "archetype",
         "skill"
       ],
-      "prerequisites": "Captain Dedication; legendary in Diplomacy or Intimidation",
+      "prerequisites": "[Captain Dedication](/feat/captain-dedication-battlecry); legendary in [Diplomacy](/rule/diplomacy-skill-player-core) or [Intimidation](/rule/intimidation-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -6304,14 +6305,14 @@
     "systemVersion": "1.2.10",
     "name": "Lethargy Poisoner",
     "slug": "lethargy-poisoner-battlecry",
-    "descr": "You've learned more than the use of hand crossbows. During your daily preparations, you can prepare a dose of [Lethargy Poison](/item/lethargy-poison-player-core-2) from ordinary materials in a wilderness or urban area. If you're an expert in Crafting, you can instead craft a dose of [Stupor Poison](/item/stupor-poison-treasure-vault-remastered). You can prepare two doses (of either poison) if you're a master in Crafting and three doses if you're legendary in Crafting. The save DC for this poison is equal to your class DC. Only you can use these poisons, and they expire the next time you make your daily preparations. The GM might decide that the area you're in is too barren to provide the materials you need for this feat.",
+    "descr": "You've learned more than the use of hand crossbows. During your daily preparations, you can prepare a dose of [Lethargy Poison](/item/lethargy-poison-player-core-2) from ordinary materials in a wilderness or urban area. If you're an expert in [Crafting](/rule/crafting-skill-player-core), you can instead craft a dose of [Stupor Poison](/item/stupor-poison-treasure-vault-remastered). You can prepare two doses (of either poison) if you're a master in Crafting and three doses if you're legendary in Crafting. The save DC for this poison is equal to your class DC. Only you can use these poisons, and they expire the next time you make your daily preparations. The GM might decide that the area you're in is too barren to provide the materials you need for this feat.",
     "data": {
       "level": 8,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Crossbow Infiltrator Dedication; trained in Crafting",
+      "prerequisites": "[Crossbow Infiltrator Dedication](/feat/crossbow-infiltrator-dedication-battlecry); trained in [Crafting](/rule/crafting-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -6350,7 +6351,7 @@
     "systemVersion": "1.2.10",
     "name": "Light Mortar Innovation",
     "slug": "light-mortar-innovation-battlecry",
-    "descr": "Through years of experience and countless hours of experimentation, you've developed a siege weapon compact enough to operate by yourself while still packing a deadly punch.\n\n**Prerequisites:** You must be an inventor.\n\n**Munitions Master Adjustments:** Instead of choosing an innovation from the options listed in the [inventor](/class/inventor-guns-and-gears-remastered) class, you have the light mortar innovation, as well as the following changes to the class features listed on the following pages. You gain these abilities at the same levels as normal for the class unless otherwise specified. You must select [Munitions Master Dedication](/feat/munitions-master-dedication-battlecry) as your 2nd-level class feat.\n\n### Innovation\n\nYour innovation is a mounted siege weapon called a light mortar that weighs 2 Bulk. Whether it propels its payload via an elaborate mechanism or explosive reagents, it's capable of dealing immense damage. Your light mortar requires an [Interact](/action/interact-player-core) action to deploy it before you can Aim, Load, or Launch it, and it includes its own wheeled platform that it is mounted on as part of the deployment. It can be packed back up for easy transport as a 2-action activity with the [manipulate](/trait/manipulate) trait and either worn as a backpack or carried in one hand while packed. Because of the light mortar's smaller size, the Move Siege Engine activity takes only 1 action when it is deployed.\n\nYour light mortar begins as a 1st-level siege weapon with the statistics shown below. It deals an additional die of damage at 5th level and every 4 levels thereafter. When you Launch your light mortar, the Reflex save is equal to your class DC. Its AC is equal to your inventor class DC and it has Hardness 5. It has trained proficiency in Reflex and Fortitude saves, using your Intelligence modifier to calculate these bonuses. It has 10 Hit Points, plus a number of Hit Points equal to 2 plus your Intelligence modifier for each level you have. Its Broken Threshold is equal to half its total Hit Points (rounded down).\n\nAt 5th level, your light mortar's Hardness increases to 10. At 10th level it increases to 15 and its proficiency rank in Reflex and Fortitude saves increases to expert. At 15th level, its Hardness increases to 20, and its proficiency rank in Reflex and Fortitude saves increases to master.\n\nYour innovation fires small cannonballs called carry shot. A group of 10 carry shot, which weighs 1 Bulk, can be purchased for 5 sp from most shops that sell ammunition.\n\nChoose one initial light mortar modification to apply to your innovation, either from the following or from other initial light mortar modifications to which you have access. These modifications alter the abilities or form of your light mortar.\n\n**Contained Shrapnel** You alter your light mortar's ammunition to prevent fragments of it from flying outward on impact. Your innovation gains the [nonlethal](/trait/nonlethal) trait. You can choose whether to apply the nonlethal trait on each Launch.**Enhanced Shrapnel** You alter your light mortar's ammunition to change the way it shatters on impact, spraying nearby creatures with a hail of razor-sharp pieces. Your innovation gains the versatile P and [versatile S](/trait/versatile) traits. You can choose whether to apply one of these traits on each Launch with your innovation.**Spring-Loaded** You've designed your innovation with springs to quickly unfold and extend components, optimizing it for quick deployment. You can deploy your light mortar as a free action.\n\n### [Overdrive](/feat/overdrive-guns-and-gears-remastered)\n\nThe additional damage you deal from Overdrive applies to Launches made with your light mortar, as if they were Strikes.\n\n### [Explode](/feat/explode-guns-and-gears-remastered)\n\nWhen you use this ability, the emanation is centered on your innovation, and you can choose to exclude the square you are in from the emanation.\n\n### [Breakthrough Innovation](/feat/breakthrough-innovation-guns-and-gears-remastered) (7th)\n\nWhen choosing a breakthrough innovation, choose from the following breakthrough light mortar modifications. As usual, you can choose an initial light mortar modification instead if you prefer.\n\n**Blanching Chamber** You embed tiny metal filings into ammunition in the firing chamber of your light mortar. These filings remain embedded in the fragments of the ammunition after it shatters on impact. Your ammunition counts as cold iron and silver.**Earthbreaker** Each time you Launch, you can choose to alter the ammunition to direct the brunt of the explosion downward, dealing half damage but creating difficult terrain in the blast area.**Narrow Blast** You alter your ammunition so that the force of the impact is directed in a narrow band. Each time you Launch you can choose to have the explosion form a 20-foot cone instead of a 10-foot burst. This cone must originate at the point of impact and can be directed either directly away from you or 45 degrees to either side of that.\n\n### [Inventive Expertise](/feat/inventive-expertise-guns-and-gears-remastered) (7th)\n\nYou gain this class feature at 7th level instead of 9th.\n\n### [Offensive Boost](/feat/offensive-boost-guns-and-gears-remastered) (9th)\n\nThe offensive boost you choose applies to Launches made with your light mortar, as if they were Strikes.\n\n### [Inventive Mastery](/feat/inventive-mastery-guns-and-gears-remastered) (15th)\n\nYou gain this class feature at 15th level instead of 17th.\n\n### [Revolutionary Innovation](/feat/revolutionary-innovation-guns-and-gears-remastered) (15th)\n\nWhen choosing a revolutionary innovation, choose from the following revolutionary light mortar modifications. As usual, you can choose an initial or breakthrough light mortar modification instead if you prefer.\n\n**Enhanced Damage** As the revolutionary weapon modification of the same name.**Impossible Alloy** As the revolutionary weapon modification of the same name, except that the alloy is embedded in your ammunition on launch.**Precise Blast** You have such precise control over your light mortar that you can wrap the blast of impact around your allies without harming them. When you Launch, you can select a number of squares up to your Intelligence modifier to exclude from the blast area.",
+    "descr": "Through years of experience and countless hours of experimentation, you've developed a siege weapon compact enough to operate by yourself while still packing a deadly punch.\n\n**Prerequisites:** You must be an inventor.\n\n**Munitions Master Adjustments:** Instead of choosing an innovation from the options listed in the [inventor](/class/inventor-guns-and-gears-remastered) class, you have the light mortar innovation, as well as the following changes to the class features listed on the following pages. You gain these abilities at the same levels as normal for the class unless otherwise specified. You must select [Munitions Master Dedication](/feat/munitions-master-dedication-battlecry) as your 2nd-level class feat.\n\n### Innovation\n\nYour innovation is a mounted siege weapon called a light mortar that weighs 2 Bulk. Whether it propels its payload via an elaborate mechanism or explosive reagents, it's capable of dealing immense damage. Your light mortar requires an [Interact](/action/interact-player-core) action to deploy it before you can Aim, Load, or Launch it, and it includes its own wheeled platform that it is mounted on as part of the deployment. It can be packed back up for easy transport as a 2-action activity with the [manipulate](/trait/manipulate) trait and either worn as a backpack or carried in one hand while packed. Because of the light mortar's smaller size, the Move Siege Engine activity takes only 1 action when it is deployed.\n\nYour light mortar begins as a 1st-level siege weapon with the statistics shown below. It deals an additional die of damage at 5th level and every 4 levels thereafter. When you Launch your light mortar, the Reflex save is equal to your class DC. Its AC is equal to your inventor class DC and it has Hardness 5. It has trained proficiency in Reflex and Fortitude saves, using your Intelligence modifier to calculate these bonuses. It has 10 Hit Points, plus a number of Hit Points equal to 2 plus your Intelligence modifier for each level you have. Its Broken Threshold is equal to half its total Hit Points (rounded down).\n\nAt 5th level, your light mortar's Hardness increases to 10. At 10th level it increases to 15 and its proficiency rank in Reflex and Fortitude saves increases to expert. At 15th level, its Hardness increases to 20, and its proficiency rank in Reflex and Fortitude saves increases to master.\n\nYour innovation fires small cannonballs called carry shot. A group of 10 carry shot, which weighs 1 Bulk, can be purchased for 5 sp from most shops that sell ammunition.\n\nChoose one initial light mortar modification to apply to your innovation, either from the following or from other initial light mortar modifications to which you have access. These modifications alter the abilities or form of your light mortar.\n\n**Contained Shrapnel** You alter your light mortar's ammunition to prevent fragments of it from flying outward on impact. Your innovation gains the [nonlethal](/trait/nonlethal) trait. You can choose whether to apply the nonlethal trait on each Launch.**Enhanced Shrapnel** You alter your light mortar's ammunition to change the way it shatters on impact, spraying nearby creatures with a hail of razor-sharp pieces. Your innovation gains the versatile P and [versatile S](/trait/versatile) traits. You can choose whether to apply one of these traits on each Launch with your innovation.**Spring-Loaded** You've designed your innovation with springs to quickly unfold and extend components, optimizing it for quick deployment. You can deploy your light mortar as a free action.\n\n### [Overdrive](/feat/overdrive-guns-and-gears-remastered)\n\nThe additional damage you deal from Overdrive applies to Launches made with your light mortar, as if they were Strikes.\n\n### [Explode](/feat/explode-guns-and-gears-remastered)\n\nWhen you use this ability, the [emanation](/rule/emanation-rules-2387) is centered on your innovation, and you can choose to exclude the square you are in from the emanation.\n\n### [Breakthrough Innovation](/feat/breakthrough-innovation-guns-and-gears-remastered) (7th)\n\nWhen choosing a breakthrough innovation, choose from the following breakthrough light mortar modifications. As usual, you can choose an initial light mortar modification instead if you prefer.\n\n**Blanching Chamber** You embed tiny metal filings into ammunition in the firing chamber of your light mortar. These filings remain embedded in the fragments of the ammunition after it shatters on impact. Your ammunition counts as cold iron and silver.**Earthbreaker** Each time you Launch, you can choose to alter the ammunition to direct the brunt of the explosion downward, dealing half damage but creating [difficult terrain](/rule/difficult-terrain-rules-2366) in the blast area.**Narrow Blast** You alter your ammunition so that the force of the impact is directed in a narrow band. Each time you Launch you can choose to have the explosion form a 20-foot cone instead of a 10-foot burst. This cone must originate at the point of impact and can be directed either directly away from you or 45 degrees to either side of that.\n\n### [Inventive Expertise](/feat/inventive-expertise-guns-and-gears-remastered) (7th)\n\nYou gain this class feature at 7th level instead of 9th.\n\n### [Offensive Boost](/feat/offensive-boost-guns-and-gears-remastered) (9th)\n\nThe offensive boost you choose applies to Launches made with your light mortar, as if they were Strikes.\n\n### [Inventive Mastery](/feat/inventive-mastery-guns-and-gears-remastered) (15th)\n\nYou gain this class feature at 15th level instead of 17th.\n\n### [Revolutionary Innovation](/feat/revolutionary-innovation-guns-and-gears-remastered) (15th)\n\nWhen choosing a revolutionary innovation, choose from the following revolutionary light mortar modifications. As usual, you can choose an initial or breakthrough light mortar modification instead if you prefer.\n\n**Enhanced Damage** As the revolutionary weapon modification of the same name.**Impossible Alloy** As the revolutionary weapon modification of the same name, except that the alloy is embedded in your ammunition on launch.**Precise Blast** You have such precise control over your light mortar that you can wrap the blast of impact around your allies without harming them. When you Launch, you can select a number of squares up to your Intelligence modifier to exclude from the blast area.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -6403,7 +6404,7 @@
         "flourish",
         "guardian"
       ],
-      "prerequisites": "Hampering Stance",
+      "prerequisites": "[Hampering Stance](/feat/hampering-stance-battlecry)",
       "frequency": "",
       "requirements": "You are in Hampering Stance",
       "trigger": "",
@@ -6448,7 +6449,7 @@
     "systemVersion": "1.2.10",
     "name": "Lonely Army",
     "slug": "lonely-army-battlecry",
-    "descr": "**Requirements** You are in your favored location; you are currently [Hidden](/condition/hidden-player-core), unobserved, or unnoticed by all enemies; and you are not [Fatigued](/condition/fatigued-player-core).\n\n---\n\nYou move and attack with deadly silence, unbelievable speed, and unlimited ferocity. Strike with a blowgun or sling; if the Strike is successful, the enemy cannot tell where it came from and you remain hidden. Immediately after the successful Strike, you can [Sneak](/action/sneak-player-core) to a new location, Interact to reload a blowgun or sling, and Strike again, remaining hidden on a successful Strike. If the second Strike is successful, you can Sneak, Interact to reload, and then Strike with a sling or blowgun a third time, remaining hidden after a successful Strike.\n\nAfter using Lonely Army, you are Fatigued for 1 minute.",
+    "descr": "**Requirements** You are in your favored location; you are currently [Hidden](/condition/hidden-player-core), unobserved, or unnoticed by all enemies; and you are not [Fatigued](/condition/fatigued-player-core).\n\n---\n\nYou move and attack with deadly silence, unbelievable speed, and unlimited ferocity. Strike with a [blowgun](/item/blowgun-player-core) or [sling](/item/sling-player-core); if the Strike is successful, the enemy cannot tell where it came from and you remain hidden. Immediately after the successful Strike, you can [Sneak](/action/sneak-player-core) to a new location, Interact to reload a blowgun or sling, and Strike again, remaining hidden on a successful Strike. If the second Strike is successful, you can Sneak, Interact to reload, and then Strike with a sling or blowgun a third time, remaining hidden after a successful Strike.\n\nAfter using Lonely Army, you are Fatigued for 1 minute.",
     "data": {
       "level": 14,
       "rarity": "common",
@@ -6495,7 +6496,7 @@
     "systemVersion": "1.2.10",
     "name": "Long-Distance Taunt",
     "slug": "long-distance-taunt-battlecry",
-    "descr": "You can draw the wrath of your foes even at a great distance. When you use Taunt, you can choose a target within 120 feet.",
+    "descr": "You can draw the wrath of your foes even at a great distance. When you use [Taunt](/action/taunt-battlecry), you can choose a target within 120 feet.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -6541,14 +6542,14 @@
     "systemVersion": "1.2.10",
     "name": "Mage's Field Dressing",
     "slug": "mage-s-field-dressing-battlecry",
-    "descr": "**Requirements** Your previous action was to Cast a Spell from a wizard spell slot, and the spell affected an ally within 60 feet.\n\n---\n\nAs your spell takes hold on your ally, you use some of its magic to quickly dress their wounds. You use [Battle Medicine](/feat/battle-medicine-player-core) on one ally affected by the required spell. You do not need to be holding or wearing a [Healer'S Toolkit](/item/healer-s-toolkit-player-core), as you conjure glowing threads, bandages, or similar supplies out of pure magic, which adds the [arcane](/trait/arcane) trait to Battle Medicine.",
+    "descr": "**Requirements** Your previous action was to [Cast a Spell](/action/cast-a-spell-player-core) from a wizard spell slot, and the spell affected an ally within 60 feet.\n\n---\n\nAs your spell takes hold on your ally, you use some of its magic to quickly dress their wounds. You use [Battle Medicine](/feat/battle-medicine-player-core) on one ally affected by the required spell. You do not need to be holding or wearing a [Healer'S Toolkit](/item/healer-s-toolkit-player-core), as you conjure glowing threads, bandages, or similar supplies out of pure magic, which adds the [arcane](/trait/arcane) trait to Battle Medicine.",
     "data": {
       "level": 4,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "War Mage Dedication; Battle Medicine",
+      "prerequisites": "[War Mage Dedication](/feat/war-mage-dedication-battlecry); [Battle Medicine](/feat/battle-medicine-player-core)",
       "frequency": "",
       "requirements": "Your previous action was to Cast a Spell from a wizard spell slot, and the spell affected an ally within 60 feet",
       "trigger": "",
@@ -6587,7 +6588,7 @@
     "systemVersion": "1.2.10",
     "name": "Mass Delusion",
     "slug": "mass-delusion-battlecry",
-    "descr": "You wave around fabricated evidence that contradicts what your enemies know to be true. When you Fabricate Truth, you can affect all enemies within 30 feet of you. Compare your Deception check result to the Will DCs of all targets. It is possible to get a different degree of success for each target.",
+    "descr": "You wave around fabricated evidence that contradicts what your enemies know to be true. When you Fabricate Truth, you can affect all enemies within 30 feet of you. Compare your [Deception](/rule/deception-skill-player-core) check result to the Will DCs of all targets. It is possible to get a different degree of success for each target.",
     "data": {
       "level": 12,
       "rarity": "common",
@@ -6749,14 +6750,14 @@
     "systemVersion": "1.2.10",
     "name": "Mighty Bulwark",
     "slug": "mighty-bulwark-battlecry",
-    "descr": "Thanks to your incredible connection to your armor, you can use it to shrug off an incredible array of dangers. Your bonus from the bulwark armor trait increases from +3 to +4, and it applies on all Reflex saves, not just damaging Reflex saves.",
+    "descr": "Thanks to your incredible connection to your armor, you can use it to shrug off an incredible array of dangers. Your bonus from the [bulwark](/trait/bulwark) armor trait increases from +3 to +4, and it applies on all Reflex saves, not just damaging Reflex saves.",
     "data": {
       "level": 8,
       "rarity": "common",
       "traits": [
         "guardian"
       ],
-      "prerequisites": "Guardian or Sentinel Dedication",
+      "prerequisites": "Guardian or [Sentinel Dedication](/feat/sentinel-dedication-player-core-2)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -6901,7 +6902,7 @@
         "archetype",
         "skill"
       ],
-      "prerequisites": "Cavalier Dedication; trained in Athletics",
+      "prerequisites": "[Cavalier Dedication](/feat/cavalier-dedication-player-core-2); trained in [Athletics](/rule/athletics-skill-player-core)",
       "frequency": "",
       "requirements": "You're within 10 feet of a creature that is at least one size larger than you and is willing to be your mount",
       "trigger": "",
@@ -7004,7 +7005,7 @@
     "systemVersion": "1.2.10",
     "name": "Necrologist Dedication",
     "slug": "necrologist-dedication-battlecry",
-    "descr": "Your studies of the lists of the dead allow you to call forth a horde of undead with a brief incantation. You can summon your horde with the [Raise The Horde](/action/raise-the-horde-battlecry) activity, and you can use the [Mobbing Assault](/action/mobbing-assault-battlecry) action while your horde is raised to command it to attack. The eerie connection you have with your horde precludes you from also having an animal companion or any other companion (such as a follower; page 76), though if an ability allows you to have more than one follower (such as with the [Additional Follower](/feat/additional-follower-battlecry) feat of the [captain](/archetype/captain-battlecry) archetype), you can count your horde as one. You have enough control over your horde that it doesn't attack you or your allies.\n\nWhen raised, your horde is Huge and has a speed of 20 feet. It has the mindless and [undead](/trait/undead) traits. It can be attacked. Though it's made of several undead creatures, it can't share the same space as other creatures (unless you have certain feats). Due to your eldritch connection with your horde, it uses your AC, saves, and other defensive statistics like skill DCs, but is immune to the [Grabbed](/condition/grabbed-player-core), [Prone](/condition/prone-player-core), and [Restrained](/condition/restrained-player-core) conditions. The horde has resistance equal to your level to physical damage, but weakness equal to your level to area and splash damage. You share an animating force, so any damage that would be dealt to the horde is dealt to you instead, though you take damage only once from any ability that includes both you and the horde in the area of effect (though you take the greater amount of damage).\n\nNecrologist",
+    "descr": "Your studies of the lists of the dead allow you to call forth a horde of undead with a brief incantation. You can summon your horde with the [Raise The Horde](/action/raise-the-horde-battlecry) activity, and you can use the [Mobbing Assault](/action/mobbing-assault-battlecry) action while your horde is raised to command it to attack. The eerie connection you have with your horde precludes you from also having an animal companion or any other companion (such as a follower; page 76), though if an ability allows you to have more than one follower (such as with the [Additional Follower](/feat/additional-follower-battlecry) feat of the [captain](/archetype/captain-battlecry) archetype), you can count your horde as one. You have enough control over your horde that it doesn't attack you or your allies.\n\nWhen raised, your horde is Huge and has a speed of 20 feet. It has the [mindless](/trait/mindless) and [undead](/trait/undead) traits. It can be attacked. Though it's made of several undead creatures, it can't share the same space as other creatures (unless you have certain feats). Due to your eldritch connection with your horde, it uses your AC, saves, and other defensive statistics like skill DCs, but is immune to the [Grabbed](/condition/grabbed-player-core), [Prone](/condition/prone-player-core), and [Restrained](/condition/restrained-player-core) conditions. The horde has [resistance](/rule/resistance-rules-2318) equal to your level to physical damage, but [weakness](/rule/weakness-rules-2317) equal to your level to area and splash damage. You share an animating force, so any damage that would be dealt to the horde is dealt to you instead, though you take damage only once from any ability that includes both you and the horde in the area of effect (though you take the greater amount of damage).\n\nNecrologist",
     "data": {
       "level": 6,
       "rarity": "rare",
@@ -7012,7 +7013,7 @@
         "archetype",
         "dedication"
       ],
-      "prerequisites": "ability to cast spells from spell slots; ability to cast summon undead",
+      "prerequisites": "ability to cast spells from spell slots; ability to cast [summon undead](/spell/summon-undead-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -7055,7 +7056,7 @@
     "systemVersion": "1.2.10",
     "name": "Never!",
     "slug": "never-battlecry",
-    "descr": "The idea that you would hurt your companions, even when you've lost your reason, is unthinkable. Each time you would attack an ally due to being [Confused](/condition/confused-player-core) or controlled, you can attempt another saving throw against the effect that caused you to be confused or controlled with a +4 circumstance bonus to the save. If you succeed, you don't make the attack, though you still expend any actions it would have taken. If your save ends the effect making you confused or controlled, you can take any remaining actions during your turn as normal. Failing or critically failing this additional save doesn't increase the effect's duration or otherwise worsen it.",
+    "descr": "The idea that you would hurt your companions, even when you've lost your reason, is unthinkable. Each time you would attack an ally due to being [Confused](/condition/confused-player-core) or [controlled](/condition/controlled-player-core), you can attempt another saving throw against the effect that caused you to be confused or controlled with a +4 circumstance bonus to the save. If you succeed, you don't make the attack, though you still expend any actions it would have taken. If your save ends the effect making you confused or controlled, you can take any remaining actions during your turn as normal. Failing or critically failing this additional save doesn't increase the effect's duration or otherwise worsen it.",
     "data": {
       "level": 16,
       "rarity": "common",
@@ -7107,7 +7108,7 @@
       "traits": [
         "guardian"
       ],
-      "prerequisites": "Hampering Stance",
+      "prerequisites": "[Hampering Stance](/feat/hampering-stance-battlecry)",
       "frequency": "",
       "requirements": "You are in Hampering Stance",
       "trigger": "A creature within your reach leaves a square during a move action it's using",
@@ -7153,7 +7154,7 @@
       "traits": [
         "commander"
       ],
-      "prerequisites": "Combat Assessment",
+      "prerequisites": "[Combat Assessment](/feat/combat-assessment-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -7237,14 +7238,14 @@
     "systemVersion": "1.2.10",
     "name": "Officer's Expertise",
     "slug": "officer-s-expertise-battlecry",
-    "descr": "Your proficiency in [commander](/class/commander-battlecry) class DC increases to expert, and you become an expert in Warfare Lore. If you're already an expert in Warfare Lore, you instead become an expert in another Lore skill you're trained in or trained in another Lore skill of your choice.",
+    "descr": "Your proficiency in [commander](/class/commander-battlecry) class DC increases to expert, and you become an expert in Warfare [Lore](/rule/lore-skill-player-core). If you're already an expert in Warfare Lore, you instead become an expert in another Lore skill you're trained in or trained in another Lore skill of your choice.",
     "data": {
       "level": 12,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Commander Dedication",
+      "prerequisites": "[Commander Dedication](/feat/commander-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -7282,14 +7283,14 @@
     "systemVersion": "1.2.10",
     "name": "Officer's Mastery",
     "slug": "officer-s-mastery-battlecry",
-    "descr": "Your proficiency in [commander](/class/commander-battlecry) class DC increases to master, and you become a master in Warfare Lore. If you're already a master in Warfare Lore, you instead become a master in another Lore skill you're an expert in, an expert in another Lore skill you're trained in, or trained in another Lore skill of your choice.",
+    "descr": "Your proficiency in [commander](/class/commander-battlecry) class DC increases to master, and you become a master in Warfare Lore. If you're already a master in Warfare [Lore](/rule/lore-skill-player-core), you instead become a master in another Lore skill you're an expert in, an expert in another Lore skill you're trained in, or trained in another Lore skill of your choice.",
     "data": {
       "level": 18,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Commander Dedication",
+      "prerequisites": "[Commander Dedication](/feat/commander-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -7327,7 +7328,7 @@
     "systemVersion": "1.2.10",
     "name": "Officer's Medical Training",
     "slug": "officer-s-medical-training-battlecry",
-    "descr": "**Requirements** You can prepare at least three tactics.\n\n---\n\nYou received formal training in battlefield triage and wound treatment. You are trained in Medicine and can use your Intelligence modifier in place of your Wisdom modifier for Medicine checks. If you are already trained in Medicine, you instead become trained in another skill of your choosing. You gain the [Battle Medicine](/feat/battle-medicine-player-core) feat.",
+    "descr": "**Requirements** You can prepare at least three tactics.\n\n---\n\nYou received formal training in battlefield triage and wound treatment. You are trained in [Medicine](/rule/medicine-skill-player-core) and can use your Intelligence modifier in place of your Wisdom modifier for Medicine checks. If you are already trained in Medicine, you instead become trained in another skill of your choosing. You gain the [Battle Medicine](/feat/battle-medicine-player-core) feat.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -7493,7 +7494,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Captain Dedication",
+      "prerequisites": "[Captain Dedication](/feat/captain-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -7531,14 +7532,14 @@
     "systemVersion": "1.2.10",
     "name": "Peerless Mascot Companion",
     "slug": "peerless-mascot-companion-battlecry",
-    "descr": "As veterans of countless battles, you and your companion share an indomitable strength. The companion you gained with [Commander'S Companion](/feat/commander-s-companion-battlecry) is now a specialized animal companion. You can select one of the usual specializations or the peerless mascot specialization. A commander's companion with the peerless mascot specialization gains the following benefits.\n\nIt gains a 30-foot aura that grants the same benefits as your banner, effectively acting as a second banner. If you have your actual banner affixed to your companion, the aura is a single 60-foot aura (this includes the increased aura benefit from Battle-Tested Companion). If you later gain the [Glorious Banner](/feat/glorious-banner-battlecry) feat, your banner has a 100-foot aura while it is affixed to your peerless mascot companion.It gains the [beast](/trait/beast) trait.Its Intelligence modifier increases by 2 and its Wisdom modifier increases by 1.It is an expert in Warfare Lore.It can speak one language that you also speak (chosen at the time you gain this feat).Its maximum Hit Points increase by 20, increasing to 25 at 18th level, and 30 at 20th level.Its mastery of all kinds of battlefields grants it a climb Speed and swim Speed equal to its land Speed; if it already had a Speed that was greater than its land Speed, then it has a climb Speed, swim Speed, and land Speed that are all equal to the highest Speed it has.",
+    "descr": "As veterans of countless battles, you and your companion share an indomitable strength. The companion you gained with [Commander'S Companion](/feat/commander-s-companion-battlecry) is now a specialized animal companion. You can select one of the usual specializations or the peerless mascot specialization. A commander's companion with the peerless mascot specialization gains the following benefits.\n\nIt gains a 30-foot aura that grants the same benefits as your banner, effectively acting as a second banner. If you have your actual banner affixed to your companion, the aura is a single 60-foot aura (this includes the increased aura benefit from [Battle-Tested Companion](/feat/battle-tested-companion-battlecry)). If you later gain the [Glorious Banner](/feat/glorious-banner-battlecry) feat, your banner has a 100-foot aura while it is affixed to your peerless mascot companion.It gains the [beast](/trait/beast) trait.Its Intelligence modifier increases by 2 and its Wisdom modifier increases by 1.It is an expert in Warfare Lore.It can speak one language that you also speak (chosen at the time you gain this feat).Its maximum Hit Points increase by 20, increasing to 25 at 18th level, and 30 at 20th level.Its mastery of all kinds of battlefields grants it a climb Speed and swim Speed equal to its land Speed; if it already had a Speed that was greater than its land Speed, then it has a climb Speed, swim Speed, and land Speed that are all equal to the highest Speed it has.",
     "data": {
       "level": 16,
       "rarity": "common",
       "traits": [
         "commander"
       ],
-      "prerequisites": "Battle-Hardened Companion",
+      "prerequisites": "[Battle-Hardened Companion](/feat/battle-hardened-companion-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -7577,7 +7578,7 @@
     "systemVersion": "1.2.10",
     "name": "Pennant of Victory",
     "slug": "pennant-of-victory-battlecry",
-    "descr": "**Frequency** once per 10 minutes\n\n---\n\nYou wave your banner in victory, signaling to your allies that the fight is won. You and all allies within the aura of your commander's banner gain a +4 status bonus to attack and damage rolls, a +10-foot status bonus to all your Speeds, and 40 temporary Hit Points. These benefits last until the start of your next turn.\n\nEffect: Pennant Of Victory",
+    "descr": "**Frequency** once per 10 minutes\n\n---\n\nYou wave your banner in victory, signaling to your allies that the fight is won. You and all allies within the aura of your commander's banner gain a +4 status bonus to attack and damage rolls, a +10-foot status bonus to all your Speeds, and 40 [temporary Hit Points](/rule/temporary-hit-points-rules-2321). These benefits last until the start of your next turn.\n\nEffect: Pennant Of Victory",
     "data": {
       "level": 20,
       "rarity": "common",
@@ -7682,14 +7683,14 @@
     "systemVersion": "1.2.10",
     "name": "Perfected Evaluations",
     "slug": "perfected-evaluations-battlecry",
-    "descr": "You instantly assess the strengths and weaknesses of the enemy forces. When you use Rapid Assessment, you can attempt up to six [Recall Knowledge](/action/recall-knowledge-player-core) checks against enemies you are observing.",
+    "descr": "You instantly assess the strengths and weaknesses of the enemy forces. When you use [Rapid Assessment](/feat/rapid-assessment-battlecry), you can attempt up to six [Recall Knowledge](/action/recall-knowledge-player-core) checks against enemies you are observing.",
     "data": {
       "level": 12,
       "rarity": "common",
       "traits": [
         "commander"
       ],
-      "prerequisites": "Unrivaled Analysis",
+      "prerequisites": "[Unrivaled Analysis](/feat/unrivaled-analysis-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -7774,7 +7775,7 @@
     "systemVersion": "1.2.10",
     "name": "Planar Resilience",
     "slug": "planar-resilience-battlecry",
-    "descr": "Your body has adapted to the variety of harsh climes that you encounter in your travels. You treat temperature-based environmental effects as if they were one step less extreme (incredible cold or heat becomes extreme, extreme cold or heat becomes severe, and so on).\n\nAdditionally, the planar energies that move through you allow you to further adapt your body with some concentration and effort. During your daily preparations, choose either cold or fire. You gain resistance to that damage equal to half your level (minimum 1).",
+    "descr": "Your body has adapted to the variety of harsh climes that you encounter in your travels. You treat temperature-based environmental effects as if they were one step less extreme (incredible cold or heat becomes extreme, extreme cold or heat becomes severe, and so on).\n\nAdditionally, the planar energies that move through you allow you to further adapt your body with some concentration and effort. During your daily preparations, choose either [cold](/trait/cold) or [fire](/trait/fire). You gain resistance to that damage equal to half your level (minimum 1).",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -7827,7 +7828,7 @@
       "traits": [
         "jotunborn"
       ],
-      "prerequisites": "Plane Hop",
+      "prerequisites": "[Plane Hop](/feat/plane-hop-battlecry)",
       "frequency": "once per hour",
       "requirements": "",
       "trigger": "Your turn begins",
@@ -7875,7 +7876,7 @@
         "jotunborn",
         "teleportation"
       ],
-      "prerequisites": "Plane-Stepping Dash",
+      "prerequisites": "[Plane-Stepping Dash](/feat/plane-stepping-dash-battlecry)",
       "frequency": "once per 10 minutes",
       "requirements": "",
       "trigger": "",
@@ -8050,7 +8051,7 @@
     "systemVersion": "1.2.10",
     "name": "Plant Banner",
     "slug": "plant-banner-battlecry",
-    "descr": "You plant your banner to inspire your allies to hold the line. Plant your banner in a corner of your square. Each ally within a 30-foot burst centered on your banner immediately gains 4 temporary Hit Points, plus an additional 4 temporary Hit Points at 4th level and every 4 levels thereafter. These temporary Hit Points last for 1 round; each time an ally starts their turn within the burst, their temporary Hit Points are renewed for another round.\n\nEffect: Plant Banner\n\nWhile your banner is planted, you must signal your tactics abilities using only auditory signals. If your banner is attached to a weapon, you cannot wield that weapon while your banner is planted. While your banner is planted, any effects that normally happen in an emanation around your banner instead happen in a burst that is 10 feet larger (so a 30-foot emanation becomes a 40-foot burst). The weapon or pole your banner is attached to gains an amount of additional Hardness equal to your level + your Intelligence modifier.\n\nYou can use this action again while adjacent to your banner to retrieve it. An enemy adjacent to the square you planted your banner in can remove your banner as an [Interact](/action/interact-player-core) action, ending this effect and preventing you and your allies from gaining any of your banner's other benefits until you have successfully retrieved it.",
+    "descr": "You plant your banner to inspire your allies to hold the line. Plant your banner in a corner of your square. Each ally within a 30-foot [burst](/rule/burst-rules-2385) centered on your banner immediately gains 4 [temporary Hit Points](/rule/temporary-hit-points-rules-2321), plus an additional 4 temporary Hit Points at 4th level and every 4 levels thereafter. These temporary Hit Points last for 1 round; each time an ally starts their turn within the burst, their temporary Hit Points are renewed for another round.\n\nEffect: Plant Banner\n\nWhile your banner is planted, you must signal your tactics abilities using only auditory signals. If your banner is attached to a weapon, you cannot wield that weapon while your banner is planted. While your banner is planted, any effects that normally happen in an emanation around your banner instead happen in a burst that is 10 feet larger (so a 30-foot emanation becomes a 40-foot burst). The weapon or pole your banner is attached to gains an amount of additional Hardness equal to your level + your Intelligence modifier.\n\nYou can use this action again while adjacent to your banner to retrieve it. An enemy adjacent to the square you planted your banner in can remove your banner as an [Interact](/action/interact-player-core) action, ending this effect and preventing you and your allies from gaining any of your banner's other benefits until you have successfully retrieved it.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -8103,14 +8104,14 @@
     "systemVersion": "1.2.10",
     "name": "Poisoned Sticks and Stones",
     "slug": "poisoned-sticks-and-stones-battlecry",
-    "descr": "You prepare your sling stones with small, edged grooves to enable them to deliver poison, and you have learned other techniques for poisoning your weapons. You can apply injury poisons to sling bullets, allowing them to deliver such poisons on a successful Strike.\n\nDuring your daily preparations, you can prepare a number of simple injury poisons equal to your level that can only be applied to sling bullets or blowgun darts. These follow the rules for injury poisons, except that they deal 1d4 poison damage with no saving throw. Only you can apply these poisons properly, and they expire at your next daily preparations.\n\n---\n\n**Special** If you later gain the [Poison Weapon](/feat/poison-weapon-player-core) feat (such as from the [poisoner](/archetype/poisoner-player-core-2) archetype or the rogue multiclass archetype), you can apply your injury poisons to any weapon that is normally a valid receptacle for injury poisons, but you do not gain additional simple injury poisons during your daily preparations.",
+    "descr": "You prepare your sling stones with small, edged grooves to enable them to deliver poison, and you have learned other techniques for poisoning your weapons. You can apply injury poisons to sling bullets, allowing them to deliver such poisons on a successful Strike.\n\nDuring your daily preparations, you can prepare a number of simple injury poisons equal to your level that can only be applied to sling bullets or blowgun darts. These follow the rules for [injury](/trait/injury) poisons, except that they deal 1d4 poison damage with no saving throw. Only you can apply these poisons properly, and they expire at your next daily preparations.\n\n---\n\n**Special** If you later gain the [Poison Weapon](/feat/poison-weapon-player-core) feat (such as from the [poisoner](/archetype/poisoner-player-core-2) archetype or the rogue multiclass archetype), you can apply your injury poisons to any weapon that is normally a valid receptacle for injury poisons, but you do not gain additional simple injury poisons during your daily preparations.",
     "data": {
       "level": 6,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Guerrilla Weaponry",
+      "prerequisites": "[Guerrilla Weaponry](/feat/guerrilla-weaponry-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -8149,14 +8150,14 @@
     "systemVersion": "1.2.10",
     "name": "Pounding Leap",
     "slug": "pounding-leap-battlecry",
-    "descr": "You use the momentum of your massive fists to launch yourself through the air. Strike with your fist unarmed attack and then attempt a [High Jump](/action/high-jump-player-core) or [Long Jump](/action/long-jump-player-core); you count as having a running start and do not need to Stride before this activity to avoid failure. You can attempt this Strike against an unattended object or unoccupied flat surface, and you gain a +2 circumstance bonus to your Athletics check to High Jump or Long Jump when you do so.",
+    "descr": "You use the momentum of your massive fists to launch yourself through the air. Strike with your fist unarmed attack and then attempt a [High Jump](/action/high-jump-player-core) or [Long Jump](/action/long-jump-player-core); you count as having a running start and do not need to [Stride](/action/stride-player-core) before this activity to avoid failure. You can attempt this Strike against an unattended object or unoccupied flat surface, and you gain a +2 circumstance bonus to your [Athletics](/rule/athletics-skill-player-core) check to High Jump or Long Jump when you do so.",
     "data": {
       "level": 5,
       "rarity": "common",
       "traits": [
         "jotunborn"
       ],
-      "prerequisites": "warrior jotunborn heritage",
+      "prerequisites": "[warrior jotunborn](/heritage/warrior-jotunborn-battlecry) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -8203,7 +8204,7 @@
       "traits": [
         "commander"
       ],
-      "prerequisites": "Drilled Reflexes",
+      "prerequisites": "[Drilled Reflexes](/feat/drilled-reflexes-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -8251,7 +8252,7 @@
         "downtime",
         "skill"
       ],
-      "prerequisites": "Field Propagandist Dedication; expert in Deception",
+      "prerequisites": "[Field Propagandist Dedication](/feat/field-propagandist-dedication-battlecry); expert in [Deception](/rule/deception-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -8300,7 +8301,7 @@
     "systemVersion": "1.2.10",
     "name": "Preserve the Horde",
     "slug": "preserve-the-horde-battlecry",
-    "descr": "**Trigger** You cast summon undead.\n\n**Requirements** Your horde is raised.\n\n---\n\nThe act of summoning additional undead minions doesn't make you lose the focus required to maintain the animation of your horde. You Sustain your horde.",
+    "descr": "**Trigger** You cast [summon undead](/spell/summon-undead-player-core).\n\n**Requirements** Your horde is raised.\n\n---\n\nThe act of summoning additional undead minions doesn't make you lose the focus required to maintain the animation of your horde. You Sustain your horde.",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -8308,7 +8309,7 @@
         "archetype",
         "concentrate"
       ],
-      "prerequisites": "Necrologist Dedication",
+      "prerequisites": "[Necrologist Dedication](/feat/necrologist-dedication-battlecry)",
       "frequency": "",
       "requirements": "Your horde is raised",
       "trigger": "You cast summon undead",
@@ -8413,7 +8414,7 @@
       "traits": [
         "guardian"
       ],
-      "prerequisites": "trained in Athletics",
+      "prerequisites": "trained in [Athletics](/rule/athletics-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -8459,7 +8460,7 @@
       "traits": [
         "guardian"
       ],
-      "prerequisites": "Intercept Attack or Shield Block",
+      "prerequisites": "[Intercept Attack](/action/intercept-attack-battlecry) or [Shield Block](/action/shield-block-monster-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -8603,7 +8604,7 @@
     "systemVersion": "1.2.10",
     "name": "Rally Support",
     "slug": "rally-support-battlecry",
-    "descr": "You often rely on the local populace for supplies and shelter. Once per day, you can attempt a check to Request or Coerce against an easy DC for your level when speaking with someone who is a non-hostile, long-term resident of your favored location. On a success, choose one of the following to obtain.\n\nA nonmagical item of your level or lowerA safe place to shelter for 24 hours3 days' worth of food and water for you and up to 5 allies",
+    "descr": "You often rely on the local populace for supplies and shelter. Once per day, you can attempt a check to [Request](/action/request-player-core) or [Coerce](/action/coerce-player-core) against an easy DC for your level when speaking with someone who is a non-hostile, long-term resident of your favored location. On a success, choose one of the following to obtain.\n\nA nonmagical item of your level or lowerA safe place to shelter for 24 hours3 days' worth of food and water for you and up to 5 allies",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -8611,7 +8612,7 @@
         "archetype",
         "skill"
       ],
-      "prerequisites": "Guerrilla Dedication; trained in either Diplomacy or Intimidation",
+      "prerequisites": "[Guerrilla Dedication](/feat/guerrilla-dedication-battlecry); trained in either [Diplomacy](/rule/diplomacy-skill-player-core) or [Intimidation](/rule/intimidation-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -8655,7 +8656,7 @@
     "systemVersion": "1.2.10",
     "name": "Rallying Banner",
     "slug": "rallying-banner-battlecry",
-    "descr": "**Frequency** once per 10 minutes\n\n---\n\nYour banner waves high, reminding your allies that the fight can still be won. You restore 4d6 healing Hit Points to each ally within the aura of your commander's banner. This healing increases by an additional 1d6 at 10th level and every 2 levels thereafter.\n\nSince this healing relies on drawing from your allies' morale and adrenaline, the healing it grants is halved when used outside of combat.",
+    "descr": "**Frequency** once per 10 minutes\n\n---\n\nYour banner waves high, reminding your allies that the fight can still be won. You restore 4d6 healing Hit Points to each ally within the [aura](/action/aura-monster-core) of your commander's banner. This healing increases by an additional 1d6 at 10th level and every 2 levels thereafter.\n\nSince this healing relies on drawing from your allies' morale and adrenaline, the healing it grants is halved when used outside of combat.",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -8832,7 +8833,7 @@
         "archetype",
         "flourish"
       ],
-      "prerequisites": "Cavalier Dedication; expert in Intimidation",
+      "prerequisites": "[Cavalier Dedication](/feat/cavalier-dedication-player-core-2); expert in [Intimidation](/rule/intimidation-skill-player-core)",
       "frequency": "",
       "requirements": "You are riding your mount",
       "trigger": "",
@@ -8886,7 +8887,7 @@
         "flourish",
         "unstable"
       ],
-      "prerequisites": "Munitions Master Dedication",
+      "prerequisites": "[Munitions Master Dedication](/feat/munitions-master-dedication-battlecry)",
       "frequency": "",
       "requirements": "You are adjacent to your light mortar",
       "trigger": "You Launch your light mortar",
@@ -8936,7 +8937,7 @@
     "systemVersion": "1.2.10",
     "name": "Reloading Trick",
     "slug": "reloading-trick-battlecry",
-    "descr": "**Requirements** You're wielding an unloaded hand crossbow or an unloaded gauntlet bow.\n\n---\n\nYou can fire off a single shot even when it seems like you are unprepared. You Interact to reload your hand crossbow or gauntlet bow and attempt a ranged Strike with it.\n\n---\n\n**Special** If you have the [Repeating Hand Crossbow Training](/feat/repeating-hand-crossbow-training-battlecry) feat, you can use this feat with a repeating hand crossbow to load an entire magazine, but the speed means you can fire only one bolt before the magazine jams and becomes useless. You must fully replace a magazine as normal before firing with a repeating hand crossbow after using this ability.",
+    "descr": "**Requirements** You're wielding an unloaded [hand crossbow](/item/hand-crossbow-player-core) or an unloaded [gauntlet bow](/item/gauntlet-bow-battlecry).\n\n---\n\nYou can fire off a single shot even when it seems like you are unprepared. You Interact to reload your hand crossbow or gauntlet bow and attempt a ranged Strike with it.\n\n---\n\n**Special** If you have the [Repeating Hand Crossbow Training](/feat/repeating-hand-crossbow-training-battlecry) feat, you can use this feat with a repeating hand crossbow to load an entire magazine, but the speed means you can fire only one bolt before the magazine jams and becomes useless. You must fully replace a magazine as normal before firing with a repeating hand crossbow after using this ability.",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -8945,7 +8946,7 @@
         "flourish",
         "manipulate"
       ],
-      "prerequisites": "Crossbow Infiltrator Dedication",
+      "prerequisites": "[Crossbow Infiltrator Dedication](/feat/crossbow-infiltrator-dedication-battlecry)",
       "frequency": "",
       "requirements": "You're wielding an unloaded hand crossbow or an unloaded gauntlet bow",
       "trigger": "",
@@ -8995,14 +8996,14 @@
     "systemVersion": "1.2.10",
     "name": "Repeating Hand Crossbow Training",
     "slug": "repeating-hand-crossbow-training-battlecry",
-    "descr": "The specific needs of your organization or mission warrant your use of the latest in ingenious crossbow technology. You gain access to repeating hand crossbows and repeater bandoliers.\n\nIf you have [Running Reload](/feat/running-reload-guns-and-gears-remastered) or a similar feat that allows you to reload and perform another action or activity as a single action, you can use that action more efficiently with a repeating weapon. You can use the action as a 3-action activity to reload a magazine into a repeating weapon after you perform its other granted action, or as a 2-action activity if you use a magazine from a repeater bandolier.",
+    "descr": "The specific needs of your organization or mission warrant your use of the latest in ingenious crossbow technology. You gain access to [repeating hand crossbows](/item/repeating-hand-crossbow-battlecry) and [repeater bandoliers](/item/repeater-bandolier-battlecry).\n\nIf you have [Running Reload](/feat/running-reload-guns-and-gears-remastered) or a similar feat that allows you to reload and perform another action or activity as a single action, you can use that action more efficiently with a repeating weapon. You can use the action as a 3-action activity to reload a magazine into a repeating weapon after you perform its other granted action, or as a 2-action activity if you use a magazine from a repeater bandolier.",
     "data": {
       "level": 4,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Crossbow Infiltrator Dedication",
+      "prerequisites": "[Crossbow Infiltrator Dedication](/feat/crossbow-infiltrator-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -9040,7 +9041,7 @@
     "systemVersion": "1.2.10",
     "name": "Repositioning Block",
     "slug": "repositioning-block-battlecry",
-    "descr": "**Trigger** You used [Shield Block](/feat/shield-block-player-core) to prevent damage from an adjacent creature's attack.\n\n---\n\nAs you absorb a blow from an enemy, you can use their attack's momentum against them. Attempt to [Reposition](/action/reposition-player-core) the creature whose attack you used Shield Block against. You don't need to have a hand free to do so. You gain a +1 item bonus to the Athletics check if your shield is at least 4th level, a +2 item bonus if your shield is at least 10th level, and a +3 item bonus if your shield is at least 16th level.",
+    "descr": "**Trigger** You used [Shield Block](/feat/shield-block-player-core) to prevent damage from an adjacent creature's attack.\n\n---\n\nAs you absorb a blow from an enemy, you can use their attack's momentum against them. Attempt to [Reposition](/action/reposition-player-core) the creature whose attack you used [Shield Block](/action/shield-block-monster-core) against. You don't need to have a hand free to do so. You gain a +1 item bonus to the Athletics check if your shield is at least 4th level, a +2 item bonus if your shield is at least 10th level, and a +3 item bonus if your shield is at least 16th level.",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -9141,7 +9142,7 @@
       "traits": [
         "guardian"
       ],
-      "prerequisites": "master in Athletics",
+      "prerequisites": "master in [Athletics](/rule/athletics-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -9239,7 +9240,7 @@
     "systemVersion": "1.2.10",
     "name": "Scattering Charge",
     "slug": "scattering-charge-battlecry",
-    "descr": "**Requirements** You are wearing medium or heavy armor.\n\n---\n\nYou charge into a group of enemies to send them flying. Stride up to your Speed. At the end of your movement, you can [Shove](/action/shove-player-core) up to three creatures within your reach. You don't need a hand free to do so. You attempt a separate Athletics check for each one; each attempt counts toward your multiple attack penalty, but the penalty doesn't increase until after you've made all the attempts. Regardless of your results, you can't Stride to follow any of the targets.",
+    "descr": "**Requirements** You are wearing medium or heavy armor.\n\n---\n\nYou charge into a group of enemies to send them flying. Stride up to your Speed. At the end of your movement, you can [Shove](/action/shove-player-core) up to three creatures within your reach. You don't need a hand free to do so. You attempt a separate Athletics check for each one; each attempt counts toward your [multiple attack penalty](/rule/multiple-attack-penalty-rules-2188), but the penalty doesn't increase until after you've made all the attempts. Regardless of your results, you can't Stride to follow any of the targets.",
     "data": {
       "level": 12,
       "rarity": "common",
@@ -9299,7 +9300,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Arcana of Iron",
+      "prerequisites": "[Arcana of Iron](/feat/arcana-of-iron-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -9338,7 +9339,7 @@
     "systemVersion": "1.2.10",
     "name": "Set-Up Strike",
     "slug": "set-up-strike-battlecry",
-    "descr": "Your attack makes it difficult for your enemy to defend themselves against your allies' attacks. Attempt a Strike against an enemy. If the Strike is successful, the target is [Off Guard](/condition/off-guard-player-core) against the next attack that one of your allies attempts against it before the start of your next turn.",
+    "descr": "Your attack makes it difficult for your enemy to defend themselves against your allies' attacks. Attempt a [Strike](/action/strike-player-core) against an enemy. If the Strike is successful, the target is [Off Guard](/condition/off-guard-player-core) against the next attack that one of your allies attempts against it before the start of your next turn.",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -9398,7 +9399,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Necrologist Dedication",
+      "prerequisites": "[Necrologist Dedication](/feat/necrologist-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -9437,7 +9438,7 @@
     "systemVersion": "1.2.10",
     "name": "Shield",
     "slug": "shield-battlecry",
-    "descr": "As a universal symbol of defense, a shield wards against a variety of effects and is associated with guardianship, vigilance, and guidance. You can choose only shields with a Bulk of 1 or less as an implement, which allows you to position your shield while managing your esoterica. Shield implements are associated with the harrow suit of shields and the astrological signs of the lantern bearer, the bridge, and the patriarch.\n\n### **Initiate Benefit**\n\nYou gain the [Shield Block](/feat/shield-block-player-core) general feat. If your shield implement would be reduced to 0 Hit Points, it's instead reduced to 1 Hit Point, its circumstance bonus to AC when you Raise a Shield is reduced by 1 (this can't reduce the bonus below 0), and you can't Shield Block with your shield implement until it loses the [broken](/condition/broken-player-core) condition. You can still use your shield as an implement when it has the broken condition.\n\nAt 5th level, whenever you [Exploit Vulnerability](/action/exploit-vulnerability-dark-archive), you can also Raise a Shield as a free action.\n\n### **Adept Benefit**\n\nWhen you have your shield implement raised, you gain a status bonus to your saves against spells and other magic effects equal to your circumstance bonus to AC from your shield. In addition, damage you take as a result of a spell or magical effect while your Shield is Raised can trigger your Shield Block reaction, even if the damage isn't physical.\n\n### **Intensify Vulnerability**\n\nEvery drop of blood you spill bolsters your shield. If you succeed at a Strike against the target of your Exploit Vulnerability, your shield regains a number of Hit Points equal to half your level. If your shield is already at full Hit Points, you instead increase your shield's Hardness by your Charisma modifier until the beginning of your next turn. These effects aren't cumulative if you hit with more than one Strike.\n\n### **Paragon Benefit**\n\nWhen you have your shield implement raised, the circumstance bonuses from your shield (both to AC and to saves against spells and other magic effects) also apply to all your allies within 15 feet. You can use your Shield Block reaction in defense of yourself or any of your allies within 15 feet.",
+    "descr": "As a universal symbol of defense, a shield wards against a variety of effects and is associated with guardianship, vigilance, and guidance. You can choose only shields with a Bulk of 1 or less as an implement, which allows you to position your shield while managing your esoterica. Shield implements are associated with the harrow suit of shields and the astrological signs of the lantern bearer, the bridge, and the patriarch.\n\n### **Initiate Benefit**\n\nYou gain the [Shield Block](/feat/shield-block-player-core) general feat. If your shield implement would be reduced to 0 Hit Points, it's instead reduced to 1 Hit Point, its circumstance bonus to AC when you [Raise a Shield](/action/raise-a-shield-player-core) is reduced by 1 (this can't reduce the bonus below 0), and you can't Shield Block with your shield implement until it loses the [broken](/condition/broken-player-core) condition. You can still use your shield as an implement when it has the broken condition.\n\nAt 5th level, whenever you [Exploit Vulnerability](/action/exploit-vulnerability-dark-archive), you can also Raise a Shield as a free action.\n\n### **Adept Benefit**\n\nWhen you have your shield implement raised, you gain a status bonus to your saves against spells and other magic effects equal to your circumstance bonus to AC from your shield. In addition, damage you take as a result of a spell or magical effect while your Shield is Raised can trigger your Shield Block reaction, even if the damage isn't physical.\n\n### **Intensify Vulnerability**\n\nEvery drop of blood you spill bolsters your shield. If you succeed at a Strike against the target of your Exploit Vulnerability, your shield regains a number of Hit Points equal to half your level. If your shield is already at full Hit Points, you instead increase your shield's Hardness by your Charisma modifier until the beginning of your next turn. These effects aren't cumulative if you hit with more than one Strike.\n\n### **Paragon Benefit**\n\nWhen you have your shield implement raised, the circumstance bonuses from your shield (both to AC and to saves against spells and other magic effects) also apply to all your allies within 15 feet. You can use your Shield Block reaction in defense of yourself or any of your allies within 15 feet.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -9536,7 +9537,7 @@
       "traits": [
         "guardian"
       ],
-      "prerequisites": "Shield from Arrows",
+      "prerequisites": "[Shield from Arrows](/feat/shield-from-arrows-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -9629,7 +9630,7 @@
         "archetype",
         "spellshape"
       ],
-      "prerequisites": "War Mage Dedication; you can cast the shield cantrip",
+      "prerequisites": "[War Mage Dedication](/feat/war-mage-dedication-battlecry); you can cast the [shield](/spell/shield-player-core) cantrip",
       "frequency": "",
       "requirements": "You are wielding a shield",
       "trigger": "",
@@ -9726,7 +9727,7 @@
     "systemVersion": "1.2.10",
     "name": "Shield Warfare",
     "slug": "shield-warfare-battlecry",
-    "descr": "You know how to use shields offensively far better than most. Increase the weapon damage die of any shield bash, shield boss, or shield spikes you wield by one step.",
+    "descr": "You know how to use shields offensively far better than most. Increase the weapon damage die of any shield bash, [shield boss](/item/shield-boss-player-core), or [shield spikes](/item/shield-spikes-player-core) you wield by one step.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -9818,7 +9819,7 @@
     "systemVersion": "1.2.10",
     "name": "Shielded Attrition",
     "slug": "shielded-attrition-battlecry",
-    "descr": "**Requirements** You are wielding a shield.\n\n---\n\nYou provoke attacks from foes that might otherwise stop your allies from moving. [Raise your Shield](/action/raise-a-shield-player-core), then choose whether to Stride up to half your Speed. This movement triggers enemies' reactions as normal. Each enemy who could have reacted to your movement is unable to react to your allies' movement until the start of your next turn (regardless of whether it chose to react to your movement).",
+    "descr": "**Requirements** You are wielding a shield.\n\n---\n\nYou provoke attacks from foes that might otherwise stop your allies from moving. [Raise your Shield](/action/raise-a-shield-player-core), then choose whether to [Stride](/action/stride-player-core) up to half your Speed. This movement triggers enemies' reactions as normal. Each enemy who could have reacted to your movement is unable to react to your allies' movement until the start of your next turn (regardless of whether it chose to react to your movement).",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -9872,7 +9873,7 @@
       "traits": [
         "commander"
       ],
-      "prerequisites": "Officer's Medical Training",
+      "prerequisites": "[Officer's Medical Training](/feat/officer-s-medical-training-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -9918,7 +9919,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "War Mage Dedication",
+      "prerequisites": "[War Mage Dedication](/feat/war-mage-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -10019,7 +10020,7 @@
         "magical",
         "manipulate"
       ],
-      "prerequisites": "Necrologist Dedication",
+      "prerequisites": "[Necrologist Dedication](/feat/necrologist-dedication-battlecry)",
       "frequency": "once per round",
       "requirements": "Your horde is raised",
       "trigger": "",
@@ -10125,7 +10126,7 @@
         "manipulate",
         "unstable"
       ],
-      "prerequisites": "Munitions Master Dedication",
+      "prerequisites": "[Munitions Master Dedication](/feat/munitions-master-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "Your turn begins",
@@ -10175,14 +10176,14 @@
     "systemVersion": "1.2.10",
     "name": "Siege Ritualist",
     "slug": "siege-ritualist-battlecry",
-    "descr": "Sometimes, magical warfare requires the application of more complex arcana. When you attempt a Warfare Lore check as one of the casters of a ritual, you gain a +2 circumstance bonus to the check. You learn a siege ritual of 2nd rank or lower. You must meet all prerequisites to be the primary caster of a ritual to select it.\n\nAt 8th level and every 4 levels thereafter, you learn another siege ritual with the same restriction and with a maximum rank of half that level.",
+    "descr": "Sometimes, magical warfare requires the application of more complex arcana. When you attempt a Warfare [Lore](/rule/lore-skill-player-core) check as one of the casters of a ritual, you gain a +2 circumstance bonus to the check. You learn a siege ritual of 2nd rank or lower. You must meet all prerequisites to be the primary caster of a ritual to select it.\n\nAt 8th level and every 4 levels thereafter, you learn another siege ritual with the same restriction and with a maximum rank of half that level.",
     "data": {
       "level": 4,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "War Mage Dedication",
+      "prerequisites": "[War Mage Dedication](/feat/war-mage-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -10220,7 +10221,7 @@
     "systemVersion": "1.2.10",
     "name": "Smoothing Stomp",
     "slug": "smoothing-stomp-battlecry",
-    "descr": "You stomp and unleash a wave of the magic of creation in a 30-foot emanation that transforms non-magical difficult terrain and greater difficult terrain into normal terrain. This terrain transformation remains in place for 1 minute, after which the terrain returns to its original state.\n\nYour stomp can also counteract magical difficult terrain and magical greater difficult terrain. Your stomp's counteract rank equals half your level (rounded up), and for the roll, use either your class DC – 10 or your spellcasting attribute modifier plus your spellcasting proficiency bonus. If you successfully counteract the triggering effect, you suppress the effect for 1 minute, after which the effect returns if its duration hasn't expired.",
+    "descr": "You stomp and unleash a wave of the magic of creation in a 30-foot [emanation](/rule/emanation-rules-2387) that transforms non-magical [difficult terrain](/rule/difficult-terrain-rules-2366) and greater difficult terrain into normal terrain. This terrain transformation remains in place for 1 minute, after which the terrain returns to its original state.\n\nYour stomp can also counteract magical difficult terrain and magical greater difficult terrain. Your stomp's counteract rank equals half your level (rounded up), and for the roll, use either your class DC – 10 or your spellcasting attribute modifier plus your spellcasting proficiency bonus. If you successfully counteract the triggering effect, you suppress the effect for 1 minute, after which the effect returns if its duration hasn't expired.",
     "data": {
       "level": 13,
       "rarity": "common",
@@ -10286,7 +10287,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Guerrilla Dedication; trained in Crafting",
+      "prerequisites": "[Guerrilla Dedication](/feat/guerrilla-dedication-battlecry); trained in [Crafting](/rule/crafting-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -10325,14 +10326,14 @@
     "systemVersion": "1.2.10",
     "name": "Spellshield",
     "slug": "spellshield-battlecry",
-    "descr": "Your shield becomes a bonded item capable of storing your spells. You gain the [Arcane Bond](/feat/arcane-bond-player-core) class feature and the [Drain Bonded Item](/action/drain-bonded-item-player-core) action. You must select a shield as your bonded item. When you make your daily preparations, you can prepare one fewer wizard spell to infuse that magic into your bonded item. This spell must be at least 1 rank lower than the highest-rank wizard spell slot you have. When you Drain your Bonded Item to Cast a Spell, that spell is automatically heightened to the rank of spell you infused into your shield, no matter what rank you originally prepared it at.",
+    "descr": "Your shield becomes a bonded item capable of storing your spells. You gain the [Arcane Bond](/feat/arcane-bond-player-core) class feature and the [Drain Bonded Item](/action/drain-bonded-item-player-core) action. You must select a shield as your bonded item. When you make your daily preparations, you can prepare one fewer wizard spell to infuse that magic into your bonded item. This spell must be at least 1 rank lower than the highest-rank wizard spell slot you have. When you Drain your Bonded Item to [Cast a Spell](/action/cast-a-spell-player-core), that spell is automatically heightened to the rank of spell you infused into your shield, no matter what rank you originally prepared it at.",
     "data": {
       "level": 8,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "War Mage Dedication",
+      "prerequisites": "[War Mage Dedication](/feat/war-mage-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -10435,7 +10436,7 @@
     "systemVersion": "1.2.10",
     "name": "Steed's Toppling Strike",
     "slug": "steed-s-toppling-strike-battlecry",
-    "descr": "**Requirements** An enemy triggered your champion's reaction since the end of your last turn.\n\n---\n\nThose who defy your cause feel the powerful attacks of your mount. You Command an Animal to order your steed to Strike the enemy who triggered your champion's reaction. Your steed's unarmed attack deals one extra damage die for this Strike. If the Strike hits, the target is knocked [Prone](/condition/prone-player-core).",
+    "descr": "**Requirements** An enemy triggered your champion's reaction since the end of your last turn.\n\n---\n\nThose who defy your cause feel the powerful attacks of your mount. You [Command an Animal](/action/command-an-animal-player-core) to order your steed to Strike the enemy who triggered your champion's reaction. Your steed's unarmed attack deals one extra damage die for this Strike. If the Strike hits, the target is knocked [Prone](/condition/prone-player-core).",
     "data": {
       "level": 12,
       "rarity": "common",
@@ -10443,7 +10444,7 @@
         "champion",
         "flourish"
       ],
-      "prerequisites": "Faithful Steed",
+      "prerequisites": "[Faithful Steed](/feat/faithful-steed-player-core-2)",
       "frequency": "",
       "requirements": "An enemy triggered your champion's reaction since the end of your last turn",
       "trigger": "",
@@ -10487,7 +10488,7 @@
     "systemVersion": "1.2.10",
     "name": "Stomp Ground",
     "slug": "stomp-ground-battlecry",
-    "descr": "You bring your booted foot down on the ground with enough force to rattle your foes. Each creature in a 5-foot emanation must attempt a Reflex saving throw against your class DC.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is [Off Guard](/condition/off-guard-player-core) until the end of your turn.\n\n**Failure** The creature is knocked [Prone](/condition/prone-player-core).\n\n**Critical Failure** The creature is knocked prone and takes 1d6 bludgeoning damage from the fall.",
+    "descr": "You bring your booted foot down on the ground with enough force to rattle your foes. Each creature in a 5-foot [emanation](/rule/emanation-rules-2387) must attempt a Reflex saving throw against your class DC.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is [Off Guard](/condition/off-guard-player-core) until the end of your turn.\n\n**Failure** The creature is knocked [Prone](/condition/prone-player-core).\n\n**Critical Failure** The creature is knocked prone and takes 1d6 bludgeoning damage from the fall.",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -10632,7 +10633,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Commander Dedication",
+      "prerequisites": "[Commander Dedication](/feat/commander-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -10723,7 +10724,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Captain Dedication",
+      "prerequisites": "[Captain Dedication](/feat/captain-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -10813,7 +10814,7 @@
       "traits": [
         "commander"
       ],
-      "prerequisites": "Guiding Shot or Set-Up Strike",
+      "prerequisites": "[Guiding Shot](/feat/guiding-shot-battlecry) or [Set-Up Strike](/feat/set-up-strike-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -10897,7 +10898,7 @@
     "systemVersion": "1.2.10",
     "name": "Taunting Strike",
     "slug": "taunting-strike-battlecry",
-    "descr": "The force of your blow causes your enemy to focus their attention on you. Make a Strike. Regardless of whether the Strike hits, you Taunt the target. Your Taunt gains the [visual](/trait/visual) trait.",
+    "descr": "The force of your blow causes your enemy to focus their attention on you. Make a Strike. Regardless of whether the Strike hits, you [Taunt](/action/taunt-battlecry) the target. Your Taunt gains the [visual](/trait/visual) trait.",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -10958,7 +10959,7 @@
         "archetype",
         "skill"
       ],
-      "prerequisites": "Guerrilla Dedication; master in Stealth and Survival",
+      "prerequisites": "[Guerrilla Dedication](/feat/guerrilla-dedication-battlecry); master in [Stealth](/rule/stealth-skill-player-core) and Survival",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -11002,14 +11003,14 @@
     "systemVersion": "1.2.10",
     "name": "The Truth As I See It",
     "slug": "the-truth-as-i-see-it-battlecry",
-    "descr": "Your knack for spinning a believable reality from threads of story is so practiced that sometimes even you begin to believe what you're saying. When you use Deception to Lie, you can carefully structure your deceits so that each individual statement you make is the truth, from a certain perspective. Once per day when using Deception to Lie, you can roll twice and take the better result. This is a fortune effect.\n\nYou don't take a penalty to Deception checks while subject to the [ring of truth](/spell/ring-of-truth-player-core) spell or similar effects. Whenever you are subject to ring of truth or a similar effect, you can attempt a Deception check when you first begin speaking to counteract the spell's effects, with a counteract rank equal to half your level (rounded up); succeeding at this check doesn't end the spell or effect, but it does cause it to indicate that you are speaking the truth, even when you are actually lying.\n\nEffect: The Truth As I See It",
+    "descr": "Your knack for spinning a believable reality from threads of story is so practiced that sometimes even you begin to believe what you're saying. When you use [Deception](/rule/deception-skill-player-core) to Lie, you can carefully structure your deceits so that each individual statement you make is the truth, from a certain perspective. Once per day when using Deception to Lie, you can roll twice and take the better result. This is a [fortune](/trait/fortune) effect.\n\nYou don't take a penalty to Deception checks while subject to the [ring of truth](/spell/ring-of-truth-player-core) spell or similar effects. Whenever you are subject to ring of truth or a similar effect, you can attempt a Deception check when you first begin speaking to counteract the spell's effects, with a counteract rank equal to half your level (rounded up); succeeding at this check doesn't end the spell or effect, but it does cause it to indicate that you are speaking the truth, even when you are actually lying.\n\nEffect: The Truth As I See It",
     "data": {
       "level": 10,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Field Propagandist Dedication",
+      "prerequisites": "[Field Propagandist Dedication](/feat/field-propagandist-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -11048,7 +11049,7 @@
     "systemVersion": "1.2.10",
     "name": "Tough Cookie",
     "slug": "tough-cookie-battlecry",
-    "descr": "**Frequency** once per day\n\n**Requirements** Your current Hit Points are at half your maximum or less.\n\n---\n\nThough you've taken a lot of punishment, you aren't easily brought down. You gain a number of temporary Hit Points equal to half your maximum Hit Points that last for 1 minute.",
+    "descr": "**Frequency** once per day\n\n**Requirements** Your current Hit Points are at half your maximum or less.\n\n---\n\nThough you've taken a lot of punishment, you aren't easily brought down. You gain a number of [temporary Hit Points](/rule/temporary-hit-points-rules-2321) equal to half your maximum Hit Points that last for 1 minute.",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -11282,7 +11283,7 @@
       "traits": [
         "commander"
       ],
-      "prerequisites": "Rapid Assessment",
+      "prerequisites": "[Rapid Assessment](/feat/rapid-assessment-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -11328,7 +11329,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Crossbow Infiltrator Dedication",
+      "prerequisites": "[Crossbow Infiltrator Dedication](/feat/crossbow-infiltrator-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -11367,7 +11368,7 @@
     "systemVersion": "1.2.10",
     "name": "Unsteadying Strike",
     "slug": "unsteadying-strike-battlecry",
-    "descr": "Your attack makes your opponent more susceptible to follow-up maneuvers from your allies. Make a melee Strike against an enemy within your reach. If the Strike is successful, the enemy takes a –2 circumstance penalty to their Fortitude DC to resist being Grappled, Repositioned, or Shoved and a –2 circumstance penalty to their Reflex DC to resist being Disarmed. Both penalties last until the start of your next turn.\n\nEffect: Unsteadying Strike",
+    "descr": "Your attack makes your opponent more susceptible to follow-up maneuvers from your allies. Make a melee Strike against an enemy within your reach. If the Strike is successful, the enemy takes a –2 circumstance penalty to their Fortitude DC to resist being [Grappled](/action/grapple-player-core), [Repositioned](/action/reposition-player-core), or [Shoved](/action/shove-player-core) and a –2 circumstance penalty to their Reflex DC to resist being [Disarmed](/action/disarm-player-core). Both penalties last until the start of your next turn.\n\nEffect: Unsteadying Strike",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -11420,7 +11421,7 @@
     "systemVersion": "1.2.10",
     "name": "Unyielding Force",
     "slug": "unyielding-force-battlecry",
-    "descr": "Thanks to your armor, almost nothing can stop you. While you are wearing medium or heavy armor, the resistance you receive from guardian's armor increases to 6 + half your level.",
+    "descr": "Thanks to your armor, almost nothing can stop you. While you are wearing medium or heavy armor, the [resistance](/rule/resistance-rules-2318) you receive from guardian's armor increases to 6 + half your level.",
     "data": {
       "level": 20,
       "rarity": "common",
@@ -11511,14 +11512,14 @@
     "systemVersion": "1.2.10",
     "name": "Vaulting Gallop",
     "slug": "vaulting-gallop-battlecry",
-    "descr": "You've trained your mount to vault over obstacles at high speeds. You Command an Animal to order your mount to Stride twice. During this movement, your mount can [Leap](/action/leap-player-core) over obstacles of its size and smaller as well as creatures up to its size, though it must end this movement on solid ground. Leaps taken as part of this activity do not provoke reactions.",
+    "descr": "You've trained your mount to vault over obstacles at high speeds. You [Command an Animal](/action/command-an-animal-player-core) to order your mount to Stride twice. During this movement, your mount can [Leap](/action/leap-player-core) over obstacles of its size and smaller as well as creatures up to its size, though it must end this movement on solid ground. Leaps taken as part of this activity do not provoke reactions.",
     "data": {
       "level": 6,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Cavalier Dedication",
+      "prerequisites": "[Cavalier Dedication](/feat/cavalier-dedication-player-core-2)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -11558,14 +11559,14 @@
     "systemVersion": "1.2.10",
     "name": "Venomous Weapons",
     "slug": "venomous-weapons-battlecry",
-    "descr": "Your skill with poisons is such that your preferred weapons also contain trace amounts of it, even when you don't actively apply a dose. Blowguns and slings you are wielding have the [venomous](/trait/venomous) trait.",
+    "descr": "Your skill with poisons is such that your preferred weapons also contain trace amounts of it, even when you don't actively apply a dose. [Blowguns](/item/blowgun-player-core) and [slings](/item/sling-player-core) you are wielding have the [venomous](/trait/venomous) trait.",
     "data": {
       "level": 8,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Poisoned Sticks and Stones",
+      "prerequisites": "[Poisoned Sticks and Stones](/feat/poisoned-sticks-and-stones-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -11611,7 +11612,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Experienced Follower",
+      "prerequisites": "[Experienced Follower](/feat/experienced-follower-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -11663,7 +11664,7 @@
         "magical",
         "mental"
       ],
-      "prerequisites": "Ghostsong",
+      "prerequisites": "[Ghostsong](/feat/ghostsong-battlecry)",
       "frequency": "once per 10 minutes",
       "requirements": "Your horde is raised and consists of spirits",
       "trigger": "",
@@ -11738,7 +11739,7 @@
     "systemVersion": "1.2.10",
     "name": "War Mage Dedication",
     "slug": "war-mage-dedication-battlecry",
-    "descr": "Your studies into the battlefield applications of magic have made your spells particularly effective at disrupting enemy formations or manipulating enemy troops into positions where they are more vulnerable to wide-scale magical attacks. When you cast a non-cantrip spell that deals damage in an area, choose a number of targets equal to your Intelligence modifier who failed their saving throw against the effect. Move each one up to 10 feet from their original position after they take damage and any other effects from the spell. You can't move a creature into or through obstacles. A Medium or smaller creature counts as one target; a Large creature counts as two Medium creatures; and a Huge creature counts as four Medium creatures. You can't move Gargantuan creatures in this way.\n\nYou also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Warfare Lore. If you were already trained in Warfare Lore, you become trained in a Lore skill of your choice.\n\nWar Mage (Class Archetype)",
+    "descr": "Your studies into the battlefield applications of magic have made your spells particularly effective at disrupting enemy formations or manipulating enemy troops into positions where they are more vulnerable to wide-scale magical attacks. When you cast a non-cantrip spell that deals damage in an area, choose a number of targets equal to your Intelligence modifier who failed their saving throw against the effect. Move each one up to 10 feet from their original position after they take damage and any other effects from the spell. You can't move a creature into or through obstacles. A Medium or smaller creature counts as one target; a Large creature counts as two Medium creatures; and a Huge creature counts as four Medium creatures. You can't move Gargantuan creatures in this way.\n\nYou also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Warfare [Lore](/rule/lore-skill-player-core). If you were already trained in Warfare Lore, you become trained in a Lore skill of your choice.\n\nWar Mage (Class Archetype)",
     "data": {
       "level": 2,
       "rarity": "uncommon",
@@ -11795,7 +11796,7 @@
     "systemVersion": "1.2.10",
     "name": "War Magic",
     "slug": "war-magic-battlecry",
-    "descr": "Your studies have focused on using magic on the battlefield along with the basics of warfare. With a sturdy breastplate to turn aside errant arrows, you confidently use your spells to turn the tide of battle. If you choose this class archetype, you must select [War Mage Dedication](/feat/war-mage-dedication-battlecry) as your 2nd-level class feat.\n\n**Prerequisites:** You must be a wizard.\n\n**War Mage Adjustments:** You become trained in light and medium armor. At 11th level, you gain expert proficiency with light and medium armor, as well as unarmored defense.\n\nYou gain the [Shield Block](/feat/shield-block-player-core) general feat at 1st level.\n\nYou gain the war magic class feature at 1st level.\n\nYou must choose the [School Of Battle Magic](/feat/school-of-battle-magic-player-core) as your arcane school.\n\nYou have familiarity with martial weapons, treating them as simple weapons for the purposes of proficiency. You do not gain the [Arcane Bond](/feat/arcane-bond-player-core) or [Arcane Thesis](/feat/arcane-thesis-player-core) class features.\n\nYou do not gain the [Defensive Robes](/feat/defensive-robes-player-core) feature at 13th level.\n\n**War Magic:** As a free action that can be taken once per round at the start of your turn, you can exchange any spell you currently have memorized for [Sure Strike](/spell/sure-strike-player-core), heightened to the same level as the replaced spell. As normal, you can cast most spells while wielding a weapon in your hands. You can Refocus by studying plans of war, maps of troop movement, and reports from the field for an active conflict in lieu of studying your spellbook.",
+    "descr": "Your studies have focused on using magic on the battlefield along with the basics of warfare. With a sturdy breastplate to turn aside errant arrows, you confidently use your spells to turn the tide of battle. If you choose this class archetype, you must select [War Mage Dedication](/feat/war-mage-dedication-battlecry) as your 2nd-level class feat.\n\n**Prerequisites:** You must be a [wizard](/class/wizard-player-core).\n\n**War Mage Adjustments:** You become trained in light and medium armor. At 11th level, you gain expert proficiency with light and medium armor, as well as unarmored defense.\n\nYou gain the [Shield Block](/feat/shield-block-player-core) general feat at 1st level.\n\nYou gain the war magic class feature at 1st level.\n\nYou must choose the [School Of Battle Magic](/feat/school-of-battle-magic-player-core) as your arcane school.\n\nYou have familiarity with martial weapons, treating them as simple weapons for the purposes of proficiency. You do not gain the [Arcane Bond](/feat/arcane-bond-player-core) or [Arcane Thesis](/feat/arcane-thesis-player-core) class features.\n\nYou do not gain the [Defensive Robes](/feat/defensive-robes-player-core) feature at 13th level.\n\n**War Magic:** As a free action that can be taken once per round at the start of your turn, you can exchange any spell you currently have memorized for [Sure Strike](/spell/sure-strike-player-core), heightened to the same level as the replaced spell. As normal, you can cast most spells while wielding a weapon in your hands. You can Refocus by studying plans of war, maps of troop movement, and reports from the field for an active conflict in lieu of studying your spellbook.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -11932,14 +11933,14 @@
     "systemVersion": "1.2.10",
     "name": "Wrapped In Smoke",
     "slug": "wrapped-in-smoke-battlecry",
-    "descr": "You ignite a small portion of powder in a rapid, inefficient burn, creating a hazy cloud. You create a cloud of smoke in a 5-foot emanation centered on your innovation, which lasts for 1 minute. All creatures and objects within the smoke become [Concealed](/condition/concealed-player-core), and those outside the smoke become concealed to those within.",
+    "descr": "You ignite a small portion of powder in a rapid, inefficient burn, creating a hazy cloud. You create a cloud of smoke in a 5-foot [emanation](/rule/emanation-rules-2387) centered on your innovation, which lasts for 1 minute. All creatures and objects within the smoke become [Concealed](/condition/concealed-player-core), and those outside the smoke become concealed to those within.",
     "data": {
       "level": 4,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Munitions Master Dedication",
+      "prerequisites": "[Munitions Master Dedication](/feat/munitions-master-dedication-battlecry)",
       "frequency": "",
       "requirements": "",
       "trigger": "",

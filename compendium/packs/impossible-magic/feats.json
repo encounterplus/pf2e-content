@@ -15,7 +15,7 @@
         "illusion",
         "primal"
       ],
-      "prerequisites": "World Rouser Dedication",
+      "prerequisites": "[World Rouser Dedication](/feat/world-rouser-dedication-impossible-magic-feat-feat-9376)",
       "frequency": "",
       "requirements": "Your waking world is active.",
       "trigger": "",
@@ -74,7 +74,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Basic Death Dealing",
+      "prerequisites": "[Basic Death Dealing](/feat/basic-death-dealing-impossible-magic-feat-feat-9293)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -122,7 +122,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Basic Martial Magic",
+      "prerequisites": "[Basic Martial Magic](/feat/basic-martial-magic-impossible-magic-feat-feat-9286)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -170,7 +170,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Basic Rune Magic",
+      "prerequisites": "[Basic Rune Magic](/feat/basic-rune-magic-impossible-magic-feat-feat-9302)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -218,7 +218,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Basic Synergy",
+      "prerequisites": "[Basic Synergy](/feat/basic-synergy-impossible-magic-feat-feat-9309)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -259,7 +259,7 @@
     "systemVersion": "1.2.10",
     "name": "Advanced Weaponry",
     "slug": "advanced-weaponry-impossible-magic-feat-feat-9221",
-    "descr": "---\n\nYour eidolon’s attack evolves. Choose one of your eidolon’s starting melee unarmed attacks to gain one of the following traits, chosen when you gain the feat: [disarm](/trait/disarm); [grapple](/trait/grapple); [nonlethal](/trait/nonlethal); [shove](/trait/shove); [trip](/trait/trip); or versatile B, P, or S.",
+    "descr": "---\n\nYour eidolon’s attack evolves. Choose one of your eidolon’s starting melee unarmed attacks to gain one of the following traits, chosen when you gain the feat: [disarm](/trait/disarm); [grapple](/trait/grapple); [nonlethal](/trait/nonlethal); [shove](/trait/shove); [trip](/trait/trip); or [versatile B, P, or S](/trait/versatile).",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -323,7 +323,7 @@
         "magical",
         "teleportation"
       ],
-      "prerequisites": "Veil Dancer Dedication",
+      "prerequisites": "[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -391,7 +391,7 @@
         "magical",
         "manipulate"
       ],
-      "prerequisites": "Living Nexus Dedication",
+      "prerequisites": "[Living Nexus Dedication](/feat/living-nexus-dedication-impossible-magic-feat-feat-9338)",
       "frequency": "",
       "requirements": "You are overflowing.",
       "trigger": "",
@@ -464,7 +464,7 @@
         "magical",
         "manipulate"
       ],
-      "prerequisites": "Living Nexus Dedication",
+      "prerequisites": "[Living Nexus Dedication](/feat/living-nexus-dedication-impossible-magic-feat-feat-9338)",
       "frequency": "",
       "requirements": "You are overflowing.",
       "trigger": "",
@@ -535,7 +535,7 @@
         "illusion",
         "magical"
       ],
-      "prerequisites": "Veil Dancer Dedication",
+      "prerequisites": "[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)",
       "frequency": "",
       "requirements": "",
       "trigger": "You use an action or cast a spell with the teleportation trait.",
@@ -705,7 +705,7 @@
         "primal",
         "sleep"
       ],
-      "prerequisites": "World Rouser Dedication",
+      "prerequisites": "[World Rouser Dedication](/feat/world-rouser-dedication-impossible-magic-feat-feat-9376)",
       "frequency": "",
       "requirements": "Your waking world is active.",
       "trigger": "",
@@ -884,7 +884,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Spellshifter Dedication",
+      "prerequisites": "[Spellshifter Dedication](/feat/spellshifter-dedication-impossible-magic-feat-feat-9355)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1096,7 +1096,7 @@
       "traits": [
         "magus"
       ],
-      "prerequisites": "Arcane Cascade",
+      "prerequisites": "[Arcane Cascade](/action/arcane-cascade-impossible-magic-action-action-4261)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1266,7 +1266,7 @@
         "mental",
         "primal"
       ],
-      "prerequisites": "World Rouser Dedication",
+      "prerequisites": "[World Rouser Dedication](/feat/world-rouser-dedication-impossible-magic-feat-feat-9376)",
       "frequency": "",
       "requirements": "",
       "trigger": "You Rouse the World.",
@@ -1338,14 +1338,14 @@
     "systemVersion": "1.2.10",
     "name": "Backup Runic Enhancement",
     "slug": "backup-runic-enhancement-impossible-magic-feat-feat-9168",
-    "descr": "**Prerequisites**\nTrained in Arcana, Trained in Nature, Trained in Occultism, or Trained in Religion\n\n---\n\nWhile you are not a spellcaster, you have a working knowledge of the most fundamental runic magic. You can cast the [_sigil_](/spell/sigil-player-core) cantrip as an [innate spell](/rule/innate-spells-rules-2232) at will. In addition, choose either [_runic body_](/spell/runic-body-player-core) or [_runic weapon_](/spell/runic-weapon-player-core). You can cast this spell once per day as an innate spell. The rank of these spells is equal to half your level, rounded up, and the tradition can be any tradition for which you are at least trained in the related skill (Arcana for arcane, Nature for primal, Occultism for occult, and Religion for [divine](/trait/divine)).",
+    "descr": "**Prerequisites**\nTrained in [Arcana](/rule/arcana-skill-player-core), Trained in [Nature](/rule/nature-skill-player-core), Trained in [Occultism](/rule/occultism-skill-player-core), or Trained in [Religion](/rule/religion-skill-player-core)\n\n---\n\nWhile you are not a spellcaster, you have a working knowledge of the most fundamental runic magic. You can cast the [_sigil_](/spell/sigil-player-core) cantrip as an [innate spell](/rule/innate-spells-rules-2232) at will. In addition, choose either [_runic body_](/spell/runic-body-player-core) or [_runic weapon_](/spell/runic-weapon-player-core). You can cast this spell once per day as an innate spell. The rank of these spells is equal to half your level, rounded up, and the tradition can be any tradition for which you are at least trained in the related skill (Arcana for arcane, Nature for primal, Occultism for occult, and Religion for [divine](/trait/divine)).",
     "data": {
       "level": 1,
       "rarity": "common",
       "traits": [
         "runesmith"
       ],
-      "prerequisites": "Trained in Arcana, Trained in Nature, Trained in Occultism, or Trained in Religion",
+      "prerequisites": "Trained in [Arcana](/rule/arcana-skill-player-core), Trained in [Nature](/rule/nature-skill-player-core), Trained in [Occultism](/rule/occultism-skill-player-core), or Trained in [Religion](/rule/religion-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1393,7 +1393,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Captivator Dedication",
+      "prerequisites": "[Captivator Dedication](/feat/captivator-dedication-impossible-magic-feat-feat-9315)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1441,7 +1441,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Necromancer Dedication",
+      "prerequisites": "[Necromancer Dedication](/feat/necromancer-dedication-impossible-magic-feat-feat-9292)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1489,7 +1489,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Hedge Mage Dedication",
+      "prerequisites": "[Hedge Mage Dedication](/feat/hedge-mage-dedication-impossible-magic-feat-feat-9326)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1537,7 +1537,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Magus Dedication",
+      "prerequisites": "[Magus Dedication](/feat/magus-dedication-impossible-magic-feat-feat-9284)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1585,7 +1585,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Magus Dedication",
+      "prerequisites": "[Magus Dedication](/feat/magus-dedication-impossible-magic-feat-feat-9284)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1633,7 +1633,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Necromancer Dedication",
+      "prerequisites": "[Necromancer Dedication](/feat/necromancer-dedication-impossible-magic-feat-feat-9292)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1681,7 +1681,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Runesmith Dedication",
+      "prerequisites": "[Runesmith Dedication](/feat/runesmith-dedication-impossible-magic-feat-feat-9301)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1729,7 +1729,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Summoner Dedication",
+      "prerequisites": "[Summoner Dedication](/feat/summoner-dedication-impossible-magic-feat-feat-9307)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1777,7 +1777,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Summoner Dedication",
+      "prerequisites": "[Summoner Dedication](/feat/summoner-dedication-impossible-magic-feat-feat-9307)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1931,7 +1931,7 @@
         "mental",
         "visual"
       ],
-      "prerequisites": "Captivator Dedication",
+      "prerequisites": "[Captivator Dedication](/feat/captivator-dedication-impossible-magic-feat-feat-9315)",
       "frequency": "once per hour",
       "requirements": "",
       "trigger": "",
@@ -2045,7 +2045,7 @@
         "evolution",
         "summoner"
       ],
-      "prerequisites": "Bloodletting Claws",
+      "prerequisites": "[Bloodletting Claws](/feat/bloodletting-claws-impossible-magic-feat-feat-9235)",
       "frequency": "",
       "requirements": "Your eidolon’s last action dealt bleed damage to a living creature.",
       "trigger": "",
@@ -2485,7 +2485,7 @@
     "systemVersion": "1.2.10",
     "name": "Bone Speaker",
     "slug": "bone-speaker-impossible-magic-feat-feat-9098",
-    "descr": "---\n\nTo truly understand the mechanical advantages of an undead skeleton, you must understand how it functioned in life. You can [Recall Knowledge](/action/recall-knowledge-player-core) on living creatures with an internal or external skeleton using Undead Lore. If you do, you can learn only information pertaining to the biology of a creature—not any learned abilities or abilities granted by items.\n\nAdditionally, you can perform a forensic examination on a corpse using Undead Lore instead of Medicine if the corpse came from a creature with a skeleton.",
+    "descr": "---\n\nTo truly understand the mechanical advantages of an undead skeleton, you must understand how it functioned in life. You can [Recall Knowledge](/action/recall-knowledge-player-core) on living creatures with an internal or external skeleton using Undead Lore. If you do, you can learn only information pertaining to the biology of a creature—not any learned abilities or abilities granted by items.\n\nAdditionally, you can perform a forensic examination on a corpse using Undead Lore instead of [Medicine](/rule/medicine-skill-player-core) if the corpse came from a creature with a skeleton.",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -2684,7 +2684,7 @@
       "traits": [
         "magus"
       ],
-      "prerequisites": "Arcane Cascade",
+      "prerequisites": "[Arcane Cascade](/action/arcane-cascade-impossible-magic-action-action-4261)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2779,7 +2779,7 @@
     "systemVersion": "1.2.10",
     "name": "By Your Name",
     "slug": "by-your-name-impossible-magic-feat-feat-9210",
-    "descr": "**Frequency**\nonce per hour\n\n**Requirements**\nYou must know the target’s name.\n\n---\n\nIn a moment of inspiration, you understand the target perfectly, allowing you to craft a rune that draws effects to the target by their very name. Attempt a Crafting check against a [standard DC](/rule/level-based-dcs-rules-2629) of the target creature’s level. Regardless of the outcome, you can’t attempt to use By Your Name against the target again for 24 hours.\n\n**Critical Success** You understand the target’s runic name and temporarily learn how to write their name as a special diacritic rune. This diacritic rune magnifies the effects of the base rune when targeting the named creature. When the rune is invoked, the target takes a –2 circumstance penalty to their saving throw against the effects of the base rune, and if the base rune deals damage, it gains a status bonus to its damage equal to half your level. The inspiration used to understand this diacritic rune fades quickly, and you forget how to use the diacritic rune after 1 minute.\n\n**Success** As critical success, but the rune doesn’t grant a bonus to damage.",
+    "descr": "**Frequency**\nonce per hour\n\n**Requirements**\nYou must know the target’s name.\n\n---\n\nIn a moment of inspiration, you understand the target perfectly, allowing you to craft a rune that draws effects to the target by their very name. Attempt a [Crafting](/rule/crafting-skill-player-core) check against a [standard DC](/rule/level-based-dcs-rules-2629) of the target creature’s level. Regardless of the outcome, you can’t attempt to use By Your Name against the target again for 24 hours.\n\n**Critical Success** You understand the target’s runic name and temporarily learn how to write their name as a special diacritic rune. This diacritic rune magnifies the effects of the base rune when targeting the named creature. When the rune is invoked, the target takes a –2 circumstance penalty to their saving throw against the effects of the base rune, and if the base rune deals damage, it gains a status bonus to its damage equal to half your level. The inspiration used to understand this diacritic rune fades quickly, and you forget how to use the diacritic rune after 1 minute.\n\n**Success** As critical success, but the rune doesn’t grant a bonus to damage.",
     "data": {
       "level": 16,
       "rarity": "common",
@@ -2883,7 +2883,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Basic Hedge Mage Spellcasting",
+      "prerequisites": "[Basic Hedge Mage Spellcasting](/feat/basic-hedge-mage-spellcasting-impossible-magic-feat-feat-9327)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2931,7 +2931,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Basic Captivator Spellcasting",
+      "prerequisites": "[Basic Captivator Spellcasting](/feat/basic-captivator-spellcasting-impossible-magic-feat-feat-9316)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2972,7 +2972,7 @@
     "systemVersion": "1.2.10",
     "name": "Captivator Dedication",
     "slug": "captivator-dedication-impossible-magic-feat-feat-9315",
-    "descr": "**Archetype** [Captivator](/archetype/captivator-impossible-magic-archetype-archetype-390)\n\n**Prerequisites**\nCharisma +2; Trained in Deception or Trained in Diplomacy\n\n---\n\nYour ability to captivate others borders on the preternatural. You’re seldom at a loss in social situations, and you can create minor charms or illusions. Choose Deception or Diplomacy. You become trained in that skill or become an expert if you were already trained.\n\nChoose two cantrips from the occult list. Each cantrip must have the [illusion](/trait/illusion) trait, [mental](/trait/mental) trait, or both. You can cast these spells as [innate occult spells](/rule/innate-spells-rules-2901).\n\n## Captivator Dedication leads to...\n\n[Basic Captivator Spellcasting](/feat/basic-captivator-spellcasting-impossible-magic-feat-feat-9316), [Beguiling Aura](/feat/beguiling-aura-impossible-magic-feat-feat-9322), [Effortless Captivation](/feat/effortless-captivation-impossible-magic-feat-feat-9323), [Heightened Captivation](/feat/heightened-captivation-impossible-magic-feat-feat-9317), [Look Again](/feat/look-again-impossible-magic-feat-feat-9325), [Reactive Charm](/feat/reactive-charm-impossible-magic-feat-feat-9321)",
+    "descr": "**Archetype** [Captivator](/archetype/captivator-impossible-magic-archetype-archetype-390)\n\n**Prerequisites**\nCharisma +2; Trained in [Deception](/rule/deception-skill-player-core) or Trained in [Diplomacy](/rule/diplomacy-skill-player-core)\n\n---\n\nYour ability to captivate others borders on the preternatural. You’re seldom at a loss in social situations, and you can create minor charms or illusions. Choose Deception or Diplomacy. You become trained in that skill or become an expert if you were already trained.\n\nChoose two cantrips from the occult list. Each cantrip must have the [illusion](/trait/illusion) trait, [mental](/trait/mental) trait, or both. You can cast these spells as [innate occult spells](/rule/innate-spells-rules-2901).\n\n## Captivator Dedication leads to...\n\n[Basic Captivator Spellcasting](/feat/basic-captivator-spellcasting-impossible-magic-feat-feat-9316), [Beguiling Aura](/feat/beguiling-aura-impossible-magic-feat-feat-9322), [Effortless Captivation](/feat/effortless-captivation-impossible-magic-feat-feat-9323), [Heightened Captivation](/feat/heightened-captivation-impossible-magic-feat-feat-9317), [Look Again](/feat/look-again-impossible-magic-feat-feat-9325), [Reactive Charm](/feat/reactive-charm-impossible-magic-feat-feat-9321)",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -2980,7 +2980,7 @@
         "archetype",
         "dedication"
       ],
-      "prerequisites": "Charisma +2; Trained in Deception or Trained in Diplomacy",
+      "prerequisites": "Charisma +2; Trained in [Deception](/rule/deception-skill-player-core) or Trained in [Diplomacy](/rule/diplomacy-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3033,7 +3033,7 @@
       "traits": [
         "magus"
       ],
-      "prerequisites": "Arcane Cascade",
+      "prerequisites": "[Arcane Cascade](/action/arcane-cascade-impossible-magic-action-action-4261)",
       "frequency": "",
       "requirements": "",
       "trigger": "You succeed at your save against an enemy’s harmful spell, or an enemy fails a spell attack roll against you from a harmful spell.",
@@ -3083,7 +3083,7 @@
         "attack",
         "magus"
       ],
-      "prerequisites": "Spellstrike",
+      "prerequisites": "[Spellstrike](/action/spellstrike-impossible-magic-action-action-4260)",
       "frequency": "",
       "requirements": "Your last action was a successful Spellstrike, and the spell you cast dealt energy damage (acid, cold, electricity, fire, force, sonic, vitality, or void).",
       "trigger": "",
@@ -3140,7 +3140,7 @@
         "runesmith"
       ],
       "prerequisites": "",
-      "frequency": "once pr 10 minutes",
+      "frequency": "once per 10 minutes",
       "requirements": "",
       "trigger": "",
       "benefits": "**Frequency**\nonce pr 10 minutes\n\n---\n\nYou see the thin lines of magic between your creations, and you can exploit that connection with a small shift of power from one rune to another. You Invoke two Runes within 60 feet. In addition to the runes’ normal effects, a chain of glowing script flows between them, dealing 5d6 force damage to all creatures in a straight line between them with a basic Reflex saving throw; creatures bearing the invoked runes are not in the area of this line. A creature who critically fails its save is also immobilized for 1 round or until it Escapes, as the runes seal its movements. The DC to Escape is your class DC.\n\nAt 12th level, and every 2 levels thereafter, the damage increases by 1d6.",
@@ -3311,7 +3311,7 @@
         "healing",
         "primal"
       ],
-      "prerequisites": "World Rouser Dedication",
+      "prerequisites": "[World Rouser Dedication](/feat/world-rouser-dedication-impossible-magic-feat-feat-9376)",
       "frequency": "",
       "requirements": "Your waking world is active.",
       "trigger": "",
@@ -3375,7 +3375,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Hedge Mage Dedication",
+      "prerequisites": "[Hedge Mage Dedication](/feat/hedge-mage-dedication-impossible-magic-feat-feat-9326)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3669,7 +3669,7 @@
     "systemVersion": "1.2.10",
     "name": "Contingency Leap",
     "slug": "contingency-leap-impossible-magic-feat-feat-9364",
-    "descr": "**Archetype** Veil Dancer\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)\n\n**Trigger**\nYou fall, and there is an edge or handhold within 30 feet.\n\n---\n\nWhen imperiled by a fall, you swiftly transport yourself out of danger. You teleport to any edge or handhold in range, stopping your fall. If your destination is one you couldn’t normally stand on (such as a handhold), you must succeed at your choice of an Acrobatics check or a Reflex save, usually at the [Climb](/action/climb-player-core) DC, as [Grab an Edge](/action/grab-an-edge-player-core), but you take no damage unless you critically fail.",
+    "descr": "**Archetype** Veil Dancer\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)\n\n**Trigger**\nYou fall, and there is an edge or handhold within 30 feet.\n\n---\n\nWhen imperiled by a fall, you swiftly transport yourself out of danger. You teleport to any edge or handhold in range, stopping your fall. If your destination is one you couldn’t normally stand on (such as a handhold), you must succeed at your choice of an [Acrobatics](/rule/acrobatics-skill-player-core) check or a Reflex save, usually at the [Climb](/action/climb-player-core) DC, as [Grab an Edge](/action/grab-an-edge-player-core), but you take no damage unless you critically fail.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -3679,7 +3679,7 @@
         "magical",
         "teleportation"
       ],
-      "prerequisites": "Veil Dancer Dedication",
+      "prerequisites": "[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)",
       "frequency": "",
       "requirements": "",
       "trigger": "You fall, and there is an edge or handhold within 30 feet.",
@@ -3749,7 +3749,7 @@
         "spirit",
         "unholy"
       ],
-      "prerequisites": "The Unholy Dead",
+      "prerequisites": "[The Unholy Dead](/feat/the-unholy-dead-impossible-magic-feat-feat-9096)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3828,7 +3828,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Basic Captivator Spellcasting",
+      "prerequisites": "[Basic Captivator Spellcasting](/feat/basic-captivator-spellcasting-impossible-magic-feat-feat-9316)",
       "frequency": "",
       "requirements": "You must have a non-cantrip innate captivator spell with the same trait.",
       "trigger": "A creature Casts a Spell with the illusion or mental trait.",
@@ -3929,7 +3929,7 @@
         "magical",
         "teleportation"
       ],
-      "prerequisites": "Veil Dancer Dedication",
+      "prerequisites": "[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)",
       "frequency": "once per 10 minutes",
       "requirements": "",
       "trigger": "",
@@ -4332,7 +4332,7 @@
     "systemVersion": "1.2.10",
     "name": "Desperate Surge",
     "slug": "desperate-surge-impossible-magic-feat-feat-9131",
-    "descr": "**Frequency**\nonce per 10 minutes\n\n---\n\nYou can conjure up at will the kind of strength that most beings only attain in life-or-death situations. You can attempt to [Grab](/action/grab-monster-core), [Reposition](/action/reposition-player-core), [Shove](/action/shove-player-core), or [Trip](/action/trip-player-core) a creature using a spell attack roll instead of an Athletics check.\n\nYou can recharge this ability early by making an unarmed Strike to destroy one of your thralls within your reach.",
+    "descr": "**Frequency**\nonce per 10 minutes\n\n---\n\nYou can conjure up at will the kind of strength that most beings only attain in life-or-death situations. You can attempt to [Grab](/action/grab-monster-core), [Reposition](/action/reposition-player-core), [Shove](/action/shove-player-core), or [Trip](/action/trip-player-core) a creature using a spell attack roll instead of an [Athletics](/rule/athletics-skill-player-core) check.\n\nYou can recharge this ability early by making an unarmed Strike to destroy one of your thralls within your reach.",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -4394,7 +4394,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Soulforger Dedication",
+      "prerequisites": "[Soulforger Dedication](/feat/soulforger-dedication-impossible-magic-feat-feat-9350)",
       "frequency": "",
       "requirements": "At least one of your soulforged armaments is not manifested.",
       "trigger": "",
@@ -4443,7 +4443,7 @@
       "traits": [
         "magus"
       ],
-      "prerequisites": "inexorable iron hybrid study; Spellstrike",
+      "prerequisites": "inexorable iron hybrid study; [Spellstrike](/action/spellstrike-impossible-magic-action-action-4260)",
       "frequency": "",
       "requirements": "Your Spellstrike is charged.",
       "trigger": "",
@@ -4493,7 +4493,7 @@
         "concentrate",
         "runesmith"
       ],
-      "prerequisites": "one or more diacritic runes",
+      "prerequisites": "one or more [diacritic](/trait/diacritic) runes",
       "frequency": "once per 10 minutes",
       "requirements": "",
       "trigger": "",
@@ -4547,7 +4547,7 @@
       "traits": [
         "magus"
       ],
-      "prerequisites": "_dimensional assault_ focus spell,; laughing shadow hybrid study",
+      "prerequisites": "_[dimensional assault](/spell/dimensional-assault-impossible-magic-spell-spell-2877)_ focus spell,; laughing shadow hybrid study",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -4588,7 +4588,7 @@
     "systemVersion": "1.2.10",
     "name": "Dimensional Pilfer",
     "slug": "dimensional-pilfer-impossible-magic-feat-feat-9365",
-    "descr": "**Archetype** Veil Dancer\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363); Expert in Stealth\n\n---\n\nYou have a preternatural ability to whisk items out from under their owners’ noses. Attempt a Thievery check to [Palm an Object](/action/palm-an-object-player-core) or Steal an object you can see within 60 feet. If you are veiled, you get a +2 circumstance bonus to this check. If you succeed, the object vanishes from its current location and appears on your person.",
+    "descr": "**Archetype** Veil Dancer\n\n**Prerequisites**\n[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363); Expert in [Stealth](/rule/stealth-skill-player-core)\n\n---\n\nYou have a preternatural ability to whisk items out from under their owners’ noses. Attempt a [Thievery](/rule/thievery-skill-player-core) check to [Palm an Object](/action/palm-an-object-player-core) or [Steal an object](/action/steal-player-core) you can see within 60 feet. If you are veiled, you get a +2 circumstance bonus to this check. If you succeed, the object vanishes from its current location and appears on your person.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -4599,7 +4599,7 @@
         "manipulate",
         "teleportation"
       ],
-      "prerequisites": "Veil Dancer Dedication; Expert in Stealth",
+      "prerequisites": "[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363); Expert in [Stealth](/rule/stealth-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -4668,7 +4668,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Spellshifter Dedication",
+      "prerequisites": "[Spellshifter Dedication](/feat/spellshifter-dedication-impossible-magic-feat-feat-9355)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -4716,7 +4716,7 @@
       "traits": [
         "magus"
       ],
-      "prerequisites": "Spellstrike",
+      "prerequisites": "[Spellstrike](/action/spellstrike-impossible-magic-action-action-4260)",
       "frequency": "",
       "requirements": "Your Spellstrike is charged.",
       "trigger": "",
@@ -4806,14 +4806,14 @@
     "systemVersion": "1.2.10",
     "name": "Distracting Spellstrike",
     "slug": "distracting-spellstrike-impossible-magic-feat-feat-9053",
-    "descr": "**Prerequisites**\nlaughing shadow hybrid study; [Spellstrike](/action/spellstrike-impossible-magic-action-action-4260)\n\n**Requirements**\nYou have a hand free, and your Spellstrike is charged.\n\n---\n\nYou weave distracting magic with one hand to enhance the efficacy of your Spellstrike. Make a Spellstrike and [Feint](/action/feint-player-core) against the target of your [Strike](/action/strike-player-core). Execute your Feint immediately before making the Strike, but after choosing your target. The Feint gains the [arcane](/trait/arcane) and [visual](/trait/visual) traits, and it always has the basic effects of a Feint, rather than applying any adjustments or alternate effects from other feats or abilities.\n\nIf you're in the [Arcane Cascade](/action/arcane-cascade-impossible-magic-action-action-4261) stance, you gain a status bonus to your Deception check equal to your extra damage from Arcane Cascade (typically 1, increasing to 2 if you have weapon specialization and 3 if you have greater weapon specialization).",
+    "descr": "**Prerequisites**\nlaughing shadow hybrid study; [Spellstrike](/action/spellstrike-impossible-magic-action-action-4260)\n\n**Requirements**\nYou have a hand free, and your Spellstrike is charged.\n\n---\n\nYou weave distracting magic with one hand to enhance the efficacy of your Spellstrike. Make a Spellstrike and [Feint](/action/feint-player-core) against the target of your [Strike](/action/strike-player-core). Execute your Feint immediately before making the Strike, but after choosing your target. The Feint gains the [arcane](/trait/arcane) and [visual](/trait/visual) traits, and it always has the basic effects of a Feint, rather than applying any adjustments or alternate effects from other feats or abilities.\n\nIf you're in the [Arcane Cascade](/action/arcane-cascade-impossible-magic-action-action-4261) stance, you gain a status bonus to your [Deception](/rule/deception-skill-player-core) check equal to your extra damage from Arcane Cascade (typically 1, increasing to 2 if you have weapon specialization and 3 if you have greater weapon specialization).",
     "data": {
       "level": 4,
       "rarity": "common",
       "traits": [
         "magus"
       ],
-      "prerequisites": "laughing shadow hybrid study; Spellstrike",
+      "prerequisites": "laughing shadow hybrid study; [Spellstrike](/action/spellstrike-impossible-magic-action-action-4260)",
       "frequency": "",
       "requirements": "You have a hand free, and your Spellstrike is charged.",
       "trigger": "",
@@ -4927,7 +4927,7 @@
         "spirit"
       ],
       "prerequisites": "",
-      "frequency": "",
+      "frequency": "once per turn",
       "requirements": "",
       "trigger": "",
       "benefits": "---\n\nYou draw the life out of your target using both your weapon and your thralls as a conduit. Make a Strike. This counts as two attacks when calculating your multiple attack penalty. On a success, you can destroy a thrall that is within 10 feet of you or your target to have your Strike deal an additional 1d6 spirit damage. You regain Hit Points equal to the spirit damage dealt.\n\nAt 10th and 18th level, you can destroy up to one additional thrall as part of this action to deal an additional 1d6 spirit damage for each additional thrall destroyed.",
@@ -5088,7 +5088,7 @@
         "evolution",
         "summoner"
       ],
-      "prerequisites": "Energy Heart",
+      "prerequisites": "[Energy Heart](/feat/energy-heart-impossible-magic-feat-feat-9223)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -5190,7 +5190,7 @@
         "archetype",
         "primal"
       ],
-      "prerequisites": "World Rouser Dedication",
+      "prerequisites": "[World Rouser Dedication](/feat/world-rouser-dedication-impossible-magic-feat-feat-9376)",
       "frequency": "",
       "requirements": "Your waking world is active.",
       "trigger": "",
@@ -5372,7 +5372,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Captivator Dedication",
+      "prerequisites": "[Captivator Dedication](/feat/captivator-dedication-impossible-magic-feat-feat-9315)",
       "frequency": "",
       "requirements": "",
       "trigger": "Your turn begins.",
@@ -5475,7 +5475,7 @@
     "systemVersion": "1.2.10",
     "name": "Eidolon's Trample",
     "slug": "eidolon-s-trample-impossible-magic-feat-feat-9276",
-    "descr": "---\n\nYour eidolon [Strides](/action/stride-player-core) up to double their Speed and can move through the spaces of creatures at least one size smaller, Trampling each creature whose space they enter. They can attempt to Trample the same creature only once in a single Trample. Your eidolon deals bludgeoning damage equal to the damage of their secondary attack against these creatures, with a [basic](/rule/basic-saving-throws-rules-2297) Reflex save against your spell DC.",
+    "descr": "---\n\nYour eidolon [Strides](/action/stride-player-core) up to double their Speed and can move through the spaces of creatures at least one size smaller, [Trampling](/action/trample-monster-core) each creature whose space they enter. They can attempt to Trample the same creature only once in a single Trample. Your eidolon deals bludgeoning damage equal to the damage of their secondary attack against these creatures, with a [basic](/rule/basic-saving-throws-rules-2297) Reflex save against your spell DC.",
     "data": {
       "level": 16,
       "rarity": "common",
@@ -5701,7 +5701,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Spellshifter Dedication",
+      "prerequisites": "[Spellshifter Dedication](/feat/spellshifter-dedication-impossible-magic-feat-feat-9355)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -5901,7 +5901,7 @@
         "evolution",
         "summoner"
       ],
-      "prerequisites": "Energy Heart",
+      "prerequisites": "[Energy Heart](/feat/energy-heart-impossible-magic-feat-feat-9223)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -6065,7 +6065,7 @@
         "archetype",
         "concentrate"
       ],
-      "prerequisites": "Spellshifter Dedication",
+      "prerequisites": "[Spellshifter Dedication](/feat/spellshifter-dedication-impossible-magic-feat-feat-9355)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -6119,7 +6119,7 @@
       "traits": [
         "runesmith"
       ],
-      "prerequisites": "Glyph Familiar",
+      "prerequisites": "[Glyph Familiar](/feat/glyph-familiar-impossible-magic-feat-feat-9170)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -6167,7 +6167,7 @@
       "traits": [
         "necromancer"
       ],
-      "prerequisites": "Undead Familiar",
+      "prerequisites": "[Undead Familiar](/feat/undead-familiar-impossible-magic-feat-feat-9095)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -6358,7 +6358,7 @@
     "systemVersion": "1.2.10",
     "name": "Expanded Necromancy",
     "slug": "expanded-necromancy-impossible-magic-feat-feat-9132",
-    "descr": "---\n\nYou delve into other magical traditions. Add the [_grisly growths_](/spell/grisly-growths-player-core-2) spell to your dirge. Add the following spells to your dirge as soon as you gain the ability to cast necromancer spells of that rank: 7th: [_execute_](/spell/execute-player-core), 8th: [_desiccate_](/spell/desiccate-player-core), 9th: massacre. You can prepare and cast these spells as occult spells.",
+    "descr": "---\n\nYou delve into other magical traditions. Add the [_grisly growths_](/spell/grisly-growths-player-core-2) spell to your dirge. Add the following spells to your dirge as soon as you gain the ability to cast necromancer spells of that rank: 7th: [_execute_](/spell/execute-player-core), 8th: [_desiccate_](/spell/desiccate-player-core), 9th: [massacre](/spell/massacre-player-core). You can prepare and cast these spells as occult spells.",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -6413,7 +6413,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Runesmith Dedication",
+      "prerequisites": "[Runesmith Dedication](/feat/runesmith-dedication-impossible-magic-feat-feat-9301)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -6454,7 +6454,7 @@
     "systemVersion": "1.2.10",
     "name": "Expanded Senses",
     "slug": "expanded-senses-impossible-magic-feat-feat-9224",
-    "descr": "---\n\nYour eidolon evolves more acute senses. Your eidolon gains [low-light vision](/rule/low-light-vision-rules-2411) and darkvision, as well as [scent](/rule/scent-rules-2412) as an [imprecise sense](/rule/imprecise-senses-rules-2407) with a range of 30 feet.",
+    "descr": "---\n\nYour eidolon evolves more acute senses. Your eidolon gains [low-light vision](/rule/low-light-vision-rules-2411) and [darkvision](/action/darkvision-monster-core), as well as [scent](/rule/scent-rules-2412) as an [imprecise sense](/rule/imprecise-senses-rules-2407) with a range of 30 feet.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -6515,7 +6515,7 @@
       "traits": [
         "magus"
       ],
-      "prerequisites": "Spellstrike",
+      "prerequisites": "[Spellstrike](/action/spellstrike-impossible-magic-action-action-4260)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -6563,7 +6563,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Basic Captivator Spellcasting",
+      "prerequisites": "[Basic Captivator Spellcasting](/feat/basic-captivator-spellcasting-impossible-magic-feat-feat-9316)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -6611,7 +6611,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Summoner Dedication",
+      "prerequisites": "[Summoner Dedication](/feat/summoner-dedication-impossible-magic-feat-feat-9307)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -6659,7 +6659,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Basic Hedge Mage Spellcasting",
+      "prerequisites": "[Basic Hedge Mage Spellcasting](/feat/basic-hedge-mage-spellcasting-impossible-magic-feat-feat-9327)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -6700,14 +6700,14 @@
     "systemVersion": "1.2.10",
     "name": "Expert Magus Spellcasting",
     "slug": "expert-magus-spellcasting-impossible-magic-feat-feat-9290",
-    "descr": "**Archetype** [Magus](/archetype/magus-impossible-magic-archetype-archetype-386)\n\n**Prerequisites**\n[Basic Magus Spellcasting](/feat/basic-magus-spellcasting-impossible-magic-feat-feat-9285); Master in Arcana\n\n---\n\nYou gain the [expert spellcasting benefits](/rule/spellcasting-archetypes-rules-2132).\n\n## Expert Magus Spellcasting leads to...\n\n[Master Magus Spellcasting](/feat/master-magus-spellcasting-impossible-magic-feat-feat-9291)",
+    "descr": "**Archetype** [Magus](/archetype/magus-impossible-magic-archetype-archetype-386)\n\n**Prerequisites**\n[Basic Magus Spellcasting](/feat/basic-magus-spellcasting-impossible-magic-feat-feat-9285); Master in [Arcana](/rule/arcana-skill-player-core)\n\n---\n\nYou gain the [expert spellcasting benefits](/rule/spellcasting-archetypes-rules-2132).\n\n## Expert Magus Spellcasting leads to...\n\n[Master Magus Spellcasting](/feat/master-magus-spellcasting-impossible-magic-feat-feat-9291)",
     "data": {
       "level": 12,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Basic Magus Spellcasting; Master in Arcana",
+      "prerequisites": "[Basic Magus Spellcasting](/feat/basic-magus-spellcasting-impossible-magic-feat-feat-9285); Master in [Arcana](/rule/arcana-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -6748,14 +6748,14 @@
     "systemVersion": "1.2.10",
     "name": "Expert Necromancer Spellcasting",
     "slug": "expert-necromancer-spellcasting-impossible-magic-feat-feat-9299",
-    "descr": "**Archetype** [Necromancer](/archetype/necromancer-impossible-magic-archetype-archetype-387)\n\n**Prerequisites**\n[Basic Necromancer Spellcasting](/feat/basic-necromancer-spellcasting-impossible-magic-feat-feat-9294); Master in Occultism\n\n---\n\nYou gain the [expert spellcasting benefits](/rule/spellcasting-archetypes-rules-2132).\n\n## Expert Necromancer Spellcasting leads to...\n\n[Master Necromancer Spellcasting](/feat/master-necromancer-spellcasting-impossible-magic-feat-feat-9300)",
+    "descr": "**Archetype** [Necromancer](/archetype/necromancer-impossible-magic-archetype-archetype-387)\n\n**Prerequisites**\n[Basic Necromancer Spellcasting](/feat/basic-necromancer-spellcasting-impossible-magic-feat-feat-9294); Master in [Occultism](/rule/occultism-skill-player-core)\n\n---\n\nYou gain the [expert spellcasting benefits](/rule/spellcasting-archetypes-rules-2132).\n\n## Expert Necromancer Spellcasting leads to...\n\n[Master Necromancer Spellcasting](/feat/master-necromancer-spellcasting-impossible-magic-feat-feat-9300)",
     "data": {
       "level": 12,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Basic Necromancer Spellcasting; Master in Occultism",
+      "prerequisites": "[Basic Necromancer Spellcasting](/feat/basic-necromancer-spellcasting-impossible-magic-feat-feat-9294); Master in [Occultism](/rule/occultism-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -6803,7 +6803,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Basic Summoner Spellcasting; master in the skill associated with your eidolon’s tradition",
+      "prerequisites": "[Basic Summoner Spellcasting](/feat/basic-summoner-spellcasting-impossible-magic-feat-feat-9308); master in the skill associated with your eidolon’s tradition",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -6844,7 +6844,7 @@
     "systemVersion": "1.2.10",
     "name": "Exploding Bullet",
     "slug": "exploding-bullet-impossible-magic-feat-feat-9055",
-    "descr": "**Prerequisites**\nvolatile spark hybrid study\n\n**Requirements**\nYou’re wielding an unloaded firearm.\n\n---\n\nYou load your gun with a bullet forged of magic instead of matter, barely contained in an arcane shell. [Interact](/action/interact-player-core) to [reload](/rule/reload-rules-2196) your firearm, creating an arcane round made from your choice of [fire](/trait/fire) or [sonic](/trait/sonic) energy. When you shoot this round, the Strike gains the [arcane](/trait/arcane) trait and the corresponding energy trait. The firearm gains the scatter 5 feet trait, or gains a +1 status bonus to its splash damage if it already has the scatter trait. The scatter trait’s splash damage uses the energy type you chose. The bullet disappears if not fired by the end of your next turn.\n\nIf your firearm takes more than 1 action to reload, you need to use Exploding Bullet for all the actions needed to reload it to get the benefits.\n\n**Special** When you use volatile spark’s Reloading Cascade action, you can use Exploding Bullet instead of an Interact action to reload a firearm.",
+    "descr": "**Prerequisites**\nvolatile spark hybrid study\n\n**Requirements**\nYou’re wielding an unloaded firearm.\n\n---\n\nYou load your gun with a bullet forged of magic instead of matter, barely contained in an arcane shell. [Interact](/action/interact-player-core) to [reload](/rule/reload-rules-2196) your firearm, creating an arcane round made from your choice of [fire](/trait/fire) or [sonic](/trait/sonic) energy. When you shoot this round, the Strike gains the [arcane](/trait/arcane) trait and the corresponding energy trait. The firearm gains the [scatter 5 feet](/trait/scatter) trait, or gains a +1 status bonus to its splash damage if it already has the scatter trait. The scatter trait’s splash damage uses the energy type you chose. The bullet disappears if not fired by the end of your next turn.\n\nIf your firearm takes more than 1 action to reload, you need to use Exploding Bullet for all the actions needed to reload it to get the benefits.\n\n**Special** When you use volatile spark’s Reloading Cascade action, you can use Exploding Bullet instead of an Interact action to reload a firearm.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -6899,7 +6899,7 @@
     "systemVersion": "1.2.10",
     "name": "Expressive Face",
     "slug": "expressive-face-impossible-magic-feat-feat-9396",
-    "descr": "---\n\nYour face is constructed to move organically and show your emotions, making you more relatable to organic creatures. You become trained in Diplomacy. If you are already trained in Diplomacy, you instead become trained in a skill of your choice. Additionally, you gain the [Glad-Hand](/feat/glad-hand-player-core) skill feat, even if you do not meet its prerequisites.\n\n**Enhancement** You are particularly skilled at pouring your heart out to others. You gain the Plaintive Plea action.\n\n**Plaintive Plea** **Single Action** ([fortune](/trait/fortune)) **Frequency** once per day; **Effect** You make an emotional appeal to convince someone during a diplomatic encounter. If your next activity is to attempt a Diplomacy check to [Make an Impression](/action/make-an-impression-player-core) or [Request](/action/request-player-core), or to attempt to influence a creature during an [influence encounter](/rule/influence-rules-3040), you can roll twice and take the better result.",
+    "descr": "---\n\nYour face is constructed to move organically and show your emotions, making you more relatable to organic creatures. You become trained in [Diplomacy](/rule/diplomacy-skill-player-core). If you are already trained in Diplomacy, you instead become trained in a skill of your choice. Additionally, you gain the [Glad-Hand](/feat/glad-hand-player-core) skill feat, even if you do not meet its prerequisites.\n\n**Enhancement** You are particularly skilled at pouring your heart out to others. You gain the Plaintive Plea action.\n\n**Plaintive Plea** **Single Action** ([fortune](/trait/fortune)) **Frequency** once per day; **Effect** You make an emotional appeal to convince someone during a diplomatic encounter. If your next activity is to attempt a Diplomacy check to [Make an Impression](/action/make-an-impression-player-core) or [Request](/action/request-player-core), or to attempt to influence a creature during an [influence encounter](/rule/influence-rules-3040), you can roll twice and take the better result.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -7002,7 +7002,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Veil Dancer Dedication",
+      "prerequisites": "[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -7104,14 +7104,14 @@
     "systemVersion": "1.2.10",
     "name": "Final Union",
     "slug": "final-union-impossible-magic-feat-feat-9162",
-    "descr": "**Prerequisites**\n[Bind Heroic Spirit](/feat/bind-heroic-spirit-impossible-magic-feat-feat-9114)\n\n---\n\nYou and the heroic spirit have formed an eternal pact and now share your body. You are constantly under the effect of a 10th-rank bind heroic spirit. You choose whether the heroic spirit remains as a separate entity bound to you or whether you become a fused spirit that lives in unison, possibly identifying as an entirely new person.\n\nYou gain the [Additional Lore](/feat/additional-lore-player-core) feat for a topic the spirit knew in life, usually Warfare Lore.\n\nIf you would fall [unconscious](/condition/unconscious-player-core), you don’t fall [prone](/condition/prone-player-core) or drop any items. Instead, your heroic spirit takes control of your body, allowing you to [perform](/action/perform-player-core) actions as if you were still conscious. If you would die, your heroic spirit puppets your corpse for up to 1 minute after your death or until your body is destroyed. While dead, you are an undead object, granting you [immunities](/rule/immunities-rules-1609) to [bleed](/condition/persistent-damage-player-core), [death effects](/rule/death-effects-rules-2331), [disease](/trait/disease), [healing](/trait/healing), [nonlethal attacks](/rule/nonlethal-attacks-rules-2311), [poison](/trait/poison), and [void](/trait/void), as well as the [doomed](/condition/doomed-player-core), [drained](/condition/drained-player-core), [fatigued](/condition/fatigued-player-core), [sickened](/condition/sickened-player-core), and unconscious conditions. As an object, you have 200 Hit Points and a [Broken](/condition/broken-player-core) Threshold of 100 Hit Points. While broken, you are [slowed](/condition/slowed-player-core) 1. If you are destroyed, your body must be mended before you can be brought back to life. A creature can spend 8 hours to attempt a DC 45 Crafting check, mending your body on a success. Alternatively, powerful magic such as the [_remake_](/spell/remake-player-core) spell or the [_wish_](/ritual/wish-player-core) ritual can also be used to mend your body.",
+    "descr": "**Prerequisites**\n[Bind Heroic Spirit](/feat/bind-heroic-spirit-impossible-magic-feat-feat-9114)\n\n---\n\nYou and the heroic spirit have formed an eternal pact and now share your body. You are constantly under the effect of a 10th-rank bind heroic spirit. You choose whether the heroic spirit remains as a separate entity bound to you or whether you become a fused spirit that lives in unison, possibly identifying as an entirely new person.\n\nYou gain the [Additional Lore](/feat/additional-lore-player-core) feat for a topic the spirit knew in life, usually Warfare Lore.\n\nIf you would fall [unconscious](/condition/unconscious-player-core), you don’t fall [prone](/condition/prone-player-core) or drop any items. Instead, your heroic spirit takes control of your body, allowing you to [perform](/action/perform-player-core) actions as if you were still conscious. If you would die, your heroic spirit puppets your corpse for up to 1 minute after your death or until your body is destroyed. While dead, you are an undead object, granting you [immunities](/rule/immunities-rules-1609) to [bleed](/condition/persistent-damage-player-core), [death effects](/rule/death-effects-rules-2331), [disease](/trait/disease), [healing](/trait/healing), [nonlethal attacks](/rule/nonlethal-attacks-rules-2311), [poison](/trait/poison), and [void](/trait/void), as well as the [doomed](/condition/doomed-player-core), [drained](/condition/drained-player-core), [fatigued](/condition/fatigued-player-core), [sickened](/condition/sickened-player-core), and unconscious conditions. As an object, you have 200 Hit Points and a [Broken](/condition/broken-player-core) Threshold of 100 Hit Points. While broken, you are [slowed](/condition/slowed-player-core) 1. If you are destroyed, your body must be mended before you can be brought back to life. A creature can spend 8 hours to attempt a DC 45 [Crafting](/rule/crafting-skill-player-core) check, mending your body on a success. Alternatively, powerful magic such as the [_remake_](/spell/remake-player-core) spell or the [_wish_](/ritual/wish-player-core) ritual can also be used to mend your body.",
     "data": {
       "level": 20,
       "rarity": "common",
       "traits": [
         "necromancer"
       ],
-      "prerequisites": "Bind Heroic Spirit",
+      "prerequisites": "[Bind Heroic Spirit](/feat/bind-heroic-spirit-impossible-magic-feat-feat-9114)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -7207,7 +7207,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Living Nexus Dedication",
+      "prerequisites": "[Living Nexus Dedication](/feat/living-nexus-dedication-impossible-magic-feat-feat-9338)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -7501,14 +7501,14 @@
     "systemVersion": "1.2.10",
     "name": "Generational Rune-Singer",
     "slug": "generational-rune-singer-impossible-magic-feat-feat-9218",
-    "descr": "**Prerequisites**\n[Prodigal Rune-Singer](/feat/prodigal-rune-singer-impossible-magic-feat-feat-9200); Legendary in Performance\n\n---\n\nYou are a once-in-a-generation genius. You can [Trace a Rune](/action/trace-rune-impossible-magic-action-action-4264) with song at will and at a range of 60 feet.",
+    "descr": "**Prerequisites**\n[Prodigal Rune-Singer](/feat/prodigal-rune-singer-impossible-magic-feat-feat-9200); Legendary in [Performance](/rule/performance-skill-player-core)\n\n---\n\nYou are a once-in-a-generation genius. You can [Trace a Rune](/action/trace-rune-impossible-magic-action-action-4264) with song at will and at a range of 60 feet.",
     "data": {
       "level": 20,
       "rarity": "common",
       "traits": [
         "runesmith"
       ],
-      "prerequisites": "Prodigal Rune-Singer; Legendary in Performance",
+      "prerequisites": "[Prodigal Rune-Singer](/feat/prodigal-rune-singer-impossible-magic-feat-feat-9200); Legendary in [Performance](/rule/performance-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -7725,7 +7725,7 @@
     "systemVersion": "1.2.10",
     "name": "Glyph Familiar",
     "slug": "glyph-familiar-impossible-magic-feat-feat-9170",
-    "descr": "---\n\nYou have taken a living rune as a familiar to aid you in your adventures. You gain a familiar. You choose one familiar or master ability per day instead of two, but your familiar also always has three additional familiar abilities: construct, flier, and tough.\n\n## Glyph Familiar leads to...\n\n[Enhanced Glyph Familiar](/feat/enhanced-glyph-familiar-impossible-magic-feat-feat-9176)",
+    "descr": "---\n\nYou have taken a living rune as a familiar to aid you in your adventures. You gain a familiar. You choose one familiar or master ability per day instead of two, but your familiar also always has three additional familiar abilities: [construct](/rule/construct-impossible-magic-eidolon-eidolon-18), flier, and tough.\n\n## Glyph Familiar leads to...\n\n[Enhanced Glyph Familiar](/feat/enhanced-glyph-familiar-impossible-magic-feat-feat-9176)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -7780,7 +7780,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Veil Dancer Dedication",
+      "prerequisites": "[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)",
       "frequency": "",
       "requirements": "Your previous action was a successful Strike against an off-guard creature.",
       "trigger": "",
@@ -7931,7 +7931,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Runesmith Dedication",
+      "prerequisites": "[Runesmith Dedication](/feat/runesmith-dedication-impossible-magic-feat-feat-9301)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -7981,7 +7981,7 @@
         "evolution",
         "summoner"
       ],
-      "prerequisites": "Eidolon's Retort",
+      "prerequisites": "[Eidolon's Retort](/feat/eidolon-s-retort-impossible-magic-feat-feat-9245)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -8045,7 +8045,7 @@
         "vitality",
         "spirit"
       ],
-      "prerequisites": "The Hallowed Dead",
+      "prerequisites": "[The Hallowed Dead](/feat/the-hallowed-dead-impossible-magic-feat-feat-9093)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -8174,7 +8174,7 @@
         "concentrate",
         "magical"
       ],
-      "prerequisites": "Living Nexus Dedication",
+      "prerequisites": "[Living Nexus Dedication](/feat/living-nexus-dedication-impossible-magic-feat-feat-9338)",
       "frequency": "once per 10 minutes",
       "requirements": "",
       "trigger": "Your turn begins.",
@@ -8284,7 +8284,7 @@
         "healing",
         "magical"
       ],
-      "prerequisites": "Living Nexus Dedication",
+      "prerequisites": "[Living Nexus Dedication](/feat/living-nexus-dedication-impossible-magic-feat-feat-9338)",
       "frequency": "once per 10 minutes",
       "requirements": "You are overflowing.",
       "trigger": "",
@@ -8341,7 +8341,7 @@
     "systemVersion": "1.2.10",
     "name": "Hedge Mage Dedication",
     "slug": "hedge-mage-dedication-impossible-magic-feat-feat-9326",
-    "descr": "**Archetype** [Hedge Mage](/archetype/hedge-mage-impossible-magic-archetype-archetype-391)\n\n**Prerequisites**\nIntelligence +2 or Wisdom +2\n\n---\n\nThe Universe is your laboratory and altar, and the world your workshop and study. Grounding your theoretical studies in honest labor, you work with the mundane to draw forth their hidden magic. When you take this dedication, choose Arcana, Nature, Occultism, or Religion. You become trained in that skill, or you become expert if you were already trained. You also gain a keepsake that helps your magical studies; this keepsake is something that has perhaps been handed down to you but to which you’ve contributed a few personal touches, though it can be anything appropriate to your personal magical style. Sample keepsakes include a folio or binder of magical observations, a walking stick with mnemonic grooves, a bracelet of assorted charms and baubles, or a planchette carved into shape of a coffin. If it’s destroyed or lost, you can create a new keepsake with 1 day of downtime.\n\nYou gain the [Cast a Spell](/action/cast-a-spell-player-core) activity. You’re trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for hedge mage archetype spells is your choice of Intelligence or Wisdom, and they are hedge mage spells of a tradition associated with the skill chosen for this dedication (arcane for Arcana, primal for Nature, occult for Occultism, and divine for Religion).\n\nYour keepsake holds 4 common cantrips of your choice from your appropriate tradition. You prepare spells each day by meditating with your keepsake. You can prepare two cantrips from your keepsake each day. You can only add cantrips to your keepsake with the [Learn a Spell](/action/learn-a-spell-player-core) activity or by other similar means.\n\n## Hedge Mage Dedication leads to...\n\n[Basic Hedge Mage Spellcasting](/feat/basic-hedge-mage-spellcasting-impossible-magic-feat-feat-9327), [Community Needs](/feat/community-needs-impossible-magic-feat-feat-9336), [Humble Spell](/feat/humble-spell-impossible-magic-feat-feat-9330), [Keepsake of Power](/feat/keepsake-of-power-impossible-magic-feat-feat-9334), [Peer Past the Hedge](/feat/peer-past-the-hedge-impossible-magic-feat-feat-9328), [Practical Magic](/feat/practical-magic-impossible-magic-feat-feat-9331), [Tender Ministrations](/feat/tender-ministrations-impossible-magic-feat-feat-9329)",
+    "descr": "**Archetype** [Hedge Mage](/archetype/hedge-mage-impossible-magic-archetype-archetype-391)\n\n**Prerequisites**\nIntelligence +2 or Wisdom +2\n\n---\n\nThe Universe is your laboratory and altar, and the world your workshop and study. Grounding your theoretical studies in honest labor, you work with the mundane to draw forth their hidden magic. When you take this dedication, choose [Arcana](/rule/arcana-skill-player-core), [Nature](/rule/nature-skill-player-core), [Occultism](/rule/occultism-skill-player-core), or [Religion](/rule/religion-skill-player-core). You become trained in that skill, or you become expert if you were already trained. You also gain a keepsake that helps your magical studies; this keepsake is something that has perhaps been handed down to you but to which you’ve contributed a few personal touches, though it can be anything appropriate to your personal magical style. Sample keepsakes include a folio or binder of magical observations, a walking stick with mnemonic grooves, a bracelet of assorted charms and baubles, or a planchette carved into shape of a coffin. If it’s destroyed or lost, you can create a new keepsake with 1 day of downtime.\n\nYou gain the [Cast a Spell](/action/cast-a-spell-player-core) activity. You’re trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for hedge mage archetype spells is your choice of Intelligence or Wisdom, and they are hedge mage spells of a tradition associated with the skill chosen for this dedication (arcane for Arcana, primal for Nature, occult for Occultism, and divine for Religion).\n\nYour keepsake holds 4 common cantrips of your choice from your appropriate tradition. You prepare spells each day by meditating with your keepsake. You can prepare two cantrips from your keepsake each day. You can only add cantrips to your keepsake with the [Learn a Spell](/action/learn-a-spell-player-core) activity or by other similar means.\n\n## Hedge Mage Dedication leads to...\n\n[Basic Hedge Mage Spellcasting](/feat/basic-hedge-mage-spellcasting-impossible-magic-feat-feat-9327), [Community Needs](/feat/community-needs-impossible-magic-feat-feat-9336), [Humble Spell](/feat/humble-spell-impossible-magic-feat-feat-9330), [Keepsake of Power](/feat/keepsake-of-power-impossible-magic-feat-feat-9334), [Peer Past the Hedge](/feat/peer-past-the-hedge-impossible-magic-feat-feat-9328), [Practical Magic](/feat/practical-magic-impossible-magic-feat-feat-9331), [Tender Ministrations](/feat/tender-ministrations-impossible-magic-feat-feat-9329)",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -8403,7 +8403,7 @@
         "archetype",
         "spellshape"
       ],
-      "prerequisites": "Captivator Dedication",
+      "prerequisites": "[Captivator Dedication](/feat/captivator-dedication-impossible-magic-feat-feat-9315)",
       "frequency": "once per day",
       "requirements": "",
       "trigger": "",
@@ -8622,7 +8622,7 @@
         "concentrate",
         "spellshape"
       ],
-      "prerequisites": "Hedge Mage Dedication",
+      "prerequisites": "[Hedge Mage Dedication](/feat/hedge-mage-dedication-impossible-magic-feat-feat-9326)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -8682,7 +8682,7 @@
         "archetype",
         "magical"
       ],
-      "prerequisites": "Veil Dancer Dedication",
+      "prerequisites": "[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)",
       "frequency": "",
       "requirements": "You are veiled.",
       "trigger": "",
@@ -8736,7 +8736,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Magus Dedication",
+      "prerequisites": "[Magus Dedication](/feat/magus-dedication-impossible-magic-feat-feat-9284)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -8777,7 +8777,7 @@
     "systemVersion": "1.2.10",
     "name": "Incriminating Spell",
     "slug": "incriminating-spell-impossible-magic-feat-feat-9389",
-    "descr": "---\n\nYou can attempt to blame someone else for your attempt to modify a target’s mind. If the next action you use is to [Cast a Spell](/action/cast-a-spell-player-core) with the [mental](/trait/mental) trait, choose a creature within 60 feet that the target can sense. The target will think that creature, instead of you, attempted to alter its mind when it succeeds at its save. If the target attempts to [Sense Motive](/action/sense-motive-player-core) on either you or the incriminated creature, they must compare the results to your spell DC instead of the target’s Deception DC. If the incriminated creature is obviously incapable of using magic, the target gains a +2 circumstance bonus to their [perception](/rule/perception-rules-2040) check to Sense Motive.",
+    "descr": "---\n\nYou can attempt to blame someone else for your attempt to modify a target’s mind. If the next action you use is to [Cast a Spell](/action/cast-a-spell-player-core) with the [mental](/trait/mental) trait, choose a creature within 60 feet that the target can sense. The target will think that creature, instead of you, attempted to alter its mind when it succeeds at its save. If the target attempts to [Sense Motive](/action/sense-motive-player-core) on either you or the incriminated creature, they must compare the results to your spell DC instead of the target’s [Deception](/rule/deception-skill-player-core) DC. If the incriminated creature is obviously incapable of using magic, the target gains a +2 circumstance bonus to their [perception](/rule/perception-rules-2040) check to Sense Motive.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -8845,7 +8845,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Necromancer Dedication",
+      "prerequisites": "[Necromancer Dedication](/feat/necromancer-dedication-impossible-magic-feat-feat-9292)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -8886,7 +8886,7 @@
     "systemVersion": "1.2.10",
     "name": "Infiltration Automation",
     "slug": "infiltration-automation-impossible-magic-feat-feat-9401",
-    "descr": "---\n\nYou have quiet, well-oiled joints, and you move around as silently as a shadow, though you sometimes use a magical boost. You gain a +2 circumstance bonus to Stealth checks against hearing-based [Perception](/rule/perception-rules-2040) checks. You can cast [_silence_](/spell/silence-player-core) once per day on yourself as a 2nd-rank [arcane](/trait/arcane) [innate spell](/rule/innate-spells-rules-2901).\n\n**Enhancement** You can cast _silence_ twice per day on yourself, and you can choose whether to cast it as a 2nd- or 4th-rank spell.",
+    "descr": "---\n\nYou have quiet, well-oiled joints, and you move around as silently as a shadow, though you sometimes use a magical boost. You gain a +2 circumstance bonus to [Stealth](/rule/stealth-skill-player-core) checks against hearing-based [Perception](/rule/perception-rules-2040) checks. You can cast [_silence_](/spell/silence-player-core) once per day on yourself as a 2nd-rank [arcane](/trait/arcane) [innate spell](/rule/innate-spells-rules-2901).\n\n**Enhancement** You can cast _silence_ twice per day on yourself, and you can choose whether to cast it as a 2nd- or 4th-rank spell.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -9014,7 +9014,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Summoner Dedication",
+      "prerequisites": "[Summoner Dedication](/feat/summoner-dedication-impossible-magic-feat-feat-9307)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -9118,7 +9118,7 @@
         "archetype",
         "skill"
       ],
-      "prerequisites": "Living Nexus Dedication",
+      "prerequisites": "[Living Nexus Dedication](/feat/living-nexus-dedication-impossible-magic-feat-feat-9338)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -9302,7 +9302,7 @@
         "magical",
         "teleportation"
       ],
-      "prerequisites": "Veil Dancer Dedication",
+      "prerequisites": "[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)",
       "frequency": "once per hour",
       "requirements": "",
       "trigger": "You would be hit by a melee or ranged Strike, and you are not off-guard.",
@@ -9407,7 +9407,7 @@
     "systemVersion": "1.2.10",
     "name": "Invisible Ink",
     "slug": "invisible-ink-impossible-magic-feat-feat-9178",
-    "descr": "---\n\nAfter your rune is drawn, it flares once and then fades, leaving only the barest mark. When you apply a rune on an object or creature, you can [Conceal an Object](/action/conceal-an-object-player-core) as a free action to hide that rune. If a creature would get a chance to find the rune, the GM uses your Crafting DC instead of your Stealth DC.",
+    "descr": "---\n\nAfter your rune is drawn, it flares once and then fades, leaving only the barest mark. When you apply a rune on an object or creature, you can [Conceal an Object](/action/conceal-an-object-player-core) as a free action to hide that rune. If a creature would get a chance to find the rune, the GM uses your [Crafting](/rule/crafting-skill-player-core) DC instead of your [Stealth](/rule/stealth-skill-player-core) DC.",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -9455,14 +9455,14 @@
     "systemVersion": "1.2.10",
     "name": "Keepsake of Power",
     "slug": "keepsake-of-power-impossible-magic-feat-feat-9334",
-    "descr": "**Archetype** [Hedge Mage](/archetype/hedge-mage-impossible-magic-archetype-archetype-391)\n\n**Prerequisites**\n[Hedge Mage Dedication](/feat/hedge-mage-dedication-impossible-magic-feat-feat-9326); Master in Arcana, Master in Nature, Master in Occultism, or Master in Religion\n\n---\n\nYour keepsake might be disdained by your more orthodox peers as a crutch to your studies, but you know it grants you an understated, yet undeniable, power. Increase your limit on [invested](/trait/invested) items from 10 to 12. If you have [Incredible Investiture](/feat/incredible-investiture-player-core), instead increase your limit to 14. Investing worn magic items is explained here..",
+    "descr": "**Archetype** [Hedge Mage](/archetype/hedge-mage-impossible-magic-archetype-archetype-391)\n\n**Prerequisites**\n[Hedge Mage Dedication](/feat/hedge-mage-dedication-impossible-magic-feat-feat-9326); Master in [Arcana](/rule/arcana-skill-player-core), Master in [Nature](/rule/nature-skill-player-core), Master in [Occultism](/rule/occultism-skill-player-core), or Master in [Religion](/rule/religion-skill-player-core)\n\n---\n\nYour keepsake might be disdained by your more orthodox peers as a crutch to your studies, but you know it grants you an understated, yet undeniable, power. Increase your limit on [invested](/trait/invested) items from 10 to 12. If you have [Incredible Investiture](/feat/incredible-investiture-player-core), instead increase your limit to 14. Investing worn magic items is explained here..",
     "data": {
       "level": 10,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Hedge Mage Dedication; Master in Arcana, Master in Nature, Master in Occultism, or Master in Religion",
+      "prerequisites": "[Hedge Mage Dedication](/feat/hedge-mage-dedication-impossible-magic-feat-feat-9326); Master in [Arcana](/rule/arcana-skill-player-core), Master in [Nature](/rule/nature-skill-player-core), Master in [Occultism](/rule/occultism-skill-player-core), or Master in [Religion](/rule/religion-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -9510,7 +9510,7 @@
       "traits": [
         "magus"
       ],
-      "prerequisites": "Spellstrike; volatile spark hybrid study",
+      "prerequisites": "[Spellstrike](/action/spellstrike-impossible-magic-action-action-4260); volatile spark hybrid study",
       "frequency": "",
       "requirements": "Your Spellstrike reduces an enemy to 0 HP.",
       "trigger": "",
@@ -9668,7 +9668,7 @@
       "traits": [
         "summoner"
       ],
-      "prerequisites": "Master Summoner",
+      "prerequisites": "[Master Summoner](/feat/master-summoner-impossible-magic-feat-feat-9247)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -9901,7 +9901,7 @@
     "systemVersion": "1.2.10",
     "name": "Living Nexus Dedication",
     "slug": "living-nexus-dedication-impossible-magic-feat-feat-9338",
-    "descr": "**Archetype** [Living Nexus](/archetype/living-nexus-impossible-magic-archetype-archetype-392)\n\n**Prerequisites**\ntrained in martial weapons; Trained in Arcana, Trained in Nature, Trained in Occultism, or Trained in Religion\n\n---\n\nWhether through happenstance or hours of rigorous training, you have discovered within yourself the ability to breathe in the magic around you.\n\nYou have an invisible, internal nexus of energy and have learned how to control your absorption of others’ magical energy and store it in this internal nexus. You gain the Absorb Magic reaction and the Overflowing Blade action. The DC for an ability gained via this archetype is either your class DC or spell DC, whichever is higher, and is called your nexus DC.\n\n**Absorb Magic** **Reaction** ([concentrate](/trait/concentrate), [magical](/trait/magical)) **Requirements** You are not overflowing; **Trigger** Another creature within 30 feet [Casts a Spell](/action/cast-a-spell-player-core) or uses an action, activity, or reaction with the [arcane](/trait/arcane), [divine](/trait/divine), magical, [occult](/trait/occult), or [primal](/trait/primal) trait; **Effect** You breathe in a small fraction of the magic produced by the triggering effect, storing it in your internal nexus. You become overflowing. You remain overflowing for up to 1 minute before the stored magical energy fades. While overflowing, you gain a +1 status bonus to saving throws against effects with the arcane, divine, magical, occult, and primal traits. This bonus becomes +2 at 15th level.\n\n**Overflowing Blade** **Single Action** (concentrate, [force](/trait/force), magical) **Requirements** You are overflowing; **Effect** You conduct the magic in your internal nexus to coat your weapon or unarmed strike, empowering it with magical energy for a devastating attack. Make a melee [Strike](/action/strike-player-core). If the Strike hits, you deal an additional 1d4 force damage. At 10th level, the additional damage increases to 2d4 force damage. At 18th level, the additional damage increases to 3d4 force damage. You are no longer overflowing.\n\n## Living Nexus Dedication leads to...\n\n[Aether Beam](/feat/aether-beam-impossible-magic-feat-feat-9345), [Aether Blast](/feat/aether-blast-impossible-magic-feat-feat-9340), [Flexible Nexus](/feat/flexible-nexus-impossible-magic-feat-feat-9342), [Harness Natural Magic](/feat/harness-natural-magic-impossible-magic-feat-feat-9343), [Healing Nexus](/feat/healing-nexus-impossible-magic-feat-feat-9346), [Inspired Memory](/feat/inspired-memory-impossible-magic-feat-feat-9339), [Null Field](/feat/null-field-impossible-magic-feat-feat-9347), [Quick Absorption](/feat/quick-absorption-impossible-magic-feat-feat-9349), [Steal Magic's Breath](/feat/steal-magic-s-breath-impossible-magic-feat-feat-9348), [Surging Smash](/feat/surging-smash-impossible-magic-feat-feat-9344), [The Taste of Magic](/feat/the-taste-of-magic-impossible-magic-feat-feat-9341)",
+    "descr": "**Archetype** [Living Nexus](/archetype/living-nexus-impossible-magic-archetype-archetype-392)\n\n**Prerequisites**\ntrained in martial weapons; Trained in [Arcana](/rule/arcana-skill-player-core), Trained in [Nature](/rule/nature-skill-player-core), Trained in [Occultism](/rule/occultism-skill-player-core), or Trained in [Religion](/rule/religion-skill-player-core)\n\n---\n\nWhether through happenstance or hours of rigorous training, you have discovered within yourself the ability to breathe in the magic around you.\n\nYou have an invisible, internal nexus of energy and have learned how to control your absorption of others’ magical energy and store it in this internal nexus. You gain the Absorb Magic reaction and the Overflowing Blade action. The DC for an ability gained via this archetype is either your class DC or spell DC, whichever is higher, and is called your nexus DC.\n\n**Absorb Magic** **Reaction** ([concentrate](/trait/concentrate), [magical](/trait/magical)) **Requirements** You are not overflowing; **Trigger** Another creature within 30 feet [Casts a Spell](/action/cast-a-spell-player-core) or uses an action, activity, or reaction with the [arcane](/trait/arcane), [divine](/trait/divine), magical, [occult](/trait/occult), or [primal](/trait/primal) trait; **Effect** You breathe in a small fraction of the magic produced by the triggering effect, storing it in your internal nexus. You become overflowing. You remain overflowing for up to 1 minute before the stored magical energy fades. While overflowing, you gain a +1 status bonus to saving throws against effects with the arcane, divine, magical, occult, and primal traits. This bonus becomes +2 at 15th level.\n\n**Overflowing Blade** **Single Action** (concentrate, [force](/trait/force), magical) **Requirements** You are overflowing; **Effect** You conduct the magic in your internal nexus to coat your weapon or unarmed strike, empowering it with magical energy for a devastating attack. Make a melee [Strike](/action/strike-player-core). If the Strike hits, you deal an additional 1d4 force damage. At 10th level, the additional damage increases to 2d4 force damage. At 18th level, the additional damage increases to 3d4 force damage. You are no longer overflowing.\n\n## Living Nexus Dedication leads to...\n\n[Aether Beam](/feat/aether-beam-impossible-magic-feat-feat-9345), [Aether Blast](/feat/aether-blast-impossible-magic-feat-feat-9340), [Flexible Nexus](/feat/flexible-nexus-impossible-magic-feat-feat-9342), [Harness Natural Magic](/feat/harness-natural-magic-impossible-magic-feat-feat-9343), [Healing Nexus](/feat/healing-nexus-impossible-magic-feat-feat-9346), [Inspired Memory](/feat/inspired-memory-impossible-magic-feat-feat-9339), [Null Field](/feat/null-field-impossible-magic-feat-feat-9347), [Quick Absorption](/feat/quick-absorption-impossible-magic-feat-feat-9349), [Steal Magic's Breath](/feat/steal-magic-s-breath-impossible-magic-feat-feat-9348), [Surging Smash](/feat/surging-smash-impossible-magic-feat-feat-9344), [The Taste of Magic](/feat/the-taste-of-magic-impossible-magic-feat-feat-9341)",
     "data": {
       "level": 2,
       "rarity": "uncommon",
@@ -9909,7 +9909,7 @@
         "archetype",
         "dedication"
       ],
-      "prerequisites": "trained in martial weapons; Trained in Arcana, Trained in Nature, Trained in Occultism, or Trained in Religion",
+      "prerequisites": "trained in martial weapons; Trained in [Arcana](/rule/arcana-skill-player-core), Trained in [Nature](/rule/nature-skill-player-core), Trained in [Occultism](/rule/occultism-skill-player-core), or Trained in [Religion](/rule/religion-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -9962,7 +9962,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Captivator Dedication",
+      "prerequisites": "[Captivator Dedication](/feat/captivator-dedication-impossible-magic-feat-feat-9315)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -10012,7 +10012,7 @@
         "arcane",
         "magus"
       ],
-      "prerequisites": "Spellstrike; twisting tree hybrid study",
+      "prerequisites": "[Spellstrike](/action/spellstrike-impossible-magic-action-action-4260); twisting tree hybrid study",
       "frequency": "",
       "requirements": "You’re wielding a staff.",
       "trigger": "",
@@ -10067,7 +10067,7 @@
         "evolution",
         "summoner"
       ],
-      "prerequisites": "Magical Understudy",
+      "prerequisites": "[Magical Understudy](/feat/magical-understudy-impossible-magic-feat-feat-9231)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -10121,7 +10121,7 @@
         "evolution",
         "summoner"
       ],
-      "prerequisites": "Magical Adept",
+      "prerequisites": "[Magical Adept](/feat/magical-adept-impossible-magic-feat-feat-9255)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -10276,7 +10276,7 @@
     "systemVersion": "1.2.10",
     "name": "Magus Dedication",
     "slug": "magus-dedication-impossible-magic-feat-feat-9284",
-    "descr": "**Archetype** [Magus](/archetype/magus-impossible-magic-archetype-archetype-386)\n\n**Prerequisites**\nStrength +2 or Dexterity +2; Intelligence +2\n\n---\n\nYou cast spells like a [magus](/class/magus-impossible-magic-class-class-74), gaining a spellbook with four common arcane cantrips of your choice. You gain the [Cast a Spell](/action/cast-a-spell-player-core) activity. You can prepare two cantrips each day from your spellbook. You’re trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for magus archetype spells is Intelligence, and they are arcane magus spells. You become trained in Arcana; if you were already trained in Arcana, you instead become trained in a skill of your choice.\n\n## Magus Dedication leads to...\n\n[Basic Magus Spellcasting](/feat/basic-magus-spellcasting-impossible-magic-feat-feat-9285), [Basic Martial Magic](/feat/basic-martial-magic-impossible-magic-feat-feat-9286), [Hybrid Study Spell](/feat/hybrid-study-spell-impossible-magic-feat-feat-9287), [Spellstriker](/feat/spellstriker-impossible-magic-feat-feat-9288)",
+    "descr": "**Archetype** [Magus](/archetype/magus-impossible-magic-archetype-archetype-386)\n\n**Prerequisites**\nStrength +2 or Dexterity +2; Intelligence +2\n\n---\n\nYou cast spells like a [magus](/class/magus-impossible-magic-class-class-74), gaining a spellbook with four common arcane cantrips of your choice. You gain the [Cast a Spell](/action/cast-a-spell-player-core) activity. You can prepare two cantrips each day from your spellbook. You’re trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for magus archetype spells is Intelligence, and they are arcane magus spells. You become trained in [Arcana](/rule/arcana-skill-player-core); if you were already trained in Arcana, you instead become trained in a skill of your choice.\n\n## Magus Dedication leads to...\n\n[Basic Magus Spellcasting](/feat/basic-magus-spellcasting-impossible-magic-feat-feat-9285), [Basic Martial Magic](/feat/basic-martial-magic-impossible-magic-feat-feat-9286), [Hybrid Study Spell](/feat/hybrid-study-spell-impossible-magic-feat-feat-9287), [Spellstriker](/feat/spellstriker-impossible-magic-feat-feat-9288)",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -10343,7 +10343,7 @@
       "traits": [
         "magus"
       ],
-      "prerequisites": "Spellstrike",
+      "prerequisites": "[Spellstrike](/action/spellstrike-impossible-magic-action-action-4260)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -10447,7 +10447,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Expert Captivator Spellcasting",
+      "prerequisites": "[Expert Captivator Spellcasting](/feat/expert-captivator-spellcasting-impossible-magic-feat-feat-9320)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -10495,7 +10495,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Expert Hedge Mage Spellcasting",
+      "prerequisites": "[Expert Hedge Mage Spellcasting](/feat/expert-hedge-mage-spellcasting-impossible-magic-feat-feat-9335)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -10536,14 +10536,14 @@
     "systemVersion": "1.2.10",
     "name": "Master Magus Spellcasting",
     "slug": "master-magus-spellcasting-impossible-magic-feat-feat-9291",
-    "descr": "**Archetype** [Magus](/archetype/magus-impossible-magic-archetype-archetype-386)\n\n**Prerequisites**\n[Expert Magus Spellcasting](/feat/expert-magus-spellcasting-impossible-magic-feat-feat-9290); Legendary in Arcana\n\n---\n\nYou gain the master spellcasting benefits.",
+    "descr": "**Archetype** [Magus](/archetype/magus-impossible-magic-archetype-archetype-386)\n\n**Prerequisites**\n[Expert Magus Spellcasting](/feat/expert-magus-spellcasting-impossible-magic-feat-feat-9290); Legendary in [Arcana](/rule/arcana-skill-player-core)\n\n---\n\nYou gain the master spellcasting benefits.",
     "data": {
       "level": 18,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Expert Magus Spellcasting; Legendary in Arcana",
+      "prerequisites": "[Expert Magus Spellcasting](/feat/expert-magus-spellcasting-impossible-magic-feat-feat-9290); Legendary in [Arcana](/rule/arcana-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -10584,14 +10584,14 @@
     "systemVersion": "1.2.10",
     "name": "Master Necromancer Spellcasting",
     "slug": "master-necromancer-spellcasting-impossible-magic-feat-feat-9300",
-    "descr": "**Archetype** [Necromancer](/archetype/necromancer-impossible-magic-archetype-archetype-387)\n\n**Prerequisites**\n[Expert Necromancer Spellcasting](/feat/expert-necromancer-spellcasting-impossible-magic-feat-feat-9299); Legendary in Occultism\n\n---\n\nYou gain the master spellcasting benefits.",
+    "descr": "**Archetype** [Necromancer](/archetype/necromancer-impossible-magic-archetype-archetype-387)\n\n**Prerequisites**\n[Expert Necromancer Spellcasting](/feat/expert-necromancer-spellcasting-impossible-magic-feat-feat-9299); Legendary in [Occultism](/rule/occultism-skill-player-core)\n\n---\n\nYou gain the master spellcasting benefits.",
     "data": {
       "level": 18,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Expert Necromancer Spellcasting; Legendary in Occultism",
+      "prerequisites": "[Expert Necromancer Spellcasting](/feat/expert-necromancer-spellcasting-impossible-magic-feat-feat-9299); Legendary in [Occultism](/rule/occultism-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -10687,7 +10687,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Expert Summoner Spellcasting; legendary in the skill associated with your eidolon’s tradition",
+      "prerequisites": "[Expert Summoner Spellcasting](/feat/expert-summoner-spellcasting-impossible-magic-feat-feat-9313); legendary in the skill associated with your eidolon’s tradition",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -10728,14 +10728,14 @@
     "systemVersion": "1.2.10",
     "name": "Maze of Runes",
     "slug": "maze-of-runes-impossible-magic-feat-feat-9211",
-    "descr": "**Prerequisites**\nLegendary in Arcana, Legendary in Nature, Legendary in Occultism, or Legendary in Religion\n\n---\n\nYou can trap a foe in a twisting, extradimensional labyrinth of ever-[shifting](/item/shifting-gm-core) runes. You can cast [_quandary_](/spell/quandary-player-core) once per day as an [innate spell](/rule/innate-spells-rules-2232). The rank of this spell is equal to half your level rounded up, and the tradition can be any tradition for which you are at least legendary in the related skill. Instead of the usual skill checks to solve the puzzle, the target of your _quandary_ can attempt a [Perception](/rule/perception-rules-2040) check, a Society check to [Decipher Writing](/action/decipher-writing-player-core), or a check in the skill related to the tradition of the spell. When you [Sustain](/action/sustain-player-core) this spell, you can also [Trace a Rune](/action/trace-rune-impossible-magic-action-action-4264) or [Invoke one Rune](/action/invoke-rune-impossible-magic-action-action-4265) on the target creature as if it were adjacent to you.",
+    "descr": "**Prerequisites**\nLegendary in [Arcana](/rule/arcana-skill-player-core), Legendary in [Nature](/rule/nature-skill-player-core), Legendary in [Occultism](/rule/occultism-skill-player-core), or Legendary in [Religion](/rule/religion-skill-player-core)\n\n---\n\nYou can trap a foe in a twisting, extradimensional labyrinth of ever-[shifting](/item/shifting-gm-core) runes. You can cast [_quandary_](/spell/quandary-player-core) once per day as an [innate spell](/rule/innate-spells-rules-2232). The rank of this spell is equal to half your level rounded up, and the tradition can be any tradition for which you are at least legendary in the related skill. Instead of the usual skill checks to solve the puzzle, the target of your _quandary_ can attempt a [Perception](/rule/perception-rules-2040) check, a [Society](/rule/society-skill-player-core) check to [Decipher Writing](/action/decipher-writing-player-core), or a check in the skill related to the tradition of the spell. When you [Sustain](/action/sustain-player-core) this spell, you can also [Trace a Rune](/action/trace-rune-impossible-magic-action-action-4264) or [Invoke one Rune](/action/invoke-rune-impossible-magic-action-action-4265) on the target creature as if it were adjacent to you.",
     "data": {
       "level": 16,
       "rarity": "common",
       "traits": [
         "runesmith"
       ],
-      "prerequisites": "Legendary in Arcana, Legendary in Nature, Legendary in Occultism, or Legendary in Religion",
+      "prerequisites": "Legendary in [Arcana](/rule/arcana-skill-player-core), Legendary in [Nature](/rule/nature-skill-player-core), Legendary in [Occultism](/rule/occultism-skill-player-core), or Legendary in [Religion](/rule/religion-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -10942,7 +10942,7 @@
         "arcane",
         "magus"
       ],
-      "prerequisites": "Spellstrike; starlit span hybrid study",
+      "prerequisites": "[Spellstrike](/action/spellstrike-impossible-magic-action-action-4260); starlit span hybrid study",
       "frequency": "",
       "requirements": "You’re wielding a ranged or thrown weapon, or have a ranged unarmed attack.",
       "trigger": "",
@@ -10997,7 +10997,7 @@
         "evolution",
         "summoner"
       ],
-      "prerequisites": "Shrink Down",
+      "prerequisites": "[Shrink Down](/feat/shrink-down-impossible-magic-feat-feat-9240)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -11195,7 +11195,7 @@
         "archetype",
         "primal"
       ],
-      "prerequisites": "World Rouser Dedication",
+      "prerequisites": "[World Rouser Dedication](/feat/world-rouser-dedication-impossible-magic-feat-feat-9376)",
       "frequency": "",
       "requirements": "Your waking world is active.",
       "trigger": "",
@@ -11242,7 +11242,7 @@
     "systemVersion": "1.2.10",
     "name": "Necromancer Dedication",
     "slug": "necromancer-dedication-impossible-magic-feat-feat-9292",
-    "descr": "**Archetype** [Necromancer](/archetype/necromancer-impossible-magic-archetype-archetype-387)\n\n**Prerequisites**\nIntelligence +2\n\n---\n\nYou can cast spells like a necromancer, gaining a dirge with four common occult cantrips of your choice. You gain the [Cast a Spell](/action/cast-a-spell-player-core) activity. You can prepare two cantrips each day from your dirge. You're trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for necromancer archetype spells is Intelligence, and they are occult necromancer spells. You become trained in Occultism; if you were already trained in Occultism, you instead become trained in a skill of your choice.\n\nOnce per turn you can use a single action to create a single thrall within 30 feet. This action has the [concentrate](/trait/concentrate), [manipulate](/trait/manipulate), [necromancer](/trait/necromancer), [occult](/trait/occult), and [thrall](/trait/thrall) traits. You can use the Command a Thrall action as described in the thrall trait.\n\n## Necromancer Dedication leads to...\n\n[Basic Death Dealing](/feat/basic-death-dealing-impossible-magic-feat-feat-9293), [Basic Necromancer Spellcasting](/feat/basic-necromancer-spellcasting-impossible-magic-feat-feat-9294), [Inevitable Thralls](/feat/inevitable-thralls-impossible-magic-feat-feat-9297), [Necrotic Bomber](/feat/necrotic-bomber-impossible-magic-feat-feat-9295), [Thrall Charger](/feat/thrall-charger-impossible-magic-feat-feat-9296)",
+    "descr": "**Archetype** [Necromancer](/archetype/necromancer-impossible-magic-archetype-archetype-387)\n\n**Prerequisites**\nIntelligence +2\n\n---\n\nYou can cast spells like a necromancer, gaining a dirge with four common occult cantrips of your choice. You gain the [Cast a Spell](/action/cast-a-spell-player-core) activity. You can prepare two cantrips each day from your dirge. You're trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for necromancer archetype spells is Intelligence, and they are occult necromancer spells. You become trained in [Occultism](/rule/occultism-skill-player-core); if you were already trained in Occultism, you instead become trained in a skill of your choice.\n\nOnce per turn you can use a single action to create a single thrall within 30 feet. This action has the [concentrate](/trait/concentrate), [manipulate](/trait/manipulate), [necromancer](/trait/necromancer), [occult](/trait/occult), and [thrall](/trait/thrall) traits. You can use the Command a Thrall action as described in the thrall trait.\n\n## Necromancer Dedication leads to...\n\n[Basic Death Dealing](/feat/basic-death-dealing-impossible-magic-feat-feat-9293), [Basic Necromancer Spellcasting](/feat/basic-necromancer-spellcasting-impossible-magic-feat-feat-9294), [Inevitable Thralls](/feat/inevitable-thralls-impossible-magic-feat-feat-9297), [Necrotic Bomber](/feat/necrotic-bomber-impossible-magic-feat-feat-9295), [Thrall Charger](/feat/thrall-charger-impossible-magic-feat-feat-9296)",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -11308,7 +11308,7 @@
     "systemVersion": "1.2.10",
     "name": "Necromantic Lifesense",
     "slug": "necromantic-lifesense-impossible-magic-feat-feat-9133",
-    "descr": "---\n\nYour connection to life and death allows you to sense the life force of a creature with a glance. You gain lifesense as an [imprecise sense](/rule/imprecise-senses-rules-2407) with a range of 30 feet. This allows you to sense the life force of living and [undead](/trait/undead) creatures within the listed range. The sense can distinguish between the vitality energy animating living creatures and the void energy animating undead creatures, much as sight distinguishes colors.\n\nAdditionally, you know the current Hit Points and [temporary Hit Points](/rule/temporary-hit-points-rules-2321) of any living or undead creature you can see within 30 feet.",
+    "descr": "---\n\nYour connection to life and death allows you to sense the life force of a creature with a glance. You gain [lifesense](/action/lifesense-monster-core) as an [imprecise sense](/rule/imprecise-senses-rules-2407) with a range of 30 feet. This allows you to sense the life force of living and [undead](/trait/undead) creatures within the listed range. The sense can distinguish between the vitality energy animating living creatures and the void energy animating undead creatures, much as sight distinguishes colors.\n\nAdditionally, you know the current Hit Points and [temporary Hit Points](/rule/temporary-hit-points-rules-2321) of any living or undead creature you can see within 30 feet.",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -11363,7 +11363,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Necromancer Dedication",
+      "prerequisites": "[Necromancer Dedication](/feat/necromancer-dedication-impossible-magic-feat-feat-9292)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -11466,7 +11466,7 @@
         "archetype",
         "concentrate"
       ],
-      "prerequisites": "Living Nexus Dedication",
+      "prerequisites": "[Living Nexus Dedication](/feat/living-nexus-dedication-impossible-magic-feat-feat-9338)",
       "frequency": "",
       "requirements": "You are overflowing and have taken energy damage within the last minute.",
       "trigger": "",
@@ -11975,7 +11975,7 @@
       "traits": [
         "magus"
       ],
-      "prerequisites": "Spellstrike",
+      "prerequisites": "[Spellstrike](/action/spellstrike-impossible-magic-action-action-4260)",
       "frequency": "",
       "requirements": "Your Spellstrike is charged.",
       "trigger": "",
@@ -12080,7 +12080,7 @@
         "archetype",
         "skill"
       ],
-      "prerequisites": "Hedge Mage Dedication",
+      "prerequisites": "[Hedge Mage Dedication](/feat/hedge-mage-dedication-impossible-magic-feat-feat-9326)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -12370,7 +12370,7 @@
       "traits": [
         "necromancer"
       ],
-      "prerequisites": "Reclaim Power",
+      "prerequisites": "[Reclaim Power](/feat/reclaim-power-impossible-magic-feat-feat-9121)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -12459,14 +12459,14 @@
     "systemVersion": "1.2.10",
     "name": "Practical Magic",
     "slug": "practical-magic-impossible-magic-feat-feat-9331",
-    "descr": "**Archetype** [Hedge Mage](/archetype/hedge-mage-impossible-magic-archetype-archetype-391)\n\n**Prerequisites**\n[Hedge Mage Dedication](/feat/hedge-mage-dedication-impossible-magic-feat-feat-9326)\n\n---\n\nWant not, waste not; through a mix of frugality, inspiration, and sheer resourcefulness, you maintain a catalog of materials with ambient, lingering magic, which you can transform into temporary spell catalysts. Be it powder ground from the burnt remains of hippogriff feathers or yarn drawn from the locks of an alicorn, you have these materials at hand and, perhaps more importantly, know how to bend them toward practical effects. These [consumable](/trait/consumable) items can change or enhance the effects of specific spells. To get the most out of a spell catalyst, you or an ally should be able to cast the affected spell.\n\nYou know the formulas for all common spell catalysts of your level or lower. You remember spell catalyst formulas and don’t need a formula book for them. Each day during your daily preparations, you can make two spell catalysts with an item level no higher than half your level. You must know each spell catalyst’s formula. A spell catalyst created this way is a temporary item and loses its magic the next time you make your [daily preparations](/rule/daily-preparations-rules-2575) if you haven’t already used it.",
+    "descr": "**Archetype** [Hedge Mage](/archetype/hedge-mage-impossible-magic-archetype-archetype-391)\n\n**Prerequisites**\n[Hedge Mage Dedication](/feat/hedge-mage-dedication-impossible-magic-feat-feat-9326)\n\n---\n\nWant not, waste not; through a mix of frugality, inspiration, and sheer resourcefulness, you maintain a catalog of materials with ambient, lingering magic, which you can transform into temporary spell catalysts. Be it powder ground from the burnt remains of hippogriff feathers or yarn drawn from the locks of an [alicorn](/creature/alicorn-howl-of-the-wild), you have these materials at hand and, perhaps more importantly, know how to bend them toward practical effects. These [consumable](/trait/consumable) items can change or enhance the effects of specific spells. To get the most out of a spell catalyst, you or an ally should be able to cast the affected spell.\n\nYou know the formulas for all common spell catalysts of your level or lower. You remember spell catalyst formulas and don’t need a formula book for them. Each day during your daily preparations, you can make two spell catalysts with an item level no higher than half your level. You must know each spell catalyst’s formula. A spell catalyst created this way is a temporary item and loses its magic the next time you make your [daily preparations](/rule/daily-preparations-rules-2575) if you haven’t already used it.",
     "data": {
       "level": 6,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Hedge Mage Dedication",
+      "prerequisites": "[Hedge Mage Dedication](/feat/hedge-mage-dedication-impossible-magic-feat-feat-9326)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -12514,7 +12514,7 @@
       "traits": [
         "magus"
       ],
-      "prerequisites": "Spell Parry",
+      "prerequisites": "[Spell Parry](/feat/spell-parry-impossible-magic-feat-feat-9049)",
       "frequency": "",
       "requirements": "You have one or more hands free.",
       "trigger": "You’re targeted by a Strike or a spell attack, or you’re about to roll a saving throw against a spell effect.",
@@ -12556,14 +12556,14 @@
     "systemVersion": "1.2.10",
     "name": "Prodigal Rune-Singer",
     "slug": "prodigal-rune-singer-impossible-magic-feat-feat-9200",
-    "descr": "**Prerequisites**\n[Rune-Singer](/feat/rune-singer-impossible-magic-feat-feat-9173); Expert in Performance\n\n---\n\nYou have mastered the art of singing your runes. You can [Trace a Rune](/action/trace-rune-impossible-magic-action-action-4264) with song once per round instead of once per 10 minutes.\n\n## Prodigal Rune-Singer leads to...\n\n[Generational Rune-Singer](/feat/generational-rune-singer-impossible-magic-feat-feat-9218)",
+    "descr": "**Prerequisites**\n[Rune-Singer](/feat/rune-singer-impossible-magic-feat-feat-9173); Expert in [Performance](/rule/performance-skill-player-core)\n\n---\n\nYou have mastered the art of singing your runes. You can [Trace a Rune](/action/trace-rune-impossible-magic-action-action-4264) with song once per round instead of once per 10 minutes.\n\n## Prodigal Rune-Singer leads to...\n\n[Generational Rune-Singer](/feat/generational-rune-singer-impossible-magic-feat-feat-9218)",
     "data": {
       "level": 10,
       "rarity": "common",
       "traits": [
         "runesmith"
       ],
-      "prerequisites": "Rune-Singer; Expert in Performance",
+      "prerequisites": "[Rune-Singer](/feat/rune-singer-impossible-magic-feat-feat-9173); Expert in [Performance](/rule/performance-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -12715,7 +12715,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Living Nexus Dedication",
+      "prerequisites": "[Living Nexus Dedication](/feat/living-nexus-dedication-impossible-magic-feat-feat-9338)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -12756,7 +12756,7 @@
     "systemVersion": "1.2.10",
     "name": "Raise a Tome",
     "slug": "raise-a-tome-impossible-magic-feat-feat-9046",
-    "descr": "---\n\nYou can flip open a book to simultaneously study and deflect attacks. When you [Raise a Shield](/action/raise-a-shield-player-core), you can raise a book you’re wielding instead of a shield. While you have a book raised, you gain a +2 circumstance bonus to AC and a +1 circumstance bonus to [Recall Knowledge](/action/recall-knowledge-player-core) checks to identify creatures using a skill related to the subject of the book (Arcana if you’re using your spellbook). If consulting the book normally grants an item bonus to the check for consulting the book, you gain this bonus as well.\n\nIf you have [Shield Block](/feat/shield-block-player-core), you can use a raised tome for that feat as though it were a shield. The tome has Hardness 3, HP 12, and BT 6.\n\nIn addition, you can inscribe the _reinforcing rune_ into your spellbook to strengthen your tomes, using the same process as [transferring a rune](/rule/transferring-runes-rules-3166). The rune takes the form of a specialized diagram in your spellbook, occupying one page. The rune’s benefits apply to any one tome in your possession chosen during your daily preparations. If your spellbook leaves your possession, the rune-granting benefit is suppressed until you get the book back.\n\n## Raise a Tome leads to...\n\n[Shielded Tome](/feat/shielded-tome-impossible-magic-feat-feat-9063)",
+    "descr": "---\n\nYou can flip open a book to simultaneously study and deflect attacks. When you [Raise a Shield](/action/raise-a-shield-player-core), you can raise a book you’re wielding instead of a shield. While you have a book raised, you gain a +2 circumstance bonus to AC and a +1 circumstance bonus to [Recall Knowledge](/action/recall-knowledge-player-core) checks to identify creatures using a skill related to the subject of the book ([Arcana](/rule/arcana-skill-player-core) if you’re using your spellbook). If consulting the book normally grants an item bonus to the check for consulting the book, you gain this bonus as well.\n\nIf you have [Shield Block](/feat/shield-block-player-core), you can use a raised tome for that feat as though it were a shield. The tome has Hardness 3, HP 12, and BT 6.\n\nIn addition, you can inscribe the _reinforcing rune_ into your spellbook to strengthen your tomes, using the same process as [transferring a rune](/rule/transferring-runes-rules-3166). The rune takes the form of a specialized diagram in your spellbook, occupying one page. The rune’s benefits apply to any one tome in your possession chosen during your daily preparations. If your spellbook leaves your possession, the rune-granting benefit is suppressed until you get the book back.\n\n## Raise a Tome leads to...\n\n[Shielded Tome](/feat/shielded-tome-impossible-magic-feat-feat-9063)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -12865,7 +12865,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Soulforger Dedication",
+      "prerequisites": "[Soulforger Dedication](/feat/soulforger-dedication-impossible-magic-feat-feat-9350)",
       "frequency": "",
       "requirements": "",
       "trigger": "You roll initiative or a hazard attacks you.",
@@ -12914,7 +12914,7 @@
       "traits": [
         "magus"
       ],
-      "prerequisites": "Spellstrike",
+      "prerequisites": "[Spellstrike](/action/spellstrike-impossible-magic-action-action-4260)",
       "frequency": "once per day",
       "requirements": "",
       "trigger": "",
@@ -13024,7 +13024,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Captivator Dedication",
+      "prerequisites": "[Captivator Dedication](/feat/captivator-dedication-impossible-magic-feat-feat-9315)",
       "frequency": "",
       "requirements": "",
       "trigger": "You are the target of a spell or attack.",
@@ -13115,7 +13115,7 @@
     "systemVersion": "1.2.10",
     "name": "Reactive Spellshift",
     "slug": "reactive-spellshift-impossible-magic-feat-feat-9360",
-    "descr": "**Archetype** [Spellshifter](/archetype/spellshifter-impossible-magic-archetype-archetype-394)\n\n**Prerequisites**\n[Spellshifter Dedication](/feat/spellshifter-dedication-impossible-magic-feat-feat-9355)\n\n**Trigger**\nA creature within 30 feet casts a spell.\n\n**Requirements**\nYou are holding your conduit.\n\n---\n\nYou can reflexively shift a spell even as it’s being cast. You attempt to Shift the triggering Spell even if you do not meet the other requirements to Shift Spell. On a success, the spellshift applies to the spell’s effects as appropriate for the chosen spellshift. After you choose your spellshift, but before you attempt your Arcana check, the caster can voluntarily let their spell be [disrupted](/rule/disrupted-and-lost-spells-rules-2236). Regardless of the outcome, the caster then becomes immune to your Reactive Spellshift for 10 minutes.",
+    "descr": "**Archetype** [Spellshifter](/archetype/spellshifter-impossible-magic-archetype-archetype-394)\n\n**Prerequisites**\n[Spellshifter Dedication](/feat/spellshifter-dedication-impossible-magic-feat-feat-9355)\n\n**Trigger**\nA creature within 30 feet casts a spell.\n\n**Requirements**\nYou are holding your conduit.\n\n---\n\nYou can reflexively shift a spell even as it’s being cast. You attempt to Shift the triggering Spell even if you do not meet the other requirements to Shift Spell. On a success, the spellshift applies to the spell’s effects as appropriate for the chosen spellshift. After you choose your spellshift, but before you attempt your [Arcana](/rule/arcana-skill-player-core) check, the caster can voluntarily let their spell be [disrupted](/rule/disrupted-and-lost-spells-rules-2236). Regardless of the outcome, the caster then becomes immune to your Reactive Spellshift for 10 minutes.",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -13123,7 +13123,7 @@
         "archetype",
         "concentrate"
       ],
-      "prerequisites": "Spellshifter Dedication",
+      "prerequisites": "[Spellshifter Dedication](/feat/spellshifter-dedication-impossible-magic-feat-feat-9355)",
       "frequency": "",
       "requirements": "You are holding your conduit.",
       "trigger": "A creature within 30 feet casts a spell.",
@@ -13376,14 +13376,14 @@
     "systemVersion": "1.2.10",
     "name": "Redirect Spell",
     "slug": "redirect-spell-impossible-magic-feat-feat-9362",
-    "descr": "**Archetype** [Spellshifter](/archetype/spellshifter-impossible-magic-archetype-archetype-394)\n\n**Prerequisites**\n[Spellshifter Dedication](/feat/spellshifter-dedication-impossible-magic-feat-feat-9355)\n\n---\n\nYou can alter the flow of magic around you, moving a spell effect from one target to another. You gain the Redirect Magic spellshift.\n\n**Spellshift—Redirect Magic** Through sheer force of will, you can direct a spell’s energies away from its caster’s intended target.\n\n**Critical Success** You change a single target of the spell to another viable target within 30 feet of you (even if it would be outside of the spell’s normal range). You can’t use this spellshift to affect a creature twice with the same spell. If the spell had an initial saving throw, the new target must attempt it, possibly achieving a different result than the original target of the spell. The DC for the spell becomes your Arcana DC instead of the original caster’s spell DC.\n\n**Success** As critical success, but if the target succeeds at any required saving throw, they are unaffected, and the spell does not change targets.",
+    "descr": "**Archetype** [Spellshifter](/archetype/spellshifter-impossible-magic-archetype-archetype-394)\n\n**Prerequisites**\n[Spellshifter Dedication](/feat/spellshifter-dedication-impossible-magic-feat-feat-9355)\n\n---\n\nYou can alter the flow of magic around you, moving a spell effect from one target to another. You gain the Redirect Magic spellshift.\n\n**Spellshift—Redirect Magic** Through sheer force of will, you can direct a spell’s energies away from its caster’s intended target.\n\n**Critical Success** You change a single target of the spell to another viable target within 30 feet of you (even if it would be outside of the spell’s normal range). You can’t use this spellshift to affect a creature twice with the same spell. If the spell had an initial saving throw, the new target must attempt it, possibly achieving a different result than the original target of the spell. The DC for the spell becomes your [Arcana](/rule/arcana-skill-player-core) DC instead of the original caster’s spell DC.\n\n**Success** As critical success, but if the target succeeds at any required saving throw, they are unaffected, and the spell does not change targets.",
     "data": {
       "level": 12,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Spellshifter Dedication",
+      "prerequisites": "[Spellshifter Dedication](/feat/spellshifter-dedication-impossible-magic-feat-feat-9355)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -13644,7 +13644,7 @@
         "automaton",
         "concentrate"
       ],
-      "prerequisites": "Defensive Automaton heritage",
+      "prerequisites": "[Defensive Automaton](/heritage/defensive-automaton-impossible-magic-heritage-heritage-438) heritage",
       "frequency": "once per day",
       "requirements": "",
       "trigger": "You would take damage.",
@@ -13753,7 +13753,7 @@
         "aura",
         "magus"
       ],
-      "prerequisites": "Arcane Cascade",
+      "prerequisites": "[Arcane Cascade](/action/arcane-cascade-impossible-magic-action-action-4261)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -13854,7 +13854,7 @@
     "systemVersion": "1.2.10",
     "name": "Rune Ward",
     "slug": "rune-ward-impossible-magic-feat-feat-9172",
-    "descr": "**Trigger**\nYou are targeted by a spell.\n\n**Requirements**\nYou are trained in the skill associated with the tradition of the triggering spell (Arcana for arcane, Nature for primal, Occultism for occult, and Religion for [divine](/trait/divine)).\n\n---\n\nYou quickly sketch a rune in the air to gain a modicum of protection against the triggering magic. You gain a +1 circumstance bonus to your saving throw and AC against the spell.",
+    "descr": "**Trigger**\nYou are targeted by a spell.\n\n**Requirements**\nYou are trained in the skill associated with the tradition of the triggering spell ([Arcana](/rule/arcana-skill-player-core) for arcane, [Nature](/rule/nature-skill-player-core) for primal, [Occultism](/rule/occultism-skill-player-core) for occult, and [Religion](/rule/religion-skill-player-core) for [divine](/trait/divine)).\n\n---\n\nYou quickly sketch a rune in the air to gain a modicum of protection against the triggering magic. You gain a +1 circumstance bonus to your saving throw and AC against the spell.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -13903,14 +13903,14 @@
     "systemVersion": "1.2.10",
     "name": "Rune-Singer",
     "slug": "rune-singer-impossible-magic-feat-feat-9173",
-    "descr": "**Prerequisites**\nTrained in Performance\n\n---\n\nYou practice the lost art of using music to guide your runecarving, singing the runes into existence as much as crafting them. You can use Performance instead of Crafting when attempting Crafting checks related to runes.\n\nOnce per 10 minutes, you can [Trace a Rune](/action/trace-rune-impossible-magic-action-action-4264) with song alone. When you do, you use the 2-action version of Trace Rune as a single action without needing an [artisan's toolkit](/item/artisan-s-toolkit-player-core), and you remove the action's [manipulate](/trait/manipulate) trait. You don't need to be able to move your hands when Tracing a Rune using song, but you do need to be able to sing in a clear voice.\n\n## Rune-Singer leads to...\n\n[Prodigal Rune-Singer](/feat/prodigal-rune-singer-impossible-magic-feat-feat-9200), [Song of Glorious Invocation](/feat/song-of-glorious-invocation-impossible-magic-feat-feat-9183)",
+    "descr": "**Prerequisites**\nTrained in [Performance](/rule/performance-skill-player-core)\n\n---\n\nYou practice the lost art of using music to guide your runecarving, singing the runes into existence as much as crafting them. You can use Performance instead of [Crafting](/rule/crafting-skill-player-core) when attempting Crafting checks related to runes.\n\nOnce per 10 minutes, you can [Trace a Rune](/action/trace-rune-impossible-magic-action-action-4264) with song alone. When you do, you use the 2-action version of Trace Rune as a single action without needing an [artisan's toolkit](/item/artisan-s-toolkit-player-core), and you remove the action's [manipulate](/trait/manipulate) trait. You don't need to be able to move your hands when Tracing a Rune using song, but you do need to be able to sing in a clear voice.\n\n## Rune-Singer leads to...\n\n[Prodigal Rune-Singer](/feat/prodigal-rune-singer-impossible-magic-feat-feat-9200), [Song of Glorious Invocation](/feat/song-of-glorious-invocation-impossible-magic-feat-feat-9183)",
     "data": {
       "level": 1,
       "rarity": "common",
       "traits": [
         "runesmith"
       ],
-      "prerequisites": "Trained in Performance",
+      "prerequisites": "Trained in [Performance](/rule/performance-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -13999,7 +13999,7 @@
     "systemVersion": "1.2.10",
     "name": "Runesmith Dedication",
     "slug": "runesmith-dedication-impossible-magic-feat-feat-9301",
-    "descr": "**Archetype** [Runesmith](/archetype/runesmith-impossible-magic-archetype-archetype-388)\n\n**Prerequisites**\nIntelligence +2\n\n---\n\nYou become trained in [runesmith](/class/runesmith-impossible-magic-class-class-76) [class DC](/rule/class-dc-rules-2051) and Crafting. You gain a runic repertoire with two 1st-level runes of your choice. You choose these from the common runes on the rune list as well as uncommon or rarer runes you have access to.\n\nYou can etch runes. An etched rune is carved, inked, or branded; this application does not damage the creature or item. Etching a rune requires an artisan's toolkit. Your magic can sustain up to one etched rune at a time. If you're at least 9th level, increase the maximum number of etched runes you can sustain at a time to 2, and if you're at least 17th level, increase it to 3. You can etch any number of runes up to your maximum during your daily preparations or by spending 10 minutes in exploration mode. Your etched runes remain indefinitely until they're expended or removed or until you etch more runes than your maximum, which causes your oldest rune to fade. Additionally, you gain the Solitary Invocation action.\n\n**Solitary Invocation** **Single Action** ([invocation](/trait/invocation), [magical](/trait/magical), [runesmith](/trait/runesmith)) You utter the name of one of your runes within 30 feet, which blazes with power, applying the effect in its Invocation entry. An invoked rune then fades away, its task complete.\n\n## Runesmith Dedication leads to...\n\n[Basic Rune Magic](/feat/basic-rune-magic-impossible-magic-feat-feat-9302), [Expanded Repertoire](/feat/expanded-repertoire-impossible-magic-feat-feat-9305), [Greater Expanded Repertoire](/feat/greater-expanded-repertoire-impossible-magic-feat-feat-9306), [Tracing Studies](/feat/tracing-studies-impossible-magic-feat-feat-9304)",
+    "descr": "**Archetype** [Runesmith](/archetype/runesmith-impossible-magic-archetype-archetype-388)\n\n**Prerequisites**\nIntelligence +2\n\n---\n\nYou become trained in [runesmith](/class/runesmith-impossible-magic-class-class-76) [class DC](/rule/class-dc-rules-2051) and [Crafting](/rule/crafting-skill-player-core). You gain a runic repertoire with two 1st-level runes of your choice. You choose these from the common runes on the rune list as well as uncommon or rarer runes you have access to.\n\nYou can etch runes. An etched rune is carved, inked, or branded; this application does not damage the creature or item. Etching a rune requires an artisan's toolkit. Your magic can sustain up to one etched rune at a time. If you're at least 9th level, increase the maximum number of etched runes you can sustain at a time to 2, and if you're at least 17th level, increase it to 3. You can etch any number of runes up to your maximum during your daily preparations or by spending 10 minutes in exploration mode. Your etched runes remain indefinitely until they're expended or removed or until you etch more runes than your maximum, which causes your oldest rune to fade. Additionally, you gain the Solitary Invocation action.\n\n**Solitary Invocation** **Single Action** ([invocation](/trait/invocation), [magical](/trait/magical), [runesmith](/trait/runesmith)) You utter the name of one of your runes within 30 feet, which blazes with power, applying the effect in its Invocation entry. An invoked rune then fades away, its task complete.\n\n## Runesmith Dedication leads to...\n\n[Basic Rune Magic](/feat/basic-rune-magic-impossible-magic-feat-feat-9302), [Expanded Repertoire](/feat/expanded-repertoire-impossible-magic-feat-feat-9305), [Greater Expanded Repertoire](/feat/greater-expanded-repertoire-impossible-magic-feat-feat-9306), [Tracing Studies](/feat/tracing-studies-impossible-magic-feat-feat-9304)",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -14059,14 +14059,14 @@
     "systemVersion": "1.2.10",
     "name": "Runic Correspondence",
     "slug": "runic-correspondence-impossible-magic-feat-feat-9201",
-    "descr": "**Prerequisites**\nMaster in Arcana, Master in Nature, Master in Occultism, or Master in Religion\n\n---\n\nYou can write a message that travels long distances at the speed of thought. Once per day, you can take 1 minute to write a message of 25 words or fewer anywhere that can, at least momentarily, hold writing (such as on a piece of parchment, drawn in the sand, or lightly scratched onto soft metal). When you are finished, mentally picture one creature you know well. If the target creature is on the same plane as you, your message appears in their line of sight on any surface that can hold writing. It can be seen by only the target, and the target can read the message even if you don’t share a language. The message disappears once the target reads it, but the creature can respond by spending 1 minute to write their own message of 25 words or fewer in the same way. You instantly receive that message when it is finished, and you can read it even if you don’t share a language.\n\nIf you spend 10 minutes writing your message instead, you can include a rune from your runic repertoire. If the target is willing, after reading your message, you Trace the Rune on the target to last for up to 10 minutes. When you receive the creature’s reply, you can Invoke that Rune as a free action.",
+    "descr": "**Prerequisites**\nMaster in [Arcana](/rule/arcana-skill-player-core), Master in [Nature](/rule/nature-skill-player-core), Master in [Occultism](/rule/occultism-skill-player-core), or Master in [Religion](/rule/religion-skill-player-core)\n\n---\n\nYou can write a message that travels long distances at the speed of thought. Once per day, you can take 1 minute to write a message of 25 words or fewer anywhere that can, at least momentarily, hold writing (such as on a piece of parchment, drawn in the sand, or lightly scratched onto soft metal). When you are finished, mentally picture one creature you know well. If the target creature is on the same plane as you, your message appears in their line of sight on any surface that can hold writing. It can be seen by only the target, and the target can read the message even if you don’t share a language. The message disappears once the target reads it, but the creature can respond by spending 1 minute to write their own message of 25 words or fewer in the same way. You instantly receive that message when it is finished, and you can read it even if you don’t share a language.\n\nIf you spend 10 minutes writing your message instead, you can include a rune from your runic repertoire. If the target is willing, after reading your message, you Trace the Rune on the target to last for up to 10 minutes. When you receive the creature’s reply, you can Invoke that Rune as a free action.",
     "data": {
       "level": 10,
       "rarity": "common",
       "traits": [
         "runesmith"
       ],
-      "prerequisites": "Master in Arcana, Master in Nature, Master in Occultism, or Master in Religion",
+      "prerequisites": "Master in [Arcana](/rule/arcana-skill-player-core), Master in [Nature](/rule/nature-skill-player-core), Master in [Occultism](/rule/occultism-skill-player-core), or Master in [Religion](/rule/religion-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -14211,7 +14211,7 @@
         "invocation",
         "runesmith"
       ],
-      "prerequisites": "Fortifying Knock",
+      "prerequisites": "[Fortifying Knock](/feat/fortifying-knock-impossible-magic-feat-feat-9177)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -14457,7 +14457,7 @@
     "systemVersion": "1.2.10",
     "name": "Seek the Hidden Glyphs",
     "slug": "seek-the-hidden-glyphs-impossible-magic-feat-feat-9174",
-    "descr": "---\n\nYou are well-versed in the use of magical runes in traps and hazards. You gain a +1 circumstance bonus to [Perception](/rule/perception-rules-3303) checks to find magical traps. Even if you aren’t [Searching](/action/search-player-core), you get a check to find magical traps that normally require you to be Searching. You still need to meet any other requirements to find the trap. As long as you are holding or wearing an [artisan’s toolkit](/item/artisan-s-toolkit-player-core), you can use Crafting instead of Thievery to disable a magical trap, treating your proficiency in Crafting as your proficiency in Thievery for requirements.\n\nIn addition, if you trigger a trap by critically failing a check to Disable it, you can [Trace a Rune](/action/trace-rune-impossible-magic-action-action-4264) on yourself as a reaction, gaining the benefits of the rune before the trap affects you.",
+    "descr": "---\n\nYou are well-versed in the use of magical runes in traps and hazards. You gain a +1 circumstance bonus to [Perception](/rule/perception-rules-3303) checks to find magical traps. Even if you aren’t [Searching](/action/search-player-core), you get a check to find magical traps that normally require you to be Searching. You still need to meet any other requirements to find the trap. As long as you are holding or wearing an [artisan’s toolkit](/item/artisan-s-toolkit-player-core), you can use [Crafting](/rule/crafting-skill-player-core) instead of [Thievery](/rule/thievery-skill-player-core) to disable a magical trap, treating your proficiency in Crafting as your proficiency in Thievery for requirements.\n\nIn addition, if you trigger a trap by critically failing a check to Disable it, you can [Trace a Rune](/action/trace-rune-impossible-magic-action-action-4264) on yourself as a reaction, gaining the benefits of the rune before the trap affects you.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -14512,7 +14512,7 @@
       "traits": [
         "runesmith"
       ],
-      "prerequisites": "Diacritic Fluency",
+      "prerequisites": "[Diacritic Fluency](/feat/diacritic-fluency-impossible-magic-feat-feat-9187)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -14560,7 +14560,7 @@
       "traits": [
         "summoner"
       ],
-      "prerequisites": "Magical Understudy",
+      "prerequisites": "[Magical Understudy](/feat/magical-understudy-impossible-magic-feat-feat-9231)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -14664,7 +14664,7 @@
         "archetype",
         "primal"
       ],
-      "prerequisites": "World Rouser Dedication",
+      "prerequisites": "[World Rouser Dedication](/feat/world-rouser-dedication-impossible-magic-feat-feat-9376)",
       "frequency": "",
       "requirements": "Your waking world is active.",
       "trigger": "",
@@ -14718,7 +14718,7 @@
         "arcane",
         "magus"
       ],
-      "prerequisites": "Raise a Tome",
+      "prerequisites": "[Raise a Tome](/feat/raise-a-tome-impossible-magic-feat-feat-9046)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -14888,7 +14888,7 @@
         "concentrate",
         "spellshape"
       ],
-      "prerequisites": "Basic Hedge Mage Spellcasting",
+      "prerequisites": "[Basic Hedge Mage Spellcasting](/feat/basic-hedge-mage-spellcasting-impossible-magic-feat-feat-9327)",
       "frequency": "once per 10 minutes",
       "requirements": "",
       "trigger": "",
@@ -15162,7 +15162,7 @@
         "mental",
         "runesmith"
       ],
-      "prerequisites": "Rune-Singer",
+      "prerequisites": "[Rune-Singer](/feat/rune-singer-impossible-magic-feat-feat-9173)",
       "frequency": "once per 10 minutes",
       "requirements": "",
       "trigger": "",
@@ -15279,7 +15279,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Soulforger Dedication",
+      "prerequisites": "[Soulforger Dedication](/feat/soulforger-dedication-impossible-magic-feat-feat-9350)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -15328,7 +15328,7 @@
         "archetype",
         "concentrate"
       ],
-      "prerequisites": "Soulforger Dedication",
+      "prerequisites": "[Soulforger Dedication](/feat/soulforger-dedication-impossible-magic-feat-feat-9350)",
       "frequency": "",
       "requirements": "Your soulforged armament is manifested.",
       "trigger": "An attack you made with a soulforged weapon misses a creature, or a creature hits you with an attack while you’re either wearing manifested soulforged armor or have your soulforged shield raised.",
@@ -15375,7 +15375,7 @@
     "systemVersion": "1.2.10",
     "name": "Soul Thief",
     "slug": "soul-thief-impossible-magic-feat-feat-9167",
-    "descr": "**Frequency**\nonce per day\n\n**Prerequisites**\nYou are [unholy](/trait/unholy).\n\n---\n\nYou attempt to steal the soul of a creature that was at least 18th level that died within the last minute. Attempt an Occultism check against the hard DC of the [target’s level](/rule/level-based-dcs-rules-2629). On a success, you capture its soul and solidify it into a gem that keeps the soul contained. While the soul is contained, it can’t be returned to life through any means, even powerful magic such as the [_wish_](/ritual/wish-player-core) ritual. If a gem is destroyed, the soul is freed, and you become alerted to its destruction. You can maintain only three gems at any given time. If you attempt to make a fourth, you must choose a soul to be released.\n\nYou can consume a captured soul by swallowing a gem. Doing so grants you the unholy and [undead](/trait/undead) traits and extends your existence by 50 years. You gain void healing, you aren’t instantly destroyed when reduced to 0 Hit Points, and you can’t be instantly killed by [death effects](/rule/death-effects-rules-2331). If you’re destroyed, you can rebuild yourself in the location of one of your soul gems. This consumes the gem, and it takes 24 hours for your body to be rebuilt. If you are ever destroyed and are unable to rebuild your body, all souls that you have consumed are released.",
+    "descr": "**Frequency**\nonce per day\n\n**Prerequisites**\nYou are [unholy](/trait/unholy).\n\n---\n\nYou attempt to steal the soul of a creature that was at least 18th level that died within the last minute. Attempt an [Occultism](/rule/occultism-skill-player-core) check against the hard DC of the [target’s level](/rule/level-based-dcs-rules-2629). On a success, you capture its soul and solidify it into a gem that keeps the soul contained. While the soul is contained, it can’t be returned to life through any means, even powerful magic such as the [_wish_](/ritual/wish-player-core) ritual. If a gem is destroyed, the soul is freed, and you become alerted to its destruction. You can maintain only three gems at any given time. If you attempt to make a fourth, you must choose a soul to be released.\n\nYou can consume a captured soul by swallowing a gem. Doing so grants you the unholy and [undead](/trait/undead) traits and extends your existence by 50 years. You gain [void healing](/action/void-healing-monster-core), you aren’t instantly destroyed when reduced to 0 Hit Points, and you can’t be instantly killed by [death effects](/rule/death-effects-rules-2331). If you’re destroyed, you can rebuild yourself in the location of one of your soul gems. This consumes the gem, and it takes 24 hours for your body to be rebuilt. If you are ever destroyed and are unable to rebuild your body, all souls that you have consumed are released.",
     "data": {
       "level": 20,
       "rarity": "uncommon",
@@ -15601,7 +15601,7 @@
         "force",
         "magus"
       ],
-      "prerequisites": "Your Spellstrike is charged, and you have at least one spell prepared in a spell slot.",
+      "prerequisites": "Your [Spellstrike](/action/spellstrike-impossible-magic-action-action-4260) is charged, and you have at least one spell prepared in a spell slot.",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -15670,7 +15670,8 @@
           "label": "magus",
           "slug": "magus"
         }
-      ]
+      ],
+      "actions": "one"
     },
     "attributes": {
       "remaster": true,
@@ -15757,7 +15758,7 @@
       "traits": [
         "magus"
       ],
-      "prerequisites": "Spellstrike",
+      "prerequisites": "[Spellstrike](/action/spellstrike-impossible-magic-action-action-4260)",
       "frequency": "",
       "requirements": "Your Spellstrike is charged.",
       "trigger": "",
@@ -15853,7 +15854,7 @@
     "systemVersion": "1.2.10",
     "name": "Spellbinding Speech",
     "slug": "spellbinding-speech-impossible-magic-feat-feat-9395",
-    "descr": "**Prerequisites**\nExpert in Performance\n\n---\n\nAll the time you’ve spent discussing esoteric theses and performing spell incantations has made your words magical even when you aren’t casting a full spell. Choose a creature within 30 feet who can hear and understand you, and attempt an Arcana check against their Will DC. On a success, your seemingly mundane speech is laced with spellbinding magic, preventing your target from using reactions until the start of your next turn. Regardless of the result, the creature is temporarily immune to your Spellbinding Speech for 24 hours.",
+    "descr": "**Prerequisites**\nExpert in [Performance](/rule/performance-skill-player-core)\n\n---\n\nAll the time you’ve spent discussing esoteric theses and performing spell incantations has made your words magical even when you aren’t casting a full spell. Choose a creature within 30 feet who can hear and understand you, and attempt an [Arcana](/rule/arcana-skill-player-core) check against their Will DC. On a success, your seemingly mundane speech is laced with spellbinding magic, preventing your target from using reactions until the start of your next turn. Regardless of the result, the creature is temporarily immune to your Spellbinding Speech for 24 hours.",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -15864,7 +15865,7 @@
         "mental",
         "wizard"
       ],
-      "prerequisites": "Expert in Performance",
+      "prerequisites": "Expert in [Performance](/rule/performance-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -15926,7 +15927,7 @@
     "systemVersion": "1.2.10",
     "name": "Spellshifter Dedication",
     "slug": "spellshifter-dedication-impossible-magic-feat-feat-9355",
-    "descr": "**Archetype** [Spellshifter](/archetype/spellshifter-impossible-magic-archetype-archetype-394)\n\n**Prerequisites**\nTrained in Arcana\n\n---\n\nYou can exert your will over magical spells cast in your vicinity, potentially altering or controlling their effects. You accomplish this through the use of a spellshifting conduit, a magical object of your choice that has light Bulk and can be held in one hand. If your conduit is lost or destroyed, you can train yourself to use a new one by spending 10 minutes attuning yourself to it. You gain the Shift Spell action and the Share the Burden spellshift.\n\n**Shift Spell** **Single Action** ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate)) **Requirements** You are within the affected area of an ongoing spell, or you can physically touch an object or creature under the effects of a spell, and you are holding your conduit; **Effect** Choose a spellshift and attempt an Arcana check against the DC of the spell (or the spell DC of the spellcaster if the spell does not normally have a DC). The caster immediately becomes aware that you’re trying to shift their spell and intuitively knows the potential effects of the shift, but not the result of your skill check. A willing caster can allow you to achieve one degree of success higher than the result of your check. The effects of the check are dependent on the chosen spellshift. Regardless of the result, the spell becomes immune to Shift Spell for 24 hours.\n\n**Spellshift—Shift Burden** You share the burden of a spell, allowing you to share control with the caster. If [Sustaining](/action/sustain-player-core) a spell with this spellshift causes a creature to attempt a saving throw, it is attempted against the higher of your class DC or spell DC. If the spell requires a spell attack roll, make the attack using your Arcana modifier instead of the spell’s normal spell attack modifier.\n\n**Critical Success** If the spell is sustainable, you can Sustain the spell as a free action as though you had cast the spell. For the remainder of the spell’s duration, you can Sustain the spell as though you were the caster.\n\n**Success** If the spell is sustainable, you can Sustain the spell as a free action as though you had cast the spell.\n\n## Spellshifter Dedication leads to...\n\n[Analyze Magic](/feat/analyze-magic-impossible-magic-feat-feat-9356), [Dismantle Spell](/feat/dismantle-spell-impossible-magic-feat-feat-9359), [Elemental Subsitution](/feat/elemental-subsitution-impossible-magic-feat-feat-9357), [Enhance Spell](/feat/enhance-spell-impossible-magic-feat-feat-9361), [Reactive Spellshift](/feat/reactive-spellshift-impossible-magic-feat-feat-9360), [Redirect Spell](/feat/redirect-spell-impossible-magic-feat-feat-9362), [Subtle Shift](/feat/subtle-shift-impossible-magic-feat-feat-9358)",
+    "descr": "**Archetype** [Spellshifter](/archetype/spellshifter-impossible-magic-archetype-archetype-394)\n\n**Prerequisites**\nTrained in [Arcana](/rule/arcana-skill-player-core)\n\n---\n\nYou can exert your will over magical spells cast in your vicinity, potentially altering or controlling their effects. You accomplish this through the use of a spellshifting conduit, a magical object of your choice that has light Bulk and can be held in one hand. If your conduit is lost or destroyed, you can train yourself to use a new one by spending 10 minutes attuning yourself to it. You gain the Shift Spell action and the Share the Burden spellshift.\n\n**Shift Spell** **Single Action** ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate)) **Requirements** You are within the affected area of an ongoing spell, or you can physically touch an object or creature under the effects of a spell, and you are holding your conduit; **Effect** Choose a spellshift and attempt an Arcana check against the DC of the spell (or the spell DC of the spellcaster if the spell does not normally have a DC). The caster immediately becomes aware that you’re trying to shift their spell and intuitively knows the potential effects of the shift, but not the result of your skill check. A willing caster can allow you to achieve one degree of success higher than the result of your check. The effects of the check are dependent on the chosen spellshift. Regardless of the result, the spell becomes immune to Shift Spell for 24 hours.\n\n**Spellshift—Shift Burden** You share the burden of a spell, allowing you to share control with the caster. If [Sustaining](/action/sustain-player-core) a spell with this spellshift causes a creature to attempt a saving throw, it is attempted against the higher of your class DC or spell DC. If the spell requires a spell attack roll, make the attack using your Arcana modifier instead of the spell’s normal spell attack modifier.\n\n**Critical Success** If the spell is sustainable, you can Sustain the spell as a free action as though you had cast the spell. For the remainder of the spell’s duration, you can Sustain the spell as though you were the caster.\n\n**Success** If the spell is sustainable, you can Sustain the spell as a free action as though you had cast the spell.\n\n## Spellshifter Dedication leads to...\n\n[Analyze Magic](/feat/analyze-magic-impossible-magic-feat-feat-9356), [Dismantle Spell](/feat/dismantle-spell-impossible-magic-feat-feat-9359), [Elemental Subsitution](/feat/elemental-subsitution-impossible-magic-feat-feat-9357), [Enhance Spell](/feat/enhance-spell-impossible-magic-feat-feat-9361), [Reactive Spellshift](/feat/reactive-spellshift-impossible-magic-feat-feat-9360), [Redirect Spell](/feat/redirect-spell-impossible-magic-feat-feat-9362), [Subtle Shift](/feat/subtle-shift-impossible-magic-feat-feat-9358)",
     "data": {
       "level": 2,
       "rarity": "uncommon",
@@ -15934,7 +15935,7 @@
         "archetype",
         "dedication"
       ],
-      "prerequisites": "Trained in Arcana",
+      "prerequisites": "Trained in [Arcana](/rule/arcana-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -15987,7 +15988,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Magus Dedication",
+      "prerequisites": "[Magus Dedication](/feat/magus-dedication-impossible-magic-feat-feat-9284)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -16028,7 +16029,7 @@
     "systemVersion": "1.2.10",
     "name": "Spirit Sheath",
     "slug": "spirit-sheath-impossible-magic-feat-feat-9050",
-    "descr": "---\n\nYou’ve magically constructed an extradimensional sheath for your weapon that you access through your clothing, typically through a pocket, sleeve, or seam. This sheath is hard to notice, granting a +2 circumstance bonus to your Stealth checks to Conceal an Item within it. A spirit sheath can hold up to 1 Bulk worth of weapons.\n\nDuring a [Spellstrike](/action/spellstrike-impossible-magic-action-action-4260), you can [Interact](/action/interact-player-core) to draw one weapon from the sheath before you [Cast the Spell](/action/cast-a-spell-player-core). You can draw or return a weapon to a spirit sheath as an Interact action, as can anyone else holding or wearing the clothing that contains the sheath. A [_dispel magic_](/spell/dispel-magic-player-core) spell or similar effect can be used against the spirit sheath to expel the weapon. The [counteract](/rule/counteracting-rules-2250) check is made against your spell DC and the counteract rank is half your level rounded up. The weapon is also expelled if you become [unconscious](/condition/unconscious-player-core).",
+    "descr": "---\n\nYou’ve magically constructed an extradimensional sheath for your weapon that you access through your clothing, typically through a pocket, sleeve, or seam. This sheath is hard to notice, granting a +2 circumstance bonus to your [Stealth](/rule/stealth-skill-player-core) checks to Conceal an Item within it. A spirit sheath can hold up to 1 Bulk worth of weapons.\n\nDuring a [Spellstrike](/action/spellstrike-impossible-magic-action-action-4260), you can [Interact](/action/interact-player-core) to draw one weapon from the sheath before you [Cast the Spell](/action/cast-a-spell-player-core). You can draw or return a weapon to a spirit sheath as an Interact action, as can anyone else holding or wearing the clothing that contains the sheath. A [_dispel magic_](/spell/dispel-magic-player-core) spell or similar effect can be used against the spirit sheath to expel the weapon. The [counteract](/rule/counteracting-rules-2250) check is made against your spell DC and the counteract rank is half your level rounded up. The weapon is also expelled if you become [unconscious](/condition/unconscious-player-core).",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -16095,7 +16096,7 @@
       "traits": [
         "magus"
       ],
-      "prerequisites": "Spellstrike; twofold tine hybrid study",
+      "prerequisites": "[Spellstrike](/action/spellstrike-impossible-magic-action-action-4260); twofold tine hybrid study",
       "frequency": "",
       "requirements": "You’re wielding two melee weapons, each in a different hand, and your Spellstrike is charged.",
       "trigger": "",
@@ -16144,7 +16145,7 @@
       "traits": [
         "magus"
       ],
-      "prerequisites": "Spellstrike",
+      "prerequisites": "[Spellstrike](/action/spellstrike-impossible-magic-action-action-4260)",
       "frequency": "",
       "requirements": "Your Spellstrike is charged.",
       "trigger": "",
@@ -16291,7 +16292,7 @@
         "concentrate",
         "magical"
       ],
-      "prerequisites": "Living Nexus Dedication",
+      "prerequisites": "[Living Nexus Dedication](/feat/living-nexus-dedication-impossible-magic-feat-feat-9338)",
       "frequency": "once per day",
       "requirements": "You are not overflowing.",
       "trigger": "You are the target or within the area of a damaging spell or ability with the arcane, divine, magical, occult, or primal trait.",
@@ -16514,7 +16515,7 @@
       "traits": [
         "magus"
       ],
-      "prerequisites": "Spellstrike",
+      "prerequisites": "[Spellstrike](/action/spellstrike-impossible-magic-action-action-4260)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -16603,14 +16604,14 @@
     "systemVersion": "1.2.10",
     "name": "Subtle Shift",
     "slug": "subtle-shift-impossible-magic-feat-feat-9358",
-    "descr": "**Archetype** [Spellshifter](/archetype/spellshifter-impossible-magic-archetype-archetype-394)\n\n**Prerequisites**\n[Spellshifter Dedication](/feat/spellshifter-dedication-impossible-magic-feat-feat-9355)\n\n---\n\nYou’ve learned how to hide your meddling from the casters of spells you’re shifting. If your Arcana check when Shifting a Spell is greater than its caster’s [Perception](/rule/perception-rules-2040) DC, you can prevent the caster from learning the effects of the shift you’re attempting to apply. On a critical success, they don’t become aware that you’re applying a shift at all (although the effect of the shift might still give you away).",
+    "descr": "**Archetype** [Spellshifter](/archetype/spellshifter-impossible-magic-archetype-archetype-394)\n\n**Prerequisites**\n[Spellshifter Dedication](/feat/spellshifter-dedication-impossible-magic-feat-feat-9355)\n\n---\n\nYou’ve learned how to hide your meddling from the casters of spells you’re shifting. If your [Arcana](/rule/arcana-skill-player-core) check when Shifting a Spell is greater than its caster’s [Perception](/rule/perception-rules-2040) DC, you can prevent the caster from learning the effects of the shift you’re attempting to apply. On a critical success, they don’t become aware that you’re applying a shift at all (although the effect of the shift might still give you away).",
     "data": {
       "level": 4,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Spellshifter Dedication",
+      "prerequisites": "[Spellshifter Dedication](/feat/spellshifter-dedication-impossible-magic-feat-feat-9355)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -16779,7 +16780,7 @@
       "traits": [
         "magus"
       ],
-      "prerequisites": "Spellstrike",
+      "prerequisites": "[Spellstrike](/action/spellstrike-impossible-magic-action-action-4260)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -16830,7 +16831,7 @@
         "force",
         "magical"
       ],
-      "prerequisites": "Living Nexus Dedication",
+      "prerequisites": "[Living Nexus Dedication](/feat/living-nexus-dedication-impossible-magic-feat-feat-9338)",
       "frequency": "",
       "requirements": "You are overflowing.",
       "trigger": "",
@@ -16948,7 +16949,7 @@
     "systemVersion": "1.2.10",
     "name": "Sustaining Steel",
     "slug": "sustaining-steel-impossible-magic-feat-feat-9079",
-    "descr": "**Prerequisites**\ninexorable iron hybrid study\n\n**Trigger**\nYou [Cast a Spell](/action/cast-a-spell-player-core) using a spell slot.\n\n---\n\nYou pull magic from the surrounding area into your weapon, using its substance to transform the magic into restorative energy. You regain Hit Points equal to the triggering spell’s rank and roll to end any [persistent void damage](/condition/persistent-damage-player-core) you have. If you’re in the [Arcane Cascade](/action/arcane-cascade-impossible-magic-action-action-4261) stance, the healing is equal to double the spell’s rank.\n\nIf the spell had the [vitality](/trait/vitality) or [void](/trait/void) trait, any persistent vitality or void damage you have ends automatically, and you can change the damage type from Arcane Cascade to vitality or void if you wish. (Vitality damage typically damages only [undead](/trait/undead) or other creatures with void healing.)",
+    "descr": "**Prerequisites**\ninexorable iron hybrid study\n\n**Trigger**\nYou [Cast a Spell](/action/cast-a-spell-player-core) using a spell slot.\n\n---\n\nYou pull magic from the surrounding area into your weapon, using its substance to transform the magic into restorative energy. You regain Hit Points equal to the triggering spell’s rank and roll to end any [persistent void damage](/condition/persistent-damage-player-core) you have. If you’re in the [Arcane Cascade](/action/arcane-cascade-impossible-magic-action-action-4261) stance, the healing is equal to double the spell’s rank.\n\nIf the spell had the [vitality](/trait/vitality) or [void](/trait/void) trait, any persistent vitality or void damage you have ends automatically, and you can change the damage type from Arcane Cascade to vitality or void if you wish. (Vitality damage typically damages only [undead](/trait/undead) or other creatures with [void healing](/action/void-healing-monster-core).)",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -17285,7 +17286,7 @@
         "concentrate",
         "spellshape"
       ],
-      "prerequisites": "Hedge Mage Dedication",
+      "prerequisites": "[Hedge Mage Dedication](/feat/hedge-mage-dedication-impossible-magic-feat-feat-9326)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -17400,7 +17401,7 @@
         "holy",
         "necromancer"
       ],
-      "prerequisites": "You aren’t unholy.",
+      "prerequisites": "You aren’t [unholy](/trait/unholy).",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -17446,7 +17447,7 @@
     "systemVersion": "1.2.10",
     "name": "The Taste of Magic",
     "slug": "the-taste-of-magic-impossible-magic-feat-feat-9341",
-    "descr": "**Archetype** [Living Nexus](/archetype/living-nexus-impossible-magic-archetype-archetype-392)\n\n**Prerequisites**\n[Living Nexus Dedication](/feat/living-nexus-dedication-impossible-magic-feat-feat-9338)\n\n---\n\nEach working of magic has a unique scent and frequency of vibration. You have trained yourself to recognize the minute differences in magics, as if distinguishing between different odors. You gain [scent](/rule/scent-rules-3375) as an [imprecise sense](/rule/imprecise-senses-rules-2407) with a range of 30 feet. This scent can only detect creatures, items, and effects that are currently under the effect of a spell or have the [arcane](/trait/arcane), [divine](/trait/divine), [magical](/trait/magical), [occult](/trait/occult), or [primal](/trait/primal) trait. In addition, you may use Arcana, Occultism, Nature, or Religion instead of Survival to [Track](/action/track-player-core) creatures you could sense with this ability.",
+    "descr": "**Archetype** [Living Nexus](/archetype/living-nexus-impossible-magic-archetype-archetype-392)\n\n**Prerequisites**\n[Living Nexus Dedication](/feat/living-nexus-dedication-impossible-magic-feat-feat-9338)\n\n---\n\nEach working of magic has a unique scent and frequency of vibration. You have trained yourself to recognize the minute differences in magics, as if distinguishing between different odors. You gain [scent](/rule/scent-rules-3375) as an [imprecise sense](/rule/imprecise-senses-rules-2407) with a range of 30 feet. This scent can only detect creatures, items, and effects that are currently under the effect of a spell or have the [arcane](/trait/arcane), [divine](/trait/divine), [magical](/trait/magical), [occult](/trait/occult), or [primal](/trait/primal) trait. In addition, you may use [Arcana](/rule/arcana-skill-player-core), [Occultism](/rule/occultism-skill-player-core), [Nature](/rule/nature-skill-player-core), or [Religion](/rule/religion-skill-player-core) instead of [Survival](/rule/survival-skill-player-core) to [Track](/action/track-player-core) creatures you could sense with this ability.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -17454,7 +17455,7 @@
         "archetype",
         "magical"
       ],
-      "prerequisites": "Living Nexus Dedication",
+      "prerequisites": "[Living Nexus Dedication](/feat/living-nexus-dedication-impossible-magic-feat-feat-9338)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -17508,7 +17509,7 @@
         "necromancer",
         "unholy"
       ],
-      "prerequisites": "You aren’t holy.",
+      "prerequisites": "You aren’t [holy](/trait/holy).",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -17563,7 +17564,7 @@
         "earth",
         "primal"
       ],
-      "prerequisites": "World Rouser Dedication",
+      "prerequisites": "[World Rouser Dedication](/feat/world-rouser-dedication-impossible-magic-feat-feat-9376)",
       "frequency": "",
       "requirements": "Your waking world is active.",
       "trigger": "",
@@ -17623,7 +17624,7 @@
         "archetype",
         "primal"
       ],
-      "prerequisites": "World Rouser Dedication",
+      "prerequisites": "[World Rouser Dedication](/feat/world-rouser-dedication-impossible-magic-feat-feat-9376)",
       "frequency": "",
       "requirements": "Your waking world is active.",
       "trigger": "",
@@ -17725,7 +17726,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Necromancer Dedication",
+      "prerequisites": "[Necromancer Dedication](/feat/necromancer-dedication-impossible-magic-feat-feat-9292)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -17774,7 +17775,7 @@
         "evolution",
         "summoner"
       ],
-      "prerequisites": "Hulking Size",
+      "prerequisites": "[Hulking Size](/feat/hulking-size-impossible-magic-feat-feat-9254)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -17827,7 +17828,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Runesmith Dedication",
+      "prerequisites": "[Runesmith Dedication](/feat/runesmith-dedication-impossible-magic-feat-feat-9301)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -17924,7 +17925,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Veil Dancer Dedication",
+      "prerequisites": "[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -18291,7 +18292,7 @@
     "systemVersion": "1.2.10",
     "name": "Undead Familiar",
     "slug": "undead-familiar-impossible-magic-feat-feat-9095",
-    "descr": "---\n\nYou gain the ability to raise an undead familiar who will serve you as your loyal and sometimes expendable partner as you explore your necromantic magic. You gain a familiar. It has the [undead](/trait/undead) trait instead of the [animal](/trait/animal) trait and is immune to [bleed](/condition/persistent-damage-player-core), [death effects](/rule/death-effects-rules-2331), [disease](/trait/disease), [mental](/trait/mental), and [poison](/trait/poison). You can choose only one familiar ability per day for this familiar instead of two, and you can’t choose an ability that changes the creature’s trait (such as construct or dragon). Additionally, this familiar can be targeted by spells and abilities that target your thralls. If you destroy your familiar, you can raise them back to undeath during your next daily preparations.\n\n## Undead Familiar leads to...\n\n[Enhanced Undead Familiar](/feat/enhanced-undead-familiar-impossible-magic-feat-feat-9101)",
+    "descr": "---\n\nYou gain the ability to raise an undead familiar who will serve you as your loyal and sometimes expendable partner as you explore your necromantic magic. You gain a familiar. It has the [undead](/trait/undead) trait instead of the [animal](/trait/animal) trait and is immune to [bleed](/condition/persistent-damage-player-core), [death effects](/rule/death-effects-rules-2331), [disease](/trait/disease), [mental](/trait/mental), and [poison](/trait/poison). You can choose only one familiar ability per day for this familiar instead of two, and you can’t choose an ability that changes the creature’s trait (such as [construct](/rule/construct-impossible-magic-eidolon-eidolon-18) or [dragon](/rule/dragon-impossible-magic-eidolon-eidolon-21)). Additionally, this familiar can be targeted by spells and abilities that target your thralls. If you destroy your familiar, you can raise them back to undeath during your next daily preparations.\n\n## Undead Familiar leads to...\n\n[Enhanced Undead Familiar](/feat/enhanced-undead-familiar-impossible-magic-feat-feat-9101)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -18346,7 +18347,7 @@
       "traits": [
         "automaton"
       ],
-      "prerequisites": "Newly Minted Automaton heritage",
+      "prerequisites": "[Newly Minted Automaton](/heritage/newly-minted-automaton-impossible-magic-heritage-heritage-439) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -18498,7 +18499,7 @@
         "necromancer",
         "unholy"
       ],
-      "prerequisites": "You aren’t holy.",
+      "prerequisites": "You aren’t [holy](/trait/holy).",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -18605,7 +18606,7 @@
     "systemVersion": "1.2.10",
     "name": "Veil Dancer Dedication",
     "slug": "veil-dancer-dedication-impossible-magic-feat-feat-9363",
-    "descr": "**Archetype** Veil Dancer\n\n**Prerequisites**\nTrained in Stealth\n\n---\n\nYou’re able to shift yourself into the spaces between to avoid notice. You gain the Part the Veil action.\n\n**Part the Veil** **Two Actions** ([concentrate](/trait/concentrate), [magical](/trait/magical)) **Requirements** You are not observed by any enemies; **Effect** You phase yourself into the interstices, veiling yourself from physical reality. You become [concealed](/condition/concealed-player-core). You can use this concealment to [Hide](/action/hide-player-core) or [Sneak](/action/sneak-player-core) as your disassociation from reality makes you difficult to focus on. If you use a [hostile action](/rule/hostile-actions-rules-2251), this effect ends after the action is complete; otherwise, it lasts for 1 minute.\n\n## Veil Dancer Dedication leads to...\n\n[Aerial Flash](/feat/aerial-flash-impossible-magic-feat-feat-9373), [Afterimage](/feat/afterimage-impossible-magic-feat-feat-9374), [Contingency Leap](/feat/contingency-leap-impossible-magic-feat-feat-9364), [Dart Between](/feat/dart-between-impossible-magic-feat-feat-9369), [Dimensional Pilfer](/feat/dimensional-pilfer-impossible-magic-feat-feat-9365), [Fade Presence](/feat/fade-presence-impossible-magic-feat-feat-9367), [Gossamer Blade](/feat/gossamer-blade-impossible-magic-feat-feat-9366), [Hush](/feat/hush-impossible-magic-feat-feat-9375), [Interstitial Escape](/feat/interstitial-escape-impossible-magic-feat-feat-9372), [Translocational Adept](/feat/translocational-adept-impossible-magic-feat-feat-9371), [Veil of Eternity](/feat/veil-of-eternity-impossible-magic-feat-feat-9370), [Warp Path](/feat/warp-path-impossible-magic-feat-feat-9368)",
+    "descr": "**Archetype** Veil Dancer\n\n**Prerequisites**\nTrained in [Stealth](/rule/stealth-skill-player-core)\n\n---\n\nYou’re able to shift yourself into the spaces between to avoid notice. You gain the Part the Veil action.\n\n**Part the Veil** **Two Actions** ([concentrate](/trait/concentrate), [magical](/trait/magical)) **Requirements** You are not observed by any enemies; **Effect** You phase yourself into the interstices, veiling yourself from physical reality. You become [concealed](/condition/concealed-player-core). You can use this concealment to [Hide](/action/hide-player-core) or [Sneak](/action/sneak-player-core) as your disassociation from reality makes you difficult to focus on. If you use a [hostile action](/rule/hostile-actions-rules-2251), this effect ends after the action is complete; otherwise, it lasts for 1 minute.\n\n## Veil Dancer Dedication leads to...\n\n[Aerial Flash](/feat/aerial-flash-impossible-magic-feat-feat-9373), [Afterimage](/feat/afterimage-impossible-magic-feat-feat-9374), [Contingency Leap](/feat/contingency-leap-impossible-magic-feat-feat-9364), [Dart Between](/feat/dart-between-impossible-magic-feat-feat-9369), [Dimensional Pilfer](/feat/dimensional-pilfer-impossible-magic-feat-feat-9365), [Fade Presence](/feat/fade-presence-impossible-magic-feat-feat-9367), [Gossamer Blade](/feat/gossamer-blade-impossible-magic-feat-feat-9366), [Hush](/feat/hush-impossible-magic-feat-feat-9375), [Interstitial Escape](/feat/interstitial-escape-impossible-magic-feat-feat-9372), [Translocational Adept](/feat/translocational-adept-impossible-magic-feat-feat-9371), [Veil of Eternity](/feat/veil-of-eternity-impossible-magic-feat-feat-9370), [Warp Path](/feat/warp-path-impossible-magic-feat-feat-9368)",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -18613,7 +18614,7 @@
         "archetype",
         "dedication"
       ],
-      "prerequisites": "Trained in Stealth",
+      "prerequisites": "Trained in [Stealth](/rule/stealth-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -18666,7 +18667,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Veil Dancer Dedication",
+      "prerequisites": "[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -18714,7 +18715,7 @@
       "traits": [
         "magus"
       ],
-      "prerequisites": "Spellstrike",
+      "prerequisites": "[Spellstrike](/action/spellstrike-impossible-magic-action-action-4260)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -18755,7 +18756,7 @@
     "systemVersion": "1.2.10",
     "name": "Vibration Sense",
     "slug": "vibration-sense-impossible-magic-feat-feat-9243",
-    "descr": "---\n\nYour eidolon gains [tremorsense](/rule/tremorsense-rules-2413) as an [imprecise sense](/rule/imprecise-senses-rules-2407) with a range of 30 feet. If [aquatic](/trait/aquatic), they instead gain wavesense as an imprecise sense with a range of 30 feet. If [amphibious](/trait/amphibious), they gain both.",
+    "descr": "---\n\nYour eidolon gains [tremorsense](/rule/tremorsense-rules-2413) as an [imprecise sense](/rule/imprecise-senses-rules-2407) with a range of 30 feet. If [aquatic](/trait/aquatic), they instead gain [wavesense](/action/wavesense-monster-core) as an imprecise sense with a range of 30 feet. If [amphibious](/trait/amphibious), they gain both.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -18945,7 +18946,7 @@
         "archetype",
         "primal"
       ],
-      "prerequisites": "World Rouser Dedication",
+      "prerequisites": "[World Rouser Dedication](/feat/world-rouser-dedication-impossible-magic-feat-feat-9376)",
       "frequency": "",
       "requirements": "",
       "trigger": "You Rouse the World.",
@@ -19002,7 +19003,7 @@
         "magical",
         "teleportation"
       ],
-      "prerequisites": "Veil Dancer Dedication",
+      "prerequisites": "[Veil Dancer Dedication](/feat/veil-dancer-dedication-impossible-magic-feat-feat-9363)",
       "frequency": "",
       "requirements": "You are veiled.",
       "trigger": "",
@@ -19059,7 +19060,7 @@
     "systemVersion": "1.2.10",
     "name": "Weighty Impact",
     "slug": "weighty-impact-impossible-magic-feat-feat-9264",
-    "descr": "**Prerequisites**\nYour eidolon has an unarmed attack with the [shove](/trait/shove) or [trip](/trait/trip) trait.\n\n---\n\nYour eidolon hurls enemies to the ground or across the battlefield. Choose one of the eidolon’s unarmed attacks that has the shove or trip trait. The attack gains the other trait as well, and your eidolon gains the Knockdown and [Push](/action/push-monster-core) actions for that attack.",
+    "descr": "**Prerequisites**\nYour eidolon has an unarmed attack with the [shove](/trait/shove) or [trip](/trait/trip) trait.\n\n---\n\nYour eidolon hurls enemies to the ground or across the battlefield. Choose one of the eidolon’s unarmed attacks that has the shove or trip trait. The attack gains the other trait as well, and your eidolon gains the [Knockdown](/action/knockdown-monster-core) and [Push](/action/push-monster-core) actions for that attack.",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -19067,7 +19068,7 @@
         "evolution",
         "summoner"
       ],
-      "prerequisites": "Your eidolon has an unarmed attack with the shove or trip trait.",
+      "prerequisites": "Your eidolon has an unarmed attack with the [shove](/trait/shove) or [trip](/trait/trip) trait.",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -19120,7 +19121,7 @@
       "traits": [
         "magus"
       ],
-      "prerequisites": "Spellstrike",
+      "prerequisites": "[Spellstrike](/action/spellstrike-impossible-magic-action-action-4260)",
       "frequency": "",
       "requirements": "Your Spellstrike is charged.",
       "trigger": "",
@@ -19273,7 +19274,7 @@
         "manipulate",
         "runesmith"
       ],
-      "prerequisites": "Runic Tattoo",
+      "prerequisites": "[Runic Tattoo](/feat/runic-tattoo-impossible-magic-feat-feat-9180)",
       "frequency": "",
       "requirements": "Your Runic Tattoo is not faded.",
       "trigger": "",
@@ -19320,7 +19321,7 @@
     "systemVersion": "1.2.10",
     "name": "World Rouser Dedication",
     "slug": "world-rouser-dedication-impossible-magic-feat-feat-9376",
-    "descr": "**Archetype** [World Rouser](/archetype/world-rouser-impossible-magic-archetype-archetype-396)\n\n**Prerequisites**\nTrained in Nature\n\n---\n\nYou know how to wake the world around you from its slumber, whether through your natural affinity for nature or hard-earned knowledge. You gain the Rouse the World action.\n\nAs your ability to converse with the world grows, you can call on it to help you in other ways, some of which require a saving throw. The DC for an ability gained via this archetype is either your class DC or spell DC, whichever is higher, and is called your world rouser DC.\n\n**Rouse the World** **Single Action** ([concentrate](/trait/concentrate), [primal](/trait/primal)) The flora, fauna, and elements in a 10- foot burst within 30 feet stir, aiding you and your allies and whispering in your ear. This area is known as your waking world. While in your waking world, you and your allies gain a +1 circumstance bonus to Athletics and Acrobatics checks, and you gain a +1 circumstance bonus to Nature checks to [Recall Knowledge](/action/recall-knowledge-player-core) about creatures and hazards in the area. The effect lasts for 10 minutes, but you can [Dismiss](/action/dismiss-player-core) it. Once per round on subsequent turns, you can [Sustain](/action/sustain-player-core) this ability to increase the burst’s size by 10 feet. You can Rouse the World in only one area at a time; if you use this ability again, the first area returns to normal.\n\n## World Rouser Dedication leads to...\n\n[A Hush Falls Over the World](/feat/a-hush-falls-over-the-world-impossible-magic-feat-feat-9383), [All Returns to Slumber](/feat/all-returns-to-slumber-impossible-magic-feat-feat-9379), [Awake With a Roar](/feat/awake-with-a-roar-impossible-magic-feat-feat-9386), [Come in From the Wilderness](/feat/come-in-from-the-wilderness-impossible-magic-feat-feat-9384), [Dust Cloud](/feat/dust-cloud-impossible-magic-feat-feat-9381), [Nature's Embrace](/feat/nature-s-embrace-impossible-magic-feat-feat-9377), [Sheltering Hand](/feat/sheltering-hand-impossible-magic-feat-feat-9380), [The World Devours](/feat/the-world-devours-impossible-magic-feat-feat-9385), [The World Whispers](/feat/the-world-whispers-impossible-magic-feat-feat-9378), [Wake and Tremble](/feat/wake-and-tremble-impossible-magic-feat-feat-9382)",
+    "descr": "**Archetype** [World Rouser](/archetype/world-rouser-impossible-magic-archetype-archetype-396)\n\n**Prerequisites**\nTrained in [Nature](/rule/nature-skill-player-core)\n\n---\n\nYou know how to wake the world around you from its slumber, whether through your natural affinity for nature or hard-earned knowledge. You gain the Rouse the World action.\n\nAs your ability to converse with the world grows, you can call on it to help you in other ways, some of which require a saving throw. The DC for an ability gained via this archetype is either your class DC or spell DC, whichever is higher, and is called your world rouser DC.\n\n**Rouse the World** **Single Action** ([concentrate](/trait/concentrate), [primal](/trait/primal)) The flora, fauna, and elements in a 10- foot burst within 30 feet stir, aiding you and your allies and whispering in your ear. This area is known as your waking world. While in your waking world, you and your allies gain a +1 circumstance bonus to [Athletics](/rule/athletics-skill-player-core) and [Acrobatics](/rule/acrobatics-skill-player-core) checks, and you gain a +1 circumstance bonus to Nature checks to [Recall Knowledge](/action/recall-knowledge-player-core) about creatures and hazards in the area. The effect lasts for 10 minutes, but you can [Dismiss](/action/dismiss-player-core) it. Once per round on subsequent turns, you can [Sustain](/action/sustain-player-core) this ability to increase the burst’s size by 10 feet. You can Rouse the World in only one area at a time; if you use this ability again, the first area returns to normal.\n\n## World Rouser Dedication leads to...\n\n[A Hush Falls Over the World](/feat/a-hush-falls-over-the-world-impossible-magic-feat-feat-9383), [All Returns to Slumber](/feat/all-returns-to-slumber-impossible-magic-feat-feat-9379), [Awake With a Roar](/feat/awake-with-a-roar-impossible-magic-feat-feat-9386), [Come in From the Wilderness](/feat/come-in-from-the-wilderness-impossible-magic-feat-feat-9384), [Dust Cloud](/feat/dust-cloud-impossible-magic-feat-feat-9381), [Nature's Embrace](/feat/nature-s-embrace-impossible-magic-feat-feat-9377), [Sheltering Hand](/feat/sheltering-hand-impossible-magic-feat-feat-9380), [The World Devours](/feat/the-world-devours-impossible-magic-feat-feat-9385), [The World Whispers](/feat/the-world-whispers-impossible-magic-feat-feat-9378), [Wake and Tremble](/feat/wake-and-tremble-impossible-magic-feat-feat-9382)",
     "data": {
       "level": 2,
       "rarity": "uncommon",
@@ -19328,7 +19329,7 @@
         "archetype",
         "dedication"
       ],
-      "prerequisites": "Trained in Nature",
+      "prerequisites": "Trained in [Nature](/rule/nature-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -19374,14 +19375,14 @@
     "systemVersion": "1.2.10",
     "name": "Writing on the Wall",
     "slug": "writing-on-the-wall-impossible-magic-feat-feat-9186",
-    "descr": "**Prerequisites**\nExpert in Arcana, Expert in Nature, Expert in Occultism, or Expert in Religion\n\n---\n\nYou place hidden messages written in a runic cipher of your devising. You can cast [_embed message_](/spell/embed-message-player-core) once per day as an [innate spell](/rule/innate-spells-rules-2232). The rank of this spell is equal to half your level, rounded up, and the tradition can be any tradition for which you are at least expert in the related skill (Arcana for arcane, Nature for primal, Occultism for occult, and Religion for divine). When you cast _embed message_, instead of choosing a language you know for the message’s text and speech, you can choose to have the message be text only, written in a runic code that only you know. You can impart the knowledge of this code to up to 5 creatures over the course of 10 minutes; they retain this knowledge indefinitely, but you can devise a new runic code for subsequent messages you wish to be encoded.\n\nA creature can Decipher the Writing of your runic code using the same skill associated with the chosen tradition against your class DC.",
+    "descr": "**Prerequisites**\nExpert in [Arcana](/rule/arcana-skill-player-core), Expert in [Nature](/rule/nature-skill-player-core), Expert in [Occultism](/rule/occultism-skill-player-core), or Expert in [Religion](/rule/religion-skill-player-core)\n\n---\n\nYou place hidden messages written in a runic cipher of your devising. You can cast [_embed message_](/spell/embed-message-player-core) once per day as an [innate spell](/rule/innate-spells-rules-2232). The rank of this spell is equal to half your level, rounded up, and the tradition can be any tradition for which you are at least expert in the related skill (Arcana for arcane, Nature for primal, Occultism for occult, and Religion for divine). When you cast _embed message_, instead of choosing a language you know for the message’s text and speech, you can choose to have the message be text only, written in a runic code that only you know. You can impart the knowledge of this code to up to 5 creatures over the course of 10 minutes; they retain this knowledge indefinitely, but you can devise a new runic code for subsequent messages you wish to be encoded.\n\nA creature can Decipher the Writing of your runic code using the same skill associated with the chosen tradition against your class DC.",
     "data": {
       "level": 4,
       "rarity": "common",
       "traits": [
         "runesmith"
       ],
-      "prerequisites": "Expert in Arcana, Expert in Nature, Expert in Occultism, or Expert in Religion",
+      "prerequisites": "Expert in [Arcana](/rule/arcana-skill-player-core), Expert in [Nature](/rule/nature-skill-player-core), Expert in [Occultism](/rule/occultism-skill-player-core), or Expert in [Religion](/rule/religion-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",

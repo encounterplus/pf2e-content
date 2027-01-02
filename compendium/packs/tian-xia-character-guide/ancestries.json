@@ -13,12 +13,15 @@
         "hungerseed"
       ],
       "hp": 0,
-      "size": "medium",
-      "movement": {},
       "attributeBoosts": [],
       "attributeFlaws": [],
       "languages": [],
-      "abilities": [],
+      "abilities": [
+        {
+          "name": "Versatile Heritage",
+          "text": "Use the statistics of your base ancestry. See the [Hungerseed](/heritage/hungerseed-tian-xia-character-guide-heritage-heritage-371) heritage for the abilities you gain."
+        }
+      ],
       "summary": "",
       "traitLinks": [
         {
@@ -81,8 +84,16 @@
       ],
       "abilities": [
         {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Choose a number of additional languages equal to your Intelligence modifier (minimum 0). Choose from [Chthonian](/language/chthonian), [Diabolic](/language/diabolic), [Draconic](/language/draconic), [Empyrean](/language/empyrean), [Jotun](/language/jotun), [Petran](/language/petran), [Pyric](/language/pyric), [Sussuran](/language/sussuran), [Thalassic](/language/thalassic), or any other languages to which you have access."
+        },
+        {
           "name": "Low-Light Vision",
-          "text": "You can see in dim light as though it were bright light, so you ignore the [concealed](/condition/concealed-player-core) condition due to dim light."
+          "text": "You can see in [dim light](/rule/dim-light-rules-2403) as though it were [bright light](/rule/bright-light-rules-2402), so you ignore the [concealed](/condition/concealed-player-core) condition due to dim light."
         },
         {
           "name": "Cryptomnesia",
@@ -159,6 +170,14 @@
       ],
       "abilities": [
         {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Choose a number of additional languages equal to your Intelligence modifier (minimum 0). Choose from [Empyrean](/language/empyrean), [Fey](/language/fey), [Nagaji](/language/nagaji), [Petran](/language/petran), [Pyric](/language/pyric), [Sussuran](/language/sussuran), [Thalassic](/language/thalassic), [Yaksha](/language/yaksha-tian-xia-character-guide-language-language-181), or any other languages to which you have access."
+        },
+        {
           "name": "Horns",
           "text": "Your powerful horns are formidable weapons. You have a horns unarmed attack that deals 1d6 piercing damage and has the [shove](/trait/shove) trait. Your horns are in the brawling group."
         },
@@ -234,8 +253,16 @@
       ],
       "abilities": [
         {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Choose a number of additional languages equal to your Intelligence modifier (minimum 0). Choose from [Elven](/language/elven), [Fey](/language/fey), [Gnomish](/language/gnomish), [Goblin](/language/goblin), Kitsune, [Tengu](/language/tengu), or any other languages to which you have access."
+        },
+        {
           "name": "Change Shape",
-          "text": "**Single Action** (concentrate, polymorph, primal, tanuki) You can transform into a mundane raccoon dog, using the statistics of _pest form_. This is a specific raccoon dog form that's the same age and body type as your true form and has roughly analogous physical traits, such as hair color. Using Change Shape counts as creating a disguise for the Impersonate use of Deception. You lose any unarmed Strikes you gained from a tanuki heritage or ancestry feat in this form. You can remain in your raccoon dog form indefinitely, and you can shift back to your tanuki form by using this action again."
+          "text": "**Single Action** ([concentrate](/trait/concentrate), [polymorph](/trait/polymorph), [primal](/trait/primal), [tanuki](/trait/tanuki)) You can transform into a mundane raccoon dog, using the statistics of _[pest form](/spell/pest-form-player-core)_. This is a specific raccoon dog form that's the same age and body type as your true form and has roughly analogous physical traits, such as hair color. Using Change Shape counts as creating a disguise for the [Impersonate](/action/impersonate-player-core) use of [Deception](/rule/deception-skill-player-core). You lose any unarmed [Strikes](/action/strike-player-core) you gained from a tanuki heritage or ancestry feat in this form. You can remain in your raccoon dog form indefinitely, and you can shift back to your tanuki form by using this action again."
         }
       ],
       "summary": "",
@@ -308,11 +335,11 @@
       "abilities": [
         {
           "name": "Free Attribute Boost",
-          "text": "[Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)"
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
         },
         {
           "name": "Additional Languages",
-          "text": "Additional languages equal to your Intelligence modifier (if it's positive). Choose from [D'ziriak](/language/dziriak), [Diabolic](/language/diabolic), [Minatan](/language/minatan), [Nagaji](/language/nagaji), [Thalassic](/language/thalassic), [Vudrani](/language/vudrani), [Yaksha](/language/yaksha-tian-xia-character-guide-language-language-181), and any other languages to which you have access."
+          "text": "Choose a number of additional languages equal to your Intelligence modifier (minimum 0). Choose from [D'ziriak](/language/dziriak), [Diabolic](/language/diabolic), [Minatan](/language/minatan), [Nagaji](/language/nagaji), [Thalassic](/language/thalassic), [Vudrani](/language/vudrani), [Yaksha](/language/yaksha-tian-xia-character-guide-language-language-181), or any other languages to which you have access."
         },
         {
           "name": "Darkvision",
@@ -392,8 +419,16 @@
       ],
       "abilities": [
         {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Choose a number of additional languages equal to your Intelligence modifier (minimum 0). Choose from [Empyrean](/language/empyrean), [Diabolic](/language/diabolic), [Nagaji](/language/nagaji), Tang, [Tengu](/language/tengu), [Vudrani](/language/vudrani), or any other languages to which you have access."
+        },
+        {
           "name": "Low-Light Vision",
-          "text": "You can see in dim light as though it were bright light, so you ignore the [concealed](/condition/concealed-player-core) condition due to dim light."
+          "text": "You can see in [dim light](/rule/dim-light-rules-2403) as though it were [bright light](/rule/bright-light-rules-2402), so you ignore the [concealed](/condition/concealed-player-core) condition due to dim light."
         }
       ],
       "summary": "",
@@ -462,8 +497,16 @@
       ],
       "abilities": [
         {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Choose a number of additional languages equal to your Intelligence modifier (minimum 0). Choose from [Aklo](/language/aklo), [Draconic](/language/draconic), [Elven](/language/elven), [Fey](/language/fey), Kitsune, [Nagaji](/language/nagaji), [Sakvroth](/language/sakvroth), [Tengu](/language/tengu), [Ysoki](/language/ysoki), or any other languages to which you have access."
+        },
+        {
           "name": "Change Shape",
-          "text": "**Single Action** (concentrate, occult, polymorph, yaoguai) You transform to or from your true yaoguai form into a humanoid alternate form, which is a common Medium humanoid ancestry prevalent where you were born (typically human). This form is the same apparent age and body type as your yaoguai form and has roughly analogous physical traits, such as hair color. Using Change Shape counts as creating a disguise for the Impersonate use of Deception. You can remain in your humanoid form indefinitely, but you revert to your yaoguai form after 1 hour of unconsciousness or 1 minute after death."
+          "text": "**Single Action** ([concentrate](/trait/concentrate), [occult](/trait/occult), [polymorph](/trait/polymorph), [yaoguai](/trait/yaoguai)) You transform to or from your true yaoguai form into a humanoid alternate form, which is a common Medium humanoid ancestry prevalent where you were born (typically human). This form is the same apparent age and body type as your yaoguai form and has roughly analogous physical traits, such as hair color. Using Change Shape counts as creating a disguise for the [Impersonate](/action/impersonate-player-core) use of [Deception](/rule/deception-skill-player-core). You can remain in your humanoid form indefinitely, but you revert to your yaoguai form after 1 hour of unconsciousness or 1 minute after death."
         }
       ],
       "summary": "",

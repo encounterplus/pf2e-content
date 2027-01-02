@@ -180,7 +180,7 @@
     "systemVersion": "1.2.10",
     "name": "Greater Trident of the Azarketis",
     "slug": "greater-trident-of-the-azarketis-high-seas-equipment-equipment-4976-4535",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** 1\n\n**Base Weapon** [Trident](/item/trident-player-core)\n\n---\n\nThis _[+2 striking](/item/striking-gm-core) trident_ is made of golden metal, its handle carved with reliefs of waves and seashells. These tridents are often wielded by high-ranking azarketi soldiers in the ranks of alghollthu armies.\n\n## Trident of the Azarketis\n\n**Price** 1,300 gp\n\n## Greater Trident of the Azarketis\n\n**Price** 2,700 gp\n\n---\n\nThis is a _+2 greater striking trident_. When you activate the trident to cast _hydraulic torrent_, the spell is 6th-rank (DC 31).",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** 1\n\n**Base Weapon** [Trident](/item/trident-player-core)\n\n---\n\nThis _[+2 striking](/item/striking-gm-core) trident_ is made of golden metal, its handle carved with reliefs of waves and seashells. These tridents are often wielded by high-ranking azarketi soldiers in the ranks of alghollthu armies.\n\n## Trident of the Azarketis\n\n**Price** 1,300 gp\n\n## Greater Trident of the Azarketis\n\n**Price** 2,700 gp\n\n---\n\nThis is a _+2 greater striking trident_. When you activate the trident to cast _[hydraulic torrent](/spell/hydraulic-torrent-player-core)_, the spell is 6th-rank (DC 31).",
     "data": {
       "level": 13,
       "rarity": "uncommon",
@@ -246,7 +246,7 @@
     "systemVersion": "1.2.10",
     "name": "Helm of the Tides",
     "slug": "helm-of-the-tides-high-seas-equipment-equipment-4973",
-    "descr": "**Price** 1,200 gp\n\n**Usage** worn headwear\n\n**Bulk** L\n\n---\n\nThis silvery, hydrodynamic helm features curling waves inscribed along its surface. You gain a +2 item bonus to Athletics checks to [Swim](/action/swim-player-core).",
+    "descr": "**Price** 1,200 gp\n\n**Usage** worn headwear\n\n**Bulk** L\n\n---\n\nThis silvery, hydrodynamic helm features curling waves inscribed along its surface. You gain a +2 item bonus to [Athletics](/rule/athletics-skill-player-core) checks to [Swim](/action/swim-player-core).",
     "data": {
       "level": 11,
       "rarity": "common",
@@ -408,8 +408,8 @@
             "manipulate"
           ],
           "name": "Steal Remembrance",
-          "text": "**Frequency** once per day; **Effect** Choose a creature you can see, trapping its memories in the crystal. The creature must attempt a DC 31 Will saving throw. If the creature is asleep, it uses the outcome one degree of success worse than the result of its roll.\n\n**Critical Success** The creature is unaffected and realizes you tried to steal its memories.\n\n**Success** The creature is stupefied 1 for 1 round but doesn’t lose any memory, and believes you did something harmless to its mind.\n\n**Failure** The creature is stupefied 2 for 1 hour and loses all memory of a particular topic that can be detailed in 50 words or fewer.\n\n**Critical Failure** The creature is stupefied 4 for 1 day and loses all memory of two particular topics, each of which can be detailed in 50 words or fewer.",
-          "effect": "Choose a creature you can see, trapping its memories in the crystal. The creature must attempt a DC 31 Will saving throw. If the creature is asleep, it uses the outcome one degree of success worse than the result of its roll.\n\n**Critical Success** The creature is unaffected and realizes you tried to steal its memories.\n\n**Success** The creature is stupefied 1 for 1 round but doesn’t lose any memory, and believes you did something harmless to its mind.\n\n**Failure** The creature is stupefied 2 for 1 hour and loses all memory of a particular topic that can be detailed in 50 words or fewer.\n\n**Critical Failure** The creature is stupefied 4 for 1 day and loses all memory of two particular topics, each of which can be detailed in 50 words or fewer.",
+          "text": "**Frequency** once per day; **Effect** Choose a creature you can see, trapping its memories in the crystal. The creature must attempt a DC 31 Will saving throw. If the creature is asleep, it uses the outcome one degree of success worse than the result of its roll.\n\n**Critical Success** The creature is unaffected and realizes you tried to steal its memories.\n\n**Success** The creature is [stupefied](/condition/stupefied-player-core) 1 for 1 round but doesn’t lose any memory, and believes you did something harmless to its mind.\n\n**Failure** The creature is stupefied 2 for 1 hour and loses all memory of a particular topic that can be detailed in 50 words or fewer.\n\n**Critical Failure** The creature is stupefied 4 for 1 day and loses all memory of two particular topics, each of which can be detailed in 50 words or fewer.",
+          "effect": "Choose a creature you can see, trapping its memories in the crystal. The creature must attempt a DC 31 Will saving throw. If the creature is asleep, it uses the outcome one degree of success worse than the result of its roll.\n\n**Critical Success** The creature is unaffected and realizes you tried to steal its memories.\n\n**Success** The creature is [stupefied](/condition/stupefied-player-core) 1 for 1 round but doesn’t lose any memory, and believes you did something harmless to its mind.\n\n**Failure** The creature is stupefied 2 for 1 hour and loses all memory of a particular topic that can be detailed in 50 words or fewer.\n\n**Critical Failure** The creature is stupefied 4 for 1 day and loses all memory of two particular topics, each of which can be detailed in 50 words or fewer.",
           "description": "**Frequency** once per day"
         }
       ]
@@ -445,7 +445,7 @@
     "systemVersion": "1.2.10",
     "name": "Trident of the Azarketis",
     "slug": "trident-of-the-azarketis-high-seas-equipment-equipment-4976",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** 1\n\n**Base Weapon** [Trident](/item/trident-player-core)\n\n---\n\nThis _[+2 striking](/item/striking-gm-core) trident_ is made of golden metal, its handle carved with reliefs of waves and seashells. These tridents are often wielded by high-ranking azarketi soldiers in the ranks of alghollthu armies.\n\n## Trident of the Azarketis\n\n**Price** 1,300 gp\n\n## Greater Trident of the Azarketis\n\n**Price** 2,700 gp\n\n---\n\nThis is a _+2 greater striking trident_. When you activate the trident to cast _hydraulic torrent_, the spell is 6th-rank (DC 31).",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** 1\n\n**Base Weapon** [Trident](/item/trident-player-core)\n\n---\n\nThis _[+2 striking](/item/striking-gm-core) trident_ is made of golden metal, its handle carved with reliefs of waves and seashells. These tridents are often wielded by high-ranking azarketi soldiers in the ranks of alghollthu armies.\n\n## Trident of the Azarketis\n\n**Price** 1,300 gp\n\n## Greater Trident of the Azarketis\n\n**Price** 2,700 gp\n\n---\n\nThis is a _+2 greater striking trident_. When you activate the trident to cast _[hydraulic torrent](/spell/hydraulic-torrent-player-core)_, the spell is 6th-rank (DC 31).",
     "data": {
       "level": 11,
       "rarity": "uncommon",
@@ -511,7 +511,7 @@
     "systemVersion": "1.2.10",
     "name": "Trident of the Azarketis",
     "slug": "trident-of-the-azarketis-high-seas-equipment-equipment-4976-4534",
-    "descr": "**Usage** held in 1 hand\n\n**Bulk** 1\n\n**Base Weapon** [Trident](/item/trident-player-core)\n\n---\n\nThis _[+2 striking](/item/striking-gm-core) trident_ is made of golden metal, its handle carved with reliefs of waves and seashells. These tridents are often wielded by high-ranking azarketi soldiers in the ranks of alghollthu armies.\n\n## Trident of the Azarketis\n\n**Price** 1,300 gp\n\n## Greater Trident of the Azarketis\n\n**Price** 2,700 gp\n\n---\n\nThis is a _+2 greater striking trident_. When you activate the trident to cast _hydraulic torrent_, the spell is 6th-rank (DC 31).",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** 1\n\n**Base Weapon** [Trident](/item/trident-player-core)\n\n---\n\nThis _[+2 striking](/item/striking-gm-core) trident_ is made of golden metal, its handle carved with reliefs of waves and seashells. These tridents are often wielded by high-ranking azarketi soldiers in the ranks of alghollthu armies.\n\n## Trident of the Azarketis\n\n**Price** 1,300 gp\n\n## Greater Trident of the Azarketis\n\n**Price** 2,700 gp\n\n---\n\nThis is a _+2 greater striking trident_. When you activate the trident to cast _[hydraulic torrent](/spell/hydraulic-torrent-player-core)_, the spell is 6th-rank (DC 31).",
     "data": {
       "level": 11,
       "rarity": "uncommon",

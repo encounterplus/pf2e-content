@@ -6,14 +6,14 @@
     "systemVersion": "1.2.10",
     "name": "Dread Blade",
     "slug": "dread-blade-shining-kingdoms",
-    "descr": "Your strikes with your conjured dagger impart the chill of the grave. When you successfully Strike with your *spectral dagger* and damage a foe with the [Frightened](/condition/frightened-player-core) condition, they can't reduce their frightened condition below 1 before the end of your next turn.",
+    "descr": "Your strikes with your conjured dagger impart the chill of the grave. When you successfully [Strike](/action/strike-player-core) with your *spectral dagger* and damage a foe with the [Frightened](/condition/frightened-player-core) condition, they can't reduce their frightened condition below 1 before the end of your next turn.",
     "data": {
       "level": 4,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Spectral Dagger",
+      "prerequisites": "[Spectral Dagger](/feat/spectral-dagger-shining-kingdoms)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -51,7 +51,7 @@
     "systemVersion": "1.2.10",
     "name": "Elven Persistence",
     "slug": "elven-persistence-shining-kingdoms",
-    "descr": "**Frequency** once per day\n\n**Trigger** You fail a skill check you're at least trained in.\n\n---\n\nElves don't give up easily on their pursuits. Instead of the result you received for the triggering skill check, you receive a result of 12 + your proficiency bonus (don't apply any other bonuses, penalties, or modifiers).",
+    "descr": "**Frequency** once per day\n\n**Trigger** You fail a skill check you're at least trained in.\n\n---\n\nElves don't give up easily on their pursuits. Instead of the result you received for the triggering skill check, you receive a result of 12 + your [proficiency](/rule/proficiency-rules-3305) bonus (don't apply any other bonuses, penalties, or modifiers).",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -148,7 +148,7 @@
     "systemVersion": "1.2.10",
     "name": "Guillotine Blade",
     "slug": "guillotine-blade-shining-kingdoms",
-    "descr": "**Frequency** once per day\n\n---\n\nThe echoes of the splinter of finality's original purpose resonate through the artifact. For the next minute, your [Spectral Dagger](/item/spectral-dagger-shining-kingdoms) gains the benefits of a [Vorpal](/item/vorpal-gm-core) rune. When you use Snicker-Snack with your *spectral dagger*, the DC of the Fortitude DC 37 or your class/spell DC, whichever is higher save is 37, your class DC, or your spell DC, whichever is higher.",
+    "descr": "**Frequency** once per day\n\n---\n\nThe echoes of the splinter of finality's original purpose resonate through the artifact. For the next minute, your [Spectral Dagger](/item/spectral-dagger-shining-kingdoms) gains the benefits of a [Vorpal](/item/vorpal-gm-core) rune. When you use Snicker-Snack with your *[spectral dagger](/feat/spectral-dagger-shining-kingdoms)*, the DC of the Fortitude DC 37 or your class/spell DC, whichever is higher save is 37, your class DC, or your spell DC, whichever is higher.",
     "data": {
       "level": 18,
       "rarity": "common",
@@ -157,7 +157,7 @@
         "concentrate",
         "occult"
       ],
-      "prerequisites": "Spectral Dagger",
+      "prerequisites": "[Spectral Dagger](/feat/spectral-dagger-shining-kingdoms)",
       "frequency": "once per day",
       "requirements": "",
       "trigger": "",
@@ -206,7 +206,7 @@
     "systemVersion": "1.2.10",
     "name": "Hungry Blade",
     "slug": "hungry-blade-shining-kingdoms",
-    "descr": "**Frequency** once per day\n\n**Requirements** Your previous action was a Strike with your spectral dagger that dealt spirit damage.\n\n---\n\nOnce your spectral dagger has tasted an enemy's soul, your splinter of finality becomes increasingly relentless in its attempts to claim the soul. Your *spectral dagger* gains the effects of a [Keen](/item/keen-gm-core) property rune that applies only to Strikes against the target of the required Strike. This effect lasts for 10 minutes or until that target dies, whichever comes first.",
+    "descr": "**Frequency** once per day\n\n**Requirements** Your previous action was a [Strike](/action/strike-player-core) with your spectral dagger that dealt spirit damage.\n\n---\n\nOnce your spectral dagger has tasted an enemy's soul, your splinter of finality becomes increasingly relentless in its attempts to claim the soul. Your *spectral dagger* gains the effects of a [Keen](/item/keen-gm-core) property rune that applies only to Strikes against the target of the required Strike. This effect lasts for 10 minutes or until that target dies, whichever comes first.",
     "data": {
       "level": 12,
       "rarity": "common",
@@ -214,7 +214,7 @@
         "archetype",
         "concentrate"
       ],
-      "prerequisites": "Spectral Dagger",
+      "prerequisites": "[Spectral Dagger](/feat/spectral-dagger-shining-kingdoms)",
       "frequency": "once per day",
       "requirements": "Your previous action was a Strike with your spectral dagger that dealt spirit damage",
       "trigger": "",
@@ -266,7 +266,7 @@
         "general",
         "skill"
       ],
-      "prerequisites": "master in Performance; Impressive Performance",
+      "prerequisites": "master in [Performance](/rule/performance-skill-player-core); [Impressive Performance](/feat/impressive-performance-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -309,14 +309,14 @@
     "systemVersion": "1.2.10",
     "name": "Instrument of Death",
     "slug": "instrument-of-death-shining-kingdoms",
-    "descr": "Your splinter of finality has reached the apex of its death-dealing potential. Whenever you critically succeed at an attack roll against an enemy and use [Lethal Edge](/feat/lethal-edge-shining-kingdoms), add the following effects to the list you can choose from.\n\nThe target is cursed and can't benefit from circumstance or status bonuses. This is a curse effect.The target gains weakness 10 to spirit damage.\n\nEffect: Instrument Of Death",
+    "descr": "Your splinter of finality has reached the apex of its death-dealing potential. Whenever you critically succeed at an attack roll against an enemy and use [Lethal Edge](/feat/lethal-edge-shining-kingdoms), add the following effects to the list you can choose from.\n\nThe target is cursed and can't benefit from circumstance or status bonuses. This is a [curse](/trait/curse) effect.The target gains weakness 10 to [spirit](/trait/spirit) damage.\n\nEffect: Instrument Of Death",
     "data": {
       "level": 16,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Lethal Edge",
+      "prerequisites": "[Lethal Edge](/feat/lethal-edge-shining-kingdoms)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -354,14 +354,14 @@
     "systemVersion": "1.2.10",
     "name": "Lethal Edge",
     "slug": "lethal-edge-shining-kingdoms",
-    "descr": "**Trigger** Your Strike with your spectral dagger hits a [frightened](/condition/frightened-player-core) creature and deals spirit damage.\n\n---\n\nWhen the terrified are struck by your spectral weapon, they feel the anguish of every life taken by Silent Lenore. You apply one of the following effects, which lasts until the end of your next turn.\n\nThe target can't use reactions.The target is [Enfeebled 1](/condition/enfeebled-player-core).",
+    "descr": "**Trigger** Your [Strike](/action/strike-player-core) with your spectral dagger hits a [frightened](/condition/frightened-player-core) creature and deals [spirit](/trait/spirit) damage.\n\n---\n\nWhen the terrified are struck by your spectral weapon, they feel the anguish of every life taken by Silent Lenore. You apply one of the following effects, which lasts until the end of your next turn.\n\nThe target can't use reactions.The target is [Enfeebled 1](/condition/enfeebled-player-core).",
     "data": {
       "level": 10,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Spectral Dagger",
+      "prerequisites": "[Spectral Dagger](/feat/spectral-dagger-shining-kingdoms)",
       "frequency": "",
       "requirements": "",
       "trigger": "Your Strike with your spectral dagger hits a frightened creature and deals spirit damage",
@@ -445,14 +445,14 @@
     "systemVersion": "1.2.10",
     "name": "Soul Bleed",
     "slug": "soul-bleed-shining-kingdoms",
-    "descr": "Your blade can rupture an enemy's very soul, draining away its essence to empower you. When you score a critical hit with your [Spectral Dagger](/item/spectral-dagger-shining-kingdoms), you deal 1d6 persistent spirit damage. If the target wasn't already taking persistent spirit damage when you scored the critical hit, you gain temporary Hit Points equal to the spirit damage dealt by the attack that last until the beginning of your next turn.",
+    "descr": "Your blade can rupture an enemy's very soul, draining away its essence to empower you. When you score a critical hit with your [Spectral Dagger](/item/spectral-dagger-shining-kingdoms), you deal 1d6 [persistent spirit damage](/condition/persistent-damage-player-core). If the target wasn't already taking persistent spirit damage when you scored the critical hit, you gain temporary Hit Points equal to the spirit damage dealt by the attack that last until the beginning of your next turn.",
     "data": {
       "level": 6,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Spectral Dagger",
+      "prerequisites": "[Spectral Dagger](/feat/spectral-dagger-shining-kingdoms)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -490,7 +490,7 @@
     "systemVersion": "1.2.10",
     "name": "Soul Well",
     "slug": "soul-well-shining-kingdoms",
-    "descr": "Your brush your fingers across your splinter of finality, momentarily creating a metaphysical vortex from which mortal spirits struggle to escape. For the next minute, incorporeal undead treat all squares within 30 feet of you as difficult terrain and living creatures within the same area die from the [dying](/condition/dying-player-core) condition at dying 5 rather than dying 4.\n\nAs it comes close to tasting a living soul, the splinter of finality is empowered. If a living creature's dying value increases while within your Soul Well, your spectral dagger deals one additional weapon die of damage until the end of your next turn.\n\nEffect: Soul Well (Additional Damage)",
+    "descr": "Your brush your fingers across your splinter of finality, momentarily creating a metaphysical vortex from which mortal spirits struggle to escape. For the next minute, [incorporeal](/trait/incorporeal) [undead](/trait/undead) treat all squares within 30 feet of you as [difficult terrain](/rule/difficult-terrain-rules-2366) and living creatures within the same area die from the [dying](/condition/dying-player-core) condition at dying 5 rather than dying 4.\n\nAs it comes close to tasting a living soul, the splinter of finality is empowered. If a living creature's dying value increases while within your Soul Well, your spectral dagger deals one additional weapon die of damage until the end of your next turn.\n\nEffect: Soul Well (Additional Damage)",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -501,7 +501,7 @@
         "occult"
       ],
       "prerequisites": "",
-      "frequency": "",
+      "frequency": "once per hour",
       "requirements": "",
       "trigger": "",
       "benefits": "Your brush your fingers across your splinter of finality, momentarily creating a metaphysical vortex from which mortal spirits struggle to escape. For the next minute, incorporeal undead treat all squares within 30 feet of you as difficult terrain and living creatures within the same area die from the dying condition at dying 5 rather than dying 4.\n\nAs it comes close to tasting a living soul, the splinter of finality is empowered. If a living creature's dying value increases while within your Soul Well, your spectral dagger deals one additional weapon die of damage until the end of your next turn.\n\nEffect: Soul Well (Additional Damage)",
@@ -554,7 +554,7 @@
     "systemVersion": "1.2.10",
     "name": "Spectral Dagger",
     "slug": "spectral-dagger-shining-kingdoms",
-    "descr": "By touching the splinter of finality in your neck, you conjure a [Spectral Dagger](/item/spectral-dagger-shining-kingdoms) into your hand that resembles the splinter wrapped in a crude hilt. This weapon acts like a *+1 ghost touch dagger*, and each successful Strike with it deals 1 additional spirit damage. If the attack is a critical hit, this damage increases to 1d6.\n\nIf the *spectral dagger* ever leaves your hand, it vanishes and you must spend an action to conjure it again. If this occurs as the result of you making a ranged thrown Strike with the dagger, you resolve the attack before the weapon vanishes.\n\nYou can increase the power of your *spectral dagger* with runes like you can other weapons, transferring the rune from a *runestone* or other weapon by meditating over the rune as a downtime activity that takes 1 day.",
+    "descr": "By touching the splinter of finality in your neck, you conjure a [Spectral Dagger](/item/spectral-dagger-shining-kingdoms) into your hand that resembles the splinter wrapped in a crude hilt. This weapon acts like a *+1 [ghost touch](/item/ghost-touch-gm-core) [dagger](/item/dagger-player-core)*, and each successful [Strike](/action/strike-player-core) with it deals 1 additional [spirit](/trait/spirit) damage. If the attack is a critical hit, this damage increases to 1d6.\n\nIf the *spectral dagger* ever leaves your hand, it vanishes and you must spend an action to conjure it again. If this occurs as the result of you making a ranged thrown Strike with the dagger, you resolve the attack before the weapon vanishes.\n\nYou can increase the power of your *spectral dagger* with runes like you can other weapons, transferring the rune from a *runestone* or other weapon by meditating over the rune as a downtime activity that takes 1 day.",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -606,14 +606,14 @@
     "systemVersion": "1.2.10",
     "name": "Stalwart Chant",
     "slug": "stalwart-chant-shining-kingdoms",
-    "descr": "You know story after story of unyielding, valiant dwarven heroes whose minds were bulwarks against fear and confusion. You can use [Stalwart Song](/feat/stalwart-song-shining-kingdoms) when attempting a saving throw against any mental effect, and if you fail the saving throw, you gain resistance to mental damage against any resulting effect equal to half your level.",
+    "descr": "You know story after story of unyielding, valiant dwarven heroes whose minds were bulwarks against [fear](/trait/fear) and confusion. You can use [Stalwart Song](/feat/stalwart-song-shining-kingdoms) when attempting a saving throw against any [mental](/trait/mental) effect, and if you fail the saving throw, you gain [resistance](/rule/resistance-rules-2318) to mental damage against any resulting effect equal to half your level.",
     "data": {
       "level": 8,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Stalwart Song",
+      "prerequisites": "[Stalwart Song](/feat/stalwart-song-shining-kingdoms)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -651,7 +651,7 @@
     "systemVersion": "1.2.10",
     "name": "Stalwart Song",
     "slug": "stalwart-song-shining-kingdoms",
-    "descr": "**Trigger** You're about to attempt a saving throw against a fear effect.\n\n**Requirements** You're in Tenacious Stance.\n\n---\n\nAs a stalwart defender, you rely on your martial training and your tried-and-true armor to face any danger without flinching. Your mountain-like resilience and courage draw strength from the centuries-old traditions of dwarven song. You bring to mind—and possibly give voice to—a cherished dwarven song of inspiring heroism, granting you a +2 circumstance bonus to the saving throw.",
+    "descr": "**Trigger** You're about to attempt a saving throw against a [fear](/trait/fear) effect.\n\n**Requirements** You're in Tenacious Stance.\n\n---\n\nAs a stalwart defender, you rely on your martial training and your tried-and-true armor to face any danger without flinching. Your mountain-like resilience and courage draw strength from the centuries-old traditions of dwarven song. You bring to mind—and possibly give voice to—a cherished dwarven song of inspiring heroism, granting you a +2 circumstance bonus to the saving throw.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -697,7 +697,7 @@
     "systemVersion": "1.2.10",
     "name": "Stifle Flames",
     "slug": "stifle-flames-shining-kingdoms",
-    "descr": "Your forestry experience helped you develop techniques for fighting wildfires. Any time you attempt a skill check to extinguish a non-magical fire, you gain a +2 circumstance bonus to the check. Your DC on flat checks to end persistent fire damage is reduced from 15 to 10, or from 10 to 5 after receiving especially appropriate assistance.",
+    "descr": "Your forestry experience helped you develop techniques for fighting wildfires. Any time you attempt a skill check to extinguish a non-magical fire, you gain a +2 circumstance bonus to the check. Your DC on flat checks to end [persistent fire damage](/condition/persistent-damage-player-core) is reduced from 15 to 10, or from 10 to 5 after receiving especially appropriate assistance.",
     "data": {
       "level": 1,
       "rarity": "uncommon",
@@ -705,7 +705,7 @@
         "general",
         "skill"
       ],
-      "prerequisites": "trained in Nature or Survival",
+      "prerequisites": "trained in [Nature](/rule/nature-skill-player-core) or Survival",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -748,7 +748,7 @@
     "systemVersion": "1.2.10",
     "name": "Vanish Into the Land",
     "slug": "vanish-into-the-land-shining-kingdoms",
-    "descr": "You're adept at using the land's natural features to find places to hide. When in the difficult terrain you've selected for the [Terrain Stalker](/feat/terrain-stalker-player-core) feat, you can [Hide](/action/hide-player-core) and [Sneak](/action/sneak-player-core) even without cover or being [Concealed](/condition/concealed-player-core).",
+    "descr": "You're adept at using the land's natural features to find places to hide. When in the [difficult terrain](/rule/difficult-terrain-rules-2366) you've selected for the [Terrain Stalker](/feat/terrain-stalker-player-core) feat, you can [Hide](/action/hide-player-core) and [Sneak](/action/sneak-player-core) even without [cover](/rule/cover-rules-2372) or being [Concealed](/condition/concealed-player-core).",
     "data": {
       "level": 7,
       "rarity": "uncommon",
@@ -756,7 +756,7 @@
         "general",
         "skill"
       ],
-      "prerequisites": "master in Stealth; trained in Survival; Terrain Stalker",
+      "prerequisites": "master in [Stealth](/rule/stealth-skill-player-core); trained in [Survival](/rule/survival-skill-player-core); [Terrain Stalker](/feat/terrain-stalker-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",

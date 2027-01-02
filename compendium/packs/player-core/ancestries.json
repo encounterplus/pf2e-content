@@ -39,6 +39,24 @@
           "label": "humanoid",
           "slug": "humanoid"
         }
+      ],
+      "abilities": [
+        {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Choose a number of additional languages equal to your Intelligence modifier (minimum 0). Choose from [Gnomish](/language/gnomish), [Goblin](/language/goblin), [Jotun](/language/jotun), [Orcish](/language/orcish), [Petran](/language/petran), [Sakvroth](/language/sakvroth), or any other languages to which you have access."
+        },
+        {
+          "name": "Darkvision",
+          "text": "You can see in darkness and dim light just as well as you can see in bright light, though your vision in darkness is in black and white."
+        },
+        {
+          "name": "Clan Dagger",
+          "text": "You receive one [clan dagger](/item/clan-dagger-player-core) for free."
+        }
       ]
     },
     "attributes": {
@@ -100,6 +118,20 @@
         {
           "label": "humanoid",
           "slug": "humanoid"
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Choose a number of additional languages equal to your Intelligence modifier (minimum 0). Choose from [Draconic](/language/draconic), [Empyrean](/language/empyrean), [Fey](/language/fey), [Gnomish](/language/gnomish), [Goblin](/language/goblin), [Kholo](/language/kholo), [Orcish](/language/orcish), or any other languages to which you have access."
+        },
+        {
+          "name": "Low-Light Vision",
+          "text": "You can see in dim light as though it were bright light, so you ignore the [concealed](/condition/concealed-player-core) condition due to dim light."
         }
       ]
     },
@@ -164,6 +196,20 @@
           "label": "humanoid",
           "slug": "humanoid"
         }
+      ],
+      "abilities": [
+        {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Choose a number of additional languages equal to your Intelligence modifier (minimum 0). Choose from [Draconic](/language/draconic), [Dwarven](/language/dwarven), [Elven](/language/elven), [Goblin](/language/goblin), [Jotun](/language/jotun), [Orcish](/language/orcish), or any other languages to which you have access."
+        },
+        {
+          "name": "Low-Light Vision",
+          "text": "You can see in dim light as though it were bright light, so you ignore the [concealed](/condition/concealed-player-core) condition due to dim light."
+        }
       ]
     },
     "attributes": {
@@ -225,6 +271,20 @@
         {
           "label": "humanoid",
           "slug": "humanoid"
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Choose a number of additional languages equal to your Intelligence modifier (minimum 0). Choose from [Draconic](/language/draconic), [Dwarven](/language/dwarven), [Gnomish](/language/gnomish), [Halfling](/language/halfling), [Kholo](/language/kholo), [Orcish](/language/orcish), or any other languages to which you have access."
+        },
+        {
+          "name": "Darkvision",
+          "text": "You can see in darkness and dim light just as well as you can see in bright light, though your vision in darkness is in black and white."
         }
       ]
     },
@@ -288,6 +348,20 @@
           "label": "humanoid",
           "slug": "humanoid"
         }
+      ],
+      "abilities": [
+        {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Choose a number of additional languages equal to your Intelligence modifier (minimum 0). Choose from [Dwarven](/language/dwarven), [Elven](/language/elven), [Gnomish](/language/gnomish), [Goblin](/language/goblin), or any other languages to which you have access."
+        },
+        {
+          "name": "Keen Eyes",
+          "text": "You gain a +2 circumstance bonus when using the [Seek](/action/seek-player-core) action to find [hidden](/condition/hidden-player-core) or [undetected](/condition/undetected-player-core) creatures within 30 feet of you. When you target an opponent that is [concealed](/condition/concealed-player-core) from you or hidden from you, reduce the DC of the flat check to 3 for a concealed target or 9 for a hidden one."
+        }
       ]
     },
     "attributes": {
@@ -343,6 +417,16 @@
         {
           "label": "humanoid",
           "slug": "humanoid"
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Free Attribute Boosts",
+          "text": "Choose two different attributes to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Choose a number of additional languages equal to 1 plus your positive Intelligence modifier, if any. Choose from the [common languages](/rule/languages-rules-2080), or any other languages to which you have access."
         }
       ]
     },
@@ -406,6 +490,24 @@
           "label": "plant",
           "slug": "plant"
         }
+      ],
+      "abilities": [
+        {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Choose a number of additional languages equal to your Intelligence modifier (minimum 0). Choose from [Draconic](/language/draconic), [Elven](/language/elven), [Gnomish](/language/gnomish), [Goblin](/language/goblin), [Halfling](/language/halfling), [Sakvroth](/language/sakvroth), or any other languages to which you have access."
+        },
+        {
+          "name": "Low-Light Vision",
+          "text": "You can see in dim light as though it were bright light, so you ignore the [concealed](/condition/concealed-player-core) condition due to dim light."
+        },
+        {
+          "name": "Plant Nourishment",
+          "text": "Feed as the plant or fungus you resemble does, normally without paying for food. If you rely on photosynthesis, you begin starving after 1 week without sunlight. Bottled sunlight can replace sunlight and costs 10 times as much as standard rations (40 sp)."
+        }
       ]
     },
     "attributes": {
@@ -462,6 +564,20 @@
         {
           "label": "orc",
           "slug": "orc"
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Free Attribute Boosts",
+          "text": "Choose two different attributes to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Choose a number of additional languages equal to your Intelligence modifier (minimum 0). Choose from [Goblin](/language/goblin), [Jotun](/language/jotun), [Petran](/language/petran), [Sakvroth](/language/sakvroth), or any other languages to which you have access."
+        },
+        {
+          "name": "Darkvision",
+          "text": "You can see in darkness and dim light just as well as you can see in bright light, though your vision in darkness is in black and white."
         }
       ]
     },

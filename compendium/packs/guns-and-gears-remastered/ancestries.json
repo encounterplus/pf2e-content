@@ -14,7 +14,6 @@
         "construct"
       ],
       "hp": 8,
-      "size": "medium",
       "movement": {
         "walk": 25
       },
@@ -35,6 +34,32 @@
         {
           "label": "construct",
           "slug": "construct"
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Size",
+          "text": "Choose Medium or Small."
+        },
+        {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Choose a number of additional languages equal to your Intelligence modifier (minimum 0). Choose from [Chthonian](/language/chthonian), [Diabolic](/language/diabolic), [Dwarven](/language/dwarven), [Elven](/language/elven), [Empyrean](/language/empyrean), [Petran](/language/petran), [Pyric](/language/pyric), [Thalassic](/language/thalassic), [Sussuran](/language/sussuran), or any other languages to which you have access. With GM approval, an automaton that remembers its original language may substitute that language for Common."
+        },
+        {
+          "name": "Automaton Core",
+          "text": "You count as a living creature, without the usual [construct](/trait/construct) immunities. Effects targeting living creatures and vitality healing work normally on you. At 0 HP you fall [unconscious](/condition/unconscious-player-core) and begin [dying](/condition/dying-player-core) instead of being destroyed."
+        },
+        {
+          "name": "Constructed Body",
+          "text": "You need no food, drink, or sleep. Your daily rest requires 2 hours on standby, during which you remain aware and do not take penalties for being [unconscious](/condition/unconscious-player-core). Missing this rest causes fatigue as with missed sleep. You cannot recover from that fatigue until you spend 2 hours on standby."
+        },
+        {
+          "name": "Low-Light Vision",
+          "text": "You can see in dim light as though it were bright light, so you ignore the [concealed](/condition/concealed-player-core) condition due to dim light."
         }
       ]
     },

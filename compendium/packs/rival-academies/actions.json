@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "Entreat Pact",
     "slug": "entreat-pact-rival-academies",
-    "descr": "**Trigger** You attempt a skill check directly related to the conditions of the pact\n\n**Frequency** once per hour\n\n**Effect** You call upon the occult energies powering your pact to help you fulfill your promise. Roll twice on the triggering check and take the better result.",
+    "descr": "**Cost** Free Action\n\n**Trigger** You attempt a skill check directly related to the conditions of the pact\n\n**Frequency** once per hour\n\n**Effect** You call upon the occult energies powering your pact to help you fulfill your promise. Roll twice on the triggering check and take the better result.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -91,7 +91,7 @@
     "systemVersion": "1.2.10",
     "name": "Forced Pact",
     "slug": "forced-pact-rival-academies",
-    "descr": "**Frequency** once per hour\n\n**Effect** You force a temporary pact on both yourself and another creature you can see within 60 feet. Choose attack, move, manipulate, or concentrate. The target must attempt a Will saving throw.\n\n**Success** The target is unaffected.\n\n**Failure** If you or the target uses an action with the chosen trait within the next minute, they take 10d6 mental damage, and this pact ends for both of you.\n\n**Critical Failure** As failure, except your target takes the damage if either of you uses an action with the chosen trait.",
+    "descr": "**Cost** Single Action\n\n**Frequency** once per hour\n\n**Effect** You force a temporary pact on both yourself and another creature you can see within 60 feet. Choose attack, move, manipulate, or concentrate. The target must attempt a Will saving throw.\n\n**Success** The target is unaffected.\n\n**Failure** If you or the target uses an action with the chosen trait within the next minute, they take 10d6 mental damage, and this pact ends for both of you.\n\n**Critical Failure** As failure, except your target takes the damage if either of you uses an action with the chosen trait.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -135,7 +135,7 @@
     "systemVersion": "1.2.10",
     "name": "Offer Story",
     "slug": "offer-story-rival-academies",
-    "descr": "You share a story of your travels with a creature within 30 feet. You gain the blessing of Isthralei as a +1 status bonus to AC and Will saves until the end of your next turn. On their next turn, the creature you shared a story with can take a single action, which has the auditory, concentrate, linguistic, and [mental](/trait/mental) traits, to respond with their own story to gain the same benefits until the end of the following turn.",
+    "descr": "**Cost** Single Action\n\nYou share a story of your travels with a creature within 30 feet. You gain the blessing of Isthralei as a +1 status bonus to AC and Will saves until the end of your next turn. On their next turn, the creature you shared a story with can take a single action, which has the [auditory](/trait/auditory), [concentrate](/trait/concentrate), [linguistic](/trait/linguistic), and [mental](/trait/mental) traits, to respond with their own story to gain the same benefits until the end of the following turn.",
     "data": {
       "rarity": "common",
       "traits": [

@@ -44,6 +44,24 @@
           "label": "jotunborn",
           "slug": "jotunborn"
         }
+      ],
+      "abilities": [
+        {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Choose a number of additional languages equal to your Intelligence modifier (minimum 0). Choose from [Cyclops](/language/cyclops), [Dwarven](/language/dwarven), [Empyrean](/language/empyrean), [Fey](/language/fey), [Orcish](/language/orcish), [Petran](/language/petran), [Shadowtongue](/language/shadowtongue), or any other languages to which you have access."
+        },
+        {
+          "name": "Iivlar Weaving",
+          "text": "You shed [dim light](/rule/dim-light-rules-2403) in a 10-foot [emanation](/rule/emanation-rules-2387). [Sustain](/action/sustain-player-core) to switch the light on or off or to change its color."
+        },
+        {
+          "name": "Low-Light Vision",
+          "text": "You can see in [dim light](/rule/dim-light-rules-2403) as though it were [bright light](/rule/bright-light-rules-2402), so you ignore the [concealed](/condition/concealed-player-core) condition due to dim light."
+        }
       ]
     },
     "attributes": {

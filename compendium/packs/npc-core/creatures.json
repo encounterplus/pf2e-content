@@ -30391,7 +30391,7 @@
             "magical",
             "two-hand-d8"
           ],
-          "damage": "2d4+8 bludgeoning"
+          "damage": "2d4+8 bludgeoning; 1d6 fire"
         },
         {
           "name": "Fist",
@@ -49250,11 +49250,11 @@
           },
           {
             "name": "The Wall Must Fall",
-            "text": "**Requirements** The siegebreaker is at the base of a fortified wall; **Effect** The siegebreaker has studied for years to gain exact knowledge of how to combine the alchemical ingredients in their grenades to exponentially multiply their power, creating a terrifying siege-ender bomb that can break open a city wall. The siegebreaker spends 10 minutes combining the ingredients from 9 different alchemical grenades of their choice. The siegebreaker then sets a fuse timer up to 1 minute long. When time's up, the bomb explodes in a concentrated area, dealing cold, or fire damage that ignores up to 10 Hardness of structures. Any creature in the area can reduce the damage they take with a basic Reflex DC 37 save.",
+            "text": "**Requirements** The siegebreaker is at the base of a fortified wall; **Effect** The siegebreaker has studied for years to gain exact knowledge of how to combine the alchemical ingredients in their grenades to exponentially multiply their power, creating a terrifying siege-ender bomb that can break open a city wall. The siegebreaker spends 10 minutes combining the ingredients from 9 different alchemical grenades of their choice. The siegebreaker then sets a fuse timer up to 1 minute long. When time's up, the bomb explodes in a concentrated 20-foot burst, dealing 20d6 acid, cold, or fire damage that ignores up to 10 Hardness of structures. Any creature in the area can reduce the damage they take with a basic Reflex DC 37 save.",
             "traits": [
               "exploration"
             ],
-            "effect": "The siegebreaker has studied for years to gain exact knowledge of how to combine the alchemical ingredients in their grenades to exponentially multiply their power, creating a terrifying siege-ender bomb that can break open a city wall. The siegebreaker spends 10 minutes combining the ingredients from 9 different alchemical grenades of their choice. The siegebreaker then sets a fuse timer up to 1 minute long. When time's up, the bomb explodes in a concentrated area, dealing cold, or fire damage that ignores up to 10 Hardness of structures. Any creature in the area can reduce the damage they take with a basic Reflex DC 37 save.",
+            "effect": "The siegebreaker has studied for years to gain exact knowledge of how to combine the alchemical ingredients in their grenades to exponentially multiply their power, creating a terrifying siege-ender bomb that can break open a city wall. The siegebreaker spends 10 minutes combining the ingredients from 9 different alchemical grenades of their choice. The siegebreaker then sets a fuse timer up to 1 minute long. When time's up, the bomb explodes in a concentrated 20-foot burst, dealing 20d6 acid, cold, or fire damage that ignores up to 10 Hardness of structures. Any creature in the area can reduce the damage they take with a basic Reflex DC 37 save.",
             "description": "**Requirements** The siegebreaker is at the base of a fortified wall"
           }
         ]

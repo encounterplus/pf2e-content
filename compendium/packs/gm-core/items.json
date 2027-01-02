@@ -166,7 +166,7 @@
     "systemVersion": "1.2.10",
     "name": "Acid Flask (Greater)",
     "slug": "acid-flask-greater-gm-core",
-    "descr": "---\n\nThis flask filled with corrosive acid deals 1 acid damage, 3d6 persistent acid damage, and 3 acid splash damage. You gain a +2 item bonus to attack rolls.",
+    "descr": "---\n\nThis flask filled with corrosive acid deals 1 acid damage, 3d6 [persistent acid damage](/condition/persistent-damage-player-core), and 3 acid splash damage. You gain a +2 item bonus to attack rolls.",
     "data": {
       "level": 11,
       "rarity": "common",
@@ -246,7 +246,7 @@
     "systemVersion": "1.2.10",
     "name": "Acid Flask (Lesser)",
     "slug": "acid-flask-lesser-gm-core",
-    "descr": "---\n\nThis flask filled with corrosive acid deals 1 acid damage, 1d6 persistent acid damage, and 1 acid splash damage.",
+    "descr": "---\n\nThis flask filled with corrosive acid deals 1 acid damage, 1d6 [persistent acid damage](/condition/persistent-damage-player-core), and 1 acid splash damage.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -326,7 +326,7 @@
     "systemVersion": "1.2.10",
     "name": "Acid Flask (Major)",
     "slug": "acid-flask-major-gm-core",
-    "descr": "---\n\nThis flask filled with corrosive acid deals 1 acid damage, 4d6 persistent acid damage, and 4 acid splash damage. You gain a +3 item bonus to attack rolls.",
+    "descr": "---\n\nThis flask filled with corrosive acid deals 1 acid damage, 4d6 [persistent acid damage](/condition/persistent-damage-player-core), and 4 acid splash damage. You gain a +3 item bonus to attack rolls.",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -406,7 +406,7 @@
     "systemVersion": "1.2.10",
     "name": "Acid Flask (Moderate)",
     "slug": "acid-flask-moderate-gm-core",
-    "descr": "---\n\nThis flask filled with corrosive acid deals 1 acid damage, 2d6 persistent acid damage, and 2 acid splash damage. You gain a +1 item bonus to attack rolls.",
+    "descr": "---\n\nThis flask filled with corrosive acid deals 1 acid damage, 2d6 [persistent acid damage](/condition/persistent-damage-player-core), and 2 acid splash damage. You gain a +1 item bonus to attack rolls.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -848,7 +848,7 @@
         "magical"
       ],
       "category": "worn",
-      "price": "8500 gp",
+      "price": "9,500 gp",
       "usage": "worn",
       "bulk": "—",
       "traitLinks": [
@@ -889,7 +889,7 @@
     "systemVersion": "1.2.10",
     "name": "Aeon Stone (Preserving)",
     "slug": "aeon-stone-preserving-gm-core",
-    "descr": "Over millennia, these mysterious, intricately cut gemstones have been hoarded by mystics and fanatics hoping to discover their secrets. Despite their myriad forms and functions, these stones are purportedly all fragments of crystal tools used by otherworldly entities to construct the universe in primeval times.\n\nWhen you invest one of these precisely shaped crystals, the stone orbits your head instead of being worn on your body. You can stow an *aeon stone* with an [Interact](/action/interact-player-core) action, and an orbiting stone can be snatched out of the air with a successful [Disarm](/action/disarm-player-core) action against you. A stowed or removed stone remains invested, but its effects are suppressed until you return it to orbit your head again.\n\nThere are various types of *aeon stones*, each with a different appearance and magical effect. Each *aeon stone* also gains a resonant power when slotted into a special magical item called a *wayfinder*.\n\n---\n\nThis red crystalline star covers you in a faint aura when you are subject to lingering wounds. You gain resistance 3 to persistent damage. At the end of any turn where the persistent damage can't overcome this resistance, end that condition.\n\nThe resonant power allows you to cast [Stabilize](/spell/stabilize-player-core) as a primal innate cantrip.",
+    "descr": "Over millennia, these mysterious, intricately cut gemstones have been hoarded by mystics and fanatics hoping to discover their secrets. Despite their myriad forms and functions, these stones are purportedly all fragments of crystal tools used by otherworldly entities to construct the universe in primeval times.\n\nWhen you invest one of these precisely shaped crystals, the stone orbits your head instead of being worn on your body. You can stow an *aeon stone* with an [Interact](/action/interact-player-core) action, and an orbiting stone can be snatched out of the air with a successful [Disarm](/action/disarm-player-core) action against you. A stowed or removed stone remains invested, but its effects are suppressed until you return it to orbit your head again.\n\nThere are various types of *aeon stones*, each with a different appearance and magical effect. Each *aeon stone* also gains a resonant power when slotted into a special magical item called a *wayfinder*.\n\n---\n\nThis red crystalline star covers you in a faint aura when you are subject to lingering wounds. You gain resistance 3 to [persistent damage](/condition/persistent-damage-player-core). At the end of any turn where the persistent damage can't overcome this resistance, end that condition.\n\nThe resonant power allows you to cast [Stabilize](/spell/stabilize-player-core) as a primal innate cantrip.",
     "data": {
       "level": 5,
       "rarity": "uncommon",
@@ -1198,7 +1198,7 @@
     "systemVersion": "1.2.10",
     "name": "Alacritous Horseshoes",
     "slug": "alacritous-horseshoes-gm-core",
-    "descr": "When you affix these simple iron horseshoes to the hooves of an ordinary horse or a quadrupedal animal companion and the animal companion invests them, that creature gains a +5-foot item bonus to its land Speed and a +2 circumstance bonus to Athletics checks to High Jump and Long Jump.\n\nIn addition, when it Leaps, it can move 5 feet farther if jumping horizontally or 3 feet higher if jumping vertically.",
+    "descr": "When you affix these simple iron horseshoes to the hooves of an ordinary horse or a quadrupedal animal companion and the animal companion invests them, that creature gains a +5-foot item bonus to its land Speed and a +2 circumstance bonus to Athletics checks to [High Jump](/action/high-jump-player-core) and [Long Jump](/action/long-jump-player-core).\n\nIn addition, when it [Leaps](/action/leap-player-core), it can move 5 feet farther if jumping horizontally or 3 feet higher if jumping vertically.",
     "data": {
       "level": 7,
       "rarity": "common",
@@ -1254,7 +1254,7 @@
     "systemVersion": "1.2.10",
     "name": "Alacritous Horseshoes (Greater)",
     "slug": "alacritous-horseshoes-greater-gm-core",
-    "descr": "When you affix these simple iron horseshoes to the hooves of an ordinary horse or a quadrupedal animal companion and the animal companion invests them, that creature gains a +10-foot item bonus to its land Speed and a +3 item bonus to Athletics checks to High Jump and Long Jump.\n\nIn addition, when it Leaps, it can move 5 feet farther if jumping horizontally or 3 feet higher if jumping vertically.",
+    "descr": "When you affix these simple iron horseshoes to the hooves of an ordinary horse or a quadrupedal animal companion and the animal companion invests them, that creature gains a +10-foot item bonus to its land Speed and a +3 item bonus to Athletics checks to [High Jump](/action/high-jump-player-core) and [Long Jump](/action/long-jump-player-core).\n\nIn addition, when it [Leaps](/action/leap-player-core), it can move 5 feet farther if jumping horizontally or 3 feet higher if jumping vertically.",
     "data": {
       "level": 14,
       "rarity": "common",
@@ -1310,7 +1310,7 @@
     "systemVersion": "1.2.10",
     "name": "Alchemist's Fire (Greater)",
     "slug": "alchemist-s-fire-greater-gm-core",
-    "descr": "---\n\nAlchemist's fire is a combination of volatile liquids that ignite when exposed to air. Alchemist's fire deals 3d8 fire damage, 3 persistent fire damage, and 3 fire splash damage. You gain a +2 item bonus to attack rolls.",
+    "descr": "---\n\nAlchemist's fire is a combination of volatile liquids that ignite when exposed to air. Alchemist's fire deals 3d8 fire damage, 3 [persistent fire damage](/condition/persistent-damage-player-core), and 3 fire splash damage. You gain a +2 item bonus to attack rolls.",
     "data": {
       "level": 11,
       "rarity": "common",
@@ -1390,7 +1390,7 @@
     "systemVersion": "1.2.10",
     "name": "Alchemist's Fire (Lesser)",
     "slug": "alchemist-s-fire-lesser-gm-core",
-    "descr": "---\n\nAlchemist's fire is a combination of volatile liquids that ignite when exposed to air. Alchemist's fire deals 1d8 fire damage, 1 persistent fire damage, and 1 fire splash damage.",
+    "descr": "---\n\nAlchemist's fire is a combination of volatile liquids that ignite when exposed to air. Alchemist's fire deals 1d8 fire damage, 1 [persistent fire damage](/condition/persistent-damage-player-core), and 1 fire splash damage.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -1470,7 +1470,7 @@
     "systemVersion": "1.2.10",
     "name": "Alchemist's Fire (Major)",
     "slug": "alchemist-s-fire-major-gm-core",
-    "descr": "---\n\nAlchemist's fire is a combination of volatile liquids that ignite when exposed to air. Alchemist's fire deals 4d8 fire damage, 4 persistent fire damage, and 4 fire splash damage. You gain a +3 item bonus to attack rolls.",
+    "descr": "---\n\nAlchemist's fire is a combination of volatile liquids that ignite when exposed to air. Alchemist's fire deals 4d8 fire damage, 4 [persistent fire damage](/condition/persistent-damage-player-core), and 4 fire splash damage. You gain a +3 item bonus to attack rolls.",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -1550,7 +1550,7 @@
     "systemVersion": "1.2.10",
     "name": "Alchemist's Fire (Moderate)",
     "slug": "alchemist-s-fire-moderate-gm-core",
-    "descr": "---\n\nAlchemist's fire is a combination of volatile liquids that ignite when exposed to air. Alchemist's fire deals 2d8 fire damage, 2 persistent fire damage, and 2 fire splash damage. You gain a +1 item bonus to attack rolls.",
+    "descr": "---\n\nAlchemist's fire is a combination of volatile liquids that ignite when exposed to air. Alchemist's fire deals 2d8 fire damage, 2 [persistent fire damage](/condition/persistent-damage-player-core), and 2 fire splash damage. You gain a +1 item bonus to attack rolls.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -3154,7 +3154,7 @@
     "systemVersion": "1.2.10",
     "name": "Armbands of Athleticism",
     "slug": "armbands-of-athleticism-gm-core",
-    "descr": "Skilled awl work has imprinted images of a muscled weightlifter into these tiered leather bands, which grant you enhanced stamina and skill when performing athletic exercises.\n\nWhile fastened to your upper arms, the armbands give you a +2 item bonus to Athletics checks.\n\nIn addition, whenever you use an action to Climb or Swim and you succeed at the Athletics check, add a +5-foot item bonus to the distance you move.",
+    "descr": "Skilled awl work has imprinted images of a muscled weightlifter into these tiered leather bands, which grant you enhanced stamina and skill when performing athletic exercises.\n\nWhile fastened to your upper arms, the armbands give you a +2 item bonus to Athletics checks.\n\nIn addition, whenever you use an action to [Climb](/action/climb-player-core) or [Swim](/action/swim-player-core) and you succeed at the Athletics check, add a +5-foot item bonus to the distance you move.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -3204,7 +3204,7 @@
     "systemVersion": "1.2.10",
     "name": "Armbands of Athleticism (Greater)",
     "slug": "armbands-of-athleticism-greater-gm-core",
-    "descr": "Skilled awl work has imprinted images of a muscled weightlifter into these tiered leather bands, which grant you enhanced stamina and skill when performing athletic exercises.\n\nWhile fastened to your upper arms, the armbands give you a +3 item bonus to Athletics checks.\n\nIn addition, whenever you use an action to Climb or Swim and you succeed at the Athletics check, add a +10-foot item bonus to the distance you move.",
+    "descr": "Skilled awl work has imprinted images of a muscled weightlifter into these tiered leather bands, which grant you enhanced stamina and skill when performing athletic exercises.\n\nWhile fastened to your upper arms, the armbands give you a +3 item bonus to Athletics checks.\n\nIn addition, whenever you use an action to [Climb](/action/climb-player-core) or [Swim](/action/swim-player-core) and you succeed at the Athletics check, add a +10-foot item bonus to the distance you move.",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -3527,7 +3527,7 @@
     "systemVersion": "1.2.10",
     "name": "Bag of Weasels",
     "slug": "bag-of-weasels-gm-core",
-    "descr": "This item appears to be and functions as a *[Spacious Pouch (Type I)](/item/spacious-pouch-type-i-gm-core)*, until you try to retrieve an item from the bag. Whenever you retrieve an item from the *bag of weasels*, roll a Flat DC 11. On a success, you retrieve the item as normal. On a failure, the item you retrieve is transformed into a weasel; this doesn't affect artifacts, cursed items, or other hard-to-destroy items.\n\nThis weasel uses either the weasel statistics or a giant rat statistics and exudes an aura of magic. The weasel has no loyalty to you and typically attempts to escape as quickly as possible. If the weasel is counteracted, it transforms back into the original item that was taken from the *bag of weasels*. If it dies or is slain, the weasel disappears and the item is permanently destroyed. Because the weasel is a transformed item, you don't gain any benefit you would receive from attacking a creature, defeating one, damaging one, or the like, but you do gain any benefit you would gain from destroying an item.",
+    "descr": "This item appears to be and functions as a *[Spacious Pouch (Type I)](/item/spacious-pouch-type-i-gm-core)*, until you try to retrieve an item from the bag. Whenever you retrieve an item from the *bag of weasels*, roll a Flat DC 11. On a success, you retrieve the item as normal. On a failure, the item you retrieve is transformed into a weasel; this doesn't affect artifacts, cursed items, or other hard-to-destroy items.\n\nThis weasel uses either the weasel statistics or a [giant rat](/creature/giant-rat-monster-core) statistics and exudes an aura of magic. The weasel has no loyalty to you and typically attempts to escape as quickly as possible. If the weasel is counteracted, it transforms back into the original item that was taken from the *bag of weasels*. If it dies or is slain, the weasel disappears and the item is permanently destroyed. Because the weasel is a transformed item, you don't gain any benefit you would receive from attacking a creature, defeating one, damaging one, or the like, but you do gain any benefit you would gain from destroying an item.",
     "data": {
       "level": 4,
       "rarity": "rare",
@@ -4067,7 +4067,7 @@
     "systemVersion": "1.2.10",
     "name": "Bloodletting Kukri",
     "slug": "bloodletting-kukri-gm-core",
-    "descr": "This *+1 striking kukri* has a crimson blade that shimmers eerily in bright light. On a critical hit, the kukri deals 1d8 persistent bleed damage. If the target didn't already have persistent bleed damage when you scored the critical hit, you also gain 1d8 temporary Hit Points for 1 minute.",
+    "descr": "This *+1 striking [kukri](/item/kukri-player-core)* has a crimson blade that shimmers eerily in bright light. On a critical hit, the kukri deals 1d8 [persistent bleed damage](/condition/persistent-damage-player-core). If the target didn't already have persistent bleed damage when you scored the critical hit, you also gain 1d8 temporary Hit Points for 1 minute.",
     "data": {
       "level": 6,
       "rarity": "uncommon",
@@ -4422,7 +4422,7 @@
     "systemVersion": "1.2.10",
     "name": "Boots of Bounding",
     "slug": "boots-of-bounding-gm-core",
-    "descr": "The springy soles of these sturdy leather boots cushion your feet and make each step lighter. These boots give you a +5-foot item bonus to your Speed and a +2 item bonus to Athletics checks to High Jump and Long Jump.\n\nIn addition, when you use the [Leap](/action/leap-player-core) action, you can move 5 feet further if jumping horizontally or 3 feet higher if jumping vertically.",
+    "descr": "The springy soles of these sturdy leather boots cushion your feet and make each step lighter. These boots give you a +5-foot item bonus to your Speed and a +2 item bonus to Athletics checks to [High Jump](/action/high-jump-player-core) and [Long Jump](/action/long-jump-player-core).\n\nIn addition, when you use the [Leap](/action/leap-player-core) action, you can move 5 feet further if jumping horizontally or 3 feet higher if jumping vertically.",
     "data": {
       "level": 7,
       "rarity": "common",
@@ -4472,7 +4472,7 @@
     "systemVersion": "1.2.10",
     "name": "Boots of Bounding (Greater)",
     "slug": "boots-of-bounding-greater-gm-core",
-    "descr": "The springy soles of these sturdy leather boots cushion your feet and make each step lighter. These boots give you a +10-foot item bonus to your Speed and a +3 item bonus to Athletics checks to High Jump and Long Jump.\n\nIn addition, when you use the [Leap](/action/leap-player-core) action, you can move 5 feet further if jumping horizontally or 3 feet higher if jumping vertically.",
+    "descr": "The springy soles of these sturdy leather boots cushion your feet and make each step lighter. These boots give you a +10-foot item bonus to your Speed and a +3 item bonus to Athletics checks to [High Jump](/action/high-jump-player-core) and [Long Jump](/action/long-jump-player-core).\n\nIn addition, when you use the [Leap](/action/leap-player-core) action, you can move 5 feet further if jumping horizontally or 3 feet higher if jumping vertically.",
     "data": {
       "level": 14,
       "rarity": "common",
@@ -5589,7 +5589,7 @@
     "systemVersion": "1.2.10",
     "name": "Caterwaul Sling",
     "slug": "caterwaul-sling-gm-core",
-    "descr": "Made of shiny brown leather, this *+1 striking sling* has a single white thread interwoven into its cord.",
+    "descr": "Made of shiny brown leather, this *+1 striking [sling](/item/sling-player-core)* has a single white thread interwoven into its cord.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -5626,8 +5626,8 @@
             "sonic"
           ],
           "name": "Unleash Roar",
-          "text": "**Frequency** once per day\n\n---\n\n**Effect** You pull the white thread free, then whirl the sling in circles at high speed. It lets out an ear-piercing wave of sound. Each creature in a 30-foot cone takes 4d6 sonic damage (basic Fortitude DC 21 save). Any creature that fails is Deafened for 1 round, or 1 hour on a critical failure.",
-          "effect": "You pull the white thread free, then whirl the sling in circles at high speed. It lets out an ear-piercing wave of sound. Each creature in a 30-foot cone takes 4d6 sonic damage (basic Fortitude DC 21 save). Any creature that fails is Deafened for 1 round, or 1 hour on a critical failure.",
+          "text": "**Frequency** once per day\n\n---\n\n**Effect** You pull the white thread free, then whirl the sling in circles at high speed. It lets out an ear-piercing wave of sound. Each creature in a 30-foot cone takes 4d6 sonic damage (basic Fortitude DC 21 save). Any creature that fails is [Deafened](/condition/deafened-player-core) for 1 round, or 1 hour on a critical failure.",
+          "effect": "You pull the white thread free, then whirl the sling in circles at high speed. It lets out an ear-piercing wave of sound. Each creature in a 30-foot cone takes 4d6 sonic damage (basic Fortitude DC 21 save). Any creature that fails is [Deafened](/condition/deafened-player-core) for 1 round, or 1 hour on a critical failure.",
           "description": "**Frequency** once per day\n\n---"
         }
       ]
@@ -5817,7 +5817,7 @@
     "systemVersion": "1.2.10",
     "name": "Chaplain's Cudgel",
     "slug": "chaplain-s-cudgel-gm-core",
-    "descr": "This simple wooden *+1 striking mace* transforms in the hands of a wielder with great faith in a deity.\n\n---",
+    "descr": "This simple wooden *+1 striking [mace](/item/mace-player-core)* transforms in the hands of a wielder with great faith in a deity.\n\n---",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -5851,8 +5851,8 @@
             "concentrate"
           ],
           "name": "Bow to a Higher Power",
-          "text": "**Requirements** You worship a deity\n\n**Effect** You supplicate yourself to your deity, and the *chaplain's cudgel* becomes a conduit for their power. It transforms into your deity's favored weapon, as the *[Shifting](/item/shifting-gm-core)* rune except that it functions even if the favored weapon is a ranged weapon, a weapon requiring two hands, or both. Etchings of your deity's religious symbol and other divine depictions spread across the weapon from end to end. This lasts until this activation is used again. While the weapon is attuned to you in this way, you get the following benefits.\n\nIf you have the holy or [unholy](/trait/unholy) trait, you can add that trait to Strikes you make with the weapon.Whenever you cast a divine spell that takes 2 actions or more to cast, the next Strike you make with this weapon before the end of your next turn gets a status bonus to its damage roll equal to the weapon's number of damage dice. Casting a spell matching the options from your deity's divine font grants this benefit no matter how many actions you spent casting it.",
-          "effect": "You supplicate yourself to your deity, and the *chaplain's cudgel* becomes a conduit for their power. It transforms into your deity's favored weapon, as the *[Shifting](/item/shifting-gm-core)* rune except that it functions even if the favored weapon is a ranged weapon, a weapon requiring two hands, or both. Etchings of your deity's religious symbol and other divine depictions spread across the weapon from end to end. This lasts until this activation is used again. While the weapon is attuned to you in this way, you get the following benefits.\n\nIf you have the holy or [unholy](/trait/unholy) trait, you can add that trait to Strikes you make with the weapon.Whenever you cast a divine spell that takes 2 actions or more to cast, the next Strike you make with this weapon before the end of your next turn gets a status bonus to its damage roll equal to the weapon's number of damage dice. Casting a spell matching the options from your deity's divine font grants this benefit no matter how many actions you spent casting it.",
+          "text": "**Requirements** You worship a deity\n\n**Effect** You supplicate yourself to your deity, and the *chaplain's cudgel* becomes a conduit for their power. It transforms into your deity's favored weapon, as the *[Shifting](/item/shifting-gm-core)* rune except that it functions even if the favored weapon is a ranged weapon, a weapon requiring two hands, or both. Etchings of your deity's religious symbol and other divine depictions spread across the weapon from end to end. This lasts until this activation is used again. While the weapon is attuned to you in this way, you get the following benefits.\n\nIf you have the [holy](/trait/holy) or [unholy](/trait/unholy) trait, you can add that trait to Strikes you make with the weapon.Whenever you cast a divine spell that takes 2 actions or more to cast, the next Strike you make with this weapon before the end of your next turn gets a status bonus to its damage roll equal to the weapon's number of damage dice. Casting a spell matching the options from your deity's divine font grants this benefit no matter how many actions you spent casting it.",
+          "effect": "You supplicate yourself to your deity, and the *chaplain's cudgel* becomes a conduit for their power. It transforms into your deity's favored weapon, as the *[Shifting](/item/shifting-gm-core)* rune except that it functions even if the favored weapon is a ranged weapon, a weapon requiring two hands, or both. Etchings of your deity's religious symbol and other divine depictions spread across the weapon from end to end. This lasts until this activation is used again. While the weapon is attuned to you in this way, you get the following benefits.\n\nIf you have the [holy](/trait/holy) or [unholy](/trait/unholy) trait, you can add that trait to Strikes you make with the weapon.Whenever you cast a divine spell that takes 2 actions or more to cast, the next Strike you make with this weapon before the end of your next turn gets a status bonus to its damage roll equal to the weapon's number of damage dice. Casting a spell matching the options from your deity's divine font grants this benefit no matter how many actions you spent casting it.",
           "description": "**Requirements** You worship a deity"
         }
       ]
@@ -5996,7 +5996,7 @@
     "systemVersion": "1.2.10",
     "name": "Charlatan's Gloves (Greater)",
     "slug": "charlatan-s-gloves-greater-gm-core",
-    "descr": "Tiny silver hooks decorate these fine silk gloves. They grant a +2 item bonus to Thievery and allow you to cast [Telekinetic Hand](/spell/telekinetic-hand-player-core) as an innate occult spell.\n\nIf you are also wearing a *charlatan's cape*, whenever you would move an object using *telekinetic hand*, you may instead have it disappear in a puff of smoke and reappear hovering in a space adjacent to yours. This is a teleportation effect. The item hovers until the end of your turn or until retrieved with an [Interact](/action/interact-player-core) action.",
+    "descr": "Tiny silver hooks decorate these fine silk gloves. They grant a +2 item bonus to Thievery and allow you to cast [Telekinetic Hand](/spell/telekinetic-hand-player-core) as an innate occult spell.\n\nIf you are also wearing a *[charlatan's cape](/item/charlatan-s-cape-gm-core)*, whenever you would move an object using *telekinetic hand*, you may instead have it disappear in a puff of smoke and reappear hovering in a space adjacent to yours. This is a [teleportation](/trait/teleportation) effect. The item hovers until the end of your turn or until retrieved with an [Interact](/action/interact-player-core) action.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -6787,8 +6787,8 @@
             "morph"
           ],
           "name": "Extend Claws",
-          "text": "**Frequency** once per hour\n\n**Effect** The bracers fuse temporarily with your forearms, with the claws extending to your fingertips. You gain a climb Speed of 20 feet and a claw unarmed attack with the agile and [finesse](/trait/finesse) traits that deals 1d6 slashing damage. This lasts for 10 minutes or until you Dismiss it.\n\nEffect: Clawed Bracers",
-          "effect": "The bracers fuse temporarily with your forearms, with the claws extending to your fingertips. You gain a climb Speed of 20 feet and a claw unarmed attack with the agile and [finesse](/trait/finesse) traits that deals 1d6 slashing damage. This lasts for 10 minutes or until you Dismiss it.\n\nEffect: Clawed Bracers",
+          "text": "**Frequency** once per hour\n\n**Effect** The bracers fuse temporarily with your forearms, with the claws extending to your fingertips. You gain a climb Speed of 20 feet and a claw unarmed attack with the [agile](/trait/agile) and [finesse](/trait/finesse) traits that deals 1d6 slashing damage. This lasts for 10 minutes or until you Dismiss it.\n\nEffect: Clawed Bracers",
+          "effect": "The bracers fuse temporarily with your forearms, with the claws extending to your fingertips. You gain a climb Speed of 20 feet and a claw unarmed attack with the [agile](/trait/agile) and [finesse](/trait/finesse) traits that deals 1d6 slashing damage. This lasts for 10 minutes or until you Dismiss it.\n\nEffect: Clawed Bracers",
           "description": "**Frequency** once per hour"
         }
       ]
@@ -6994,7 +6994,7 @@
     "systemVersion": "1.2.10",
     "name": "Cloak of Immolation",
     "slug": "cloak-of-immolation-gm-core",
-    "descr": "Appearing as a magic cloak such as a *clandestine cloak*, this garment is made of highly volatile fabric. While wearing it, if you take fire damage, you also take 1d10 persistent fire damage. Taking fire damage while the persistent fire damage is in effect has no additional effect. You can extinguish the persistent fire damage as normal.\n\nAny creature that hits you with a melee unarmed attack while you are taking this persistent fire damage takes fire damage equal to the persistent fire damage you took on your previous turn. Once the curse has activated for the first time, the cloak fuses to you.",
+    "descr": "Appearing as a magic cloak such as a *[clandestine cloak](/item/clandestine-cloak-gm-core)*, this garment is made of highly volatile fabric. While wearing it, if you take fire damage, you also take 1d10 [persistent fire damage](/condition/persistent-damage-player-core). Taking fire damage while the persistent fire damage is in effect has no additional effect. You can extinguish the persistent fire damage as normal.\n\nAny creature that hits you with a melee unarmed attack while you are taking this persistent fire damage takes fire damage equal to the persistent fire damage you took on your previous turn. Once the curse has activated for the first time, the cloak fuses to you.",
     "data": {
       "level": 7,
       "rarity": "rare",
@@ -8089,9 +8089,9 @@
       "activations": [
         {
           "name": "Prototype",
-          "text": "1 minute (manipulate)\n\n**Frequency** once per day\n\n---\n\n**Effect** You calibrate the eyepiece to have it cast a 5th-rank [Creation](/spell/creation-player-core) spell over the course of 1 minute to construct a temporary item.",
+          "text": "1 minute ([manipulate](/trait/manipulate))\n\n**Frequency** once per day\n\n---\n\n**Effect** You calibrate the eyepiece to have it cast a 5th-rank [Creation](/spell/creation-player-core) spell over the course of 1 minute to construct a temporary item.",
           "effect": "You calibrate the eyepiece to have it cast a 5th-rank [Creation](/spell/creation-player-core) spell over the course of 1 minute to construct a temporary item.",
-          "description": "1 minute (manipulate)\n\n**Frequency** once per day\n\n---"
+          "description": "1 minute ([manipulate](/trait/manipulate))\n\n**Frequency** once per day\n\n---"
         }
       ]
     },
@@ -8224,8 +8224,8 @@
             "concentrate"
           ],
           "name": "Defiant Hex",
-          "text": "**Frequency** once per day\n\n---\n\n**Effect** Gain 1 Focus Point, which you can spend only to cast a witch hex spell. If you don't spend this point by the end of this turn, it is lost.\n\n---",
-          "effect": "Gain 1 Focus Point, which you can spend only to cast a witch hex spell. If you don't spend this point by the end of this turn, it is lost.\n\n---",
+          "text": "**Frequency** once per day\n\n---\n\n**Effect** Gain 1 Focus Point, which you can spend only to cast a witch [hex](/trait/hex) spell. If you don't spend this point by the end of this turn, it is lost.\n\n---",
+          "effect": "Gain 1 Focus Point, which you can spend only to cast a witch [hex](/trait/hex) spell. If you don't spend this point by the end of this turn, it is lost.\n\n---",
           "description": "**Frequency** once per day\n\n---"
         }
       ],
@@ -8293,8 +8293,8 @@
             "concentrate"
           ],
           "name": "Defiant Hex",
-          "text": "**Frequency** once per day\n\n---\n\n**Effect** Gain 1 Focus Point, which you can spend only to cast a witch hex spell. If you don't spend this point by the end of this turn, it is lost.\n\n---",
-          "effect": "Gain 1 Focus Point, which you can spend only to cast a witch hex spell. If you don't spend this point by the end of this turn, it is lost.\n\n---",
+          "text": "**Frequency** once per day\n\n---\n\n**Effect** Gain 1 Focus Point, which you can spend only to cast a witch [hex](/trait/hex) spell. If you don't spend this point by the end of this turn, it is lost.\n\n---",
+          "effect": "Gain 1 Focus Point, which you can spend only to cast a witch [hex](/trait/hex) spell. If you don't spend this point by the end of this turn, it is lost.\n\n---",
           "description": "**Frequency** once per day\n\n---"
         }
       ],
@@ -8416,15 +8416,15 @@
       "activations": [
         {
           "name": "Clairvoyance",
-          "text": "1 minute (concentrate, manipulate)\n\n**Frequency** once per hour\n\n---\n\n**Effect** The *crystal ball* casts [Clairvoyance](/spell/clairvoyance-player-core) to your specifications.\n\n---",
+          "text": "1 minute ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** once per hour\n\n---\n\n**Effect** The *crystal ball* casts [Clairvoyance](/spell/clairvoyance-player-core) to your specifications.\n\n---",
           "effect": "The *crystal ball* casts [Clairvoyance](/spell/clairvoyance-player-core) to your specifications.\n\n---",
-          "description": "1 minute (concentrate, manipulate)\n\n**Frequency** once per hour\n\n---"
+          "description": "1 minute ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** once per hour\n\n---"
         },
         {
           "name": "Scrying",
-          "text": "10 minutes (concentrate, manipulate)\n\n**Frequency** twice per day\n\n---\n\n**Effect** The *crystal ball* casts a Will DC 33 [Scrying](/spell/scrying-player-core) spell to your specifications.",
+          "text": "10 minutes ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** twice per day\n\n---\n\n**Effect** The *crystal ball* casts a Will DC 33 [Scrying](/spell/scrying-player-core) spell to your specifications.",
           "effect": "The *crystal ball* casts a Will DC 33 [Scrying](/spell/scrying-player-core) spell to your specifications.",
-          "description": "10 minutes (concentrate, manipulate)\n\n**Frequency** twice per day\n\n---"
+          "description": "10 minutes ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** twice per day\n\n---"
         }
       ]
     },
@@ -8480,15 +8480,15 @@
       "activations": [
         {
           "name": "Clairvoyance",
-          "text": "1 minute (concentrate, manipulate)\n\n**Frequency** once per hour\n\n---\n\n**Effect** The *crystal ball* casts [Clairvoyance](/spell/clairvoyance-player-core) to your specifications.\n\n---",
+          "text": "1 minute ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** once per hour\n\n---\n\n**Effect** The *crystal ball* casts [Clairvoyance](/spell/clairvoyance-player-core) to your specifications.\n\n---",
           "effect": "The *crystal ball* casts [Clairvoyance](/spell/clairvoyance-player-core) to your specifications.\n\n---",
-          "description": "1 minute (concentrate, manipulate)\n\n**Frequency** once per hour\n\n---"
+          "description": "1 minute ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** once per hour\n\n---"
         },
         {
           "name": "Scrying",
-          "text": "10 minutes (concentrate, manipulate)\n\n**Frequency** twice per day\n\n---\n\n**Effect** The *crystal ball* casts a Will DC 37 [Scrying](/spell/scrying-player-core) spell to your specifications, with the benefits of [Mind Reading](/spell/mind-reading-player-core) on the target, using the same save DC.",
+          "text": "10 minutes ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** twice per day\n\n---\n\n**Effect** The *crystal ball* casts a Will DC 37 [Scrying](/spell/scrying-player-core) spell to your specifications, with the benefits of [Mind Reading](/spell/mind-reading-player-core) on the target, using the same save DC.",
           "effect": "The *crystal ball* casts a Will DC 37 [Scrying](/spell/scrying-player-core) spell to your specifications, with the benefits of [Mind Reading](/spell/mind-reading-player-core) on the target, using the same save DC.",
-          "description": "10 minutes (concentrate, manipulate)\n\n**Frequency** twice per day\n\n---"
+          "description": "10 minutes ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** twice per day\n\n---"
         }
       ]
     },
@@ -8544,15 +8544,15 @@
       "activations": [
         {
           "name": "Clairvoyance",
-          "text": "1 minute (concentrate, manipulate)\n\n**Frequency** once per hour\n\n---\n\n**Effect** The *crystal ball* casts [Clairvoyance](/spell/clairvoyance-player-core) to your specifications.\n\n---",
+          "text": "1 minute ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** once per hour\n\n---\n\n**Effect** The *crystal ball* casts [Clairvoyance](/spell/clairvoyance-player-core) to your specifications.\n\n---",
           "effect": "The *crystal ball* casts [Clairvoyance](/spell/clairvoyance-player-core) to your specifications.\n\n---",
-          "description": "1 minute (concentrate, manipulate)\n\n**Frequency** once per hour\n\n---"
+          "description": "1 minute ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** once per hour\n\n---"
         },
         {
           "name": "Scrying",
-          "text": "10 minutes (concentrate, manipulate)\n\n**Frequency** twice per day\n\n---\n\n**Effect** The *crystal ball* casts a Will DC 41 [Scrying](/spell/scrying-player-core) spell to your specifications, with the benefits of [Truesight](/spell/truesight-player-core) for anything you watch through it.",
+          "text": "10 minutes ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** twice per day\n\n---\n\n**Effect** The *crystal ball* casts a Will DC 41 [Scrying](/spell/scrying-player-core) spell to your specifications, with the benefits of [Truesight](/spell/truesight-player-core) for anything you watch through it.",
           "effect": "The *crystal ball* casts a Will DC 41 [Scrying](/spell/scrying-player-core) spell to your specifications, with the benefits of [Truesight](/spell/truesight-player-core) for anything you watch through it.",
-          "description": "10 minutes (concentrate, manipulate)\n\n**Frequency** twice per day\n\n---"
+          "description": "10 minutes ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** twice per day\n\n---"
         }
       ]
     },
@@ -8608,15 +8608,15 @@
       "activations": [
         {
           "name": "Clairvoyance",
-          "text": "1 minute (concentrate, manipulate)\n\n**Frequency** once per hour\n\n---\n\n**Effect** The *crystal ball* casts [Clairvoyance](/spell/clairvoyance-player-core) to your specifications.\n\n---",
+          "text": "1 minute ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** once per hour\n\n---\n\n**Effect** The *crystal ball* casts [Clairvoyance](/spell/clairvoyance-player-core) to your specifications.\n\n---",
           "effect": "The *crystal ball* casts [Clairvoyance](/spell/clairvoyance-player-core) to your specifications.\n\n---",
-          "description": "1 minute (concentrate, manipulate)\n\n**Frequency** once per hour\n\n---"
+          "description": "1 minute ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** once per hour\n\n---"
         },
         {
           "name": "Scrying",
-          "text": "10 minutes (concentrate, manipulate)\n\n**Frequency** twice per day\n\n---\n\n**Effect** The *crystal ball* casts a Will DC 39 [Scrying](/spell/scrying-player-core) spell to your specifications, with the benefits of [Telepathy](/spell/telepathy-player-core) for communicating with the target.",
+          "text": "10 minutes ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** twice per day\n\n---\n\n**Effect** The *crystal ball* casts a Will DC 39 [Scrying](/spell/scrying-player-core) spell to your specifications, with the benefits of [Telepathy](/spell/telepathy-player-core) for communicating with the target.",
           "effect": "The *crystal ball* casts a Will DC 39 [Scrying](/spell/scrying-player-core) spell to your specifications, with the benefits of [Telepathy](/spell/telepathy-player-core) for communicating with the target.",
-          "description": "10 minutes (concentrate, manipulate)\n\n**Frequency** twice per day\n\n---"
+          "description": "10 minutes ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** twice per day\n\n---"
         }
       ]
     },
@@ -8672,15 +8672,15 @@
       "activations": [
         {
           "name": "Clairvoyance",
-          "text": "1 minute (concentrate, manipulate)\n\n**Frequency** once per hour\n\n---\n\n**Effect** The *crystal ball* casts [Clairvoyance](/spell/clairvoyance-player-core) to your specifications.\n\n---",
+          "text": "1 minute ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** once per hour\n\n---\n\n**Effect** The *crystal ball* casts [Clairvoyance](/spell/clairvoyance-player-core) to your specifications.\n\n---",
           "effect": "The *crystal ball* casts [Clairvoyance](/spell/clairvoyance-player-core) to your specifications.\n\n---",
-          "description": "1 minute (concentrate, manipulate)\n\n**Frequency** once per hour\n\n---"
+          "description": "1 minute ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** once per hour\n\n---"
         },
         {
           "name": "Scrying",
-          "text": "10 minutes (concentrate, manipulate)\n\n**Frequency** twice per day\n\n---\n\n**Effect** The *crystal ball* casts a Will DC 36 [Scrying](/spell/scrying-player-core) spell to your specifications, with the benefits of [See The Unseen](/spell/see-the-unseen-player-core) on the target.",
+          "text": "10 minutes ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** twice per day\n\n---\n\n**Effect** The *crystal ball* casts a Will DC 36 [Scrying](/spell/scrying-player-core) spell to your specifications, with the benefits of [See The Unseen](/spell/see-the-unseen-player-core) on the target.",
           "effect": "The *crystal ball* casts a Will DC 36 [Scrying](/spell/scrying-player-core) spell to your specifications, with the benefits of [See The Unseen](/spell/see-the-unseen-player-core) on the target.",
-          "description": "10 minutes (concentrate, manipulate)\n\n**Frequency** twice per day\n\n---"
+          "description": "10 minutes ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** twice per day\n\n---"
         }
       ]
     },
@@ -9373,7 +9373,7 @@
     "systemVersion": "1.2.10",
     "name": "Decaying",
     "slug": "decaying-gm-core",
-    "descr": "Eerie waves of purplish energy dance across the surface of a weapon etched with this rune. When you hit with the weapon, add 1d4 void damage to the damage dealt. In addition, on a critical hit, the target takes 2d4 persistent void damage; if the target has a shield raised, the shield takes the same amount of persistent damage (its wielder rolls the flat check to see if the persistent damage ends, or the GM rolls if the shield is no longer in someone's possession). Unlike normal void damage, the void damage from a *decaying* rune damages objects, constructs, and the like by eroding them away.",
+    "descr": "Eerie waves of purplish energy dance across the surface of a weapon etched with this rune. When you hit with the weapon, add 1d4 void damage to the damage dealt. In addition, on a critical hit, the target takes 2d4 [persistent void damage](/condition/persistent-damage-player-core); if the target has a shield raised, the shield takes the same amount of persistent damage (its wielder rolls the flat check to see if the persistent damage ends, or the GM rolls if the shield is no longer in someone's possession). Unlike normal void damage, the void damage from a *decaying* rune damages objects, constructs, and the like by eroding them away.",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -9423,7 +9423,7 @@
     "systemVersion": "1.2.10",
     "name": "Decaying (Greater)",
     "slug": "decaying-greater-gm-core",
-    "descr": "Eerie waves of purplish energy dance across the surface of a weapon etched with this rune. When you hit with the weapon, add 1d4 void damage to the damage dealt. In addition, on a critical hit, the target takes 4d4 persistent void damage; if the target has a shield raised, the shield takes the same amount of persistent damage (its wielder rolls the flat check to see if the persistent damage ends, or the GM rolls if the shield is no longer in someone's possession). Unlike normal void damage, the void damage from a *[decaying](/item/decaying-gm-core)* rune damages objects, constructs, and the like by eroding them away.\n\nThe void damage dealt by this weapon ignores the target's void resistance or immunity.",
+    "descr": "Eerie waves of purplish energy dance across the surface of a weapon etched with this rune. When you hit with the weapon, add 1d4 void damage to the damage dealt. In addition, on a critical hit, the target takes 4d4 [persistent void damage](/condition/persistent-damage-player-core); if the target has a shield raised, the shield takes the same amount of persistent damage (its wielder rolls the flat check to see if the persistent damage ends, or the GM rolls if the shield is no longer in someone's possession). Unlike normal void damage, the void damage from a *[decaying](/item/decaying-gm-core)* rune damages objects, constructs, and the like by eroding them away.\n\nThe void damage dealt by this weapon ignores the target's void resistance or immunity.",
     "data": {
       "level": 15,
       "rarity": "common",
@@ -9597,7 +9597,7 @@
     "systemVersion": "1.2.10",
     "name": "Devoted Vestments",
     "slug": "devoted-vestments-gm-core",
-    "descr": "These vestments are made of panels showing various scenes from the legends of a particular deity. It serves as a religious symbol of that deity, and you gain a +2 item bonus to Religion checks. When you cast *harm* or *heal*, healing granted to followers of that deity is increased by the rank of the spell.",
+    "descr": "These vestments are made of panels showing various scenes from the legends of a particular deity. It serves as a religious symbol of that deity, and you gain a +2 item bonus to Religion checks. When you cast *[harm](/spell/harm-player-core)* or *[heal](/spell/heal-player-core)*, healing granted to followers of that deity is increased by the rank of the spell.",
     "data": {
       "level": 11,
       "rarity": "common",
@@ -9836,7 +9836,7 @@
     "systemVersion": "1.2.10",
     "name": "Dispelling Sliver",
     "slug": "dispelling-sliver-gm-core",
-    "descr": "---\n\nMade from a treated sliver of cold iron, this talisman allows you to counteract magical effects. When you activate the *dispelling sliver*, it attempts to counteract a single spell active on the target (counteract modifier +29), with the effects of an 8th-rank [Dispel Magic](/spell/dispel-magic-player-core) spell. If you activate the talisman on a successful Dispelling Slice, the talisman attempts to counteract all spells active on the target, in addition to your attempt from Dispelling Slice.",
+    "descr": "---\n\nMade from a treated sliver of cold iron, this talisman allows you to counteract magical effects. When you activate the *dispelling sliver*, it attempts to counteract a single spell active on the target (counteract modifier +29), with the effects of an 8th-rank [Dispel Magic](/spell/dispel-magic-player-core) spell. If you activate the talisman on a successful [Dispelling Slice](/feat/dispelling-slice-player-core), the talisman attempts to counteract all spells active on the target, in addition to your attempt from Dispelling Slice.",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -10565,7 +10565,7 @@
     "systemVersion": "1.2.10",
     "name": "Dread Blindfold",
     "slug": "dread-blindfold-gm-core",
-    "descr": "When tied over your eyes, this ragged strip of black linen gives you a +3 item bonus to Intimidation checks and darkvision. You can see through the blindfold, but only using darkvision.\n\nThe first time a particular creature sees you in a day, it must succeed at a Will DC 37 save or be [Frightened 1](/condition/frightened-player-core). This is an emotion, fear, and mental effect, and your allies become immune to it after about a week.\n\n---",
+    "descr": "When tied over your eyes, this ragged strip of black linen gives you a +3 item bonus to Intimidation checks and darkvision. You can see through the blindfold, but only using darkvision.\n\nThe first time a particular creature sees you in a day, it must succeed at a Will DC 37 save or be [Frightened 1](/condition/frightened-player-core). This is an [emotion](/trait/emotion), [fear](/trait/fear), and [mental](/trait/mental) effect, and your allies become immune to it after about a week.\n\n---",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -11157,7 +11157,7 @@
     "systemVersion": "1.2.10",
     "name": "Electric Eelskin",
     "slug": "electric-eelskin-gm-core",
-    "descr": "Shining, slippery eelskin covers the plates of this +1 *resilient greater slick leather armor*. The armor gives you the ability to breathe water and grants you a +2 item bonus to Athletics checks to Swim and Stealth checks you attempt in the water.\n\n---",
+    "descr": "Shining, slippery eelskin covers the plates of this +1 *[resilient](/item/resilient-gm-core) greater slick [leather armor](/item/leather-armor-player-core)*. The armor gives you the ability to breathe water and grants you a +2 item bonus to [Athletics](/rule/athletics-skill-player-core) checks to [Swim](/action/swim-player-core) and [Stealth](/rule/stealth-skill-player-core) checks you attempt in the water.\n\n---",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -11193,8 +11193,8 @@
             "manipulate"
           ],
           "name": "Unleash Charge",
-          "text": "**Frequency** once per hour\n\n---\n\n**Effect** You cast a 2nd-rank Thunderstrike with a basic Reflex DC 29.\n\n---",
-          "effect": "You cast a 2nd-rank Thunderstrike with a basic Reflex DC 29.\n\n---",
+          "text": "**Frequency** once per hour\n\n---\n\n**Effect** You cast a 2nd-rank [Thunderstrike](/spell/thunderstrike-player-core) with a basic Reflex DC 29.\n\n---",
+          "effect": "You cast a 2nd-rank [Thunderstrike](/spell/thunderstrike-player-core) with a basic Reflex DC 29.\n\n---",
           "description": "**Frequency** once per hour\n\n---"
         }
       ],
@@ -11685,7 +11685,7 @@
         "flexible"
       ],
       "category": "armor",
-      "price": "16800 gp",
+      "price": "52,000 gp",
       "usage": "",
       "bulk": "L",
       "ac": 2,
@@ -11737,7 +11737,7 @@
         "flexible"
       ],
       "category": "armor",
-      "price": "740 gp",
+      "price": "2,500 gp",
       "usage": "",
       "bulk": "L",
       "ac": 2,
@@ -13014,7 +13014,7 @@
     "systemVersion": "1.2.10",
     "name": "Energy-Resistant",
     "slug": "energy-resistant-gm-core",
-    "descr": "These symbols convey protective forces from the Elemental Planes. You gain resistance 5 to acid, cold, electricity, or fire. The crafter chooses the damage type when creating the rune. Multiple *energy-resistant* runes can be etched onto a suit of armor; rather than using only the strongest effect, each must provide resistance to a different damage type. For instance, a *+2 acid-resistant greater fire-resistant breastplate* would give you acid resistance 5 and fire resistance 10.",
+    "descr": "These symbols convey protective forces from the Elemental Planes. You gain resistance 5 to [acid](/trait/acid), [cold](/trait/cold), [electricity](/trait/electricity), or [fire](/trait/fire). The crafter chooses the damage type when creating the rune. Multiple *energy-resistant* runes can be etched onto a suit of armor; rather than using only the strongest effect, each must provide resistance to a different damage type. For instance, a *+2 acid-resistant greater fire-resistant breastplate* would give you acid resistance 5 and fire resistance 10.",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -13058,7 +13058,7 @@
     "systemVersion": "1.2.10",
     "name": "Energy-Resistant (Greater)",
     "slug": "energy-resistant-greater-gm-core",
-    "descr": "These symbols convey protective forces from the Elemental Planes. You gain resistance 10 to acid, cold, electricity, or fire. The crafter chooses the damage type when creating the rune. Multiple *[energy-resistant](/item/energy-resistant-gm-core)* runes can be etched onto a suit of armor; rather than using only the strongest effect, each must provide resistance to a different damage type. For instance, a *+2 acid-resistant greater fire-resistant breastplate* would give you acid resistance 5 and fire resistance 10.",
+    "descr": "These symbols convey protective forces from the Elemental Planes. You gain resistance 10 to [acid](/trait/acid), [cold](/trait/cold), [electricity](/trait/electricity), or [fire](/trait/fire). The crafter chooses the damage type when creating the rune. Multiple *[energy-resistant](/item/energy-resistant-gm-core)* runes can be etched onto a suit of armor; rather than using only the strongest effect, each must provide resistance to a different damage type. For instance, a *+2 acid-resistant greater fire-resistant breastplate* would give you acid resistance 5 and fire resistance 10.",
     "data": {
       "level": 12,
       "rarity": "common",
@@ -13404,7 +13404,7 @@
     "systemVersion": "1.2.10",
     "name": "Eternal Eruption",
     "slug": "eternal-eruption-gm-core",
-    "descr": "Resembling *frozen lava*, an eternal eruption is made with the same type of time magic, but is built to loop through time, reforming itself after it's used. Determining the difference between the two requires a close examination to see a faint, repeating pattern of red runes.",
+    "descr": "Resembling *[frozen lava](/item/frozen-lava-gm-core)*, an eternal eruption is made with the same type of time magic, but is built to loop through time, reforming itself after it's used. Determining the difference between the two requires a close examination to see a faint, repeating pattern of red runes.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -13467,7 +13467,7 @@
     "systemVersion": "1.2.10",
     "name": "Eternal Eruption of Ka",
     "slug": "eternal-eruption-of-ka-gm-core",
-    "descr": "Resembling *frozen lava*, an eternal eruption is made with the same type of time magic, but is built to loop through time, reforming itself after it's used. Determining the difference between the two requires a close examination to see a faint, repeating pattern of red runes.",
+    "descr": "Resembling *[frozen lava](/item/frozen-lava-gm-core)*, an eternal eruption is made with the same type of time magic, but is built to loop through time, reforming itself after it's used. Determining the difference between the two requires a close examination to see a faint, repeating pattern of red runes.",
     "data": {
       "level": 15,
       "rarity": "common",
@@ -13530,7 +13530,7 @@
     "systemVersion": "1.2.10",
     "name": "Everlight Crystal",
     "slug": "everlight-crystal-gm-core",
-    "descr": "An *everlight* crystal is one of the most common applications of permanent magic. This stone or gem sheds magical bright light constantly in a 20-foot radius (and dim light for the next 20 feet). The light requires no oxygen, generates no heat, and can't be extinguished, though the crystal can be covered.",
+    "descr": "An *everlight* crystal is one of the most common applications of permanent magic. This stone or gem sheds magical [bright light](/rule/bright-light-rules-2402) constantly in a 20-foot radius (and [dim light](/rule/dim-light-rules-2403) for the next 20 feet). The light requires no oxygen, generates no heat, and can't be extinguished, though the crystal can be covered.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -13605,9 +13605,9 @@
       "activations": [
         {
           "name": "Unroll",
-          "text": "(10 minutes) (manipulate)\n\n**Frequency** once per day\n\n---\n\n**Effect** The rolled-up tent expands into a spacious yurt complete with a fire pit, 10 bedrolls, various cooking utensils, and basic food and water.\n\nThe yurt can house and feed you and up to nine other Medium creatures that eat roughly as much as a human does; they need not attempt a Survival check to Subsist when you use the yurt. Fires and light inside the yurt do not extend illumination into the area surrounding the yurt, making it harder to spot from a distance.\n\nA large loop of red cloth hangs from one wall. If this loop is pulled, which takes an [Interact](/action/interact-player-core) action, the entire yurt immediately folds back up into its deactivated form, ready for further travel.",
+          "text": "(10 minutes) ([manipulate](/trait/manipulate))\n\n**Frequency** once per day\n\n---\n\n**Effect** The rolled-up tent expands into a spacious yurt complete with a fire pit, 10 bedrolls, various cooking utensils, and basic food and water.\n\nThe yurt can house and feed you and up to nine other Medium creatures that eat roughly as much as a human does; they need not attempt a Survival check to Subsist when you use the yurt. Fires and light inside the yurt do not extend illumination into the area surrounding the yurt, making it harder to spot from a distance.\n\nA large loop of red cloth hangs from one wall. If this loop is pulled, which takes an [Interact](/action/interact-player-core) action, the entire yurt immediately folds back up into its deactivated form, ready for further travel.",
           "effect": "The rolled-up tent expands into a spacious yurt complete with a fire pit, 10 bedrolls, various cooking utensils, and basic food and water.\n\nThe yurt can house and feed you and up to nine other Medium creatures that eat roughly as much as a human does; they need not attempt a Survival check to Subsist when you use the yurt. Fires and light inside the yurt do not extend illumination into the area surrounding the yurt, making it harder to spot from a distance.\n\nA large loop of red cloth hangs from one wall. If this loop is pulled, which takes an [Interact](/action/interact-player-core) action, the entire yurt immediately folds back up into its deactivated form, ready for further travel.",
-          "description": "(10 minutes) (manipulate)\n\n**Frequency** once per day\n\n---"
+          "description": "(10 minutes) ([manipulate](/trait/manipulate))\n\n**Frequency** once per day\n\n---"
         }
       ]
     },
@@ -14028,7 +14028,7 @@
         }
       ],
       "activation": {
-        "actions": "reaction",
+        "actions": "free",
         "traits": [
           "concentrate"
         ],
@@ -14368,7 +14368,7 @@
     "systemVersion": "1.2.10",
     "name": "Fighter's Fork",
     "slug": "fighter-s-fork-gm-core",
-    "descr": "This *+1 trident*, usually engraved with a decorative pattern resembling fish scales, is a common weapon among warriors of aquatic ancestries.\n\n---",
+    "descr": "This *+1 [trident](/item/trident-player-core)*, usually engraved with a decorative pattern resembling fish scales, is a common weapon among warriors of aquatic ancestries.\n\n---",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -14400,7 +14400,7 @@
         {
           "actions": "one",
           "name": "Fluid Length",
-          "text": "manipulate\n\n**Effect** You extend or shorten the trident's haft. When extended, the trident requires two hands to wield and gains the [reach](/trait/reach) trait, but loses the trident's normal [thrown](/trait/thrown) trait.",
+          "text": "[manipulate](/trait/manipulate)\n\n**Effect** You extend or shorten the trident's haft. When extended, the trident requires two hands to wield and gains the [reach](/trait/reach) trait, but loses the trident's normal [thrown](/trait/thrown) trait.",
           "effect": "You extend or shorten the trident's haft. When extended, the trident requires two hands to wield and gains the [reach](/trait/reach) trait, but loses the trident's normal [thrown](/trait/thrown) trait.",
           "description": "manipulate"
         }
@@ -14469,7 +14469,7 @@
     "systemVersion": "1.2.10",
     "name": "Flaming",
     "slug": "flaming-gm-core",
-    "descr": "A weapon with this rune is empowered by flickering flame. The weapon deals an additional 1d6 fire damage on a successful Strike, plus 1d10 persistent fire damage on a critical hit.",
+    "descr": "A weapon with this rune is empowered by flickering flame. The weapon deals an additional 1d6 fire damage on a successful Strike, plus 1d10 [persistent fire damage](/condition/persistent-damage-player-core) on a critical hit.",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -14519,7 +14519,7 @@
     "systemVersion": "1.2.10",
     "name": "Flaming (Greater)",
     "slug": "flaming-greater-gm-core",
-    "descr": "A weapon with this rune is empowered by flickering flame. The weapon deals an additional 1d6 fire damage on a successful Strike, plus 2d10 persistent fire damage on a critical hit.\n\nFire damage dealt by this weapon (including the persistent fire damage) ignores the target's fire resistance.",
+    "descr": "A weapon with this rune is empowered by flickering flame. The weapon deals an additional 1d6 fire damage on a successful Strike, plus 2d10 [persistent fire damage](/condition/persistent-damage-player-core) on a critical hit.\n\nFire damage dealt by this weapon (including the persistent fire damage) ignores the target's fire resistance.",
     "data": {
       "level": 15,
       "rarity": "common",
@@ -14819,7 +14819,7 @@
     "systemVersion": "1.2.10",
     "name": "Fluid Form Staff (Major)",
     "slug": "fluid-form-staff-major-gm-core",
-    "descr": "A glass orb atop this metal staff contains fine sand. While wielding the staff, you gain a +2 circumstance bonus to Perception checks to identify morph and polymorph magic.\n\n---\n\n**Effect** You expend a number of charges from the staff to cast a spell from its list.\n\n**1st** [Pest Form](/spell/pest-form-player-core)\n**2nd** [Animal Form](/spell/animal-form-player-core), [Enlarge](/spell/enlarge-player-core), [Shrink](/spell/shrink-player-core)\n**3rd** [Feet To Fins](/spell/feet-to-fins-player-core), [Insect Form](/spell/insect-form-player-core)\n**4th** [Aerial Form](/spell/aerial-form-player-core), Animal Form, [Dinosaur Form](/spell/dinosaur-form-player-core)\n**5th** Animal Form, Insect Form\n**6th** [Cursed Metamorphosis](/spell/cursed-metamorphosis-player-core), [Dragon Form](/spell/dragon-form-player-core), Plant Form",
+    "descr": "A glass orb atop this metal staff contains fine sand. While wielding the staff, you gain a +2 circumstance bonus to Perception checks to identify morph and polymorph magic.\n\n---\n\n**Effect** You expend a number of charges from the staff to cast a spell from its list.\n\n**1st** [Pest Form](/spell/pest-form-player-core)\n**2nd** [Animal Form](/spell/animal-form-player-core), [Enlarge](/spell/enlarge-player-core), [Shrink](/spell/shrink-player-core)\n**3rd** [Feet To Fins](/spell/feet-to-fins-player-core), [Insect Form](/spell/insect-form-player-core)\n**4th** [Aerial Form](/spell/aerial-form-player-core), Animal Form, [Dinosaur Form](/spell/dinosaur-form-player-core)\n**5th** Animal Form, Insect Form\n**6th** [Cursed Metamorphosis](/spell/cursed-metamorphosis-player-core), [Dragon Form](/spell/dragon-form-player-core), [Plant Form](/spell/plant-form-player-core)",
     "data": {
       "level": 14,
       "rarity": "common",
@@ -15484,7 +15484,7 @@
     "systemVersion": "1.2.10",
     "name": "Genius Diadem",
     "slug": "genius-diadem-gm-core",
-    "descr": "**Perception** +22; precise vision 30 feet, imprecise hearing 30 feet, constant *detect magic*\n\n**Communication** speech (Common, Draconic, and eight other [common](/language/common) languages)\n\n**Skills** Arcana +34, seven Lore skills +28, Occultism +28, Society +28\n\n**Int** +8, **Wis** +0, **Cha** +4\n\n**Will** +24\n\n---\n\nThe *genius diadem* is a *[Crown Of Intellect](/item/crown-of-intellect-gm-core)* that typically acts like an arrogant professor or mentor, often boasting that it is a certified greater intellect and far superior to your own intelligence, even after the benefits the diadem grants you. The *genius diadem* encourages you to learn things for yourself rather than actually attempting to Recall Knowledge for you, though you or your allies might be able to play on its arrogance using Deception to trick it into doing so. In addition to allowing you to activate it, the diadem can use the Search Your Mind activation with its own actions, though if it does so, the diadem gains the benefits instead of you. Only the diadem can use the following activation.",
+    "descr": "**Perception** +22; precise vision 30 feet, imprecise hearing 30 feet, constant *[detect magic](/spell/detect-magic-player-core)*\n\n**Communication** speech (Common, [Draconic](/language/draconic), and eight other [common](/language/common) languages)\n\n**Skills** [Arcana](/rule/arcana-skill-player-core) +34, seven [Lore](/rule/lore-skill-player-core) skills +28, [Occultism](/rule/occultism-skill-player-core) +28, [Society](/rule/society-skill-player-core) +28\n\n**Int** +8, **Wis** +0, **Cha** +4\n\n**Will** +24\n\n---\n\nThe *genius diadem* is a *[Crown Of Intellect](/item/crown-of-intellect-gm-core)* that typically acts like an arrogant professor or mentor, often boasting that it is a certified greater intellect and far superior to your own intelligence, even after the benefits the diadem grants you. The *genius diadem* encourages you to learn things for yourself rather than actually attempting to [Recall Knowledge](/action/recall-knowledge-player-core) for you, though you or your allies might be able to play on its arrogance using [Deception](/rule/deception-skill-player-core) to trick it into doing so. In addition to allowing you to activate it, the diadem can use the Search Your Mind activation with its own actions, though if it does so, the diadem gains the benefits instead of you. Only the diadem can use the following activation.",
     "data": {
       "level": 18,
       "rarity": "rare",
@@ -15553,7 +15553,7 @@
     "systemVersion": "1.2.10",
     "name": "Ghost Ammunition",
     "slug": "ghost-ammunition-gm-core",
-    "descr": "**Ammunition** any\n\n*Ghost ammunition* is cool to the touch. This ammunition has the benefits of the *Ghost Touch* property rune and can fly through any obstacle except those that can block incorporeal creatures or effects. Though the ammunition penetrates barriers and ignores all cover, the target still benefits from the flat check from being concealed or hidden. You still can't target an [undetected](/condition/undetected-player-core) creature without guessing.\n\nAfter it is launched, the ammunition vanishes into mist. However, in the dead of the night 1d4 days later, it reappears in the last quiver or other container it was taken from.",
+    "descr": "**Ammunition** any\n\n*Ghost ammunition* is cool to the touch. This ammunition has the benefits of the *Ghost Touch* property rune and can fly through any obstacle except those that can block incorporeal creatures or effects. Though the ammunition penetrates barriers and ignores all cover, the target still benefits from the flat check from being [concealed](/condition/concealed-player-core) or [hidden](/condition/hidden-player-core). You still can't target an [undetected](/condition/undetected-player-core) creature without guessing.\n\nAfter it is launched, the ammunition vanishes into mist. However, in the dead of the night 1d4 days later, it reappears in the last quiver or other container it was taken from.",
     "data": {
       "level": 14,
       "rarity": "common",
@@ -15666,7 +15666,7 @@
     "systemVersion": "1.2.10",
     "name": "Ghost Touch",
     "slug": "ghost-touch-gm-core",
-    "descr": "A weapon etched with this rune can harm creatures without physical form. A *ghost touch* weapon is particularly effective against incorporeal creatures, which almost always have a specific vulnerability to *ghost touch* weapons.\n\nIncorporeal creatures can touch, hold, and wield *ghost touch* weapons (unlike most physical objects).",
+    "descr": "A weapon etched with this rune can harm creatures without physical form. A *ghost touch* weapon is particularly effective against [incorporeal](/trait/incorporeal) creatures, which almost always have a specific vulnerability to *ghost touch* weapons.\n\nIncorporeal creatures can touch, hold, and wield *ghost touch* weapons (unlike most physical objects).",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -15782,7 +15782,7 @@
     "systemVersion": "1.2.10",
     "name": "Gloom Blade",
     "slug": "gloom-blade-gm-core",
-    "descr": "As black as coal, this blade grows more potent in darkness. While in bright light, it functions as a *+1 shortsword* and doesn't appear to radiate a magic aura to [Detect Magic](/spell/detect-magic-player-core) or similar spells unless the spells are 4th rank or higher.\n\nIn dim light or darkness, the *gloom blade* becomes a *+2 striking shortsword*. Whenever you use the *gloom blade* to attack a creature you're undetected by, you deal 1d6 additional precision damage.\n\nTo upgrade the *gloom blade's* fundamental runes, start with the base *+1 shortsword*, but if you improve it beyond a *+2 striking shortsword*, the runes apply in dim light or darkness as well.",
+    "descr": "As black as coal, this blade grows more potent in darkness. While in bright light, it functions as a *+1 [shortsword](/item/shortsword-player-core)* and doesn't appear to radiate a magic aura to [Detect Magic](/spell/detect-magic-player-core) or similar spells unless the spells are 4th rank or higher.\n\nIn dim light or darkness, the *gloom blade* becomes a *+2 striking shortsword*. Whenever you use the *gloom blade* to attack a creature you're undetected by, you deal 1d6 additional precision damage.\n\nTo upgrade the *gloom blade's* fundamental runes, start with the base *+1 shortsword*, but if you improve it beyond a *+2 striking shortsword*, the runes apply in dim light or darkness as well.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -16618,7 +16618,7 @@
     "systemVersion": "1.2.10",
     "name": "Grim Trophy",
     "slug": "grim-trophy-gm-core",
-    "descr": "---\n\nThis talisman comes in many forms, most often a severed piece of a humanoid creature displayed in some gruesome manner. When you activate the trophy, make an Intimidation check to [Demoralize](/action/demoralize-player-core) up to two targets, comparing your Intimidation check result to both of their DCs.",
+    "descr": "---\n\nThis talisman comes in many forms, most often a severed piece of a humanoid creature displayed in some gruesome manner. When you activate the trophy, make an [Intimidation](/rule/intimidation-skill-player-core) check to [Demoralize](/action/demoralize-player-core) up to two targets, comparing your Intimidation check result to both of their DCs.",
     "data": {
       "level": 7,
       "rarity": "common",
@@ -16681,7 +16681,7 @@
     "systemVersion": "1.2.10",
     "name": "Grim Trophy (Greater)",
     "slug": "grim-trophy-greater-gm-core",
-    "descr": "---\n\nThis talisman comes in many forms, most often a severed piece of a humanoid creature displayed in some gruesome manner. When you activate the trophy, make an Intimidation check to [Demoralize](/action/demoralize-player-core) up to three targets, comparing your Intimidation check result to all three of their DCs.",
+    "descr": "---\n\nThis talisman comes in many forms, most often a severed piece of a humanoid creature displayed in some gruesome manner. When you activate the trophy, make an [Intimidation](/rule/intimidation-skill-player-core) check to [Demoralize](/action/demoralize-player-core) up to three targets, comparing your Intimidation check result to all three of their DCs.",
     "data": {
       "level": 11,
       "rarity": "common",
@@ -17695,8 +17695,8 @@
             "manipulate"
           ],
           "name": "Sacred Seeds",
-          "text": "**Frequency** once per day\n\n**Effect** You fill the horn with sacred seeds and then scatter them around you with a twist of your wrist. The horn grants you and your allies in a 30-foot emanation the *ghost touch* property rune on all of your weapon and unarmed Strikes for 1 minute.\n\nEffect: Horn Of Exorcism (Sacred Seeds)",
-          "effect": "You fill the horn with sacred seeds and then scatter them around you with a twist of your wrist. The horn grants you and your allies in a 30-foot emanation the *ghost touch* property rune on all of your weapon and unarmed Strikes for 1 minute.\n\nEffect: Horn Of Exorcism (Sacred Seeds)",
+          "text": "**Frequency** once per day\n\n**Effect** You fill the horn with sacred seeds and then scatter them around you with a twist of your wrist. The horn grants you and your allies in a 30-foot emanation the *[ghost touch](/item/ghost-touch-gm-core)* property rune on all of your weapon and unarmed Strikes for 1 minute.\n\nEffect: Horn Of Exorcism (Sacred Seeds)",
+          "effect": "You fill the horn with sacred seeds and then scatter them around you with a twist of your wrist. The horn grants you and your allies in a 30-foot emanation the *[ghost touch](/item/ghost-touch-gm-core)* property rune on all of your weapon and unarmed Strikes for 1 minute.\n\nEffect: Horn Of Exorcism (Sacred Seeds)",
           "description": "**Frequency** once per day"
         }
       ]
@@ -17853,7 +17853,7 @@
     "systemVersion": "1.2.10",
     "name": "Hunter's Anthem",
     "slug": "hunter-s-anthem-gm-core",
-    "descr": "This *+2 striking longbow* is carefully handcrafted from a length of flexible green-tinted wood, etched in a variety of runic symbols, and strung with a dawnsilver bowstring. When you shoot the bow in rapid succession, the echoing chords generated by the bowstring form a haunting dirge that evokes the inevitable end of all things. If you have the Hunt Prey class feature, the weapon gains the *[Thundering](/item/thundering-gm-core)* rune on Strikes against your prey.\n\n---",
+    "descr": "This *+2 striking [longbow](/item/longbow-player-core)* is carefully handcrafted from a length of flexible green-tinted wood, etched in a variety of runic symbols, and strung with a dawnsilver bowstring. When you shoot the bow in rapid succession, the echoing chords generated by the bowstring form a haunting dirge that evokes the inevitable end of all things. If you have the Hunt Prey class feature, the weapon gains the *[Thundering](/item/thundering-gm-core)* rune on Strikes against your prey.\n\n---",
     "data": {
       "level": 11,
       "rarity": "common",
@@ -17886,8 +17886,8 @@
         {
           "actions": "two",
           "name": "Song of the Bow",
-          "text": "(concentration)\n\n**Frequency** once per day\n\n**Effect** You shoot an arrow thrumming with the song of the bow. Make a Strike with the bow that deals damage as normal. As long as the Strike isn't a critical failure, the arrow explodes in a 20-foot emanation around your target, dealing 5d10 sonic damage to creatures in the area, including the target, with a basic Fortitude DC 28. Any creature that critically fails is Deafened for 1 minute. If any creature in the area is Undetected or Unnoticed by you, you learn its location, making it Hidden to you instead.",
-          "effect": "You shoot an arrow thrumming with the song of the bow. Make a Strike with the bow that deals damage as normal. As long as the Strike isn't a critical failure, the arrow explodes in a 20-foot emanation around your target, dealing 5d10 sonic damage to creatures in the area, including the target, with a basic Fortitude DC 28. Any creature that critically fails is Deafened for 1 minute. If any creature in the area is Undetected or Unnoticed by you, you learn its location, making it Hidden to you instead.",
+          "text": "(concentration)\n\n**Frequency** once per day\n\n**Effect** You shoot an arrow thrumming with the song of the bow. Make a Strike with the bow that deals damage as normal. As long as the Strike isn't a critical failure, the arrow explodes in a 20-foot emanation around your target, dealing 5d10 sonic damage to creatures in the area, including the target, with a basic Fortitude DC 28. Any creature that critically fails is [Deafened](/condition/deafened-player-core) for 1 minute. If any creature in the area is [Undetected](/condition/undetected-player-core) or [Unnoticed](/condition/unnoticed-player-core) by you, you learn its location, making it [Hidden](/condition/hidden-player-core) to you instead.",
+          "effect": "You shoot an arrow thrumming with the song of the bow. Make a Strike with the bow that deals damage as normal. As long as the Strike isn't a critical failure, the arrow explodes in a 20-foot emanation around your target, dealing 5d10 sonic damage to creatures in the area, including the target, with a basic Fortitude DC 28. Any creature that critically fails is [Deafened](/condition/deafened-player-core) for 1 minute. If any creature in the area is [Undetected](/condition/undetected-player-core) or [Unnoticed](/condition/unnoticed-player-core) by you, you learn its location, making it [Hidden](/condition/hidden-player-core) to you instead.",
           "description": "(concentration)\n\n**Frequency** once per day"
         }
       ]
@@ -17919,7 +17919,7 @@
     "systemVersion": "1.2.10",
     "name": "Icicle",
     "slug": "icicle-gm-core",
-    "descr": "This *+2 greater striking greater frost longspear* appears to be a single continuous icicle stretching over 6 feet long. The icicle automatically extinguishes non-magical fires in a 20-foot emanation. While wielding it, you gain fire resistance 5.\n\n---",
+    "descr": "This *+2 greater striking greater frost [longspear](/item/longspear-player-core)* appears to be a single continuous icicle stretching over 6 feet long. The icicle automatically extinguishes non-magical fires in a 20-foot emanation. While wielding it, you gain fire resistance 5.\n\n---",
     "data": {
       "level": 16,
       "rarity": "common",
@@ -17965,8 +17965,8 @@
             "manipulate"
           ],
           "name": "Ice Spike",
-          "text": "**Frequency** once per day\n\n**Effect** The icicle grows rapidly, piercing creatures in a 30-foot line. Each creature in the area takes 11d6 cold damage with a Reflex DC 35. A creature that fails its save also takes 3d6 persistent bleed damage (double on a critical failure).",
-          "effect": "The icicle grows rapidly, piercing creatures in a 30-foot line. Each creature in the area takes 11d6 cold damage with a Reflex DC 35. A creature that fails its save also takes 3d6 persistent bleed damage (double on a critical failure).",
+          "text": "**Frequency** once per day\n\n**Effect** The icicle grows rapidly, piercing creatures in a 30-foot line. Each creature in the area takes 11d6 cold damage with a Reflex DC 35. A creature that fails its save also takes 3d6 [persistent bleed damage](/condition/persistent-damage-player-core) (double on a critical failure).",
+          "effect": "The icicle grows rapidly, piercing creatures in a 30-foot line. Each creature in the area takes 11d6 cold damage with a Reflex DC 35. A creature that fails its save also takes 3d6 [persistent bleed damage](/condition/persistent-damage-player-core) (double on a critical failure).",
           "description": "**Frequency** once per day"
         }
       ]
@@ -18070,7 +18070,7 @@
     "systemVersion": "1.2.10",
     "name": "Impenetrable Scale",
     "slug": "impenetrable-scale-gm-core",
-    "descr": "Made of overlapping, lustrous black scales of standard-grade adamantine, this +2 *greater resilient [Fortification](/item/fortification-gm-core) adamantine scale mail* seems to momentarily thicken at the point of impact when hit.\n\nWhenever the armor's *fortification* rune successfully turns a significant foe's critical hit into a normal hit, one of the scales on the armor turns violet. You gain resistance to physical damage equal to the number of violet scales, to a maximum of 8.\n\nAt dawn each day, all the violet scales return to normal.\n\n---",
+    "descr": "Made of overlapping, lustrous black scales of standard-grade adamantine, this +2 *greater resilient [Fortification](/item/fortification-gm-core) adamantine [scale mail](/item/scale-mail-player-core)* seems to momentarily thicken at the point of impact when hit.\n\nWhenever the armor's *fortification* rune successfully turns a significant foe's critical hit into a normal hit, one of the scales on the armor turns violet. You gain resistance to physical damage equal to the number of violet scales, to a maximum of 8.\n\nAt dawn each day, all the violet scales return to normal.\n\n---",
     "data": {
       "level": 17,
       "rarity": "uncommon",
@@ -18176,7 +18176,7 @@
     "systemVersion": "1.2.10",
     "name": "Inexplicable Apparatus",
     "slug": "inexplicable-apparatus-gm-core",
-    "descr": "This strange and intricate harness fits snugly to the torso. Once you invest the apparatus, numerous artificial limbs with various tools, clamps, and lenses whirl into action, following your mental commands effortlessly.\n\nWhen using this apparatus, you gain a +3 item bonus to Crafting checks to Craft, Earn Income, and Repair, and you reduce the minimum time required to Craft an item to 1 day.\n\nIf you succeed at your Crafting check and spend more downtime to continue work on the item after the minimum number of days, each day you spend reduces the remaining raw material cost by an amount based on your level + 1 and your proficiency rank in Crafting; on a critical success, each day reduces the remaining raw material cost by an amount based on your level + 2 and your proficiency rank. If you are 20th level, on a critical success your progress is 50 gp, 100 gp, 200 gp, or 350 gp for trained, expert, master, or legendary proficiency, respectively.",
+    "descr": "This strange and intricate harness fits snugly to the torso. Once you invest the apparatus, numerous artificial limbs with various tools, clamps, and lenses whirl into action, following your mental commands effortlessly.\n\nWhen using this apparatus, you gain a +3 item bonus to Crafting checks to [Craft](/action/craft-player-core), [Earn Income](/action/earn-income-player-core), and [Repair](/action/repair-player-core), and you reduce the minimum time required to Craft an item to 1 day.\n\nIf you succeed at your Crafting check and spend more downtime to continue work on the item after the minimum number of days, each day you spend reduces the remaining raw material cost by an amount based on your level + 1 and your proficiency rank in Crafting; on a critical success, each day reduces the remaining raw material cost by an amount based on your level + 2 and your proficiency rank. If you are 20th level, on a critical success your progress is 50 gp, 100 gp, 200 gp, or 350 gp for trained, expert, master, or legendary proficiency, respectively.",
     "data": {
       "level": 18,
       "rarity": "common",
@@ -18578,7 +18578,7 @@
     "systemVersion": "1.2.10",
     "name": "Iron Cube",
     "slug": "iron-cube-gm-core",
-    "descr": "---\n\nThis cube of blackened iron is affixed to a weapon with an iron chain. When you activate the cube, make a melee Strike. If it hits and deals damage, you can attempt an Athletics check to [Trip](/action/trip-player-core) the creature you hit. If this knocks the target [Prone](/condition/prone-player-core), the target takes 2d6 bludgeoning damage from the force of the impact. If you're wielding a two-handed melee weapon, you can ignore Trip's requirement that you have a free hand. Both attacks count toward your multiple attack penalty, but the penalty doesn't increase until after you've made both of them.\n\nIf you have the [Slam Down](/feat/slam-down-player-core) feat, ignore the normal size restrictions for the trip and increase the damage dice if you knock the target prone to the damage die of your weapon if it's higher than d6.",
+    "descr": "---\n\nThis cube of blackened iron is affixed to a weapon with an iron chain. When you activate the cube, make a melee Strike. If it hits and deals damage, you can attempt an [Athletics](/rule/athletics-skill-player-core) check to [Trip](/action/trip-player-core) the creature you hit. If this knocks the target [Prone](/condition/prone-player-core), the target takes 2d6 bludgeoning damage from the force of the impact. If you're wielding a two-handed melee weapon, you can ignore Trip's requirement that you have a free hand. Both attacks count toward your multiple attack penalty, but the penalty doesn't increase until after you've made both of them.\n\nIf you have the [Slam Down](/feat/slam-down-player-core) feat, ignore the normal size restrictions for the trip and increase the damage dice if you knock the target prone to the damage die of your weapon if it's higher than d6.",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -18776,7 +18776,7 @@
     "systemVersion": "1.2.10",
     "name": "Jade Cat",
     "slug": "jade-cat-gm-core",
-    "descr": "---\n\nA thumb-sized feline carved of rare stone, the *jade cat* is typically worn as a pendant upon a suit of armor. For 1 minute after you activate the cat, you treat all falls as 20 feet shorter, you are not [Off Guard](/condition/off-guard-player-core) when you Balance, and narrow surfaces and uneven ground are not difficult terrain for you.",
+    "descr": "---\n\nA thumb-sized feline carved of rare stone, the *jade cat* is typically worn as a pendant upon a suit of armor. For 1 minute after you activate the cat, you treat all falls as 20 feet shorter, you are not [Off Guard](/condition/off-guard-player-core) when you [Balance](/action/balance-player-core), and narrow surfaces and uneven ground are not difficult terrain for you.",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -19207,7 +19207,7 @@
     "systemVersion": "1.2.10",
     "name": "Life-Saver Mail",
     "slug": "life-saver-mail-gm-core",
-    "descr": "This suit of *+2 resilient fortification splint mail* has a large, green gemstone inset in a prominent location. While wearing the armor, you feel at ease knowing the armor can protect you in even dire circumstances. The gemstone glows with life essence, casting green light as brightly as a torch. You can suppress or resume this light by using a single action, which has the [concentrate](/trait/concentrate) trait.\n\n---",
+    "descr": "This suit of *+2 [resilient](/item/resilient-gm-core) [fortification](/item/fortification-gm-core) [splint mail](/item/splint-mail-player-core)* has a large, green gemstone inset in a prominent location. While wearing the armor, you feel at ease knowing the armor can protect you in even dire circumstances. The gemstone glows with life essence, casting green light as brightly as a torch. You can suppress or resume this light by using a single action, which has the [concentrate](/trait/concentrate) trait.\n\n---",
     "data": {
       "level": 14,
       "rarity": "common",
@@ -19244,8 +19244,8 @@
         {
           "actions": "two",
           "name": "Shielding Light",
-          "text": "(concentration, manipulate)\n\n**Effect** You tap on the gemstone, producing a protective screen of green light. You cast a 5th-rank [Shield](/spell/shield-player-core) spell. As normal with the spell, you can't cast *shield* again (using this activation or other means) for 10 minutes if you use it to Shield Block.",
-          "effect": "You tap on the gemstone, producing a protective screen of green light. You cast a 5th-rank [Shield](/spell/shield-player-core) spell. As normal with the spell, you can't cast *shield* again (using this activation or other means) for 10 minutes if you use it to Shield Block.",
+          "text": "(concentration, [manipulate](/trait/manipulate))\n\n**Effect** You tap on the gemstone, producing a protective screen of green light. You cast a 5th-rank [Shield](/spell/shield-player-core) spell. As normal with the spell, you can't cast *shield* again (using this activation or other means) for 10 minutes if you use it to [Shield Block](/feat/shield-block-player-core).",
+          "effect": "You tap on the gemstone, producing a protective screen of green light. You cast a 5th-rank [Shield](/spell/shield-player-core) spell. As normal with the spell, you can't cast *shield* again (using this activation or other means) for 10 minutes if you use it to [Shield Block](/feat/shield-block-player-core).",
           "description": "(concentration, manipulate)"
         }
       ]
@@ -19276,7 +19276,7 @@
     "systemVersion": "1.2.10",
     "name": "Life-Saver Mail (Greater)",
     "slug": "life-saver-mail-greater-gm-core",
-    "descr": "This suit of *+3 greater resilient greater fortification splint mail* has a large, green gemstone inset in a prominent location. While wearing the armor, you feel at ease knowing the armor can protect you in even dire circumstances. The gemstone glows with life essence, casting green light as brightly as a torch. You can suppress or resume this light by using a single action, which has the [concentrate](/trait/concentrate) trait.\n\n---",
+    "descr": "This suit of *+3 greater resilient greater [fortification](/item/fortification-gm-core) [splint mail](/item/splint-mail-player-core)* has a large, green gemstone inset in a prominent location. While wearing the armor, you feel at ease knowing the armor can protect you in even dire circumstances. The gemstone glows with life essence, casting green light as brightly as a torch. You can suppress or resume this light by using a single action, which has the [concentrate](/trait/concentrate) trait.\n\n---",
     "data": {
       "level": 20,
       "rarity": "common",
@@ -19313,8 +19313,8 @@
         {
           "actions": "two",
           "name": "Shielding Light",
-          "text": "(concentration, manipulate)\n\n**Effect** You tap on the gemstone, producing a protective screen of green light. You cast a 9th-rank [Shield](/spell/shield-player-core) spell. As normal with the spell, you can't cast *shield* again (using this activation or other means) for 10 minutes if you use it to Shield Block.",
-          "effect": "You tap on the gemstone, producing a protective screen of green light. You cast a 9th-rank [Shield](/spell/shield-player-core) spell. As normal with the spell, you can't cast *shield* again (using this activation or other means) for 10 minutes if you use it to Shield Block.",
+          "text": "(concentration, [manipulate](/trait/manipulate))\n\n**Effect** You tap on the gemstone, producing a protective screen of green light. You cast a 9th-rank [Shield](/spell/shield-player-core) spell. As normal with the spell, you can't cast *shield* again (using this activation or other means) for 10 minutes if you use it to [Shield Block](/feat/shield-block-player-core).",
+          "effect": "You tap on the gemstone, producing a protective screen of green light. You cast a 9th-rank [Shield](/spell/shield-player-core) spell. As normal with the spell, you can't cast *shield* again (using this activation or other means) for 10 minutes if you use it to [Shield Block](/feat/shield-block-player-core).",
           "description": "(concentration, manipulate)"
         }
       ]
@@ -19443,7 +19443,7 @@
     "systemVersion": "1.2.10",
     "name": "Lion's Armor",
     "slug": "lion-s-armor-gm-core",
-    "descr": "Various parts of this +2 *resilient half plate* are forged into the shape of a lion's head. The golden lion heads grant you a commanding presence and seem to actively growl at your enemies, granting you a +2 item bonus to Intimidation.\n\nThe lions on the armor work in tandem with the lion on a *lion's shield*. If you critically hit with the *lion's shield* using Lion Bite, the lions on the armor roar in support of the shield, causing the target of the shield's Strike to become [Frightened 1](/condition/frightened-player-core).",
+    "descr": "Various parts of this +2 *[resilient](/item/resilient-gm-core) [half plate](/item/half-plate-player-core)* are forged into the shape of a lion's head. The golden lion heads grant you a commanding presence and seem to actively growl at your enemies, granting you a +2 item bonus to [Intimidation](/rule/intimidation-skill-player-core).\n\nThe lions on the armor work in tandem with the lion on a *[lion's shield](/item/lion-s-shield-gm-core)*. If you critically hit with the *lion's shield* using Lion Bite, the lions on the armor roar in support of the shield, causing the target of the shield's Strike to become [Frightened 1](/condition/frightened-player-core).",
     "data": {
       "level": 12,
       "rarity": "common",
@@ -19512,7 +19512,7 @@
     "systemVersion": "1.2.10",
     "name": "Lion's Armor (Greater)",
     "slug": "lion-s-armor-greater-gm-core",
-    "descr": "Various parts of this +3 *greater resilient half plate* are forged into the shape of a lion's head. The golden lion heads grant you a commanding presence and seem to actively growl at your enemies, granting you a +3 item bonus to Intimidation.\n\nThe lions on the armor work in tandem with the lion on a *lion's shield*. If you critically hit with the *lion's shield* using Lion Bite, the lions on the armor roar in support of the shield, causing the target of the shield's Strike to become [Frightened 1](/condition/frightened-player-core).",
+    "descr": "Various parts of this +3 *greater [resilient](/item/resilient-gm-core) [half plate](/item/half-plate-player-core)* are forged into the shape of a lion's head. The golden lion heads grant you a commanding presence and seem to actively growl at your enemies, granting you a +3 item bonus to [Intimidation](/rule/intimidation-skill-player-core).\n\nThe lions on the armor work in tandem with the lion on a *[lion's shield](/item/lion-s-shield-gm-core)*. If you critically hit with the *lion's shield* using Lion Bite, the lions on the armor roar in support of the shield, causing the target of the shield's Strike to become [Frightened 1](/condition/frightened-player-core).",
     "data": {
       "level": 19,
       "rarity": "common",
@@ -19581,7 +19581,7 @@
     "systemVersion": "1.2.10",
     "name": "Lion's Shield",
     "slug": "lion-s-shield-gm-core",
-    "descr": "This steel shield (Hardness 6, HP 36, BT 18) is forged into the shape of a roaring lion's head. The lion's head functions as *+1 striking shield boss* that can't be removed from the shield.\n\n---",
+    "descr": "This steel shield (Hardness 6, HP 36, BT 18) is forged into the shape of a roaring lion's head. The lion's head functions as *+1 striking [shield boss](/item/shield-boss-player-core)* that can't be removed from the shield.\n\n---",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -19853,8 +19853,8 @@
             "manipulate"
           ],
           "name": "Attract Projectile",
-          "text": "**Frequency** once per minute\n\n**Trigger** A ranged weapon Strike targets a creature within 15 feet of you when you have this shield raised, and the attacker hasn't yet rolled their attack\n\n---\n\n**Effect** The triggering Strike targets you instead of its normal target. If it hits, you gain the effects of the Shield Block reaction.",
-          "effect": "The triggering Strike targets you instead of its normal target. If it hits, you gain the effects of the Shield Block reaction.",
+          "text": "**Frequency** once per minute\n\n**Trigger** A ranged weapon Strike targets a creature within 15 feet of you when you have this shield raised, and the attacker hasn't yet rolled their attack\n\n---\n\n**Effect** The triggering Strike targets you instead of its normal target. If it hits, you gain the effects of the [Shield Block](/feat/shield-block-player-core) reaction.",
+          "effect": "The triggering Strike targets you instead of its normal target. If it hits, you gain the effects of the [Shield Block](/feat/shield-block-player-core) reaction.",
           "trigger": "A ranged weapon Strike targets a creature within 15 feet of you when you have this shield raised, and the attacker hasn't yet rolled their attack",
           "triggerBeforeDescription": false,
           "triggerParagraphBreak": true,
@@ -20901,7 +20901,7 @@
     "systemVersion": "1.2.10",
     "name": "Marvelous Medicines",
     "slug": "marvelous-medicines-gm-core",
-    "descr": "This healer's toolkit contains a seemingly endless supply of bandages, herbs, and healing items of impeccable quality, granting you a +2 item bonus to Medicine checks.\n\nIf you use the *marvelous medicines* when you Treat Poison or Treat Disease, before you roll your check, the medicines attempt to counteract the poison or disease you're treating, with a counteract rank of 5 and a counteract modifier of +21. This is a healing effect.\n\nThe medicines can't be used to treat the same affliction for that patient again",
+    "descr": "This [healer's toolkit](/item/healer-s-toolkit-player-core) contains a seemingly endless supply of bandages, herbs, and healing items of impeccable quality, granting you a +2 item bonus to Medicine checks.\n\nIf you use the *marvelous medicines* when you Treat Poison or Treat Disease, before you roll your check, the medicines attempt to counteract the poison or disease you're treating, with a counteract rank of 5 and a counteract modifier of +21. This is a healing effect.\n\nThe medicines can't be used to treat the same affliction for that patient again",
     "data": {
       "level": 12,
       "rarity": "common",
@@ -20945,7 +20945,7 @@
     "systemVersion": "1.2.10",
     "name": "Marvelous Medicines (Greater)",
     "slug": "marvelous-medicines-greater-gm-core",
-    "descr": "This healer's toolkit contains a seemingly endless supply of bandages, herbs, and healing items of impeccable quality, granting you a +3 item bonus to Medicine checks.\n\nIf you use the *marvelous medicines* when you Treat Poison or Treat Disease, before you roll your check, the medicines attempt to counteract the poison or disease you're treating, with a counteract rank of 8 and a counteract modifier of +30. This is a healing effect.\n\nThe medicines can't be used to treat the same affliction for that patient again",
+    "descr": "This [healer's toolkit](/item/healer-s-toolkit-player-core) contains a seemingly endless supply of bandages, herbs, and healing items of impeccable quality, granting you a +3 item bonus to Medicine checks.\n\nIf you use the *marvelous medicines* when you Treat Poison or Treat Disease, before you roll your check, the medicines attempt to counteract the poison or disease you're treating, with a counteract rank of 8 and a counteract modifier of +30. This is a healing effect.\n\nThe medicines can't be used to treat the same affliction for that patient again",
     "data": {
       "level": 18,
       "rarity": "common",
@@ -21329,9 +21329,9 @@
       "activations": [
         {
           "name": "Masquerade",
-          "text": "1 minute (manipulate)\n\n**Frequency** once per day\n\n**Effect** You arrange the scarf over your lower face, and it casts a 1st-rank [Illusory Disguise](/spell/illusory-disguise-player-core) spell on you, which ends immediately if the scarf is removed. You can alter the scarf's appearance or make it invisible as part of the *illusory disguise*, but it can still be felt if touched.",
+          "text": "1 minute ([manipulate](/trait/manipulate))\n\n**Frequency** once per day\n\n**Effect** You arrange the scarf over your lower face, and it casts a 1st-rank [Illusory Disguise](/spell/illusory-disguise-player-core) spell on you, which ends immediately if the scarf is removed. You can alter the scarf's appearance or make it invisible as part of the *illusory disguise*, but it can still be felt if touched.",
           "effect": "You arrange the scarf over your lower face, and it casts a 1st-rank [Illusory Disguise](/spell/illusory-disguise-player-core) spell on you, which ends immediately if the scarf is removed. You can alter the scarf's appearance or make it invisible as part of the *illusory disguise*, but it can still be felt if touched.",
-          "description": "1 minute (manipulate)\n\n**Frequency** once per day"
+          "description": "1 minute ([manipulate](/trait/manipulate))\n\n**Frequency** once per day"
         }
       ]
     },
@@ -21487,7 +21487,7 @@
     "systemVersion": "1.2.10",
     "name": "Medusa Armor",
     "slug": "medusa-armor-gm-core",
-    "descr": "This *+2 adamantine scale mail* appears to have a *[fortification](/item/fortification-gm-core)* rune but grants none of its effects. Whenever you are critically hit, after taking damage, you become petrified for 1 round. Once the curse has activated for the first time, the armor fuses to you.",
+    "descr": "This *+2 adamantine [scale mail](/item/scale-mail-player-core)* appears to have a *[fortification](/item/fortification-gm-core)* rune but grants none of its effects. Whenever you are critically hit, after taking damage, you become [petrified](/condition/petrified-player-core) for 1 round. Once the curse has activated for the first time, the armor fuses to you.",
     "data": {
       "level": 14,
       "rarity": "rare",
@@ -21689,7 +21689,7 @@
         "two-hand-d8"
       ],
       "category": "weapon",
-      "price": "450 gp",
+      "price": "460 gp",
       "usage": "held-in-one-hand",
       "bulk": "1",
       "damage": "1d4 bludgeoning",
@@ -21874,7 +21874,7 @@
     "systemVersion": "1.2.10",
     "name": "Messenger's Ring",
     "slug": "messenger-s-ring-gm-core",
-    "descr": "This silver signet ring changes to match the insignia of a lord or organization you serve (or your own face, if you serve no one else). It grants you a +2 item bonus to Diplomacy checks and lets you cast [Message](/spell/message-player-core) as an arcane innate spell at will.\n\n---",
+    "descr": "This silver signet ring changes to match the insignia of a lord or organization you serve (or your own face, if you serve no one else). It grants you a +2 item bonus to [Diplomacy](/rule/diplomacy-skill-player-core) checks and lets you cast [Message](/spell/message-player-core) as an arcane innate spell at will.\n\n---",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -21899,9 +21899,9 @@
       "activations": [
         {
           "name": "Dispatch Messenger",
-          "text": "1 minute (concentrate)\n\n**Frequency** once per day\n\n---\n\n**Effect** The ring casts [Animal Messenger](/spell/animal-messenger-player-core) to your specification. The animal is a magical creature that springs from the ring, and its appearance suits the iconography or heraldry of the lord or organization represented by the ring.",
+          "text": "1 minute ([concentrate](/trait/concentrate))\n\n**Frequency** once per day\n\n---\n\n**Effect** The ring casts [Animal Messenger](/spell/animal-messenger-player-core) to your specification. The animal is a magical creature that springs from the ring, and its appearance suits the iconography or heraldry of the lord or organization represented by the ring.",
           "effect": "The ring casts [Animal Messenger](/spell/animal-messenger-player-core) to your specification. The animal is a magical creature that springs from the ring, and its appearance suits the iconography or heraldry of the lord or organization represented by the ring.",
-          "description": "1 minute (concentrate)\n\n**Frequency** once per day\n\n---"
+          "description": "1 minute ([concentrate](/trait/concentrate))\n\n**Frequency** once per day\n\n---"
         }
       ]
     },
@@ -21932,7 +21932,7 @@
     "systemVersion": "1.2.10",
     "name": "Messenger's Ring (Greater)",
     "slug": "messenger-s-ring-greater-gm-core",
-    "descr": "This silver signet ring changes to match the insignia of a lord or organization you serve (or your own face, if you serve no one else). It grants you a +3 item bonus to Diplomacy checks and lets you cast [Message](/spell/message-player-core) as an arcane innate spell at will.\n\n---",
+    "descr": "This silver signet ring changes to match the insignia of a lord or organization you serve (or your own face, if you serve no one else). It grants you a +3 item bonus to [Diplomacy](/rule/diplomacy-skill-player-core) checks and lets you cast [Message](/spell/message-player-core) as an arcane innate spell at will.\n\n---",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -21957,9 +21957,9 @@
       "activations": [
         {
           "name": "Dispatch Messenger",
-          "text": "1 minute (concentrate)\n\n**Frequency** once per day\n\n---\n\n**Effect** The ring casts [Animal Messenger](/spell/animal-messenger-player-core) to your specification. The animal is a magical creature that springs from the ring, and its appearance suits the iconography or heraldry of the lord or organization represented by the ring.\n\n---",
+          "text": "1 minute ([concentrate](/trait/concentrate))\n\n**Frequency** once per day\n\n---\n\n**Effect** The ring casts [Animal Messenger](/spell/animal-messenger-player-core) to your specification. The animal is a magical creature that springs from the ring, and its appearance suits the iconography or heraldry of the lord or organization represented by the ring.\n\n---",
           "effect": "The ring casts [Animal Messenger](/spell/animal-messenger-player-core) to your specification. The animal is a magical creature that springs from the ring, and its appearance suits the iconography or heraldry of the lord or organization represented by the ring.\n\n---",
-          "description": "1 minute (concentrate)\n\n**Frequency** once per day\n\n---"
+          "description": "1 minute ([concentrate](/trait/concentrate))\n\n**Frequency** once per day\n\n---"
         },
         {
           "actions": "three",
@@ -22285,7 +22285,7 @@
     "systemVersion": "1.2.10",
     "name": "Monkey's Paw",
     "slug": "monkey-s-paw-gm-core",
-    "descr": "This dried, gnarled hand is clenched in a fist, waiting for a creature to pick it up. When you pick up the *monkey's paw*, the hand opens, revealing three withered fingers. The *monkey's paw* grants you three wishes (with the effects of a success on the *[wish](/ritual/wish-player-core)* ritual), curling one finger after every one. Once you pick up the *monkey's paw*, you cannot discard the hand until it returns to a clenched fist by granting its three wishes. Any attempts to discard the hand, even with the effects of a *wish* ritual, are unsuccessful as the *monkey's paw* reappears among your possessions within 1d4 hours; it doesn't work for any other creature in the intervening time. The hand returns even if another creature steals it from you. Once you make all three wishes, the *monkey's paw* uses Interplanar Teleport to travel to a random point in the multiverse.\n\nWhenever the *monkey's paw* hears you utter a statement that sounds like a wish, even if you don't use the words \"I wish,\" it activates and grants a twisted, horrifying version of your wish, producing any effect within the possibility of *wish* ritual, and potentially a greater effect at the GM's discretion.",
+    "descr": "This dried, gnarled hand is clenched in a fist, waiting for a creature to pick it up. When you pick up the *monkey's paw*, the hand opens, revealing three withered fingers. The *monkey's paw* grants you three wishes (with the effects of a success on the *[wish](/ritual/wish-player-core)* ritual), curling one finger after every one. Once you pick up the *monkey's paw*, you cannot discard the hand until it returns to a clenched fist by granting its three wishes. Any attempts to discard the hand, even with the effects of a *wish* ritual, are unsuccessful as the *monkey's paw* reappears among your possessions within 1d4 hours; it doesn't work for any other creature in the intervening time. The hand returns even if another creature steals it from you. Once you make all three wishes, the *monkey's paw* uses [Interplanar Teleport](/spell/interplanar-teleport-player-core) to travel to a random point in the multiverse.\n\nWhenever the *monkey's paw* hears you utter a statement that sounds like a wish, even if you don't use the words \"I wish,\" it activates and grants a twisted, horrifying version of your wish, producing any effect within the possibility of *wish* ritual, and potentially a greater effect at the GM's discretion.",
     "data": {
       "level": 20,
       "rarity": "rare",
@@ -22341,7 +22341,7 @@
     "systemVersion": "1.2.10",
     "name": "Moonlit Chain",
     "slug": "moonlit-chain-gm-core",
-    "descr": "This *+1 silver chain shirt* has a collar adorned with stitched images of the phases of the moon. You can see in moonlight as though you had low-light vision.\n\n---",
+    "descr": "This *+1 silver [chain shirt](/item/chain-shirt-player-core)* has a collar adorned with stitched images of the phases of the moon. You can see in moonlight as though you had low-light vision.\n\n---",
     "data": {
       "level": 7,
       "rarity": "common",
@@ -22558,7 +22558,7 @@
     "systemVersion": "1.2.10",
     "name": "Murderer's Knot",
     "slug": "murderer-s-knot-gm-core",
-    "descr": "---\n\nThis black strand of leather is tied to look like a peace knot when the weapon is worn, but it doesn't hamper drawing the weapon. When you activate the knot, the creature you damaged takes 1d6 bleed damage and is off-guard until the bleed ends.\n\nIf you have the [Twist The Knife](/feat/twist-the-knife-player-core) feat, the talisman instead deals persistent bleed damage equal to your sneak attack damage.",
+    "descr": "---\n\nThis black strand of leather is tied to look like a peace knot when the weapon is worn, but it doesn't hamper drawing the weapon. When you activate the knot, the creature you damaged takes 1d6 bleed damage and is [off-guard](/condition/off-guard-player-core) until the bleed ends.\n\nIf you have the [Twist The Knife](/feat/twist-the-knife-player-core) feat, the talisman instead deals persistent bleed damage equal to your sneak attack damage.",
     "data": {
       "level": 7,
       "rarity": "common",
@@ -24569,9 +24569,9 @@
       "activations": [
         {
           "name": "Dream Message",
-          "text": "10 minutes (concentrate, manipulate)\n\n**Frequency** once per day\n\n---\n\n**Effect** You cast a 4th-rank [Dream Message](/spell/dream-message-player-core) spell.",
+          "text": "10 minutes ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** once per day\n\n---\n\n**Effect** You cast a 4th-rank [Dream Message](/spell/dream-message-player-core) spell.",
           "effect": "You cast a 4th-rank [Dream Message](/spell/dream-message-player-core) spell.",
-          "description": "10 minutes (concentrate, manipulate)\n\n**Frequency** once per day\n\n---"
+          "description": "10 minutes ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** once per day\n\n---"
         }
       ]
     },
@@ -24881,7 +24881,7 @@
     "systemVersion": "1.2.10",
     "name": "Philosopher's Extractor",
     "slug": "philosopher-s-extractor-gm-core",
-    "descr": "This bizarre machine is a complex arrangement of flasks, tubes, and other alchemical equipment. The *philosopher's extractor* is designed to create the ultimate alchemical concoctions. The extractor functions as an exceptional set of alchemist's tools, granting a +4 item bonus to Crafting checks related to alchemy. When using the extractor to Craft an alchemical item or with infused reagents as part of your daily preparations, you can create impeccable alchemical items. An impeccable alchemical item always uses the maximum numerical value possible for any rolls it requires, such as dealing maximum damage with alchemist's fire or restoring the maximum number of Hit Points with an elixir of life. If the impeccable item has a duration, it lasts twice as long as normal. Finally, an impeccable alchemical item never has a drawback.",
+    "descr": "This bizarre machine is a complex arrangement of flasks, tubes, and other alchemical equipment. The *philosopher's extractor* is designed to create the ultimate alchemical concoctions. The extractor functions as an exceptional set of alchemist's tools, granting a +4 item bonus to [Crafting](/rule/crafting-skill-player-core) checks related to alchemy. When using the extractor to [Craft](/action/craft-player-core) an alchemical item or with infused reagents as part of your daily preparations, you can create impeccable alchemical items. An impeccable alchemical item always uses the maximum numerical value possible for any rolls it requires, such as dealing maximum damage with alchemist's fire or restoring the maximum number of Hit Points with an elixir of life. If the impeccable item has a duration, it lasts twice as long as normal. Finally, an impeccable alchemical item never has a drawback.",
     "data": {
       "level": 25,
       "rarity": "rare",
@@ -24916,8 +24916,8 @@
         },
         {
           "name": "Essence Transmogrification",
-          "text": "1 hour (manipulate)\n\n---\n\n**Effect** You take a sizable portion of a creature (at least two-thirds of its original mass) and filter it through the mechanisms of the extractor. After the end of the process, the *philosopher's extractor* creates a transmogrifying mutagen that imparts the essence of the creature to the drinker. The extractor can make several transmogrifying mutagens simultaneously using the same activation if enough mass is provided at once, up to a maximum of 10 concurrent mutagens. Drinking a transmogrifying mutagen imparts you with one of the creature's unique abilities for 1 hour. This could grant one of several abilities such as a dragon's breath, darkvision, flight, frightful presence, or immunity to sleep. The ability functions as it did for the original creature, except it uses your class DC or your spell DC (whichever is higher) instead of the creature's DC. The mutagen grants only abilities based on a creature's physiology and never grants magic-related abilities such as innate spells or spellcasting ability. The GM ultimately decides what ability a transmogrifying mutagen grants.\n\nUnlike normal for mutagens and polymorph effects, you can drink multiple transmogrifying mutagens and gain benefits from each. When you drink transmogrifying mutagens made from different creatures, you receive abilities from each creature. When you drink multiple transmogrifying mutagens made from the same type of creature, such as multiple mutagens made from trolls, you gain an additional ability for each transmogrifying mutagen you drink, and the duration of the abilities from that creature type increases by 1 hour for each additional concoction you drink.\n\nHowever, these additional benefits come with a risk; if you drink a transmogrifying mutagen while at least one other is active, after drinking it, you must succeed at a flat check with a DC equal to the total number of active transmogrifying mutagens you've consumed. On a failure, you fully transform into a member of the species of the latest transmogrifying mutagen you drank, and you almost always go berserk from your change. The transformation may leave some amount of your personality and memories intact, at the GM's discretion.\n\n**Destruction** Simultaneously feeding the *philosopher's extractor* sizable portions of an aeon, angel, archon, azata, daemon, demon, devil, protean, and psychopomp, each of at least 14th level, along with a philosopher's stone causes the device to jam, overheat, and explode. Creatures within 60 feet of the explosion must succeed at a Reflex DC 55 save or become covered in an alchemical slurry that transforms them into a horrifying amalgam of at least two of the creatures used to destroy the machine.",
-          "effect": "You take a sizable portion of a creature (at least two-thirds of its original mass) and filter it through the mechanisms of the extractor. After the end of the process, the *philosopher's extractor* creates a transmogrifying mutagen that imparts the essence of the creature to the drinker. The extractor can make several transmogrifying mutagens simultaneously using the same activation if enough mass is provided at once, up to a maximum of 10 concurrent mutagens. Drinking a transmogrifying mutagen imparts you with one of the creature's unique abilities for 1 hour. This could grant one of several abilities such as a dragon's breath, darkvision, flight, frightful presence, or immunity to sleep. The ability functions as it did for the original creature, except it uses your class DC or your spell DC (whichever is higher) instead of the creature's DC. The mutagen grants only abilities based on a creature's physiology and never grants magic-related abilities such as innate spells or spellcasting ability. The GM ultimately decides what ability a transmogrifying mutagen grants.\n\nUnlike normal for mutagens and polymorph effects, you can drink multiple transmogrifying mutagens and gain benefits from each. When you drink transmogrifying mutagens made from different creatures, you receive abilities from each creature. When you drink multiple transmogrifying mutagens made from the same type of creature, such as multiple mutagens made from trolls, you gain an additional ability for each transmogrifying mutagen you drink, and the duration of the abilities from that creature type increases by 1 hour for each additional concoction you drink.\n\nHowever, these additional benefits come with a risk; if you drink a transmogrifying mutagen while at least one other is active, after drinking it, you must succeed at a flat check with a DC equal to the total number of active transmogrifying mutagens you've consumed. On a failure, you fully transform into a member of the species of the latest transmogrifying mutagen you drank, and you almost always go berserk from your change. The transformation may leave some amount of your personality and memories intact, at the GM's discretion.\n\n**Destruction** Simultaneously feeding the *philosopher's extractor* sizable portions of an aeon, angel, archon, azata, daemon, demon, devil, protean, and psychopomp, each of at least 14th level, along with a philosopher's stone causes the device to jam, overheat, and explode. Creatures within 60 feet of the explosion must succeed at a Reflex DC 55 save or become covered in an alchemical slurry that transforms them into a horrifying amalgam of at least two of the creatures used to destroy the machine.",
+          "text": "1 hour (manipulate)\n\n---\n\n**Effect** You take a sizable portion of a creature (at least two-thirds of its original mass) and filter it through the mechanisms of the extractor. After the end of the process, the *philosopher's extractor* creates a transmogrifying mutagen that imparts the essence of the creature to the drinker. The extractor can make several transmogrifying mutagens simultaneously using the same activation if enough mass is provided at once, up to a maximum of 10 concurrent mutagens. Drinking a transmogrifying mutagen imparts you with one of the creature's unique abilities for 1 hour. This could grant one of several abilities such as a dragon's breath, [darkvision](/action/darkvision-monster-core), flight, [frightful presence](/action/frightful-presence-monster-core), or immunity to [sleep](/trait/sleep). The ability functions as it did for the original creature, except it uses your class DC or your spell DC (whichever is higher) instead of the creature's DC. The mutagen grants only abilities based on a creature's physiology and never grants magic-related abilities such as innate spells or spellcasting ability. The GM ultimately decides what ability a transmogrifying mutagen grants.\n\nUnlike normal for mutagens and [polymorph](/trait/polymorph) effects, you can drink multiple transmogrifying mutagens and gain benefits from each. When you drink transmogrifying mutagens made from different creatures, you receive abilities from each creature. When you drink multiple transmogrifying mutagens made from the same type of creature, such as multiple mutagens made from trolls, you gain an additional ability for each transmogrifying mutagen you drink, and the duration of the abilities from that creature type increases by 1 hour for each additional concoction you drink.\n\nHowever, these additional benefits come with a risk; if you drink a transmogrifying mutagen while at least one other is active, after drinking it, you must succeed at a flat check with a DC equal to the total number of active transmogrifying mutagens you've consumed. On a failure, you fully transform into a member of the species of the latest transmogrifying mutagen you drank, and you almost always go berserk from your change. The transformation may leave some amount of your personality and memories intact, at the GM's discretion.\n\n**Destruction** Simultaneously feeding the *philosopher's extractor* sizable portions of an aeon, angel, archon, azata, daemon, demon, devil, protean, and psychopomp, each of at least 14th level, along with a [philosopher's stone](/item/philosopher-s-stone-player-core-2) causes the device to jam, overheat, and explode. Creatures within 60 feet of the explosion must succeed at a Reflex DC 55 save or become covered in an alchemical slurry that transforms them into a horrifying amalgam of at least two of the creatures used to destroy the machine.",
+          "effect": "You take a sizable portion of a creature (at least two-thirds of its original mass) and filter it through the mechanisms of the extractor. After the end of the process, the *philosopher's extractor* creates a transmogrifying mutagen that imparts the essence of the creature to the drinker. The extractor can make several transmogrifying mutagens simultaneously using the same activation if enough mass is provided at once, up to a maximum of 10 concurrent mutagens. Drinking a transmogrifying mutagen imparts you with one of the creature's unique abilities for 1 hour. This could grant one of several abilities such as a dragon's breath, [darkvision](/action/darkvision-monster-core), flight, [frightful presence](/action/frightful-presence-monster-core), or immunity to [sleep](/trait/sleep). The ability functions as it did for the original creature, except it uses your class DC or your spell DC (whichever is higher) instead of the creature's DC. The mutagen grants only abilities based on a creature's physiology and never grants magic-related abilities such as innate spells or spellcasting ability. The GM ultimately decides what ability a transmogrifying mutagen grants.\n\nUnlike normal for mutagens and [polymorph](/trait/polymorph) effects, you can drink multiple transmogrifying mutagens and gain benefits from each. When you drink transmogrifying mutagens made from different creatures, you receive abilities from each creature. When you drink multiple transmogrifying mutagens made from the same type of creature, such as multiple mutagens made from trolls, you gain an additional ability for each transmogrifying mutagen you drink, and the duration of the abilities from that creature type increases by 1 hour for each additional concoction you drink.\n\nHowever, these additional benefits come with a risk; if you drink a transmogrifying mutagen while at least one other is active, after drinking it, you must succeed at a flat check with a DC equal to the total number of active transmogrifying mutagens you've consumed. On a failure, you fully transform into a member of the species of the latest transmogrifying mutagen you drank, and you almost always go berserk from your change. The transformation may leave some amount of your personality and memories intact, at the GM's discretion.\n\n**Destruction** Simultaneously feeding the *philosopher's extractor* sizable portions of an aeon, angel, archon, azata, daemon, demon, devil, protean, and psychopomp, each of at least 14th level, along with a [philosopher's stone](/item/philosopher-s-stone-player-core-2) causes the device to jam, overheat, and explode. Creatures within 60 feet of the explosion must succeed at a Reflex DC 55 save or become covered in an alchemical slurry that transforms them into a horrifying amalgam of at least two of the creatures used to destroy the machine.",
           "description": "1 hour (manipulate)\n\n---"
         }
       ]
@@ -25118,9 +25118,9 @@
       "activations": [
         {
           "name": "Play with Dolls",
-          "text": "(1 minute) (concentrate, manipulate)\n\n---\n\n**Effect** You place the miniature theater on the ground, filling it with any set dressing and up to six figures you choose. Then, you tap a rhythm on the miniature, causing it to grow into a modest stage 20 feet wide and 15 feet deep. It's dressed with the decorations you selected, and simple mannequins wear the costumes you chose. A wooden proscenium arch frames the stage, and simple curtains along the sides conceal the wings. As a magical structure, the stage has the [structure](/trait/structure) trait.\n\nAll the stage's set dressing is illusory and disappears if taken more than 20 feet from the stage. The costumes are physical but with illusory embellishments that fade at the same range, revealing only plain, white smocks.",
+          "text": "(1 minute) ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n---\n\n**Effect** You place the miniature theater on the ground, filling it with any set dressing and up to six figures you choose. Then, you tap a rhythm on the miniature, causing it to grow into a modest stage 20 feet wide and 15 feet deep. It's dressed with the decorations you selected, and simple mannequins wear the costumes you chose. A wooden proscenium arch frames the stage, and simple curtains along the sides conceal the wings. As a magical structure, the stage has the [structure](/trait/structure) trait.\n\nAll the stage's set dressing is illusory and disappears if taken more than 20 feet from the stage. The costumes are physical but with illusory embellishments that fade at the same range, revealing only plain, white smocks.",
           "effect": "You place the miniature theater on the ground, filling it with any set dressing and up to six figures you choose. Then, you tap a rhythm on the miniature, causing it to grow into a modest stage 20 feet wide and 15 feet deep. It's dressed with the decorations you selected, and simple mannequins wear the costumes you chose. A wooden proscenium arch frames the stage, and simple curtains along the sides conceal the wings. As a magical structure, the stage has the [structure](/trait/structure) trait.\n\nAll the stage's set dressing is illusory and disappears if taken more than 20 feet from the stage. The costumes are physical but with illusory embellishments that fade at the same range, revealing only plain, white smocks.",
-          "description": "(1 minute) (concentrate, manipulate)\n\n---"
+          "description": "(1 minute) ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n---"
         }
       ]
     },
@@ -25243,9 +25243,9 @@
       "activations": [
         {
           "name": "Skim",
-          "text": "10 minutes (concentrate, manipulate)\n\n---\n\n**Effect** As you flip through the book, you think about a broad topic you want to know more about.\n\nChoose one skill: Arcana, Crafting, Medicine, Nature, Occultism, Religion, Society, or a single subcategory of Lore. The book's pages fill with information about that skill, though only you can see the information.\n\nWhile the pages are full, you can spend an [Interact](/action/interact-player-core) action perusing the book just before attempting a check to Recall Knowledge with the chosen skill. This grants you a +3 item bonus to the check, and if you roll a critical failure, you get a failure instead.\n\nThe information within the book disappears after 24 hours or when the tome is activated again.",
+          "text": "10 minutes ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n---\n\n**Effect** As you flip through the book, you think about a broad topic you want to know more about.\n\nChoose one skill: Arcana, Crafting, Medicine, Nature, Occultism, Religion, Society, or a single subcategory of Lore. The book's pages fill with information about that skill, though only you can see the information.\n\nWhile the pages are full, you can spend an [Interact](/action/interact-player-core) action perusing the book just before attempting a check to Recall Knowledge with the chosen skill. This grants you a +3 item bonus to the check, and if you roll a critical failure, you get a failure instead.\n\nThe information within the book disappears after 24 hours or when the tome is activated again.",
           "effect": "As you flip through the book, you think about a broad topic you want to know more about.\n\nChoose one skill: Arcana, Crafting, Medicine, Nature, Occultism, Religion, Society, or a single subcategory of Lore. The book's pages fill with information about that skill, though only you can see the information.\n\nWhile the pages are full, you can spend an [Interact](/action/interact-player-core) action perusing the book just before attempting a check to Recall Knowledge with the chosen skill. This grants you a +3 item bonus to the check, and if you roll a critical failure, you get a failure instead.\n\nThe information within the book disappears after 24 hours or when the tome is activated again.",
-          "description": "10 minutes (concentrate, manipulate)\n\n---"
+          "description": "10 minutes ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n---"
         }
       ]
     },
@@ -27929,7 +27929,7 @@
     "systemVersion": "1.2.10",
     "name": "Reflecting Shield",
     "slug": "reflecting-shield-gm-core",
-    "descr": "This high-grade silver buckler (Hardness 6, HP 24, BT 12) is polished to a mirrorlike sheen. The shield functions as a Spellguard Shield that can also reflect spells.",
+    "descr": "This high-grade silver buckler (Hardness 6, HP 24, BT 12) is polished to a mirrorlike sheen. The shield functions as a [Spellguard Shield](/item/spellguard-shield-gm-core) that can also reflect spells.",
     "data": {
       "level": 18,
       "rarity": "uncommon",
@@ -28388,7 +28388,7 @@
     "systemVersion": "1.2.10",
     "name": "Retribution Axe",
     "slug": "retribution-axe-gm-core",
-    "descr": "The blade of this *+1 greataxe* bears a design of a human skull.\n\nWhenever a creature damages you with an attack, the skull changes its appearance to look like the face of that creature. You gain a +2 circumstance bonus to your next damage roll against that creature before the end of your next turn.\n\nBecause the face reshapes each time you're damaged, you get the additional damage only if you attack the creature that damaged you most recently.",
+    "descr": "The blade of this *+1 [greataxe](/item/greataxe-player-core)* bears a design of a human skull.\n\nWhenever a creature damages you with an attack, the skull changes its appearance to look like the face of that creature. You gain a +2 circumstance bonus to your next damage roll against that creature before the end of your next turn.\n\nBecause the face reshapes each time you're damaged, you get the additional damage only if you attack the creature that damaged you most recently.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -30371,7 +30371,7 @@
     "systemVersion": "1.2.10",
     "name": "Searing Blade",
     "slug": "searing-blade-gm-core",
-    "descr": "This *+2 greater striking [Flaming](/item/flaming-gm-core) longsword* has an ornate brass hilt and a blade shaped like stylized flames. When wielded, the blade projects illumination resembling shimmering firelight, emitting dim light in a 10-foot radius.",
+    "descr": "This *+2 greater striking [Flaming](/item/flaming-gm-core) [longsword](/item/longsword-player-core)* has an ornate brass hilt and a blade shaped like stylized flames. When wielded, the blade projects illumination resembling shimmering firelight, emitting dim light in a 10-foot radius.",
     "data": {
       "level": 13,
       "rarity": "common",
@@ -30445,7 +30445,7 @@
     "systemVersion": "1.2.10",
     "name": "Searing Blade (Greater)",
     "slug": "searing-blade-greater-gm-core",
-    "descr": "This *+3 greater striking [Greater Flaming](/item/flaming-greater-gm-core) longsword* has an ornate brass hilt and a blade shaped like stylized flames. When wielded, the blade projects illumination resembling shimmering firelight, emitting dim light in a 10-foot radius.\n\n---",
+    "descr": "This *+3 greater striking [Greater Flaming](/item/flaming-greater-gm-core) [longsword](/item/longsword-player-core)* has an ornate brass hilt and a blade shaped like stylized flames. When wielded, the blade projects illumination resembling shimmering firelight, emitting dim light in a 10-foot radius.\n\n---",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -30497,8 +30497,8 @@
             "fire"
           ],
           "name": "Radiate Flames",
-          "text": "**Frequency** once per day\n\n---\n\n**Effect** A 10-foot emanation of flame radiates from the *greater searing blade* for 1 minute. All weapon and unarmed attacks by you and your allies within the area gain the effect of the *flaming* property rune.\n\nAura: Searing Blade (Greater)",
-          "effect": "A 10-foot emanation of flame radiates from the *greater searing blade* for 1 minute. All weapon and unarmed attacks by you and your allies within the area gain the effect of the *flaming* property rune.\n\nAura: Searing Blade (Greater)",
+          "text": "**Frequency** once per day\n\n---\n\n**Effect** A 10-foot emanation of flame radiates from the *greater searing blade* for 1 minute. All weapon and unarmed attacks by you and your allies within the area gain the effect of the *[flaming](/item/flaming-gm-core)* property rune.\n\nAura: Searing Blade (Greater)",
+          "effect": "A 10-foot emanation of flame radiates from the *greater searing blade* for 1 minute. All weapon and unarmed attacks by you and your allies within the area gain the effect of the *[flaming](/item/flaming-gm-core)* property rune.\n\nAura: Searing Blade (Greater)",
           "description": "**Frequency** once per day\n\n---"
         }
       ]
@@ -30531,7 +30531,7 @@
     "systemVersion": "1.2.10",
     "name": "Serpent Dagger",
     "slug": "serpent-dagger-gm-core",
-    "descr": "The serrated blade of this *+1 striking dagger* has a greenish tinge, and the hilt is sculpted to look like the head of a serpent about to strike.\n\nWhen you critically succeed at an attack roll with the *serpent dagger*, the target becomes [Sickened 1](/condition/sickened-player-core) unless it succeeds at a Fortitude DC 19 save. This is a poison effect.\n\nIn addition, you can activate the dagger to poison a creature with a more potent poison.\n\n---",
+    "descr": "The serrated blade of this *+1 striking [dagger](/item/dagger-player-core)* has a greenish tinge, and the hilt is sculpted to look like the head of a serpent about to strike.\n\nWhen you critically succeed at an attack roll with the *serpent dagger*, the target becomes [Sickened 1](/condition/sickened-player-core) unless it succeeds at a Fortitude DC 19 save. This is a poison effect.\n\nIn addition, you can activate the dagger to poison a creature with a more potent poison.\n\n---",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -30586,8 +30586,8 @@
             "manipulate"
           ],
           "name": "Drip Poison",
-          "text": "**Frequency** once per day\n\n**Trigger** You damage a creature with the *serpent dagger*\n\n**Effect** You poison the creature you hit with dagger venom.\n\n---\n\n**Dagger Venom** (poison)\n\n**Saving Throw** Fortitude DC 21\n\n**Maximum Duration** 4 rounds\n\n**Stage 1** 1d8 poison damage and [Enfeebled 1](/condition/enfeebled-player-core)",
-          "effect": "You poison the creature you hit with dagger venom.\n\n---\n\n**Dagger Venom** (poison)\n\n**Saving Throw** Fortitude DC 21\n\n**Maximum Duration** 4 rounds\n\n**Stage 1** 1d8 poison damage and [Enfeebled 1](/condition/enfeebled-player-core)",
+          "text": "**Frequency** once per day\n\n**Trigger** You damage a creature with the *serpent dagger*\n\n**Effect** You poison the creature you hit with dagger venom.\n\n---\n\n**Dagger Venom** ([poison](/trait/poison))\n\n**Saving Throw** Fortitude DC 21\n\n**Maximum Duration** 4 rounds\n\n**Stage 1** 1d8 poison damage and [Enfeebled 1](/condition/enfeebled-player-core)",
+          "effect": "You poison the creature you hit with dagger venom.\n\n---\n\n**Dagger Venom** ([poison](/trait/poison))\n\n**Saving Throw** Fortitude DC 21\n\n**Maximum Duration** 4 rounds\n\n**Stage 1** 1d8 poison damage and [Enfeebled 1](/condition/enfeebled-player-core)",
           "trigger": "You damage a creature with the *serpent dagger*",
           "triggerBeforeDescription": false,
           "description": "**Frequency** once per day"
@@ -30796,7 +30796,7 @@
     "systemVersion": "1.2.10",
     "name": "Shadow",
     "slug": "shadow-gm-core",
-    "descr": "Armor etched with this rune takes on a hazy black appearance. You gain a +1 item bonus to Stealth checks while wearing the armor.",
+    "descr": "Armor etched with this rune takes on a hazy black appearance. You gain a +1 item bonus to [Stealth](/rule/stealth-skill-player-core) checks while wearing the armor.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -30840,7 +30840,7 @@
     "systemVersion": "1.2.10",
     "name": "Shadow (Greater)",
     "slug": "shadow-greater-gm-core",
-    "descr": "Armor etched with this rune takes on a hazy black appearance. You gain a +2 item bonus to Stealth checks while wearing the armor.",
+    "descr": "Armor etched with this rune takes on a hazy black appearance. You gain a +2 item bonus to [Stealth](/rule/stealth-skill-player-core) checks while wearing the armor.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -30884,7 +30884,7 @@
     "systemVersion": "1.2.10",
     "name": "Shadow (Major)",
     "slug": "shadow-major-gm-core",
-    "descr": "Armor etched with this rune takes on a hazy black appearance. You gain a +3 item bonus to Stealth checks while wearing the armor.",
+    "descr": "Armor etched with this rune takes on a hazy black appearance. You gain a +3 item bonus to [Stealth](/rule/stealth-skill-player-core) checks while wearing the armor.",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -32224,7 +32224,7 @@
     "systemVersion": "1.2.10",
     "name": "Singing Sword",
     "slug": "singing-sword-gm-core",
-    "descr": "**Perception** +11; precise vision 30 feet, imprecise hearing 30 feet\n\n**Communication** speech (Common and four other [common](/language/common) languages)\n\n**Skills** Performance +15\n\n**Int** +2, **Wis** +2, **Cha** +4\n\n**Will** +13 (+17 against attempts to quiet its singing)\n\n---\n\nA *singing sword* is a *+1 striking* longsword imbued with the consciousness of a boisterous bard, and therefore constantly sings at all times. A *singing sword* can't stop singing and in fact communicates in no way other than by singing. A successful Diplomacy or Intimidation check against its Will DC can convince it to quiet its singing to a whisper for 10 minutes, or 20 minutes on a critical success, though it quickly grows displeased at anyone who attempts this repeatedly. The *singing sword* can spend its actions to attack on its own, with the effects of a *dancing* weapon's activation, except that its attack modifier is +12. Additionally, it can perform the following activations; each casts a composition spell and follows all the usual rules for compositions.",
+    "descr": "**Perception** +11; precise vision 30 feet, imprecise hearing 30 feet\n\n**Communication** speech (Common and four other [common](/language/common) languages)\n\n**Skills** [Performance](/rule/performance-skill-player-core) +15\n\n**Int** +2, **Wis** +2, **Cha** +4\n\n**Will** +13 (+17 against attempts to quiet its singing)\n\n---\n\nA *singing sword* is a *+1 [striking](/item/striking-gm-core)* [longsword](/item/longsword-player-core) imbued with the consciousness of a boisterous bard, and therefore constantly sings at all times. A *singing sword* can't stop singing and in fact communicates in no way other than by singing. A successful [Diplomacy](/rule/diplomacy-skill-player-core) or [Intimidation](/rule/intimidation-skill-player-core) check against its Will DC can convince it to quiet its singing to a whisper for 10 minutes, or 20 minutes on a critical success, though it quickly grows displeased at anyone who attempts this repeatedly. The *singing sword* can spend its actions to attack on its own, with the effects of a *dancing* weapon's activation, except that its attack modifier is +12. Additionally, it can perform the following activations; each casts a [composition](/trait/composition) spell and follows all the usual rules for compositions.",
     "data": {
       "level": 5,
       "rarity": "rare",
@@ -32283,7 +32283,7 @@
             "concentrate"
           ],
           "name": "Counter Performance",
-          "text": "**Frequency** once per hour\n\n**Trigger** You or an ally within 60 feet rolls a saving throw against an auditory effect\n\n---\n\n**Effect** The *singing sword* casts [Counter Performance](/spell/counter-performance-player-core).",
+          "text": "**Frequency** once per hour\n\n**Trigger** You or an ally within 60 feet rolls a saving throw against an [auditory](/trait/auditory) effect\n\n---\n\n**Effect** The *singing sword* casts [Counter Performance](/spell/counter-performance-player-core).",
           "effect": "The *singing sword* casts [Counter Performance](/spell/counter-performance-player-core).",
           "trigger": "You or an ally within 60 feet rolls a saving throw against an auditory effect",
           "triggerBeforeDescription": false,
@@ -32376,7 +32376,7 @@
     "systemVersion": "1.2.10",
     "name": "Skeleton Key",
     "slug": "skeleton-key-gm-core",
-    "descr": "A grinning skull tops the bow of this macabre key. This key can be used in place of thieves' toolkit when attempting to Pick a Lock, and it grants a +1 item bonus to the Thievery check.\n\nIf the *skeleton key* becomes broken due to a critical failure on the check, it works as normal thieves' toolkit and loses its benefits until repaired.",
+    "descr": "A grinning skull tops the bow of this macabre key. This key can be used in place of thieves' toolkit when attempting to [Pick a Lock](/action/pick-a-lock-player-core), and it grants a +1 item bonus to the Thievery check.\n\nIf the *skeleton key* becomes broken due to a critical failure on the check, it works as normal thieves' toolkit and loses its benefits until repaired.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -32400,7 +32400,7 @@
             "manipulate"
           ],
           "name": "Loosen Lock",
-          "text": "**Frequency** once per day\n\n**Trigger** You attempt to Pick a Lock but haven't rolled yet\n\n---\n\n**Effect** The key casts [Knock](/spell/knock-player-core) on the lock you're trying to pick.",
+          "text": "**Frequency** once per day\n\n**Trigger** You attempt to [Pick a Lock](/action/pick-a-lock-player-core) but haven't rolled yet\n\n---\n\n**Effect** The key casts [Knock](/spell/knock-player-core) on the lock you're trying to pick.",
           "effect": "The key casts [Knock](/spell/knock-player-core) on the lock you're trying to pick.",
           "trigger": "You attempt to Pick a Lock but haven't rolled yet",
           "triggerBeforeDescription": false,
@@ -32435,7 +32435,7 @@
     "systemVersion": "1.2.10",
     "name": "Skeleton Key (Greater)",
     "slug": "skeleton-key-greater-gm-core",
-    "descr": "A grinning skull tops the bow of this macabre key. This key can be used in place of thieves' toolkit when attempting to Pick a Lock, and it grants a +2 item bonus to the Thievery check.\n\nIf the *skeleton key* becomes broken due to a critical failure on the check, it works as normal thieves' toolkit and loses its benefits until repaired.",
+    "descr": "A grinning skull tops the bow of this macabre key. This key can be used in place of thieves' toolkit when attempting to [Pick a Lock](/action/pick-a-lock-player-core), and it grants a +2 item bonus to the Thievery check.\n\nIf the *skeleton key* becomes broken due to a critical failure on the check, it works as normal thieves' toolkit and loses its benefits until repaired.",
     "data": {
       "level": 11,
       "rarity": "common",
@@ -32459,7 +32459,7 @@
             "manipulate"
           ],
           "name": "Loosen Lock",
-          "text": "**Frequency** once per hour\n\n**Trigger** You attempt to Pick a Lock but haven't rolled yet\n\n---\n\n**Effect** The key casts [Knock](/spell/knock-player-core) on the lock you're trying to pick.",
+          "text": "**Frequency** once per hour\n\n**Trigger** You attempt to [Pick a Lock](/action/pick-a-lock-player-core) but haven't rolled yet\n\n---\n\n**Effect** The key casts [Knock](/spell/knock-player-core) on the lock you're trying to pick.",
           "effect": "The key casts [Knock](/spell/knock-player-core) on the lock you're trying to pick.",
           "trigger": "You attempt to Pick a Lock but haven't rolled yet",
           "triggerBeforeDescription": false,
@@ -32494,7 +32494,7 @@
     "systemVersion": "1.2.10",
     "name": "Sky Hammer",
     "slug": "sky-hammer-gm-core",
-    "descr": "The sturdy head of this *+3 major striking [Flaming](/item/flaming-gm-core) [Shock](/item/shock-gm-core) orichalcum warhammer* is shaped like a blazing comet.",
+    "descr": "The sturdy head of this *+3 major striking [Flaming](/item/flaming-gm-core) [Shock](/item/shock-gm-core) orichalcum [warhammer](/item/warhammer-player-core)* is shaped like a blazing comet.",
     "data": {
       "level": 20,
       "rarity": "rare",
@@ -32730,7 +32730,7 @@
     "systemVersion": "1.2.10",
     "name": "Slick",
     "slug": "slick-gm-core",
-    "descr": "This property makes armor slippery, as though it were coated with a thin film of oil. You gain a +1 item bonus to Acrobatics checks to Escape and Squeeze.",
+    "descr": "This property makes armor slippery, as though it were coated with a thin film of oil. You gain a +1 item bonus to [Acrobatics](/rule/acrobatics-skill-player-core) checks to [Escape](/action/escape-player-core) and [Squeeze](/action/squeeze-player-core).",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -32774,7 +32774,7 @@
     "systemVersion": "1.2.10",
     "name": "Slick (Greater)",
     "slug": "slick-greater-gm-core",
-    "descr": "This property makes armor slippery, as though it were coated with a thin film of oil. You gain a +2 item bonus to Acrobatics checks to Escape and Squeeze.",
+    "descr": "This property makes armor slippery, as though it were coated with a thin film of oil. You gain a +2 item bonus to [Acrobatics](/rule/acrobatics-skill-player-core) checks to [Escape](/action/escape-player-core) and [Squeeze](/action/squeeze-player-core).",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -32818,7 +32818,7 @@
     "systemVersion": "1.2.10",
     "name": "Slick (Major)",
     "slug": "slick-major-gm-core",
-    "descr": "This property makes armor slippery, as though it were coated with a thin film of oil. You gain a +3 item bonus to Acrobatics checks to Escape and Squeeze.",
+    "descr": "This property makes armor slippery, as though it were coated with a thin film of oil. You gain a +3 item bonus to [Acrobatics](/rule/acrobatics-skill-player-core) checks to [Escape](/action/escape-player-core) and [Squeeze](/action/squeeze-player-core).",
     "data": {
       "level": 16,
       "rarity": "common",
@@ -34276,7 +34276,7 @@
     "systemVersion": "1.2.10",
     "name": "Staff of Arcane Might",
     "slug": "staff-of-arcane-might-gm-core",
-    "descr": "This staff of magically hardened wood is topped with a silver sculpture depicting magical runic symbols. A staff of arcane might is a *+1 striking staff*.\n\n---",
+    "descr": "This staff of magically hardened wood is topped with a silver sculpture depicting magical runic symbols. A staff of arcane might is a *+1 striking [staff](/trait/staff)*.\n\n---",
     "data": {
       "level": 12,
       "rarity": "rare",
@@ -34310,7 +34310,7 @@
       ],
       "activation": {
         "type": "Cast a Spell",
-        "text": "**Effect** You expend a number of charges from the staff to cast a spell from its list.\n\n**Cantrip** Detect Magic\n**1st** Phantasmal Minion\n**2nd** Everlight\n**3rd** Force Barrage, Paralyze\n**4th** Dispelling Globe, Mystic Armor, Translocate\n**5th** Fireball, Force Barrage, Lightning Bolt\n\n---"
+        "text": "**Effect** You expend a number of charges from the staff to cast a spell from its list.\n\n**Cantrip** [Detect Magic](/spell/detect-magic-player-core)\n**1st** [Phantasmal Minion](/spell/phantasmal-minion-player-core)\n**2nd** [Everlight](/spell/everlight-player-core)\n**3rd** [Force Barrage](/spell/force-barrage-player-core), [Paralyze](/spell/paralyze-player-core)\n**4th** [Dispelling Globe](/spell/dispelling-globe-player-core), [Mystic Armor](/spell/mystic-armor-player-core), [Translocate](/spell/translocate-player-core)\n**5th** [Fireball](/spell/fireball-player-core), Force Barrage, [Lightning Bolt](/spell/lightning-bolt-player-core)\n\n---"
       },
       "activations": [
         {
@@ -34390,7 +34390,7 @@
       ],
       "activation": {
         "type": "Cast a Spell",
-        "text": "**Effect** You expend a number of charges from the staff to cast a spell from its list.\n\n**Cantrip** Detect Magic\n**1st** Phantasmal Minion\n**2nd** Everlight\n**3rd** Force Barrage, Paralyze\n**4th** Dispelling Globe, Mystic Armor, Translocate\n**5th** Fireball, Force Barrage, Lightning Bolt\n**6th** Disintegrate, Mystic Armor, Wall Of Force\n**7th** Howling Blizzard, Fireball, Lightning Bolt\n\n---"
+        "text": "**Effect** You expend a number of charges from the staff to cast a spell from its list.\n\n**Cantrip** [Detect Magic](/spell/detect-magic-player-core)\n**1st** [Phantasmal Minion](/spell/phantasmal-minion-player-core)\n**2nd** [Everlight](/spell/everlight-player-core)\n**3rd** [Force Barrage](/spell/force-barrage-player-core), [Paralyze](/spell/paralyze-player-core)\n**4th** [Dispelling Globe](/spell/dispelling-globe-player-core), [Mystic Armor](/spell/mystic-armor-player-core), [Translocate](/spell/translocate-player-core)\n**5th** [Fireball](/spell/fireball-player-core), Force Barrage, [Lightning Bolt](/spell/lightning-bolt-player-core)\n**6th** [Disintegrate](/spell/disintegrate-player-core), Mystic Armor, [Wall Of Force](/spell/wall-of-force-player-core)\n**7th** [Howling Blizzard](/spell/howling-blizzard-player-core), Fireball, Lightning Bolt\n\n---"
       },
       "activations": [
         {
@@ -34470,7 +34470,7 @@
       ],
       "activation": {
         "type": "Cast a Spell",
-        "text": "**Effect** You expend a number of charges from the staff to cast a spell from its list.\n\n**Cantrip** Detect Magic\n**1st** Phantasmal Minion\n**2nd** Everlight\n**3rd** Force Barrage, Paralyze\n**4th** Dispelling Globe, Mystic Armor, Translocate\n**5th** Fireball, Force Barrage, Lightning Bolt\n**6th** Disintegrate, Mystic Armor, Wall Of Force\n**7th** Howling Blizzard, Fireball, Lightning Bolt\n**8th** Mystic Armor, Wall Of Force\n**9th** Dispel Magic, Falling Stars, Howling Blizzard\n\n---"
+        "text": "**Effect** You expend a number of charges from the staff to cast a spell from its list.\n\n**Cantrip** [Detect Magic](/spell/detect-magic-player-core)\n**1st** [Phantasmal Minion](/spell/phantasmal-minion-player-core)\n**2nd** [Everlight](/spell/everlight-player-core)\n**3rd** [Force Barrage](/spell/force-barrage-player-core), [Paralyze](/spell/paralyze-player-core)\n**4th** [Dispelling Globe](/spell/dispelling-globe-player-core), [Mystic Armor](/spell/mystic-armor-player-core), [Translocate](/spell/translocate-player-core)\n**5th** [Fireball](/spell/fireball-player-core), Force Barrage, [Lightning Bolt](/spell/lightning-bolt-player-core)\n**6th** [Disintegrate](/spell/disintegrate-player-core), Mystic Armor, [Wall Of Force](/spell/wall-of-force-player-core)\n**7th** [Howling Blizzard](/spell/howling-blizzard-player-core), Fireball, Lightning Bolt\n**8th** Mystic Armor, Wall Of Force\n**9th** [Dispel Magic](/spell/dispel-magic-player-core), [Falling Stars](/spell/falling-stars-player-core), Howling Blizzard\n\n---"
       },
       "activations": [
         {
@@ -34516,7 +34516,7 @@
     "systemVersion": "1.2.10",
     "name": "Staff of Control",
     "slug": "staff-of-control-gm-core",
-    "descr": "An array of dazzling gemstones lines the twisting head of the golden staff. While wielding the staff, you gain a +1 status bonus to Diplomacy checks to make a [Request](/action/request-player-core).\n\n---\n\n**Effect** You expend a number of charges from the staff to cast a spell from its list.\n\n**Cantrip** [Daze](/spell/daze-player-core)\n**1st** [Charm](/spell/charm-player-core), [Command](/spell/command-player-core)\n**2nd** [Laughing Fit](/spell/laughing-fit-player-core), [Stupefy](/spell/stupefy-player-core)",
+    "descr": "An array of dazzling gemstones lines the twisting head of the golden staff. While wielding the staff, you gain a +1 status bonus to [Diplomacy](/rule/diplomacy-skill-player-core) checks to make a [Request](/action/request-player-core).\n\n---\n\n**Effect** You expend a number of charges from the staff to cast a spell from its list.\n\n**Cantrip** [Daze](/spell/daze-player-core)\n**1st** [Charm](/spell/charm-player-core), [Command](/spell/command-player-core)\n**2nd** [Laughing Fit](/spell/laughing-fit-player-core), [Stupefy](/spell/stupefy-player-core)",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -34582,7 +34582,7 @@
     "systemVersion": "1.2.10",
     "name": "Staff of Control (Greater)",
     "slug": "staff-of-control-greater-gm-core",
-    "descr": "An array of dazzling gemstones lines the twisting head of the golden staff. While wielding the staff, you gain a +1 status bonus to Diplomacy checks to make a [Request](/action/request-player-core).\n\n---\n\n**Effect** You expend a number of charges from the staff to cast a spell from its list.\n\n**Cantrip** [Daze](/spell/daze-player-core)\n**1st** [Charm](/spell/charm-player-core), [Command](/spell/command-player-core)\n**2nd** [Laughing Fit](/spell/laughing-fit-player-core), [Stupefy](/spell/stupefy-player-core)\n**3rd** [Enthrall](/spell/enthrall-player-core)\n**4th** Charm, [Confusion](/spell/confusion-player-core), [Suggestion](/spell/suggestion-player-core)",
+    "descr": "An array of dazzling gemstones lines the twisting head of the golden staff. While wielding the staff, you gain a +1 status bonus to [Diplomacy](/rule/diplomacy-skill-player-core) checks to make a [Request](/action/request-player-core).\n\n---\n\n**Effect** You expend a number of charges from the staff to cast a spell from its list.\n\n**Cantrip** [Daze](/spell/daze-player-core)\n**1st** [Charm](/spell/charm-player-core), [Command](/spell/command-player-core)\n**2nd** [Laughing Fit](/spell/laughing-fit-player-core), [Stupefy](/spell/stupefy-player-core)\n**3rd** [Enthrall](/spell/enthrall-player-core)\n**4th** Charm, [Confusion](/spell/confusion-player-core), [Suggestion](/spell/suggestion-player-core)",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -34648,7 +34648,7 @@
     "systemVersion": "1.2.10",
     "name": "Staff of Control (Major)",
     "slug": "staff-of-control-major-gm-core",
-    "descr": "An array of dazzling gemstones lines the twisting head of the golden staff. While wielding the staff, you gain a +1 status bonus to Diplomacy checks to make a [Request](/action/request-player-core).\n\n---\n\n**Effect** You expend a number of charges from the staff to cast a spell from its list.\n\n**Cantrip** [Daze](/spell/daze-player-core)\n**1st** [Charm](/spell/charm-player-core), [Command](/spell/command-player-core)\n**2nd** [Laughing Fit](/spell/laughing-fit-player-core), [Stupefy](/spell/stupefy-player-core)\n**3rd** [Enthrall](/spell/enthrall-player-core)\n**4th** Charm, [Confusion](/spell/confusion-player-core), [Suggestion](/spell/suggestion-player-core)\n**5th** Command, [Subconscious Suggestion](/spell/subconscious-suggestion-player-core)\n**6th** [Dominate](/spell/dominate-player-core), [Never Mind](/spell/never-mind-player-core)",
+    "descr": "An array of dazzling gemstones lines the twisting head of the golden staff. While wielding the staff, you gain a +1 status bonus to [Diplomacy](/rule/diplomacy-skill-player-core) checks to make a [Request](/action/request-player-core).\n\n---\n\n**Effect** You expend a number of charges from the staff to cast a spell from its list.\n\n**Cantrip** [Daze](/spell/daze-player-core)\n**1st** [Charm](/spell/charm-player-core), [Command](/spell/command-player-core)\n**2nd** [Laughing Fit](/spell/laughing-fit-player-core), [Stupefy](/spell/stupefy-player-core)\n**3rd** [Enthrall](/spell/enthrall-player-core)\n**4th** Charm, [Confusion](/spell/confusion-player-core), [Suggestion](/spell/suggestion-player-core)\n**5th** Command, [Subconscious Suggestion](/spell/subconscious-suggestion-player-core)\n**6th** [Dominate](/spell/dominate-player-core), [Never Mind](/spell/never-mind-player-core)",
     "data": {
       "level": 14,
       "rarity": "uncommon",
@@ -36638,7 +36638,7 @@
     "systemVersion": "1.2.10",
     "name": "Storm Flash",
     "slug": "storm-flash-gm-core",
-    "descr": "This *+2 greater striking shock rapier* has a golden blade, and miniature electric arcs flash across its guard while it's wielded. When out of its sheath under an open sky, the blade causes storm clouds to gather slowly above.\n\n---",
+    "descr": "This *+2 greater striking [shock](/item/shock-gm-core) [rapier](/item/rapier-player-core)* has a golden blade, and miniature electric arcs flash across its guard while it's wielded. When out of its sheath under an open sky, the blade causes storm clouds to gather slowly above.\n\n---",
     "data": {
       "level": 14,
       "rarity": "common",
@@ -36737,7 +36737,7 @@
     "systemVersion": "1.2.10",
     "name": "Storm Flash (Greater)",
     "slug": "storm-flash-greater-gm-core",
-    "descr": "This *+3 greater striking greater shock rapier* has a golden blade, and miniature electric arcs flash across its guard while it's wielded. When out of its sheath under an open sky, the blade causes storm clouds to gather slowly above.\n\n---",
+    "descr": "This *+3 greater striking greater [shock](/item/shock-gm-core) [rapier](/item/rapier-player-core)* has a golden blade, and miniature electric arcs flash across its guard while it's wielded. When out of its sheath under an open sky, the blade causes storm clouds to gather slowly above.\n\n---",
     "data": {
       "level": 18,
       "rarity": "common",
@@ -36836,7 +36836,7 @@
     "systemVersion": "1.2.10",
     "name": "Striking",
     "slug": "striking-gm-core",
-    "descr": "A *striking* rune stores destructive magic in the weapon, increasing the weapon damage dice it deals to two instead of one. For instance, a *+1 striking dagger* would deal 2d4 damage instead of 1d4 damage.\n\nYou can upgrade the *striking* rune already etched on a weapon to a stronger version, increasing the values of the existing rune to those of the new rune. You must have the formula of the stronger rune to do so, and the Price of the upgrade is the difference between the two runes' Prices.",
+    "descr": "A *striking* rune stores destructive magic in the weapon, increasing the weapon damage dice it deals to two instead of one. For instance, a *+1 striking [dagger](/item/dagger-player-core)* would deal 2d4 damage instead of 1d4 damage.\n\nYou can upgrade the *striking* rune already etched on a weapon to a stronger version, increasing the values of the existing rune to those of the new rune. You must have the formula of the stronger rune to do so, and the Price of the upgrade is the difference between the two runes' Prices.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -36880,7 +36880,7 @@
     "systemVersion": "1.2.10",
     "name": "Striking (Greater)",
     "slug": "striking-greater-gm-core",
-    "descr": "A *[striking](/item/striking-gm-core)* rune stores destructive magic in the weapon, increasing the weapon damage dice it deals to two instead of one. For instance, a *+1 striking dagger* would deal 2d4 damage instead of 1d4 damage.\n\nYou can upgrade the *striking* rune already etched on a weapon to a stronger version, increasing the values of the existing rune to those of the new rune. You must have the formula of the stronger rune to do so, and the Price of the upgrade is the difference between the two runes' Prices.\n\nThe weapon deals three weapon damage dice.",
+    "descr": "A *[striking](/item/striking-gm-core)* rune stores destructive magic in the weapon, increasing the weapon damage dice it deals to two instead of one. For instance, a *+1 striking [dagger](/item/dagger-player-core)* would deal 2d4 damage instead of 1d4 damage.\n\nYou can upgrade the *striking* rune already etched on a weapon to a stronger version, increasing the values of the existing rune to those of the new rune. You must have the formula of the stronger rune to do so, and the Price of the upgrade is the difference between the two runes' Prices.\n\nThe weapon deals three weapon damage dice.",
     "data": {
       "level": 12,
       "rarity": "common",
@@ -36924,7 +36924,7 @@
     "systemVersion": "1.2.10",
     "name": "Striking (Major)",
     "slug": "striking-major-gm-core",
-    "descr": "A *[striking](/item/striking-gm-core)* rune stores destructive magic in the weapon, increasing the weapon damage dice it deals to two instead of one. For instance, a *+1 striking dagger* would deal 2d4 damage instead of 1d4 damage.\n\nYou can upgrade the *striking* rune already etched on a weapon to a stronger version, increasing the values of the existing rune to those of the new rune. You must have the formula of the stronger rune to do so, and the Price of the upgrade is the difference between the two runes' Prices.\n\nThe weapon deals four weapon damage dice.",
+    "descr": "A *[striking](/item/striking-gm-core)* rune stores destructive magic in the weapon, increasing the weapon damage dice it deals to two instead of one. For instance, a *+1 striking [dagger](/item/dagger-player-core)* would deal 2d4 damage instead of 1d4 damage.\n\nYou can upgrade the *striking* rune already etched on a weapon to a stronger version, increasing the values of the existing rune to those of the new rune. You must have the formula of the stronger rune to do so, and the Price of the upgrade is the difference between the two runes' Prices.\n\nThe weapon deals four weapon damage dice.",
     "data": {
       "level": 19,
       "rarity": "common",
@@ -37703,7 +37703,7 @@
     "systemVersion": "1.2.10",
     "name": "Thurible of Revelation (Greater)",
     "slug": "thurible-of-revelation-greater-gm-core",
-    "descr": "This brass censer dangles on a length of chain. Most *thuribles of revelation* are adorned with swirling Empyrean text, though some are iron and feature Diabolic or Chthonian text.",
+    "descr": "This brass censer dangles on a length of chain. Most *thuribles of revelation* are adorned with swirling [Empyrean](/language/empyrean) text, though some are iron and feature [Diabolic](/language/diabolic) or [Chthonian](/language/chthonian) text.",
     "data": {
       "level": 18,
       "rarity": "common",
@@ -37727,8 +37727,8 @@
             "manipulate"
           ],
           "name": "Burn Incense",
-          "text": "**Cost** incense worth at least 5 gp\n\n---\n\n**Effect** You light the incense inside the censer, and it burns for 1 hour. During that time, as long you are holding the thurible, you gain a +3 item bonus to Religion checks, and any critical failure you roll when you Decipher Writing of a religious nature is a failure instead.\n\nOnce per day, when you activate the thurible, you can increase its revelations. During that activation, you can hold the thurible up to your eyes with an [Interact](/action/interact-player-core) action to gain the effects of [See The Unseen](/spell/see-the-unseen-player-core) and [Truesight](/spell/truesight-player-core) for 1 round by peering through the smoke.\n\nEffect: Thurible Of Revelation",
-          "effect": "You light the incense inside the censer, and it burns for 1 hour. During that time, as long you are holding the thurible, you gain a +3 item bonus to Religion checks, and any critical failure you roll when you Decipher Writing of a religious nature is a failure instead.\n\nOnce per day, when you activate the thurible, you can increase its revelations. During that activation, you can hold the thurible up to your eyes with an [Interact](/action/interact-player-core) action to gain the effects of [See The Unseen](/spell/see-the-unseen-player-core) and [Truesight](/spell/truesight-player-core) for 1 round by peering through the smoke.\n\nEffect: Thurible Of Revelation",
+          "text": "**Cost** incense worth at least 5 gp\n\n---\n\n**Effect** You light the incense inside the censer, and it burns for 1 hour. During that time, as long you are holding the thurible, you gain a +3 item bonus to Religion checks, and any critical failure you roll when you [Decipher Writing](/action/decipher-writing-player-core) of a religious nature is a failure instead.\n\nOnce per day, when you activate the thurible, you can increase its revelations. During that activation, you can hold the thurible up to your eyes with an [Interact](/action/interact-player-core) action to gain the effects of [See The Unseen](/spell/see-the-unseen-player-core) and [Truesight](/spell/truesight-player-core) for 1 round by peering through the smoke.\n\nEffect: Thurible Of Revelation",
+          "effect": "You light the incense inside the censer, and it burns for 1 hour. During that time, as long you are holding the thurible, you gain a +3 item bonus to Religion checks, and any critical failure you roll when you [Decipher Writing](/action/decipher-writing-player-core) of a religious nature is a failure instead.\n\nOnce per day, when you activate the thurible, you can increase its revelations. During that activation, you can hold the thurible up to your eyes with an [Interact](/action/interact-player-core) action to gain the effects of [See The Unseen](/spell/see-the-unseen-player-core) and [Truesight](/spell/truesight-player-core) for 1 round by peering through the smoke.\n\nEffect: Thurible Of Revelation",
           "description": "**Cost** incense worth at least 5 gp\n\n---"
         }
       ]
@@ -37759,7 +37759,7 @@
     "systemVersion": "1.2.10",
     "name": "Thurible of Revelation (Lesser)",
     "slug": "thurible-of-revelation-lesser-gm-core",
-    "descr": "This brass censer dangles on a length of chain. Most *thuribles of revelation* are adorned with swirling Empyrean text, though some are iron and feature Diabolic or Chthonian text.",
+    "descr": "This brass censer dangles on a length of chain. Most *thuribles of revelation* are adorned with swirling [Empyrean](/language/empyrean) text, though some are iron and feature [Diabolic](/language/diabolic) or [Chthonian](/language/chthonian) text.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -37783,8 +37783,8 @@
             "manipulate"
           ],
           "name": "Burn Incense",
-          "text": "**Cost** incense worth at least 5 gp\n\n---\n\n**Effect** You light the incense inside the censer, and it burns for 1 hour. During that time, as long you are holding the thurible, you gain a +1 item bonus to Religion checks, and any critical failure you roll when you Decipher Writing of a religious nature is a failure instead.\n\nEffect: Thurible Of Revelation",
-          "effect": "You light the incense inside the censer, and it burns for 1 hour. During that time, as long you are holding the thurible, you gain a +1 item bonus to Religion checks, and any critical failure you roll when you Decipher Writing of a religious nature is a failure instead.\n\nEffect: Thurible Of Revelation",
+          "text": "**Cost** incense worth at least 5 gp\n\n---\n\n**Effect** You light the incense inside the censer, and it burns for 1 hour. During that time, as long you are holding the thurible, you gain a +1 item bonus to Religion checks, and any critical failure you roll when you [Decipher Writing](/action/decipher-writing-player-core) of a religious nature is a failure instead.\n\nEffect: Thurible Of Revelation",
+          "effect": "You light the incense inside the censer, and it burns for 1 hour. During that time, as long you are holding the thurible, you gain a +1 item bonus to Religion checks, and any critical failure you roll when you [Decipher Writing](/action/decipher-writing-player-core) of a religious nature is a failure instead.\n\nEffect: Thurible Of Revelation",
           "description": "**Cost** incense worth at least 5 gp\n\n---"
         }
       ]
@@ -37815,7 +37815,7 @@
     "systemVersion": "1.2.10",
     "name": "Thurible of Revelation (Moderate)",
     "slug": "thurible-of-revelation-moderate-gm-core",
-    "descr": "This brass censer dangles on a length of chain. Most *thuribles of revelation* are adorned with swirling Empyrean text, though some are iron and feature Diabolic or Chthonian text.",
+    "descr": "This brass censer dangles on a length of chain. Most *thuribles of revelation* are adorned with swirling [Empyrean](/language/empyrean) text, though some are iron and feature [Diabolic](/language/diabolic) or [Chthonian](/language/chthonian) text.",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -37839,8 +37839,8 @@
             "manipulate"
           ],
           "name": "Burn Incense",
-          "text": "**Cost** incense worth at least 5 gp\n\n---\n\n**Effect** You light the incense inside the censer, and it burns for 1 hour. During that time, as long you are holding the thurible, you gain a +2 item bonus to Religion checks, and any critical failure you roll when you Decipher Writing of a religious nature is a failure instead.\n\nOnce per day, when you activate the thurible, you can increase its revelations. During that activation, you can hold the thurible up to your eyes with an [Interact](/action/interact-player-core) action to gain the effects of [See The Unseen](/spell/see-the-unseen-player-core) for 1 round by peering through the smoke.\n\nEffect: Thurible Of Revelation",
-          "effect": "You light the incense inside the censer, and it burns for 1 hour. During that time, as long you are holding the thurible, you gain a +2 item bonus to Religion checks, and any critical failure you roll when you Decipher Writing of a religious nature is a failure instead.\n\nOnce per day, when you activate the thurible, you can increase its revelations. During that activation, you can hold the thurible up to your eyes with an [Interact](/action/interact-player-core) action to gain the effects of [See The Unseen](/spell/see-the-unseen-player-core) for 1 round by peering through the smoke.\n\nEffect: Thurible Of Revelation",
+          "text": "**Cost** incense worth at least 5 gp\n\n---\n\n**Effect** You light the incense inside the censer, and it burns for 1 hour. During that time, as long you are holding the thurible, you gain a +2 item bonus to Religion checks, and any critical failure you roll when you [Decipher Writing](/action/decipher-writing-player-core) of a religious nature is a failure instead.\n\nOnce per day, when you activate the thurible, you can increase its revelations. During that activation, you can hold the thurible up to your eyes with an [Interact](/action/interact-player-core) action to gain the effects of [See The Unseen](/spell/see-the-unseen-player-core) for 1 round by peering through the smoke.\n\nEffect: Thurible Of Revelation",
+          "effect": "You light the incense inside the censer, and it burns for 1 hour. During that time, as long you are holding the thurible, you gain a +2 item bonus to Religion checks, and any critical failure you roll when you [Decipher Writing](/action/decipher-writing-player-core) of a religious nature is a failure instead.\n\nOnce per day, when you activate the thurible, you can increase its revelations. During that activation, you can hold the thurible up to your eyes with an [Interact](/action/interact-player-core) action to gain the effects of [See The Unseen](/spell/see-the-unseen-player-core) for 1 round by peering through the smoke.\n\nEffect: Thurible Of Revelation",
           "description": "**Cost** incense worth at least 5 gp\n\n---"
         }
       ]
@@ -37871,7 +37871,7 @@
     "systemVersion": "1.2.10",
     "name": "Tideplate",
     "slug": "tideplate-gm-core",
-    "descr": "Rippling water motifs decorate this simple suit of +1 *resilient full plate*. The plate has been altered for underwater use, so it's check penalty doesn't apply to Acrobatics or Athletics checks in water or similar liquids. While wearing the armor, you gain a +2 item bonus to Athletics checks to Swim, and you can breathe underwater.",
+    "descr": "Rippling water motifs decorate this simple suit of +1 *[resilient](/item/resilient-gm-core) [full plate](/item/full-plate-player-core)*. The plate has been altered for underwater use, so it's check penalty doesn't apply to Acrobatics or Athletics checks in water or similar liquids. While wearing the armor, you gain a +2 item bonus to Athletics checks to [Swim](/action/swim-player-core), and you can breathe underwater.",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -37908,8 +37908,8 @@
             "polymorph"
           ],
           "name": "Submerge",
-          "text": "**Frequency** once per day\n\n**Requirements** You're in water that covers at least half of your body.\n\n---\n\n**Effect** You merge with the water for 10 minutes. While merged, you can't move, you can see through the water if it's clear enough, and you can hear what's going on outside of the water. Water typically can't take damage, but if the water you're merged in is subject to electricity damage or an ability or effect that destroys or dries water, you're expelled from the water and take 10d6 damage. *Control water* expels you without dealing damage.",
-          "effect": "You merge with the water for 10 minutes. While merged, you can't move, you can see through the water if it's clear enough, and you can hear what's going on outside of the water. Water typically can't take damage, but if the water you're merged in is subject to electricity damage or an ability or effect that destroys or dries water, you're expelled from the water and take 10d6 damage. *Control water* expels you without dealing damage.",
+          "text": "**Frequency** once per day\n\n**Requirements** You're in water that covers at least half of your body.\n\n---\n\n**Effect** You merge with the water for 10 minutes. While merged, you can't move, you can see through the water if it's clear enough, and you can hear what's going on outside of the water. Water typically can't take damage, but if the water you're merged in is subject to electricity damage or an ability or effect that destroys or dries water, you're expelled from the water and take 10d6 damage. *[Control water](/spell/control-water-player-core)* expels you without dealing damage.",
+          "effect": "You merge with the water for 10 minutes. While merged, you can't move, you can see through the water if it's clear enough, and you can hear what's going on outside of the water. Water typically can't take damage, but if the water you're merged in is subject to electricity damage or an ability or effect that destroys or dries water, you're expelled from the water and take 10d6 damage. *[Control water](/spell/control-water-player-core)* expels you without dealing damage.",
           "description": "**Frequency** once per day\n\n**Requirements** You're in water that covers at least half of your body.\n\n---"
         }
       ]
@@ -37939,7 +37939,7 @@
     "systemVersion": "1.2.10",
     "name": "Tiger Menuki",
     "slug": "tiger-menuki-gm-core",
-    "descr": "---\n\nThis tiger formed of pewter snarls viciously from your weapon's grip. When you activate the tiger, the weapon gains the forceful and [sweep](/trait/sweep) traits on the triggering Strike and all other Strikes for 1 minute.\n\nEffect: Tiger Menuki",
+    "descr": "---\n\nThis tiger formed of pewter snarls viciously from your weapon's grip. When you activate the tiger, the weapon gains the [forceful](/trait/forceful) and [sweep](/trait/sweep) traits on the triggering Strike and all other Strikes for 1 minute.\n\nEffect: Tiger Menuki",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -38209,7 +38209,7 @@
     "systemVersion": "1.2.10",
     "name": "Tracker's Goggles",
     "slug": "tracker-s-goggles-gm-core",
-    "descr": "These lenses of forest-green glass are bound in rough leather stitched with crude twine.\n\nWhile wearing these goggles, you gain a +1 bonus to Survival checks to Sense Direction and Track.\n\nIf you fail a check to Track, you can try again after 30 minutes rather than an hour.",
+    "descr": "These lenses of forest-green glass are bound in rough leather stitched with crude twine.\n\nWhile wearing these goggles, you gain a +1 bonus to Survival checks to [Sense Direction](/action/sense-direction-player-core) and [Track](/action/track-player-core).\n\nIf you fail a check to Track, you can try again after 30 minutes rather than an hour.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -38259,7 +38259,7 @@
     "systemVersion": "1.2.10",
     "name": "Tracker's Goggles (Greater)",
     "slug": "tracker-s-goggles-greater-gm-core",
-    "descr": "These lenses of forest-green glass are bound in rough leather stitched with crude twine.\n\nWhile wearing these goggles, you gain a +2 bonus to Survival checks to Sense Direction and Track.\n\nIf you fail a check to Track, you can try again after 15 minutes rather than an hour.",
+    "descr": "These lenses of forest-green glass are bound in rough leather stitched with crude twine.\n\nWhile wearing these goggles, you gain a +2 bonus to Survival checks to [Sense Direction](/action/sense-direction-player-core) and [Track](/action/track-player-core).\n\nIf you fail a check to Track, you can try again after 15 minutes rather than an hour.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -38366,7 +38366,7 @@
     "systemVersion": "1.2.10",
     "name": "Trident of Lightning",
     "slug": "trident-of-lightning-gm-core",
-    "descr": "---\n\nIf thrown without being activated, it wobbles in the air and fails to strike true.\n\nWhen you Activate the trident, the carvings crackle with electricity. You then hurl the trident. It shatters immediately after leaving your hand and unleashes its magic as a 4th-rank Lightning Bolt originating from your space.\n\nThe bolt deals 5d12 electricity damage and has a basic Reflex DC 25 save.\n\n---",
+    "descr": "---\n\nIf thrown without being activated, it wobbles in the air and fails to strike true.\n\nWhen you Activate the trident, the carvings crackle with electricity. You then hurl the trident. It shatters immediately after leaving your hand and unleashes its magic as a 4th-rank [Lightning Bolt](/spell/lightning-bolt-player-core) originating from your space.\n\nThe bolt deals 5d12 electricity damage and has a basic Reflex DC 25 save.\n\n---",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -38638,8 +38638,8 @@
             "manipulate"
           ],
           "name": "Form Staff",
-          "text": "---\n\n**Effect** You cause the twigs to rapidly grow or contract, reshaping into a *+1 striking staff*, a *+1 striking bo staff*, or its disk form. In its disk form, it has negligible Bulk and must be held in one hand to be activated. In the other forms, it has the same Bulk as a normal weapon of its type. You can switch your grip as part of the activation.\n\nWhen you expand the item, you can use the force of the expansion to High Jump or to try to Force Open a door or the like by wedging the disk into a gap before activation. The staff makes the Athletics check with a 1d20+15 modifier.",
-          "effect": "You cause the twigs to rapidly grow or contract, reshaping into a *+1 striking staff*, a *+1 striking bo staff*, or its disk form. In its disk form, it has negligible Bulk and must be held in one hand to be activated. In the other forms, it has the same Bulk as a normal weapon of its type. You can switch your grip as part of the activation.\n\nWhen you expand the item, you can use the force of the expansion to High Jump or to try to Force Open a door or the like by wedging the disk into a gap before activation. The staff makes the Athletics check with a 1d20+15 modifier.",
+          "text": "---\n\n**Effect** You cause the twigs to rapidly grow or contract, reshaping into a *+1 striking staff*, a *+1 striking [bo staff](/item/bo-staff-player-core)*, or its disk form. In its disk form, it has negligible Bulk and must be held in one hand to be activated. In the other forms, it has the same Bulk as a normal weapon of its type. You can switch your grip as part of the activation.\n\nWhen you expand the item, you can use the force of the expansion to [High Jump](/action/high-jump-player-core) or to try to [Force Open](/action/force-open-player-core) a door or the like by wedging the disk into a gap before activation. The staff makes the Athletics check with a 1d20+15 modifier.",
+          "effect": "You cause the twigs to rapidly grow or contract, reshaping into a *+1 striking staff*, a *+1 striking [bo staff](/item/bo-staff-player-core)*, or its disk form. In its disk form, it has negligible Bulk and must be held in one hand to be activated. In the other forms, it has the same Bulk as a normal weapon of its type. You can switch your grip as part of the activation.\n\nWhen you expand the item, you can use the force of the expansion to [High Jump](/action/high-jump-player-core) or to try to [Force Open](/action/force-open-player-core) a door or the like by wedging the disk into a gap before activation. The staff makes the Athletics check with a 1d20+15 modifier.",
           "description": "---"
         }
       ]
@@ -39142,7 +39142,7 @@
     "systemVersion": "1.2.10",
     "name": "Vine Arrow",
     "slug": "vine-arrow-gm-core",
-    "descr": "---\n\nLeafy stalks protrude from the shaft of this rustic arrow. When an activated *vine arrow* hits a target, the arrow's shaft splits and grows, wrapping the target in vines.\n\nThe target takes a –10-foot circumstance penalty to its Speeds for 2d4 rounds, or until it Escapes against a DC of 19. On a critical hit, the target is also Immobilized until it Escapes.",
+    "descr": "---\n\nLeafy stalks protrude from the shaft of this rustic arrow. When an activated *vine arrow* hits a target, the arrow's shaft splits and grows, wrapping the target in vines.\n\nThe target takes a –10-foot circumstance penalty to its Speeds for 2d4 rounds, or until it [Escapes](/action/escape-player-core) against a DC of 19. On a critical hit, the target is also [Immobilized](/condition/immobilized-player-core) until it Escapes.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -39199,7 +39199,7 @@
     "systemVersion": "1.2.10",
     "name": "Viper's Fang",
     "slug": "viper-s-fang-gm-core",
-    "descr": "---\n\nWhen you activate this resin-strengthened viper skull, make a melee Strike against the triggering creature.\n\nIf you have Reactive Strike, you can activate the *viper's fang* as a free action.\n\nIf your attack is a critical hit and the trigger was a manipulate action, you disrupt that action.\n\nThis Strike doesn't count toward your multiple attack penalty, and your multiple attack penalty doesn't apply to this Strike.\n\n---\n\nIf you hit with this attack, the creature is exposed to viper fang venom.\n\n**Viper Fang Venom** (poison)\n\n**Saving Throw** Fortitude DC 32\n\n**Maximum Duration** 4 rounds\n\n**Stage 1** 3d10 poison damage and [Enfeebled 1](/condition/enfeebled-player-core).",
+    "descr": "---\n\nWhen you activate this resin-strengthened viper skull, make a melee Strike against the triggering creature.\n\nIf you have Reactive Strike, you can activate the *viper's fang* as a free action.\n\nIf your attack is a critical hit and the trigger was a manipulate action, you disrupt that action.\n\nThis Strike doesn't count toward your multiple attack penalty, and your multiple attack penalty doesn't apply to this Strike.\n\n---\n\nIf you hit with this attack, the creature is exposed to viper fang venom.\n\n**Viper Fang Venom** ([poison](/trait/poison))\n\n**Saving Throw** Fortitude DC 32\n\n**Maximum Duration** 4 rounds\n\n**Stage 1** 3d10 poison damage and [Enfeebled 1](/condition/enfeebled-player-core).",
     "data": {
       "level": 14,
       "rarity": "common",
@@ -39440,9 +39440,9 @@
       "activations": [
         {
           "name": "Group Voyage",
-          "text": "10 minutes (concentrate, manipulate)\n\n---\n\n**Effect** As you activate the pack, you can harness up to four willing creatures to the ropes on the pack. At the end of the activation time, the pack casts a 7th-rank [Interplanar Teleport](/spell/interplanar-teleport-player-core) or Teleport spell, transporting you and everyone attached to the pack. Attempt a Survival DC 45 check. On a success, you arrive 25 miles off target using *interplanar teleport* or halve the distance you're off-target with *teleport*. On a critical success, you arrive exactly on target",
+          "text": "10 minutes ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n---\n\n**Effect** As you activate the pack, you can harness up to four willing creatures to the ropes on the pack. At the end of the activation time, the pack casts a 7th-rank [Interplanar Teleport](/spell/interplanar-teleport-player-core) or Teleport spell, transporting you and everyone attached to the pack. Attempt a Survival DC 45 check. On a success, you arrive 25 miles off target using *interplanar teleport* or halve the distance you're off-target with *teleport*. On a critical success, you arrive exactly on target",
           "effect": "As you activate the pack, you can harness up to four willing creatures to the ropes on the pack. At the end of the activation time, the pack casts a 7th-rank [Interplanar Teleport](/spell/interplanar-teleport-player-core) or Teleport spell, transporting you and everyone attached to the pack. Attempt a Survival DC 45 check. On a success, you arrive 25 miles off target using *interplanar teleport* or halve the distance you're off-target with *teleport*. On a critical success, you arrive exactly on target",
-          "description": "10 minutes (concentrate, manipulate)\n\n---"
+          "description": "10 minutes ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n---"
         }
       ]
     },
@@ -40916,8 +40916,8 @@
             "manipulate"
           ],
           "name": "Release the Lie",
-          "text": "---\n\n**Effect** You unstopper the vial and release the lie, creating the effect of a Fabricated Truth (DC 47). The vial is emptied and can never be activated again.\n\n---",
-          "effect": "You unstopper the vial and release the lie, creating the effect of a Fabricated Truth (DC 47). The vial is emptied and can never be activated again.\n\n---",
+          "text": "---\n\n**Effect** You unstopper the vial and release the lie, creating the effect of a [Fabricated Truth](/spell/fabricated-truth-player-core) (DC 47). The vial is emptied and can never be activated again.\n\n---",
+          "effect": "You unstopper the vial and release the lie, creating the effect of a [Fabricated Truth](/spell/fabricated-truth-player-core) (DC 47). The vial is emptied and can never be activated again.\n\n---",
           "description": "---"
         }
       ],
@@ -41012,8 +41012,8 @@
             "manipulate"
           ],
           "name": "Take to the Skies",
-          "text": "**Frequency** once per hour\n\n---\n\n**Effect** You trace the rune on the front of the breastplate, and the armor's ephemeral wings grow tangible, granting you a fly Speed of 25 feet or your land Speed, whichever is slower. This effect lasts for 5 minutes or until you Dismiss it. Once the effect ends, the wings disappear completely, reappearing in their ephemeral form 1 hour later",
-          "effect": "You trace the rune on the front of the breastplate, and the armor's ephemeral wings grow tangible, granting you a fly Speed of 25 feet or your land Speed, whichever is slower. This effect lasts for 5 minutes or until you Dismiss it. Once the effect ends, the wings disappear completely, reappearing in their ephemeral form 1 hour later",
+          "text": "**Frequency** once per hour\n\n---\n\n**Effect** You trace the rune on the front of the breastplate, and the armor's ephemeral wings grow tangible, granting you a [fly Speed](/rule/fly-speed-rules-2350) of 25 feet or your land Speed, whichever is slower. This effect lasts for 5 minutes or until you [Dismiss](/action/dismiss-player-core) it. Once the effect ends, the wings disappear completely, reappearing in their ephemeral form 1 hour later",
+          "effect": "You trace the rune on the front of the breastplate, and the armor's ephemeral wings grow tangible, granting you a [fly Speed](/rule/fly-speed-rules-2350) of 25 feet or your land Speed, whichever is slower. This effect lasts for 5 minutes or until you [Dismiss](/action/dismiss-player-core) it. Once the effect ends, the wings disappear completely, reappearing in their ephemeral form 1 hour later",
           "description": "**Frequency** once per hour\n\n---"
         }
       ]
@@ -41069,8 +41069,8 @@
             "manipulate"
           ],
           "name": "Take to the Skies",
-          "text": "---\n\n**Effect** You trace the rune on the front of the breastplate and the armor's ephemeral wings grow tangible, granting you a fly Speed of 25 feet or your land Speed, whichever is slower.\n\nOnce activated, the wings remain tangible indefinitely. You can Dismiss the activation if you choose, and you don't have to wait an hour to activate the rune again. Once the effect ends, the wings return to their ephemeral form.",
-          "effect": "You trace the rune on the front of the breastplate and the armor's ephemeral wings grow tangible, granting you a fly Speed of 25 feet or your land Speed, whichever is slower.\n\nOnce activated, the wings remain tangible indefinitely. You can Dismiss the activation if you choose, and you don't have to wait an hour to activate the rune again. Once the effect ends, the wings return to their ephemeral form.",
+          "text": "---\n\n**Effect** You trace the rune on the front of the breastplate and the armor's ephemeral wings grow tangible, granting you a [fly Speed](/rule/fly-speed-rules-2350) of 25 feet or your land Speed, whichever is slower.\n\nOnce activated, the wings remain tangible indefinitely. You can [Dismiss](/action/dismiss-player-core) the activation if you choose, and you don't have to wait an hour to activate the rune again. Once the effect ends, the wings return to their ephemeral form.",
+          "effect": "You trace the rune on the front of the breastplate and the armor's ephemeral wings grow tangible, granting you a [fly Speed](/rule/fly-speed-rules-2350) of 25 feet or your land Speed, whichever is slower.\n\nOnce activated, the wings remain tangible indefinitely. You can [Dismiss](/action/dismiss-player-core) the activation if you choose, and you don't have to wait an hour to activate the rune again. Once the effect ends, the wings return to their ephemeral form.",
           "description": "---"
         }
       ]
@@ -41233,7 +41233,7 @@
     "systemVersion": "1.2.10",
     "name": "Wounding",
     "slug": "wounding-gm-core",
-    "descr": "Weapons with *wounding* runes are said to thirst for blood. When you hit a creature with a *wounding* weapon, you deal an extra 1d6 persistent bleed damage.",
+    "descr": "Weapons with *wounding* runes are said to thirst for blood. When you hit a creature with a *wounding* weapon, you deal an extra 1d6 [persistent bleed damage](/condition/persistent-damage-player-core).",
     "data": {
       "level": 7,
       "rarity": "common",

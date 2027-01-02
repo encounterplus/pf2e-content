@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "Acupuncturist",
     "slug": "acupuncturist-tian-xia-character-guide-background-background-471",
-    "descr": "Choose two attribute boosts. One must be to Wisdom\nor Dexterity, and one is a free attribute boost.\n\nYou're trained in the Medicine skill, and the Acupuncture Lore skill. You gain the [Battle Medicine](/feat/battle-medicine-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to Wisdom\nor Dexterity, and one is a free attribute boost.\n\nYou're trained in the [Medicine](/rule/medicine-skill-player-core) skill, and the Acupuncture Lore skill. You gain the [Battle Medicine](/feat/battle-medicine-player-core) skill feat.",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -40,7 +40,7 @@
     "systemVersion": "1.2.10",
     "name": "Banished Celestial",
     "slug": "banished-celestial-tian-xia-character-guide-background-background-483",
-    "descr": "You gain two free attribute boosts. You choose one, and the GM chooses the other based on your past life.\n\nYou’re trained in any one skill of your choice and any one Lore skill of your choice. You gain the Enlightenment in Adversity ability.",
+    "descr": "You gain two free attribute boosts. You choose one, and the GM chooses the other based on your past life.\n\nYou’re trained in any one skill of your choice and any one [Lore](/rule/lore-skill-player-core) skill of your choice. You gain the Enlightenment in Adversity ability.",
     "data": {
       "rarity": "rare",
       "traits": [],
@@ -74,7 +74,7 @@
     "systemVersion": "1.2.10",
     "name": "Eagle Hunter",
     "slug": "eagle-hunter-tian-xia-character-guide-background-background-484",
-    "descr": "Choose two attribute boosts. One must be to Strength\nor Wisdom, and one is a free attribute boost.\n\nYou're trained in the Nature skill, and the Hunting Lore skill. You gain the [Pet](/feat/pet-player-core) general feat and the [Train Animal](/feat/train-animal-player-core) skill feat, but you can use these feats only to gain and train eagles. Your trained eagles can perform the [Aid](/action/aid-player-core) action when you attempt a Nature, [Perception](/rule/perception-rules-2298), or Survival skill check. This benefit applies to only you and other characters with the eagle [hunter](/background/hunter-player-core) background.",
+    "descr": "Choose two attribute boosts. One must be to Strength\nor Wisdom, and one is a free attribute boost.\n\nYou're trained in the [Nature](/rule/nature-skill-player-core) skill, and the Hunting Lore skill. You gain the [Pet](/feat/pet-player-core) general feat and the [Train Animal](/feat/train-animal-player-core) skill feat, but you can use these feats only to gain and train eagles. Your trained eagles can perform the [Aid](/action/aid-player-core) action when you attempt a Nature, [Perception](/rule/perception-rules-2298), or [Survival](/rule/survival-skill-player-core) skill check. This benefit applies to only you and other characters with the eagle [hunter](/background/hunter-player-core) background.",
     "data": {
       "rarity": "rare",
       "traits": [],
@@ -142,7 +142,7 @@
     "systemVersion": "1.2.10",
     "name": "Favored",
     "slug": "favored-tian-xia-character-guide-background-background-486",
-    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Charisma**, and one is a free attribute boost. You’re trained in Diplomacy, Performance, or Society.\n\nYou’re trained in a Lore skill of your choice. You gain the Name Drop reaction. At the GM’s discretion, you can ask your patron for further assistance and favors, such as monetary or political support. You must keep your patron’s favor to avoid losing your benefits; what this entails is between you and the GM but usually implies never publicly speaking or acting against your patron’s wishes. If you offend your patron, you lose Name Drop until you reconcile with them.",
+    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Charisma**, and one is a free attribute boost. You’re trained in [Diplomacy](/rule/diplomacy-skill-player-core), [Performance](/rule/performance-skill-player-core), or [Society](/rule/society-skill-player-core).\n\nYou’re trained in a [Lore](/rule/lore-skill-player-core) skill of your choice. You gain the Name Drop reaction. At the GM’s discretion, you can ask your patron for further assistance and favors, such as monetary or political support. You must keep your patron’s favor to avoid losing your benefits; what this entails is between you and the GM but usually implies never publicly speaking or acting against your patron’s wishes. If you offend your patron, you lose Name Drop until you reconcile with them.",
     "data": {
       "rarity": "rare",
       "traits": [],
@@ -176,7 +176,7 @@
     "systemVersion": "1.2.10",
     "name": "Gossip",
     "slug": "gossip-tian-xia-character-guide-background-background-473",
-    "descr": "Choose two attribute boosts. One must be to Charisma\nor Intelligence, and one is a free attribute boost.\n\nYou're trained in the Diplomacy skill, and a Lore skill skill of your choice. You gain the [Hobnobber](/feat/hobnobber-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to Charisma\nor Intelligence, and one is a free attribute boost.\n\nYou're trained in the [Diplomacy](/rule/diplomacy-skill-player-core) skill, and a Lore skill skill of your choice. You gain the [Hobnobber](/feat/hobnobber-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -210,7 +210,7 @@
     "systemVersion": "1.2.10",
     "name": "Jeweler",
     "slug": "jeweler-tian-xia-character-guide-background-background-474",
-    "descr": "Choose two attribute boosts. One must be to Wisdom\nor Intelligence, and one is a free attribute boost.\n\nYou're trained in the Crafting skill, and the Gem Lore skill. You gain the [Crafter's Appraisal](/feat/crafter-s-appraisal-player-core-2) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to Wisdom\nor Intelligence, and one is a free attribute boost.\n\nYou're trained in the [Crafting](/rule/crafting-skill-player-core) skill, and the Gem Lore skill. You gain the [Crafter's Appraisal](/feat/crafter-s-appraisal-player-core-2) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -244,7 +244,7 @@
     "systemVersion": "1.2.10",
     "name": "Kaiju Stalker",
     "slug": "kaiju-stalker-tian-xia-character-guide-background-background-488",
-    "descr": "Choose two attribute boosts. One must be to **Strength or Dexterity**, and one is a free attribute boost.\n\nYou’re trained in Athletics and gain one Athletics skill feat of your choice, best suited toward the style of hunting you prefer.\n\nYou’re trained in Kaiju Lore. When rolling a [Recall Knowledge](/action/recall-knowledge-player-core) check using Kaiju Lore and you have sight of one item that belongs to the kaiju you’re attempting to Recall Knowledge about, you gain a +1 circumstance bonus to the skill check. The item can range from a scale to slime, to a footprint, or to crafted or harvested goods.",
+    "descr": "Choose two attribute boosts. One must be to **Strength or Dexterity**, and one is a free attribute boost.\n\nYou’re trained in [Athletics](/rule/athletics-skill-player-core) and gain one Athletics skill feat of your choice, best suited toward the style of hunting you prefer.\n\nYou’re trained in Kaiju Lore. When rolling a [Recall Knowledge](/action/recall-knowledge-player-core) check using Kaiju Lore and you have sight of one item that belongs to the kaiju you’re attempting to Recall Knowledge about, you gain a +1 circumstance bonus to the skill check. The item can range from a scale to slime, to a footprint, or to crafted or harvested goods.",
     "data": {
       "rarity": "rare",
       "traits": [],
@@ -278,7 +278,7 @@
     "systemVersion": "1.2.10",
     "name": "Ocean Diver",
     "slug": "ocean-diver-tian-xia-character-guide-background-background-475",
-    "descr": "Choose two attribute boosts. One must be to Constitution\nor Wisdom, and one is a free attribute boost.\n\nYou're trained in the Athletics skill, and the Ocean Lore skill. You gain the [Underwater Marauder](/feat/underwater-marauder-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to Constitution\nor Wisdom, and one is a free attribute boost.\n\nYou're trained in the [Athletics](/rule/athletics-skill-player-core) skill, and the Ocean Lore skill. You gain the [Underwater Marauder](/feat/underwater-marauder-player-core) skill feat.",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -346,7 +346,7 @@
     "systemVersion": "1.2.10",
     "name": "Remittance Agent",
     "slug": "remittance-agent-tian-xia-character-guide-background-background-477",
-    "descr": "Choose two attribute boosts. One must be to Constitution\nor Intelligence, and one is a free attribute boost.\n\nYou're trained in the Society skill, and the Labor Lore skill or Mercenary Lore. You gain the [Experienced Professional](/feat/experienced-professional-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to Constitution\nor Intelligence, and one is a free attribute boost.\n\nYou're trained in the [Society](/rule/society-skill-player-core) skill, and the Labor Lore skill or Mercenary Lore. You gain the [Experienced Professional](/feat/experienced-professional-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -380,7 +380,7 @@
     "systemVersion": "1.2.10",
     "name": "Runaway Noble",
     "slug": "runaway-noble-tian-xia-character-guide-background-background-476",
-    "descr": "Choose two attribute boosts. One must be to Charisma\nor Intelligence, and one is a free attribute boost.\n\nYou're trained in the Diplomacy skill, and the Genealogy Lore skill or Heraldry Lore. You gain the [Bon Mot](/feat/bon-mot-player-core-2) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to Charisma\nor Intelligence, and one is a free attribute boost.\n\nYou're trained in the [Diplomacy](/rule/diplomacy-skill-player-core) skill, and the Genealogy Lore skill or Heraldry Lore. You gain the [Bon Mot](/feat/bon-mot-player-core-2) skill feat.",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -414,7 +414,7 @@
     "systemVersion": "1.2.10",
     "name": "Silk Farmer",
     "slug": "silk-farmer-tian-xia-character-guide-background-background-478",
-    "descr": "Choose two attribute boosts. One must be to Wisdom\nor Intelligence, and one is a free attribute boost.\n\nYou're trained in the Crafting skill, and the Sericulture Lore skill. You gain the [Specialty Crafting](/feat/specialty-crafting-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to Wisdom\nor Intelligence, and one is a free attribute boost.\n\nYou're trained in the [Crafting](/rule/crafting-skill-player-core) skill, and the Sericulture Lore skill. You gain the [Specialty Crafting](/feat/specialty-crafting-player-core) skill feat.",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -448,7 +448,7 @@
     "systemVersion": "1.2.10",
     "name": "Streetfood Vendor",
     "slug": "streetfood-vendor-tian-xia-character-guide-background-background-479",
-    "descr": "Choose two attribute boosts. One must be to Strength\nor Dexterity, and one is a free attribute boost.\n\nYou're trained in your choice of either the Crafting\n or the Society skill, as well as the Cooking Lore skill. You gain the [Seasoned](/feat/seasoned-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to Strength\nor Dexterity, and one is a free attribute boost.\n\nYou're trained in your choice of either the [Crafting](/rule/crafting-skill-player-core)\n or the [Society](/rule/society-skill-player-core) skill, as well as the Cooking Lore skill. You gain the [Seasoned](/feat/seasoned-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -482,7 +482,7 @@
     "systemVersion": "1.2.10",
     "name": "Tiffin Box Deliverer",
     "slug": "tiffin-box-deliverer-tian-xia-character-guide-background-background-480",
-    "descr": "Choose two attribute boosts. One must be to Dexterity\nor Intelligence, and one is a free attribute boost.\n\nYou're trained in the Society skill, and the Labor Lore skill. You gain the [Streetwise](/feat/streetwise-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to Dexterity\nor Intelligence, and one is a free attribute boost.\n\nYou're trained in the [Society](/rule/society-skill-player-core) skill, and the Labor Lore skill. You gain the [Streetwise](/feat/streetwise-player-core) skill feat.",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -516,7 +516,7 @@
     "systemVersion": "1.2.10",
     "name": "Traveling Gourmand",
     "slug": "traveling-gourmand-tian-xia-character-guide-background-background-482",
-    "descr": "Choose two attribute boosts. One must be to Dexterity\nor Intelligence, and one is a free attribute boost.\n\nYou're trained in the Survival skill, and the Cooking Lore skill. You gain the [Forager](/feat/forager-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to Dexterity\nor Intelligence, and one is a free attribute boost.\n\nYou're trained in the [Survival](/rule/survival-skill-player-core) skill, and the Cooking Lore skill. You gain the [Forager](/feat/forager-player-core) skill feat.",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -550,7 +550,7 @@
     "systemVersion": "1.2.10",
     "name": "Warded by Kami",
     "slug": "warded-by-kami-tian-xia-character-guide-background-background-487",
-    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Wisdom**, and one is a free attribute boost.\n\nYou’re trained in Occultism and Spirit Lore. You also gain a ward that binds you to a specific animal, plant, object, or location of your choice. Once per day, you can spend an [Interact](/action/interact-player-core) action to merge with your ward and heal Hit Points equal to your level. This action has the [healing](/trait/healing) trait.",
+    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Wisdom**, and one is a free attribute boost.\n\nYou’re trained in [Occultism](/rule/occultism-skill-player-core) and Spirit Lore. You also gain a ward that binds you to a specific animal, plant, object, or location of your choice. Once per day, you can spend an [Interact](/action/interact-player-core) action to merge with your ward and heal Hit Points equal to your level. This action has the [healing](/trait/healing) trait.",
     "data": {
       "rarity": "rare",
       "traits": [],
@@ -584,7 +584,7 @@
     "systemVersion": "1.2.10",
     "name": "Weaver",
     "slug": "weaver-tian-xia-character-guide-background-background-481",
-    "descr": "Choose two attribute boosts. One must be to Dexterity\nor Wisdom, and one is a free attribute boost.\n\nYou're trained in the Crafting skill, and the Basket Weaving Lore skill or Tapestry Lore or Textile Lore. You gain the [Specialty Crafting](/feat/specialty-crafting-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to Dexterity\nor Wisdom, and one is a free attribute boost.\n\nYou're trained in the [Crafting](/rule/crafting-skill-player-core) skill, and the Basket Weaving Lore skill or Tapestry Lore or Textile Lore. You gain the [Specialty Crafting](/feat/specialty-crafting-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],

@@ -345,7 +345,7 @@
     "systemVersion": "1.2.10",
     "name": "Agathion",
     "slug": "agathion",
-    "descr": "Most agathions are [holy](/trait/holy), have darkvision, and have a [weakness](/rule/weakness-rules-2317) to [unholy](/trait/unholy).",
+    "descr": "Most agathions are [holy](/trait/holy), have [darkvision](/action/darkvision-monster-core), and have a [weakness](/rule/weakness-rules-2317) to [unholy](/trait/unholy).",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -868,7 +868,7 @@
     "systemVersion": "1.2.10",
     "name": "Aquadynamic",
     "slug": "aquadynamic",
-    "descr": "This armor is designed for use underwater, with streamlined design and buoyant materials used in strategic places. You don't apply the armor's check penalty to Acrobatics or Athletics checks in water or similar liquids.",
+    "descr": "This armor is designed for use underwater, with streamlined design and buoyant materials used in strategic places. You don't apply the armor's check penalty to [Acrobatics](/rule/acrobatics-skill-player-core) or [Athletics](/rule/athletics-skill-player-core) checks in water or similar liquids.",
     "data": {
       "type": "armor",
       "rarity": "common",
@@ -1166,7 +1166,7 @@
     "systemVersion": "1.2.10",
     "name": "Asura",
     "slug": "asura",
-    "descr": "asura These fiends are physical manifestations of divine accidents. Asuras typically have darkvision, immunity to [curses](/trait/curse), and a weakness to [holy](/trait/holy).",
+    "descr": "asura These fiends are physical manifestations of divine accidents. Asuras typically have [darkvision](/action/darkvision-monster-core), immunity to [curses](/trait/curse), and a weakness to [holy](/trait/holy).",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -2997,7 +2997,7 @@
     "systemVersion": "1.2.10",
     "name": "Composition",
     "slug": "composition",
-    "descr": "To cast a composition cantrip or focus spell, you use a type of Performance. If the spell requires an auditory performance, you might recite a poem, sing a song, or perform a dramatic monologue. If the spell requires a visual performance, you might dance or pantomime. You can cast only one composition spell each turn, and you can have only one active at a time. If you cast a new composition spell, any ongoing effects from your previous composition spell end immediately.",
+    "descr": "To cast a composition cantrip or focus spell, you use a type of [Performance](/rule/performance-skill-player-core). If the spell requires an auditory performance, you might recite a poem, sing a song, or perform a dramatic monologue. If the spell requires a visual performance, you might dance or pantomime. You can cast only one composition spell each turn, and you can have only one active at a time. If you cast a new composition spell, any ongoing effects from your previous composition spell end immediately.",
     "data": {
       "type": "class-specific",
       "rarity": "common",
@@ -5479,7 +5479,7 @@
     "systemVersion": "1.2.10",
     "name": "Finisher",
     "slug": "finisher",
-    "descr": "Finishers are spectacular finishing moves that use your panache. Finishers can be used only with weapons that deal additional damage with precise strike ([agile](/trait/agile) or [finesse](/trait/finesse) melee weapons or [unarmed](/trait/unarmed) attacks, for most swashbucklers). You can use a finisher only if you have panache, and you lose your panache immediately after performing a finisher. Once you use a finisher, you can't use actions that have the [attack](/trait/attack) trait for the rest of your turn.\n\nSome finisher actions also grant an effect on a failure. Effects added on a failure don't apply on a critical failure. If your finisher action succeeds, you can still choose to apply the failure effect instead. For example, you might do this when an attack deals no damage due to [resistance](/rule/resistance-rules-2318).",
+    "descr": "Finishers are spectacular finishing moves that use your panache. Finishers can be used only with weapons that deal additional damage with precise strike ([agile](/trait/agile) or [finesse](/trait/finesse) melee weapons or [unarmed](/trait/unarmed) attacks, for most [swashbucklers](/class/swashbuckler-player-core-2)). You can use a finisher only if you have panache, and you lose your panache immediately after performing a finisher. Once you use a finisher, you can't use actions that have the [attack](/trait/attack) trait for the rest of your turn.\n\nSome finisher actions also grant an effect on a failure. Effects added on a failure don't apply on a critical failure. If your finisher action succeeds, you can still choose to apply the failure effect instead. For example, you might do this when an attack deals no damage due to [resistance](/rule/resistance-rules-2318).",
     "data": {
       "type": "class-specific",
       "rarity": "common",
@@ -5744,7 +5744,7 @@
     "systemVersion": "1.2.10",
     "name": "Foldaway",
     "slug": "foldaway",
-    "descr": "This shield can collapse into a smaller form attached to a [gauntlet](/item/gauntlet-player-core) for stability and easy travel. You can use an [Interact](/action/interact-player-core) action to deploy or stow the shield. While it's deployed, you can Raise the Shield as long as you have that hand free or are holding an object of light Bulk that's not a weapon in that hand. The shield impedes the use of your hand while it's deployed. Though you can still hold items in that hand, you can't wield weapons in that hand, operate anything that takes two hands, or attack with the gauntlet.\n\n A foldaway shield must be attached to a gauntlet for stability. It can be affixed to an item with 10 minutes of work and a successful DC 10 Crafting check; this includes the time needed to remove the shield from a previous gauntlet, if necessary. If the gauntlet is destroyed, the foldaway shield can usually be salvaged. The collapsible nature of the shield makes it impossible to affix an [attached](/trait/attached) weapon to it.",
+    "descr": "This shield can collapse into a smaller form attached to a [gauntlet](/item/gauntlet-player-core) for stability and easy travel. You can use an [Interact](/action/interact-player-core) action to deploy or stow the shield. While it's deployed, you can Raise the Shield as long as you have that hand free or are holding an object of light Bulk that's not a weapon in that hand. The shield impedes the use of your hand while it's deployed. Though you can still hold items in that hand, you can't wield weapons in that hand, operate anything that takes two hands, or attack with the gauntlet.\n\n A foldaway shield must be attached to a gauntlet for stability. It can be affixed to an item with 10 minutes of work and a successful DC 10 [Crafting](/rule/crafting-skill-player-core) check; this includes the time needed to remove the shield from a previous gauntlet, if necessary. If the gauntlet is destroyed, the foldaway shield can usually be salvaged. The collapsible nature of the shield makes it impossible to affix an [attached](/trait/attached) weapon to it.",
     "data": {
       "type": "shield",
       "rarity": "common",
@@ -6590,7 +6590,7 @@
     "systemVersion": "1.2.10",
     "name": "Grioth",
     "slug": "grioth",
-    "descr": "A grioth is a batlike alien that wields occult powers and can exist in the dark vacuum of space. They have darkvision and echolocation.",
+    "descr": "A grioth is a batlike alien that wields occult powers and can exist in the dark vacuum of space. They have [darkvision](/action/darkvision-monster-core) and echolocation.",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -7097,7 +7097,7 @@
     "systemVersion": "1.2.10",
     "name": "Hobgoblin",
     "slug": "hobgoblin",
-    "descr": "A creature with this trait is a tall, militaristic goblinoid. Hobgoblins tend to have [darkvision](/rule/darkvision-and-greater-darkvision-rules-2410). An ability with this trait can be used or selected only by hobgoblins. An item with this trait is created and used by hobgoblins.",
+    "descr": "A creature with this trait is a tall, militaristic goblinoid. [Hobgoblins](/ancestry/hobgoblin-player-core-2) tend to have [darkvision](/rule/darkvision-and-greater-darkvision-rules-2410). An ability with this trait can be used or selected only by hobgoblins. An item with this trait is created and used by hobgoblins.",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -9604,7 +9604,7 @@
     "systemVersion": "1.2.10",
     "name": "Mutagen",
     "slug": "mutagen",
-    "descr": "Mutagens are a special type of [elixir](/trait/elixir) that temporarily transmogrify the subject's body and mind. Typically, only alchemists have the expertise to craft mutagens.\n\nA mutagen always conveys one or more beneficial effects (listed in the Benefit entry) and one or more detrimental effects (shown in the Drawback entry). Mutagens are [polymorph](/trait/polymorph) effects, and a subsequent polymorph effect attempts to counteract an existing effect; the [counteract](/rule/counteracting-rules-2250) check for a mutagen uses the item's level and a modifier equal to that [level's DC](/rule/fill-in-the-numbers-rules-2948) – 10.",
+    "descr": "Mutagens are a special type of [elixir](/trait/elixir) that temporarily transmogrify the subject's body and mind. Typically, only [alchemists](/class/alchemist-player-core-2) have the expertise to craft mutagens.\n\nA mutagen always conveys one or more beneficial effects (listed in the Benefit entry) and one or more detrimental effects (shown in the Drawback entry). Mutagens are [polymorph](/trait/polymorph) effects, and a subsequent polymorph effect attempts to counteract an existing effect; the [counteract](/rule/counteracting-rules-2250) check for a mutagen uses the item's level and a modifier equal to that [level's DC](/rule/fill-in-the-numbers-rules-2948) – 10.",
     "data": {
       "type": "equipment",
       "rarity": "common",
@@ -10247,7 +10247,7 @@
     "systemVersion": "1.2.10",
     "name": "Oread",
     "slug": "oread",
-    "descr": "Oreads are planar scions descended from jabalis.",
+    "descr": "Oreads are planar scions descended from [jabalis](/creature/jabali-monster-core).",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -11732,7 +11732,7 @@
     "systemVersion": "1.2.10",
     "name": "Sahkil",
     "slug": "sahkil",
-    "descr": "Sahkils are fiends that delight in spreading fear and unease among mortal creatures. They typically have darkvision, immunity to [fear](/trait/fear), and weakness to [holy](/trait/holy).",
+    "descr": "Sahkils are fiends that delight in spreading fear and unease among mortal creatures. They typically have [darkvision](/action/darkvision-monster-core), immunity to [fear](/trait/fear), and weakness to [holy](/trait/holy).",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -12366,7 +12366,7 @@
     "systemVersion": "1.2.10",
     "name": "Snare",
     "slug": "snare",
-    "descr": "Traps typically made by rangers, snares follow special rules that allow them to be constructed quickly and used on the battlefield.",
+    "descr": "Traps typically made by [rangers](/class/ranger-player-core), snares follow special rules that allow them to be constructed quickly and used on the battlefield.",
     "data": {
       "type": "equipment",
       "rarity": "common",
@@ -13088,7 +13088,7 @@
     "systemVersion": "1.2.10",
     "name": "Suli",
     "slug": "suli",
-    "descr": "Sulis are planar scions descended from jann.",
+    "descr": "Sulis are planar scions descended from [jann](/creature/jann-monster-core).",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -14193,7 +14193,7 @@
     "systemVersion": "1.2.10",
     "name": "Troop",
     "slug": "troop",
-    "descr": "A troop is an organized collection of component creatures, typically Small or Medium in size, working as a cohesive whole. Over the course of enough attacks and downed comrades, troops shrink in size. A troop typically has the troop defenses and troop movement abilities, and most troops have weaknesses to area damage and splash damage. Because they consist of multiple discrete creatures, they can't be summoned.",
+    "descr": "A troop is an organized collection of component creatures, typically Small or Medium in size, working as a cohesive whole. Over the course of enough attacks and downed comrades, troops shrink in size. A troop typically has the [troop defenses](/action/troop-defenses-npc-core) and [troop movement](/action/troop-movement-npc-core) abilities, and most troops have weaknesses to area damage and splash damage. Because they consist of multiple discrete creatures, they can't be summoned.",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -14277,7 +14277,7 @@
     "systemVersion": "1.2.10",
     "name": "Two-Hand",
     "slug": "two-hand",
-    "descr": "This weapon can be wielded with two hands to change its weapon damage die to the indicated value. This change applies to all the weapon’s damage dice.",
+    "descr": "This weapon can be wielded with two hands to change its weapon damage die to the indicated value. This change applies to all the weapon’s damage dice.\n\nIf an ability increases the size of the weapon’s damage die, it also increases the two-handed die size.",
     "data": {
       "rarity": "common",
       "traits": [],

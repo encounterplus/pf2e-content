@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "Ant Kholo",
     "slug": "ant-kholo-player-core-2",
-    "descr": "You're a sharp-featured, big-eared kholo about 3 feet tall. Many are skeptical that you are in fact a kholo. Your size is Small instead of Medium. You are trained in Deception (or another skill if you were already trained in Deception). You gain a +1 circumstance bonus to Deception checks to Lie when specifically claiming innocence, to Deception DCs against [Sense Motive](/action/sense-motive-player-core) checks to uncover such lies, and to initiative checks when you roll Deception for initiative.",
+    "descr": "You're a sharp-featured, big-eared kholo about 3 feet tall. Many are skeptical that you are in fact a kholo. Your size is Small instead of Medium. You are trained in [Deception](/rule/deception-skill-player-core) (or another skill if you were already trained in Deception). You gain a +1 circumstance bonus to Deception checks to [Lie](/action/lie-player-core) when specifically claiming innocence, to Deception DCs against [Sense Motive](/action/sense-motive-player-core) checks to uncover such lies, and to initiative checks when you roll Deception for initiative.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -68,7 +68,7 @@
     "systemVersion": "1.2.10",
     "name": "Cavernstalker Kobold",
     "slug": "cavernstalker-kobold-player-core-2",
-    "descr": "You hatched in a warren with narrow tunnels that was also home to a being of primal earth energy, which has made you limber and flexible. When [Climbing](/action/climb-player-core) rock walls, stalactites, and other natural stone features, you move at half your Speed on a success and at full Speed on a critical success (and you move at full Speed on a success if you have [Quick Climb](/feat/quick-climb-player-core)). This doesn't affect you if you're using a climb Speed. If you roll a success on an Acrobatics check to [Squeeze](/action/squeeze-player-core), you get a critical success instead.",
+    "descr": "You hatched in a warren with narrow tunnels that was also home to a being of primal earth energy, which has made you limber and flexible. When [Climbing](/action/climb-player-core) rock walls, stalactites, and other natural stone features, you move at half your Speed on a success and at full Speed on a critical success (and you move at full Speed on a success if you have [Quick Climb](/feat/quick-climb-player-core)). This doesn't affect you if you're using a climb Speed. If you roll a success on an [Acrobatics](/rule/acrobatics-skill-player-core) check to [Squeeze](/action/squeeze-player-core), you get a critical success instead.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -99,7 +99,7 @@
     "systemVersion": "1.2.10",
     "name": "Clawed Catfolk",
     "slug": "clawed-catfolk-player-core-2",
-    "descr": "Your family has particularly long, sharp claws capable of delivering bleeding wounds with a wicked swipe. You gain a claw unarmed attack that deals 1d6 slashing damage. Your claws are in the brawling group and have the agile, finesse and [unarmed](/trait/unarmed) traits.",
+    "descr": "Your family has particularly long, sharp claws capable of delivering bleeding wounds with a wicked swipe. You gain a claw unarmed attack that deals 1d6 slashing damage. Your claws are in the brawling group and have the [agile](/trait/agile), [finesse](/trait/finesse) and [unarmed](/trait/unarmed) traits.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -130,7 +130,7 @@
     "systemVersion": "1.2.10",
     "name": "Cliffscale Lizardfolk",
     "slug": "cliffscale-lizardfolk-player-core-2",
-    "descr": "Your toes are adapted for gripping and climbing. You gain the [Combat Climber](/feat/combat-climber-player-core) feat as a bonus feat, and as long as you aren't wearing footwear, you can use the sticky pads on your feet to climb, leaving your hands free. Additionally, if you roll a success on an Athletics check to climb, you get a critical success instead.",
+    "descr": "Your toes are adapted for gripping and climbing. You gain the [Combat Climber](/feat/combat-climber-player-core) feat as a bonus feat, and as long as you aren't wearing footwear, you can use the sticky pads on your feet to climb, leaving your hands free. Additionally, if you roll a success on an [Athletics](/rule/athletics-skill-player-core) check to climb, you get a critical success instead.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -254,7 +254,7 @@
     "systemVersion": "1.2.10",
     "name": "Dhampir",
     "slug": "dhampir-player-core-2",
-    "descr": "You are the scion of a vampire, half living and half undead, gifted with uncanny charm and grace, a bloodless pallor, and elongated incisors. You gain the [dhampir](/trait/dhampir) trait, in addition to the traits from your ancestry. You have the void healing ability, which means you are harmed by vitality damage and healed by void effects as if you were undead. You also gain low-light vision, or you gain darkvision if your ancestry already has low-light vision. You can select from dhampir feats and feats from your ancestry whenever you gain an ancestry feat.",
+    "descr": "You are the scion of a vampire, half living and half [undead](/trait/undead), gifted with uncanny charm and grace, a bloodless pallor, and elongated incisors. You gain the [dhampir](/trait/dhampir) trait, in addition to the traits from your ancestry. You have the [void healing](/action/void-healing-monster-core) ability, which means you are harmed by vitality damage and healed by void effects as if you were undead. You also gain [low-light vision](/rule/low-light-vision-rules-2411), or you gain darkvision if your ancestry already has low-light vision. You can select from dhampir feats and feats from your ancestry whenever you gain an ancestry feat.",
     "data": {
       "rarity": "uncommon",
       "traits": [
@@ -355,7 +355,7 @@
     "systemVersion": "1.2.10",
     "name": "Dragonblood",
     "slug": "dragonblood-player-core-2",
-    "descr": "You're descended in some way from a dragon. Your physical features might show this outwardly, with a pair of draconic horns, patches of scaly skin, or even a tail, or you might develop an internal reserve of draconic power. You gain the [dragonblood](/trait/dragonblood) trait, in addition to the traits from your ancestry. Add Draconic to your ancestry's list of additional languages (allowing you to choose it as a language if your Intelligence modifier is positive). When you roll a success on a saving throw against a fear effect, you get a critical success instead. You can choose from dragonblood feats and feats from your ancestry whenever you gain an ancestry feat.",
+    "descr": "You're descended in some way from a dragon. Your physical features might show this outwardly, with a pair of draconic horns, patches of scaly skin, or even a tail, or you might develop an internal reserve of draconic power. You gain the [dragonblood](/trait/dragonblood) trait, in addition to the traits from your ancestry. Add [Draconic](/language/draconic) to your ancestry's list of additional languages (allowing you to choose it as a language if your Intelligence modifier is positive). When you roll a success on a saving throw against a [fear](/trait/fear) effect, you get a critical success instead. You can choose from dragonblood feats and feats from your ancestry whenever you gain an ancestry feat.",
     "data": {
       "rarity": "uncommon",
       "traits": [
@@ -425,7 +425,7 @@
     "systemVersion": "1.2.10",
     "name": "Duskwalker",
     "slug": "duskwalker-player-core-2",
-    "descr": "Your soul has been reborn as a duskwalker, a planar scion with a connection to psychopomps. You gain the [duskwalker](/trait/duskwalker) trait. You also gain low-light vision, or you gain darkvision if your ancestry already has low-light vision. Neither your body nor your spirit can ever become undead. You can select from duskwalker feats and feats from your ancestry whenever you gain an ancestry feat.",
+    "descr": "Your soul has been reborn as a duskwalker, a planar scion with a connection to psychopomps. You gain the [duskwalker](/trait/duskwalker) trait. You also gain [low-light vision](/rule/low-light-vision-rules-2411), or you gain darkvision if your ancestry already has low-light vision. Neither your body nor your spirit can ever become [undead](/trait/undead). You can select from duskwalker feats and feats from your ancestry whenever you gain an ancestry feat.",
     "data": {
       "rarity": "uncommon",
       "traits": [
@@ -465,7 +465,7 @@
     "systemVersion": "1.2.10",
     "name": "Elementheart Kobold",
     "slug": "elementheart-kobold-player-core-2",
-    "descr": "When you hatched, you imprinted on a creature strongly associated with one of the Elemental Planes, such as an elemental or genie. Choose air, earth, fire, metal, water, or wood for your elemental benefactor. You gain resistance equal to half your level (minimum 1) to the damage type associated with your elemental benefactor: cold for air, electricity for earth, fire for fire, sonic for metal, acid for water, or poison for wood.",
+    "descr": "When you hatched, you imprinted on a creature strongly associated with one of the Elemental Planes, such as an [elemental](/trait/elemental) or genie. Choose air, earth, fire, metal, water, or wood for your elemental benefactor. You gain resistance equal to half your level (minimum 1) to the damage type associated with your elemental benefactor: cold for air, electricity for earth, fire for fire, sonic for metal, acid for water, or poison for wood.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -559,7 +559,7 @@
     "systemVersion": "1.2.10",
     "name": "Great Kholo",
     "slug": "great-kholo-player-core-2",
-    "descr": "You're an imposing, powerful kholo, with tawny fur and brown spots on your hide. You gain 10 Hit Points from your ancestry instead of 8 and gain a +1 circumstance bonus to Athletics checks to [Reposition](/action/reposition-player-core), [Shove](/action/shove-player-core), or [Trip](/action/trip-player-core).",
+    "descr": "You're an imposing, powerful kholo, with tawny fur and brown spots on your hide. You gain 10 Hit Points from your ancestry instead of 8 and gain a +1 circumstance bonus to [Athletics](/rule/athletics-skill-player-core) checks to [Reposition](/action/reposition-player-core), [Shove](/action/shove-player-core), or [Trip](/action/trip-player-core).",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -621,7 +621,7 @@
     "systemVersion": "1.2.10",
     "name": "Jinxed Tengu",
     "slug": "jinxed-tengu-player-core-2",
-    "descr": "Your lineage has been exposed to curse after curse, and now they slide off your feathers like rain. If you succeed at a saving throw against a curse or misfortune effect, you get a critical success instead. When you would gain the [Doomed](/condition/doomed-player-core) condition, attempt a Flat DC 17. On a success, reduce the value of the doomed condition you would gain by 1.",
+    "descr": "Your lineage has been exposed to curse after curse, and now they slide off your feathers like rain. If you succeed at a saving throw against a [curse](/trait/curse) or [misfortune](/trait/misfortune) effect, you get a critical success instead. When you would gain the [Doomed](/condition/doomed-player-core) condition, attempt a Flat DC 17. On a success, reduce the value of the doomed condition you would gain by 1.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -683,7 +683,7 @@
     "systemVersion": "1.2.10",
     "name": "Liminal Catfolk",
     "slug": "liminal-catfolk-player-core-2",
-    "descr": "You've inherited a closeness to the far corners of the world, where the boundaries between dimensions grow thin. You can cast the [Detect Magic](/spell/detect-magic-player-core) cantrip as an occult innate spell at will. A cantrip is heightened to half your level rounded up. You also gain a +1 circumstance bonus to Occultism checks to [Recall Knowledge](/action/recall-knowledge-player-core) about creatures that originated on planes other than the Universe.",
+    "descr": "You've inherited a closeness to the far corners of the world, where the boundaries between dimensions grow thin. You can cast the [Detect Magic](/spell/detect-magic-player-core) cantrip as an occult innate spell at will. A cantrip is heightened to half your level rounded up. You also gain a +1 circumstance bonus to [Occultism](/rule/occultism-skill-player-core) checks to [Recall Knowledge](/action/recall-knowledge-player-core) about creatures that originated on planes other than the Universe.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -870,7 +870,7 @@
     "systemVersion": "1.2.10",
     "name": "Runtboss Hobgoblin",
     "slug": "runtboss-hobgoblin-player-core-2",
-    "descr": "You come from a long line of hobgoblins who commanded goblins. You are smaller than other hobgoblins, but goblins still listen to any commands you bellow. You gain the [Group Coercion](/feat/group-coercion-player-core) skill feat. If you roll a success on an Intimidation check to [Coerce](/action/coerce-player-core) a goblin, you get a critical success instead; if you roll a critical failure, you get a failure instead.",
+    "descr": "You come from a long line of hobgoblins who commanded goblins. You are smaller than other hobgoblins, but goblins still listen to any commands you bellow. You gain the [Group Coercion](/feat/group-coercion-player-core) skill feat. If you roll a success on an [Intimidation](/rule/intimidation-skill-player-core) check to [Coerce](/action/coerce-player-core) a goblin, you get a critical success instead; if you roll a critical failure, you get a failure instead.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -932,7 +932,7 @@
     "systemVersion": "1.2.10",
     "name": "Sewer Rat",
     "slug": "sewer-rat-player-core-2",
-    "descr": "You come from a long line of ratfolk with a community based in the sewers beneath a large settlement. You are immune to the disease putrid plague. You gain a +1 circumstance bonus to saving throws against diseases and poisons. If you roll a success on a saving throw against a disease or poison, you get a critical success instead. If you have a different ability that would improve the save in this way (such as the [Battle Hardened](/feat/battle-hardened-player-core) [fighter](/class/fighter-player-core) class feature), if you roll a critical failure on the save you get a failure instead.",
+    "descr": "You come from a long line of ratfolk with a community based in the sewers beneath a large settlement. You are immune to the disease putrid plague. You gain a +1 circumstance bonus to saving throws against [diseases](/trait/disease) and [poisons](/trait/poison). If you roll a success on a saving throw against a disease or poison, you get a critical success instead. If you have a different ability that would improve the save in this way (such as the [Battle Hardened](/feat/battle-hardened-player-core) [fighter](/class/fighter-player-core) class feature), if you roll a critical failure on the save you get a failure instead.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -963,7 +963,7 @@
     "systemVersion": "1.2.10",
     "name": "Shadow Rat",
     "slug": "shadow-rat-player-core-2",
-    "descr": "Your ancestors lived in dark spaces underground, granting you dark fur and a vaguely unnatural mien. You gain the trained proficiency rank in Intimidation and can use Intimidation to [Coerce](/action/coerce-player-core) animals. When you [Demoralize](/action/demoralize-player-core) an animal, you don't take a penalty for not sharing a language with it. If you would automatically become trained in Intimidation (from your background or class, for example), you become trained in another skill of your choice.\n\nAnimals' attitudes toward you begin one degree worse than normal, usually starting at unfriendly instead of indifferent for domesticated animals, and hostile instead of unfriendly for wild animals.",
+    "descr": "Your ancestors lived in dark spaces underground, granting you dark fur and a vaguely unnatural mien. You gain the trained proficiency rank in [Intimidation](/rule/intimidation-skill-player-core) and can use Intimidation to [Coerce](/action/coerce-player-core) [animals](/trait/animal). When you [Demoralize](/action/demoralize-player-core) an animal, you don't take a penalty for not sharing a language with it. If you would automatically become trained in Intimidation (from your background or class, for example), you become trained in another skill of your choice.\n\nAnimals' attitudes toward you begin one degree worse than normal, usually starting at [unfriendly](/condition/unfriendly-player-core) instead of indifferent for domesticated animals, and [hostile](/condition/hostile-player-core) instead of unfriendly for wild animals.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1025,7 +1025,7 @@
     "systemVersion": "1.2.10",
     "name": "Shortshanks Hobgoblin",
     "slug": "shortshanks-hobgoblin-player-core-2",
-    "descr": "You have a longer torso and broader shoulders than most hobgoblins, making your legs seem short by comparison. This gives you a strong, muscular core and lowers your center of gravity—features that assist you in riding and climbing—and you've trained at riding in a saddle from an extremely early age. You gain the [Ride](/feat/ride-player-core) feat. Additionally, you are not [Off Guard](/condition/off-guard-player-core) while you Climb.",
+    "descr": "You have a longer torso and broader shoulders than most hobgoblins, making your legs seem short by comparison. This gives you a strong, muscular core and lowers your center of gravity—features that assist you in riding and climbing—and you've trained at riding in a saddle from an extremely early age. You gain the [Ride](/feat/ride-player-core) feat. Additionally, you are not [Off Guard](/condition/off-guard-player-core) while you [Climb](/action/climb-player-core).",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1056,7 +1056,7 @@
     "systemVersion": "1.2.10",
     "name": "Skyborn Tengu",
     "slug": "skyborn-tengu-player-core-2",
-    "descr": "Your bones may be especially light, you may be a rare tengu with wings, or your connection to the spirits of wind and sky might be stronger than most, slowing your descent through the air. You take no damage from falling, regardless of the distance you fall.",
+    "descr": "Your bones may be especially light, you may be a rare tengu with wings, or your connection to the spirits of wind and sky might be stronger than most, slowing your descent through the air. You take no damage from [falling](/rule/falling-rules-2352), regardless of the distance you fall.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1180,7 +1180,7 @@
     "systemVersion": "1.2.10",
     "name": "Spellhorn Kobold",
     "slug": "spellhorn-kobold-player-core-2",
-    "descr": "Since hatching in the vicinity of a powerful source of magic, a trace of it flows through your veins. Choose one common cantrip from the arcane spell list. You can Cast this Spell as an arcane innate spell at will. A cantrip is heightened to a spell rank equal to half your level rounded up. You are trained in the spell attack modifier and spell DC statistics, and your key spellcasting attribute is Charisma.",
+    "descr": "Since hatching in the vicinity of a powerful source of magic, a trace of it flows through your veins. Choose one common [cantrip](/trait/cantrip) from the arcane spell list. You can Cast this Spell as an arcane innate spell at will. A cantrip is heightened to a spell rank equal to half your level rounded up. You are trained in the spell attack modifier and spell DC statistics, and your key spellcasting attribute is Charisma.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1211,7 +1211,7 @@
     "systemVersion": "1.2.10",
     "name": "Stickytoe Tripkee",
     "slug": "stickytoe-tripkee-player-core-2",
-    "descr": "Your hands and feet exude a film that helps them adhere to surfaces. You gain a +2 circumstance bonus to your Fortitude and Reflex DC against attempts to [Disarm](/action/disarm-player-core), [Shove](/action/shove-player-core), [Reposition](/action/reposition-player-core), or [Trip](/action/trip-player-core) you. When ascending trees, vines, and other foliage, if you roll a success on the Athletics check to Climb, you get a critical success instead.",
+    "descr": "Your hands and feet exude a film that helps them adhere to surfaces. You gain a +2 circumstance bonus to your Fortitude and Reflex DC against attempts to [Disarm](/action/disarm-player-core), [Shove](/action/shove-player-core), [Reposition](/action/reposition-player-core), or [Trip](/action/trip-player-core) you. When ascending trees, vines, and other foliage, if you roll a success on the [Athletics](/rule/athletics-skill-player-core) check to [Climb](/action/climb-player-core), you get a critical success instead.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1242,7 +1242,7 @@
     "systemVersion": "1.2.10",
     "name": "Strongjaw Kobold",
     "slug": "strongjaw-kobold-player-core-2",
-    "descr": "Your warren is noted for their powerful jaws and sharp teeth, either to help protect against natural predators or due to reverence of a mighty beast. You gain a jaws unarmed attack that deals 1d6 piercing damage. Your jaws are in the brawling group and have the finesse and [unarmed](/trait/unarmed) traits.",
+    "descr": "Your warren is noted for their powerful jaws and sharp teeth, either to help protect against natural predators or due to reverence of a mighty beast. You gain a jaws unarmed attack that deals 1d6 piercing damage. Your jaws are in the brawling group and have the [finesse](/trait/finesse) and [unarmed](/trait/unarmed) traits.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1273,7 +1273,7 @@
     "systemVersion": "1.2.10",
     "name": "Sweetbreath Kholo",
     "slug": "sweetbreath-kholo-player-core-2",
-    "descr": "You're a striped, pale-furred kholo with oddly pleasant breath, which you can use to entrance your prey. You are trained in Diplomacy (or another skill if you were already trained in Diplomacy). You also gain a +1 circumstance bonus to checks to [Make An Impression](/action/make-an-impression-player-core) if the target can smell your breath.",
+    "descr": "You're a striped, pale-furred kholo with oddly pleasant breath, which you can use to entrance your prey. You are trained in [Diplomacy](/rule/diplomacy-skill-player-core) (or another skill if you were already trained in Diplomacy). You also gain a +1 circumstance bonus to checks to [Make An Impression](/action/make-an-impression-player-core) if the target can smell your breath.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1304,7 +1304,7 @@
     "systemVersion": "1.2.10",
     "name": "Taloned Tengu",
     "slug": "taloned-tengu-player-core-2",
-    "descr": "Your talons are every bit as sharp and strong as your beak. You gain a talons unarmed attack that deals 1d4 slashing damage. Your talons are in the brawling group and have the agile, finesse, unarmed, and [versatile P](/trait/versatile) traits.",
+    "descr": "Your talons are every bit as sharp and strong as your beak. You gain a talons unarmed attack that deals 1d4 slashing damage. Your talons are in the brawling group and have the [agile](/trait/agile), [finesse](/trait/finesse), [unarmed](/trait/unarmed), and [versatile P](/trait/versatile) traits.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1335,7 +1335,7 @@
     "systemVersion": "1.2.10",
     "name": "Thickskin Tripkee",
     "slug": "thickskin-tripkee-player-core-2",
-    "descr": "Your thick leathery skin resembles that of a toad. You gain 8 Hit Points from your ancestry instead of 6. You gain a +1 circumstance bonus to saves against diseases and poisons.",
+    "descr": "Your thick leathery skin resembles that of a toad. You gain 8 Hit Points from your ancestry instead of 6. You gain a +1 circumstance bonus to saves against [diseases](/trait/disease) and [poisons](/trait/poison).",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1366,7 +1366,7 @@
     "systemVersion": "1.2.10",
     "name": "Tunnel Rat",
     "slug": "tunnel-rat-player-core-2",
-    "descr": "You can easily compress your body and squeeze through gaps. You gain the [Quick Squeeze](/feat/quick-squeeze-player-core) feat as a bonus feat, even if you aren't trained in Acrobatics. Tight spaces not tight enough to require the [Squeeze](/action/squeeze-player-core) action aren't difficult terrain for you.",
+    "descr": "You can easily compress your body and squeeze through gaps. You gain the [Quick Squeeze](/feat/quick-squeeze-player-core) feat as a bonus feat, even if you aren't trained in [Acrobatics](/rule/acrobatics-skill-player-core). Tight spaces not tight enough to require the [Squeeze](/action/squeeze-player-core) action aren't difficult terrain for you.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1428,7 +1428,7 @@
     "systemVersion": "1.2.10",
     "name": "Unseen Lizardfolk",
     "slug": "unseen-lizardfolk-player-core-2",
-    "descr": "You can change your skin color to blend in with your surroundings, making minor shifts with a single action and dramatic changes over the course of an hour. When you're in an area where your coloration is roughly similar to the environment (for instance, forest green in a forest), you can use the minor, single-action application of this ability to make localized changes that help you blend into your surroundings, gaining a +2 circumstance bonus to Stealth checks until your surroundings change in coloration or pattern.",
+    "descr": "You can change your skin color to blend in with your surroundings, making minor shifts with a single action and dramatic changes over the course of an hour. When you're in an area where your coloration is roughly similar to the environment (for instance, forest green in a forest), you can use the minor, single-action application of this ability to make localized changes that help you blend into your surroundings, gaining a +2 circumstance bonus to [Stealth](/rule/stealth-skill-player-core) checks until your surroundings change in coloration or pattern.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1522,7 +1522,7 @@
     "systemVersion": "1.2.10",
     "name": "Warrenbred Hobgoblin",
     "slug": "warrenbred-hobgoblin-player-core-2",
-    "descr": "Your ancestors lived underground. Your ears are larger than those of other hobgoblins and sensitive to echoes. While you're underground, when you target an opponent that is [Concealed](/condition/concealed-player-core) from you or [Hidden](/condition/hidden-player-core) from you, reduce the DC of the flat check to 3 for a concealed target or 9 for a hidden one. In addition, if you roll a success on an Acrobatics check to [Squeeze](/action/squeeze-player-core), you get a critical success instead.",
+    "descr": "Your ancestors lived underground. Your ears are larger than those of other hobgoblins and sensitive to echoes. While you're underground, when you target an opponent that is [Concealed](/condition/concealed-player-core) from you or [Hidden](/condition/hidden-player-core) from you, reduce the DC of the flat check to 3 for a concealed target or 9 for a hidden one. In addition, if you roll a success on an [Acrobatics](/rule/acrobatics-skill-player-core) check to [Squeeze](/action/squeeze-player-core), you get a critical success instead.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1708,7 +1708,7 @@
     "systemVersion": "1.2.10",
     "name": "Witch Kholo",
     "slug": "witch-kholo-player-core-2",
-    "descr": "You're a shaggy, dark-furred kholo capable of making some truly uncanny sounds. You can cast the [Figment](/spell/figment-player-core) cantrip as an occult innate spell at will. A cantrip is heightened to a spell rank equal to half your level rounded up. In addition, you gain a +1 circumstance bonus to checks to [Create A Diversion](/action/create-a-diversion-player-core) and Impersonate when using only your voice.",
+    "descr": "You're a shaggy, dark-furred kholo capable of making some truly uncanny sounds. You can cast the [Figment](/spell/figment-player-core) cantrip as an occult innate spell at will. A cantrip is heightened to a spell rank equal to half your level rounded up. In addition, you gain a +1 circumstance bonus to checks to [Create A Diversion](/action/create-a-diversion-player-core) and [Impersonate](/action/impersonate-player-core) when using only your voice.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1739,7 +1739,7 @@
     "systemVersion": "1.2.10",
     "name": "Woodstalker Lizardfolk",
     "slug": "woodstalker-lizardfolk-player-core-2",
-    "descr": "You move easily through thick forest and jungle, using every branch or bush. You can always use the [Take Cover](/action/take-cover-player-core) action when in forest or jungle terrain to gain cover, even if you're not next to an obstacle you would normally be able to Take Cover behind. You gain the [Terrain Stalker](/feat/terrain-stalker-player-core) feat, even if you're not trained in Stealth, and you must choose underbrush as your chosen terrain.",
+    "descr": "You move easily through thick forest and jungle, using every branch or bush. You can always use the [Take Cover](/action/take-cover-player-core) action when in forest or jungle terrain to gain cover, even if you're not next to an obstacle you would normally be able to Take Cover behind. You gain the [Terrain Stalker](/feat/terrain-stalker-player-core) feat, even if you're not trained in [Stealth](/rule/stealth-skill-player-core), and you must choose underbrush as your chosen terrain.",
     "data": {
       "rarity": "common",
       "traits": [],

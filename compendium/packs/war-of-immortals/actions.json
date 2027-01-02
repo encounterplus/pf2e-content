@@ -427,7 +427,7 @@
     "systemVersion": "1.2.10",
     "name": "(Mythic) Mythic Resilience (Mythic Ambusher)",
     "slug": "mythic-mythic-resilience-mythic-ambusher-war-of-immortals",
-    "descr": "A mythic ambusher of any level gains mythic resilience for Reflex saving throws. It gains mythic resilience for its other saves at 7th and 13th level as normal.",
+    "descr": "**Cost** Single Action\n\nA mythic ambusher of any level gains mythic resilience for Reflex saving throws. It gains mythic resilience for its other saves at 7th and 13th level as normal.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -922,7 +922,7 @@
     "systemVersion": "1.2.10",
     "name": "A Challenge for Heroes",
     "slug": "a-challenge-for-heroes-war-of-immortals",
-    "descr": "You declare an enemy within 60 feet to be a heroic test. For 1 minute, that enemy deals an additional 10 spirit damage to you with each successful Strike or spell it targets you with.\n\nEffect: A Challenge For Heroes (Enemy)\n\nWhenever that enemy deals spirit damage to you, each ally who has the enemy in melee reach can attempt a [Reactive Strike](/action/reactive-strike-player-core) against it, even if the ally doesn't normally have that reaction. If an ally successfully slays the enemy with a Reactive Strike due to this effect, that ally immediately gains temporary Hit Points equal to your level, which persist for 1 minute.\n\nEffect: A Challenge For Heroes (Ally)",
+    "descr": "**Cost** Two Actions\n\nYou declare an enemy within 60 feet to be a heroic test. For 1 minute, that enemy deals an additional 10 spirit damage to you with each successful Strike or spell it targets you with.\n\nEffect: A Challenge For Heroes (Enemy)\n\nWhenever that enemy deals spirit damage to you, each ally who has the enemy in melee reach can attempt a [Reactive Strike](/action/reactive-strike-player-core) against it, even if the ally doesn't normally have that reaction. If an ally successfully slays the enemy with a Reactive Strike due to this effect, that ally immediately gains temporary Hit Points equal to your level, which persist for 1 minute.\n\nEffect: A Challenge For Heroes (Ally)",
     "data": {
       "rarity": "common",
       "traits": [
@@ -984,7 +984,7 @@
     "systemVersion": "1.2.10",
     "name": "A Moment Unending",
     "slug": "a-moment-unending-war-of-immortals",
-    "descr": "You take in every movement around you, affording you unparalleled accuracy. Your next successful Strike against an enemy before the end of your next turn deals an additional 1d6 precision damage. This damage increases to 2d6 at 10th level and 3d6 at 18th level.",
+    "descr": "**Cost** Single Action\n\nYou take in every movement around you, affording you unparalleled accuracy. Your next successful [Strike](/action/strike-player-core) against an enemy before the end of your next turn deals an additional 1d6 precision damage. This damage increases to 2d6 at 10th level and 3d6 at 18th level.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1040,7 +1040,7 @@
     "systemVersion": "1.2.10",
     "name": "Amassed Assault",
     "slug": "amassed-assault-war-of-immortals",
-    "descr": "Each enemy in your united companion's space takes damage equal to one of its unarmed Strikes plus your level (basic Reflex save against your class DC or spell DC, whichever is higher).",
+    "descr": "**Cost** Single Action\n\nEach enemy in your united [companion](/trait/companion)'s space takes damage equal to one of its unarmed Strikes plus your level (basic Reflex save against your class DC or spell DC, whichever is higher).",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1084,7 +1084,7 @@
     "systemVersion": "1.2.10",
     "name": "Arrow Splits Arrow",
     "slug": "arrow-splits-arrow-war-of-immortals",
-    "descr": "**Requirements** Your previous action was to Strike with the [Unfailing Bow](/feat/unfailing-bow-war-of-immortals)\n\n**Effect** You repeat your motions exactly, your attack landing in the same location as your previous shot. You make a Strike against the same target. The result of your d20 roll is the same as the result of the required shot, though any penalties (such as your multiple attack penalty) apply normally to this shot and you don't automatically adjust the degree of success if the initial roll was a natural 1 or 20.",
+    "descr": "**Cost** Single Action\n\n**Requirements** Your previous action was to Strike with the [Unfailing Bow](/feat/unfailing-bow-war-of-immortals)\n\n**Effect** You repeat your motions exactly, your attack landing in the same location as your previous shot. You make a Strike against the same target. The result of your d20 roll is the same as the result of the required shot, though any penalties (such as your multiple attack penalty) apply normally to this shot and you don't automatically adjust the degree of success if the initial roll was a natural 1 or 20.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1128,7 +1128,7 @@
     "systemVersion": "1.2.10",
     "name": "Bear Allies' Burdens",
     "slug": "bear-allies-burdens-war-of-immortals",
-    "descr": "You move with a speed belying your strength, carrying your allies as easily as straw dolls. You Stride. At any point you are adjacent to a willing ally during the Stride, you can pick that ally up, and you can deposit them into a space adjacent to you at any other point during your movement. You ignore the ally's Bulk while carrying them during your Stride. You can Climb, Fly, or Swim instead of Striding if you have the corresponding movement type.",
+    "descr": "**Cost** Two Actions\n\nYou move with a speed belying your strength, carrying your allies as easily as straw dolls. You [Stride](/action/stride-player-core). At any point you are adjacent to a willing ally during the Stride, you can pick that ally up, and you can deposit them into a space adjacent to you at any other point during your movement. You ignore the ally's Bulk while carrying them during your Stride. You can [Climb](/action/climb-player-core), [Fly](/action/fly-player-core), or [Swim](/action/swim-player-core) instead of Striding if you have the corresponding movement type.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1172,7 +1172,7 @@
     "systemVersion": "1.2.10",
     "name": "Bless Ally",
     "slug": "bless-ally-war-of-immortals",
-    "descr": "**Frequency** once per 10 minutes\n\n**Requirements** Your nimbus is active\n\n**Target** a willing ally within the bright light of your nimbus\n\n**Effect** Your radiance grants an ally some of your celestial grace. That ally can roll twice and use the higher result for the next Will save they attempt before the beginning of your next turn.",
+    "descr": "**Cost** Single Action\n\n**Frequency** once per 10 minutes\n\n**Requirements** Your nimbus is active\n\n**Target** a willing ally within the bright light of your nimbus\n\n**Effect** Your radiance grants an ally some of your celestial grace. That ally can roll twice and use the higher result for the next Will save they attempt before the beginning of your next turn.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1234,7 +1234,7 @@
     "systemVersion": "1.2.10",
     "name": "Blinding of the Needle",
     "slug": "blinding-of-the-needle-war-of-immortals",
-    "descr": "You aim your weapon in a superficial cut above your opponent's eye. Make a Strike with the imbued ikon. If that Strike is successful, the target must succeed at a Fortitude save against your class DC or become [Blinded](/condition/blinded-player-core) for 1 round or until it uses an [Interact](/action/interact-player-core) action to clear the blood from its vision.",
+    "descr": "**Cost** Two Actions\n\nYou aim your weapon in a superficial cut above your opponent's eye. Make a Strike with the imbued ikon. If that Strike is successful, the target must succeed at a Fortitude save against your class DC or become [Blinded](/condition/blinded-player-core) for 1 round or until it uses an [Interact](/action/interact-player-core) action to clear the blood from its vision.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1278,7 +1278,7 @@
     "systemVersion": "1.2.10",
     "name": "Break Free",
     "slug": "break-free-war-of-immortals",
-    "descr": "You can attempt to [Escape](/action/escape-player-core) with a +2 status bonus on your check, then Stride up to twice your Speed in a straight line, and finally make a melee Strike. If you don't need to Escape or you can't move or choose not to, you still take the other actions listed.",
+    "descr": "**Cost** Two Actions\n\nYou can attempt to [Escape](/action/escape-player-core) with a +2 status bonus on your check, then [Stride](/action/stride-player-core) up to twice your Speed in a straight line, and finally make a melee Strike. If you don't need to Escape or you can't move or choose not to, you still take the other actions listed.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1322,7 +1322,7 @@
     "systemVersion": "1.2.10",
     "name": "Break the Sun's Legs",
     "slug": "break-the-sun-s-legs-war-of-immortals",
-    "descr": "You make a slashing motion over the brightest source of light, whether it's a torch or the sun in the sky. A gash appears over the light source, visible to all, and devours the light. The entire area within a 120-foot burst around you is affected by a 9th-rank [Darkness](/spell/darkness-player-core) spell for 1 minute. The stolen light is channeled to your eyes, granting you greater darkvision for the duration of the effect.",
+    "descr": "**Cost** Two Actions\n\nYou make a slashing motion over the brightest source of light, whether it's a torch or the sun in the sky. A gash appears over the light source, visible to all, and devours the light. The entire area within a 120-foot burst around you is affected by a 9th-rank [Darkness](/spell/darkness-player-core) spell for 1 minute. The stolen light is channeled to your eyes, granting you greater darkvision for the duration of the effect.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1384,7 +1384,7 @@
     "systemVersion": "1.2.10",
     "name": "Burn out of Time",
     "slug": "burn-out-of-time-war-of-immortals",
-    "descr": "An impossible amount of energy blazes in a sphere above you before compressing itself into your weapon. Strike one creature. The Strike deals an additional 3d8 spirit damage and 3d8 void damage. If the creature is reduced to 0 Hit Points, it's immediately killed and reduced to ash, not in the present, but in the recent past, erasing the consequences of their recent actions.\n\nIf a creature died within the last round as a result of the incinerated target's actions, that creature is returned to life with 5d8 healing Hit Points at the location that it died as its death is retroactively undone.",
+    "descr": "**Cost** Two Actions\n\nAn impossible amount of energy blazes in a sphere above you before compressing itself into your weapon. Strike one creature. The Strike deals an additional 3d8 spirit damage and 3d8 void damage. If the creature is reduced to 0 Hit Points, it's immediately killed and reduced to ash, not in the present, but in the recent past, erasing the consequences of their recent actions.\n\nIf a creature died within the last round as a result of the incinerated target's actions, that creature is returned to life with 5d8 healing Hit Points at the location that it died as its death is retroactively undone.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1440,7 +1440,7 @@
     "systemVersion": "1.2.10",
     "name": "Captivating Charm",
     "slug": "captivating-charm-war-of-immortals",
-    "descr": "You focus your attention on a creature within 30 feet, overwhelming its senses. The creature must succeed at a Will save against your class DC or be [Fascinated](/condition/fascinated-player-core) by you until the start of your next turn. The condition ends if you use a hostile action against the target, but not if you use a hostile action against its allies.",
+    "descr": "**Cost** Two Actions\n\nYou focus your attention on a creature within 30 feet, overwhelming its senses. The creature must succeed at a Will save against your class DC or be [Fascinated](/condition/fascinated-player-core) by you until the start of your next turn. The condition ends if you use a [hostile](/condition/hostile-player-core) action against the target, but not if you use a hostile action against its allies.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1508,7 +1508,7 @@
     "systemVersion": "1.2.10",
     "name": "Coiling Serpents",
     "slug": "coiling-serpents-war-of-immortals",
-    "descr": "Make a ranged Strike with your ikon. If the Strike hits, the target must succeed at a Reflex save against your class DC or the arrow transforms into a multitude of ethereal snakes that coil around the target, [Immobilizing](/condition/immobilized-player-core) it until it succeeds at an [Escape](/action/escape-player-core) attempt against your class DC.",
+    "descr": "**Cost** Two Actions\n\nMake a ranged Strike with your ikon. If the Strike hits, the target must succeed at a Reflex save against your class DC or the arrow transforms into a multitude of ethereal snakes that coil around the target, [Immobilizing](/condition/immobilized-player-core) it until it succeeds at an [Escape](/action/escape-player-core) attempt against your class DC.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1544,7 +1544,7 @@
     "systemVersion": "1.2.10",
     "name": "Crash Against Me",
     "slug": "crash-against-me-war-of-immortals",
-    "descr": "Your skin becomes virtually unbreakable. Until the start of your next turn, you have resistance equal to your level to the chosen damage type.\n\nDuring this time, if a creature attacking you using a weapon dealing the same damage type as your resistance misses you or hits you but deals no damage due to your resistance, the weapon clangs wildly off your skin. This painful reverberation makes the attacking enemy [Off Guard](/condition/off-guard-player-core) and gives it a –2 circumstance penalty to attacks with that weapon until the start of the enemy's next turn.",
+    "descr": "**Cost** Single Action\n\nYour skin becomes virtually unbreakable. Until the start of your next turn, you have resistance equal to your level to the chosen damage type.\n\nDuring this time, if a creature attacking you using a weapon dealing the same damage type as your resistance misses you or hits you but deals no damage due to your resistance, the weapon clangs wildly off your skin. This painful reverberation makes the attacking enemy [Off Guard](/condition/off-guard-player-core) and gives it a –2 circumstance penalty to attacks with that weapon until the start of the enemy's next turn.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1588,7 +1588,7 @@
     "systemVersion": "1.2.10",
     "name": "Drain Realm",
     "slug": "drain-realm-war-of-immortals",
-    "descr": "**Trigger** Your previous action was to Sustain your manifested realm\n\n**Requirements** Your manifested realm has a radius of at least 10 feet\n\n**Effect** You siphon power from your manifested realm to bolster your physical form. Decrease your manifested realm's radius by 10 feet. You regain a number of Hit Points equal to your level and each of your Strikes made before the end of your turn deal an additional 1d8 damage of your realm's damage type.",
+    "descr": "**Cost** Free Action\n\n**Trigger** Your previous action was to Sustain your manifested realm\n\n**Requirements** Your manifested realm has a radius of at least 10 feet\n\n**Effect** You siphon power from your manifested realm to bolster your physical form. Decrease your manifested realm's radius by 10 feet. You regain a number of Hit Points equal to your level and each of your Strikes made before the end of your turn deal an additional 1d8 damage of your realm's damage type.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1632,7 +1632,7 @@
     "systemVersion": "1.2.10",
     "name": "Drink of my Foes",
     "slug": "drink-of-my-foes-war-of-immortals",
-    "descr": "**Requirements** Your last action was a successful Strike with the [Barrow'S Edge](/feat/barrow-s-edge-war-of-immortals)\n\n**Effect** Your blade glows as it absorbs your foe's vitality. You regain Hit Points equal to half the damage dealt.",
+    "descr": "**Cost** Single Action\n\n**Requirements** Your last action was a successful Strike with the [Barrow'S Edge](/feat/barrow-s-edge-war-of-immortals)\n\n**Effect** Your blade glows as it absorbs your foe's vitality. You regain Hit Points equal to half the damage dealt.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1688,7 +1688,7 @@
     "systemVersion": "1.2.10",
     "name": "Embrace of Destiny",
     "slug": "embrace-of-destiny-war-of-immortals",
-    "descr": "Choose an enemy within 20 feet of you. It must succeed at a Will save against your class DC or be pulled directly toward you into a square adjacent to you.",
+    "descr": "**Cost** Single Action\n\nChoose an enemy within 20 feet of you. It must succeed at a Will save against your class DC or be pulled directly toward you into a square adjacent to you.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1744,7 +1744,7 @@
     "systemVersion": "1.2.10",
     "name": "Enter Seat Of Power",
     "slug": "enter-seat-of-power-war-of-immortals",
-    "descr": "You focus your mind on your seat of power, then tap into this connection to transport yourself to its demiplane. This process takes 10 minutes. You can bring up to 10 willing creatures with you when you Enter Seat of Power; these creatures must remain within 30 feet of you for the duration of the activity.\n\nYou can remain in your seat of power for as long as you desire. Any creature that you bring to your seat of power in this way (including you) can depart the demiplane as a three-action activity that has the [concentrate](/trait/concentrate) trait. They return to the location they were in when they Entered your Seat of Power, or the nearest unoccupied space if that location is occupied.",
+    "descr": "You focus your mind on your seat of power, then tap into this connection to transport yourself to its demiplane. This process takes 10 minutes. You can bring up to 10 willing creatures with you when you Enter [Seat of Power](/feat/seat-of-power-war-of-immortals); these creatures must remain within 30 feet of you for the duration of the activity.\n\nYou can remain in your seat of power for as long as you desire. Any creature that you bring to your seat of power in this way (including you) can depart the demiplane as a three-action activity that has the [concentrate](/trait/concentrate) trait. They return to the location they were in when they Entered your Seat of Power, or the nearest unoccupied space if that location is occupied.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1799,7 +1799,7 @@
     "systemVersion": "1.2.10",
     "name": "Feed the Masses",
     "slug": "feed-the-masses-war-of-immortals",
-    "descr": "The [Horn Of Plenty](/feat/horn-of-plenty-war-of-immortals) allows you to transfer the effects of potions and elixirs to your allies. You Interact to draw a consumable from the horn and then Interact to drink it. Rather than nourishing yourself, the item's effects are transferred to a willing ally within 60 feet, as if they had consumed it themself.\n\nIf the consumable restores Hit Points, you can choose to divide the amount it restores between you and the ally freely (after rolling dice to determine the amount).",
+    "descr": "**Cost** Single Action\n\nThe [Horn Of Plenty](/feat/horn-of-plenty-war-of-immortals) allows you to transfer the effects of potions and elixirs to your allies. You Interact to draw a consumable from the horn and then Interact to drink it. Rather than nourishing yourself, the item's effects are transferred to a willing ally within 60 feet, as if they had consumed it themself.\n\nIf the consumable restores Hit Points, you can choose to divide the amount it restores between you and the ally freely (after rolling dice to determine the amount).",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1843,7 +1843,7 @@
     "systemVersion": "1.2.10",
     "name": "Feral Swing",
     "slug": "feral-swing-war-of-immortals",
-    "descr": "You lash out with both arms, rending all before you. Each creature in a 15-foot cone must succeed at a basic Reflex save against your class DC or take spirit damage equal to your normal Strike damage with your [Hands Of The Wildling](/feat/hands-of-the-wildling-war-of-immortals).\n\nYou can choose to swing with abandon, which imposes a –2 circumstance bonus to enemies' saving throws, but causes you to become [Off Guard](/condition/off-guard-player-core) until the start of your next turn.",
+    "descr": "**Cost** Two Actions\n\nYou lash out with both arms, rending all before you. Each creature in a 15-foot [cone](/rule/cone-rules-2386) must succeed at a basic Reflex save against your class DC or take spirit damage equal to your normal Strike damage with your [Hands Of The Wildling](/feat/hands-of-the-wildling-war-of-immortals).\n\nYou can choose to swing with abandon, which imposes a –2 circumstance bonus to enemies' saving throws, but causes you to become [Off Guard](/condition/off-guard-player-core) until the start of your next turn.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1893,7 +1893,7 @@
     "systemVersion": "1.2.10",
     "name": "Find Fault",
     "slug": "find-fault-war-of-immortals",
-    "descr": "**Trigger** You attempt a saving throw against a spell or magic effect but haven't rolled yet\n\n**Effect** You find some kind of fault with the magic, using that flaw to protect yourself from the effect. You gain a +1 circumstance bonus to your saving throw against the triggering effect, which increases to a +2 circumstance bonus if the effect is divine and originates from a worshipper of the deity you chose for your grudge.",
+    "descr": "**Cost** Reaction\n\n**Trigger** You attempt a saving throw against a spell or magic effect but haven't rolled yet\n\n**Effect** You find some kind of fault with the magic, using that flaw to protect yourself from the effect. You gain a +1 circumstance bonus to your saving throw against the triggering effect, which increases to a +2 circumstance bonus if the effect is [divine](/trait/divine) and originates from a worshipper of the deity you chose for your grudge.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1937,7 +1937,7 @@
     "systemVersion": "1.2.10",
     "name": "Fleeting Arc through Heaven and Earth",
     "slug": "fleeting-arc-through-heaven-and-earth-war-of-immortals",
-    "descr": "You swing your weapon in a wide arc, releasing a blazing rainbow that deals 9d6 spirit damage and 9d6 untyped damage of the same type as your weapon to all enemies in a 60-foot cone, with a basic Fortitude save against your class DC. As the rainbow ripples out, you use it as a bridge to teleport to any location within the effect's area.",
+    "descr": "**Cost** Three Actions\n\nYou swing your weapon in a wide arc, releasing a blazing rainbow that deals 9d6 spirit damage and 9d6 untyped damage of the same type as your weapon to all enemies in a 60-foot cone, with a basic Fortitude save against your class DC. As the rainbow ripples out, you use it as a bridge to teleport to any location within the effect's area.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1999,7 +1999,7 @@
     "systemVersion": "1.2.10",
     "name": "Flowing Spirit Strike",
     "slug": "flowing-spirit-strike-war-of-immortals",
-    "descr": "Make two Strikes with the gleaming blade, each against the same target and using your current multiple attack penalty. If the [Gleaming Blade](/feat/gleaming-blade-war-of-immortals) doesn't have the [agile](/trait/agile) trait, the second Strike takes a –2 penalty. If both attacks hit, you combine their damage, which is all dealt as spirit damage.\n\nYou add any precision damage only once. Combine the damage from both Strikes and apply resistances and weaknesses only once. This counts as two attacks when calculating your multiple attack penalty.",
+    "descr": "**Cost** Two Actions\n\nMake two Strikes with the gleaming blade, each against the same target and using your current multiple attack penalty. If the [Gleaming Blade](/feat/gleaming-blade-war-of-immortals) doesn't have the [agile](/trait/agile) trait, the second Strike takes a –2 penalty. If both attacks hit, you combine their damage, which is all dealt as spirit damage.\n\nYou add any precision damage only once. Combine the damage from both Strikes and apply resistances and weaknesses only once. This counts as two attacks when calculating your multiple attack penalty.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2049,7 +2049,7 @@
     "systemVersion": "1.2.10",
     "name": "Flyby Attack",
     "slug": "flyby-attack-war-of-immortals",
-    "descr": "**Effect** You Fly and can make a Strike at any point along the way.",
+    "descr": "**Cost** Two Actions\n\n**Effect** You Fly and can make a Strike at any point along the way.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -2085,7 +2085,7 @@
     "systemVersion": "1.2.10",
     "name": "Fracture Mountains",
     "slug": "fracture-mountains-war-of-immortals",
-    "descr": "Your spirit is so dense it takes on tangible force. Make a melee Strike with the [Titan'S Breaker](/feat/titan-s-breaker-war-of-immortals). This counts as two attacks when calculating your multiple attack penalty. If this Strike hits, your additional spirit damage from the ikon's immanence increases to 4 plus an extra die of weapon damage.\n\nIf you're at least 10th level, it's increased to 6 spirit damage and two extra dice, and if you're at least 18th level, it's increased to 8 spirit damage and three extra dice.",
+    "descr": "**Cost** Two Actions\n\nYour spirit is so dense it takes on tangible force. Make a melee Strike with the [Titan'S Breaker](/feat/titan-s-breaker-war-of-immortals). This counts as two attacks when calculating your multiple attack penalty. If this Strike hits, your additional spirit damage from the ikon's immanence increases to 4 plus an extra die of weapon damage.\n\nIf you're at least 10th level, it's increased to 6 spirit damage and two extra dice, and if you're at least 18th level, it's increased to 8 spirit damage and three extra dice.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2135,7 +2135,7 @@
     "systemVersion": "1.2.10",
     "name": "Giant-Felling Comet",
     "slug": "giant-felling-comet-war-of-immortals",
-    "descr": "You shoot the [Starshot](/feat/starshot-war-of-immortals), causing a detonation in a 5-foot burst within 60 feet. Each creature in the area must succeed at a basic Reflex save against your class DC or take spirit damage equal to your normal Strike damage with the starshot. Creatures larger than you take a –2 circumstance penalty to their saving throws. This shot requires any ammunition that would normally be required for the weapon.",
+    "descr": "**Cost** Two Actions\n\nYou shoot the [Starshot](/feat/starshot-war-of-immortals), causing a detonation in a 5-foot [burst](/rule/burst-rules-2385) within 60 feet. Each creature in the area must succeed at a basic Reflex save against your class DC or take spirit damage equal to your normal Strike damage with the starshot. Creatures larger than you take a –2 circumstance penalty to their saving throws. This shot requires any ammunition that would normally be required for the weapon.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2185,7 +2185,7 @@
     "systemVersion": "1.2.10",
     "name": "Harvest Blood",
     "slug": "harvest-blood-war-of-immortals",
-    "descr": "**Requirements** Your last action was a successful piercing or slashing melee Strike against a creature that is not immune to bleed\n\n**Effect** You consume the blood lingering upon your weapon. You reduce the value of your [drained](/condition/drained-player-core) condition by 1, gain temporary Hit Points equal to your Constitution modifier, and gain a +1 circumstance bonus to saving throws against that creature's spells for 1 minute, or until you Harvest Blood from another creature.",
+    "descr": "**Cost** Single Action\n\n**Requirements** Your last action was a successful piercing or slashing melee Strike against a creature that is not immune to bleed\n\n**Effect** You consume the blood lingering upon your weapon. You reduce the value of your [drained](/condition/drained-player-core) condition by 1, gain temporary Hit Points equal to your Constitution modifier, and gain a +1 circumstance bonus to saving throws against that creature's spells for 1 minute, or until you Harvest Blood from another creature.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -2221,7 +2221,7 @@
     "systemVersion": "1.2.10",
     "name": "Heaven Rains an Ending",
     "slug": "heaven-rains-an-ending-war-of-immortals",
-    "descr": "You shoot an arrow that multiplies into a dense cloud of weapons. Make one ranged Strike with a –2 penalty against each enemy you are aware of within a cone as long as your weapon's first range increment. Roll the damage only once for all targets, and all the Strike's damage is spirit damage instead of its normal type. Each attack counts toward your multiple attack penalty, the penalty doesn't increase until you have made all your attacks.",
+    "descr": "**Cost** Three Actions\n\nYou shoot an arrow that multiplies into a dense cloud of weapons. Make one ranged Strike with a –2 penalty against each enemy you are aware of within a cone as long as your weapon's first range increment. Roll the damage only once for all targets, and all the Strike's damage is spirit damage instead of its normal type. Each attack counts toward your multiple attack penalty, the penalty doesn't increase until you have made all your attacks.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2265,7 +2265,7 @@
     "systemVersion": "1.2.10",
     "name": "Heavy is the Crown",
     "slug": "heavy-is-the-crown-war-of-immortals",
-    "descr": "The weight of authority falls heavily upon you, as well as nearby creatures. All enemies in a 15-foot burst within 60 feet take spirit damage damage equal to your level with a basic Will save against your class DC. Any enemy that fails its save must immediately kneel, dropping [Prone](/condition/prone-player-core) as a free action.",
+    "descr": "**Cost** Two Actions\n\nThe weight of authority falls heavily upon you, as well as nearby creatures. All enemies in a 15-foot burst within 60 feet take spirit damage damage equal to your level with a basic Will save against your class DC. Any enemy that fails its save must immediately kneel, dropping [Prone](/condition/prone-player-core) as a free action.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2327,7 +2327,7 @@
     "systemVersion": "1.2.10",
     "name": "Intercession Spell",
     "slug": "intercession-spell-war-of-immortals",
-    "descr": "**Frequency** once per day\n\n**Trigger** Your hierophant Casts a Spell\n\n**Effect** Interceding directly in your hierophant's affairs, you grant them additional magic. They do not expend the spell slot, usage, or Focus Point.",
+    "descr": "**Cost** Reaction\n\n**Frequency** once per day\n\n**Trigger** Your hierophant Casts a Spell\n\n**Effect** Interceding directly in your hierophant's affairs, you grant them additional magic. They do not expend the spell slot, usage, or Focus Point.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2383,7 +2383,7 @@
     "systemVersion": "1.2.10",
     "name": "Liar's Hidden Blade",
     "slug": "liar-s-hidden-blade-war-of-immortals",
-    "descr": "**Requirements** Your previous action was an unsuccessful Strike with the weapon from the [Shadow Sheath](/feat/shadow-sheath-war-of-immortals)\n\n**Effect** The [shadow](/item/shadow-gm-core) weapon you threw fades, the distraction covering your true intention all along—a second strike in hidden in the blind spot of the first! Interact to draw another weapon from the shadow sheath, then Strike with it at the same multiple attack penalty as the unsuccessful attack. The opponent is [Off Guard](/condition/off-guard-player-core) to this attack.\n\nThis Strike counts toward your multiple attack penalty as normal. After the Strike resolves, you can Interact to draw another weapon from the shadow sheath.",
+    "descr": "**Cost** Single Action\n\n**Requirements** Your previous action was an unsuccessful Strike with the weapon from the [Shadow Sheath](/feat/shadow-sheath-war-of-immortals)\n\n**Effect** The [shadow](/item/shadow-gm-core) weapon you threw fades, the distraction covering your true intention all along—a second strike in hidden in the blind spot of the first! Interact to draw another weapon from the shadow sheath, then Strike with it at the same multiple attack penalty as the unsuccessful attack. The opponent is [Off Guard](/condition/off-guard-player-core) to this attack.\n\nThis Strike counts toward your multiple attack penalty as normal. After the Strike resolves, you can Interact to draw another weapon from the shadow sheath.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2433,7 +2433,7 @@
     "systemVersion": "1.2.10",
     "name": "Manifest Realm",
     "slug": "manifest-realm-war-of-immortals",
-    "descr": "**Frequency** once per hour\n\n**Effect** You corrupt the surrounding area into a manifestation of your realm in a 20-foot-radius burst centered on you. Your manifested realm counts as difficult terrain for your enemies, and your enemies take a –1 penalty to Fortitude saving throws while in your manifested realm.\n\nEffect: Manifest Realm\n\nYou can Sustain your manifested realm once per round on subsequent rounds, and if you do not, the radius of your manifested realm is reduced by 5 feet.\n\nYour realm remains manifested for a maximum of 1 minute, and you can Dismiss your manifested realm. If your manifested realm's radius is ever reduced to 0 feet or if you move beyond 100 feet from the borders of your manifested realm, your manifested realm is automatically Dismissed.",
+    "descr": "**Cost** Two Actions\n\n**Frequency** once per hour\n\n**Effect** You corrupt the surrounding area into a manifestation of your realm in a 20-foot-radius burst centered on you. Your manifested realm counts as difficult terrain for your enemies, and your enemies take a –1 penalty to Fortitude saving throws while in your manifested realm.\n\nEffect: Manifest Realm\n\nYou can Sustain your manifested realm once per round on subsequent rounds, and if you do not, the radius of your manifested realm is reduced by 5 feet.\n\nYour realm remains manifested for a maximum of 1 minute, and you can Dismiss your manifested realm. If your manifested realm's radius is ever reduced to 0 feet or if you move beyond 100 feet from the borders of your manifested realm, your manifested realm is automatically Dismissed.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2489,7 +2489,7 @@
     "systemVersion": "1.2.10",
     "name": "Marathon Dash",
     "slug": "marathon-dash-war-of-immortals",
-    "descr": "Your feet carry you so quickly they leave a slipstream that speeds your allies on. You Stride. Each ally within 10 feet of you at the start of your movement can Stride as a reaction.",
+    "descr": "**Cost** Single Action\n\nYour feet carry you so quickly they leave a slipstream that speeds your allies on. You [Stride](/action/stride-player-core). Each ally within 10 feet of you at the start of your movement can Stride as a reaction.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2533,7 +2533,7 @@
     "systemVersion": "1.2.10",
     "name": "Mark the Center",
     "slug": "mark-the-center-war-of-immortals",
-    "descr": "You hold a hand to your lips and exhale, releasing enchanted red ash in a 15-foot cone. The ash clings to the vital areas of each enemy in the area for 1 minute. When a creature marked by the ash is hit and dealt damage by a Strike, it takes an additional 4d6 precision or vitality damage, then its mark ends. The damage type is whichever is worse for the creature, as determined by the GM. At 13th level and every 3 levels thereafter, the damage increases by 1d6.",
+    "descr": "**Cost** Single Action\n\nYou hold a hand to your lips and exhale, releasing enchanted red ash in a 15-foot cone. The ash clings to the vital areas of each enemy in the area for 1 minute. When a creature marked by the ash is hit and dealt damage by a Strike, it takes an additional 4d6 precision or vitality damage, then its mark ends. The damage type is whichever is worse for the creature, as determined by the GM. At 13th level and every 3 levels thereafter, the damage increases by 1d6.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2577,7 +2577,7 @@
     "systemVersion": "1.2.10",
     "name": "No Scar but This",
     "slug": "no-scar-but-this-war-of-immortals",
-    "descr": "Your wounds knit shut with hardly a scratch. You regain 0d8 healing vitality Hit Points. At 3rd level and every 2 levels thereafter, the healing increases by 1d8.",
+    "descr": "**Cost** Single Action\n\nYour wounds knit shut with hardly a scratch. You regain 1d8 Hit Points. At 3rd level and every 2 levels thereafter, the healing increases by 1d8.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2639,7 +2639,7 @@
     "systemVersion": "1.2.10",
     "name": "One Moment till Glory",
     "slug": "one-moment-till-glory-war-of-immortals",
-    "descr": "You rally your allies, carrying them from the brink of disaster to the verge of victory. Each ally in your aura can immediately attempt a new saving throw with a +2 status bonus against one ongoing negative effect or condition currently affecting it that required a save. Use the result of the new save to determine the outcome of the effect, unless the new save would have a worse result than the original save, in which case nothing happens. Each ally can gain this benefit against a given effect only once.",
+    "descr": "**Cost** Single Action\n\nYou rally your allies, carrying them from the brink of disaster to the verge of victory. Each ally in your aura can immediately attempt a new saving throw with a +2 status bonus against one ongoing negative effect or condition currently affecting it that required a save. Use the result of the new save to determine the outcome of the effect, unless the new save would have a worse result than the original save, in which case nothing happens. Each ally can gain this benefit against a given effect only once.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2701,7 +2701,7 @@
     "systemVersion": "1.2.10",
     "name": "Only You and I",
     "slug": "only-you-and-i-war-of-immortals",
-    "descr": "You draw your foe into a fated conflict—one you know you'll win. Choose an enemy within your reach. Until the end of your next turn, that enemy gains a +2 circumstance bonus to attack rolls it makes against you, but it must attempt a Will save against your class DC whenever it tries to move away from you, Strike a target other than you, or Cast a Spell that doesn't include you as a target. On a failure, the action or actions related to the failed attempt is disrupted. Whenever the enemy misses you with a Strike while this effect is active, you heal (1d8+5) healing Hit Points.",
+    "descr": "**Cost** Single Action\n\nYou draw your foe into a fated conflict—one you know you'll win. Choose an enemy within your reach. Until the end of your next turn, that enemy gains a +2 circumstance bonus to attack rolls it makes against you, but it must attempt a Will save against your class DC whenever it tries to move away from you, Strike a target other than you, or Cast a Spell that doesn't include you as a target. On a failure, the action or actions related to the failed attempt is disrupted. Whenever the enemy misses you with a Strike while this effect is active, you heal (1d8+5) healing Hit Points.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2751,7 +2751,7 @@
     "systemVersion": "1.2.10",
     "name": "Overawe Crowd",
     "slug": "overawe-crowd-war-of-immortals",
-    "descr": "**Requirements** You are sharing the same space as a swarm or are adjacent to a troop\n\n**Effect** Spend 1 Mythic Point and attempt an Intimidation check at mythic proficiency against the Will DC of the required swarm or troop. On a failure, the target Strides in a direction of your choosing and you move along with it. On a success, the target Strides twice in a direction of your choosing and you can decide whether or not to move along with it. No matter the result, the target is [Stunned 1](/condition/stunned-player-core) and temporarily immune to your Overawe Crowd for 24 hours.",
+    "descr": "**Cost** Two Actions\n\n**Requirements** You are sharing the same space as a [swarm](/trait/swarm) or are adjacent to a [troop](/trait/troop)\n\n**Effect** Spend 1 Mythic Point and attempt an [Intimidation](/rule/intimidation-skill-player-core) check at mythic proficiency against the Will DC of the required swarm or troop. On a failure, the target Strides in a direction of your choosing and you move along with it. On a success, the target Strides twice in a direction of your choosing and you can decide whether or not to move along with it. No matter the result, the target is [Stunned 1](/condition/stunned-player-core) and temporarily immune to your Overawe Crowd for 24 hours.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2795,7 +2795,7 @@
     "systemVersion": "1.2.10",
     "name": "Plant Thirty Barbs",
     "slug": "plant-thirty-barbs-war-of-immortals",
-    "descr": "You snap off a fragment of your ikon within your opponent's body, which threatens to burst into numerous barbs. Make a Strike with your ikon. If successful, barbs fill the target, dealing two die of weapon damage the first time the creature uses a move action on each of its turns; the barbs are made out of the same material as your weapon ikon and bypass resistances and such accordingly (for instance, a cold iron spear would create cold iron barbs). The barbs last for 1d4 rounds. If the target dies while the barbs are still in their body, the barbs burst forth in a forest of thorns covering the creature's space, which are greater difficult terrain and deal piercing damage equal to half your level for each square that is moved into.",
+    "descr": "**Cost** Single Action\n\nYou snap off a fragment of your ikon within your opponent's body, which threatens to burst into numerous barbs. Make a Strike with your ikon. If successful, barbs fill the target, dealing two die of weapon damage the first time the creature uses a move action on each of its turns; the barbs are made out of the same material as your weapon ikon and bypass resistances and such accordingly (for instance, a cold iron spear would create cold iron barbs). The barbs last for 1d4 rounds. If the target dies while the barbs are still in their body, the barbs burst forth in a forest of thorns covering the creature's space, which are greater difficult terrain and deal piercing damage equal to half your level for each square that is moved into.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2845,7 +2845,7 @@
     "systemVersion": "1.2.10",
     "name": "Race the Skies",
     "slug": "race-the-skies-war-of-immortals",
-    "descr": "You take your place among the heavens. For 1 minute, you gain a fly Speed equal to your Speed or 20 feet, whichever is greater.",
+    "descr": "**Cost** Single Action\n\nYou take your place among the heavens. For 1 minute, you gain a fly Speed equal to your Speed or 20 feet, whichever is greater.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2895,7 +2895,7 @@
     "systemVersion": "1.2.10",
     "name": "Raise the Walls",
     "slug": "raise-the-walls-war-of-immortals",
-    "descr": "You Raise the mirrored aegis, which summons ethereal shields that surround you and one ally of your choice within 15 feet in a tortoise shield formation. You and the ally gain a +1 status bonus to AC, Reflex saves, and any save against a force, spirit, vitality, or void effect for 1 minute.",
+    "descr": "**Cost** Single Action\n\nYou Raise the mirrored aegis, which summons ethereal shields that surround you and one ally of your choice within 15 feet in a tortoise shield formation. You and the ally gain a +1 status bonus to AC, Reflex saves, and any save against a force, [spirit](/trait/spirit), [vitality](/trait/vitality), or [void](/trait/void) effect for 1 minute.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2945,7 +2945,7 @@
     "systemVersion": "1.2.10",
     "name": "Reap the Field",
     "slug": "reap-the-field-war-of-immortals",
-    "descr": "**Requirements** Your previous action was a successful Strike with the [Mortal Harvest](/feat/mortal-harvest-war-of-immortals)\n\n**Effect** Time seems to lag as you blur across the battlefield, deciding the fate of many in a moment. Stride up to half your Speed and make another melee Strike with the mortal harvest against a different creature.\n\nThis Strike uses the same multiple attack penalty as your previous Strike, but counts toward your multiple attack penalty as normal.",
+    "descr": "**Cost** Single Action\n\n**Requirements** Your previous action was a successful Strike with the [Mortal Harvest](/feat/mortal-harvest-war-of-immortals)\n\n**Effect** Time seems to lag as you blur across the battlefield, deciding the fate of many in a moment. [Stride](/action/stride-player-core) up to half your Speed and make another melee Strike with the mortal harvest against a different creature.\n\nThis Strike uses the same multiple attack penalty as your previous Strike, but counts toward your multiple attack penalty as normal.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2989,7 +2989,7 @@
     "systemVersion": "1.2.10",
     "name": "Rejoin in Flight",
     "slug": "rejoin-in-flight-war-of-immortals",
-    "descr": "You throw your weapon ikons to either side of a creature, and they seek each other out, converging on the target. Make two thrown Strikes against a target within the first range increment of both your weapon ikons. This counts as two attacks toward your multiple attack penalty, but the penalty doesn't increase until after you've made both attacks. The target is flanked for both attacks (typically making it [Off Guard](/condition/off-guard-player-core) against both attacks). If both Strikes hit, the target also takes an additional die of weapon damage. The weapons then return to your hand.",
+    "descr": "**Cost** Two Actions\n\nYou throw your weapon ikons to either side of a creature, and they seek each other out, converging on the target. Make two thrown Strikes against a target within the first range increment of both your weapon ikons. This counts as two attacks toward your multiple attack penalty, but the penalty doesn't increase until after you've made both attacks. The target is flanked for both attacks (typically making it [Off Guard](/condition/off-guard-player-core) against both attacks). If both Strikes hit, the target also takes an additional die of weapon damage. The weapons then return to your hand.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -3033,9 +3033,9 @@
     "systemVersion": "1.2.10",
     "name": "Rewrite Fate",
     "slug": "rewrite-fate-war-of-immortals",
-    "descr": "**Trigger** You roll a skill check or saving throw and don't like the result.\n\nDestiny, fate, or some other force bends around you as your mythic power swells, manifesting in a flash of light or visible surge of energy emanating from your body as you cast aside the chains of fate. You expend a Mythic Point and reroll the check or save with mythic proficiency, taking the new result.",
+    "descr": "**Cost** Free Action\n\n**Trigger** You roll a skill check or saving throw and don't like the result.\n\nDestiny, fate, or some other force bends around you as your mythic power swells, manifesting in a flash of light or visible surge of energy emanating from your body as you cast aside the chains of fate. You expend a Mythic Point and reroll the check or save with mythic proficiency, taking the new result.",
     "data": {
-      "rarity": "common",
+      "rarity": "uncommon",
       "traits": [
         "fortune",
         "mythic"
@@ -3083,7 +3083,7 @@
     "systemVersion": "1.2.10",
     "name": "Ringing Challenge",
     "slug": "ringing-challenge-war-of-immortals",
-    "descr": "You clang your ikon against a weapon, shield, or the ground, emitting a shock wave that deals 1d4 spirit, 1d4 sonic damage to all creatures in a 30-foot cone or 15-foot emanation (basic Fortitude save). A creature that critically fails its saving throw is [Deafened](/condition/deafened-player-core) for 1 minute.\n\nAt 6th level and every 2 levels thereafter, the damage increases by 1d4 spirit damage and 1d4 sonic damage.",
+    "descr": "**Cost** Two Actions\n\nYou clang your ikon against a weapon, shield, or the ground, emitting a shock wave that deals 1d4 spirit, 1d4 sonic damage to all creatures in a 30-foot cone or 15-foot emanation (basic Fortitude save). A creature that critically fails its saving throw is [Deafened](/condition/deafened-player-core) for 1 minute.\n\nAt 6th level and every 2 levels thereafter, the damage increases by 1d4 spirit damage and 1d4 sonic damage.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -3139,7 +3139,7 @@
     "systemVersion": "1.2.10",
     "name": "Royal Grace",
     "slug": "royal-grace-war-of-immortals",
-    "descr": "You spend 10 minutes conferring with one of your knights who has the [doomed](/condition/doomed-player-core) condition. By discussing plans for your future kingdom with them and describing the benefits of your rule, you can attempt to soothe their spirits. Attempt a Diplomacy or Society check against a hard DC of your knight's level. Regardless of the result, that knight gains the benefits of the Refocus activity (if they have a focus pool) but is temporarily immune to Royal Grace for 24 hours.\n\n**Critical Success** The knight's doomed condition is reduced by 2 (minimum 0).\n\n**Success** The knight's doomed condition is reduced by 1 (minimum 0).\n\n**Failure** The knight's doomed condition isn't reduced.",
+    "descr": "You spend 10 minutes conferring with one of your knights who has the [doomed](/condition/doomed-player-core) condition. By discussing plans for your future kingdom with them and describing the benefits of your rule, you can attempt to soothe their spirits. Attempt a [Diplomacy](/rule/diplomacy-skill-player-core) or [Society](/rule/society-skill-player-core) check against a hard DC of your knight's level. Regardless of the result, that knight gains the benefits of the [Refocus](/action/refocus-player-core) activity (if they have a focus pool) but is temporarily immune to Royal Grace for 24 hours.\n\n**Critical Success** The knight's doomed condition is reduced by 2 (minimum 0).\n\n**Success** The knight's doomed condition is reduced by 1 (minimum 0).\n\n**Failure** The knight's doomed condition isn't reduced.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -3200,7 +3200,7 @@
     "systemVersion": "1.2.10",
     "name": "Sever Four Dragonfly Wings",
     "slug": "sever-four-dragonfly-wings-war-of-immortals",
-    "descr": "Make a Strike that deals slashing damage with your weapon ikon. If that Strike is successful, you can immediately make an additional Strike against a different target within your reach. You can continue making Strikes in this manner, each against a different target, until you have made a total of four Strikes or you miss with a Strike, whichever comes first. Each attack counts toward your multiple attack penalty, but you do not increase your penalty until you have made all your attacks.",
+    "descr": "**Cost** Three Actions\n\nMake a Strike that deals slashing damage with your weapon ikon. If that Strike is successful, you can immediately make an additional Strike against a different target within your reach. You can continue making Strikes in this manner, each against a different target, until you have made a total of four Strikes or you miss with a Strike, whichever comes first. Each attack counts toward your multiple attack penalty, but you do not increase your penalty until you have made all your attacks.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -3244,7 +3244,7 @@
     "systemVersion": "1.2.10",
     "name": "Shed the Mortal Skin",
     "slug": "shed-the-mortal-skin-war-of-immortals",
-    "descr": "Like the serpent, that most ancient of immortals, you shed your skin, revealing a glowing divine form. If you are currently taking persistent fire or acid damage, you immediately end the effect. Until the beginning of your next turn, you shed bright light in a 20-foot radius (and dim light for the next 20 feet) like a torch. The next time you are dealt damage by an enemy before the beginning of your next turn, you shed glowing ichor in a square adjacent to you, and where it hits the earth, a glowing, thorned herb grows. A creature other than you can pluck and consume the herb with an [Interact](/action/interact-player-core) action to regain a number of Hit Points equal to half of the damage you were dealt by the attack that sprouted the herb.",
+    "descr": "**Cost** Single Action\n\nLike the serpent, that most ancient of immortals, you shed your skin, revealing a glowing divine form. If you are currently taking persistent fire or acid damage, you immediately end the effect. Until the beginning of your next turn, you shed bright light in a 20-foot radius (and dim light for the next 20 feet) like a torch. The next time you are dealt damage by an enemy before the beginning of your next turn, you shed glowing ichor in a square adjacent to you, and where it hits the earth, a glowing, thorned herb grows. A creature other than you can pluck and consume the herb with an [Interact](/action/interact-player-core) action to regain a number of Hit Points equal to half of the damage you were dealt by the attack that sprouted the herb.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -3306,7 +3306,7 @@
     "systemVersion": "1.2.10",
     "name": "Shift Immanence",
     "slug": "shift-immanence-war-of-immortals",
-    "descr": "**Frequency** once per round\n\nYou shift your power, filling one of your ikons with your divine spark. That ikon softly glows with radiant light, emits subtle chimes as it moves, or is otherwise obviously empowered in a way that matches your growing divinity, granting the ikon the [divine](/trait/divine) trait and granting you that ikon's immanence effects for as long as your divine spark is empowering it. Your spark is indivisible, so it can empower only one ikon at a time. You can also Shift Immanence to return your spark to the depths of your soul, leaving none of your ikons empowered.\n\n**Special** In addition to the above usage, you can also Shift Immanence as a free action triggered when you roll initiative.",
+    "descr": "**Cost** Single Action\n\n**Frequency** once per round\n\nYou shift your power, filling one of your ikons with your divine spark. That ikon softly glows with radiant light, emits subtle chimes as it moves, or is otherwise obviously empowered in a way that matches your growing divinity, granting the ikon the [divine](/trait/divine) trait and granting you that ikon's immanence effects for as long as your divine spark is empowering it. Your spark is indivisible, so it can empower only one ikon at a time. You can also Shift Immanence to return your spark to the depths of your soul, leaving none of your ikons empowered.\n\n**Special** In addition to the above usage, you can also Shift Immanence as a free action triggered when you roll initiative.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -3356,7 +3356,7 @@
     "systemVersion": "1.2.10",
     "name": "Skirt the Underworld",
     "slug": "skirt-the-underworld-war-of-immortals",
-    "descr": "You skirt into the world of the dead, becoming [Invisible](/condition/invisible-player-core) for 1 round, then Fly up to your Speed. Each enemy adjacent to you at any point during this movement must succeed at a Fortitude save against your class DC or become [Blinded](/condition/blinded-player-core) for 1 minute (or permanently on a critical failure).\n\nFor each creature blinded by this effect, the duration of the granted invisibility extends by 1 round. Undead and other creatures with strong ties to the world of the dead, such as psychopomps, are immune to this effect.",
+    "descr": "**Cost** Two Actions\n\nYou skirt into the world of the dead, becoming [Invisible](/condition/invisible-player-core) for 1 round, then Fly up to your Speed. Each enemy adjacent to you at any point during this movement must succeed at a Fortitude save against your class DC or become [Blinded](/condition/blinded-player-core) for 1 minute (or permanently on a critical failure).\n\nFor each creature blinded by this effect, the duration of the granted invisibility extends by 1 round. Undead and other creatures with strong ties to the world of the dead, such as psychopomps, are immune to this effect.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -3418,7 +3418,7 @@
     "systemVersion": "1.2.10",
     "name": "Spasm of the Berserker",
     "slug": "spasm-of-the-berserker-war-of-immortals",
-    "descr": "Your body warps beyond recognition into a powerful, one-eyed form. You're affected by a 4th-rank [Enlarge](/spell/enlarge-player-core) spell and a 6th-rank [Moon Frenzy](/spell/moon-frenzy-player-core) spell, which both last until the end of your next turn. You can't attempt to end the moon frenzy early.\n\nIf this ikon becomes empowered again, you can extend Spasm of the Berserker's duration until the end of your next turn. While you're already affected by Spasm of the Berserker, the transcend action becomes a free action to extend its duration until the end of your next turn.",
+    "descr": "**Cost** Single Action\n\nYour body warps beyond recognition into a powerful, one-eyed form. You're affected by a 4th-rank [Enlarge](/spell/enlarge-player-core) spell and a 6th-rank [Moon Frenzy](/spell/moon-frenzy-player-core) spell, which both last until the end of your next turn. You can't attempt to end the moon frenzy early.\n\nIf this ikon becomes empowered again, you can extend Spasm of the Berserker's duration until the end of your next turn. While you're already affected by Spasm of the Berserker, the transcend action becomes a free action to extend its duration until the end of your next turn.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -3462,7 +3462,7 @@
     "systemVersion": "1.2.10",
     "name": "Speed of Arms",
     "slug": "speed-of-arms-war-of-immortals",
-    "descr": "**Trigger** Your turn begins\n\n**Effect** You make a Strike against one opponent within your reach, or Stride directly towards an opponent. If this is the first time you've struck that opponent during this encounter, the Strike is made at mythic proficiency.",
+    "descr": "**Cost** Reaction\n\n**Trigger** Your turn begins\n\n**Effect** You make a Strike against one opponent within your reach, or Stride directly towards an opponent. If this is the first time you've struck that opponent during this encounter, the Strike is made at mythic proficiency.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -3506,7 +3506,7 @@
     "systemVersion": "1.2.10",
     "name": "Spread Realm",
     "slug": "spread-realm-war-of-immortals",
-    "descr": "**Trigger** Your previous action was to Sustain your manifested realm\n\n**Effect** Your manifested realm further corrupts more of your surroundings. Increase your manifested realm's radius by 10 feet.",
+    "descr": "**Cost** Free Action\n\n**Trigger** Your previous action was to Sustain your manifested realm\n\n**Effect** Your manifested realm further corrupts more of your surroundings. Increase your manifested realm's radius by 10 feet.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -3550,7 +3550,7 @@
     "systemVersion": "1.2.10",
     "name": "Strike, Breathe, Rend",
     "slug": "strike-breathe-rend-war-of-immortals",
-    "descr": "**Requirements** Your last action this turn was a successful Strike with the [Noble Branch](/feat/noble-branch-war-of-immortals)\n\n**Effect** You channel a rending pulse of energy down your weapon in the moment of contact. The target of the Strike takes spirit damage equal to the noble branch's weapon damage dice. This includes any extra dice from [striking](/item/striking-gm-core) runes, but not from special abilities, property runes, or the like.",
+    "descr": "**Cost** Single Action\n\n**Requirements** Your last action this turn was a successful Strike with the [Noble Branch](/feat/noble-branch-war-of-immortals)\n\n**Effect** You channel a rending pulse of energy down your weapon in the moment of contact. The target of the Strike takes spirit damage equal to the noble branch's weapon damage dice. This includes any extra dice from [striking](/item/striking-gm-core) runes, but not from special abilities, [property runes](/rule/property-runes-rules-3168), or the like.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -3600,7 +3600,7 @@
     "systemVersion": "1.2.10",
     "name": "Survive the Wilds",
     "slug": "survive-the-wilds-war-of-immortals",
-    "descr": "You wrap the pelt around yourself. You can choose to change the damage type the pelt is attuned to. The pelt shines gold, drawing the offending energies into itself.\n\nUntil the start of your next turn, this shine creates an aura in a 15-foot emanation. You and all allies in the emanation gain a +2 circumstance bonus to AC and saving throws against effects with that trait.",
+    "descr": "**Cost** Single Action\n\nYou wrap the pelt around yourself. You can choose to change the damage type the pelt is attuned to. The pelt shines gold, drawing the offending energies into itself.\n\nUntil the start of your next turn, this shine creates an aura in a 15-foot [emanation](/rule/emanation-rules-2387). You and all allies in the emanation gain a +2 circumstance bonus to AC and saving throws against effects with that trait.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -3656,7 +3656,7 @@
     "systemVersion": "1.2.10",
     "name": "Topple the Pillar of Heaven",
     "slug": "topple-the-pillar-of-heaven-war-of-immortals",
-    "descr": "Your ikon extends to an impossible length, striking all in its way. You deal 6d8 untyped damage to all creatures in a 60-foot line, with a basic Reflex save against your class DC. The damage type matches that of your weapon. At 14th level and every two levels thereafter, the damage increases by 1d8.",
+    "descr": "**Cost** Two Actions\n\nYour ikon extends to an impossible length, striking all in its way. You deal 6d8 untyped damage to all creatures in a 60-foot line, with a basic Reflex save against your class DC. The damage type matches that of your weapon. At 14th level and every two levels thereafter, the damage increases by 1d8.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -3700,7 +3700,7 @@
     "systemVersion": "1.2.10",
     "name": "Ultimatum of Liberation",
     "slug": "ultimatum-of-liberation-war-of-immortals",
-    "descr": "**Frequency** once per day\n\n**Effect** You proclaim an ultimatum against a creature you believe is oppressing others and all who follow their orders. All other creatures (including you) who hear your ultimatum, or learn about it later on, are emboldened by your words for 1 day, and gain a +2 status bonus to their Will saving throws against effects produced by the oppressing creature and their allies, which increases to +3 if they are within 30 feet of you.\n\nEffect: Ultimatum Of Liberation\n\nAdditionally, the first time each day that creature and each of its allies comes within 30 feet of you, they must succeed on a Will save against your class DC or spell DC (whichever is higher) or become [Frightened 1](/condition/frightened-player-core) (Frightened 2 on a critical failure). This second effect has the emotion, fear, and [mental](/trait/mental) traits. The oppressing creature may end all the effects as a free action by truthfully agreeing to permanently end their oppression. Otherwise, your Ultimatum of Liberation has no duration, though you can have only one Ultimatum of Liberation active at a time. If you pronounce a second Ultimatum of Liberation, the effects of the first one end.",
+    "descr": "**Cost** Single Action\n\n**Frequency** once per day\n\n**Effect** You proclaim an ultimatum against a creature you believe is oppressing others and all who follow their orders. All other creatures (including you) who hear your ultimatum, or learn about it later on, are emboldened by your words for 1 day, and gain a +2 status bonus to their Will saving throws against effects produced by the oppressing creature and their allies, which increases to +3 if they are within 30 feet of you.\n\nEffect: Ultimatum Of Liberation\n\nAdditionally, the first time each day that creature and each of its allies comes within 30 feet of you, they must succeed on a Will save against your class DC or spell DC (whichever is higher) or become [Frightened 1](/condition/frightened-player-core) (Frightened 2 on a critical failure). This second effect has the [emotion](/trait/emotion), [fear](/spell/fear-player-core), and [mental](/trait/mental) traits. The oppressing creature may end all the effects as a free action by truthfully agreeing to permanently end their oppression. Otherwise, your Ultimatum of Liberation has no duration, though you can have only one Ultimatum of Liberation active at a time. If you pronounce a second Ultimatum of Liberation, the effects of the first one end.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -3762,7 +3762,7 @@
     "systemVersion": "1.2.10",
     "name": "Unleash Realm",
     "slug": "unleash-realm-war-of-immortals",
-    "descr": "**Trigger** Your previous action was to Sustain your manifested realm\n\n**Effect** You punish those who transgress upon your realm. An enemy within your realm takes 4d8 realmdamage damage of your realm's damage type with a basic Fortitude save against your class DC or spell DC, whichever is higher.",
+    "descr": "**Cost** Free Action\n\n**Trigger** Your previous action was to Sustain your manifested realm\n\n**Effect** You punish those who transgress upon your realm. An enemy within your realm takes 4d8 realmdamage damage of your realm's damage type with a basic Fortitude save against your class DC or spell DC, whichever is higher.",
     "data": {
       "rarity": "common",
       "traits": [

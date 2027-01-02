@@ -163,7 +163,7 @@
       "traits": [
         "kobold"
       ],
-      "prerequisites": "Dragonscaled Kobold heritage",
+      "prerequisites": "[Dragonscaled Kobold](/heritage/dragonscaled-kobold-player-core-2) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -211,7 +211,7 @@
       "traits": [
         "kobold"
       ],
-      "prerequisites": "Dragonscaled Kobold heritage",
+      "prerequisites": "[Dragonscaled Kobold](/heritage/dragonscaled-kobold-player-core-2) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -259,7 +259,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Draconic Acolyte Dedication",
+      "prerequisites": "[Draconic Acolyte Dedication](/feat/draconic-acolyte-dedication-draconic-codex-feat-feat-8090)",
       "frequency": "",
       "requirements": "You are holding or wearing your draconic gift .",
       "trigger": "",
@@ -308,7 +308,7 @@
       "traits": [
         "dragonblood"
       ],
-      "prerequisites": "Divine Dragonblood",
+      "prerequisites": "[Divine Dragonblood](/feat/divine-dragonblood-player-core-2)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -404,7 +404,7 @@
       "traits": [
         "kobold"
       ],
-      "prerequisites": "Kobold Breath",
+      "prerequisites": "[Kobold Breath](/feat/kobold-breath-draconic-codex-feat-feat-8068)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -452,7 +452,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Draconic Acolyte Dedication",
+      "prerequisites": "[Draconic Acolyte Dedication](/feat/draconic-acolyte-dedication-draconic-codex-feat-feat-8090)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -597,7 +597,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Flair Rider Stance; Wing Rider",
+      "prerequisites": "[Flair Rider Stance](/feat/flair-rider-stance-draconic-codex-feat-feat-8105); [Wing Rider](/feat/wing-rider-draconic-codex-feat-feat-8108)",
       "frequency": "",
       "requirements": "You are riding your dragon companion and are airborne.",
       "trigger": "",
@@ -694,7 +694,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Draconic Acolyte Dedication",
+      "prerequisites": "[Draconic Acolyte Dedication](/feat/draconic-acolyte-dedication-draconic-codex-feat-feat-8090)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -742,7 +742,7 @@
       "traits": [
         "kobold"
       ],
-      "prerequisites": "Dragonscaled Kobold heritage",
+      "prerequisites": "[Dragonscaled Kobold](/heritage/dragonscaled-kobold-player-core-2) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -783,7 +783,7 @@
     "systemVersion": "1.2.10",
     "name": "Draconic Acolyte Dedication",
     "slug": "draconic-acolyte-dedication-draconic-codex-feat-feat-8090",
-    "descr": "**Archetype** [Draconic Acolyte](/archetype/draconic-acolyte-draconic-codex-archetype-archetype-333)\n\n**Prerequisites**\nTrained in Arcana, Trained in Nature, Trained in Occultism, or Trained in Religion\n\n---\n\nAs an acolyte of dragonkind, you have an item known as a draconic gift that you can use to summon a portion of the magical essence of the dragon you received it from. Choose a draconic benefactor with a trait that matches the trained skill you used to qualify for this feat (arcane for Arcana, primal for Nature, occult for Occultism, and divine for Religion). You can’t change your draconic benefactor later. You gain the [Additional Lore](/feat/additional-lore-player-core) feat for Dragon Lore. If you were already trained in Dragon Lore, you also become trained in a Lore skill of your choice.\n\nYou gain a _draconic gift_, a palm-sized magic item of negligible Bulk with a level equal to your level and a trait matching your draconic benefactor’s tradition. Choose this item’s appearance when you take this feat. This item is linked to your spirit, so if you ever lose possession of it (whether by dropping it or having it stolen from your person), it appears back in your possession at the beginning of your next turn.\n\nFinally, you gain the Channel Draconic Essence action and Draconic Salvation reaction. These and all other actions from this archetype gain the tradition trait of your draconic benefactor.\n\n**Channel Draconic Essence** **Single Action** ([concentrate](/trait/concentrate)) **Requirements** You aren’t channeling draconic essence and you’re holding or wearing your draconic gift; **Effect** You call down a portion of the magical essence of your draconic benefactor. A Medium spectral dragon that looks like your benefactor appears in any square within 30 feet. This spectral dragon can’t be targeted by any attacks or spells and has no Hit Points, saving throws, or skills. It can occupy the same space as creatures and objects. While your spectral dragon is in your space, you gain a +1 status bonus to saves against [sleep](/trait/sleep) and paralysis. Channel Draconic Essence lasts until you Channel Draconic Essence again, you [Dismiss](/action/dismiss-player-core) the effect, the encounter ends, you fall unconscious, or the spectral dragon is farther than 120 feet from you, whichever comes first.\n\n**Draconic Salvation****Reaction** (concentrate, [fortune](/trait/fortune)) **Trigger** You critically fail a saving throw against an effect with the same tradition trait as your draconic benefactor (for instance, a divine spell if your benefactor is a diabolic dragon); **Requirements** Your spectral dragon is in your space; **Effect** You improve your saving throw result by one degree of success, and Channel Draconic Essence ends.\n\n## Draconic Acolyte Dedication leads to...\n\n[Benefactor's Wings](/feat/benefactor-s-wings-draconic-codex-feat-feat-8095), [Call Draconic Ally](/feat/call-draconic-ally-draconic-codex-feat-feat-8100), [Deepening Devotion](/feat/deepening-devotion-draconic-codex-feat-feat-8097), [Draconic Familiar](/feat/draconic-familiar-draconic-codex-feat-feat-8093), [Draconic Fury](/feat/draconic-fury-draconic-codex-feat-feat-8091), [Draconic Resilience](/feat/draconic-resilience-draconic-codex-feat-feat-8092), [Essence Overflow](/feat/essence-overflow-draconic-codex-feat-feat-8094), [Frightening Power](/feat/frightening-power-draconic-codex-feat-feat-8099), [Hidden Hoard](/feat/hidden-hoard-draconic-codex-feat-feat-8101), [Reflexive Devotion](/feat/reflexive-devotion-draconic-codex-feat-feat-8098)",
+    "descr": "**Archetype** [Draconic Acolyte](/archetype/draconic-acolyte-draconic-codex-archetype-archetype-333)\n\n**Prerequisites**\nTrained in [Arcana](/rule/arcana-skill-player-core), Trained in [Nature](/rule/nature-skill-player-core), Trained in [Occultism](/rule/occultism-skill-player-core), or Trained in [Religion](/rule/religion-skill-player-core)\n\n---\n\nAs an acolyte of dragonkind, you have an item known as a draconic gift that you can use to summon a portion of the magical essence of the dragon you received it from. Choose a draconic benefactor with a trait that matches the trained skill you used to qualify for this feat (arcane for Arcana, primal for Nature, occult for Occultism, and divine for Religion). You can’t change your draconic benefactor later. You gain the [Additional Lore](/feat/additional-lore-player-core) feat for Dragon Lore. If you were already trained in Dragon Lore, you also become trained in a Lore skill of your choice.\n\nYou gain a _draconic gift_, a palm-sized magic item of negligible Bulk with a level equal to your level and a trait matching your draconic benefactor’s tradition. Choose this item’s appearance when you take this feat. This item is linked to your spirit, so if you ever lose possession of it (whether by dropping it or having it stolen from your person), it appears back in your possession at the beginning of your next turn.\n\nFinally, you gain the Channel Draconic Essence action and Draconic Salvation reaction. These and all other actions from this archetype gain the tradition trait of your draconic benefactor.\n\n**Channel Draconic Essence** **Single Action** ([concentrate](/trait/concentrate)) **Requirements** You aren’t channeling draconic essence and you’re holding or wearing your draconic gift; **Effect** You call down a portion of the magical essence of your draconic benefactor. A Medium spectral dragon that looks like your benefactor appears in any square within 30 feet. This spectral dragon can’t be targeted by any attacks or spells and has no Hit Points, saving throws, or skills. It can occupy the same space as creatures and objects. While your spectral dragon is in your space, you gain a +1 status bonus to saves against [sleep](/trait/sleep) and paralysis. Channel Draconic Essence lasts until you Channel Draconic Essence again, you [Dismiss](/action/dismiss-player-core) the effect, the encounter ends, you fall unconscious, or the spectral dragon is farther than 120 feet from you, whichever comes first.\n\n**Draconic Salvation****Reaction** (concentrate, [fortune](/trait/fortune)) **Trigger** You critically fail a saving throw against an effect with the same tradition trait as your draconic benefactor (for instance, a divine spell if your benefactor is a diabolic dragon); **Requirements** Your spectral dragon is in your space; **Effect** You improve your saving throw result by one degree of success, and Channel Draconic Essence ends.\n\n## Draconic Acolyte Dedication leads to...\n\n[Benefactor's Wings](/feat/benefactor-s-wings-draconic-codex-feat-feat-8095), [Call Draconic Ally](/feat/call-draconic-ally-draconic-codex-feat-feat-8100), [Deepening Devotion](/feat/deepening-devotion-draconic-codex-feat-feat-8097), [Draconic Familiar](/feat/draconic-familiar-draconic-codex-feat-feat-8093), [Draconic Fury](/feat/draconic-fury-draconic-codex-feat-feat-8091), [Draconic Resilience](/feat/draconic-resilience-draconic-codex-feat-feat-8092), [Essence Overflow](/feat/essence-overflow-draconic-codex-feat-feat-8094), [Frightening Power](/feat/frightening-power-draconic-codex-feat-feat-8099), [Hidden Hoard](/feat/hidden-hoard-draconic-codex-feat-feat-8101), [Reflexive Devotion](/feat/reflexive-devotion-draconic-codex-feat-feat-8098)",
     "data": {
       "level": 2,
       "rarity": "uncommon",
@@ -791,7 +791,7 @@
         "archetype",
         "dedication"
       ],
-      "prerequisites": "Trained in Arcana, Trained in Nature, Trained in Occultism, or Trained in Religion",
+      "prerequisites": "Trained in [Arcana](/rule/arcana-skill-player-core), Trained in [Nature](/rule/nature-skill-player-core), Trained in [Occultism](/rule/occultism-skill-player-core), or Trained in [Religion](/rule/religion-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -844,7 +844,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Draconic Acolyte Dedication",
+      "prerequisites": "[Draconic Acolyte Dedication](/feat/draconic-acolyte-dedication-draconic-codex-feat-feat-8090)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -893,7 +893,7 @@
         "archetype",
         "concentrate"
       ],
-      "prerequisites": "Draconic Acolyte Dedication",
+      "prerequisites": "[Draconic Acolyte Dedication](/feat/draconic-acolyte-dedication-draconic-codex-feat-feat-8090)",
       "frequency": "",
       "requirements": "You are holding or wearing your draconic gift .",
       "trigger": "",
@@ -940,14 +940,14 @@
     "systemVersion": "1.2.10",
     "name": "Draconic Paragon",
     "slug": "draconic-paragon-draconic-codex-feat-feat-8074",
-    "descr": "**Prerequisites**\n[Benefactor's Strike](/feat/benefactor-s-strike-draconic-codex-feat-feat-8069)\n\n---\n\nYour connection to your draconic benefactor becomes especially pronounced. You gain additional effects for the prerequisite kobold feat. If you have more than one of the prerequisite feats, you gain the appropriate additional effects.\n\n- **Benefactor’s Strike** Your unarmed strikes made with your jaws, claws, or tail gain the [deadly d6](/trait/deadly) trait.\n- **Dracomancer** Increase the number of times per day you can cast each of the granted 1st and 2nd-rank [innate spells](/rule/innate-spells-rules-2901) by 1.\n- **Kobold Breath** Creatures that critically fail their save against your Kobold Breath take 3d4 [persistent damage](/condition/persistent-damage-player-core) of the type dealt by your draconic benefactor.",
+    "descr": "**Prerequisites**\n[Benefactor's Strike](/feat/benefactor-s-strike-draconic-codex-feat-feat-8069), [Dracomancer](/feat/dracomancer-draconic-codex-feat-feat-8073), or [Kobold Breath](/feat/kobold-breath-draconic-codex-feat-feat-8068)\n\n---\n\nYour connection to your draconic benefactor becomes especially pronounced. You gain additional effects for the prerequisite kobold feat. If you have more than one of the prerequisite feats, you gain the appropriate additional effects.\n\n- **Benefactor’s Strike** Your unarmed strikes made with your jaws, claws, or tail gain the [deadly d6](/trait/deadly) trait.\n- **Dracomancer** Increase the number of times per day you can cast each of the granted 1st and 2nd-rank [innate spells](/rule/innate-spells-rules-2901) by 1.\n- **Kobold Breath** Creatures that critically fail their save against your Kobold Breath take 3d4 [persistent damage](/condition/persistent-damage-player-core) of the type dealt by your draconic benefactor.",
     "data": {
       "level": 9,
       "rarity": "common",
       "traits": [
         "kobold"
       ],
-      "prerequisites": "Benefactor's Strike",
+      "prerequisites": "[Benefactor's Strike](/feat/benefactor-s-strike-draconic-codex-feat-feat-8069), [Dracomancer](/feat/dracomancer-draconic-codex-feat-feat-8073), or [Kobold Breath](/feat/kobold-breath-draconic-codex-feat-feat-8068)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -996,7 +996,7 @@
         "archetype",
         "concentrate"
       ],
-      "prerequisites": "Draconic Acolyte Dedication",
+      "prerequisites": "[Draconic Acolyte Dedication](/feat/draconic-acolyte-dedication-draconic-codex-feat-feat-8090)",
       "frequency": "",
       "requirements": "You are holding or wearing your draconic gift .",
       "trigger": "",
@@ -1043,7 +1043,7 @@
     "systemVersion": "1.2.10",
     "name": "Draconic Sycophant",
     "slug": "draconic-sycophant-draconic-codex-feat-feat-8065",
-    "descr": "---\n\nYou possess features that dragons find particularly cute or charming, making it easier to endear yourself to them, or at least cause them to momentarily forgive your insolence. You gain a +2 circumstance bonus to [Perception](/rule/perception-rules-3303) checks and saving throws against dragons. In addition, whenever you meet a creature with the [dragon](/trait/dragon) trait in a social situation, you can attempt a Diplomacy check to [Make an Impression](/action/make-an-impression-player-core) on that creature immediately, rather than after conversing for 1 minute; you take a –5 circumstance penalty to this check. If you fail, you can choose to engage in 1 minute of conversation and then attempt a new check rather than accept the failure or critical failure result.",
+    "descr": "---\n\nYou possess features that dragons find particularly cute or charming, making it easier to endear yourself to them, or at least cause them to momentarily forgive your insolence. You gain a +2 circumstance bonus to [Perception](/rule/perception-rules-3303) checks and saving throws against dragons. In addition, whenever you meet a creature with the [dragon](/trait/dragon) trait in a social situation, you can attempt a [Diplomacy](/rule/diplomacy-skill-player-core) check to [Make an Impression](/action/make-an-impression-player-core) on that creature immediately, rather than after conversing for 1 minute; you take a –5 circumstance penalty to this check. If you fail, you can choose to engage in 1 minute of conversation and then attempt a new check rather than accept the failure or critical failure result.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -1147,7 +1147,7 @@
       "traits": [
         "dragonet"
       ],
-      "prerequisites": "Dragonet Resistances",
+      "prerequisites": "[Dragonet Resistances](/feat/dragonet-resistances-draconic-codex-feat-feat-8048)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1236,14 +1236,14 @@
     "systemVersion": "1.2.10",
     "name": "Dragonscaled Lore",
     "slug": "dragonscaled-lore-draconic-codex-feat-feat-8066",
-    "descr": "**Prerequisites**\n[Dragonscaled Kobold](/heritage/dragonscaled-kobold-player-core-2) heritage\n\n---\n\nThe study of dragons is not merely academic to you but part of your family tree. Tracking lineages, benefactors, and communities has become second nature. You become trained in Intimidation and your choice of Arcana, Nature, Occultism, or Religion. For each of these skills in which you were already trained, you become trained in a skill of your choice. You also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Dragon Lore.",
+    "descr": "**Prerequisites**\n[Dragonscaled Kobold](/heritage/dragonscaled-kobold-player-core-2) heritage\n\n---\n\nThe study of dragons is not merely academic to you but part of your family tree. Tracking lineages, benefactors, and communities has become second nature. You become trained in [Intimidation](/rule/intimidation-skill-player-core) and your choice of [Arcana](/rule/arcana-skill-player-core), [Nature](/rule/nature-skill-player-core), [Occultism](/rule/occultism-skill-player-core), or [Religion](/rule/religion-skill-player-core). For each of these skills in which you were already trained, you become trained in a skill of your choice. You also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Dragon Lore.",
     "data": {
       "level": 1,
       "rarity": "common",
       "traits": [
         "kobold"
       ],
-      "prerequisites": "Dragonscaled Kobold heritage",
+      "prerequisites": "[Dragonscaled Kobold](/heritage/dragonscaled-kobold-player-core-2) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1284,7 +1284,7 @@
     "systemVersion": "1.2.10",
     "name": "Drake Rider Dedication",
     "slug": "drake-rider-dedication-draconic-codex-feat-feat-8102",
-    "descr": "**Archetype** [Drake Rider](/archetype/drake-rider-draconic-codex-archetype-archetype-334)\n\n**Prerequisites**\nTrained in Nature; Charisma +1\n\n---\n\nYou gain the service of a young riding drake, riding dragonet, or another animal companion with the [dragon](/trait/dragon) trait you have access to. Your bond with your dragon companion lets you communicate and issue commands to it telepathically with a range of 100 feet. You must still use the [Command an Animal](/action/command-an-animal-player-core) action to direct it but don’t require words or gestures to do so.\n\n## Drake Rider Dedication leads to...\n\n[Flair Rider Stance](/feat/flair-rider-stance-draconic-codex-feat-feat-8105), [Mature Dragon Companion](/feat/mature-dragon-companion-draconic-codex-feat-feat-8103), [War Rider Stance](/feat/war-rider-stance-draconic-codex-feat-feat-8106), [Winged Leap](/feat/winged-leap-draconic-codex-feat-feat-8104)",
+    "descr": "**Archetype** [Drake Rider](/archetype/drake-rider-draconic-codex-archetype-archetype-334)\n\n**Prerequisites**\nTrained in [Nature](/rule/nature-skill-player-core); Charisma +1\n\n---\n\nYou gain the service of a young riding drake, riding dragonet, or another animal companion with the [dragon](/trait/dragon) trait you have access to. Your bond with your dragon companion lets you communicate and issue commands to it telepathically with a range of 100 feet. You must still use the [Command an Animal](/action/command-an-animal-player-core) action to direct it but don’t require words or gestures to do so.\n\n## Drake Rider Dedication leads to...\n\n[Flair Rider Stance](/feat/flair-rider-stance-draconic-codex-feat-feat-8105), [Mature Dragon Companion](/feat/mature-dragon-companion-draconic-codex-feat-feat-8103), [War Rider Stance](/feat/war-rider-stance-draconic-codex-feat-feat-8106), [Winged Leap](/feat/winged-leap-draconic-codex-feat-feat-8104)",
     "data": {
       "level": 2,
       "rarity": "uncommon",
@@ -1292,7 +1292,7 @@
         "archetype",
         "dedication"
       ],
-      "prerequisites": "Trained in Nature; Charisma +1",
+      "prerequisites": "Trained in [Nature](/rule/nature-skill-player-core); Charisma +1",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1345,7 +1345,7 @@
       "traits": [
         "dragonblood"
       ],
-      "prerequisites": "Terra Dragonblood",
+      "prerequisites": "[Terra Dragonblood](/feat/terra-dragonblood-draconic-codex-feat-feat-8078)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1393,7 +1393,7 @@
       "traits": [
         "kobold"
       ],
-      "prerequisites": "Dracomancer",
+      "prerequisites": "[Dracomancer](/feat/dracomancer-draconic-codex-feat-feat-8073)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1491,7 +1491,7 @@
         "archetype",
         "concentrate"
       ],
-      "prerequisites": "Draconic Acolyte Dedication",
+      "prerequisites": "[Draconic Acolyte Dedication](/feat/draconic-acolyte-dedication-draconic-codex-feat-feat-8090)",
       "frequency": "",
       "requirements": "You are Channeling Draconic Essence.",
       "trigger": "",
@@ -1587,7 +1587,7 @@
     "systemVersion": "1.2.10",
     "name": "Flair Rider Stance",
     "slug": "flair-rider-stance-draconic-codex-feat-feat-8105",
-    "descr": "**Archetype** [Drake Rider](/archetype/drake-rider-draconic-codex-archetype-archetype-334)\n\n**Prerequisites**\n[Drake Rider Dedication](/feat/drake-rider-dedication-draconic-codex-feat-feat-8102); Trained in Acrobatics\n\n---\n\nYou spend little time in your saddle as you flip unpredictably around your dragon mount, dodging attacks. While mounted and in this stance, your mount always provides you with [lesser cover](/rule/cover-rules-2372) and you don’t take the –2 circumstance penalty to Reflex saves while mounted.\n\n## Flair Rider Stance leads to...\n\n[Death Dive](/feat/death-dive-draconic-codex-feat-feat-8109)",
+    "descr": "**Archetype** [Drake Rider](/archetype/drake-rider-draconic-codex-archetype-archetype-334)\n\n**Prerequisites**\n[Drake Rider Dedication](/feat/drake-rider-dedication-draconic-codex-feat-feat-8102); Trained in [Acrobatics](/rule/acrobatics-skill-player-core)\n\n---\n\nYou spend little time in your saddle as you flip unpredictably around your dragon mount, dodging attacks. While mounted and in this stance, your mount always provides you with [lesser cover](/rule/cover-rules-2372) and you don’t take the –2 circumstance penalty to Reflex saves while mounted.\n\n## Flair Rider Stance leads to...\n\n[Death Dive](/feat/death-dive-draconic-codex-feat-feat-8109)",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -1595,7 +1595,7 @@
         "archetype",
         "stance"
       ],
-      "prerequisites": "Drake Rider Dedication; Trained in Acrobatics",
+      "prerequisites": "[Drake Rider Dedication](/feat/drake-rider-dedication-draconic-codex-feat-feat-8102); Trained in [Acrobatics](/rule/acrobatics-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1708,7 +1708,7 @@
         "fear",
         "mental"
       ],
-      "prerequisites": "Draconic Acolyte Dedication",
+      "prerequisites": "[Draconic Acolyte Dedication](/feat/draconic-acolyte-dedication-draconic-codex-feat-feat-8090)",
       "frequency": "",
       "requirements": "You are holding or wearing your draconic gift .",
       "trigger": "",
@@ -1777,7 +1777,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Wing Rider",
+      "prerequisites": "[Wing Rider](/feat/wing-rider-draconic-codex-feat-feat-8108)",
       "frequency": "",
       "requirements": "Your airborne dragon mount has not used the Fly action this turn.",
       "trigger": "Your turn ends.",
@@ -1826,7 +1826,7 @@
       "traits": [
         "dragonblood"
       ],
-      "prerequisites": "Terra Dragonblood",
+      "prerequisites": "[Terra Dragonblood](/feat/terra-dragonblood-draconic-codex-feat-feat-8078)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1874,7 +1874,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Draconic Acolyte Dedication",
+      "prerequisites": "[Draconic Acolyte Dedication](/feat/draconic-acolyte-dedication-draconic-codex-feat-feat-8090)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1922,7 +1922,7 @@
       "traits": [
         "kobold"
       ],
-      "prerequisites": "Dragonscaled Kobold heritage",
+      "prerequisites": "[Dragonscaled Kobold](/heritage/dragonscaled-kobold-player-core-2) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1970,7 +1970,7 @@
       "traits": [
         "dragonblood"
       ],
-      "prerequisites": "Aqueous Dragonblood",
+      "prerequisites": "[Aqueous Dragonblood](/feat/aqueous-dragonblood-draconic-codex-feat-feat-8076)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2018,7 +2018,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Mature Dragon Companion",
+      "prerequisites": "[Mature Dragon Companion](/feat/mature-dragon-companion-draconic-codex-feat-feat-8103)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2067,7 +2067,7 @@
         "concentrate",
         "dragonet"
       ],
-      "prerequisites": "Dragonet Breath",
+      "prerequisites": "[Dragonet Breath](/feat/dragonet-breath-draconic-codex-feat-feat-8047)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2121,7 +2121,7 @@
       "traits": [
         "dragonet"
       ],
-      "prerequisites": "Zip! Zoom!",
+      "prerequisites": "[Zip! Zoom!](/feat/zip-zoom-draconic-codex-feat-feat-8056)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2218,7 +2218,7 @@
       "traits": [
         "kobold"
       ],
-      "prerequisites": "Dragonscaled Kobold heritage",
+      "prerequisites": "[Dragonscaled Kobold](/heritage/dragonscaled-kobold-player-core-2) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2267,7 +2267,7 @@
       "traits": [
         "kobold"
       ],
-      "prerequisites": "Kobold Breath",
+      "prerequisites": "[Kobold Breath](/feat/kobold-breath-draconic-codex-feat-feat-8068)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2376,7 +2376,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Drake Rider Dedication",
+      "prerequisites": "[Drake Rider Dedication](/feat/drake-rider-dedication-draconic-codex-feat-feat-8102)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2472,7 +2472,7 @@
       "traits": [
         "dragonblood"
       ],
-      "prerequisites": "Terra Dragonblood",
+      "prerequisites": "[Terra Dragonblood](/feat/terra-dragonblood-draconic-codex-feat-feat-8078)",
       "frequency": "once per hour",
       "requirements": "",
       "trigger": "",
@@ -2569,7 +2569,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Draconic Resilience",
+      "prerequisites": "[Draconic Resilience](/feat/draconic-resilience-draconic-codex-feat-feat-8092)",
       "frequency": "once per day",
       "requirements": "You are Channeling Draconic Essence.",
       "trigger": "You take damage.",
@@ -2618,7 +2618,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Draconic Acolyte Dedication",
+      "prerequisites": "[Draconic Acolyte Dedication](/feat/draconic-acolyte-dedication-draconic-codex-feat-feat-8090)",
       "frequency": "",
       "requirements": "",
       "trigger": "You roll initiative.",
@@ -2715,7 +2715,7 @@
       "traits": [
         "dragonblood"
       ],
-      "prerequisites": "Dragon's Flight",
+      "prerequisites": "[Dragon's Flight](/feat/dragon-s-flight-player-core-2)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2764,7 +2764,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "War Rider Stance",
+      "prerequisites": "[War Rider Stance](/feat/war-rider-stance-draconic-codex-feat-feat-8106)",
       "frequency": "",
       "requirements": "War Rider Stance is active.",
       "trigger": "",
@@ -2806,7 +2806,7 @@
     "systemVersion": "1.2.10",
     "name": "Summiting Dragonblood",
     "slug": "summiting-dragonblood-draconic-codex-feat-feat-8077",
-    "descr": "---\n\nThanks to your draconic blood, there are no mountains or hills you can’t surmount. You gain a [climb Speed](/rule/climb-speed-rules-2349) of 20 feet; if you already have a base climb Speed, it increases by 5 feet. You also gain the [Combat Climber](/feat/combat-climber-player-core) skill feat, even if you aren’t trained in Athletics. If you choose a draconic exemplar, you must choose a dragon with a climb Speed.",
+    "descr": "---\n\nThanks to your draconic blood, there are no mountains or hills you can’t surmount. You gain a [climb Speed](/rule/climb-speed-rules-2349) of 20 feet; if you already have a base climb Speed, it increases by 5 feet. You also gain the [Combat Climber](/feat/combat-climber-player-core) skill feat, even if you aren’t trained in [Athletics](/rule/athletics-skill-player-core). If you choose a draconic exemplar, you must choose a dragon with a climb Speed.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -2915,7 +2915,7 @@
       "traits": [
         "dragonblood"
       ],
-      "prerequisites": "Draconic Aspect; jaws unarmed attack",
+      "prerequisites": "[Draconic Aspect](/feat/draconic-aspect-player-core-2); jaws unarmed attack",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3058,14 +3058,14 @@
     "systemVersion": "1.2.10",
     "name": "Voice of the Elements",
     "slug": "voice-of-the-elements-draconic-codex-feat-feat-8082",
-    "descr": "**Prerequisites**\n[Primal Dragonblood](/feat/primal-dragonblood-player-core-2)\n\n---\n\nYou inherit a primal dragon’s bond to base elements. You gain a +1 circumstance bonus to Diplomacy checks to [Make an Impression](/action/make-an-impression-player-core) on creatures with the [elemental](/trait/elemental) trait. You can also ask questions of, receive answers from, and use the Diplomacy skill with elementals that don’t speak any language.",
+    "descr": "**Prerequisites**\n[Primal Dragonblood](/feat/primal-dragonblood-player-core-2)\n\n---\n\nYou inherit a primal dragon’s bond to base elements. You gain a +1 circumstance bonus to [Diplomacy](/rule/diplomacy-skill-player-core) checks to [Make an Impression](/action/make-an-impression-player-core) on creatures with the [elemental](/trait/elemental) trait. You can also ask questions of, receive answers from, and use the Diplomacy skill with elementals that don’t speak any language.",
     "data": {
       "level": 5,
       "rarity": "common",
       "traits": [
         "dragonblood"
       ],
-      "prerequisites": "Primal Dragonblood",
+      "prerequisites": "[Primal Dragonblood](/feat/primal-dragonblood-player-core-2)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3106,7 +3106,7 @@
     "systemVersion": "1.2.10",
     "name": "War Rider Stance",
     "slug": "war-rider-stance-draconic-codex-feat-feat-8106",
-    "descr": "**Archetype** [Drake Rider](/archetype/drake-rider-draconic-codex-archetype-archetype-334)\n\n**Prerequisites**\n[Drake Rider Dedication](/feat/drake-rider-dedication-draconic-codex-feat-feat-8102); expert in martial weapons; dragon companion with a support benefit that includes damage\n\n---\n\nYour dragon’s constant breath threatens your foes. While in this stance, your dragon companion has an aura in a 5-foot [emanation](/rule/emanation-rules-2387). Each creature that starts its turn in the aura takes the damage listed under the dragon’s support benefit with a [basic](/rule/basic-saving-throws-rules-2297) Reflex save against your mount’s Athletics DC.\n\n## War Rider Stance leads to...\n\n[Strafing Breath](/feat/strafing-breath-draconic-codex-feat-feat-8110)",
+    "descr": "**Archetype** [Drake Rider](/archetype/drake-rider-draconic-codex-archetype-archetype-334)\n\n**Prerequisites**\n[Drake Rider Dedication](/feat/drake-rider-dedication-draconic-codex-feat-feat-8102); expert in martial weapons; dragon companion with a support benefit that includes damage\n\n---\n\nYour dragon’s constant breath threatens your foes. While in this stance, your dragon companion has an aura in a 5-foot [emanation](/rule/emanation-rules-2387). Each creature that starts its turn in the aura takes the damage listed under the dragon’s support benefit with a [basic](/rule/basic-saving-throws-rules-2297) Reflex save against your mount’s [Athletics](/rule/athletics-skill-player-core) DC.\n\n## War Rider Stance leads to...\n\n[Strafing Breath](/feat/strafing-breath-draconic-codex-feat-feat-8110)",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -3115,7 +3115,7 @@
         "aura",
         "stance"
       ],
-      "prerequisites": "Drake Rider Dedication; expert in martial weapons; dragon companion with a support benefit that includes damage",
+      "prerequisites": "[Drake Rider Dedication](/feat/drake-rider-dedication-draconic-codex-feat-feat-8102); expert in martial weapons; dragon companion with a support benefit that includes damage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3174,7 +3174,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Winged Leap",
+      "prerequisites": "[Winged Leap](/feat/winged-leap-draconic-codex-feat-feat-8104)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3222,7 +3222,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "dragon companion with the mount special ability; Drake Rider Dedication",
+      "prerequisites": "dragon companion with the mount special ability; [Drake Rider Dedication](/feat/drake-rider-dedication-draconic-codex-feat-feat-8102)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3270,7 +3270,7 @@
       "traits": [
         "dragonet"
       ],
-      "prerequisites": "Take Wing",
+      "prerequisites": "[Take Wing](/feat/take-wing-draconic-codex-feat-feat-8052)",
       "frequency": "",
       "requirements": "",
       "trigger": "",

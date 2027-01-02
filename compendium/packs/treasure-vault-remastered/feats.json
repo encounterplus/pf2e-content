@@ -209,7 +209,7 @@
     "systemVersion": "1.2.10",
     "name": "Fearsome Fangs",
     "slug": "fearsome-fangs-treasure-vault-remastered",
-    "descr": "Your claws and jaws are brutally powerful and efficient, even by ursine standards. The base damage of your jaws unarmed attack from Ursine Avenger Form increases to 1d12. The base damage of your claws unarmed attack from Ursine Avenger Form increases to 1d8.",
+    "descr": "Your claws and jaws are brutally powerful and efficient, even by ursine standards. The base damage of your jaws unarmed attack from [Ursine Avenger Form](/feat/ursine-avenger-form-treasure-vault-remastered) increases to 1d12. The base damage of your claws unarmed attack from Ursine Avenger Form increases to 1d8.",
     "data": {
       "level": 16,
       "rarity": "common",
@@ -255,7 +255,7 @@
     "systemVersion": "1.2.10",
     "name": "First Frost",
     "slug": "first-frost-treasure-vault-remastered",
-    "descr": "The gelid shard within your heart may sap your ability to feel and experience emotion, but it also lets you create and manipulate cold. You learn to cast arcane spontaneous spells, and you gain a spell repertoire with the [Frostbite](/spell/frostbite-player-core) and [Frost'S Touch](/spell/frost-s-touch-treasure-vault-remastered) cantrips. You're trained in spell attack modifier and spell DC. Your key spellcasting attribute is Charisma.",
+    "descr": "The [gelid shard](/item/gelid-shard-treasure-vault-remastered) within your heart may sap your ability to feel and experience emotion, but it also lets you create and manipulate cold. You learn to cast arcane [spontaneous spells](/rule/spontaneous-spells-rules-2224), and you gain a spell repertoire with the [Frostbite](/spell/frostbite-player-core) and [Frost'S Touch](/spell/frost-s-touch-treasure-vault-remastered) cantrips. You're trained in spell attack modifier and spell DC. Your key spellcasting attribute is Charisma.",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -347,14 +347,14 @@
     "systemVersion": "1.2.10",
     "name": "Great Bear",
     "slug": "great-bear-treasure-vault-remastered",
-    "descr": "**Frequency** once per hour\n\n---\n\nWhen you transform, you can take on a bear's bulk and size. You can spend an additional action when using Ursine Avenger Form to gain the effects of a 1st-rank [Enlarge](/spell/enlarge-player-core) spell, which lasts for the spell's normal duration or until you leave your Ursine Avenger Form, whichever comes first.",
+    "descr": "**Frequency** once per hour\n\n---\n\nWhen you transform, you can take on a bear's bulk and size. You can spend an additional action when using [Ursine Avenger Form](/feat/ursine-avenger-form-treasure-vault-remastered) to gain the effects of a 1st-rank [Enlarge](/spell/enlarge-player-core) spell, which lasts for the spell's normal duration or until you leave your Ursine Avenger Form, whichever comes first.",
     "data": {
       "level": 12,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Ursine Avenger Form",
+      "prerequisites": "[Ursine Avenger Form](/feat/ursine-avenger-form-treasure-vault-remastered)",
       "frequency": "once per hour",
       "requirements": "",
       "trigger": "",
@@ -485,14 +485,14 @@
     "systemVersion": "1.2.10",
     "name": "Immortal Bear",
     "slug": "immortal-bear-treasure-vault-remastered",
-    "descr": "Your body thrums with the primal vitality of the greatest of the ursine beasts. When in Ursine Avenger Form, you gain fast healing 5.",
+    "descr": "Your body thrums with the primal vitality of the greatest of the ursine beasts. When in [Ursine Avenger Form](/feat/ursine-avenger-form-treasure-vault-remastered), you gain fast healing 5.",
     "data": {
       "level": 20,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Ursine Avenger Form",
+      "prerequisites": "[Ursine Avenger Form](/feat/ursine-avenger-form-treasure-vault-remastered)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -539,7 +539,7 @@
         "general",
         "skill"
       ],
-      "prerequisites": "Tattoo Artist; master in Crafting",
+      "prerequisites": "Tattoo Artist; master in [Crafting](/rule/crafting-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -636,7 +636,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Great Bear",
+      "prerequisites": "[Great Bear](/feat/great-bear-treasure-vault-remastered)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -675,7 +675,7 @@
     "systemVersion": "1.2.10",
     "name": "Quick Setup",
     "slug": "quick-setup-treasure-vault-remastered",
-    "descr": "If you reduce the setup time for a batch of consumables at least 6 levels lower than you to less than 1 day, you can set it up in just 2 hours (allowing you to do so during an adventuring day if you have access to your tools and materials). If you rush the setup of a permanent item at least 6 levels lower than you and reduce the setup time to less than 1 day, you can perform the setup in 4 hours.",
+    "descr": "If you reduce the setup time for a batch of [consumables](/rule/consumables-rules-2951) at least 6 levels lower than you to less than 1 day, you can set it up in just 2 hours (allowing you to do so during an adventuring day if you have access to your tools and materials). If you rush the setup of a permanent item at least 6 levels lower than you and reduce the setup time to less than 1 day, you can perform the setup in 4 hours.",
     "data": {
       "level": 7,
       "rarity": "rare",
@@ -683,7 +683,7 @@
         "general",
         "skill"
       ],
-      "prerequisites": "master in Crafting",
+      "prerequisites": "master in [Crafting](/rule/crafting-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -726,7 +726,7 @@
     "systemVersion": "1.2.10",
     "name": "Senses of the Bear",
     "slug": "senses-of-the-bear-treasure-vault-remastered",
-    "descr": "While in ursine form, you gain low-light vision and scent (imprecise) 30 feet. If you already had low-light vision, you instead gain darkvision.",
+    "descr": "While in ursine form, you gain [low-light vision](/rule/low-light-vision-rules-2411) and scent (imprecise) 30 feet. If you already had low-light vision, you instead gain darkvision.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -864,14 +864,14 @@
     "systemVersion": "1.2.10",
     "name": "Terrible Transformation",
     "slug": "terrible-transformation-treasure-vault-remastered",
-    "descr": "You let out a mighty roar as part of your transformation. When you use Ursine Avenger Form, you can make an Intimidation check to [Demoralize](/action/demoralize-player-core) against each enemy within 30 feet that can see you, and you don't take a penalty to your Demoralize check if the creature doesn't understand your language.",
+    "descr": "You let out a mighty roar as part of your transformation. When you use [Ursine Avenger Form](/feat/ursine-avenger-form-treasure-vault-remastered), you can make an [Intimidation](/rule/intimidation-skill-player-core) check to [Demoralize](/action/demoralize-player-core) against each enemy within 30 feet that can see you, and you don't take a penalty to your Demoralize check if the creature doesn't understand your language.",
     "data": {
       "level": 14,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Ursine Avenger Form",
+      "prerequisites": "[Ursine Avenger Form](/feat/ursine-avenger-form-treasure-vault-remastered)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -910,7 +910,7 @@
     "systemVersion": "1.2.10",
     "name": "Ursine Avenger Form",
     "slug": "ursine-avenger-form-treasure-vault-remastered",
-    "descr": "You draw the *Ursine Avenger Hood* over your head and its fur over your arms, assuming an ursine form that has traits of your original form as well as that of a bear. In your ursine form, you gain a jaws unarmed attack that deals 1d8 piercing damage and a claws unarmed attack that deals 1d6 slashing damage and has the [agile](/trait/agile) trait. Both unarmed attacks are in the brawling group. You lose the ability to speak complex sentences while transformed and can only communicate through grunts and gestures; this prevents you from using effects that require a shared or spoken language until you revert back to your non-hybrid form. You can use this action while transformed to remove the hood and return to your original form.",
+    "descr": "You draw the *[Ursine Avenger Hood](/item/ursine-avenger-hood-treasure-vault-remastered)* over your head and its fur over your arms, assuming an ursine form that has traits of your original form as well as that of a bear. In your ursine form, you gain a jaws [unarmed](/trait/unarmed) attack that deals 1d8 piercing damage and a claws unarmed attack that deals 1d6 slashing damage and has the [agile](/trait/agile) trait. Both unarmed attacks are in the brawling group. You lose the ability to speak complex sentences while transformed and can only communicate through grunts and gestures; this prevents you from using effects that require a shared or spoken language until you revert back to your non-hybrid form. You can use this action while transformed to remove the hood and return to your original form.",
     "data": {
       "level": 2,
       "rarity": "common",

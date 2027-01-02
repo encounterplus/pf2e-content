@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "Empty Whispers",
     "slug": "empty-whispers-dark-archive",
-    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Occultism skill and the Planar Rift Lore skill. You get a Planar Rift Lore check to sense planar rifts, even if you aren't specifically Investigating or Searching for them, as well as locations where magic has been used to remove the memory of an object or creature from existence.",
+    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the [Occultism](/rule/occultism-skill-player-core) skill and the Planar Rift Lore skill. You get a Planar Rift Lore check to sense planar rifts, even if you aren't specifically [Investigating](/action/investigate-player-core) or [Searching](/action/search-player-core) for them, as well as locations where magic has been used to remove the memory of an object or creature from existence.",
     "data": {
       "rarity": "rare",
       "traits": [],
@@ -37,7 +37,7 @@
     "systemVersion": "1.2.10",
     "name": "Legacy of the Hammer",
     "slug": "legacy-of-the-hammer-dark-archive",
-    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the Thievery skill and Engineering Lore. You gain the [Concealing Legerdemain](/feat/concealing-legerdemain-player-core-2) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the [Thievery](/rule/thievery-skill-player-core) skill and Engineering Lore. You gain the [Concealing Legerdemain](/feat/concealing-legerdemain-player-core-2) skill feat.",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -68,7 +68,7 @@
     "systemVersion": "1.2.10",
     "name": "Reborn Soul",
     "slug": "reborn-soul-dark-archive",
-    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Intelligence**, and one is a free attribute boost.\n\nYou become trained in two Lore skills, which you and your GM choose from Lore skills associated with your past life. At 3rd level, 7th level, and 15th level, you receive skill increases, which you can apply only to these Lore skills. In certain situations analogous to your past life, fragments of memories resurface, potentially helping or distracting you. The GM can offer you a +1 circumstance bonus on skill checks with either of these Lore skills or on other skill checks that echo your past life. If you accept but fail the check, you're [Stupefied 1](/condition/stupefied-player-core) for 1 minute by the mental distraction of your past-life memories, or Stupefied 2 for 1 minute on a critical failure.",
+    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Intelligence**, and one is a free attribute boost.\n\nYou become trained in two [Lore](/rule/lore-skill-player-core) skills, which you and your GM choose from Lore skills associated with your past life. At 3rd level, 7th level, and 15th level, you receive skill increases, which you can apply only to these Lore skills. In certain situations analogous to your past life, fragments of memories resurface, potentially helping or distracting you. The GM can offer you a +1 circumstance bonus on skill checks with either of these Lore skills or on other skill checks that echo your past life. If you accept but fail the check, you're [Stupefied 1](/condition/stupefied-player-core) for 1 minute by the mental distraction of your past-life memories, or Stupefied 2 for 1 minute on a critical failure.",
     "data": {
       "rarity": "rare",
       "traits": [],

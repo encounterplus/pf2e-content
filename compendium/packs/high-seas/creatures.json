@@ -577,16 +577,16 @@
         ],
         "defensive": [
           {
-            "name": "Vulnerability",
-            "text": "When a dedalon suffers from a dehydrating effect or hasn’t drunk any water-based fluids for 1 hour, they take 4d6 mental damage. They revert to their natural form, and their",
+            "name": "Desiccation Vulnerability",
+            "text": "When a dedalon suffers from a dehydrating effect or hasn’t drunk any water-based fluids for 1 hour, they take 4d6 mental damage. They revert to their natural form, and their coveted item (see above) becomes visible. The dedalon can’t use Change Shape or Retch Bilge Water until they’ve taken an action to ingest a mundane or magical liquid.",
             "traits": [],
-            "description": "When a dedalon suffers from a dehydrating effect or hasn’t drunk any water-based fluids for 1 hour, they take 4d6 mental damage. They revert to their natural form, and their"
+            "description": "When a dedalon suffers from a dehydrating effect or hasn’t drunk any water-based fluids for 1 hour, they take 4d6 mental damage. They revert to their natural form, and their coveted item (see above) becomes visible. The dedalon can’t use Change Shape or Retch Bilge Water until they’ve taken an action to ingest a mundane or magical liquid."
           },
           {
             "name": "Sabotaging Desire",
-            "text": "When another creature has possession of the dedalon’s",
+            "text": "When another creature has possession of the dedalon’s coveted item (see above), the dedalon takes 2d6 mental damage every round they don’t use at least 1 action in pursuit of recovering it.",
             "traits": [],
-            "description": "When another creature has possession of the dedalon’s"
+            "description": "When another creature has possession of the dedalon’s coveted item (see above), the dedalon takes 2d6 mental damage every round they don’t use at least 1 action in pursuit of recovering it."
           },
           {
             "name": "Change Shape",
@@ -614,10 +614,11 @@
         "offensive": [
           {
             "name": "Disarming Tendrils",
-            "text": "**Requirements** A creature within 25 feet is holding the dedalon’s",
+            "text": "**Requirements** A creature within 25 feet is holding the dedalon’s coveted item (see above)\n\n**Effect** The dedalon’s body momentarily elongates, their arm snaking unnaturally toward the target. The dedalon makes a flogging arm Strike against the required creature. On a success, they can attempt to [Disarm](/action/disarm-player-core) their coveted item from the required creature (increasing the degree of success by one if the Strike was a critical success). The Disarm attempt neither applies nor counts toward the dedalon’s multiple attack penalty.",
             "traits": [],
             "actions": "two",
-            "description": "**Requirements** A creature within 25 feet is holding the dedalon’s"
+            "description": "**Requirements** A creature within 25 feet is holding the dedalon’s coveted item (see above)",
+            "effect": "The dedalon’s body momentarily elongates, their arm snaking unnaturally toward the target. The dedalon makes a flogging arm Strike against the required creature. On a success, they can attempt to [Disarm](/action/disarm-player-core) their coveted item from the required creature (increasing the degree of success by one if the Strike was a critical success). The Disarm attempt neither applies nor counts toward the dedalon’s multiple attack penalty."
           }
         ]
       },
