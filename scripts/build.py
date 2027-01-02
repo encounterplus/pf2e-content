@@ -7,7 +7,8 @@ groups.json for the Operations Center, and the license notices.
 
 The checked-in packs already contain the reviewed versions of all entries.
 The build also adds data.sourceName (readable source and page), structured
-creature damageParts, and systemVersion from module.json.
+creature damageParts, inline references, item level navigation, and
+systemVersion from module.json.
 
 Usage: python3 scripts/build.py [output.module]
 """
@@ -25,6 +26,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "tools"))
+from display_links import add_display_links
 from publication import add_ancestry_tip, add_source_name, pack_counts, sort_key
 
 PACKS = REPO / "compendium" / "packs"
@@ -153,6 +155,7 @@ def load_collections(system_version: str) -> dict[str, list[dict]]:
             raise BuildError(f"{TOOL_FILE}: every tool must carry the Project-Code marker")
         collections[TOOL_FILE].append(accept(tools_path, record))
 
+    add_display_links(collections)
     for records in collections.values():
         records.sort(key=sort_key)
     return dict(sorted(collections.items()))
