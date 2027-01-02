@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "Aiuvarin",
     "slug": "aiuvarin-player-core",
-    "descr": "You have elves, or possibly other aiuvarins, in your family tree. You have pointed ears and other telltale signs of elf heritage. You gain the [elf](/trait/elf) trait, the [aiuvarin](/trait/aiuvarin) trait, and low-light vision. In addition, when you gain an ancestry feat, you can choose from aiuvarin and elf feats in addition to those from your ancestry.",
+    "descr": "You have elves, or possibly other aiuvarins, in your family tree. You have pointed ears and other telltale signs of elf heritage. You gain the [elf](/trait/elf) trait, the [aiuvarin](/trait/aiuvarin) trait, and [low-light vision](/rule/low-light-vision-rules-2411). In addition, when you gain an ancestry feat, you can choose from aiuvarin and elf feats in addition to those from your ancestry.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -45,7 +45,7 @@
     "systemVersion": "1.2.10",
     "name": "Ancient Elf",
     "slug": "ancient-elf-player-core",
-    "descr": "In your long life, you've dabbled in many paths and many styles. A typical ancient elf is at least 100 years old, though you might be younger at the GM's discretion. Choose a class other than your own. You gain the multiclass dedication feat for that class, even though you don't meet its level prerequisite. You must still meet its other prerequisites to gain the feat.",
+    "descr": "In your long life, you've dabbled in many paths and many styles. A typical ancient elf is at least 100 years old, though you might be younger at the GM's discretion. Choose a class other than your own. You gain the [multiclass dedication](/trait/multiclass) feat for that class, even though you don't meet its level prerequisite. You must still meet its other prerequisites to gain the feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -169,7 +169,7 @@
     "systemVersion": "1.2.10",
     "name": "Battle-Ready Orc",
     "slug": "battle-ready-orc-player-core",
-    "descr": "You descend from a line of terrifying battlefield commanders. You become trained in Intimidation, and you gain the [Intimidating Glare](/feat/intimidating-glare-player-core) skill feat.",
+    "descr": "You descend from a line of terrifying battlefield commanders. You become trained in [Intimidation](/rule/intimidation-skill-player-core), and you gain the [Intimidating Glare](/feat/intimidating-glare-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -200,7 +200,7 @@
     "systemVersion": "1.2.10",
     "name": "Cactus Leshy",
     "slug": "cactus-leshy-player-core",
-    "descr": "Spines cover your body. You gain a spine unarmed attack that deals 1d6 piercing damage. Your spines are in the brawling group and have the finesse and [unarmed](/trait/unarmed) traits.",
+    "descr": "Spines cover your body. You gain a spine unarmed attack that deals 1d6 piercing damage. Your spines are in the brawling group and have the [finesse](/trait/finesse) and [unarmed](/trait/unarmed) traits.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -262,7 +262,7 @@
     "systemVersion": "1.2.10",
     "name": "Chameleon Gnome",
     "slug": "chameleon-gnome-player-core",
-    "descr": "The color of your hair and skin is mutable. You can slowly change the vibrancy and the exact color, and the coloration can be different across your body, allowing you to create patterns or other colorful designs. It takes a single action for minor localized shifts and up to an hour for dramatic shifts throughout your body. While you're asleep, the colors shift on their own in tune with your dreams, giving you an unusual coloration each morning. When you're in an area where your coloration is roughly similar to the environment (for instance, forest green in a forest), you can use the single action to make minor localized shifts designed to help you blend into your surroundings. This grants you a +2 circumstance bonus to Stealth checks until your surroundings shift in coloration or pattern.",
+    "descr": "The color of your hair and skin is mutable. You can slowly change the vibrancy and the exact color, and the coloration can be different across your body, allowing you to create patterns or other colorful designs. It takes a single action for minor localized shifts and up to an hour for dramatic shifts throughout your body. While you're asleep, the colors shift on their own in tune with your dreams, giving you an unusual coloration each morning. When you're in an area where your coloration is roughly similar to the environment (for instance, forest green in a forest), you can use the single action to make minor localized shifts designed to help you blend into your surroundings. This grants you a +2 circumstance bonus to [Stealth](/rule/stealth-skill-player-core) checks until your surroundings shift in coloration or pattern.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -333,7 +333,7 @@
     "systemVersion": "1.2.10",
     "name": "Charhide Goblin",
     "slug": "charhide-goblin-player-core",
-    "descr": "Your ancestors have always had a connection to fire and a thicker skin, which allows you to resist burning. You gain fire resistance equal to half your level (minimum 1). You can also recover from being on fire more easily. Your flat check to remove persistent fire damage is DC 10 instead of DC 15, which is reduced to Flat DC 5 if another creature uses a particularly appropriate action to help.",
+    "descr": "Your ancestors have always had a connection to fire and a thicker skin, which allows you to resist burning. You gain fire resistance equal to half your level (minimum 1). You can also recover from being on fire more easily. Your flat check to remove [persistent fire damage](/condition/persistent-damage-player-core) is DC 10 instead of DC 15, which is reduced to Flat DC 5 if another creature uses a particularly appropriate action to help.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -364,7 +364,7 @@
     "systemVersion": "1.2.10",
     "name": "Death Warden Dwarf",
     "slug": "death-warden-dwarf-player-core",
-    "descr": "Your ancestors were tomb guardians, and their power to ward off death passed on to you. If you roll a success on a saving throw against an effect that has the [void](/trait/void) trait or was created by an undead creature, you get a critical success instead.",
+    "descr": "Your ancestors were tomb guardians, and their power to ward off death passed on to you. If you roll a success on a saving throw against an effect that has the [void](/trait/void) trait or was created by an [undead](/trait/undead) creature, you get a critical success instead.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -426,7 +426,7 @@
     "systemVersion": "1.2.10",
     "name": "Dromaar",
     "slug": "dromaar-player-core",
-    "descr": "Orcish strength emboldens your bloodline. You have a green tinge to your skin and other indicators of orc heritage. You gain the [orc](/trait/orc) trait, the [dromaar](/trait/dromaar) trait, and low-light vision. When you gain an ancestry feat, you can choose from dromaar and orc feats in addition to those from your ancestry.",
+    "descr": "Orcish strength emboldens your bloodline. You have a green tinge to your skin and other indicators of orc heritage. You gain the [orc](/trait/orc) trait, the [dromaar](/trait/dromaar) trait, and [low-light vision](/rule/low-light-vision-rules-2411). When you gain an ancestry feat, you can choose from dromaar and orc feats in addition to those from your ancestry.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -496,7 +496,7 @@
     "systemVersion": "1.2.10",
     "name": "Fruit Leshy",
     "slug": "fruit-leshy-player-core",
-    "descr": "Your body continually produces small fruits imbued with primal magic. At dawn each day, a new fruit ripens. You or an ally can remove this fruit as an [Interact](/action/interact-player-core) action. If a living creature that can derive sustenance from fruit consumes it as an Interact action within the next hour, they regain 0d8 vitality healing Hit Points, plus an additional 1d8 Hit Points for every 2 of your levels beyond 1st. This effect has the healing and [vitality](/trait/vitality) traits.",
+    "descr": "Your body continually produces small fruits imbued with primal magic. At dawn each day, a new fruit ripens. You or an ally can remove this fruit as an [Interact](/action/interact-player-core) action. If a living creature that can derive sustenance from fruit consumes it as an Interact action within the next hour, they regain 0d8 vitality healing Hit Points, plus an additional 1d8 Hit Points for every 2 of your levels beyond 1st. This effect has the [healing](/trait/healing) and [vitality](/trait/vitality) traits.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -589,7 +589,7 @@
     "systemVersion": "1.2.10",
     "name": "Grave Orc",
     "slug": "grave-orc-player-core",
-    "descr": "You were exposed to powerful necromantic energies that should have killed you—but you survived. Your skin is cold, clammy, and gray. You gain resistance to void damage equal to half your level (minimum 1). You also gain a +1 circumstance bonus to saving throws against effects with the death or [void](/trait/void) trait.",
+    "descr": "You were exposed to powerful necromantic energies that should have killed you—but you survived. Your skin is cold, clammy, and gray. You gain resistance to void damage equal to half your level (minimum 1). You also gain a +1 circumstance bonus to saving throws against effects with the [death](/trait/death) or [void](/trait/void) trait.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -620,7 +620,7 @@
     "systemVersion": "1.2.10",
     "name": "Gutsy Halfling",
     "slug": "gutsy-halfling-player-core",
-    "descr": "Your family line is known for keeping a level head and staving off fear when the chips were down. When you roll a success on a saving throw against an emotion effect, you get a critical success instead.",
+    "descr": "Your family line is known for keeping a level head and staving off fear when the chips were down. When you roll a success on a saving throw against an [emotion](/trait/emotion) effect, you get a critical success instead.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -651,7 +651,7 @@
     "systemVersion": "1.2.10",
     "name": "Hillock Halfling",
     "slug": "hillock-halfling-player-core",
-    "descr": "Accustomed to a calm life in the hills, your people find rest and relaxation especially replenishing, particularly when indulging in creature comforts. When you regain Hit Points overnight, add your level to the Hit Points regained. When anyone uses the Medicine skill to [Treat your Wounds](/action/treat-wounds-player-core), you can eat a snack to add your level to the Hit Points you regain from their treatment.",
+    "descr": "Accustomed to a calm life in the hills, your people find rest and relaxation especially replenishing, particularly when indulging in creature comforts. When you regain Hit Points overnight, add your level to the Hit Points regained. When anyone uses the [Medicine](/rule/medicine-skill-player-core) skill to [Treat your Wounds](/action/treat-wounds-player-core), you can eat a snack to add your level to the Hit Points you regain from their treatment.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -775,7 +775,7 @@
     "systemVersion": "1.2.10",
     "name": "Leaf Leshy",
     "slug": "leaf-leshy-player-core",
-    "descr": "Your body is made mostly from natural foliage, and like a leaf tumbling from a tree, you land from falls with particular grace. You take no damage from falling, regardless of the distance you fall.",
+    "descr": "Your body is made mostly from natural foliage, and like a leaf tumbling from a tree, you land from falls with particular grace. You take no damage from [falling](/rule/falling-rules-2352), regardless of the distance you fall.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -806,7 +806,7 @@
     "systemVersion": "1.2.10",
     "name": "Lotus Leshy",
     "slug": "lotus-leshy-player-core",
-    "descr": "You effortlessly float on the surface of water. You can walk on the surface of still water and other non-damaging liquids, moving at half your normal Speed. You can also attempt to [Balance](/action/balance-player-core) to move across the surface of flowing water, using the DC of a Swim check to move through the water. When you do this, you can't move faster than half your Speed, and if you fail or critically fail, you fall into the water rather than the normal effects.",
+    "descr": "You effortlessly float on the surface of water. You can walk on the surface of still water and other non-damaging liquids, moving at half your normal Speed. You can also attempt to [Balance](/action/balance-player-core) to move across the surface of flowing water, using the DC of a [Swim](/action/swim-player-core) check to move through the water. When you do this, you can't move faster than half your Speed, and if you fail or critically fail, you fall into the water rather than the normal effects.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -907,7 +907,7 @@
     "systemVersion": "1.2.10",
     "name": "Rainfall Orc",
     "slug": "rainfall-orc-player-core",
-    "descr": "You were born in a rain forest with only tangles of trees providing protection from torrential rainstorms and flash floods. You've learned to move adeptly through jungle terrain and resist the various ailments common in humid environs. You gain a +2 circumstance bonus to Athletics checks to [Climb](/action/climb-player-core) or [Swim](/action/swim-player-core) and a +1 circumstance bonus to saving throws against diseases.",
+    "descr": "You were born in a rain forest with only tangles of trees providing protection from torrential rainstorms and flash floods. You've learned to move adeptly through jungle terrain and resist the various ailments common in humid environs. You gain a +2 circumstance bonus to [Athletics](/rule/athletics-skill-player-core) checks to [Climb](/action/climb-player-core) or [Swim](/action/swim-player-core) and a +1 circumstance bonus to saving throws against diseases.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -938,7 +938,7 @@
     "systemVersion": "1.2.10",
     "name": "Razortooth Goblin",
     "slug": "razortooth-goblin-player-core",
-    "descr": "Your family's teeth are formidable weapons. You gain a jaws unarmed attack that deals 1d6 piercing damage. Your jaws are in the brawling group and have the finesse and [unarmed](/trait/unarmed) traits.",
+    "descr": "Your family's teeth are formidable weapons. You gain a jaws unarmed attack that deals 1d6 piercing damage. Your jaws are in the brawling group and have the [finesse](/trait/finesse) and [unarmed](/trait/unarmed) traits.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1062,7 +1062,7 @@
     "systemVersion": "1.2.10",
     "name": "Seer Elf",
     "slug": "seer-elf-player-core",
-    "descr": "You have an inborn ability to detect and understand magical phenomena. You can cast the [Detect Magic](/spell/detect-magic-player-core) cantrip as an arcane innate spell at will. A cantrip is heightened to a spell rank equal to half your level rounded up.\n\nIn addition, you gain a +1 circumstance bonus to checks to [Identify Magic](/action/identify-magic-player-core) and to [Decipher Writing](/action/decipher-writing-player-core) of a magical nature. These skill actions typically use the Arcana, Nature, Occultism, or Religion skill.",
+    "descr": "You have an inborn ability to detect and understand magical phenomena. You can cast the [Detect Magic](/spell/detect-magic-player-core) cantrip as an arcane innate spell at will. A cantrip is heightened to a spell rank equal to half your level rounded up.\n\nIn addition, you gain a +1 circumstance bonus to checks to [Identify Magic](/action/identify-magic-player-core) and to [Decipher Writing](/action/decipher-writing-player-core) of a magical nature. These skill actions typically use the [Arcana](/rule/arcana-skill-player-core), [Nature](/rule/nature-skill-player-core), [Occultism](/rule/occultism-skill-player-core), or [Religion](/rule/religion-skill-player-core) skill.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1186,7 +1186,7 @@
     "systemVersion": "1.2.10",
     "name": "Strong-Blooded Dwarf",
     "slug": "strong-blooded-dwarf-player-core",
-    "descr": "Your blood runs hearty and strong, and you can shake off toxins. You gain poison resistance equal to half your level (minimum 1), and each of your successful saving throws against a poison affliction reduces its stage by 2, or by 1 for a virulent poison. Each critical success against an ongoing poison reduces its stage by 3, or by 2 for a virulent poison.",
+    "descr": "Your blood runs hearty and strong, and you can shake off toxins. You gain poison resistance equal to half your level (minimum 1), and each of your successful saving throws against a [poison](/trait/poison) affliction reduces its stage by 2, or by 1 for a virulent poison. Each critical success against an ongoing poison reduces its stage by 3, or by 2 for a virulent poison.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1217,7 +1217,7 @@
     "systemVersion": "1.2.10",
     "name": "Twilight Halfling",
     "slug": "twilight-halfling-player-core",
-    "descr": "Your ancestors performed many secret acts under the concealing cover of dusk, whether for good or ill, and over time they developed the ability to see in twilight beyond even the usual keen sight of halflings. You gain low-light vision.",
+    "descr": "Your ancestors performed many secret acts under the concealing cover of dusk, whether for good or ill, and over time they developed the ability to see in twilight beyond even the usual keen sight of halflings. You gain [low-light vision](/rule/low-light-vision-rules-2411).",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1341,7 +1341,7 @@
     "systemVersion": "1.2.10",
     "name": "Vine Leshy",
     "slug": "vine-leshy-player-core",
-    "descr": "Your prehensile vines grant you unmatched skill at climbing. You do not need to have any hands free to [Climb](/action/climb-player-core). Additionally, if you roll a success on an Athletics check to Climb, you get a critical success instead.",
+    "descr": "Your prehensile vines grant you unmatched skill at climbing. You do not need to have any hands free to [Climb](/action/climb-player-core). Additionally, if you roll a success on an [Athletics](/rule/athletics-skill-player-core) check to Climb, you get a critical success instead.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1465,7 +1465,7 @@
     "systemVersion": "1.2.10",
     "name": "Winter Orc",
     "slug": "winter-orc-player-core",
-    "descr": "Your ancestors survived in cold climates. You become trained in Survival, and you treat environmental cold effects as if they were one step less extreme (incredible cold becomes extreme, extreme cold becomes severe, and so on).",
+    "descr": "Your ancestors survived in cold climates. You become trained in [Survival](/rule/survival-skill-player-core), and you treat environmental cold effects as if they were one step less extreme (incredible cold becomes extreme, extreme cold becomes severe, and so on).",
     "data": {
       "rarity": "common",
       "traits": [],

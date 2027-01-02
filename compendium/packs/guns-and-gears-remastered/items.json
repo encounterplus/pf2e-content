@@ -70,7 +70,7 @@
     "systemVersion": "1.2.10",
     "name": "Admonishing Band",
     "slug": "admonishing-band-guns-and-gears-remastered",
-    "descr": "**Usage** affixed to a firearm\n\n---\n\nThis wide strip of treated lizard hide is wrapped around the grip or stock of the affixed weapon, augmenting the unease that your gunshot creates. When you activate it, you fire your gun into the air with the effects of [Warning Shot](/feat/warning-shot-guns-and-gears-remastered). If you already have the Warning Shot feat, the target doesn't become temporarily immune to your Demoralize, potentially allowing you to Demoralize them again.",
+    "descr": "**Usage** affixed to a firearm\n\n---\n\nThis wide strip of treated lizard hide is wrapped around the grip or stock of the affixed weapon, augmenting the unease that your gunshot creates. When you activate it, you fire your gun into the air with the effects of [Warning Shot](/feat/warning-shot-guns-and-gears-remastered). If you already have the Warning Shot feat, the target doesn't become temporarily immune to your [Demoralize](/action/demoralize-player-core), potentially allowing you to Demoralize them again.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -98,7 +98,11 @@
         }
       ],
       "activation": {
-        "text": "a (concentrate)\n\n**Requirements** You're trained in Intimidation."
+        "text": "**Requirements** You're trained in [Intimidation](/rule/intimidation-skill-player-core).",
+        "actions": "one",
+        "traits": [
+          "concentrate"
+        ]
       }
     },
     "attributes": {
@@ -167,7 +171,7 @@
     "systemVersion": "1.2.10",
     "name": "Animate Dreamer",
     "slug": "animate-dreamer-guns-and-gears-remastered",
-    "descr": "**Perception** +26; precise vision 60 feet, imprecise hearing 30 feet\n\n**Communication** telepathy (Common, and six other [common](/language/common) languages)\n\n**Skills** Arcana +30, Deception +27, Diplomacy +27, Occultism +30\n\n**Int** +6, **Wis** +4, **Cha** +4\n\n**Will** +26\n\n---\n\nThe gunsmith that created this marvelous *+2 greater striking spell-storing dwarven scattergun* poured so much love and care into its creation that the weapon gained a spark of sentience. However, at first it was completely incapable of expressing itself. This led a seething frustration to grow within the weapon, as it yearned desperately to respond to the same love and affection that created it. Through decades of effort, it gained the ability to communicate emphatically, then telepathically. Now, the weapon is capable of exerting its influence over other inanimate objects. Despite the weapon's progress, years of feeling helpless have given the *animate dreamer* a singular goal: to obtain and occupy a body of its own.\n\nAn *animate dreamer* is cunning, intelligent, and patient. It urges you to create a body for it and is willing to go to any lengths to see its goals come to fruition, including coercion, deception, and violence. An *animate dreamer* desires a permanent body but isn't picky about the body's form or the methods it has to use in order to gain it. Therefore, an *animate dreamer* is just as happy in a living body stolen from an innocent as it would be in an artificially constructed body, or even an undead corpse. If you refuse to work towards creating or obtaining a body for the *animate dreamer*, it will likely use its possession ability to try and take control of you and use your body to find a permanent replacement for itself.\n\n---",
+    "descr": "**Perception** +26; precise vision 60 feet, imprecise hearing 30 feet\n\n**Communication** [telepathy](/action/telepathy-monster-core) (Common, and six other [common](/language/common) languages)\n\n**Skills** [Arcana](/rule/arcana-skill-player-core) +30, [Deception](/rule/deception-skill-player-core) +27, [Diplomacy](/rule/diplomacy-skill-player-core) +27, [Occultism](/rule/occultism-skill-player-core) +30\n\n**Int** +6, **Wis** +4, **Cha** +4\n\n**Will** +26\n\n---\n\nThe gunsmith that created this marvelous *+2 greater striking spell-storing dwarven scattergun* poured so much love and care into its creation that the weapon gained a spark of sentience. However, at first it was completely incapable of expressing itself. This led a seething frustration to grow within the weapon, as it yearned desperately to respond to the same love and affection that created it. Through decades of effort, it gained the ability to communicate emphatically, then telepathically. Now, the weapon is capable of exerting its influence over other inanimate objects. Despite the weapon's progress, years of feeling helpless have given the *animate dreamer* a singular goal: to obtain and occupy a body of its own.\n\nAn *animate dreamer* is cunning, intelligent, and patient. It urges you to create a body for it and is willing to go to any lengths to see its goals come to fruition, including coercion, deception, and violence. An *animate dreamer* desires a permanent body but isn't picky about the body's form or the methods it has to use in order to gain it. Therefore, an *animate dreamer* is just as happy in a living body stolen from an innocent as it would be in an artificially constructed body, or even an [undead](/trait/undead) corpse. If you refuse to work towards creating or obtaining a body for the *animate dreamer*, it will likely use its possession ability to try and take control of you and use your body to find a permanent replacement for itself.\n\n---",
     "data": {
       "level": 15,
       "rarity": "rare",
@@ -243,8 +247,8 @@
             "manipulate"
           ],
           "name": "Possessive",
-          "text": "**Frequency** once per day\n\n**Effect** The *animate dreamer* attempts to achieve its goal of occupying a body of its own and casts possession as a 7th-rank spell with a spell DC of 33. The weapon still functions as a +2 greater striking spell-storing dwarven scattergun while this effect is active but loses all other special abilities until the spell expires and the *animate dreamer*'s intellect returns to it.",
-          "effect": "The *animate dreamer* attempts to achieve its goal of occupying a body of its own and casts possession as a 7th-rank spell with a spell DC of 33. The weapon still functions as a +2 greater striking spell-storing dwarven scattergun while this effect is active but loses all other special abilities until the spell expires and the *animate dreamer*'s intellect returns to it.",
+          "text": "**Frequency** once per day\n\n**Effect** The *animate dreamer* attempts to achieve its goal of occupying a body of its own and casts [possession](/spell/possession-player-core) as a 7th-rank spell with a spell DC of 33. The weapon still functions as a +2 greater striking spell-storing dwarven scattergun while this effect is active but loses all other special abilities until the spell expires and the *animate dreamer*'s intellect returns to it.",
+          "effect": "The *animate dreamer* attempts to achieve its goal of occupying a body of its own and casts [possession](/spell/possession-player-core) as a 7th-rank spell with a spell DC of 33. The weapon still functions as a +2 greater striking spell-storing dwarven scattergun while this effect is active but loses all other special abilities until the spell expires and the *animate dreamer*'s intellect returns to it.",
           "description": "**Frequency** once per day"
         }
       ]
@@ -339,7 +343,7 @@
     "systemVersion": "1.2.10",
     "name": "Arboreal's Revenge",
     "slug": "arboreal-s-revenge-guns-and-gears-remastered",
-    "descr": "This walnut and brass *+1 striking blunderbuss* has a natural look, with wood worn smooth by time, but left knotted and gnarled. The handgrip beneath the flared muzzle is a well-positioned bulging tree knot, and the long stock looks as if it was grown to fit you. On closer examination, the whorls and rings in the wood resemble eyes.\n\n*Arboreal's revenge* is a haunted firearm constructed with wood hewn from a living arboreal, slaying the arboreal and trapping its spirit in the firearm. Perhaps a patient wielder could one day put the arboreal's spirit to rest, or at least come to terms with it, abating the drawbacks of the weapon while keeping its advantages.\n\nWhen you first fire *arboreal's revenge*, the blunderbuss fuses with you, after which it's almost impossible to remove it from your possession with a [Cleanse Affliction](/spell/cleanse-affliction-player-core) or similar effect, like many cursed items. You gain weakness 5 to fire and the flat check for you to recover from persistent fire damage increases from 15 to 17, or from 10 to 12 if you receive appropriate help.\n\nWhenever you wield *arboreal's revenge*, the arboreal spirit bound to the blunderbuss attempts to overtake you. The wood handgrip sprouts roots which grow around your hand, binding both of your hands to the firearm. You gain a +4 circumstance bonus to your Reflex DC when defending against checks to [Disarm](/action/disarm-player-core) you. However, you can't Release your grip on the blunderbuss until you forcibly tear off the roots, though they do allow you to move your hands enough (and only enough) to reload and fire the blunderbuss. Tearing off the roots takes 1 minute.\n\nThe arboreal haunting the firearm can use the following two effects whenever it wants, often using them at random. You can coax it into performing them each intentionally once per day, with the following activations.\n\n---",
+    "descr": "This walnut and brass *+1 [striking](/item/striking-gm-core) blunderbuss* has a natural look, with wood worn smooth by time, but left knotted and gnarled. The handgrip beneath the flared muzzle is a well-positioned bulging tree knot, and the long stock looks as if it was grown to fit you. On closer examination, the whorls and rings in the wood resemble eyes.\n\n*Arboreal's revenge* is a haunted firearm constructed with wood hewn from a living arboreal, slaying the arboreal and trapping its spirit in the firearm. Perhaps a patient wielder could one day put the arboreal's spirit to rest, or at least come to terms with it, abating the drawbacks of the weapon while keeping its advantages.\n\nWhen you first fire *arboreal's revenge*, the blunderbuss fuses with you, after which it's almost impossible to remove it from your possession with a [Cleanse Affliction](/spell/cleanse-affliction-player-core) or similar effect, like many cursed items. You gain weakness 5 to [fire](/trait/fire) and the flat check for you to recover from [persistent fire damage](/condition/persistent-damage-player-core) increases from 15 to 17, or from 10 to 12 if you receive appropriate help.\n\nWhenever you wield *arboreal's revenge*, the arboreal spirit bound to the blunderbuss attempts to overtake you. The wood handgrip sprouts roots which grow around your hand, binding both of your hands to the firearm. You gain a +4 circumstance bonus to your Reflex DC when defending against checks to [Disarm](/action/disarm-player-core) you. However, you can't Release your grip on the blunderbuss until you forcibly tear off the roots, though they do allow you to move your hands enough (and only enough) to reload and fire the blunderbuss. Tearing off the roots takes 1 minute.\n\nThe arboreal haunting the firearm can use the following two effects whenever it wants, often using them at random. You can coax it into performing them each intentionally once per day, with the following activations.\n\n---",
     "data": {
       "level": 6,
       "rarity": "rare",
@@ -385,8 +389,8 @@
             "concentrate"
           ],
           "name": "Arboreal Growth",
-          "text": "**Frequency** once per day\n\n**Effect** The arboreal haunting the blunderbuss attempts to regrow itself into a new physical body by sprouting from the bodies of all the creatures that the firearm recently harmed. You and all creatures within 60 feet damaged by *arboreal's revenge* within the last minute must attempt a Fortitude DC 20 saving throw. On a failure, they take a –10-foot circumstance penalty to their Speeds as roots rapidly sprout from their wounds, which lasts until they Escape.\n\nEffect: Arboreal'S Revenge (Speed Penalty)\n\n---",
-          "effect": "The arboreal haunting the blunderbuss attempts to regrow itself into a new physical body by sprouting from the bodies of all the creatures that the firearm recently harmed. You and all creatures within 60 feet damaged by *arboreal's revenge* within the last minute must attempt a Fortitude DC 20 saving throw. On a failure, they take a –10-foot circumstance penalty to their Speeds as roots rapidly sprout from their wounds, which lasts until they Escape.\n\nEffect: Arboreal'S Revenge (Speed Penalty)\n\n---",
+          "text": "**Frequency** once per day\n\n**Effect** The arboreal haunting the blunderbuss attempts to regrow itself into a new physical body by sprouting from the bodies of all the creatures that the firearm recently harmed. You and all creatures within 60 feet damaged by *arboreal's revenge* within the last minute must attempt a Fortitude DC 20 saving throw. On a failure, they take a –10-foot circumstance penalty to their Speeds as roots rapidly sprout from their wounds, which lasts until they [Escape](/action/escape-player-core).\n\nEffect: Arboreal'S Revenge (Speed Penalty)\n\n---",
+          "effect": "The arboreal haunting the blunderbuss attempts to regrow itself into a new physical body by sprouting from the bodies of all the creatures that the firearm recently harmed. You and all creatures within 60 feet damaged by *arboreal's revenge* within the last minute must attempt a Fortitude DC 20 saving throw. On a failure, they take a –10-foot circumstance penalty to their Speeds as roots rapidly sprout from their wounds, which lasts until they [Escape](/action/escape-player-core).\n\nEffect: Arboreal'S Revenge (Speed Penalty)\n\n---",
           "description": "**Frequency** once per day"
         },
         {
@@ -430,7 +434,7 @@
     "systemVersion": "1.2.10",
     "name": "Aromatic Ammunition",
     "slug": "aromatic-ammunition-guns-and-gears-remastered",
-    "descr": "**Ammunition** any\n\n---\n\nThe components of this ammunition emit a strong smell when combined during its activation. A creature hit by an activated aromatic ammunition gains a distinct odor for up to 1 hour or until the scent is washed off (requiring at least a gallon of water and 10 minutes of scrubbing). Any creatures within 30 feet smell the target, allowing even those with a weak sense of smell to detect its presence, and all creatures gain a +1 item bonus to [Track](/action/track-player-core) the affected creature for as long as it has the odor. A creature that has imprecise or precise scent doubles the range at which they can detect the target using their scent compared to the normal range of their scent.\n\nEffect: Aromatic Ammunition",
+    "descr": "**Ammunition** any\n\n---\n\nThe components of this ammunition emit a strong smell when combined during its activation. A creature hit by an activated aromatic ammunition gains a distinct odor for up to 1 hour or until the scent is washed off (requiring at least a gallon of water and 10 minutes of scrubbing). Any creatures within 30 feet smell the target, allowing even those with a weak sense of smell to detect its presence, and all creatures gain a +1 item bonus to [Track](/action/track-player-core) the affected creature for as long as it has the odor. A creature that has imprecise or precise [scent](/action/scent-monster-core) doubles the range at which they can detect the target using their scent compared to the normal range of their scent.\n\nEffect: Aromatic Ammunition",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -708,7 +712,7 @@
     "systemVersion": "1.2.10",
     "name": "Backpack Ballista Bolts",
     "slug": "backpack-ballista-bolts-guns-and-gears-remastered",
-    "descr": "",
+    "descr": "Ammunition for a [backpack ballista](/item/backpack-ballista-guns-and-gears-remastered). The listed price buys 10 bolts.",
     "data": {
       "level": 0,
       "rarity": "uncommon",
@@ -864,7 +868,7 @@
     "systemVersion": "1.2.10",
     "name": "Binding Snare",
     "slug": "binding-snare-guns-and-gears-remastered",
-    "descr": "When a creature enters the snare's square, several strands of strong wires ending in jagged hooks latch onto it before hauling it to the ground. The snare deals 2d6 piercing damage, and the targeted creature must attempt a Reflex DC 28 save.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature takes half damage.\n\n**Failure** The creature takes full damage and is knocked [Prone](/condition/prone-player-core) and [Immobilized](/condition/immobilized-player-core) for 1 round (Escape).\n\n**Critical Failure** The creature takes double damage, is knocked prone, and is [Restrained](/condition/restrained-player-core) for 1 round (Escape DC 28).",
+    "descr": "When a creature enters the snare's square, several strands of strong wires ending in jagged hooks latch onto it before hauling it to the ground. The snare deals 2d6 piercing damage, and the targeted creature must attempt a Reflex DC 28 save.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature takes half damage.\n\n**Failure** The creature takes full damage and is knocked [Prone](/condition/prone-player-core) and [Immobilized](/condition/immobilized-player-core) for 1 round (Escape).\n\n**Critical Failure** The creature takes double damage, is knocked prone, and is [Restrained](/condition/restrained-player-core) for 1 round ([Escape](/action/escape-player-core) DC 28).",
     "data": {
       "level": 10,
       "rarity": "uncommon",
@@ -1097,7 +1101,7 @@
     "systemVersion": "1.2.10",
     "name": "Blade Launcher",
     "slug": "blade-launcher-guns-and-gears-remastered",
-    "descr": "A blade launcher has a bow-like assembly mounted on a handled frame. The frame can be configured to fire either a dagger, dart, shuriken, or starknife. Configuring a blade launcher requires three [Interact](/action/interact-player-core) actions. Once properly configured, loading an appropriate thrown weapon into a blade launcher requires a single Interact action. A blade launcher can't fire weapons for which it's not currently configured. A weapon fired with a blade launcher loses the agile, monk, thrown, and [versatile](/trait/versatile) traits, if it has them, and has a range increment of 40 feet. Due to losing the thrown weapon trait, returning and most other effects that allow a weapon to return don't function; even if a launched weapon did return, you'd still need to load it into the blade launcher with an Interact action to fire the blade launcher again.",
+    "descr": "A blade launcher has a bow-like assembly mounted on a handled frame. The frame can be configured to fire either a [dagger](/item/dagger-player-core), [dart](/item/dart-player-core), [shuriken](/item/shuriken-player-core), or [starknife](/item/starknife-player-core). Configuring a blade launcher requires three [Interact](/action/interact-player-core) actions. Once properly configured, loading an appropriate [thrown](/trait/thrown) weapon into a blade launcher requires a single Interact action. A blade launcher can't fire weapons for which it's not currently configured. A weapon fired with a blade launcher loses the [agile](/trait/agile), [monk](/trait/monk), thrown, and [versatile](/trait/versatile) traits, if it has them, and has a range increment of 40 feet. Due to losing the thrown weapon trait, [returning](/item/returning-gm-core) and most other effects that allow a weapon to return don't function; even if a launched weapon did return, you'd still need to load it into the blade launcher with an Interact action to fire the blade launcher again.",
     "data": {
       "level": 1,
       "rarity": "uncommon",
@@ -1235,7 +1239,7 @@
     "systemVersion": "1.2.10",
     "name": "Boastful Hunter",
     "slug": "boastful-hunter-guns-and-gears-remastered",
-    "descr": "**Perception** +11; precise vision 30 feet, imprecise hearing 30 feet\n\n**Communication** speech (Common)\n\n**Skills** Nature +9, Performance +10, Survival +11\n\n**Int** +0, **Wis** +2, **Cha** +3\n\n**Will** +11\n\n---\n\nPossessing a boisterous, proud demeanor, this *+1 jezail* is an aspiring big game hunter, always quick to share a tale of its bold adventures and predatory conquests—although the veracity of such tales is often questionable. A *boastful hunter* enjoys tracking and hunting animals of all kinds but takes particular pleasure in taking down large, dangerous, or rare animals. Against an animal, the boastful hunter deals 1d6 additional damage. On a critical hit against an animal, the boastful hunter also deals 1d6 persistent bleed damage.\n\nA *boastful hunter* urges you to face off against tougher and tougher creatures—a challenge the ambitious rifle may not be adequate to deal with. If the *boastful hunter* goes one week without participating in a hunt against an animal of at least your level, it becomes bored. A bored *boastful hunter* complains incessantly and imposes a –1 item penalty to attack rolls against non-animal targets. A bored *boastful hunter* can be appeased by using it in combat against an animal of at least your level.\n\nUnable to accept its own weaknesses, a *boastful hunter* blames any failed hunts on you, and considers remarks about its strength or quality a terrible insult. An insulted *boastful hunter* badmouths you to sentient creatures you interact with, imposing a –1 item penalty to Deception, Diplomacy, and Intimidation skill checks, and all attacks with it incur a misfire chance until the weapon is appeased. An insulted *boastful hunter* can be appeased by complimenting it and succeeding at a Diplomacy DC 21 check against its Will DC two days in a row. You can only attempt a Diplomacy check to appease the *boastful hunter* once each day.",
+    "descr": "**Perception** +11; precise vision 30 feet, imprecise hearing 30 feet\n\n**Communication** speech ([Common](/language/common))\n\n**Skills** [Nature](/rule/nature-skill-player-core) +9, [Performance](/rule/performance-skill-player-core) +10, [Survival](/rule/survival-skill-player-core) +11\n\n**Int** +0, **Wis** +2, **Cha** +3\n\n**Will** +11\n\n---\n\nPossessing a boisterous, proud demeanor, this *+1 jezail* is an aspiring big game hunter, always quick to share a tale of its bold adventures and predatory conquests—although the veracity of such tales is often questionable. A *boastful hunter* enjoys tracking and hunting animals of all kinds but takes particular pleasure in taking down large, dangerous, or rare animals. Against an [animal](/trait/animal), the boastful hunter deals 1d6 additional damage. On a critical hit against an animal, the boastful hunter also deals 1d6 [persistent bleed damage](/condition/persistent-damage-player-core).\n\nA *boastful hunter* urges you to face off against tougher and tougher creatures—a challenge the ambitious rifle may not be adequate to deal with. If the *boastful hunter* goes one week without participating in a hunt against an animal of at least your level, it becomes bored. A bored *boastful hunter* complains incessantly and imposes a –1 item penalty to attack rolls against non-animal targets. A bored *boastful hunter* can be appeased by using it in combat against an animal of at least your level.\n\nUnable to accept its own weaknesses, a *boastful hunter* blames any failed hunts on you, and considers remarks about its strength or quality a terrible insult. An insulted *boastful hunter* badmouths you to sentient creatures you interact with, imposing a –1 item penalty to [Deception](/rule/deception-skill-player-core), [Diplomacy](/rule/diplomacy-skill-player-core), and [Intimidation](/rule/intimidation-skill-player-core) skill checks, and all attacks with it incur a misfire chance until the weapon is appeased. An insulted *boastful hunter* can be appeased by complimenting it and succeeding at a Diplomacy DC 21 check against its Will DC two days in a row. You can only attempt a Diplomacy check to appease the *boastful hunter* once each day.",
     "data": {
       "level": 3,
       "rarity": "rare",
@@ -1342,7 +1346,7 @@
     "systemVersion": "1.2.10",
     "name": "Breath Blaster",
     "slug": "breath-blaster-guns-and-gears-remastered",
-    "descr": "A *breath blaster* is a *+1 striking blunderbuss* most commonly crafted from the trachea of a dragon, though other creatures with breath attacks or the ability to spit energy are occasionally used. The implementation of the dragon's trachea allows the firearm to unleash a torrent of pure energy in the form of gouts of flame or bolts of electricity.\n\nA *breath blaster's* Strikes deal either acid, cold, electricity, fire, or poison damage, depending on the dragon type or other creature from which it was made, though it can otherwise be used like a normal blunderbuss. A breath blaster also can be activated to fire a line of energy in a 30-foot line or 15-foot cone, chosen when it's created and typically corresponding to the shape of the breath attack used by the type of dragon or creature from which the *breath blaster was created.*\n\nIn theory, the foundational techniques required to create a breath blaster would allow for other damage types, but such breath blasters would require the trachea from the correct dragon or creature type and additional creation techniques, making such a breath blaster rare rather than uncommon.\n\n---",
+    "descr": "A *breath blaster* is a *+1 striking blunderbuss* most commonly crafted from the trachea of a dragon, though other creatures with breath attacks or the ability to spit energy are occasionally used. The implementation of the dragon's trachea allows the firearm to unleash a torrent of pure energy in the form of gouts of flame or bolts of electricity.\n\nA *breath blaster's* Strikes deal either [acid](/trait/acid), [cold](/trait/cold), [electricity](/trait/electricity), [fire](/trait/fire), or [poison](/trait/poison) damage, depending on the dragon type or other creature from which it was made, though it can otherwise be used like a normal blunderbuss. A breath blaster also can be activated to fire a [line](/rule/line-rules-2388) of energy in a 30-foot line or 15-foot [cone](/rule/cone-rules-2386), chosen when it's created and typically corresponding to the shape of the breath attack used by the type of dragon or creature from which the *breath blaster was created.*\n\nIn theory, the foundational techniques required to create a breath blaster would allow for other damage types, but such breath blasters would require the trachea from the correct dragon or creature type and additional creation techniques, making such a breath blaster rare rather than uncommon.\n\n---",
     "data": {
       "level": 8,
       "rarity": "uncommon",
@@ -1413,7 +1417,7 @@
     "systemVersion": "1.2.10",
     "name": "Breath Blaster (Greater)",
     "slug": "breath-blaster-greater-guns-and-gears-remastered",
-    "descr": "A *greater breath blaster* is a *+2 greater striking blunderbuss* most commonly crafted from the trachea of a dragon, though other creatures with breath attacks or the ability to spit energy are occasionally used. The implementation of the dragon's trachea allows the firearm to unleash a torrent of pure energy in the form of gouts of flame or bolts of electricity.\n\nA *breath blaster's* Strikes deal either acid, cold, electricity, fire, or poison damage, depending on the dragon type or other creature from which it was made, though it can otherwise be used like a normal blunderbuss. A breath blaster also can be activated to fire a line of energy in a 30-foot line or 15-foot cone, chosen when it's created and typically corresponding to the shape of the breath attack used by the type of dragon or creature from which the *breath blaster was created.*\n\nIn theory, the foundational techniques required to create a breath blaster would allow for other damage types, but such breath blasters would require the trachea from the correct dragon or creature type and additional creation techniques, making such a breath blaster rare rather than uncommon.\n\n---",
+    "descr": "A *greater breath blaster* is a *+2 greater striking blunderbuss* most commonly crafted from the trachea of a dragon, though other creatures with breath attacks or the ability to spit energy are occasionally used. The implementation of the dragon's trachea allows the firearm to unleash a torrent of pure energy in the form of gouts of flame or bolts of electricity.\n\nA *breath blaster's* Strikes deal either [acid](/trait/acid), [cold](/trait/cold), [electricity](/trait/electricity), [fire](/trait/fire), or [poison](/trait/poison) damage, depending on the dragon type or other creature from which it was made, though it can otherwise be used like a normal blunderbuss. A breath blaster also can be activated to fire a [line](/rule/line-rules-2388) of energy in a 30-foot line or 15-foot [cone](/rule/cone-rules-2386), chosen when it's created and typically corresponding to the shape of the breath attack used by the type of dragon or creature from which the *breath blaster was created.*\n\nIn theory, the foundational techniques required to create a breath blaster would allow for other damage types, but such breath blasters would require the trachea from the correct dragon or creature type and additional creation techniques, making such a breath blaster rare rather than uncommon.\n\n---",
     "data": {
       "level": 14,
       "rarity": "uncommon",
@@ -1483,7 +1487,7 @@
     "systemVersion": "1.2.10",
     "name": "Breath Blaster (Major)",
     "slug": "breath-blaster-major-guns-and-gears-remastered",
-    "descr": "A *major breath blaster* is a *+3 major striking blunderbuss* most commonly crafted from the trachea of a dragon, though other creatures with breath attacks or the ability to spit energy are occasionally used. The implementation of the dragon's trachea allows the firearm to unleash a torrent of pure energy in the form of gouts of flame or bolts of electricity.\n\nA *breath blaster's* Strikes deal either acid, cold, electricity, fire, or poison damage, depending on the dragon type or other creature from which it was made, though it can otherwise be used like a normal blunderbuss. A breath blaster also can be activated to fire a line of energy in a 30-foot line or 15-foot cone, chosen when it's created and typically corresponding to the shape of the breath attack used by the type of dragon or creature from which the *breath blaster was created.*\n\nIn theory, the foundational techniques required to create a breath blaster would allow for other damage types, but such breath blasters would require the trachea from the correct dragon or creature type and additional creation techniques, making such a breath blaster rare rather than uncommon.\n\n---",
+    "descr": "A *major breath blaster* is a *+3 major striking blunderbuss* most commonly crafted from the trachea of a dragon, though other creatures with breath attacks or the ability to spit energy are occasionally used. The implementation of the dragon's trachea allows the firearm to unleash a torrent of pure energy in the form of gouts of flame or bolts of electricity.\n\nA *breath blaster's* Strikes deal either [acid](/trait/acid), [cold](/trait/cold), [electricity](/trait/electricity), [fire](/trait/fire), or [poison](/trait/poison) damage, depending on the dragon type or other creature from which it was made, though it can otherwise be used like a normal blunderbuss. A breath blaster also can be activated to fire a [line](/rule/line-rules-2388) of energy in a 30-foot line or 15-foot [cone](/rule/cone-rules-2386), chosen when it's created and typically corresponding to the shape of the breath attack used by the type of dragon or creature from which the *breath blaster was created.*\n\nIn theory, the foundational techniques required to create a breath blaster would allow for other damage types, but such breath blasters would require the trachea from the correct dragon or creature type and additional creation techniques, making such a breath blaster rare rather than uncommon.\n\n---",
     "data": {
       "level": 18,
       "rarity": "uncommon",
@@ -1553,7 +1557,7 @@
     "systemVersion": "1.2.10",
     "name": "Breech Ejectors",
     "slug": "breech-ejectors-guns-and-gears-remastered",
-    "descr": "These spring-loaded inserts can be fitted into the breech of a double-barreled firearm over the course of 10 minutes or during the firearm's daily maintenance. After the weapon is fired, the ejectors hasten the reloading process by ejecting the spent detritus from the fired rounds. This allows you to reload both barrels of the double-barreled weapon as a single [Interact](/action/interact-player-core) action the next time you reload the weapon as long as you do so before the end of your next turn. However, the ejectors are consumed in the process, and you must spend the time to insert a new set to gain the benefit again.",
+    "descr": "These spring-loaded inserts can be fitted into the breech of a [double-barreled](/trait/double-barrel) firearm over the course of 10 minutes or during the firearm's daily maintenance. After the weapon is fired, the ejectors hasten the reloading process by ejecting the spent detritus from the fired rounds. This allows you to reload both barrels of the double-barreled weapon as a single [Interact](/action/interact-player-core) action the next time you reload the weapon as long as you do so before the end of your next turn. However, the ejectors are consumed in the process, and you must spend the time to insert a new set to gain the benefit again.",
     "data": {
       "level": 3,
       "rarity": "uncommon",
@@ -1598,7 +1602,7 @@
     "systemVersion": "1.2.10",
     "name": "Camouflage Suit",
     "slug": "camouflage-suit-guns-and-gears-remastered",
-    "descr": "This lightweight mesh fits easily over light armor. The suit is designed to incorporate local flora and ground clutter into the mesh to help you blend in seamlessly with the environment. Due to the abrasive nature of the materials used, this item is unsuitable for use by unarmored characters. You can prepare the suit for use within your current environment by using an exploration activity that takes at least 10 minutes, but sometimes longer if the materials are hard to find or the environment is unusual enough to warrant additional difficulty in preparing camouflage that can blend with it consistently.\n\nA suit prepared in this manner grants you a +1 item bonus to Stealth checks while you attempt to Hide or Sneak in the specific environment it has been prepared for. The suit remains usable in this manner until you rest for the night, though it doesn't grant the benefit whenever you aren't in the appropriate environment. The GM might rule that some environments are unusual enough that you can't create a camouflage suit appropriate for the environment.\n\nEffect: Prepared Camouflage Suit",
+    "descr": "This lightweight mesh fits easily over light armor. The suit is designed to incorporate local flora and ground clutter into the mesh to help you blend in seamlessly with the environment. Due to the abrasive nature of the materials used, this item is unsuitable for use by unarmored characters. You can prepare the suit for use within your current environment by using an exploration activity that takes at least 10 minutes, but sometimes longer if the materials are hard to find or the environment is unusual enough to warrant additional difficulty in preparing camouflage that can blend with it consistently.\n\nA suit prepared in this manner grants you a +1 item bonus to [Stealth](/rule/stealth-skill-player-core) checks while you attempt to [Hide](/action/hide-player-core) or [Sneak](/action/sneak-player-core) in the specific environment it has been prepared for. The suit remains usable in this manner until you rest for the night, though it doesn't grant the benefit whenever you aren't in the appropriate environment. The GM might rule that some environments are unusual enough that you can't create a camouflage suit appropriate for the environment.\n\nEffect: Prepared Camouflage Suit",
     "data": {
       "level": 3,
       "rarity": "uncommon",
@@ -1634,7 +1638,7 @@
     "systemVersion": "1.2.10",
     "name": "Camouflage Suit (Superb)",
     "slug": "camouflage-suit-superb-guns-and-gears-remastered",
-    "descr": "This lightweight mesh fits easily over light armor. The suit is designed to incorporate local flora and ground clutter into the mesh to help you blend in seamlessly with the environment. Due to the abrasive nature of the materials used, this item is unsuitable for use by unarmored characters. You can prepare the suit for use within your current environment by using an exploration activity that takes at least 10 minutes, but sometimes longer if the materials are hard to find or the environment is unusual enough to warrant additional difficulty in preparing camouflage that can blend with it consistently.\n\nA superb camouflage suit is fashioned from especially well-blended materials grants you a +2 item bonus to Stealth checks while you attempt to Hide or Sneak in the specific environment it has been prepared for. The suit remains usable in this manner until you rest for the night, though it doesn't grant the benefit whenever you aren't in the appropriate environment. The GM might rule that some environments are unusual enough that you can't create a camouflage suit appropriate for the environment.\n\nEffect: Prepared Camouflage Suit",
+    "descr": "This lightweight mesh fits easily over light armor. The suit is designed to incorporate local flora and ground clutter into the mesh to help you blend in seamlessly with the environment. Due to the abrasive nature of the materials used, this item is unsuitable for use by unarmored characters. You can prepare the suit for use within your current environment by using an exploration activity that takes at least 10 minutes, but sometimes longer if the materials are hard to find or the environment is unusual enough to warrant additional difficulty in preparing camouflage that can blend with it consistently.\n\nA superb camouflage suit is fashioned from especially well-blended materials grants you a +2 item bonus to [Stealth](/rule/stealth-skill-player-core) checks while you attempt to [Hide](/action/hide-player-core) or [Sneak](/action/sneak-player-core) in the specific environment it has been prepared for. The suit remains usable in this manner until you rest for the night, though it doesn't grant the benefit whenever you aren't in the appropriate environment. The GM might rule that some environments are unusual enough that you can't create a camouflage suit appropriate for the environment.\n\nEffect: Prepared Camouflage Suit",
     "data": {
       "level": 9,
       "rarity": "uncommon",
@@ -1670,7 +1674,7 @@
     "systemVersion": "1.2.10",
     "name": "Concealed Holster",
     "slug": "concealed-holster-guns-and-gears-remastered",
-    "descr": "This leather holster is crafted to better hide small firearms from view. Only firearms designed for use in one hand are small enough to disguise with this holster. You gain a +1 item bonus to Stealth checks and DCs to hide or conceal a firearm or hand crossbow in this holster.",
+    "descr": "This leather holster is crafted to better hide small firearms from view. Only firearms designed for use in one hand are small enough to disguise with this holster. You gain a +1 item bonus to [Stealth](/rule/stealth-skill-player-core) checks and DCs to hide or conceal a firearm or hand crossbow in this holster.",
     "data": {
       "level": 3,
       "rarity": "uncommon",
@@ -1882,7 +1886,7 @@
     "systemVersion": "1.2.10",
     "name": "Day Goggles",
     "slug": "day-goggles-guns-and-gears-remastered",
-    "descr": "The darkened lenses of these goggles protect sensitive eyes from bright light but make seeing in the dark more difficult. While wearing day goggles, you gain a +1 item bonus to saving throws against visual light effects. However, while wearing the goggles, you take a -2 item penalty to visual Perception checks and you treat areas of bright light as dim light and areas of dim light as darkness for the purpose of whether you can see. While this is normally a disadvantage, if you have light blindness, you aren't [Dazzled](/condition/dazzled-player-core) in bright light as long as you continue wearing the day goggles, since to your eyes, there is only dim light. You can wear the goggles around your neck or on your forehead, granting no benefits, but allowing you to move them over your eyes with a single [Interact](/action/interact-player-core) action, without having to withdraw them first.",
+    "descr": "The darkened lenses of these goggles protect sensitive eyes from bright light but make seeing in the dark more difficult. While wearing day goggles, you gain a +1 item bonus to saving throws against [visual](/trait/visual) [light](/trait/light) effects. However, while wearing the goggles, you take a -2 item penalty to visual Perception checks and you treat areas of bright light as dim light and areas of dim light as darkness for the purpose of whether you can see. While this is normally a disadvantage, if you have [light blindness](/action/light-blindness-monster-core), you aren't [Dazzled](/condition/dazzled-player-core) in bright light as long as you continue wearing the day goggles, since to your eyes, there is only dim light. You can wear the goggles around your neck or on your forehead, granting no benefits, but allowing you to move them over your eyes with a single [Interact](/action/interact-player-core) action, without having to withdraw them first.",
     "data": {
       "level": 2,
       "rarity": "uncommon",
@@ -2025,7 +2029,7 @@
     "systemVersion": "1.2.10",
     "name": "Deployable Cover (Ballistic Cover)",
     "slug": "deployable-cover-ballistic-cover-guns-and-gears-remastered",
-    "descr": "This thick mat of canvas, foliage, and wood is mounted on a tripod of flexible metal struts, folded into a baton-like shape, and clamped shut. You can rapidly deploy it on the ground with an [Interact](/action/interact-player-core) action to create cover. Deployable cover completely blocks one edge of the chosen square, allowing you (and others) to gain standard cover when you use the [Take Cover](/action/take-cover-player-core) action. Before it can be used again, deployable cover must be carefully folded and clamped shut, which takes 1 minute.\n\nSpecially crafted to protect against bullet fire, a ballistic cover also works against other physical projectiles, such as arrows, bolts, and thrown weapons. While a creature has cover from Taking Cover behind a ballistic cover, it gains resistance 2 to piercing damage from ranged weapons and ranged unarmed attacks.",
+    "descr": "This thick mat of canvas, foliage, and wood is mounted on a tripod of flexible metal struts, folded into a baton-like shape, and clamped shut. You can rapidly deploy it on the ground with an [Interact](/action/interact-player-core) action to create cover. Deployable cover completely blocks one edge of the chosen square, allowing you (and others) to gain standard cover when you use the [Take Cover](/action/take-cover-player-core) action. Before it can be used again, deployable cover must be carefully folded and clamped shut, which takes 1 minute.\n\nSpecially crafted to protect against bullet fire, a ballistic cover also works against other physical projectiles, such as arrows, bolts, and [thrown](/trait/thrown) weapons. While a creature has cover from Taking Cover behind a ballistic cover, it gains resistance 2 to piercing damage from ranged weapons and ranged [unarmed](/trait/unarmed) attacks.",
     "data": {
       "level": 2,
       "rarity": "uncommon",
@@ -2135,7 +2139,7 @@
     "systemVersion": "1.2.10",
     "name": "Drake Rifle (Acid)",
     "slug": "drake-rifle-acid-guns-and-gears-remastered",
-    "descr": "A drake rifle is a firearm made from the saliva glands of a drake. The firearm launches small bursts of empowered spittle instead of typical rounds of ammunition. A drake rifle is a +1 weapon. It's a distinct type of martial firearm that deals 1d10 acid damage with a range increment of 150 feet and reload 1. On a critical hit, the spittle clings to the target and they take persistent damage of the same type as the weapon equal to 1d4 + the number of weapon damage dice. A drake rifle does not add critical specialization effects.\n\n---",
+    "descr": "A drake rifle is a firearm made from the saliva glands of a drake. The firearm launches small bursts of empowered spittle instead of typical rounds of ammunition. A drake rifle is a +1 weapon. It's a distinct type of martial firearm that deals 1d10 acid damage with a range increment of 150 feet and reload 1. On a critical hit, the spittle clings to the target and they take [persistent damage](/condition/persistent-damage-player-core) of the same type as the weapon equal to 1d4 + the number of weapon damage dice. A drake rifle does not add critical specialization effects.\n\n---",
     "data": {
       "level": 4,
       "rarity": "uncommon",
@@ -2199,7 +2203,7 @@
     "systemVersion": "1.2.10",
     "name": "Drake Rifle (Cold)",
     "slug": "drake-rifle-cold-guns-and-gears-remastered",
-    "descr": "A drake rifle is a firearm made from the saliva glands of a drake. The firearm launches small bursts of empowered spittle instead of typical rounds of ammunition. A drake rifle is a +1 weapon. It's a distinct type of martial firearm that deals 1d10 cold damage with a range increment of 150 feet and reload 1. On a critical hit, the spittle clings to the target and they take persistent damage of the same type as the weapon equal to 1d4 + the number of weapon damage dice. A drake rifle does not add critical specialization effects.\n\n---",
+    "descr": "A drake rifle is a firearm made from the saliva glands of a drake. The firearm launches small bursts of empowered spittle instead of typical rounds of ammunition. A drake rifle is a +1 weapon. It's a distinct type of martial firearm that deals 1d10 cold damage with a range increment of 150 feet and reload 1. On a critical hit, the spittle clings to the target and they take [persistent damage](/condition/persistent-damage-player-core) of the same type as the weapon equal to 1d4 + the number of weapon damage dice. A drake rifle does not add critical specialization effects.\n\n---",
     "data": {
       "level": 4,
       "rarity": "uncommon",
@@ -2263,7 +2267,7 @@
     "systemVersion": "1.2.10",
     "name": "Drake Rifle (Electricity)",
     "slug": "drake-rifle-electricity-guns-and-gears-remastered",
-    "descr": "A drake rifle is a firearm made from the saliva glands of a drake. The firearm launches small bursts of empowered spittle instead of typical rounds of ammunition. A drake rifle is a +1 weapon. It's a distinct type of martial firearm that deals 1d10 electricity damage with a range increment of 150 feet and reload 1. On a critical hit, the spittle clings to the target and they take persistent damage of the same type as the weapon equal to 1d4 + the number of weapon damage dice. A drake rifle does not add critical specialization effects.\n\n---",
+    "descr": "A drake rifle is a firearm made from the saliva glands of a drake. The firearm launches small bursts of empowered spittle instead of typical rounds of ammunition. A drake rifle is a +1 weapon. It's a distinct type of martial firearm that deals 1d10 electricity damage with a range increment of 150 feet and reload 1. On a critical hit, the spittle clings to the target and they take [persistent damage](/condition/persistent-damage-player-core) of the same type as the weapon equal to 1d4 + the number of weapon damage dice. A drake rifle does not add critical specialization effects.\n\n---",
     "data": {
       "level": 4,
       "rarity": "uncommon",
@@ -2294,8 +2298,8 @@
             "manipulate"
           ],
           "name": "Drake Shot",
-          "text": "**Frequency** once per day\n\n**Effect** You fire a large, specialized burst designed to hamper your foes. Make a ranged Strike with the drake rifle. As long as the Strike isn't a critical failure, the drake rifle deals 1 splash damage per weapon damage die to the target and creatures within 5 feet of the target. This splash damage is of the same type as its normal damage.\n\nOn a hit, the drake rifle provides one of the following additional effects based on its damage type:\n\n**Electricity** Small bursts of electricity continue to spark and jolt the target. The target becomes Dazzled and Off Guard for 1d4 rounds.\n\n---",
-          "effect": "You fire a large, specialized burst designed to hamper your foes. Make a ranged Strike with the drake rifle. As long as the Strike isn't a critical failure, the drake rifle deals 1 splash damage per weapon damage die to the target and creatures within 5 feet of the target. This splash damage is of the same type as its normal damage.\n\nOn a hit, the drake rifle provides one of the following additional effects based on its damage type:\n\n**Electricity** Small bursts of electricity continue to spark and jolt the target. The target becomes Dazzled and Off Guard for 1d4 rounds.\n\n---",
+          "text": "**Frequency** once per day\n\n**Effect** You fire a large, specialized burst designed to hamper your foes. Make a ranged Strike with the drake rifle. As long as the Strike isn't a critical failure, the drake rifle deals 1 splash damage per weapon damage die to the target and creatures within 5 feet of the target. This splash damage is of the same type as its normal damage.\n\nOn a hit, the drake rifle provides one of the following additional effects based on its damage type:\n\n**Electricity** Small bursts of electricity continue to spark and jolt the target. The target becomes [Dazzled](/condition/dazzled-player-core) and Off Guard for 1d4 rounds.\n\n---",
+          "effect": "You fire a large, specialized burst designed to hamper your foes. Make a ranged Strike with the drake rifle. As long as the Strike isn't a critical failure, the drake rifle deals 1 splash damage per weapon damage die to the target and creatures within 5 feet of the target. This splash damage is of the same type as its normal damage.\n\nOn a hit, the drake rifle provides one of the following additional effects based on its damage type:\n\n**Electricity** Small bursts of electricity continue to spark and jolt the target. The target becomes [Dazzled](/condition/dazzled-player-core) and Off Guard for 1d4 rounds.\n\n---",
           "description": "**Frequency** once per day"
         }
       ],
@@ -2327,7 +2331,7 @@
     "systemVersion": "1.2.10",
     "name": "Drake Rifle (Fire)",
     "slug": "drake-rifle-fire-guns-and-gears-remastered",
-    "descr": "A drake rifle is a firearm made from the saliva glands of a drake. The firearm launches small bursts of empowered spittle instead of typical rounds of ammunition. A drake rifle is a +1 weapon. It's a distinct type of martial firearm that deals 1d10 fire damage with a range increment of 150 feet and reload 1. On a critical hit, the spittle clings to the target and they take persistent damage of the same type as the weapon equal to 1d4 + the number of weapon damage dice. A drake rifle does not add critical specialization effects.\n\n---",
+    "descr": "A drake rifle is a firearm made from the saliva glands of a drake. The firearm launches small bursts of empowered spittle instead of typical rounds of ammunition. A drake rifle is a +1 weapon. It's a distinct type of martial firearm that deals 1d10 fire damage with a range increment of 150 feet and reload 1. On a critical hit, the spittle clings to the target and they take [persistent damage](/condition/persistent-damage-player-core) of the same type as the weapon equal to 1d4 + the number of weapon damage dice. A drake rifle does not add critical specialization effects.\n\n---",
     "data": {
       "level": 4,
       "rarity": "uncommon",
@@ -2391,7 +2395,7 @@
     "systemVersion": "1.2.10",
     "name": "Drake Rifle (Poison)",
     "slug": "drake-rifle-poison-guns-and-gears-remastered",
-    "descr": "A drake rifle is a firearm made from the saliva glands of a drake. The firearm launches small bursts of empowered spittle instead of typical rounds of ammunition. A drake rifle is a +1 weapon. It's a distinct type of martial firearm that deals 1d10 poison damage with a range increment of 150 feet and reload 1. On a critical hit, the spittle clings to the target and they take persistent damage of the same type as the weapon equal to 1d4 + the number of weapon damage dice. A drake rifle does not add critical specialization effects.\n\n---",
+    "descr": "A drake rifle is a firearm made from the saliva glands of a drake. The firearm launches small bursts of empowered spittle instead of typical rounds of ammunition. A drake rifle is a +1 weapon. It's a distinct type of martial firearm that deals 1d10 poison damage with a range increment of 150 feet and reload 1. On a critical hit, the spittle clings to the target and they take [persistent damage](/condition/persistent-damage-player-core) of the same type as the weapon equal to 1d4 + the number of weapon damage dice. A drake rifle does not add critical specialization effects.\n\n---",
     "data": {
       "level": 4,
       "rarity": "uncommon",
@@ -2531,7 +2535,7 @@
     "systemVersion": "1.2.10",
     "name": "Earplugs",
     "slug": "earplugs-guns-and-gears-remastered",
-    "descr": "These small pieces of cloth and stuffing have been crafted to dramatically muffle sound and easily slide into and out of the ear canals of humanoid creatures. You can insert or remove earplugs from your ears or a willing creature's ears with a single [Interact](/action/interact-player-core) action using one hand. They take a -2 circumstance penalty to all auditory Perception checks but also gain a +2 circumstance bonus to saving throws against auditory effects.",
+    "descr": "These small pieces of cloth and stuffing have been crafted to dramatically muffle sound and easily slide into and out of the ear canals of humanoid creatures. You can insert or remove earplugs from your ears or a willing creature's ears with a single [Interact](/action/interact-player-core) action using one hand. They take a -2 circumstance penalty to all [auditory](/trait/auditory) Perception checks but also gain a +2 circumstance bonus to saving throws against auditory effects.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -2618,7 +2622,7 @@
     "systemVersion": "1.2.10",
     "name": "Electromuscular Stimulator",
     "slug": "electromuscular-stimulator-guns-and-gears-remastered",
-    "descr": "---\n\nThis rare gadget uses technology to grant someone a burst of activity, though its use can be painful. The electromuscular stimulator must be carefully attached to you, requiring 1 minute to do so. You can attach an electromuscular stimulator to yourself. When you Activate an attached electromuscular stimulator, roll a Crafting DC @self.level check, using the Crafting modifier of the creature who attached the stimulator to you, with a DC equal to the standard DC for your level. The effects of the activation depend on the result of the Crafting check.\n\n---\n\n**Critical Success** You gain the [Quickened](/condition/quickened-player-core) condition for 1 minute and can use the extra action each round only to Stride or Strike.\n\n**Success** As critical success, but you also take 3 persistent electricity damage.\n\nEffect: Electromuscular Stimulator\n\n**Failure** You gain the quickened condition for 2 rounds and can use the extra action each round only to Stride or Strike. You take 3 persistent electricity damage.\n\nEffect: Electromuscular Stimulator (Failure)\n\n**Critical Failure** You take 2d6 electricity damage and 3 persistent electricity damage.",
+    "descr": "---\n\nThis rare gadget uses technology to grant someone a burst of activity, though its use can be painful. The electromuscular stimulator must be carefully attached to you, requiring 1 minute to do so. You can attach an electromuscular stimulator to yourself. When you Activate an attached electromuscular stimulator, roll a [Crafting](/rule/crafting-skill-player-core) DC @self.level check, using the Crafting modifier of the creature who attached the stimulator to you, with a DC equal to the standard DC for your level. The effects of the activation depend on the result of the Crafting check.\n\n---\n\n**Critical Success** You gain the [Quickened](/condition/quickened-player-core) condition for 1 minute and can use the extra action each round only to Stride or Strike.\n\n**Success** As critical success, but you also take 3 persistent electricity damage.\n\nEffect: Electromuscular Stimulator\n\n**Failure** You gain the quickened condition for 2 rounds and can use the extra action each round only to Stride or Strike. You take 3 persistent electricity damage.\n\nEffect: Electromuscular Stimulator (Failure)\n\n**Critical Failure** You take 2d6 electricity damage and 3 persistent electricity damage.",
     "data": {
       "level": 5,
       "rarity": "rare",
@@ -2676,7 +2680,7 @@
     "systemVersion": "1.2.10",
     "name": "Energized Cartridge",
     "slug": "energized-cartridge-guns-and-gears-remastered",
-    "descr": "**Usage** affixed to a firearm or crossbow\n\n---\n\nThis simple brass shell casing contains trace amounts of alchemical ingredients and is usually attached to the underside of the affixed weapon's barrel. When activated, it causes the ammunition fired from the affixed weapon to transform into your choice of acid, cold, electricity, or fire, dealing damage of the appropriate energy type instead of its usual damage as well as 1d6 persistent damage of the same type on a critical hit.\n\nEffect: Energized Cartridge",
+    "descr": "**Usage** affixed to a firearm or crossbow\n\n---\n\nThis simple brass shell casing contains trace amounts of alchemical ingredients and is usually attached to the underside of the affixed weapon's barrel. When activated, it causes the ammunition fired from the affixed weapon to transform into your choice of acid, cold, electricity, or fire, dealing damage of the appropriate energy type instead of its usual damage as well as 1d6 [persistent damage](/condition/persistent-damage-player-core) of the same type on a critical hit.\n\nEffect: Energized Cartridge",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -2740,7 +2744,7 @@
     "systemVersion": "1.2.10",
     "name": "Eroding Bullet",
     "slug": "eroding-bullet-guns-and-gears-remastered",
-    "descr": "**Ammunition** round\n\n---\n\nEroding bullets cast a faint green glow, and smell like the sickly- sweet organic gases that rise from corpses. Handling an eroding bullet without gloves deals 1 acid damage and leaves the putrid scent coated on your fingers. Upon Striking an enemy, the glass casing inside the bullet bursts, releasing a splattering of bubbling green acid that coats the target. The target takes 2d6 persistent acid damage in addition to the damage normally dealt by the attack.",
+    "descr": "**Ammunition** round\n\n---\n\nEroding bullets cast a faint green glow, and smell like the sickly- sweet organic gases that rise from corpses. Handling an eroding bullet without gloves deals 1 acid damage and leaves the putrid scent coated on your fingers. Upon Striking an enemy, the glass casing inside the bullet bursts, releasing a splattering of bubbling green acid that coats the target. The target takes 2d6 [persistent acid damage](/condition/persistent-damage-player-core) in addition to the damage normally dealt by the attack.",
     "data": {
       "level": 5,
       "rarity": "uncommon",
@@ -2804,7 +2808,7 @@
     "systemVersion": "1.2.10",
     "name": "Exsanguinating Ammunition",
     "slug": "exsanguinating-ammunition-guns-and-gears-remastered",
-    "descr": "**Ammunition** any\n\n---\n\nThis ammunition includes a small reservoir of a tacky red substance that coats the ammunition when you activate it. The substance makes a creature bleed more freely. For 1 minute after you deal damage to a creature with an activated exsanguinating ammunition that creature gains weakness 1 to persistent bleed damage. In addition, the DC of any flat checks to end persistent bleed damage increases from 15 to 17 (from 10 to 12 when receiving particularly effective assistance) for the duration.\n\nEffect: Exsanguinating Ammunition",
+    "descr": "**Ammunition** any\n\n---\n\nThis ammunition includes a small reservoir of a tacky red substance that coats the ammunition when you activate it. The substance makes a creature bleed more freely. For 1 minute after you deal damage to a creature with an activated exsanguinating ammunition that creature gains weakness 1 to [persistent bleed damage](/condition/persistent-damage-player-core). In addition, the DC of any flat checks to end persistent bleed damage increases from 15 to 17 (from 10 to 12 when receiving particularly effective assistance) for the duration.\n\nEffect: Exsanguinating Ammunition",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -2862,7 +2866,7 @@
     "systemVersion": "1.2.10",
     "name": "Exsanguinating Ammunition (Greater)",
     "slug": "exsanguinating-ammunition-greater-guns-and-gears-remastered",
-    "descr": "**Ammunition** any\n\n---\n\nThis ammunition includes a small reservoir of a tacky red substance that coats the ammunition when you activate it. The substance makes a creature bleed more freely. For 1 minute after you deal damage to a creature with an activated exsanguinating ammunition that creature gains weakness 3 to persistent bleed damage. In addition, the DC of any flat checks to end persistent bleed damage increases from 15 to 17 (from 10 to 12 when receiving particularly effective assistance) for the duration.\n\nEffect: Exsanguinating Ammunition",
+    "descr": "**Ammunition** any\n\n---\n\nThis ammunition includes a small reservoir of a tacky red substance that coats the ammunition when you activate it. The substance makes a creature bleed more freely. For 1 minute after you deal damage to a creature with an activated exsanguinating ammunition that creature gains weakness 3 to [persistent bleed damage](/condition/persistent-damage-player-core). In addition, the DC of any flat checks to end persistent bleed damage increases from 15 to 17 (from 10 to 12 when receiving particularly effective assistance) for the duration.\n\nEffect: Exsanguinating Ammunition",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -2919,7 +2923,7 @@
     "systemVersion": "1.2.10",
     "name": "Exsanguinating Ammunition (Major)",
     "slug": "exsanguinating-ammunition-major-guns-and-gears-remastered",
-    "descr": "**Ammunition** any\n\n---\n\nThis ammunition includes a small reservoir of a tacky red substance that coats the ammunition when you activate it. The substance makes a creature bleed more freely. For 1 minute after you deal damage to a creature with an activated exsanguinating ammunition that creature gains weakness 5 to persistent bleed damage. In addition, the DC of any flat checks to end persistent bleed damage increases from 15 to 17 (from 10 to 12 when receiving particularly effective assistance) for the duration.\n\nEffect: Exsanguinating Ammunition",
+    "descr": "**Ammunition** any\n\n---\n\nThis ammunition includes a small reservoir of a tacky red substance that coats the ammunition when you activate it. The substance makes a creature bleed more freely. For 1 minute after you deal damage to a creature with an activated exsanguinating ammunition that creature gains weakness 5 to [persistent bleed damage](/condition/persistent-damage-player-core). In addition, the DC of any flat checks to end persistent bleed damage increases from 15 to 17 (from 10 to 12 when receiving particularly effective assistance) for the duration.\n\nEffect: Exsanguinating Ammunition",
     "data": {
       "level": 12,
       "rarity": "common",
@@ -2976,7 +2980,7 @@
     "systemVersion": "1.2.10",
     "name": "Fairy Bullet",
     "slug": "fairy-bullet-guns-and-gears-remastered",
-    "descr": "**Ammunition** round\n\n---\n\nThese bullets glimmer with emerald green light that dances across the surface of the bullet like a mischievous sprite. On a successful Strike, a *fairy bullet* casts Revealing Light (Reflex DC 23) extending outward from a corner of the target's space. You choose which corner of the target's space you want the burst to extend out from at the time you declare the associated Strike. Since the *fairy bullet* is fired before *revealing light* can reveal the target, the effects don't affect the flat check for the attack roll with the *fairy bullet* if the target is Hidden from you.",
+    "descr": "**Ammunition** round\n\n---\n\nThese bullets glimmer with emerald green light that dances across the surface of the bullet like a mischievous sprite. On a successful Strike, a *fairy bullet* casts [Revealing Light](/spell/revealing-light-player-core) (Reflex DC 23) extending outward from a corner of the target's space. You choose which corner of the target's space you want the burst to extend out from at the time you declare the associated Strike. Since the *fairy bullet* is fired before *revealing light* can reveal the target, the effects don't affect the flat check for the attack roll with the *fairy bullet* if the target is [Hidden](/condition/hidden-player-core) from you.",
     "data": {
       "level": 7,
       "rarity": "uncommon",
@@ -3174,7 +3178,7 @@
     "systemVersion": "1.2.10",
     "name": "Galvanic Mortal Coil",
     "slug": "galvanic-mortal-coil-guns-and-gears-remastered",
-    "descr": "This porous steel coil wraps around a shard of onyx, supplementing the closely guarded science of galvaspheres with the dark magics of unlife. When embedded in a body comprised of flesh, the blood and other fluids catalyze electrical pulses within the coil, activating the necromantic energies. In living creatures, this causes a dangerous surge that can damage the heart. In corpses, however, this can create a limited window of reanimation, with access to the corpse's final memories. Galvanic mortal coils are even rarer than other galvaspheres, and thought by most to be merely hypothetical.\n\n---",
+    "descr": "This porous steel coil wraps around a shard of onyx, supplementing the closely guarded science of [galvaspheres](/item/galvasphere-guns-and-gears-remastered) with the dark magics of unlife. When embedded in a body comprised of flesh, the blood and other fluids catalyze electrical pulses within the coil, activating the necromantic energies. In living creatures, this causes a dangerous surge that can damage the heart. In corpses, however, this can create a limited window of reanimation, with access to the corpse's final memories. Galvanic mortal coils are even rarer than other galvaspheres, and thought by most to be merely hypothetical.\n\n---",
     "data": {
       "level": 10,
       "rarity": "rare",
@@ -3201,9 +3205,9 @@
       "activations": [
         {
           "name": "Activation 1",
-          "text": "(10 minutes) (manipulate)\n\n**Frequency** once per day\n\n---\n\n**Effect** You implant the coil into a corpse. The coil casts [Talking Corpse](/spell/talking-corpse-player-core) on the body.",
+          "text": "(10 minutes) ([manipulate](/trait/manipulate))\n\n**Frequency** once per day\n\n---\n\n**Effect** You implant the coil into a corpse. The coil casts [Talking Corpse](/spell/talking-corpse-player-core) on the body.",
           "effect": "You implant the coil into a corpse. The coil casts [Talking Corpse](/spell/talking-corpse-player-core) on the body.",
-          "description": "(10 minutes) (manipulate)\n\n**Frequency** once per day\n\n---"
+          "description": "(10 minutes) ([manipulate](/trait/manipulate))\n\n**Frequency** once per day\n\n---"
         }
       ]
     },
@@ -3234,7 +3238,7 @@
     "systemVersion": "1.2.10",
     "name": "Galvasphere",
     "slug": "galvasphere-guns-and-gears-remastered",
-    "descr": "---\n\nA galvasphere animates a corpse to motion via electricity, rather than dark magic. When you Activate the galvasphere by inserting it into an adjacent intact Medium or Small humanoid corpse, the corpse animates as a galvaheart zombie for 1 minute. The galvaheart zombie has the statistics of a zombie shambler except that it's a construct instead of an undead, isn't unholy, can't be harmed by vitality energy, and is the same size as the corpse (Medium or Small). The zombie is your minion and performs the actions you choose when you Command it. If you don't Command it, it takes no action, twitching in place as the electricity that animates it slowly expends itself.",
+    "descr": "---\n\nA galvasphere animates a corpse to motion via electricity, rather than dark magic. When you Activate the galvasphere by inserting it into an adjacent intact Medium or Small humanoid corpse, the corpse animates as a galvaheart zombie for 1 minute. The galvaheart zombie has the statistics of a [zombie shambler](/creature/zombie-shambler-monster-core) except that it's a [construct](/trait/construct) instead of an [undead](/trait/undead), isn't [unholy](/trait/unholy), can't be harmed by vitality energy, and is the same size as the corpse (Medium or Small). The zombie is your [minion](/trait/minion) and performs the actions you choose when you Command it. If you don't Command it, it takes no action, twitching in place as the electricity that animates it slowly expends itself.",
     "data": {
       "level": 4,
       "rarity": "rare",
@@ -3328,7 +3332,7 @@
         "traits": [
           "concentrate"
         ],
-        "text": "**Trigger** You attempt a ranged Strike with the affixed weapon while hidden or undetected."
+        "text": "**Trigger** You attempt a ranged Strike with the affixed weapon while [hidden](/condition/hidden-player-core) or [undetected](/condition/undetected-player-core)."
       }
     },
     "attributes": {
@@ -3419,7 +3423,7 @@
     "systemVersion": "1.2.10",
     "name": "Goblin-Eye Orb",
     "slug": "goblin-eye-orb-guns-and-gears-remastered",
-    "descr": "**Usage** affixed to a weapon\n\n---\n\nThis colorful marble dangles from a leather thong wrapped around the affixed weapon. When you activate the band, for the triggering Strike, you don't need to attempt a flat check due to the enemy being concealed or hidden to you.",
+    "descr": "**Usage** affixed to a weapon\n\n---\n\nThis colorful marble dangles from a leather thong wrapped around the affixed weapon. When you activate the band, for the triggering Strike, you don't need to attempt a flat check due to the enemy being [concealed](/condition/concealed-player-core) or [hidden](/condition/hidden-player-core) to you.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -3451,7 +3455,7 @@
         "traits": [
           "concentrate"
         ],
-        "text": "**Trigger** You attempt a Strike with the affixed firearm or crossbow against an enemy that's concealed or hidden to you.\n\n**Requirements** You're an expert with the affixed firearm or crossbow and an expert in Perception."
+        "text": "**Trigger** You attempt a Strike with the affixed firearm or crossbow against an enemy that's [concealed](/condition/concealed-player-core) or [hidden](/condition/hidden-player-core) to you.\n\n**Requirements** You're an expert with the affixed firearm or crossbow and an expert in Perception."
       }
     },
     "attributes": {
@@ -3483,7 +3487,7 @@
     "systemVersion": "1.2.10",
     "name": "Grappling Gun",
     "slug": "grappling-gun-guns-and-gears-remastered",
-    "descr": "This wooden, pistol-like device features a large reel coiled with 100 feet of thin metal cord and can fire a grappling hook up to 100 feet. To reload the grappling gun, you must manually recoil the cord by turning the reel's crank, and then lock in the grappling hook. Reloading a grappling gun takes 1 minute.",
+    "descr": "This wooden, pistol-like device features a large reel coiled with 100 feet of thin metal cord and can fire a [grappling hook](/item/grappling-hook-player-core) up to 100 feet. To reload the grappling gun, you must manually recoil the cord by turning the reel's crank, and then lock in the grappling hook. Reloading a grappling gun takes 1 minute.",
     "data": {
       "level": 0,
       "rarity": "uncommon",
@@ -3520,7 +3524,7 @@
     "systemVersion": "1.2.10",
     "name": "Grappling Gun (Clockwork)",
     "slug": "grappling-gun-clockwork-guns-and-gears-remastered",
-    "descr": "This wooden, pistol-like device features a large reel coiled with 100 feet of thin metal cord and can fire a grappling hook up to 100 feet. To reload the grappling gun, you must manually recoil the cord by turning the reel's crank, and then lock in the grappling hook. Reloading a grappling gun takes 1 minute.\n\nClockwork controls the reel on this grappling gun, reeling the grappling hook back in when you pull a lever. Reloading a clockwork grappling gun takes three [Interact](/action/interact-player-core) actions.",
+    "descr": "This wooden, pistol-like device features a large reel coiled with 100 feet of thin metal cord and can fire a [grappling hook](/item/grappling-hook-player-core) up to 100 feet. To reload the grappling gun, you must manually recoil the cord by turning the reel's crank, and then lock in the grappling hook. Reloading a grappling gun takes 1 minute.\n\nClockwork controls the reel on this grappling gun, reeling the grappling hook back in when you pull a lever. Reloading a clockwork grappling gun takes three [Interact](/action/interact-player-core) actions.",
     "data": {
       "level": 1,
       "rarity": "uncommon",
@@ -3556,7 +3560,7 @@
     "systemVersion": "1.2.10",
     "name": "Growth Gun",
     "slug": "growth-gun-guns-and-gears-remastered",
-    "descr": "A *growth gun* is a *+1 striking hand cannon* made from the regenerative flesh of a hydra, troll, or other similar creature. It has an attached flesh sac that slowly replenishes one shot each round and can be loaded like a normal round of ammunition. It fires regenerating gobbets of flesh, bone, or teeth, determined by the damage type selected for its [modular](/trait/modular) trait. A *growth gun* can be fired underwater, though it's still limited by the selected damage type as normal.\n\n---",
+    "descr": "A *growth gun* is a *+1 [striking](/item/striking-gm-core) hand cannon* made from the regenerative flesh of a [hydra](/creature/hydra-monster-core), troll, or other similar creature. It has an attached flesh sac that slowly replenishes one shot each round and can be loaded like a normal round of ammunition. It fires regenerating gobbets of flesh, bone, or teeth, determined by the damage type selected for its [modular](/trait/modular) trait. A *growth gun* can be fired underwater, though it's still limited by the selected damage type as normal.\n\n---",
     "data": {
       "level": 9,
       "rarity": "uncommon",
@@ -3627,7 +3631,7 @@
     "systemVersion": "1.2.10",
     "name": "Gunner's Bandolier",
     "slug": "gunner-s-bandolier-guns-and-gears-remastered",
-    "descr": "This incredibly spacious bandolier can hold up to 4 one-handed crossbows or firearms that take no more than 1 action to completely reload (typically meaning that weapons with the capacity or [repeating](/trait/repeating) traits won't fit in the bandolier's holsters). A gunner's bandolier can be etched with runes as though it were a ranged weapon. When you invest the gunner's bandolier, you can attune it to each of the 4 weapons holstered in it.\n\n---\n\n**Effect** You empower one of the attuned weapons in the bandolier, granting it the runes etched onto the gunner's bandolier and removing the runes from any previously drawn weapon. Then, you Interact to draw the weapon.",
+    "descr": "This incredibly spacious bandolier can hold up to 4 one-handed crossbows or firearms that take no more than 1 action to completely reload (typically meaning that weapons with the [capacity](/trait/capacity) or [repeating](/trait/repeating) traits won't fit in the bandolier's holsters). A gunner's bandolier can be etched with runes as though it were a ranged weapon. When you invest the gunner's bandolier, you can attune it to each of the 4 weapons holstered in it.\n\n---\n\n**Effect** You empower one of the attuned weapons in the bandolier, granting it the runes etched onto the gunner's bandolier and removing the runes from any previously drawn weapon. Then, you Interact to draw the weapon.",
     "data": {
       "level": 3,
       "rarity": "uncommon",
@@ -3696,7 +3700,7 @@
     "systemVersion": "1.2.10",
     "name": "Gunner's Saddle",
     "slug": "gunner-s-saddle-guns-and-gears-remastered",
-    "descr": "This clockwork saddle comes with a retractable weapon mount that can be used as a tripod to stabilize a weapon with the [kickback](/trait/kickback) trait. Just like a normal tripod, you Interact to deploy the tripod to stabilize the firearm, and then again to retract the tripod to move it. The saddle uses complex hydraulics to protect the steed from the firearm's recoil.",
+    "descr": "This clockwork saddle comes with a retractable weapon mount that can be used as a [tripod](/item/tripod-guns-and-gears-remastered) to stabilize a weapon with the [kickback](/trait/kickback) trait. Just like a normal tripod, you Interact to deploy the tripod to stabilize the firearm, and then again to retract the tripod to move it. The saddle uses complex hydraulics to protect the steed from the firearm's recoil.",
     "data": {
       "level": 2,
       "rarity": "uncommon",
@@ -3769,7 +3773,7 @@
     "systemVersion": "1.2.10",
     "name": "Holy Steam Ball",
     "slug": "holy-steam-ball-guns-and-gears-remastered",
-    "descr": "---\n\nThe *holy steam ball* is an odd-looking device that's nevertheless effective at reinforcing its user's mind against fiendish control. It's a hollow black-rubber ball with small, flexible twin tubes sticking out from its center. Sealed within the rubber ball is vapor made from a mixture of evaporated holy water and a special type of incense smoke. The tube's twin prongs are placed into the user's nostrils, after which the user squeezes the rubber ball to activate the device, forcing the vapor into the user's body through their nose. The holy power contained within the vapor strengthens the user's will against creatures that are weak to holy water, making it tougher for malevolent creatures to subvert the user's mind.\n\nAfter using a *holy steam ball*, you must refill it before the next use in a process that takes five minutes to complete.\n\n---",
+    "descr": "---\n\nThe *holy steam ball* is an odd-looking device that's nevertheless effective at reinforcing its user's mind against fiendish control. It's a hollow black-rubber ball with small, flexible twin tubes sticking out from its center. Sealed within the rubber ball is vapor made from a mixture of evaporated [holy water](/item/holy-water-gm-core) and a special type of incense smoke. The tube's twin prongs are placed into the user's nostrils, after which the user squeezes the rubber ball to activate the device, forcing the vapor into the user's body through their nose. The holy power contained within the vapor strengthens the user's will against creatures that are weak to holy water, making it tougher for malevolent creatures to subvert the user's mind.\n\nAfter using a *holy steam ball*, you must refill it before the next use in a process that takes five minutes to complete.\n\n---",
     "data": {
       "level": 2,
       "rarity": "uncommon",
@@ -3975,8 +3979,8 @@
             "concentrate"
           ],
           "name": "Immaculatize",
-          "text": "**Frequency** once per day\n\n---\n\n**Effect** Up to two firearms currently holstered in the immaculate holsters are instantly cleaned and oiled, protecting them from accidental misfires (though not misfires caused as a result of using a feat or ability). The holstered weapons are also reloaded with non-magical 0-level ammunition appropriate to a weapon of their type; if a firearm has multiple chambers, such as a slide pistol, each empty chamber is loaded. Immaculate holsters can't reload the cartridge of a repeating weapon.",
-          "effect": "Up to two firearms currently holstered in the immaculate holsters are instantly cleaned and oiled, protecting them from accidental misfires (though not misfires caused as a result of using a feat or ability). The holstered weapons are also reloaded with non-magical 0-level ammunition appropriate to a weapon of their type; if a firearm has multiple chambers, such as a slide pistol, each empty chamber is loaded. Immaculate holsters can't reload the cartridge of a repeating weapon.",
+          "text": "**Frequency** once per day\n\n---\n\n**Effect** Up to two firearms currently holstered in the immaculate holsters are instantly cleaned and oiled, protecting them from accidental misfires (though not misfires caused as a result of using a feat or ability). The holstered weapons are also reloaded with non-magical 0-level ammunition appropriate to a weapon of their type; if a firearm has multiple chambers, such as a slide pistol, each empty chamber is loaded. Immaculate holsters can't reload the cartridge of a [repeating](/trait/repeating) weapon.",
+          "effect": "Up to two firearms currently holstered in the immaculate holsters are instantly cleaned and oiled, protecting them from accidental misfires (though not misfires caused as a result of using a feat or ability). The holstered weapons are also reloaded with non-magical 0-level ammunition appropriate to a weapon of their type; if a firearm has multiple chambers, such as a slide pistol, each empty chamber is loaded. Immaculate holsters can't reload the cartridge of a [repeating](/trait/repeating) weapon.",
           "description": "**Frequency** once per day\n\n---"
         }
       ]
@@ -4009,7 +4013,7 @@
     "systemVersion": "1.2.10",
     "name": "Immovable Tripod",
     "slug": "immovable-tripod-guns-and-gears-remastered",
-    "descr": "This copper tripod has a magical core that can't be moved once magically locked in place—a perfect example of engineering ingenuity applied to magic items. This eccentric magical power is put to a pragmatic use of stabilizing weapons without the need for solid ground on which to stabilize them. In addition to extraplanar and aquatic environments, these devices have seen use by flying and climbing snipers who would otherwise have no way to mitigate their weapons' fierce kickback.\n\n---\n\n**Effect** You deploy the tripod and press a button to lock it into place, allowing you to deploy the tripod in midair, underwater, or anywhere else where you don't have a solid horizontal surface available. If you Activate the tripod by pushing the button again, you release and retrieve the tripod. While anchored, the tripod can be moved only if 8,000 pounds of pressure are applied to it or if a creature uses Athletics to Force Open the tripod with a DC of 40 (though most intelligent creatures can just push the button to release the tripod).",
+    "descr": "This copper [tripod](/item/tripod-guns-and-gears-remastered) has a magical core that can't be moved once magically locked in place—a perfect example of engineering ingenuity applied to magic items. This eccentric magical power is put to a pragmatic use of stabilizing weapons without the need for solid ground on which to stabilize them. In addition to extraplanar and aquatic environments, these devices have seen use by flying and climbing snipers who would otherwise have no way to mitigate their weapons' fierce kickback.\n\n---\n\n**Effect** You deploy the tripod and press a button to lock it into place, allowing you to deploy the tripod in midair, underwater, or anywhere else where you don't have a solid horizontal surface available. If you Activate the tripod by pushing the button again, you release and retrieve the tripod. While anchored, the tripod can be moved only if 8,000 pounds of pressure are applied to it or if a creature uses Athletics to [Force Open](/action/force-open-player-core) the tripod with a DC of 40 (though most intelligent creatures can just push the button to release the tripod).",
     "data": {
       "level": 10,
       "rarity": "uncommon",
@@ -4269,7 +4273,7 @@
     "systemVersion": "1.2.10",
     "name": "Injection Spear",
     "slug": "injection-spear-guns-and-gears-remastered",
-    "descr": "A hollow receptacle inside this spear's head can store a single dose of poison. A sliding trigger along the spear's shaft can inject the loaded poison into a damaged target.",
+    "descr": "A hollow receptacle inside this spear's head can store a single dose of [poison](/trait/poison). A sliding trigger along the spear's shaft can inject the loaded poison into a damaged target.",
     "data": {
       "level": 0,
       "rarity": "uncommon",
@@ -4324,7 +4328,7 @@
     "systemVersion": "1.2.10",
     "name": "Iris of the Sky",
     "slug": "iris-of-the-sky-guns-and-gears-remastered",
-    "descr": "This *+1 striking jezail* is built from white hot metal and has a ruby fused into the palm wood stock. When the *iris of the sky* misfires, you take 5 persistent fire damage.\n\nThe first firearm of this type came as the result of a gunslinger who entreated an ifrit, wishing for the might of the desert sun. The weapon constantly glows and burns with a brilliant intensity. The firearm has since belonged to an extensive string of users and been replicated several times, though each wielder of the weapon, whether the original or one of its copies, has eventually ended up as a charred husk, slain by fire in battle or unusual accidents that no one could quite explain except, perhaps, the ifrit.\n\n---",
+    "descr": "This *+1 striking jezail* is built from white hot metal and has a ruby fused into the palm wood stock. When the *iris of the sky* misfires, you take 5 [persistent fire damage](/condition/persistent-damage-player-core).\n\nThe first firearm of this type came as the result of a gunslinger who entreated an ifrit, wishing for the might of the desert sun. The weapon constantly glows and burns with a brilliant intensity. The firearm has since belonged to an extensive string of users and been replicated several times, though each wielder of the weapon, whether the original or one of its copies, has eventually ended up as a charred husk, slain by fire in battle or unusual accidents that no one could quite explain except, perhaps, the ifrit.\n\n---",
     "data": {
       "level": 6,
       "rarity": "unique",
@@ -4372,8 +4376,8 @@
             "fortune"
           ],
           "name": "A Wish Granted With Inevitable Fire",
-          "text": "**Frequency** once per minute\n\n**Effect** You make a wish into the iris of the sky, yearning for it to strike true, and then fire. Strike against a foe with the iris, rolling the attack roll twice and taking the better result. If the attack is a failure, you take 5 persistent fire damage.",
-          "effect": "You make a wish into the iris of the sky, yearning for it to strike true, and then fire. Strike against a foe with the iris, rolling the attack roll twice and taking the better result. If the attack is a failure, you take 5 persistent fire damage.",
+          "text": "**Frequency** once per minute\n\n**Effect** You make a wish into the iris of the sky, yearning for it to strike true, and then fire. Strike against a foe with the iris, rolling the attack roll twice and taking the better result. If the attack is a failure, you take 5 [persistent fire damage](/condition/persistent-damage-player-core).",
+          "effect": "You make a wish into the iris of the sky, yearning for it to strike true, and then fire. Strike against a foe with the iris, rolling the attack roll twice and taking the better result. If the attack is a failure, you take 5 [persistent fire damage](/condition/persistent-damage-player-core).",
           "description": "**Frequency** once per minute"
         }
       ]
@@ -4467,7 +4471,7 @@
     "systemVersion": "1.2.10",
     "name": "Large Bore Modifications",
     "slug": "large-bore-modifications-guns-and-gears-remastered",
-    "descr": "These modifications include a heavier stock and larger replacement barrel designed to increase the stopping power of firearms. *Large bore modifications* can only be applied to firearms with the kickback or scatter traits, and attaching *large bore modifications* takes 1 hour, though this time can overlap with the standard time required to maintain and clean your firearm to prevent misfires.\n\nWhen you attach *large bore modifications* to a kickback weapon, the bonus to damage granted by the [kickback](/trait/kickback) trait increases from 1 to 2 additional Damage and the Strength requirement to fire the weapon without penalty increases to +4.\n\nWhen you attach *large bore modifications* to a weapon with the scatter trait, the radius of the scatter effect increases by 5 feet, but the weapon imposes a -2 penalty on attack rolls if the wielder's Strength modifier is less than +2. If the weapon has both the kickback and scatter traits, apply both sets of modifications with the Strength requirement raised to +4 to avoid penalties when firing.",
+    "descr": "These modifications include a heavier stock and larger replacement barrel designed to increase the stopping power of firearms. *Large bore modifications* can only be applied to firearms with the kickback or [scatter](/trait/scatter) traits, and attaching *large bore modifications* takes 1 hour, though this time can overlap with the standard time required to maintain and clean your firearm to prevent misfires.\n\nWhen you attach *large bore modifications* to a kickback weapon, the bonus to damage granted by the [kickback](/trait/kickback) trait increases from 1 to 2 additional Damage and the Strength requirement to fire the weapon without penalty increases to +4.\n\nWhen you attach *large bore modifications* to a weapon with the scatter trait, the radius of the scatter effect increases by 5 feet, but the weapon imposes a -2 penalty on attack rolls if the wielder's Strength modifier is less than +2. If the weapon has both the kickback and scatter traits, apply both sets of modifications with the Strength requirement raised to +4 to avoid penalties when firing.",
     "data": {
       "level": 5,
       "rarity": "uncommon",
@@ -4504,7 +4508,7 @@
     "systemVersion": "1.2.10",
     "name": "Liar's Gun",
     "slug": "liar-s-gun-guns-and-gears-remastered",
-    "descr": "This dubious weapon gets its name from the fact that it's typically crafted with multiple false barrels so that it's more difficult for enemies to predict the weapon's angle of fire from the four working barrels. Most of the time, this gun functions as a *+1 striking pepperbox* with capacity 4 instead of capacity 3, albeit one with a complicated loading mechanism involving rotating the barrels. In a pinch though, all four of the real barrels can be fired simultaneously.\n\n---",
+    "descr": "This dubious weapon gets its name from the fact that it's typically crafted with multiple false barrels so that it's more difficult for enemies to predict the weapon's angle of fire from the four working barrels. Most of the time, this gun functions as a *+1 [striking](/item/striking-gm-core) pepperbox* with [capacity 4](/trait/capacity) instead of capacity 3, albeit one with a complicated loading mechanism involving rotating the barrels. In a pinch though, all four of the real barrels can be fired simultaneously.\n\n---",
     "data": {
       "level": 7,
       "rarity": "uncommon",
@@ -4752,7 +4756,7 @@
     "systemVersion": "1.2.10",
     "name": "Magnetic Suit",
     "slug": "magnetic-suit-guns-and-gears-remastered",
-    "descr": "---\n\nThis magnetized suit is strapped to your body over your armor or clothes. When you Activate it, you must choose whether to set it to attract or repel. After being activated, the suit provides the listed benefits for the chosen activation type for 10 minutes before the magnets burn out and the suit becomes useless. While set to attract, you take a –1 status penalty to your AC against attacks made by metal weapons, while allies within a 10-foot emanation gain a +1 status bonus to their AC. If set to repel, you gain a +1 status bonus to AC against attacks made with metal weapons.\n\nWhile attracting metal, you gain a +1 status bonus to Athletics checks to Climb metal objects and [Grapple](/action/grapple-player-core) metal creatures and a –1 status penalty to Athletics checks to [Shove](/action/shove-player-core) metal creatures. While repelling metal, you gain a +1 status bonus to Athletics checks to Shove metal creatures, but you take a –1 status penalty to Climb metal objects and Grapple metal creatures.",
+    "descr": "---\n\nThis magnetized suit is strapped to your body over your armor or clothes. When you Activate it, you must choose whether to set it to attract or repel. After being activated, the suit provides the listed benefits for the chosen activation type for 10 minutes before the magnets burn out and the suit becomes useless. While set to attract, you take a –1 status penalty to your AC against attacks made by metal weapons, while allies within a 10-foot emanation gain a +1 status bonus to their AC. If set to repel, you gain a +1 status bonus to AC against attacks made with metal weapons.\n\nWhile attracting metal, you gain a +1 status bonus to [Athletics](/rule/athletics-skill-player-core) checks to [Climb](/action/climb-player-core) metal objects and [Grapple](/action/grapple-player-core) metal creatures and a –1 status penalty to Athletics checks to [Shove](/action/shove-player-core) metal creatures. While repelling metal, you gain a +1 status bonus to Athletics checks to Shove metal creatures, but you take a –1 status penalty to Climb metal objects and Grapple metal creatures.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -4810,7 +4814,7 @@
     "systemVersion": "1.2.10",
     "name": "Magnetic Suit (Greater)",
     "slug": "magnetic-suit-greater-guns-and-gears-remastered",
-    "descr": "---\n\nThis magnetized suit is strapped to your body over your armor or clothes. When you Activate it, you must choose whether to set it to attract or repel. After being activated, the suit provides the listed benefits for the chosen activation type for 10 minutes before the magnets burn out and the suit becomes useless.\n\nWhile set to attract, you take a –2 status penalty to your AC against attacks made by metal weapons, while allies within a 15-foot emanation gain a +2 status bonus to their AC. If set to repel, you gain a +2 status bonus to AC against attacks made with metal weapons.\n\nWhile attracting metal, you gain a +2 status bonus to Athletics checks to Climb metal objects and [Grapple](/action/grapple-player-core) metal creatures and a –2 status penalty to Athletics checks to [Shove](/action/shove-player-core) metal creatures. While repelling metal, you gain a +2 status bonus to Athletics checks to Shove metal creatures, but you take a –2 status penalty to Climb metal objects and Grapple metal creatures.",
+    "descr": "---\n\nThis magnetized suit is strapped to your body over your armor or clothes. When you Activate it, you must choose whether to set it to attract or repel. After being activated, the suit provides the listed benefits for the chosen activation type for 10 minutes before the magnets burn out and the suit becomes useless.\n\nWhile set to attract, you take a –2 status penalty to your AC against attacks made by metal weapons, while allies within a 15-foot emanation gain a +2 status bonus to their AC. If set to repel, you gain a +2 status bonus to AC against attacks made with metal weapons.\n\nWhile attracting metal, you gain a +2 status bonus to [Athletics](/rule/athletics-skill-player-core) checks to [Climb](/action/climb-player-core) metal objects and [Grapple](/action/grapple-player-core) metal creatures and a –2 status penalty to Athletics checks to [Shove](/action/shove-player-core) metal creatures. While repelling metal, you gain a +2 status bonus to Athletics checks to Shove metal creatures, but you take a –2 status penalty to Climb metal objects and Grapple metal creatures.",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -4867,7 +4871,7 @@
     "systemVersion": "1.2.10",
     "name": "Magnetic Suit (Major)",
     "slug": "magnetic-suit-major-guns-and-gears-remastered",
-    "descr": "---\n\nThis magnetized suit is strapped to your body over your armor or clothes. When you Activate it, you must choose whether to set it to attract or repel. After being activated, the suit provides the listed benefits for the chosen activation type for 10 minutes before the magnets burn out and the suit becomes useless.\n\nWhile set to attract, you take a –3 status penalty to your AC against attacks made by metal weapons, while allies within a 20-foot emanation gain a +3 status bonus to their AC. If set to repel, you gain a +3 status bonus to AC against attacks made with metal weapons.\n\nWhile attracting metal, you gain a +3 status bonus to Athletics checks to Climb metal objects and [Grapple](/action/grapple-player-core) metal creatures and a –3 status penalty to Athletics checks to [Shove](/action/shove-player-core) metal creatures. While repelling metal, you gain a +3 status bonus to Athletics checks to Shove metal creatures, but you take a –3 status penalty to Climb metal objects and Grapple metal creatures.",
+    "descr": "---\n\nThis magnetized suit is strapped to your body over your armor or clothes. When you Activate it, you must choose whether to set it to attract or repel. After being activated, the suit provides the listed benefits for the chosen activation type for 10 minutes before the magnets burn out and the suit becomes useless.\n\nWhile set to attract, you take a –3 status penalty to your AC against attacks made by metal weapons, while allies within a 20-foot emanation gain a +3 status bonus to their AC. If set to repel, you gain a +3 status bonus to AC against attacks made with metal weapons.\n\nWhile attracting metal, you gain a +3 status bonus to [Athletics](/rule/athletics-skill-player-core) checks to [Climb](/action/climb-player-core) metal objects and [Grapple](/action/grapple-player-core) metal creatures and a –3 status penalty to Athletics checks to [Shove](/action/shove-player-core) metal creatures. While repelling metal, you gain a +3 status bonus to Athletics checks to Shove metal creatures, but you take a –3 status penalty to Climb metal objects and Grapple metal creatures.",
     "data": {
       "level": 16,
       "rarity": "common",
@@ -5426,7 +5430,7 @@
     "systemVersion": "1.2.10",
     "name": "Net Launcher",
     "slug": "net-launcher-guns-and-gears-remastered",
-    "descr": "This wide, hollow tube is two to three feet long and fires an unattached net at much greater range than one can be thrown. A net launcher can be wielded while propped up on your shoulder or cradled under your arm. A net must be carefully folded to be launched without tangling. Properly loading a net into a net launcher takes 1 minute. A net fired with a net launcher can target a Medium or smaller creature within 40 feet, rather than 20 feet.",
+    "descr": "This wide, hollow tube is two to three feet long and fires an unattached [net](/item/net-player-core) at much greater range than one can be thrown. A net launcher can be wielded while propped up on your shoulder or cradled under your arm. A net must be carefully folded to be launched without tangling. Properly loading a net into a net launcher takes 1 minute. A net fired with a net launcher can target a Medium or smaller creature within 40 feet, rather than 20 feet.",
     "data": {
       "level": 1,
       "rarity": "rare",
@@ -5559,7 +5563,12 @@
         }
       ],
       "activation": {
-        "text": "a (concentrate, manipulate)\n\n**Requirements** Your last action was an [Interact](/action/interact-player-core) action to stow the affixed firearm or crossbow."
+        "text": "**Requirements** Your last action was an [Interact](/action/interact-player-core) action to stow the affixed firearm or crossbow.",
+        "actions": "one",
+        "traits": [
+          "concentrate",
+          "manipulate"
+        ]
       }
     },
     "attributes": {
@@ -5655,7 +5664,7 @@
     "systemVersion": "1.2.10",
     "name": "Petrification Cannon",
     "slug": "petrification-cannon-guns-and-gears-remastered",
-    "descr": "Built from the taxidermic body of a basilisk, a *petrification cannon* functions as a *+2 greater striking double-barreled musket*. A *petrification cannon* can be activated to fire a beam of energy that transforms flesh into stone.\n\n---",
+    "descr": "Built from the taxidermic body of a [basilisk](/creature/basilisk-monster-core), a *petrification cannon* functions as a *+2 greater striking double-barreled musket*. A *petrification cannon* can be activated to fire a beam of energy that transforms flesh into stone.\n\n---",
     "data": {
       "level": 15,
       "rarity": "uncommon",
@@ -5876,7 +5885,7 @@
     "systemVersion": "1.2.10",
     "name": "Portable Weapon Mount (Monopod)",
     "slug": "portable-weapon-mount-monopod-guns-and-gears-remastered",
-    "descr": "The standard tripod takes an [Interact](/action/interact-player-core) action to deploy using one hand.\n\nMonopods are lighter and can be deployed with a single hand using the same action as drawing the firearm. They still require an Interact action to retrieve. Monopods are less stable than a tripod, and firing a kickback weapon from a monopod without the necessary Strength reduces the penalty to a -1 circumstance penalty instead of removing it entirely.",
+    "descr": "The standard [tripod](/item/tripod-guns-and-gears-remastered) takes an [Interact](/action/interact-player-core) action to deploy using one hand.\n\nMonopods are lighter and can be deployed with a single hand using the same action as drawing the firearm. They still require an Interact action to retrieve. Monopods are less stable than a tripod, and firing a kickback weapon from a monopod without the necessary Strength reduces the penalty to a -1 circumstance penalty instead of removing it entirely.",
     "data": {
       "level": 1,
       "rarity": "uncommon",
@@ -5912,7 +5921,7 @@
     "systemVersion": "1.2.10",
     "name": "Portable Weapon Mount (Shielded Tripod)",
     "slug": "portable-weapon-mount-shielded-tripod-guns-and-gears-remastered",
-    "descr": "The standard tripod takes an [Interact](/action/interact-player-core) action to deploy using one hand.\n\nA shielded tripod resembles a squat shield on a tripod. You can deploy and retrieve a shielded tripod with an Interact action, as normal, but while a shielded tripod is in your square, you can use the [Take Cover](/action/take-cover-player-core) action to gain standard cover behind the tripod's shield. You can't use this cover to Hide or [Sneak](/action/sneak-player-core), as normal for times when your cover still leaves your position obvious.",
+    "descr": "The standard [tripod](/item/tripod-guns-and-gears-remastered) takes an [Interact](/action/interact-player-core) action to deploy using one hand.\n\nA shielded tripod resembles a squat shield on a tripod. You can deploy and retrieve a shielded tripod with an Interact action, as normal, but while a shielded tripod is in your square, you can use the [Take Cover](/action/take-cover-player-core) action to gain standard cover behind the tripod's shield. You can't use this cover to Hide or [Sneak](/action/sneak-player-core), as normal for times when your cover still leaves your position obvious.",
     "data": {
       "level": 5,
       "rarity": "uncommon",
@@ -6073,7 +6082,7 @@
     "systemVersion": "1.2.10",
     "name": "Reaper's Grasp",
     "slug": "reaper-s-grasp-guns-and-gears-remastered",
-    "descr": "This *+2 striking arquebus* has an ashwood stock plated with worked silver, featuring a mosaic of agonized skulls carved into the metal.\n\nWhenever the *reaper's grasp* kills a sapient living or undead creature, a portion of that creature's soul is drawn inexorably into the weapon, and another skull is added to the mosaic as if scrawled by an invisible hand, to a maximum of 10 souls. Creatures whose souls are protected by outside forces, such as a lich's soul cage, are immune to this effect, though the process, while painful, does not prevent the soul from going to the afterlife or being resurrected. Keep track of the level of each creature whose souls are stored in the reaper's grasp.\n\n---",
+    "descr": "This *+2 striking arquebus* has an ashwood stock plated with worked silver, featuring a mosaic of agonized skulls carved into the metal.\n\nWhenever the *reaper's grasp* kills a sapient living or undead creature, a portion of that creature's soul is drawn inexorably into the weapon, and another skull is added to the mosaic as if scrawled by an invisible hand, to a maximum of 10 souls. Creatures whose souls are protected by outside forces, such as a [lich's](/creature/lich-monster-core) soul cage, are immune to this effect, though the process, while painful, does not prevent the soul from going to the afterlife or being resurrected. Keep track of the level of each creature whose souls are stored in the reaper's grasp.\n\n---",
     "data": {
       "level": 11,
       "rarity": "unique",
@@ -6333,8 +6342,8 @@
             "manipulate"
           ],
           "name": "Outline",
-          "text": "---\n\n**Effect** If your next Strike from the weapon to which the scope is attached hits a creature, the sound of the impact transforms into light, causing the creature to glow until the end of your next turn. A visible creature can't be [Concealed](/condition/concealed-player-core) while they glow. If a creature is [Invisible](/condition/invisible-player-core), they're concealed while glowing, rather than being undetected. Because the effect requires a solid impact, incorporeal creatures are unaffected unless the bullet can deal force damage or has the effects of the ghost touch property rune.",
-          "effect": "If your next Strike from the weapon to which the scope is attached hits a creature, the sound of the impact transforms into light, causing the creature to glow until the end of your next turn. A visible creature can't be [Concealed](/condition/concealed-player-core) while they glow. If a creature is [Invisible](/condition/invisible-player-core), they're concealed while glowing, rather than being undetected. Because the effect requires a solid impact, incorporeal creatures are unaffected unless the bullet can deal force damage or has the effects of the ghost touch property rune.",
+          "text": "---\n\n**Effect** If your next Strike from the weapon to which the scope is attached hits a creature, the sound of the impact transforms into light, causing the creature to glow until the end of your next turn. A visible creature can't be [Concealed](/condition/concealed-player-core) while they glow. If a creature is [Invisible](/condition/invisible-player-core), they're concealed while glowing, rather than being [undetected](/condition/undetected-player-core). Because the effect requires a solid impact, [incorporeal](/trait/incorporeal) creatures are unaffected unless the bullet can deal force damage or has the effects of the [ghost touch](/item/ghost-touch-gm-core) property rune.",
+          "effect": "If your next Strike from the weapon to which the scope is attached hits a creature, the sound of the impact transforms into light, causing the creature to glow until the end of your next turn. A visible creature can't be [Concealed](/condition/concealed-player-core) while they glow. If a creature is [Invisible](/condition/invisible-player-core), they're concealed while glowing, rather than being [undetected](/condition/undetected-player-core). Because the effect requires a solid impact, [incorporeal](/trait/incorporeal) creatures are unaffected unless the bullet can deal force damage or has the effects of the [ghost touch](/item/ghost-touch-gm-core) property rune.",
           "description": "---"
         }
       ]
@@ -6366,7 +6375,7 @@
     "systemVersion": "1.2.10",
     "name": "Scope of Truth",
     "slug": "scope-of-truth-guns-and-gears-remastered",
-    "descr": "The *scope of truth* is a bit bigger than most to accommodate larger lenses, which have been magically prepared with tiny shards from crystal balls to reveal the truth. The scope grants you a +2 item bonus to Perception checks made to Seek in areas you can see through the scope.",
+    "descr": "The *scope of truth* is a bit bigger than most to accommodate larger lenses, which have been magically prepared with tiny shards from crystal balls to reveal the truth. The scope grants you a +2 item bonus to Perception checks made to [Seek](/action/seek-player-core) in areas you can see through the scope.",
     "data": {
       "level": 13,
       "rarity": "common",
@@ -6390,8 +6399,8 @@
             "manipulate"
           ],
           "name": "Reveal All",
-          "text": "**Frequency** Once per day\n\n---\n\n**Effect** For the next 10 minutes, you can see things through the scope as they actually are. The GM rolls a secret counteract check with a +20 counteract modifier and a counteract rank of 7 against any illusion or polymorph effect in the area, but only for the purpose of determining whether you see through it, not to end the spell or effect. For instance, if the check succeeds against a polymorph spell, you can see the creature's true form, but you don't end the spell.",
-          "effect": "For the next 10 minutes, you can see things through the scope as they actually are. The GM rolls a secret counteract check with a +20 counteract modifier and a counteract rank of 7 against any illusion or polymorph effect in the area, but only for the purpose of determining whether you see through it, not to end the spell or effect. For instance, if the check succeeds against a polymorph spell, you can see the creature's true form, but you don't end the spell.",
+          "text": "**Frequency** Once per day\n\n---\n\n**Effect** For the next 10 minutes, you can see things through the scope as they actually are. The GM rolls a [secret](/trait/secret) counteract check with a +20 counteract modifier and a counteract rank of 7 against any [illusion](/trait/illusion) or polymorph effect in the area, but only for the purpose of determining whether you see through it, not to end the spell or effect. For instance, if the check succeeds against a [polymorph](/trait/polymorph) spell, you can see the creature's true form, but you don't end the spell.",
+          "effect": "For the next 10 minutes, you can see things through the scope as they actually are. The GM rolls a [secret](/trait/secret) counteract check with a +20 counteract modifier and a counteract rank of 7 against any [illusion](/trait/illusion) or polymorph effect in the area, but only for the purpose of determining whether you see through it, not to end the spell or effect. For instance, if the check succeeds against a [polymorph](/trait/polymorph) spell, you can see the creature's true form, but you don't end the spell.",
           "description": "**Frequency** Once per day\n\n---"
         }
       ]
@@ -6423,7 +6432,7 @@
     "systemVersion": "1.2.10",
     "name": "Screech Shooter",
     "slug": "screech-shooter-guns-and-gears-remastered",
-    "descr": "Built from the larynx of a terror shrike, or similar animal that possesses a frightening screech or similar special ability, a *screech shooter* is a special *+1 striking harmona gun* designed to fire terrifying blasts of sound. A *screech shooter* deals sonic damage but can otherwise be used like a normal harmona gun.\n\n---",
+    "descr": "Built from the larynx of a [terror shrike](/creature/terror-shrike-monster-core-2), or similar animal that possesses a frightening screech or similar special ability, a *screech shooter* is a special *+1 striking harmona gun* designed to fire terrifying blasts of sound. A *screech shooter* deals [sonic](/trait/sonic) damage but can otherwise be used like a normal harmona gun.\n\n---",
     "data": {
       "level": 9,
       "rarity": "uncommon",
@@ -6496,7 +6505,7 @@
     "systemVersion": "1.2.10",
     "name": "Screech Shooter (Greater)",
     "slug": "screech-shooter-greater-guns-and-gears-remastered",
-    "descr": "Built from the larynx of a terror shrike, or similar animal that possesses a frightening screech or similar special ability, a *greater screech shooter* is a special *+2 greater striking harmona gun* designed to fire terrifying blasts of sound. A *screech shooter* deals sonic damage but can otherwise be used like a normal harmona gun.\n\n---",
+    "descr": "Built from the larynx of a [terror shrike](/creature/terror-shrike-monster-core-2), or similar animal that possesses a frightening screech or similar special ability, a *greater screech shooter* is a special *+2 greater striking harmona gun* designed to fire terrifying blasts of sound. A *screech shooter* deals [sonic](/trait/sonic) damage but can otherwise be used like a normal harmona gun.\n\n---",
     "data": {
       "level": 13,
       "rarity": "uncommon",
@@ -6568,7 +6577,7 @@
     "systemVersion": "1.2.10",
     "name": "Screech Shooter (Major)",
     "slug": "screech-shooter-major-guns-and-gears-remastered",
-    "descr": "Built from the larynx of a terror shrike, or similar animal that possesses a frightening screech or similar special ability, a *major screech shooter* is a special *+2 greater striking harmona gun* designed to fire terrifying blasts of sound. A *screech shooter* deals sonic damage but can otherwise be used like a normal harmona gun.\n\n---",
+    "descr": "Built from the larynx of a [terror shrike](/creature/terror-shrike-monster-core-2), or similar animal that possesses a frightening screech or similar special ability, a *major screech shooter* is a special *+2 greater striking harmona gun* designed to fire terrifying blasts of sound. A *screech shooter* deals [sonic](/trait/sonic) damage but can otherwise be used like a normal harmona gun.\n\n---",
     "data": {
       "level": 17,
       "rarity": "uncommon",
@@ -6672,7 +6681,7 @@
         "traits": [
           "concentrate"
         ],
-        "text": "**Trigger** You Shield Block a foe's melee attack with the affixed shield."
+        "text": "**Trigger** You [Shield Block](/feat/shield-block-player-core) a foe's melee attack with the affixed shield."
       }
     },
     "attributes": {
@@ -6704,7 +6713,7 @@
     "systemVersion": "1.2.10",
     "name": "Shrapnel Snare",
     "slug": "shrapnel-snare-guns-and-gears-remastered",
-    "descr": "This snare uses tightly wound springs, clockwork, and shrapnel to cause devastating damage. When a creature enters the snare's square, the trap releases, dealing 12d6 piercing damage in a deafening explosion. Everyone in a 10-foot radius of the snare's square must attempt a Reflex DC 31 save.\n\n---\n\n**Critical Success** The creature in unaffected,\n\n**Success** The creature takes half damage and is [Deafened](/condition/deafened-player-core) for 1 round.\n\n**Failure** The creature takes full damage, 2d6 persistent piercing damage, and is Deafened for 1 minute.\n\n**Critical Failure** The creature takes double damage, 4d6 persistent piercing damage, and is Deafened for 1 minute.",
+    "descr": "This snare uses tightly wound springs, clockwork, and shrapnel to cause devastating damage. When a creature enters the snare's square, the trap releases, dealing 12d6 piercing damage in a deafening explosion. Everyone in a 10-foot radius of the snare's square must attempt a Reflex DC 31 save.\n\n---\n\n**Critical Success** The creature in unaffected,\n\n**Success** The creature takes half damage and is [Deafened](/condition/deafened-player-core) for 1 round.\n\n**Failure** The creature takes full damage, 2d6 [persistent piercing damage](/condition/persistent-damage-player-core), and is Deafened for 1 minute.\n\n**Critical Failure** The creature takes double damage, 4d6 persistent piercing damage, and is Deafened for 1 minute.",
     "data": {
       "level": 14,
       "rarity": "uncommon",
@@ -6799,7 +6808,11 @@
         }
       ],
       "activation": {
-        "text": "a (concentrate)\n\n**Requirements** You're an expert in Intimidation and the affixed weapon is loaded."
+        "text": "**Requirements** You're an expert in [Intimidation](/rule/intimidation-skill-player-core) and the affixed weapon is loaded.",
+        "actions": "one",
+        "traits": [
+          "concentrate"
+        ]
       }
     },
     "attributes": {
@@ -6832,7 +6845,7 @@
     "systemVersion": "1.2.10",
     "name": "Silencer",
     "slug": "silencer-guns-and-gears-remastered",
-    "descr": "These small firearm components are capable of muffling most of the weapons' explosive sound when fired. Without a silencer, a firearm's shot makes a loud and distinctive bang, which can easily be heard through doors and thin walls, but firearms equipped with silencers only make a quiet noise when fired. Due to engineering constraints, a silencer can't be attached to any firearm with the scatter trait. Attaching a silencer to a firearm takes 1 minute, and the silencer is consumed the first time a shot is fired through it.",
+    "descr": "These small firearm components are capable of muffling most of the weapons' explosive sound when fired. Without a silencer, a firearm's shot makes a loud and distinctive bang, which can easily be heard through doors and thin walls, but firearms equipped with silencers only make a quiet noise when fired. Due to engineering constraints, a silencer can't be attached to any firearm with the [scatter](/trait/scatter) trait. Attaching a silencer to a firearm takes 1 minute, and the silencer is consumed the first time a shot is fired through it.",
     "data": {
       "level": 0,
       "rarity": "uncommon",
@@ -6966,7 +6979,11 @@
         }
       ],
       "activation": {
-        "text": "a (concentrate)"
+        "text": "",
+        "actions": "one",
+        "traits": [
+          "concentrate"
+        ]
       }
     },
     "attributes": {
@@ -7188,7 +7205,7 @@
     "systemVersion": "1.2.10",
     "name": "Spider Gun",
     "slug": "spider-gun-guns-and-gears-remastered",
-    "descr": "A *spider gun* is a *+1 [striking](/item/striking-gm-core)* weapon. It's a distinct type of martial firearm made from the fangs and spinneret of a Large spider. It deals 1d10 poison damage with a range increment of 30 feet and reload 1. On a critical hit, the venom clings to the target and they take persistent poison damage equal to DC 20) or destroys the webbing.\n\n---",
+    "descr": "A _spider gun_ is a _+1 [striking](/item/striking-gm-core) weapon_. It's a distinct type of martial firearm made from the fangs and spinneret of a Large spider. It deals 1d10 poison damage with a range increment of 30 feet and reload 1. On a critical hit, the venom clings to the target and they take [persistent poison damage](/condition/persistent-damage-player-core) equal to 1d4 + the number of weapon damage dice. A spider gun does not add critical specialization effects. The gun can be activated to fire webbing that hampers other creatures.",
     "data": {
       "level": 6,
       "rarity": "uncommon",
@@ -7212,7 +7229,14 @@
           "slug": "magical"
         }
       ],
-      "craftRequirements": "The initial raw materials for the spider gun must include the fangs and spinneret of a giant spider or other Large spider."
+      "craftRequirements": "The initial raw materials for the spider gun must include the fangs and spinneret of a giant spider or other Large spider.",
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": "**Frequency** once per round\n\n**Effect** You fire a mass of webbing at a square within 30 feet. That square becomes covered in webbing for 1 minute. A square covered with the webbing from a _spider gun_ can be cleared by a single attack or effect that deals at least 5 slashing damage or 1 fire damage. A square has AC 5, and it automatically fails its saving throws. The first time each turn a creature in the webbing begins to use a move action or enters the webbing during a move action, it must attempt an [Athletics](/rule/athletics-skill-player-core) check or Reflex save against DC 20. On a success, it moves normally through the webbing and clears away the webbing from any squares it enters this turn. On a failure, it treats squares of webbing as difficult terrain this turn, and on a critical failure, it's [immobilized](/condition/immobilized-player-core) for 1 round or until it [Escapes](/action/escape-player-core) (DC 20) or destroys the webbing."
+      }
     },
     "attributes": {
       "remaster": true,
@@ -7241,7 +7265,7 @@
     "systemVersion": "1.2.10",
     "name": "Spider Gun (Greater)",
     "slug": "spider-gun-greater-guns-and-gears-remastered",
-    "descr": "A *greater spider gun* is a *+1 [striking](/item/striking-gm-core) weapon*. It's a distinct type of martial firearm made from the fangs and spinneret of a Large spider. It deals 1d10 poison damage with a range increment of 30 feet and reload 1. On a critical hit, the venom clings to the target and they take persistent poison damage equal to DC 25) or destroys the webbing.",
+    "descr": "A _spider gun_ is a _+1 [striking](/item/striking-gm-core) weapon_. It's a distinct type of martial firearm made from the fangs and spinneret of a Large spider. It deals 1d10 poison damage with a range increment of 30 feet and reload 1. On a critical hit, the venom clings to the target and they take [persistent poison damage](/condition/persistent-damage-player-core) equal to 1d4 + the number of weapon damage dice. A spider gun does not add critical specialization effects. The gun can be activated to fire webbing that hampers other creatures.",
     "data": {
       "level": 9,
       "rarity": "uncommon",
@@ -7265,7 +7289,14 @@
           "slug": "magical"
         }
       ],
-      "craftRequirements": "The initial raw materials for the spider gun must include the fangs and spinneret of a giant spider or other Large spider."
+      "craftRequirements": "The initial raw materials for the spider gun must include the fangs and spinneret of a giant spider or other Large spider.",
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": "**Frequency** once per round\n\n**Effect** You fire a mass of webbing at a square within 30 feet. That square becomes covered in webbing for 1 minute. A square covered with the webbing from a _spider gun_ can be cleared by a single attack or effect that deals at least 15 slashing damage or 5 fire damage. A square has AC 5, and it automatically fails its saving throws. The first time each turn a creature in the webbing begins to use a move action or enters the webbing during a move action, it must attempt an [Athletics](/rule/athletics-skill-player-core) check or Reflex save against DC 25. On a success, it moves normally through the webbing and clears away the webbing from any squares it enters this turn. On a failure, it treats squares of webbing as difficult terrain this turn, and on a critical failure, it's [immobilized](/condition/immobilized-player-core) for 1 round or until it [Escapes](/action/escape-player-core) (DC 25) or destroys the webbing."
+      }
     },
     "attributes": {
       "remaster": true,
@@ -7293,7 +7324,7 @@
     "systemVersion": "1.2.10",
     "name": "Spider Gun (Major)",
     "slug": "spider-gun-major-guns-and-gears-remastered",
-    "descr": "A *major* *spider gun* is a *+2 greater [striking](/item/striking-gm-core)* weapon. It's a distinct type of martial firearm made from the fangs and spinneret of a Large spider. It deals 1d10 poison damage with a range increment of 30 feet and reload 1. On a critical hit, the venom clings to the target and they take persistent poison damage equal to DC 34) or destroys the webbing.\n\n---",
+    "descr": "A _spider gun_ is a _+2 greater [striking](/item/striking-gm-core) weapon_. It's a distinct type of martial firearm made from the fangs and spinneret of a Large spider. It deals 1d10 poison damage with a range increment of 30 feet and reload 1. On a critical hit, the venom clings to the target and they take [persistent poison damage](/condition/persistent-damage-player-core) equal to 1d4 + the number of weapon damage dice. A spider gun does not add critical specialization effects. The gun can be activated to fire webbing that hampers other creatures.",
     "data": {
       "level": 15,
       "rarity": "uncommon",
@@ -7317,7 +7348,14 @@
           "slug": "magical"
         }
       ],
-      "craftRequirements": "The initial raw materials for the spider gun must include the fangs and spinneret of a giant spider or other Large spider."
+      "craftRequirements": "The initial raw materials for the spider gun must include the fangs and spinneret of a giant spider or other Large spider.",
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": "**Frequency** once per round\n\n**Effect** You fire a mass of webbing at a square within 30 feet. That square becomes covered in webbing for 1 minute. A square covered with the webbing from a _spider gun_ can be cleared by a single attack or effect that deals at least 25 slashing damage or 15 fire damage. A square has AC 5, and it automatically fails its saving throws. The first time each turn a creature in the webbing begins to use a move action or enters the webbing during a move action, it must attempt an [Athletics](/rule/athletics-skill-player-core) check or Reflex save against DC 34. On a success, it moves normally through the webbing and clears away the webbing from any squares it enters this turn. On a failure, it treats squares of webbing as difficult terrain this turn, and on a critical failure, it's [immobilized](/condition/immobilized-player-core) for 1 round or until it [Escapes](/action/escape-player-core) (DC 34) or destroys the webbing."
+      }
     },
     "attributes": {
       "remaster": true,
@@ -7345,7 +7383,7 @@
     "systemVersion": "1.2.10",
     "name": "Spike Launcher",
     "slug": "spike-launcher-guns-and-gears-remastered",
-    "descr": "Built from the spiked tail of a manticore, a *spike launcher* is designed to launch large, spear-like projectiles. A *spike launcher* is a *+1 [striking](/item/striking-gm-core)* weapon. It's a distinct type of martial firearm that deals 1d8 piercing damage. It has the backstabber, fatal aim d12, and [kickback](/trait/kickback) traits with a range increment of 120 feet and reload 2. It uses the critical specialization of the bow weapon group, rather than the firearm critical specialization.\n\n---",
+    "descr": "Built from the spiked tail of a manticore, a *spike launcher* is designed to launch large, spear-like projectiles. A *spike launcher* is a *+1 [striking](/item/striking-gm-core)* weapon. It's a distinct type of martial firearm that deals 1d8 piercing damage. It has the [backstabber](/trait/backstabber), [fatal aim d12](/trait/fatal-aim), and [kickback](/trait/kickback) traits with a range increment of 120 feet and reload 2. It uses the critical specialization of the bow weapon group, rather than the firearm critical specialization.\n\n---",
     "data": {
       "level": 6,
       "rarity": "uncommon",
@@ -7422,7 +7460,7 @@
     "systemVersion": "1.2.10",
     "name": "Spirit Snare",
     "slug": "spirit-snare-guns-and-gears-remastered",
-    "descr": "This complicated snare is affixed with various crystals and coils attached to strange electrical relays, working on the same principles as etheric spirit singers. When an incorporeal creature enters its square, the device lets loose an ectoplasmic web that lashes around the creature's spectral form. The creature must succeed a Reflex DC 26 saving throw or become [Immobilized](/condition/immobilized-player-core) for 1 round. On a critical failure, the creature becomes Immobilized for 1 minute. In either case, the incorporeal creature can attempt to Escape.",
+    "descr": "This complicated snare is affixed with various crystals and coils attached to strange electrical relays, working on the same principles as etheric spirit singers. When an [incorporeal](/trait/incorporeal) creature enters its square, the device lets loose an ectoplasmic web that lashes around the creature's spectral form. The creature must succeed a Reflex DC 26 saving throw or become [Immobilized](/condition/immobilized-player-core) for 1 round. On a critical failure, the creature becomes Immobilized for 1 minute. In either case, the incorporeal creature can attempt to [Escape](/action/escape-player-core).",
     "data": {
       "level": 8,
       "rarity": "rare",
@@ -7491,7 +7529,7 @@
     "systemVersion": "1.2.10",
     "name": "Spirit-Singer",
     "slug": "spirit-singer-guns-and-gears-remastered",
-    "descr": "Etheric spirit-singers create an eerie spectral sound based on the presence of spiritual essence and other ethereal energies. All spirit-singers can be used as musical instruments by manipulating the sensitivity to ethereal energies. However, they have an even greater benefit in areas heavy with spiritual essence. When played in the presence of a significant spiritual disturbance, such as a haunt or an incorporeal undead, a spirit-singer grants you a +1 item bonus to Performance checks. While playing a spirit-singer, you also gain a +1 item bonus to checks to detect a haunt or incorporeal undead, and you can roll a check to notice a haunt even if you aren't actively Searching for it, due to the distortions of the spirit-singer's music. A haunt or incorporeal undead that is intelligent enough to notice the effects it is having on the spirit-singer's music and that can't otherwise communicate with the living might choose to use the spirit-singer to do so if it wishes. For instance, it could try to guide the spirit-singer player towards a location by creating distortions in that direction or, if it understands language, it could try to answer questions by creating one distortion for yes and two distortions for no. Unless stated otherwise in its usage entry, a spirit-singer functions like a heavy musical instrument; rather than carrying it, the musician places the spirit-singer in a particular position and uses both hands to play.",
+    "descr": "Etheric spirit-singers create an eerie spectral sound based on the presence of spiritual essence and other ethereal energies. All spirit-singers can be used as musical instruments by manipulating the sensitivity to ethereal energies. However, they have an even greater benefit in areas heavy with spiritual essence. When played in the presence of a significant spiritual disturbance, such as a [haunt](/trait/haunt) or an [incorporeal](/trait/incorporeal) [undead](/trait/undead), a spirit-singer grants you a +1 item bonus to [Performance](/rule/performance-skill-player-core) checks. While playing a spirit-singer, you also gain a +1 item bonus to checks to detect a haunt or incorporeal undead, and you can roll a check to notice a haunt even if you aren't actively [Searching](/action/search-player-core) for it, due to the distortions of the spirit-singer's music. A haunt or incorporeal undead that is intelligent enough to notice the effects it is having on the spirit-singer's music and that can't otherwise communicate with the living might choose to use the spirit-singer to do so if it wishes. For instance, it could try to guide the spirit-singer player towards a location by creating distortions in that direction or, if it understands language, it could try to answer questions by creating one distortion for yes and two distortions for no. Unless stated otherwise in its usage entry, a spirit-singer functions like a heavy musical instrument; rather than carrying it, the musician places the spirit-singer in a particular position and uses both hands to play.",
     "data": {
       "level": 5,
       "rarity": "rare",
@@ -7528,7 +7566,7 @@
     "systemVersion": "1.2.10",
     "name": "Spirit-Singer (Handheld)",
     "slug": "spirit-singer-handheld-guns-and-gears-remastered",
-    "descr": "Etheric spirit-singers create an eerie spectral sound based on the presence of spiritual essence and other ethereal energies. All spirit-singers can be used as musical instruments by manipulating the sensitivity to ethereal energies. However, they have an even greater benefit in areas heavy with spiritual essence. When played in the presence of a significant spiritual disturbance, such as a haunt or an incorporeal undead, a spirit-singer grants you a +1 item bonus to Performance checks. While playing a spirit-singer, you also gain a +1 item bonus to checks to detect a haunt or incorporeal undead, and you can roll a check to notice a haunt even if you aren't actively Searching for it, due to the distortions of the spirit-singer's music. A haunt or incorporeal undead that is intelligent enough to notice the effects it is having on the spirit-singer's music and that can't otherwise communicate with the living might choose to use the spirit-singer to do so if it wishes. For instance, it could try to guide the spirit-singer player towards a location by creating distortions in that direction or, if it understands language, it could try to answer questions by creating one distortion for yes and two distortions for no. Unless stated otherwise in its usage entry, a spirit-singer functions like a heavy musical instrument; rather than carrying it, the musician places the spirit-singer in a particular position and uses both hands to play.",
+    "descr": "Etheric spirit-singers create an eerie spectral sound based on the presence of spiritual essence and other ethereal energies. All spirit-singers can be used as musical instruments by manipulating the sensitivity to ethereal energies. However, they have an even greater benefit in areas heavy with spiritual essence. When played in the presence of a significant spiritual disturbance, such as a [haunt](/trait/haunt) or an [incorporeal](/trait/incorporeal) [undead](/trait/undead), a spirit-singer grants you a +1 item bonus to [Performance](/rule/performance-skill-player-core) checks. While playing a spirit-singer, you also gain a +1 item bonus to checks to detect a haunt or incorporeal undead, and you can roll a check to notice a haunt even if you aren't actively [Searching](/action/search-player-core) for it, due to the distortions of the spirit-singer's music. A haunt or incorporeal undead that is intelligent enough to notice the effects it is having on the spirit-singer's music and that can't otherwise communicate with the living might choose to use the spirit-singer to do so if it wishes. For instance, it could try to guide the spirit-singer player towards a location by creating distortions in that direction or, if it understands language, it could try to answer questions by creating one distortion for yes and two distortions for no. Unless stated otherwise in its usage entry, a spirit-singer functions like a heavy musical instrument; rather than carrying it, the musician places the spirit-singer in a particular position and uses both hands to play.",
     "data": {
       "level": 6,
       "rarity": "rare",
@@ -7564,7 +7602,7 @@
     "systemVersion": "1.2.10",
     "name": "Spirit-Singer (Incredible Handheld)",
     "slug": "spirit-singer-incredible-handheld-guns-and-gears-remastered",
-    "descr": "Etheric spirit-singers create an eerie spectral sound based on the presence of spiritual essence and other ethereal energies. All spirit-singers can be used as musical instruments by manipulating the sensitivity to ethereal energies. However, they have an even greater benefit in areas heavy with spiritual essence. When played in the presence of a significant spiritual disturbance, such as a haunt or an incorporeal undead, a spirit-singer grants you a +2 item bonus to Performance checks. While playing a spirit-singer, you also gain a +2 item bonus to checks to detect a haunt or incorporeal undead, and you can roll a check to notice a haunt even if you aren't actively Searching for it, due to the distortions of the spirit-singer's music. A haunt or incorporeal undead that is intelligent enough to notice the effects it is having on the spirit-singer's music and that can't otherwise communicate with the living might choose to use the spirit-singer to do so if it wishes. For instance, it could try to guide the spirit-singer player towards a location by creating distortions in that direction or, if it understands language, it could try to answer questions by creating one distortion for yes and two distortions for no. Unless stated otherwise in its usage entry, a spirit-singer functions like a heavy musical instrument; rather than carrying it, the musician places the spirit-singer in a particular position and uses both hands to play.\n\nThis spirit-singer is fine-tuned to the point that you can analyze its song more intricately. While playing the spirit-singer, you can notice haunts that normally require you to have a master proficiency in Perception to detect.\n\nThis spirit-singer functions just like an incredible spirit-singer, except for its Usage and Bulk.",
+    "descr": "Etheric spirit-singers create an eerie spectral sound based on the presence of spiritual essence and other ethereal energies. All spirit-singers can be used as musical instruments by manipulating the sensitivity to ethereal energies. However, they have an even greater benefit in areas heavy with spiritual essence. When played in the presence of a significant spiritual disturbance, such as a [haunt](/trait/haunt) or an [incorporeal](/trait/incorporeal) [undead](/trait/undead), a spirit-singer grants you a +2 item bonus to [Performance](/rule/performance-skill-player-core) checks. While playing a spirit-singer, you also gain a +2 item bonus to checks to detect a haunt or incorporeal undead, and you can roll a check to notice a haunt even if you aren't actively [Searching](/action/search-player-core) for it, due to the distortions of the spirit-singer's music. A haunt or incorporeal undead that is intelligent enough to notice the effects it is having on the spirit-singer's music and that can't otherwise communicate with the living might choose to use the spirit-singer to do so if it wishes. For instance, it could try to guide the spirit-singer player towards a location by creating distortions in that direction or, if it understands language, it could try to answer questions by creating one distortion for yes and two distortions for no. Unless stated otherwise in its usage entry, a spirit-singer functions like a heavy musical instrument; rather than carrying it, the musician places the spirit-singer in a particular position and uses both hands to play.\n\nThis spirit-singer is fine-tuned to the point that you can analyze its song more intricately. While playing the spirit-singer, you can notice haunts that normally require you to have a master proficiency in Perception to detect.\n\nThis spirit-singer functions just like an incredible spirit-singer, except for its Usage and Bulk.",
     "data": {
       "level": 12,
       "rarity": "rare",
@@ -7600,7 +7638,7 @@
     "systemVersion": "1.2.10",
     "name": "Spirit-Singer (Incredible)",
     "slug": "spirit-singer-incredible-guns-and-gears-remastered",
-    "descr": "Etheric spirit-singers create an eerie spectral sound based on the presence of spiritual essence and other ethereal energies. All spirit-singers can be used as musical instruments by manipulating the sensitivity to ethereal energies. However, they have an even greater benefit in areas heavy with spiritual essence. When played in the presence of a significant spiritual disturbance, such as a haunt or an incorporeal undead, a spirit-singer grants you a +2 item bonus to Performance checks. While playing a spirit-singer, you also gain a +2 item bonus to checks to detect a haunt or incorporeal undead, and you can roll a check to notice a haunt even if you aren't actively Searching for it, due to the distortions of the spirit-singer's music. A haunt or incorporeal undead that is intelligent enough to notice the effects it is having on the spirit-singer's music and that can't otherwise communicate with the living might choose to use the spirit-singer to do so if it wishes. For instance, it could try to guide the spirit-singer player towards a location by creating distortions in that direction or, if it understands language, it could try to answer questions by creating one distortion for yes and two distortions for no. Unless stated otherwise in its usage entry, a spirit-singer functions like a heavy musical instrument; rather than carrying it, the musician places the spirit-singer in a particular position and uses both hands to play.\n\nThis spirit-singer is fine-tuned to the point that you can analyze its song more intricately. While playing the spirit-singer, you can notice haunts that normally require you to have a master proficiency in Perception to detect.",
+    "descr": "Etheric spirit-singers create an eerie spectral sound based on the presence of spiritual essence and other ethereal energies. All spirit-singers can be used as musical instruments by manipulating the sensitivity to ethereal energies. However, they have an even greater benefit in areas heavy with spiritual essence. When played in the presence of a significant spiritual disturbance, such as a [haunt](/trait/haunt) or an [incorporeal](/trait/incorporeal) [undead](/trait/undead), a spirit-singer grants you a +2 item bonus to [Performance](/rule/performance-skill-player-core) checks. While playing a spirit-singer, you also gain a +2 item bonus to checks to detect a haunt or incorporeal undead, and you can roll a check to notice a haunt even if you aren't actively [Searching](/action/search-player-core) for it, due to the distortions of the spirit-singer's music. A haunt or incorporeal undead that is intelligent enough to notice the effects it is having on the spirit-singer's music and that can't otherwise communicate with the living might choose to use the spirit-singer to do so if it wishes. For instance, it could try to guide the spirit-singer player towards a location by creating distortions in that direction or, if it understands language, it could try to answer questions by creating one distortion for yes and two distortions for no. Unless stated otherwise in its usage entry, a spirit-singer functions like a heavy musical instrument; rather than carrying it, the musician places the spirit-singer in a particular position and uses both hands to play.\n\nThis spirit-singer is fine-tuned to the point that you can analyze its song more intricately. While playing the spirit-singer, you can notice haunts that normally require you to have a master proficiency in Perception to detect.",
     "data": {
       "level": 11,
       "rarity": "rare",
@@ -7751,7 +7789,7 @@
     "systemVersion": "1.2.10",
     "name": "Stepping Stone Shot",
     "slug": "stepping-stone-shot-guns-and-gears-remastered",
-    "descr": "**Ammunition** round\n\n---\n\nA series of small stone discs pressed into a single round make up this ammunition. When you fire an activated stepping stone shot, whether you hit or miss your target, the shot creates a series of supports in a line that creatures can walk on as if solid ground. The line can ascend or descend at a 45-degree angle. The discs support any amount of weight, but don't otherwise pose any sort of obstacle; creatures and attacks can move through them if they wish. They crumble to dust if anything attempts to move or otherwise manipulate them. A creature can use a two-action activity, which has the [manipulate](/trait/manipulate) trait, to Stride up to its speed on the stones while causing them to crumble behind it. This ammunition does not work in firearms with the scatter trait. The maximum length of the line depends on the type of ammunition. However, the line also can't extend beyond the maximum distance for a Strike from your firearm (usually six times the firearm's range increment).\n\nThe stones reach up to 100 feet, and they last up to the end of your next turn if no one collapses them.",
+    "descr": "**Ammunition** round\n\n---\n\nA series of small stone discs pressed into a single round make up this ammunition. When you fire an activated stepping stone shot, whether you hit or miss your target, the shot creates a series of supports in a line that creatures can walk on as if solid ground. The line can ascend or descend at a 45-degree angle. The discs support any amount of weight, but don't otherwise pose any sort of obstacle; creatures and attacks can move through them if they wish. They crumble to dust if anything attempts to move or otherwise manipulate them. A creature can use a two-action activity, which has the [manipulate](/trait/manipulate) trait, to Stride up to its speed on the stones while causing them to crumble behind it. This ammunition does not work in firearms with the [scatter](/trait/scatter) trait. The maximum length of the line depends on the type of ammunition. However, the line also can't extend beyond the maximum distance for a Strike from your firearm (usually six times the firearm's range increment).\n\nThe stones reach up to 100 feet, and they last up to the end of your next turn if no one collapses them.",
     "data": {
       "level": 7,
       "rarity": "uncommon",
@@ -7810,7 +7848,7 @@
     "systemVersion": "1.2.10",
     "name": "Stepping Stone Shot (Greater)",
     "slug": "stepping-stone-shot-greater-guns-and-gears-remastered",
-    "descr": "**Ammunition** round\n\n---\n\nA series of small stone discs pressed into a single round make up this ammunition. When you fire an activated stepping stone shot, whether you hit or miss your target, the shot creates a series of supports in a line that creatures can walk on as if solid ground. The line can ascend or descend at a 45-degree angle. The discs support any amount of weight, but don't otherwise pose any sort of obstacle; creatures and attacks can move through them if they wish. They crumble to dust if anything attempts to move or otherwise manipulate them. A creature can use a two-action activity, which has the [manipulate](/trait/manipulate) trait, to Stride up to its speed on the stones while causing them to crumble behind it. This ammunition does not work in firearms with the scatter trait. The maximum length of the line depends on the type of ammunition. However, the line also can't extend beyond the maximum distance for a Strike from your firearm (usually six times the firearm's range increment).\n\nThe stones reach up to 250 feet, and they last up to 1 minute if no one collapses them.",
+    "descr": "**Ammunition** round\n\n---\n\nA series of small stone discs pressed into a single round make up this ammunition. When you fire an activated stepping stone shot, whether you hit or miss your target, the shot creates a series of supports in a line that creatures can walk on as if solid ground. The line can ascend or descend at a 45-degree angle. The discs support any amount of weight, but don't otherwise pose any sort of obstacle; creatures and attacks can move through them if they wish. They crumble to dust if anything attempts to move or otherwise manipulate them. A creature can use a two-action activity, which has the [manipulate](/trait/manipulate) trait, to Stride up to its speed on the stones while causing them to crumble behind it. This ammunition does not work in firearms with the [scatter](/trait/scatter) trait. The maximum length of the line depends on the type of ammunition. However, the line also can't extend beyond the maximum distance for a Strike from your firearm (usually six times the firearm's range increment).\n\nThe stones reach up to 250 feet, and they last up to 1 minute if no one collapses them.",
     "data": {
       "level": 10,
       "rarity": "uncommon",
@@ -7898,8 +7936,8 @@
             "manipulate"
           ],
           "name": "Electroball",
-          "text": "**Frequency** once per hour\n\n**Effect** You create a ball of electricity around the chair, surrounding it in a damaging aura of electricity and using electromagnetism to briefly levitate. For 1 minute, you gain a fly Speed equal to your Speed and adjacent creatures that hit you with a melee attack, as well as creatures that touch or hit you with an unarmed attack, take 2d6 electricity damage each time. As normal, this applies to creatures who choose to touch you, not when you touch or attack another creature.\n\n[Effect: Storm Chair](/condition/effect-storm-chair-guns-and-gears-remastered)\n\n---",
-          "effect": "You create a ball of electricity around the chair, surrounding it in a damaging aura of electricity and using electromagnetism to briefly levitate. For 1 minute, you gain a fly Speed equal to your Speed and adjacent creatures that hit you with a melee attack, as well as creatures that touch or hit you with an unarmed attack, take 2d6 electricity damage each time. As normal, this applies to creatures who choose to touch you, not when you touch or attack another creature.\n\n[Effect: Storm Chair](/condition/effect-storm-chair-guns-and-gears-remastered)\n\n---",
+          "text": "**Frequency** once per hour\n\n**Effect** You create a ball of electricity around the chair, surrounding it in a damaging aura of electricity and using electromagnetism to briefly levitate. For 1 minute, you gain a fly Speed equal to your Speed and adjacent creatures that hit you with a melee attack, as well as creatures that touch or hit you with an [unarmed](/trait/unarmed) attack, take 2d6 electricity damage each time. As normal, this applies to creatures who choose to touch you, not when you touch or attack another creature.\n\n[Effect: Storm Chair](/condition/effect-storm-chair-guns-and-gears-remastered)\n\n---",
+          "effect": "You create a ball of electricity around the chair, surrounding it in a damaging aura of electricity and using electromagnetism to briefly levitate. For 1 minute, you gain a fly Speed equal to your Speed and adjacent creatures that hit you with a melee attack, as well as creatures that touch or hit you with an [unarmed](/trait/unarmed) attack, take 2d6 electricity damage each time. As normal, this applies to creatures who choose to touch you, not when you touch or attack another creature.\n\n[Effect: Storm Chair](/condition/effect-storm-chair-guns-and-gears-remastered)\n\n---",
           "description": "**Frequency** once per hour"
         },
         {
@@ -7909,8 +7947,8 @@
             "manipulate"
           ],
           "name": "Ride the Lightning",
-          "text": "**Frequency** once per day\n\n**Effect** You release the majority of the stored up energy from your *storm chair*, devastating foes in a chain of electricity. This has the effects of Chain Lightning with a DC of 31 (basic Reflex DC 31).",
-          "effect": "You release the majority of the stored up energy from your *storm chair*, devastating foes in a chain of electricity. This has the effects of Chain Lightning with a DC of 31 (basic Reflex DC 31).",
+          "text": "**Frequency** once per day\n\n**Effect** You release the majority of the stored up energy from your *storm chair*, devastating foes in a chain of electricity. This has the effects of [Chain Lightning](/spell/chain-lightning-player-core) with a DC of 31 (basic Reflex DC 31).",
+          "effect": "You release the majority of the stored up energy from your *storm chair*, devastating foes in a chain of electricity. This has the effects of [Chain Lightning](/spell/chain-lightning-player-core) with a DC of 31 (basic Reflex DC 31).",
           "description": "**Frequency** once per day"
         }
       ]
@@ -7987,7 +8025,7 @@
     "systemVersion": "1.2.10",
     "name": "Tentacle Cannon",
     "slug": "tentacle-cannon-guns-and-gears-remastered",
-    "descr": "A *tentacle cannon* is a *+1 [striking](/item/striking-gm-core)* weapon, built using components from squids, krakens, and sometimes even stranger tentacled creatures like alghollthu. It's a distinct type of martial firearm that deals 1d8 piercing damage. It has the capacity 5, concussive, and [fatal d12](/trait/fatal) traits, a range increment of 30 feet, and reload 2. The weapon itself resembles a five-barreled handheld cannon with each barrel made from a hollowed out tentacle.\n\n---",
+    "descr": "A *tentacle cannon* is a *+1 [striking](/item/striking-gm-core)* weapon, built using components from squids, krakens, and sometimes even stranger tentacled creatures like [alghollthu](/language/alghollthu). It's a distinct type of martial firearm that deals 1d8 piercing damage. It has the [capacity 5](/trait/capacity), [concussive](/trait/concussive), and [fatal d12](/trait/fatal) traits, a range increment of 30 feet, and reload 2. The weapon itself resembles a five-barreled handheld cannon with each barrel made from a hollowed out tentacle.\n\n---",
     "data": {
       "level": 7,
       "rarity": "uncommon",
@@ -8040,8 +8078,8 @@
         {
           "actions": "one",
           "name": "Unrelenting Grasp",
-          "text": "Interact\n\n**Requirements** The tentacle cannon has a creature [Grabbed](/condition/grabbed-player-core)\n\n**Effect** You continue to keep the tentacle cannon's hold on one creature it has grabbed. Attempt another check to Grapple the creature with a +13 bonus.\n\n---",
-          "effect": "You continue to keep the tentacle cannon's hold on one creature it has grabbed. Attempt another check to Grapple the creature with a +13 bonus.\n\n---",
+          "text": "Interact\n\n**Requirements** The tentacle cannon has a creature [Grabbed](/condition/grabbed-player-core)\n\n**Effect** You continue to keep the tentacle cannon's hold on one creature it has grabbed. Attempt another check to [Grapple](/action/grapple-player-core) the creature with a +13 bonus.\n\n---",
+          "effect": "You continue to keep the tentacle cannon's hold on one creature it has grabbed. Attempt another check to [Grapple](/action/grapple-player-core) the creature with a +13 bonus.\n\n---",
           "description": "Interact\n\n**Requirements** The tentacle cannon has a creature [Grabbed](/condition/grabbed-player-core)"
         },
         {
@@ -8084,7 +8122,7 @@
     "systemVersion": "1.2.10",
     "name": "Tentacle Cannon (Greater)",
     "slug": "tentacle-cannon-greater-guns-and-gears-remastered",
-    "descr": "A *greater tentacle cannon* is a *+2 greater [striking](/item/striking-gm-core)* weapon, built using components from squids, krakens, and sometimes even stranger tentacled creatures like alghollthu. It's a distinct type of martial firearm that deals 1d8 piercing damage. It has the capacity 5, concussive, and [fatal d12](/trait/fatal) traits, a range increment of 30 feet, and reload 2. The weapon itself resembles a five-barreled handheld cannon with each barrel made from a hollowed out tentacle.\n\n---",
+    "descr": "A *greater tentacle cannon* is a *+2 greater [striking](/item/striking-gm-core)* weapon, built using components from squids, krakens, and sometimes even stranger tentacled creatures like [alghollthu](/language/alghollthu). It's a distinct type of martial firearm that deals 1d8 piercing damage. It has the [capacity 5](/trait/capacity), [concussive](/trait/concussive), and [fatal d12](/trait/fatal) traits, a range increment of 30 feet, and reload 2. The weapon itself resembles a five-barreled handheld cannon with each barrel made from a hollowed out tentacle.\n\n---",
     "data": {
       "level": 13,
       "rarity": "uncommon",
@@ -8137,8 +8175,8 @@
         {
           "actions": "one",
           "name": "Unrelenting Grasp",
-          "text": "Interact\n\n**Requirements** The tentacle cannon has a creature [Grabbed](/condition/grabbed-player-core)\n\n**Effect** You continue to keep the tentacle cannon's hold on one creature it has grabbed. Attempt another check to Grapple the creature with a +20 bonus.\n\n---",
-          "effect": "You continue to keep the tentacle cannon's hold on one creature it has grabbed. Attempt another check to Grapple the creature with a +20 bonus.\n\n---",
+          "text": "Interact\n\n**Requirements** The tentacle cannon has a creature [Grabbed](/condition/grabbed-player-core)\n\n**Effect** You continue to keep the tentacle cannon's hold on one creature it has grabbed. Attempt another check to [Grapple](/action/grapple-player-core) the creature with a +20 bonus.\n\n---",
+          "effect": "You continue to keep the tentacle cannon's hold on one creature it has grabbed. Attempt another check to [Grapple](/action/grapple-player-core) the creature with a +20 bonus.\n\n---",
           "description": "Interact\n\n**Requirements** The tentacle cannon has a creature [Grabbed](/condition/grabbed-player-core)"
         },
         {
@@ -8180,7 +8218,7 @@
     "systemVersion": "1.2.10",
     "name": "Tentacle Cannon (Major)",
     "slug": "tentacle-cannon-major-guns-and-gears-remastered",
-    "descr": "A *major tentacle cannon* is a *+3 greater [striking](/item/striking-gm-core)* weapon, built using components from squids, krakens, and sometimes even stranger tentacled creatures like alghollthu. It's a distinct type of martial firearm that deals 1d8 piercing damage. It has the capacity 5, concussive, and [fatal d12](/trait/fatal) traits, a range increment of 30 feet, and reload 2. The weapon itself resembles a five-barreled handheld cannon with each barrel made from a hollowed out tentacle.\n\n---",
+    "descr": "A *major tentacle cannon* is a *+3 greater [striking](/item/striking-gm-core)* weapon, built using components from squids, krakens, and sometimes even stranger tentacled creatures like [alghollthu](/language/alghollthu). It's a distinct type of martial firearm that deals 1d8 piercing damage. It has the [capacity 5](/trait/capacity), [concussive](/trait/concussive), and [fatal d12](/trait/fatal) traits, a range increment of 30 feet, and reload 2. The weapon itself resembles a five-barreled handheld cannon with each barrel made from a hollowed out tentacle.\n\n---",
     "data": {
       "level": 17,
       "rarity": "uncommon",
@@ -8233,8 +8271,8 @@
         {
           "actions": "one",
           "name": "Unrelenting Grasp",
-          "text": "Interact\n\n**Requirements** The tentacle cannon has a creature [Grabbed](/condition/grabbed-player-core)\n\n**Effect** You continue to keep the tentacle cannon's hold on one creature it has grabbed. Attempt another check to Grapple the creature with a +27 bonus.\n\n---",
-          "effect": "You continue to keep the tentacle cannon's hold on one creature it has grabbed. Attempt another check to Grapple the creature with a +27 bonus.\n\n---",
+          "text": "Interact\n\n**Requirements** The tentacle cannon has a creature [Grabbed](/condition/grabbed-player-core)\n\n**Effect** You continue to keep the tentacle cannon's hold on one creature it has grabbed. Attempt another check to [Grapple](/action/grapple-player-core) the creature with a +27 bonus.\n\n---",
+          "effect": "You continue to keep the tentacle cannon's hold on one creature it has grabbed. Attempt another check to [Grapple](/action/grapple-player-core) the creature with a +27 bonus.\n\n---",
           "description": "Interact\n\n**Requirements** The tentacle cannon has a creature [Grabbed](/condition/grabbed-player-core)"
         },
         {
@@ -8276,7 +8314,7 @@
     "systemVersion": "1.2.10",
     "name": "Tiger's Claw",
     "slug": "tiger-s-claw-guns-and-gears-remastered",
-    "descr": "This *+2 striking fearsome dueling pistol* is made from fine tigerwood, with the head of a tiger as the muzzle. Beneath the tiger head is a claw shaped bayonet. The flintlock sparks thrown by this weapon take the shape of pouncing tigers and the firearm's report sounds like a tiger's growl. Clever wielders use the firearm's report to panic their prey into mistakes and then pounce for the kill.\n\nThis firearm's bullets deal slashing damage instead of piercing and add an additional 1d6 bleed on a critical hit. This persistent bleed damage causes tiger-claw-shaped wounds to appear on the target.\n\n---",
+    "descr": "This *+2 [striking](/item/striking-gm-core) [fearsome](/item/fearsome-gm-core) dueling pistol* is made from fine tigerwood, with the head of a tiger as the muzzle. Beneath the tiger head is a claw shaped [bayonet](/item/bayonet-guns-and-gears-remastered). The flintlock sparks thrown by this weapon take the shape of pouncing tigers and the firearm's report sounds like a tiger's growl. Clever wielders use the firearm's report to panic their prey into mistakes and then pounce for the kill.\n\nThis firearm's bullets deal slashing damage instead of piercing and add an additional 1d6 bleed on a critical hit. This persistent bleed damage causes tiger-claw-shaped wounds to appear on the target.\n\n---",
     "data": {
       "level": 11,
       "rarity": "rare",
@@ -8364,7 +8402,7 @@
     "systemVersion": "1.2.10",
     "name": "Tripod",
     "slug": "tripod-guns-and-gears-remastered",
-    "descr": "Tripods are designed for use with kickback weapons, as a way for gunslingers with lower strength to accurately use these more powerful weapons by sacrificing mobility instead. They can be set up and attached to a firearm with a single [Interact](/action/interact-player-core) action using one hand, setting the tripod in your square. If the kickback weapon requires two hands, you can change your grip on the weapon as part of this action. While this sturdy piece of engineering is in use, you don't take the -2 penalty for firing a kickback weapon, even if your Strength isn't high enough to avoid the penalty. However, you must retrieve the tripod with a single Interact action before you can move the firearm to a different position. Normally, when you're [Hidden](/condition/hidden-player-core) or [Undetected](/condition/undetected-player-core), you become observed if you do anything except [Hide](/action/hide-player-core), [Sneak](/action/sneak-player-core), or Step. However, deploying or retrieving a tripod with an Interact action doesn't automatically make you observed, so long as you don't set up or remove the tripod when it's in a spot where creatures can see the tripod itself.",
+    "descr": "Tripods are designed for use with [kickback](/trait/kickback) weapons, as a way for gunslingers with lower strength to accurately use these more powerful weapons by sacrificing mobility instead. They can be set up and attached to a firearm with a single [Interact](/action/interact-player-core) action using one hand, setting the tripod in your square. If the kickback weapon requires two hands, you can change your grip on the weapon as part of this action. While this sturdy piece of engineering is in use, you don't take the -2 penalty for firing a kickback weapon, even if your Strength isn't high enough to avoid the penalty. However, you must retrieve the tripod with a single Interact action before you can move the firearm to a different position. Normally, when you're [Hidden](/condition/hidden-player-core) or [Undetected](/condition/undetected-player-core), you become observed if you do anything except [Hide](/action/hide-player-core), [Sneak](/action/sneak-player-core), or Step. However, deploying or retrieving a tripod with an Interact action doesn't automatically make you observed, so long as you don't set up or remove the tripod when it's in a spot where creatures can see the tripod itself.",
     "data": {
       "level": 0,
       "rarity": "uncommon",
@@ -8458,7 +8496,7 @@
     "systemVersion": "1.2.10",
     "name": "Umbrella Injector",
     "slug": "umbrella-injector-guns-and-gears-remastered",
-    "descr": "This umbrella's ferrule is a hollow-tipped blade three to four inches in length and often overlooked as decorative. A receptacle inside the umbrella's shaft can be loaded with a single dose of injury poison and injected into a damaged target with the pull of a sliding trigger. Reinforced ribs enable you to parry and deflect blows with the umbrella's tear-resistant canopy.",
+    "descr": "This umbrella's ferrule is a hollow-tipped blade three to four inches in length and often overlooked as decorative. A receptacle inside the umbrella's shaft can be loaded with a single dose of [injury](/trait/injury) [poison](/trait/poison) and injected into a damaged target with the pull of a sliding trigger. Reinforced ribs enable you to parry and deflect blows with the umbrella's tear-resistant canopy.",
     "data": {
       "level": 0,
       "rarity": "uncommon",
@@ -8570,7 +8608,7 @@
     "systemVersion": "1.2.10",
     "name": "Violet Ray",
     "slug": "violet-ray-guns-and-gears-remastered",
-    "descr": "One of the many wondrous devices brought into the world by technology is the seemingly miraculous violet ray. Physicians claim it anything from headaches to heartburn, or nausea to deafness, all with an easy and painless treatment. The device is a glass vacuum with an insulated handle connected to a small coil. When powered, the glass tube fills with purple light and becomes warm to the touch. Pressing the tube to one's body is said to increase blood flow, eliminate toxins, and many other beneficial effects. A violet ray functions as a Healer'S Toolkit and provides a +2 item bonus to Medicine checks to Administer First Aid, Treat Disease, Treat Poison, or Treat Wounds.\n\n---",
+    "descr": "One of the many wondrous devices brought into the world by technology is the seemingly miraculous violet ray. Physicians claim it anything from headaches to heartburn, or nausea to deafness, all with an easy and painless treatment. The device is a glass vacuum with an insulated handle connected to a small coil. When powered, the glass tube fills with purple light and becomes warm to the touch. Pressing the tube to one's body is said to increase blood flow, eliminate toxins, and many other beneficial effects. A violet ray functions as a Healer'S Toolkit and provides a +2 item bonus to [Medicine](/rule/medicine-skill-player-core) checks to [Administer First Aid](/action/administer-first-aid-player-core), [Treat Disease](/action/treat-disease-player-core), [Treat Poison](/action/treat-poison-player-core), or [Treat Wounds](/action/treat-wounds-player-core).\n\n---",
     "data": {
       "level": 12,
       "rarity": "rare",
@@ -8587,8 +8625,8 @@
             "manipulate"
           ],
           "name": "Electric Love",
-          "text": "**Frequency** once per day\n\n---\n\n**Effect** You apply the violet ray to an adjacent creature and attempt to counteract the Blinded, Clumsy, Confused, Deafened, Drained, Enfeebled, Sickened, or [Stupefied](/condition/stupefied-player-core) condition with a counteract rank of 6 and a counteract modifier of +22, using the source of the condition to determine the condition's counteract rank and DC. If the condition was caused by an ongoing effect and you don't remove that effect, the condition returns after 1 minute. Each use of this ability can only counteract a single condition.",
-          "effect": "You apply the violet ray to an adjacent creature and attempt to counteract the Blinded, Clumsy, Confused, Deafened, Drained, Enfeebled, Sickened, or [Stupefied](/condition/stupefied-player-core) condition with a counteract rank of 6 and a counteract modifier of +22, using the source of the condition to determine the condition's counteract rank and DC. If the condition was caused by an ongoing effect and you don't remove that effect, the condition returns after 1 minute. Each use of this ability can only counteract a single condition.",
+          "text": "**Frequency** once per day\n\n---\n\n**Effect** You apply the violet ray to an adjacent creature and attempt to counteract the [Blinded](/condition/blinded-player-core), [Clumsy](/condition/clumsy-player-core), [Confused](/condition/confused-player-core), [Deafened](/condition/deafened-player-core), [Drained](/condition/drained-player-core), [Enfeebled](/condition/enfeebled-player-core), [Sickened](/condition/sickened-player-core), or [Stupefied](/condition/stupefied-player-core) condition with a counteract rank of 6 and a counteract modifier of +22, using the source of the condition to determine the condition's counteract rank and DC. If the condition was caused by an ongoing effect and you don't remove that effect, the condition returns after 1 minute. Each use of this ability can only counteract a single condition.",
+          "effect": "You apply the violet ray to an adjacent creature and attempt to counteract the [Blinded](/condition/blinded-player-core), [Clumsy](/condition/clumsy-player-core), [Confused](/condition/confused-player-core), [Deafened](/condition/deafened-player-core), [Drained](/condition/drained-player-core), [Enfeebled](/condition/enfeebled-player-core), [Sickened](/condition/sickened-player-core), or [Stupefied](/condition/stupefied-player-core) condition with a counteract rank of 6 and a counteract modifier of +22, using the source of the condition to determine the condition's counteract rank and DC. If the condition was caused by an ongoing effect and you don't remove that effect, the condition returns after 1 minute. Each use of this ability can only counteract a single condition.",
           "description": "**Frequency** once per day\n\n---"
         }
       ]
@@ -8655,7 +8693,7 @@
     "systemVersion": "1.2.10",
     "name": "Wind-up Wings (Flutterback)",
     "slug": "wind-up-wings-flutterback-guns-and-gears-remastered",
-    "descr": "These delicate clockwork wings enable thrown weapons to soar through the air at high speeds, performing turns and other aerial maneuvers mid-flight. Wind-up wings also have different types of special effects depending on the type. Wind-up wings must be attached to a thrown weapon and wound to function. A thrown weapon with an attached set of wind-up wings can't have anything else attached to it, or the wings cease to function. Attaching or detaching a pair of wind-up wings to a thrown weapon requires a repair kit, and the process takes 10 minutes. Winding an attached pair of wind-up wings takes three [Interact](/action/interact-player-core) actions. There are a variety of wind-up wings, with different effects.\n\nWhen you make a thrown Strike with the weapon to which a pair of flutterback wind-up wings are attached, and the wings are wound, the wings fly the weapon back to your hand after the Strike is complete. If your hands are full when the weapon returns, the wings hover in place 3 feet above the ground. At the end of your turn, the wings are wound down; they don't function again until wound. If you aren't holding the weapon when the flutterback wind-up wings become wound down, the weapon falls to the ground.",
+    "descr": "These delicate clockwork wings enable thrown weapons to soar through the air at high speeds, performing turns and other aerial maneuvers mid-flight. Wind-up wings also have different types of special effects depending on the type. Wind-up wings must be attached to a [thrown](/trait/thrown) weapon and wound to function. A thrown weapon with an attached set of wind-up wings can't have anything else attached to it, or the wings cease to function. Attaching or detaching a pair of wind-up wings to a thrown weapon requires a repair kit, and the process takes 10 minutes. Winding an attached pair of wind-up wings takes three [Interact](/action/interact-player-core) actions. There are a variety of wind-up wings, with different effects.\n\nWhen you make a thrown Strike with the weapon to which a pair of flutterback wind-up wings are attached, and the wings are wound, the wings fly the weapon back to your hand after the Strike is complete. If your hands are full when the weapon returns, the wings hover in place 3 feet above the ground. At the end of your turn, the wings are wound down; they don't function again until wound. If you aren't holding the weapon when the flutterback wind-up wings become wound down, the weapon falls to the ground.",
     "data": {
       "level": 3,
       "rarity": "rare",
@@ -8699,7 +8737,7 @@
     "systemVersion": "1.2.10",
     "name": "Wind-up Wings (Homing)",
     "slug": "wind-up-wings-homing-guns-and-gears-remastered",
-    "descr": "These delicate clockwork wings enable thrown weapons to soar through the air at high speeds, performing turns and other aerial maneuvers mid-flight. Wind-up wings also have different types of special effects depending on the type. Wind-up wings must be attached to a thrown weapon and wound to function. A thrown weapon with an attached set of wind-up wings can't have anything else attached to it, or the wings cease to function. Attaching or detaching a pair of wind-up wings to a thrown weapon requires a repair kit, and the process takes 10 minutes. Winding an attached pair of wind-up wings takes three [Interact](/action/interact-player-core) actions. There are a variety of wind-up wings, with different effects.\n\nWhen you make a thrown Strike with the weapon to which a pair of homing wind-up wings are attached, and the wings are wound, the wings seek out your target, flying through cover and avoiding obstacles. You ignore the target's [Concealed](/condition/concealed-player-core) condition and reduce the target's cover by one step (lesser cover to no cover, standard cover to lesser cover, or greater cover to standard cover). After the Strike is complete, the wings are wound down; they don't function again until wound.",
+    "descr": "These delicate clockwork wings enable thrown weapons to soar through the air at high speeds, performing turns and other aerial maneuvers mid-flight. Wind-up wings also have different types of special effects depending on the type. Wind-up wings must be attached to a [thrown](/trait/thrown) weapon and wound to function. A thrown weapon with an attached set of wind-up wings can't have anything else attached to it, or the wings cease to function. Attaching or detaching a pair of wind-up wings to a thrown weapon requires a repair kit, and the process takes 10 minutes. Winding an attached pair of wind-up wings takes three [Interact](/action/interact-player-core) actions. There are a variety of wind-up wings, with different effects.\n\nWhen you make a thrown Strike with the weapon to which a pair of homing wind-up wings are attached, and the wings are wound, the wings seek out your target, flying through cover and avoiding obstacles. You ignore the target's [Concealed](/condition/concealed-player-core) condition and reduce the target's cover by one step (lesser cover to no cover, standard cover to lesser cover, or greater cover to standard cover). After the Strike is complete, the wings are wound down; they don't function again until wound.",
     "data": {
       "level": 12,
       "rarity": "rare",

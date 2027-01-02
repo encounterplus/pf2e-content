@@ -74,7 +74,7 @@
     "systemVersion": "1.2.10",
     "name": "Born of Animal",
     "slug": "born-of-animal-tian-xia-character-guide-heritage-heritage-412",
-    "descr": "You were a simple animal until the sun enlightened you.\n\n- **Humanoid Form** [Animals](/trait/animal) can sense the power of your presence. You gain a +1 circumstance bonus to Intimidation checks against animals and [beasts](/trait/beast) and don't take a penalty for attempting to Intimidate animals or beasts you don't share a language with.\n- **Yaoguai Form** You can dash like an animal. If you have both hands free, you can increase your Speed to 30 feet as you run on all fours.\n\n## Feats that require Born of Animal...\n\n[Crawling Form](/feat/crawling-form-tian-xia-character-guide-feat-feat-6990)",
+    "descr": "You were a simple animal until the sun enlightened you.\n\n- **Humanoid Form** [Animals](/trait/animal) can sense the power of your presence. You gain a +1 circumstance bonus to [Intimidation](/rule/intimidation-skill-player-core) checks against animals and [beasts](/trait/beast) and don't take a penalty for attempting to Intimidate animals or beasts you don't share a language with.\n- **Yaoguai Form** You can dash like an animal. If you have both hands free, you can increase your Speed to 30 feet as you run on all fours.\n\n## Feats that require Born of Animal...\n\n[Crawling Form](/feat/crawling-form-tian-xia-character-guide-feat-feat-6990)",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -108,7 +108,7 @@
     "systemVersion": "1.2.10",
     "name": "Born of Celestial",
     "slug": "born-of-celestial-tian-xia-character-guide-heritage-heritage-413",
-    "descr": "You were once a powerful celestial before an escape or great punishment left you trapped in a mortal shell, with only vague memories and limited power. Due to your residual [divine](/trait/divine) power, the tradition of any spells or magical abilities you gain from a yaoguai heritage or ancestry feat is divine instead of its normal tradition (usually [occult](/trait/occult)).\n\n- **Humanoid Form** Fragments of divine memory still litter your mind. You gain a +1 circumstance bonus to Religion checks.\n- **Yaoguai Form** Celestial power flows through you. Choose one cantrip from the divine spell list. You can cast this spell as an innate divine cantrip at will. A cantrip is heightened to a spell rank equal to half your level rounded up.\n\n## Feats that require Born of Celestial...\n\n[Crawling Form](/feat/crawling-form-tian-xia-character-guide-feat-feat-6990)",
+    "descr": "You were once a powerful celestial before an escape or great punishment left you trapped in a mortal shell, with only vague memories and limited power. Due to your residual [divine](/trait/divine) power, the tradition of any spells or magical abilities you gain from a yaoguai heritage or ancestry feat is divine instead of its normal tradition (usually [occult](/trait/occult)).\n\n- **Humanoid Form** Fragments of divine memory still litter your mind. You gain a +1 circumstance bonus to [Religion](/rule/religion-skill-player-core) checks.\n- **Yaoguai Form** Celestial power flows through you. Choose one cantrip from the divine spell list. You can cast this spell as an innate divine cantrip at will. A cantrip is heightened to a spell rank equal to half your level rounded up.\n\n## Feats that require Born of Celestial...\n\n[Crawling Form](/feat/crawling-form-tian-xia-character-guide-feat-feat-6990)",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -210,7 +210,7 @@
     "systemVersion": "1.2.10",
     "name": "Born of Vegetation",
     "slug": "born-of-vegetation-tian-xia-character-guide-heritage-heritage-416",
-    "descr": "You were a [plant](/trait/plant) or [fungi](/trait/fungus) until the rain gifted you a mind. You gain your choice of the plant or fungus trait.\n\n- **[Humanoid](/trait/humanoid) Form** With fresh vegetation, you can better aid those in need. You gain a +1 circumstance bonus to Medicine checks to [Administer First Aid](/action/administer-first-aid-player-core).\n- **Yaoguai Form** When anyone uses the Medicine skill to Treat your Wounds, add your level to the Hit Points you regain from that treatment. Additionally, the creature attempting the check gains a +1 circumstance bonus if you have the plant trait and are in bright light, or the fungus trait and are in darkness.\n\n## Feats that require Born of Vegetation...\n\n[Immobile Form](/feat/immobile-form-tian-xia-character-guide-feat-feat-6999)",
+    "descr": "You were a [plant](/trait/plant) or [fungi](/trait/fungus) until the rain gifted you a mind. You gain your choice of the plant or fungus trait.\n\n- **[Humanoid](/trait/humanoid) Form** With fresh vegetation, you can better aid those in need. You gain a +1 circumstance bonus to [Medicine](/rule/medicine-skill-player-core) checks to [Administer First Aid](/action/administer-first-aid-player-core).\n- **Yaoguai Form** When anyone uses the Medicine skill to Treat your Wounds, add your level to the Hit Points you regain from that treatment. Additionally, the creature attempting the check gains a +1 circumstance bonus if you have the plant trait and are in bright light, or the fungus trait and are in darkness.\n\n## Feats that require Born of Vegetation...\n\n[Immobile Form](/feat/immobile-form-tian-xia-character-guide-feat-feat-6999)",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -312,7 +312,7 @@
     "systemVersion": "1.2.10",
     "name": "Deny the Firstborn Pursuit",
     "slug": "deny-the-firstborn-pursuit-tian-xia-character-guide-heritage-heritage-406",
-    "descr": "You swore a vow to shelter others. Wise to fey's mind-affecting abilities, your vow grants [mental](/trait/mental) resistance equal to half your level (minimum 1), and a +2 circumstance bonus to Nature checks to [Recall Knowledge](/action/recall-knowledge-player-core) about fey.\n**Additional Edict** confront cruel fey you encounter (as long as you have a reasonable chance of success)",
+    "descr": "You swore a vow to shelter others. Wise to fey's mind-affecting abilities, your vow grants [mental](/trait/mental) resistance equal to half your level (minimum 1), and a +2 circumstance bonus to [Nature](/rule/nature-skill-player-core) checks to [Recall Knowledge](/action/recall-knowledge-player-core) about fey.\n**Additional Edict** confront cruel fey you encounter (as long as you have a reasonable chance of success)",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -516,7 +516,7 @@
     "systemVersion": "1.2.10",
     "name": "Gandharva",
     "slug": "gandharva-tian-xia-character-guide-heritage-heritage-380",
-    "descr": "You're descended from the self-proclaimed musicians, poets, and dancers of the gods, with a body that's part humanoid and part horse or bird. If you gain wings, they come in many different brilliant colors. Due to your celestial connection, the tradition of any spells or magical abilities you gain from a sprite heritage or ancestry feat is [divine](/trait/divine) instead of its normal tradition. You become trained in Performance (or another skill of your choice if you're already trained in Performance), and you can cast [_summon instrument_](/spell/summon-instrument-player-core) as a divine innate cantrip.",
+    "descr": "You're descended from the self-proclaimed musicians, poets, and dancers of the gods, with a body that's part humanoid and part horse or bird. If you gain wings, they come in many different brilliant colors. Due to your celestial connection, the tradition of any spells or magical abilities you gain from a sprite heritage or ancestry feat is [divine](/trait/divine) instead of its normal tradition. You become trained in [Performance](/rule/performance-skill-player-core) (or another skill of your choice if you're already trained in Performance), and you can cast [_summon instrument_](/spell/summon-instrument-player-core) as a divine innate cantrip.",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -584,7 +584,7 @@
     "systemVersion": "1.2.10",
     "name": "Healer Samsaran",
     "slug": "healer-samsaran-tian-xia-character-guide-heritage-heritage-386",
-    "descr": "Your past incarnations had dangerous encounters while traveling, and you frequently have flashbacks to [healing](/trait/healing) wounds. You become trained in Medicine. If you would automatically become trained in Medicine (from your background or class, for example), you instead become trained in a skill of your choice. When you use Medicine to [Treat Wounds](/action/treat-wounds-player-core) on yourself, you can use your special techniques to add your level to the Hit Points you regain from the treatment.",
+    "descr": "Your past incarnations had dangerous encounters while traveling, and you frequently have flashbacks to [healing](/trait/healing) wounds. You become trained in [Medicine](/rule/medicine-skill-player-core). If you would automatically become trained in Medicine (from your background or class, for example), you instead become trained in a skill of your choice. When you use Medicine to [Treat Wounds](/action/treat-wounds-player-core) on yourself, you can use your special techniques to add your level to the Hit Points you regain from the treatment.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -618,7 +618,7 @@
     "systemVersion": "1.2.10",
     "name": "Heavenscribe Kobold",
     "slug": "heavenscribe-kobold-tian-xia-character-guide-heritage-heritage-373",
-    "descr": "Your connection to wise and celestial imperial dragons has led others to seek your advice. You can speak [Draconic](/language/draconic). Whenever you critically fail a Diplomacy check to [Make an Impression](/action/make-an-impression-player-core) or [Request](/action/request-player-core), you get a failure instead.\n\n## Feats that require Heavenscribe Kobold...\n\n[Friend of the Family](/feat/friend-of-the-family-tian-xia-character-guide-feat-feat-6850), [Imperial Dragon Potion](/feat/imperial-dragon-potion-tian-xia-character-guide-feat-feat-6851)",
+    "descr": "Your connection to wise and celestial imperial dragons has led others to seek your advice. You can speak [Draconic](/language/draconic). Whenever you critically fail a [Diplomacy](/rule/diplomacy-skill-player-core) check to [Make an Impression](/action/make-an-impression-player-core) or [Request](/action/request-player-core), you get a failure instead.\n\n## Feats that require Heavenscribe Kobold...\n\n[Friend of the Family](/feat/friend-of-the-family-tian-xia-character-guide-feat-feat-6850), [Imperial Dragon Potion](/feat/imperial-dragon-potion-tian-xia-character-guide-feat-feat-6851)",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -686,7 +686,7 @@
     "systemVersion": "1.2.10",
     "name": "Kanchil",
     "slug": "kanchil-tian-xia-character-guide-heritage-heritage-381",
-    "descr": "You have the head of a mouse deer and hooves instead of feet, with a reputation for being clever and persuasive—able to get yourself out of sticky situations with wordplay and a bit of luck. You become trained in Deception (or another skill if you were already trained in Deception). You gain a +1 circumstance bonus to Deception checks to [Lie](/action/lie-player-core) when specifically attempting to avoid danger or punishment (such as trying to convince a dragon not to eat you), to Deception DCs against [Sense Motive](/action/sense-motive-player-core) checks to uncover such lies, and to initiative rolls when you roll Deception for initiative.",
+    "descr": "You have the head of a mouse deer and hooves instead of feet, with a reputation for being clever and persuasive—able to get yourself out of sticky situations with wordplay and a bit of luck. You become trained in [Deception](/rule/deception-skill-player-core) (or another skill if you were already trained in Deception). You gain a +1 circumstance bonus to Deception checks to [Lie](/action/lie-player-core) when specifically attempting to avoid danger or punishment (such as trying to convince a dragon not to eat you), to Deception DCs against [Sense Motive](/action/sense-motive-player-core) checks to uncover such lies, and to initiative rolls when you roll Deception for initiative.",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -720,7 +720,7 @@
     "systemVersion": "1.2.10",
     "name": "Kijimuna Gnome",
     "slug": "kijimuna-gnome-tian-xia-character-guide-heritage-heritage-372",
-    "descr": "You gain your choice of the following benefits. Once made, this choice can't be changed.\n\n- You can climb any banyan. You gain the [Combat Climber](/feat/combat-climber-player-core) feat, and if you roll a success on the Athletics check to [Climb](/action/climb-player-core), you get a critical success instead.\n- You can catch any fish. You gain a [swim](/action/swim-player-core) Speed of 15 feet.\n\n## Feats that require Kijimuna Gnome...\n\nArboreal Conversationalist, [Briny Beverage](/feat/briny-beverage-tian-xia-character-guide-feat-feat-6844), [Fisheye](/feat/fisheye-tian-xia-character-guide-feat-feat-6843), Kijimuna Whistle, [Scarlet Strands](/feat/scarlet-strands-tian-xia-character-guide-feat-feat-6845)",
+    "descr": "You gain your choice of the following benefits. Once made, this choice can't be changed.\n\n- You can climb any banyan. You gain the [Combat Climber](/feat/combat-climber-player-core) feat, and if you roll a success on the [Athletics](/rule/athletics-skill-player-core) check to [Climb](/action/climb-player-core), you get a critical success instead.\n- You can catch any fish. You gain a [swim](/action/swim-player-core) Speed of 15 feet.\n\n## Feats that require Kijimuna Gnome...\n\nArboreal Conversationalist, [Briny Beverage](/feat/briny-beverage-tian-xia-character-guide-feat-feat-6844), [Fisheye](/feat/fisheye-tian-xia-character-guide-feat-feat-6843), Kijimuna Whistle, [Scarlet Strands](/feat/scarlet-strands-tian-xia-character-guide-feat-feat-6845)",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -890,7 +890,7 @@
     "systemVersion": "1.2.10",
     "name": "New Moon Sarangay",
     "slug": "new-moon-sarangay-tian-xia-character-guide-heritage-heritage-393",
-    "descr": "Some people call you a dwarf sarangay and your kind “hiding ones.” Others whisper you go out with the moon when the moon “goes hunting”—a common folk saying for when the new moon vanishes from the sky. Your elusive ancestors built their lodgings in the shade of bamboo thickets, and your ancestral communities valued caution and independence, passing down the knowledge of walking lightly and moving like smoke through bamboo. Your ancestors had dark brown or gray fur with white markings and a V-shaped pair of flat, triangular horns. Your size is Small instead of Medium. You gain 10 Hit Points from your ancestry instead of 8 and gain a +2 circumstance bonus to Athletics checks to [Shove](/action/shove-player-core).\n\n## Feats that require New Moon Sarangay...\n\n[Smoke Through Bamboo](/feat/smoke-through-bamboo-tian-xia-character-guide-feat-feat-6919)",
+    "descr": "Some people call you a dwarf sarangay and your kind “hiding ones.” Others whisper you go out with the moon when the moon “goes hunting”—a common folk saying for when the new moon vanishes from the sky. Your elusive ancestors built their lodgings in the shade of bamboo thickets, and your ancestral communities valued caution and independence, passing down the knowledge of walking lightly and moving like smoke through bamboo. Your ancestors had dark brown or gray fur with white markings and a V-shaped pair of flat, triangular horns. Your size is Small instead of Medium. You gain 10 Hit Points from your ancestry instead of 8 and gain a +2 circumstance bonus to [Athletics](/rule/athletics-skill-player-core) checks to [Shove](/action/shove-player-core).\n\n## Feats that require New Moon Sarangay...\n\n[Smoke Through Bamboo](/feat/smoke-through-bamboo-tian-xia-character-guide-feat-feat-6919)",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -992,7 +992,7 @@
     "systemVersion": "1.2.10",
     "name": "Peachchild Leshy",
     "slug": "peachchild-leshy-tian-xia-character-guide-heritage-heritage-376",
-    "descr": "Your leshy spirit took hold in a massive peach fruit before your body split forth from it, possibly emulating a past hero who was born in the same manner. You look like a human child, though with a perpetual flush of pink to your complexion and perhaps a few peach leaves growing from your body. The nature spirit inside you puts certain animals at ease. You can ask questions of and receive answers from household animals and livestock, such as dogs or pheasants, as well as use Diplomacy to [Make an Impression](/action/make-an-impression-player-core) on and [Request](/action/request-player-core) things of them. Most domesticated animals have an indifferent or friendly starting attitude toward you and give you time to make your case, though other animals react to you like any other adventurer.\n\n## Feats that require Peachchild Leshy...\n\n[Childlike Plant](/feat/childlike-plant-tian-xia-character-guide-feat-feat-6853)",
+    "descr": "Your leshy spirit took hold in a massive peach fruit before your body split forth from it, possibly emulating a past hero who was born in the same manner. You look like a human child, though with a perpetual flush of pink to your complexion and perhaps a few peach leaves growing from your body. The nature spirit inside you puts certain animals at ease. You can ask questions of and receive answers from household animals and livestock, such as dogs or pheasants, as well as use [Diplomacy](/rule/diplomacy-skill-player-core) to [Make an Impression](/action/make-an-impression-player-core) on and [Request](/action/request-player-core) things of them. Most domesticated animals have an indifferent or friendly starting attitude toward you and give you time to make your case, though other animals react to you like any other adventurer.\n\n## Feats that require Peachchild Leshy...\n\n[Childlike Plant](/feat/childlike-plant-tian-xia-character-guide-feat-feat-6853)",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -1026,7 +1026,7 @@
     "systemVersion": "1.2.10",
     "name": "Respite of a Thousand Roofs",
     "slug": "respite-of-a-thousand-roofs-tian-xia-character-guide-heritage-heritage-411",
-    "descr": "You swore a vow to shelter and feed the poor. Your vow grants you adroitness with carpentry, cook pot, and cloth; you become trained in Crafting and Cooking Lore, and you gain the [Improvise Tool](/feat/improvise-tool-player-core-2) skill feat.\n**Additional Edict** help the impoverished to the extent you're able by repairing their abodes and clothing or by feeding them",
+    "descr": "You swore a vow to shelter and feed the poor. Your vow grants you adroitness with carpentry, cook pot, and cloth; you become trained in [Crafting](/rule/crafting-skill-player-core) and Cooking Lore, and you gain the [Improvise Tool](/feat/improvise-tool-player-core-2) skill feat.\n**Additional Edict** help the impoverished to the extent you're able by repairing their abodes and clothing or by feeding them",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1162,7 +1162,7 @@
     "systemVersion": "1.2.10",
     "name": "Shadow of the Courtier",
     "slug": "shadow-of-the-courtier-tian-xia-character-guide-heritage-heritage-401",
-    "descr": "Your shadow dances alongside you. You gain the [Impressive Performance](/feat/impressive-performance-player-core) skill feat, allowing you to [Make an Impression](/action/make-an-impression-player-core) using Performance instead of Diplomacy. Once per day, if you fail, but not critically fail, a check to Make an Impression, you can play it off as part of a performance, allowing you to reroll the check; this is a [fortune](/trait/fortune) effect.",
+    "descr": "Your shadow dances alongside you. You gain the [Impressive Performance](/feat/impressive-performance-player-core) skill feat, allowing you to [Make an Impression](/action/make-an-impression-player-core) using [Performance](/rule/performance-skill-player-core) instead of [Diplomacy](/rule/diplomacy-skill-player-core). Once per day, if you fail, but not critically fail, a check to Make an Impression, you can play it off as part of a performance, allowing you to reroll the check; this is a [fortune](/trait/fortune) effect.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1230,7 +1230,7 @@
     "systemVersion": "1.2.10",
     "name": "Shadow of the Sailor",
     "slug": "shadow-of-the-sailor-tian-xia-character-guide-heritage-heritage-403",
-    "descr": "Your shadow flits across the surface of the water, and so do you. You can walk on the surface of still water and other non-damaging liquids, moving at half your normal Speed. You can attempt to walk along the surface of flowing water as well, still moving at half Speed, but to do so, you must succeed at an Acrobatics check to [Balance](/action/balance-player-core) using the DC of a [Swim](/action/swim-player-core) check to move through the water; on a failure, you fall into the water. This Acrobatics check doesn't use an action.",
+    "descr": "Your shadow flits across the surface of the water, and so do you. You can walk on the surface of still water and other non-damaging liquids, moving at half your normal Speed. You can attempt to walk along the surface of flowing water as well, still moving at half Speed, but to do so, you must succeed at an [Acrobatics](/rule/acrobatics-skill-player-core) check to [Balance](/action/balance-player-core) using the DC of a [Swim](/action/swim-player-core) check to move through the water; on a failure, you fall into the water. This Acrobatics check doesn't use an action.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1434,7 +1434,7 @@
     "systemVersion": "1.2.10",
     "name": "Waning Moon Sarangay",
     "slug": "waning-moon-sarangay-tian-xia-character-guide-heritage-heritage-394",
-    "descr": "Your ancestors were named for the moon in transition, ever-changing and ephemeral. They're the keepers of secret arts, just as the waning moon hides its face, and their communities were highly regarded for their storytellers, performers, and artists. You lived among your community on the outskirts of forests or rivers, where many answers came as riddles, and you learned to see the world from different perspectives. Your people are often red or fawn colored, with prominent eyes and flat, compact horns. You become trained in your choice of Acrobatics, Crafting, or Performance.\nOnce per day, when you roll a critical failure with the chosen skill, you can reroll the check, taking the new result, even if it's worse. Rerolling in this way is a [fortune](/trait/fortune) effect.",
+    "descr": "Your ancestors were named for the moon in transition, ever-changing and ephemeral. They're the keepers of secret arts, just as the waning moon hides its face, and their communities were highly regarded for their storytellers, performers, and artists. You lived among your community on the outskirts of forests or rivers, where many answers came as riddles, and you learned to see the world from different perspectives. Your people are often red or fawn colored, with prominent eyes and flat, compact horns. You become trained in your choice of [Acrobatics](/rule/acrobatics-skill-player-core), [Crafting](/rule/crafting-skill-player-core), or [Performance](/rule/performance-skill-player-core).\nOnce per day, when you roll a critical failure with the chosen skill, you can reroll the check, taking the new result, even if it's worse. Rerolling in this way is a [fortune](/trait/fortune) effect.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1468,7 +1468,7 @@
     "systemVersion": "1.2.10",
     "name": "Waxing Moon Sarangay",
     "slug": "waxing-moon-sarangay-tian-xia-character-guide-heritage-heritage-395",
-    "descr": "Your ancestors dwelled in the swamps, fens, and flooded forests, where they contended with fierce predators and formed raiding parties to claim scarce resources. Blessed by the growing crescent, you're one of the eviscerators, and you can overcome threats that lurk in murky waters as well as those that hunt on land. You're a powerful swimmer with brown or gray fur and backward- or downward-curving horns. You gain a +2 circumstance bonus to Athletics checks to [Long Jump](/action/long-jump-player-core) or [Swim](/action/swim-player-core).",
+    "descr": "Your ancestors dwelled in the swamps, fens, and flooded forests, where they contended with fierce predators and formed raiding parties to claim scarce resources. Blessed by the growing crescent, you're one of the eviscerators, and you can overcome threats that lurk in murky waters as well as those that hunt on land. You're a powerful swimmer with brown or gray fur and backward- or downward-curving horns. You gain a +2 circumstance bonus to [Athletics](/rule/athletics-skill-player-core) checks to [Long Jump](/action/long-jump-player-core) or [Swim](/action/swim-player-core).",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1502,7 +1502,7 @@
     "systemVersion": "1.2.10",
     "name": "Wilderness Samsaran",
     "slug": "wilderness-samsaran-tian-xia-character-guide-heritage-heritage-390",
-    "descr": "You become trained in Survival. If you would automatically become trained in Survival (from your background or class, for example), you instead become trained in a skill of your choice. You can ignore [difficult terrain](/rule/difficult-terrain-rules-2366) from trees, foliage, and undergrowth.",
+    "descr": "You become trained in [Survival](/rule/survival-skill-player-core). If you would automatically become trained in Survival (from your background or class, for example), you instead become trained in a skill of your choice. You can ignore [difficult terrain](/rule/difficult-terrain-rules-2366) from trees, foliage, and undergrowth.",
     "data": {
       "rarity": "common",
       "traits": [],

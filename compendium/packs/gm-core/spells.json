@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "Hidden Mind",
     "slug": "hidden-mind-gm-core",
-    "descr": "Powerful wards hide a creature from magic that would spy on it or affect its mind. The target gains a +4 status bonus to saves against mental effects. *Hidden mind* attempts to counteract any detection, revelation, and scrying effects as if its spell rank were 1 higher than its actual rank. On a success, the effect functions normally except that it detects nothing about the target and its possessions. For instance, *detect magic* would still detect other magic in the area, but not any magic on the target.\n\nSpell Effect: Hidden Mind",
+    "descr": "Powerful wards hide a creature from magic that would spy on it or affect its mind. The target gains a +4 status bonus to saves against [mental](/trait/mental) effects. *Hidden mind* attempts to counteract any [detection](/trait/detection), [revelation](/trait/revelation), and [scrying](/trait/scrying) effects as if its spell rank were 1 higher than its actual rank. On a success, the effect functions normally except that it detects nothing about the target and its possessions. For instance, *[detect magic](/spell/detect-magic-player-core)* would still detect other magic in the area, but not any magic on the target.\n\nSpell Effect: Hidden Mind",
     "data": {
       "rank": 8,
       "rarity": "uncommon",
@@ -55,7 +55,9 @@
     ],
     "sources": [
       {
-        "name": "GM Core"
+        "name": "Player Core",
+        "page": 335,
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=1556"
       }
     ],
     "modifiers": [],

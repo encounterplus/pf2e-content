@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "Alicorn Hair",
     "slug": "alicorn-hair-howl-of-the-wild",
-    "descr": "---\n\nHair shed from an alicorn's mane glows when it comes into contact with a living creature. A [Stabilize](/spell/stabilize-player-core) spell empowered with an *alicorn hair* allows you to target 1 additional creature.",
+    "descr": "---\n\nHair shed from an [alicorn's](/creature/alicorn-howl-of-the-wild) mane glows when it comes into contact with a living creature. A [Stabilize](/spell/stabilize-player-core) spell empowered with an *alicorn hair* allows you to target 1 additional creature.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -67,7 +67,7 @@
     "systemVersion": "1.2.10",
     "name": "Alicorn Trigger",
     "slug": "alicorn-trigger-howl-of-the-wild",
-    "descr": "This *+2 greater striking jezail* features a preserved alicorn horn mounted underneath the barrel. Such a horn is usually willingly granted by the creature at the end of its natural lifespan, but some wicked gunsmiths acquire the horn through violence.\n\n---",
+    "descr": "This *+2 greater striking jezail* features a preserved [alicorn](/creature/alicorn-howl-of-the-wild) horn mounted underneath the barrel. Such a horn is usually willingly granted by the creature at the end of its natural lifespan, but some wicked gunsmiths acquire the horn through violence.\n\n---",
     "data": {
       "level": 15,
       "rarity": "rare",
@@ -108,8 +108,8 @@
             "manipulate"
           ],
           "name": "Glimmer Beam",
-          "text": "**Frequency** once per day\n\n**Effect** The *alicorn trigger* unleashes a beam of radiant light in a 60-foot line. Creatures in the area of effect take 6d6 fire damage and must attempt a Fortitude DC 33 save.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature takes half damage and is [Dazzled](/condition/dazzled-player-core) 1.\n\n**Failure** The creature takes full damage and is [Blinded](/condition/blinded-player-core) for 1 round.\n\n**Critical Failure** The creature takes double damage and is blinded for 1 minute.\n\n---",
-          "effect": "The *alicorn trigger* unleashes a beam of radiant light in a 60-foot line. Creatures in the area of effect take 6d6 fire damage and must attempt a Fortitude DC 33 save.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature takes half damage and is [Dazzled](/condition/dazzled-player-core) 1.\n\n**Failure** The creature takes full damage and is [Blinded](/condition/blinded-player-core) for 1 round.\n\n**Critical Failure** The creature takes double damage and is blinded for 1 minute.\n\n---",
+          "text": "**Frequency** once per day\n\n**Effect** The *alicorn trigger* unleashes a beam of radiant light in a 60-foot [line](/rule/line-rules-2388). Creatures in the area of effect take 6d6 fire damage and must attempt a Fortitude DC 33 save.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature takes half damage and is [Dazzled](/condition/dazzled-player-core) 1.\n\n**Failure** The creature takes full damage and is [Blinded](/condition/blinded-player-core) for 1 round.\n\n**Critical Failure** The creature takes double damage and is blinded for 1 minute.\n\n---",
+          "effect": "The *alicorn trigger* unleashes a beam of radiant light in a 60-foot [line](/rule/line-rules-2388). Creatures in the area of effect take 6d6 fire damage and must attempt a Fortitude DC 33 save.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature takes half damage and is [Dazzled](/condition/dazzled-player-core) 1.\n\n**Failure** The creature takes full damage and is [Blinded](/condition/blinded-player-core) for 1 round.\n\n**Critical Failure** The creature takes double damage and is blinded for 1 minute.\n\n---",
           "description": "**Frequency** once per day"
         }
       ],
@@ -214,7 +214,7 @@
     "systemVersion": "1.2.10",
     "name": "Amphisbaena Handwraps",
     "slug": "amphisbaena-handwraps-howl-of-the-wild",
-    "descr": "Your hands fit through the venomous mouths of this pair of handwraps made from amphisbaena skin. Your unarmed strikes gain the [versatile P](/trait/versatile) trait. *Amphisbaena handwraps* can have weapon runes etched onto them, similar to [Handwraps Of Mighty Blows](/item/handwraps-of-mighty-blows-gm-core).\n\n---",
+    "descr": "Your hands fit through the venomous mouths of this pair of handwraps made from [amphisbaena](/creature/amphisbaena-monster-core-2) skin. Your unarmed strikes gain the [versatile P](/trait/versatile) trait. *Amphisbaena handwraps* can have weapon runes etched onto them, similar to [Handwraps Of Mighty Blows](/item/handwraps-of-mighty-blows-gm-core).\n\n---",
     "data": {
       "level": 5,
       "rarity": "uncommon",
@@ -248,8 +248,8 @@
             "manipulate"
           ],
           "name": "Twin Venom Strike",
-          "text": "**Frequency** once per hour\n\n**Effect** Make two unarmed Strikes. Both Strikes count toward your multiple attack penalty, but the penalty doesn't increase until after both attacks. Each Strike deals an additional 1d6 poison damage.\n\n---",
-          "effect": "Make two unarmed Strikes. Both Strikes count toward your multiple attack penalty, but the penalty doesn't increase until after both attacks. Each Strike deals an additional 1d6 poison damage.\n\n---",
+          "text": "**Frequency** once per hour\n\n**Effect** Make two unarmed [Strikes](/action/strike-player-core). Both Strikes count toward your [multiple attack penalty](/rule/multiple-attack-penalty-rules-2289), but the penalty doesn't increase until after both attacks. Each Strike deals an additional 1d6 poison damage.\n\n---",
+          "effect": "Make two unarmed [Strikes](/action/strike-player-core). Both Strikes count toward your [multiple attack penalty](/rule/multiple-attack-penalty-rules-2289), but the penalty doesn't increase until after both attacks. Each Strike deals an additional 1d6 poison damage.\n\n---",
           "description": "**Frequency** once per hour"
         }
       ],
@@ -344,7 +344,7 @@
     "systemVersion": "1.2.10",
     "name": "Amulet of the Hellcat",
     "slug": "amulet-of-the-hellcat-howl-of-the-wild",
-    "descr": "This glass amulet is set on a steel backing shaped like a cage and flickers with an eerie crimson glow. Magically sealed within is a portion of a hellcat's ever-burning heart. While wearing the amulet, you gain a +1 item bonus to Stealth checks made while in bright light, and you can cast the [Light](/spell/light-player-core) cantrip emanating from the amulet as an innate divine spell.\n\n---",
+    "descr": "This glass amulet is set on a steel backing shaped like a cage and flickers with an eerie crimson glow. Magically sealed within is a portion of a [hellcat](/creature/hellcat-monster-core-2)'s ever-burning heart. While wearing the amulet, you gain a +1 item bonus to [Stealth](/rule/stealth-skill-player-core) checks made while in [bright light](/rule/bright-light-rules-2402), and you can cast the [Light](/spell/light-player-core) cantrip emanating from the amulet as an innate divine spell.\n\n---",
     "data": {
       "level": 7,
       "rarity": "uncommon",
@@ -374,9 +374,9 @@
             "manipulate"
           ],
           "name": "Invisible Pounce",
-          "text": "**Frequency** once per day\n\n**Requirements** You are in bright light\n\n**Effect** You become [Invisible](/condition/invisible-player-core), Stride up to your speed, and then make a melee Strike at the end of that movement. After making the Strike, you are no longer invisible. If at any point during your Stride, you pass out of bright light, you are no longer invisible and must stop moving. You may make a melee Strike if you have a target within reach.\n\n---",
-          "effect": "You become [Invisible](/condition/invisible-player-core), Stride up to your speed, and then make a melee Strike at the end of that movement. After making the Strike, you are no longer invisible. If at any point during your Stride, you pass out of bright light, you are no longer invisible and must stop moving. You may make a melee Strike if you have a target within reach.\n\n---",
-          "description": "**Frequency** once per day\n\n**Requirements** You are in bright light"
+          "text": "**Frequency** once per day\n\n**Requirements** You are in bright light\n\n**Effect** You become [Invisible](/condition/invisible-player-core), [Stride](/action/stride-player-core) up to your speed, and then make a melee [Strike](/action/strike-player-core) at the end of that movement. After making the Strike, you are no longer invisible. If at any point during your Stride, you pass out of [bright light](/rule/bright-light-rules-2402), you are no longer invisible and must stop moving. You may make a melee Strike if you have a target within reach.\n\n---",
+          "effect": "You become [Invisible](/condition/invisible-player-core), [Stride](/action/stride-player-core) up to your speed, and then make a melee [Strike](/action/strike-player-core) at the end of that movement. After making the Strike, you are no longer invisible. If at any point during your Stride, you pass out of [bright light](/rule/bright-light-rules-2402), you are no longer invisible and must stop moving. You may make a melee Strike if you have a target within reach.\n\n---",
+          "description": "**Frequency** once per day\n\n**Requirements** You are in [bright light](/rule/bright-light-rules-2402)"
         }
       ],
       "craftRequirements": "The initial raw materials must include the heart of a hellcat."
@@ -409,7 +409,7 @@
     "systemVersion": "1.2.10",
     "name": "Animal Blind",
     "slug": "animal-blind-howl-of-the-wild",
-    "descr": "Simple blinds consist of a series of poles with a cloth to cover them. The cloth covering is styled to represent the natural surroundings such as green and brown leaf and wood patterns for forests, or gray rocks for underground environments. This cloth is either sheer enough to be seen through on one side, or sometimes has small slits cut in it, allowing someone behind it to see what is going on outside while remaining [Hidden](/condition/hidden-player-core). While not the most convincing camouflage, it's good enough to fool many animals and creatures with lower intelligence.\n\nAnimal blinds take 1 minute to set up. Up to two Medium creatures or one Large creature may use the blinds at the same time. You can [Take Cover](/action/take-cover-player-core) behind the blind to gain standard cover. If the environment matches the terrain depicted on the blind, your circumstance bonus on Stealth checks to [Hide](/action/hide-player-core) increases to +4.\n\nEffect: Animal Blind",
+    "descr": "Simple blinds consist of a series of poles with a cloth to cover them. The cloth covering is styled to represent the natural surroundings such as green and brown leaf and wood patterns for forests, or gray rocks for underground environments. This cloth is either sheer enough to be seen through on one side, or sometimes has small slits cut in it, allowing someone behind it to see what is going on outside while remaining [Hidden](/condition/hidden-player-core). While not the most convincing camouflage, it's good enough to fool many animals and creatures with lower intelligence.\n\nAnimal blinds take 1 minute to set up. Up to two Medium creatures or one Large creature may use the blinds at the same time. You can [Take Cover](/action/take-cover-player-core) behind the blind to gain standard cover. If the environment matches the terrain depicted on the blind, your circumstance bonus on [Stealth](/rule/stealth-skill-player-core) checks to [Hide](/action/hide-player-core) increases to +4.\n\nEffect: Animal Blind",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -445,7 +445,7 @@
     "systemVersion": "1.2.10",
     "name": "Animal Call",
     "slug": "animal-call-howl-of-the-wild",
-    "descr": "Animal calls are often whistles or similar devices that imitate the calls of animals. Each call is for a specific type of animal, such as a duck or bear. When you use the call, it gives you a +1 item bonus to [Command An Animal](/action/command-an-animal-player-core), provided the animal is of the type as the call. You also do not take a circumstance penalty when attempting to [Demoralize](/action/demoralize-player-core) that animal for not sharing a language.",
+    "descr": "Animal calls are often whistles or similar devices that imitate the calls of [animals](/trait/animal). Each call is for a specific type of animal, such as a duck or bear. When you use the call, it gives you a +1 item bonus to [Command An Animal](/action/command-an-animal-player-core), provided the animal is of the type as the call. You also do not take a circumstance penalty when attempting to [Demoralize](/action/demoralize-player-core) that animal for not sharing a language.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -481,7 +481,7 @@
     "systemVersion": "1.2.10",
     "name": "Animal Pheromones (Greater)",
     "slug": "animal-pheromones-greater-howl-of-the-wild",
-    "descr": "---\n\nThese chemicals convey myriad signals. Many varieties of these alchemical cocktails exist, each tailored for the unique chemistry of a specific type of animal. You can, for example, make wolf pheromones, but not pheromones that affect all animals. The pheromones don't work on creatures that are similar to the specific kind of animal, but aren't actually animals—for example, wolf pheromones don't work on werewolves. When you learn the formula for animal pheromones, you learn the formulas for all common animals. If no animals of a kind are common, you must learn the formula for it separately, and the formula has the same rarity as the least-rare creature of that kind.\n\nYou Activate animal pheromones by rubbing them on yourself or a creature within reach. The pheromones last for 24 hours or until scrubbed clean with 1 minute of work (consisting of multiple [Interact](/action/interact-player-core) actions). During this time, the pheromones exude a subtle aroma in a 15-foot radius that calms and influences the designated animals. A designated animal that ends its turn within the affected area must attempt a Will DC 35 saving throw with the following effects. The animal is then temporarily immune to the pheromones for 24 hours. The effect lasts for the duration of the pheromones, even after the creature leaves the affected area.\n\n---\n\n**Critical Success** The animal is unaffected. It doesn't necessarily become aware of the pheromones, although intelligent animals might become suspicious if they observe others of their kind being affected.\n\n**Success** The animal's attitude toward the affected creature improves by one step. If this improves its attitude to at least indifferent, it can't take hostile actions against the affected creature, though the change in attitude ends as soon as the affected creature takes a hostile action against the animal or its allies.\n\n**Failure** As success, but the attitude increases by two steps.\n\n**Critical Failure** As success, but the attitude increases to helpful.",
+    "descr": "---\n\nThese chemicals convey myriad signals. Many varieties of these alchemical cocktails exist, each tailored for the unique chemistry of a specific type of animal. You can, for example, make wolf pheromones, but not pheromones that affect all animals. The pheromones don't work on creatures that are similar to the specific kind of animal, but aren't actually animals—for example, wolf pheromones don't work on werewolves. When you learn the formula for animal pheromones, you learn the formulas for all common animals. If no animals of a kind are common, you must learn the formula for it separately, and the formula has the same rarity as the least-rare creature of that kind.\n\nYou Activate animal pheromones by rubbing them on yourself or a creature within reach. The pheromones last for 24 hours or until scrubbed clean with 1 minute of work (consisting of multiple [Interact](/action/interact-player-core) actions). During this time, the pheromones exude a subtle aroma in a 15-foot radius that calms and influences the designated animals. A designated animal that ends its turn within the affected area must attempt a Will DC 35 saving throw with the following effects. The animal is then temporarily immune to the pheromones for 24 hours. The effect lasts for the duration of the pheromones, even after the creature leaves the affected area.\n\n---\n\n**Critical Success** The animal is unaffected. It doesn't necessarily become aware of the pheromones, although intelligent animals might become suspicious if they observe others of their kind being affected.\n\n**Success** The animal's attitude toward the affected creature improves by one step. If this improves its attitude to at least [indifferent](/condition/indifferent-player-core), it can't take [hostile actions](/rule/hostile-actions-rules-2251) against the affected creature, though the change in attitude ends as soon as the affected creature takes a hostile action against the animal or its allies.\n\n**Failure** As success, but the attitude increases by two steps.\n\n**Critical Failure** As success, but the attitude increases to [helpful](/condition/helpful-player-core).",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -509,7 +509,7 @@
         }
       ],
       "activation": {
-        "text": "1 minute (Interact)"
+        "text": "1 minute ([Interact](/action/interact-player-core))"
       }
     },
     "attributes": {
@@ -540,7 +540,7 @@
     "systemVersion": "1.2.10",
     "name": "Animal Pheromones (Lesser)",
     "slug": "animal-pheromones-lesser-howl-of-the-wild",
-    "descr": "---\n\nThese chemicals convey myriad signals. Many varieties of these alchemical cocktails exist, each tailored for the unique chemistry of a specific type of animal. You can, for example, make wolf pheromones, but not pheromones that affect all animals. The pheromones don't work on creatures that are similar to the specific kind of animal, but aren't actually animals—for example, wolf pheromones don't work on werewolves. When you learn the formula for animal pheromones, you learn the formulas for all common animals. If no animals of a kind are common, you must learn the formula for it separately, and the formula has the same rarity as the least-rare creature of that kind.\n\nYou Activate animal pheromones by rubbing them on yourself or a creature within reach. The pheromones last for 24 hours or until scrubbed clean with 1 minute of work (consisting of multiple [Interact](/action/interact-player-core) actions). During this time, the pheromones exude a subtle aroma in a 15-foot radius that calms and influences the designated animals. A designated animal that ends its turn within the affected area must attempt a Will DC 19 saving throw with the following effects. The animal is then temporarily immune to the pheromones for 24 hours. The effect lasts for the duration of the pheromones, even after the creature leaves the affected area.\n\n---\n\n**Critical Success** The animal is unaffected. It doesn't necessarily become aware of the pheromones, although intelligent animals might become suspicious if they observe others of their kind being affected.\n\n**Success** The animal's attitude toward the affected creature improves by one step. If this improves its attitude to at least indifferent, it can't take hostile actions against the affected creature, though the change in attitude ends as soon as the affected creature takes a hostile action against the animal or its allies.\n\n**Failure** As success, but the attitude increases by two steps.\n\n**Critical Failure** As success, but the attitude increases to helpful.",
+    "descr": "---\n\nThese chemicals convey myriad signals. Many varieties of these alchemical cocktails exist, each tailored for the unique chemistry of a specific type of animal. You can, for example, make wolf pheromones, but not pheromones that affect all animals. The pheromones don't work on creatures that are similar to the specific kind of animal, but aren't actually animals—for example, wolf pheromones don't work on werewolves. When you learn the formula for animal pheromones, you learn the formulas for all common animals. If no animals of a kind are common, you must learn the formula for it separately, and the formula has the same rarity as the least-rare creature of that kind.\n\nYou Activate animal pheromones by rubbing them on yourself or a creature within reach. The pheromones last for 24 hours or until scrubbed clean with 1 minute of work (consisting of multiple [Interact](/action/interact-player-core) actions). During this time, the pheromones exude a subtle aroma in a 15-foot radius that calms and influences the designated animals. A designated animal that ends its turn within the affected area must attempt a Will DC 19 saving throw with the following effects. The animal is then temporarily immune to the pheromones for 24 hours. The effect lasts for the duration of the pheromones, even after the creature leaves the affected area.\n\n---\n\n**Critical Success** The animal is unaffected. It doesn't necessarily become aware of the pheromones, although intelligent animals might become suspicious if they observe others of their kind being affected.\n\n**Success** The animal's attitude toward the affected creature improves by one step. If this improves its attitude to at least [indifferent](/condition/indifferent-player-core), it can't take [hostile actions](/rule/hostile-actions-rules-2251) against the affected creature, though the change in attitude ends as soon as the affected creature takes a hostile action against the animal or its allies.\n\n**Failure** As success, but the attitude increases by two steps.\n\n**Critical Failure** As success, but the attitude increases to [helpful](/condition/helpful-player-core).",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -568,7 +568,7 @@
         }
       ],
       "activation": {
-        "text": "1 minute (Interact)"
+        "text": "1 minute ([Interact](/action/interact-player-core))"
       }
     },
     "attributes": {
@@ -599,7 +599,7 @@
     "systemVersion": "1.2.10",
     "name": "Animal Pheromones (Moderate)",
     "slug": "animal-pheromones-moderate-howl-of-the-wild",
-    "descr": "---\n\nThese chemicals convey myriad signals. Many varieties of these alchemical cocktails exist, each tailored for the unique chemistry of a specific type of animal. You can, for example, make wolf pheromones, but not pheromones that affect all animals. The pheromones don't work on creatures that are similar to the specific kind of animal, but aren't actually animals—for example, wolf pheromones don't work on werewolves. When you learn the formula for animal pheromones, you learn the formulas for all common animals. If no animals of a kind are common, you must learn the formula for it separately, and the formula has the same rarity as the least-rare creature of that kind.\n\nYou Activate animal pheromones by rubbing them on yourself or a creature within reach. The pheromones last for 24 hours or until scrubbed clean with 1 minute of work (consisting of multiple [Interact](/action/interact-player-core) actions). During this time, the pheromones exude a subtle aroma in a 15-foot radius that calms and influences the designated animals. A designated animal that ends its turn within the affected area must attempt a Will DC 27 saving throw with the following effects. The animal is then temporarily immune to the pheromones for 24 hours. The effect lasts for the duration of the pheromones, even after the creature leaves the affected area.\n\n---\n\n**Critical Success** The animal is unaffected. It doesn't necessarily become aware of the pheromones, although intelligent animals might become suspicious if they observe others of their kind being affected.\n\n**Success** The animal's attitude toward the affected creature improves by one step. If this improves its attitude to at least indifferent, it can't take hostile actions against the affected creature, though the change in attitude ends as soon as the affected creature takes a hostile action against the animal or its allies.\n\n**Failure** As success, but the attitude increases by two steps.\n\n**Critical Failure** As success, but the attitude increases to helpful.",
+    "descr": "---\n\nThese chemicals convey myriad signals. Many varieties of these alchemical cocktails exist, each tailored for the unique chemistry of a specific type of animal. You can, for example, make wolf pheromones, but not pheromones that affect all animals. The pheromones don't work on creatures that are similar to the specific kind of animal, but aren't actually animals—for example, wolf pheromones don't work on werewolves. When you learn the formula for animal pheromones, you learn the formulas for all common animals. If no animals of a kind are common, you must learn the formula for it separately, and the formula has the same rarity as the least-rare creature of that kind.\n\nYou Activate animal pheromones by rubbing them on yourself or a creature within reach. The pheromones last for 24 hours or until scrubbed clean with 1 minute of work (consisting of multiple [Interact](/action/interact-player-core) actions). During this time, the pheromones exude a subtle aroma in a 15-foot radius that calms and influences the designated animals. A designated animal that ends its turn within the affected area must attempt a Will DC 27 saving throw with the following effects. The animal is then temporarily immune to the pheromones for 24 hours. The effect lasts for the duration of the pheromones, even after the creature leaves the affected area.\n\n---\n\n**Critical Success** The animal is unaffected. It doesn't necessarily become aware of the pheromones, although intelligent animals might become suspicious if they observe others of their kind being affected.\n\n**Success** The animal's attitude toward the affected creature improves by one step. If this improves its attitude to at least [indifferent](/condition/indifferent-player-core), it can't take [hostile actions](/rule/hostile-actions-rules-2251) against the affected creature, though the change in attitude ends as soon as the affected creature takes a hostile action against the animal or its allies.\n\n**Failure** As success, but the attitude increases by two steps.\n\n**Critical Failure** As success, but the attitude increases to [helpful](/condition/helpful-player-core).",
     "data": {
       "level": 11,
       "rarity": "common",
@@ -627,7 +627,7 @@
         }
       ],
       "activation": {
-        "text": "1 minute (Interact)"
+        "text": "1 minute ([Interact](/action/interact-player-core))"
       }
     },
     "attributes": {
@@ -658,7 +658,7 @@
     "systemVersion": "1.2.10",
     "name": "Ankhrav Duster",
     "slug": "ankhrav-duster-howl-of-the-wild",
-    "descr": "Acid drips from the ankhrav mandibles protruding from this *+1 [Knuckle Duster](/item/knuckle-duster-guns-and-gears-remastered)*. Strikes with this weapon deal an additional 1 acid damage.\n\n---",
+    "descr": "Acid drips from the [ankhrav](/creature/ankhrav-monster-core) mandibles protruding from this *+1 [Knuckle Duster](/item/knuckle-duster-guns-and-gears-remastered)*. [Strikes](/action/strike-player-core) with this weapon deal an additional 1 acid damage.\n\n---",
     "data": {
       "level": 4,
       "rarity": "uncommon",
@@ -702,8 +702,8 @@
             "concentrate"
           ],
           "name": "Caustic Jabs",
-          "text": "**Frequency** once per hour\n\n**Effect** Until the end of your next turn, your Strikes with the *ankhrav duster* deal an additional 1d6 persistent acid damage.\n\nEffect: Caustic Jabs\n\n---",
-          "effect": "Until the end of your next turn, your Strikes with the *ankhrav duster* deal an additional 1d6 persistent acid damage.\n\nEffect: Caustic Jabs\n\n---",
+          "text": "**Frequency** once per hour\n\n**Effect** Until the end of your next turn, your [Strikes](/action/strike-player-core) with the *ankhrav duster* deal an additional 1d6 [persistent acid damage](/condition/persistent-damage-player-core).\n\nEffect: Caustic Jabs\n\n---",
+          "effect": "Until the end of your next turn, your [Strikes](/action/strike-player-core) with the *ankhrav duster* deal an additional 1d6 [persistent acid damage](/condition/persistent-damage-player-core).\n\nEffect: Caustic Jabs\n\n---",
           "description": "**Frequency** once per hour"
         }
       ],
@@ -739,7 +739,7 @@
     "systemVersion": "1.2.10",
     "name": "Arachnolute",
     "slug": "arachnolute-howl-of-the-wild",
-    "descr": "The strings of this spider-shaped lute are made from the webbing of a goliath spider and the tuning pegs are crafted from the spider's spinnerets. An *arachnolute* grants you a +2 item bonus to Performance checks while playing music with the instrument.\n\n---",
+    "descr": "The strings of this spider-shaped lute are made from the webbing of a [goliath spider](/creature/goliath-spider-monster-core) and the tuning pegs are crafted from the spider's spinnerets. An *arachnolute* grants you a +2 item bonus to [Performance](/rule/performance-skill-player-core) checks while playing music with the instrument.\n\n---",
     "data": {
       "level": 11,
       "rarity": "uncommon",
@@ -763,8 +763,8 @@
             "manipulate"
           ],
           "name": "Web Chord",
-          "text": "**Frequency** once per hour\n\n**Effect** Sticky webbing sprays in a 30-foot cone as you strum the lute's strings. Each creature in the area of the webbing is [Immobilized](/condition/immobilized-player-core) unless it succeeds at a Reflex DC 29 save.\n\n---",
-          "effect": "Sticky webbing sprays in a 30-foot cone as you strum the lute's strings. Each creature in the area of the webbing is [Immobilized](/condition/immobilized-player-core) unless it succeeds at a Reflex DC 29 save.\n\n---",
+          "text": "**Frequency** once per hour\n\n**Effect** Sticky webbing sprays in a 30-foot [cone](/rule/cone-rules-2386) as you strum the lute's strings. Each creature in the area of the webbing is [Immobilized](/condition/immobilized-player-core) unless it succeeds at a Reflex DC 29 save.\n\n---",
+          "effect": "Sticky webbing sprays in a 30-foot [cone](/rule/cone-rules-2386) as you strum the lute's strings. Each creature in the area of the webbing is [Immobilized](/condition/immobilized-player-core) unless it succeeds at a Reflex DC 29 save.\n\n---",
           "description": "**Frequency** once per hour"
         }
       ],
@@ -797,7 +797,7 @@
     "systemVersion": "1.2.10",
     "name": "Arctic Worm Chitin Shield",
     "slug": "arctic-worm-chitin-shield-howl-of-the-wild",
-    "descr": "This tower shield is crafted from interlocking sections of an arctic cave worm's chitin that are rimed with constant frost. It has Hardness 13, HP 104, and BT 52.\n\n---",
+    "descr": "This tower shield is crafted from interlocking sections of an arctic [cave worm](/creature/cave-worm-monster-core)'s chitin that are rimed with constant frost. It has Hardness 13, HP 104, and BT 52.\n\n---",
     "data": {
       "level": 12,
       "rarity": "uncommon",
@@ -831,8 +831,8 @@
             "manipulate"
           ],
           "name": "Misty Chill",
-          "text": "**Effect** You Raise the Shield and an icy mist begins to flow off it. Until the beginning of your next turn, you gain resistance 5 to cold and any creature that ends its turn adjacent to you takes 3d6 cold damage (basic Reflex DC 29 save).\n\nEffect: Misty Chill\n\n---",
-          "effect": "You Raise the Shield and an icy mist begins to flow off it. Until the beginning of your next turn, you gain resistance 5 to cold and any creature that ends its turn adjacent to you takes 3d6 cold damage (basic Reflex DC 29 save).\n\nEffect: Misty Chill\n\n---",
+          "text": "**Effect** You Raise the Shield and an icy mist begins to flow off it. Until the beginning of your next turn, you gain [resistance](/rule/resistance-rules-2318) 5 to cold and any creature that ends its turn adjacent to you takes 3d6 cold damage (basic Reflex DC 29 save).\n\nEffect: Misty Chill\n\n---",
+          "effect": "You Raise the Shield and an icy mist begins to flow off it. Until the beginning of your next turn, you gain [resistance](/rule/resistance-rules-2318) 5 to cold and any creature that ends its turn adjacent to you takes 3d6 cold damage (basic Reflex DC 29 save).\n\nEffect: Misty Chill\n\n---",
           "description": ""
         }
       ],
@@ -866,7 +866,7 @@
     "systemVersion": "1.2.10",
     "name": "Aroma Concealer",
     "slug": "aroma-concealer-howl-of-the-wild",
-    "descr": "---\n\nThis oily mix of herbs and natural detergents can be applied to a creature to reduce and cover any ordinary odors they produce. The creature receives a +2 item bonus to Stealth checks to [Hide](/action/hide-player-core) or [Sneak](/action/sneak-player-core) against creatures using primarily smell. This bonus also applies to the DC to [Track](/action/track-player-core) the creature by scent. The listed amount is enough to cover one Medium or smaller creature and takes 1 minute to apply. The effect lasts for 1 hour after applying.",
+    "descr": "---\n\nThis oily mix of herbs and natural detergents can be applied to a creature to reduce and cover any ordinary odors they produce. The creature receives a +2 item bonus to [Stealth](/rule/stealth-skill-player-core) checks to [Hide](/action/hide-player-core) or [Sneak](/action/sneak-player-core) against creatures using primarily smell. This bonus also applies to the DC to [Track](/action/track-player-core) the creature by scent. The listed amount is enough to cover one Medium or smaller creature and takes 1 minute to apply. The effect lasts for 1 hour after applying.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -894,7 +894,7 @@
         }
       ],
       "activation": {
-        "text": "1 minute (Interact)"
+        "text": "1 minute ([Interact](/action/interact-player-core))"
       }
     },
     "attributes": {
@@ -962,7 +962,7 @@
     "systemVersion": "1.2.10",
     "name": "Bioluminescent Stripes",
     "slug": "bioluminescent-stripes-howl-of-the-wild",
-    "descr": "A line of glands embedded in your skin secretes a chemical that glows when it interacts with the air. As a single action, you can activate your bioluminescent stripes to glow with a bright light in a 20-foot radius and dim light for the next 20 feet. While you are glowing, you can't be [Undetected](/condition/undetected-player-core) and you take a –4 item penalty to Stealth checks to [Hide](/action/hide-player-core) and [Sneak](/action/sneak-player-core). You can Dismiss the glow as a free action.",
+    "descr": "A line of glands embedded in your skin secretes a chemical that glows when it interacts with the air. As a single action, you can activate your bioluminescent stripes to glow with a [bright light](/rule/bright-light-rules-2402) in a 20-foot radius and [dim light](/rule/dim-light-rules-2403) for the next 20 feet. While you are glowing, you can't be [Undetected](/condition/undetected-player-core) and you take a –4 item penalty to [Stealth](/rule/stealth-skill-player-core) checks to [Hide](/action/hide-player-core) and [Sneak](/action/sneak-player-core). You can [Dismiss](/action/dismiss-player-core) the glow as a free action.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -1025,7 +1025,7 @@
     "systemVersion": "1.2.10",
     "name": "Black Scorpion Stingmace",
     "slug": "black-scorpion-stingmace-howl-of-the-wild",
-    "descr": "The massive stinger of a black scorpion adds significant weight to this *+2 greater striking [Fearsome](/item/fearsome-gm-core) mace*. On a critical hit, the target is exposed to black scorpion venom.\n\n---\n\n**Black Scorpion Venom** (poison)\n\n**Saving Throw** Fortitude DC 36\n\n**Maximum Duration** 6 rounds\n\n**Stage 1** 2d12 poison damage and [Clumsy 2](/condition/clumsy-player-core) (1 round)\n\n**Stage 2** 3d12 poison damage, clumsy 2, and [Slowed 1](/condition/slowed-player-core) (1 round)\n\n**Stage 3** 4d12 poison damage, Clumsy 4, and Slowed 2 (1 round).\n\n---",
+    "descr": "The massive stinger of a black scorpion adds significant weight to this *+2 greater striking [Fearsome](/item/fearsome-gm-core) [mace](/item/mace-player-core)*. On a critical hit, the target is exposed to black scorpion venom.\n\n---\n\n**Black Scorpion Venom** ([poison](/trait/poison))\n\n**Saving Throw** Fortitude DC 36\n\n**Maximum Duration** 6 rounds\n\n**Stage 1** 2d12 poison damage and [Clumsy 2](/condition/clumsy-player-core) (1 round)\n\n**Stage 2** 3d12 poison damage, clumsy 2, and [Slowed 1](/condition/slowed-player-core) (1 round)\n\n**Stage 3** 4d12 poison damage, Clumsy 4, and Slowed 2 (1 round).\n\n---",
     "data": {
       "level": 15,
       "rarity": "uncommon",
@@ -1088,7 +1088,7 @@
     "systemVersion": "1.2.10",
     "name": "Bleeding Canines",
     "slug": "bleeding-canines-howl-of-the-wild",
-    "descr": "Some of your teeth have been replaced with those of a larger meat-eating predator. You gain a jaws unarmed attack that deals 1d8 piercing damage. These jaws are in the brawling group. Whenever you score a critical hit with your jaws, your target takes 1 persistent bleed damage per weapon damage die.",
+    "descr": "Some of your teeth have been replaced with those of a larger meat-eating predator. You gain a jaws [unarmed](/trait/unarmed) attack that deals 1d8 piercing damage. These jaws are in the brawling group. Whenever you score a critical hit with your jaws, your target takes 1 [persistent bleed damage](/condition/persistent-damage-player-core) per weapon damage die.",
     "data": {
       "level": 7,
       "rarity": "common",
@@ -1144,7 +1144,7 @@
     "systemVersion": "1.2.10",
     "name": "Bloodgorger Scythe",
     "slug": "bloodgorger-scythe-howl-of-the-wild",
-    "descr": "This *+1 striking scythe* is made from the cruel, blackened branches of the carnivorous scythe tree, which hungrily drink up spilled blood.\n\n---",
+    "descr": "This *+1 [striking](/item/striking-gm-core) [scythe](/item/scythe-player-core)* is made from the cruel, blackened branches of the carnivorous scythe tree, which hungrily drink up spilled blood.\n\n---",
     "data": {
       "level": 7,
       "rarity": "uncommon",
@@ -1183,9 +1183,9 @@
             "manipulate"
           ],
           "name": "Root in Blood",
-          "text": "**Requirements** Your last action was a successful Strike with this weapon and your target isn't currently taking any persistent bleed damage\n\n**Effect** You break off a piece of the *bloodgorger scythe* inside your enemy to feed on their blood and sprout into a new tree. The target takes 1 bleed damage at the end of their turn. Each failure to stop the bleeding increases this bleed damage by 1 as a small scythe tree grows from the wound, to a maximum of 3 persistent bleed damage.\n\n---",
+          "text": "**Requirements** Your last action was a successful [Strike](/action/strike-player-core) with this weapon and your target isn't currently taking any persistent bleed damage\n\n**Effect** You break off a piece of the *bloodgorger scythe* inside your enemy to feed on their blood and sprout into a new tree. The target takes 1 bleed damage at the end of their turn. Each failure to stop the bleeding increases this bleed damage by 1 as a small scythe tree grows from the wound, to a maximum of 3 persistent bleed damage.\n\n---",
           "effect": "You break off a piece of the *bloodgorger scythe* inside your enemy to feed on their blood and sprout into a new tree. The target takes 1 bleed damage at the end of their turn. Each failure to stop the bleeding increases this bleed damage by 1 as a small scythe tree grows from the wound, to a maximum of 3 persistent bleed damage.\n\n---",
-          "description": "**Requirements** Your last action was a successful Strike with this weapon and your target isn't currently taking any persistent bleed damage"
+          "description": "**Requirements** Your last action was a successful [Strike](/action/strike-player-core) with this weapon and your target isn't currently taking any persistent bleed damage"
         },
         {
           "actions": "one",
@@ -1193,8 +1193,8 @@
             "concentrate"
           ],
           "name": "Sapling Slash",
-          "text": "**Requirements** A target has a piece of the *bloodgorger scythe* broken off inside them and has failed to recover from the persistent bleed damage for 3 consecutive turns\n\n**Effect** The sprouted scythe tree grows large enough to be commanded. It makes a melee Strike against the target or a creature adjacent to the target, with a +18 to hit and dealing 1d10 slashing damage.\n\n---",
-          "effect": "The sprouted scythe tree grows large enough to be commanded. It makes a melee Strike against the target or a creature adjacent to the target, with a +18 to hit and dealing 1d10 slashing damage.\n\n---",
+          "text": "**Requirements** A target has a piece of the *bloodgorger scythe* broken off inside them and has failed to recover from the persistent bleed damage for 3 consecutive turns\n\n**Effect** The sprouted scythe tree grows large enough to be commanded. It makes a melee [Strike](/action/strike-player-core) against the target or a creature adjacent to the target, with a +18 to hit and dealing 1d10 slashing damage.\n\n---",
+          "effect": "The sprouted scythe tree grows large enough to be commanded. It makes a melee [Strike](/action/strike-player-core) against the target or a creature adjacent to the target, with a +18 to hit and dealing 1d10 slashing damage.\n\n---",
           "description": "**Requirements** A target has a piece of the *bloodgorger scythe* broken off inside them and has failed to recover from the persistent bleed damage for 3 consecutive turns"
         }
       ],
@@ -1263,8 +1263,8 @@
             "manipulate"
           ],
           "name": "Urticating Burst",
-          "text": "**Frequency** once per day\n\n**Effect** You flick tiny spines in a 15-foot cone, dealing 5d8 piercing damage to all creatures in the area with a basic Reflex DC 23 save. On a critical failure, the creature is also Blinded until the end of their next turn.",
-          "effect": "You flick tiny spines in a 15-foot cone, dealing 5d8 piercing damage to all creatures in the area with a basic Reflex DC 23 save. On a critical failure, the creature is also Blinded until the end of their next turn.",
+          "text": "**Frequency** once per day\n\n**Effect** You flick tiny spines in a 15-foot cone, dealing 5d8 piercing damage to all creatures in the area with a basic Reflex DC 23 save. On a critical failure, the creature is also [Blinded](/condition/blinded-player-core) until the end of their next turn.",
+          "effect": "You flick tiny spines in a 15-foot cone, dealing 5d8 piercing damage to all creatures in the area with a basic Reflex DC 23 save. On a critical failure, the creature is also [Blinded](/condition/blinded-player-core) until the end of their next turn.",
           "description": "**Frequency** once per day"
         }
       ]
@@ -1331,8 +1331,8 @@
             "manipulate"
           ],
           "name": "Urticating Burst",
-          "text": "**Frequency** once per day\n\n**Effect** You flick tiny spines in a 15-foot cone, dealing 1d8 piercing damage to all creatures in the area with a basic Reflex DC 15 save. On a critical failure, the creature is also Dazzled until the end of their next turn.",
-          "effect": "You flick tiny spines in a 15-foot cone, dealing 1d8 piercing damage to all creatures in the area with a basic Reflex DC 15 save. On a critical failure, the creature is also Dazzled until the end of their next turn.",
+          "text": "**Frequency** once per day\n\n**Effect** You flick tiny spines in a 15-foot cone, dealing 1d8 piercing damage to all creatures in the area with a basic Reflex DC 15 save. On a critical failure, the creature is also [Dazzled](/condition/dazzled-player-core) until the end of their next turn.",
+          "effect": "You flick tiny spines in a 15-foot cone, dealing 1d8 piercing damage to all creatures in the area with a basic Reflex DC 15 save. On a critical failure, the creature is also [Dazzled](/condition/dazzled-player-core) until the end of their next turn.",
           "description": "**Frequency** once per day"
         }
       ]
@@ -1399,8 +1399,8 @@
             "manipulate"
           ],
           "name": "Urticating Burst",
-          "text": "**Frequency** once per day\n\n**Effect** You flick tiny spines in a 15-foot cone, dealing 2d8 piercing damage to all creatures in the area with a basic Reflex DC 18 save. On a critical failure, the creature is also Dazzled until the end of their next turn.",
-          "effect": "You flick tiny spines in a 15-foot cone, dealing 2d8 piercing damage to all creatures in the area with a basic Reflex DC 18 save. On a critical failure, the creature is also Dazzled until the end of their next turn.",
+          "text": "**Frequency** once per day\n\n**Effect** You flick tiny spines in a 15-foot cone, dealing 2d8 piercing damage to all creatures in the area with a basic Reflex DC 18 save. On a critical failure, the creature is also [Dazzled](/condition/dazzled-player-core) until the end of their next turn.",
+          "effect": "You flick tiny spines in a 15-foot cone, dealing 2d8 piercing damage to all creatures in the area with a basic Reflex DC 18 save. On a critical failure, the creature is also [Dazzled](/condition/dazzled-player-core) until the end of their next turn.",
           "description": "**Frequency** once per day"
         }
       ]
@@ -1433,7 +1433,7 @@
     "systemVersion": "1.2.10",
     "name": "Broken Ram's Thorn",
     "slug": "broken-ram-s-thorn-howl-of-the-wild",
-    "descr": "---\n\nThe thorny growths on a rosethorn ram's horns break off into jagged pieces when these animals fight. When used to enhance the two-action version of a [Howling Blizzard](/spell/howling-blizzard-player-core) spell, these thorns cause the squares directly adjacent to every creature within the spell's area of effect to become littered with icy caltrops. The first creature that moves into each affected square must succeed at an Acrobatics check with a DC equal to spell's save DC or take an amount of cold damage equal to the spell's rank. When a creature takes damage from the icy caltrops, enough are damaged that other creatures moving into that square are safe.",
+    "descr": "---\n\nThe thorny growths on a rosethorn ram's horns break off into jagged pieces when these animals fight. When used to enhance the two-action version of a [Howling Blizzard](/spell/howling-blizzard-player-core) spell, these thorns cause the squares directly adjacent to every creature within the spell's area of effect to become littered with icy caltrops. The first creature that moves into each affected square must succeed at an [Acrobatics](/rule/acrobatics-skill-player-core) check with a DC equal to spell's save DC or take an amount of cold damage equal to the spell's rank. When a creature takes damage from the icy caltrops, enough are damaged that other creatures moving into that square are safe.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -1493,7 +1493,7 @@
     "systemVersion": "1.2.10",
     "name": "Camouflaging Chromatophores (Greater)",
     "slug": "camouflaging-chromatophores-greater-howl-of-the-wild",
-    "descr": "Special cells in your skin can change color to help you blend in with your environment. You gain a +2 item bonus to Stealth checks to [Sneak](/action/sneak-player-core) and [Hide](/action/hide-player-core).\n\n---",
+    "descr": "Special cells in your skin can change color to help you blend in with your environment. You gain a +2 item bonus to [Stealth](/rule/stealth-skill-player-core) checks to [Sneak](/action/sneak-player-core) and [Hide](/action/hide-player-core).\n\n---",
     "data": {
       "level": 9,
       "rarity": "uncommon",
@@ -1527,8 +1527,8 @@
             "concentrate"
           ],
           "name": "Background Adaptation",
-          "text": "**Frequency** once per hour\n\n**Effect** For 1 minute, you can Hide without needing cover or concealment to do so. This doesn't allow you to Sneak without ending your movement in cover or concealment, however, as your skin's attempts to match the background as you move produce noticeable rippling waves of color.",
-          "effect": "For 1 minute, you can Hide without needing cover or concealment to do so. This doesn't allow you to Sneak without ending your movement in cover or concealment, however, as your skin's attempts to match the background as you move produce noticeable rippling waves of color.",
+          "text": "**Frequency** once per hour\n\n**Effect** For 1 minute, you can [Hide](/action/hide-player-core) without needing [cover](/rule/cover-rules-2372) or concealment to do so. This doesn't allow you to [Sneak](/action/sneak-player-core) without ending your movement in cover or concealment, however, as your skin's attempts to match the background as you move produce noticeable rippling waves of color.",
+          "effect": "For 1 minute, you can [Hide](/action/hide-player-core) without needing [cover](/rule/cover-rules-2372) or concealment to do so. This doesn't allow you to [Sneak](/action/sneak-player-core) without ending your movement in cover or concealment, however, as your skin's attempts to match the background as you move produce noticeable rippling waves of color.",
           "description": "**Frequency** once per hour"
         }
       ]
@@ -1561,7 +1561,7 @@
     "systemVersion": "1.2.10",
     "name": "Camouflaging Chromatophores (Lesser)",
     "slug": "camouflaging-chromatophores-lesser-howl-of-the-wild",
-    "descr": "Special cells in your skin can change color to help you blend in with your environment. You gain a +1 item bonus to Stealth checks to [Sneak](/action/sneak-player-core) and [Hide](/action/hide-player-core).\n\n---",
+    "descr": "Special cells in your skin can change color to help you blend in with your environment. You gain a +1 item bonus to [Stealth](/rule/stealth-skill-player-core) checks to [Sneak](/action/sneak-player-core) and [Hide](/action/hide-player-core).\n\n---",
     "data": {
       "level": 4,
       "rarity": "uncommon",
@@ -1595,8 +1595,8 @@
             "concentrate"
           ],
           "name": "Background Adaptation",
-          "text": "**Frequency** once per day\n\n**Effect** For 1 minute, you can Hide without needing cover or concealment to do so. This doesn't allow you to Sneak without ending your movement in cover or concealment, however, as your skin's attempts to match the background as you move produce noticeable rippling waves of color.",
-          "effect": "For 1 minute, you can Hide without needing cover or concealment to do so. This doesn't allow you to Sneak without ending your movement in cover or concealment, however, as your skin's attempts to match the background as you move produce noticeable rippling waves of color.",
+          "text": "**Frequency** once per day\n\n**Effect** For 1 minute, you can [Hide](/action/hide-player-core) without needing [cover](/rule/cover-rules-2372) or concealment to do so. This doesn't allow you to [Sneak](/action/sneak-player-core) without ending your movement in cover or concealment, however, as your skin's attempts to match the background as you move produce noticeable rippling waves of color.",
+          "effect": "For 1 minute, you can [Hide](/action/hide-player-core) without needing [cover](/rule/cover-rules-2372) or concealment to do so. This doesn't allow you to [Sneak](/action/sneak-player-core) without ending your movement in cover or concealment, however, as your skin's attempts to match the background as you move produce noticeable rippling waves of color.",
           "description": "**Frequency** once per day"
         }
       ]
@@ -1629,7 +1629,7 @@
     "systemVersion": "1.2.10",
     "name": "Catch Pole",
     "slug": "catch-pole-howl-of-the-wild",
-    "descr": "This sturdy pole has a rope attached to one end in a loop with the other end extending to the handle. You can pull the handle side of the rope to tighten the loop. Using this loop, you can [Grapple](/action/grapple-player-core) without having a free hand. A creature [grabbed](/condition/grabbed-player-core) this way receives a –2 circumstance penalty to attack rolls when Striking with an unarmed attack. Due to limitations in the size of the loop, a catch pole can only be used on creatures sized Medium or smaller.\n\nEffect: Catch Pole",
+    "descr": "This sturdy pole has a rope attached to one end in a loop with the other end extending to the handle. You can pull the handle side of the rope to tighten the loop. Using this loop, you can [Grapple](/action/grapple-player-core) without having a free hand. A creature [grabbed](/condition/grabbed-player-core) this way receives a –2 circumstance penalty to attack rolls when [Striking](/action/strike-player-core) with an unarmed attack. Due to limitations in the size of the loop, a catch pole can only be used on creatures sized Medium or smaller.\n\nEffect: Catch Pole",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -1665,7 +1665,7 @@
     "systemVersion": "1.2.10",
     "name": "Catoblepas Maul",
     "slug": "catoblepas-maul-howl-of-the-wild",
-    "descr": "The putrid stench emanating from the catoblepas antlers adorning this *+2 greater striking Greater Crushing maul* interferes with your sense of smell. While wielding this weapon, you gain a +2 item bonus to saves against olfactory effects.\n\n---",
+    "descr": "The putrid stench emanating from the [catoblepas](/creature/catoblepas-monster-core-2) antlers adorning this *+2 greater striking Greater Crushing [maul](/item/maul-player-core)* interferes with your sense of smell. While wielding this weapon, you gain a +2 item bonus to saves against [olfactory](/trait/olfactory) effects.\n\n---",
     "data": {
       "level": 13,
       "rarity": "uncommon",
@@ -1741,7 +1741,7 @@
     "systemVersion": "1.2.10",
     "name": "Cauthooj Bagpipes",
     "slug": "cauthooj-bagpipes-howl-of-the-wild",
-    "descr": "The main portion of this set of bagpipes is fashioned from the dried skin of a cauthooj, with the feathers still attached. The bird's vocal cords are crafted into the instrument's reeds. The pipes grant a +2 item bonus to Performance checks while playing music with them.\n\n---",
+    "descr": "The main portion of this set of bagpipes is fashioned from the dried skin of a [cauthooj](/creature/cauthooj-monster-core), with the feathers still attached. The bird's vocal cords are crafted into the instrument's reeds. The pipes grant a +2 item bonus to [Performance](/rule/performance-skill-player-core) checks while playing music with them.\n\n---",
     "data": {
       "level": 13,
       "rarity": "uncommon",
@@ -1762,9 +1762,9 @@
         {
           "actions": "two",
           "name": "Disorienting Fugue",
-          "text": "(auditory, incapacitation, manipulation, mental)\n\n**Frequency** once per hour\n\n**Effect** You play several notes on the pipes, quickly altering their pitch and tone. Each creature within a 20-foot emanation must attempt a Will DC 31 save to resist the song. Creatures that attempt this save become temporarily immune to Disorienting Fugue for 1 minute.\n\n---\n\n**Critical Success** The target is unaffected and its temporary immunity to Disorienting Fugue increases to 1 hour.\n\n**Success** The target is unaffected.\n\n**Failure** The target is [Confused](/condition/confused-player-core) for 1 round.\n\n**Critical Failure** The target is confused for 1 round and immediately attacks itself (in the normal fashion for attacking oneself while confused). This Strike doesn't give the creature a flat check to recover from the confusion.\n\n---",
-          "effect": "You play several notes on the pipes, quickly altering their pitch and tone. Each creature within a 20-foot emanation must attempt a Will DC 31 save to resist the song. Creatures that attempt this save become temporarily immune to Disorienting Fugue for 1 minute.\n\n---\n\n**Critical Success** The target is unaffected and its temporary immunity to Disorienting Fugue increases to 1 hour.\n\n**Success** The target is unaffected.\n\n**Failure** The target is [Confused](/condition/confused-player-core) for 1 round.\n\n**Critical Failure** The target is confused for 1 round and immediately attacks itself (in the normal fashion for attacking oneself while confused). This Strike doesn't give the creature a flat check to recover from the confusion.\n\n---",
-          "description": "(auditory, incapacitation, manipulation, mental)\n\n**Frequency** once per hour"
+          "text": "([auditory](/trait/auditory), [incapacitation](/trait/incapacitation), manipulation, [mental](/trait/mental))\n\n**Frequency** once per hour\n\n**Effect** You play several notes on the pipes, quickly altering their pitch and tone. Each creature within a 20-foot [emanation](/rule/emanation-rules-2387) must attempt a Will DC 31 save to resist the song. Creatures that attempt this save become temporarily immune to Disorienting Fugue for 1 minute.\n\n---\n\n**Critical Success** The target is unaffected and its temporary immunity to Disorienting Fugue increases to 1 hour.\n\n**Success** The target is unaffected.\n\n**Failure** The target is [Confused](/condition/confused-player-core) for 1 round.\n\n**Critical Failure** The target is confused for 1 round and immediately attacks itself (in the normal fashion for attacking oneself while confused). This [Strike](/action/strike-player-core) doesn't give the creature a flat check to recover from the confusion.\n\n---",
+          "effect": "You play several notes on the pipes, quickly altering their pitch and tone. Each creature within a 20-foot [emanation](/rule/emanation-rules-2387) must attempt a Will DC 31 save to resist the song. Creatures that attempt this save become temporarily immune to Disorienting Fugue for 1 minute.\n\n---\n\n**Critical Success** The target is unaffected and its temporary immunity to Disorienting Fugue increases to 1 hour.\n\n**Success** The target is unaffected.\n\n**Failure** The target is [Confused](/condition/confused-player-core) for 1 round.\n\n**Critical Failure** The target is confused for 1 round and immediately attacks itself (in the normal fashion for attacking oneself while confused). This [Strike](/action/strike-player-core) doesn't give the creature a flat check to recover from the confusion.\n\n---",
+          "description": "([auditory](/trait/auditory), [incapacitation](/trait/incapacitation), manipulation, [mental](/trait/mental))\n\n**Frequency** once per hour"
         },
         {
           "actions": "reaction",
@@ -1773,8 +1773,8 @@
             "mental"
           ],
           "name": "Throw Song",
-          "text": "**Trigger** A creature within 30 feet attempts a melee Strike against you or an ally\n\n**Effect** You let loose a staccato chirp from the pipes that appears to come from somewhere else. The triggering creature must attempt a Will DC 31 save. On a failure, the creature redirects the Strike to another creature of your choice within reach of the melee Strike. If no other creatures are within range, the affected creature instead takes a –2 penalty to the Strike.\n\n---",
-          "effect": "You let loose a staccato chirp from the pipes that appears to come from somewhere else. The triggering creature must attempt a Will DC 31 save. On a failure, the creature redirects the Strike to another creature of your choice within reach of the melee Strike. If no other creatures are within range, the affected creature instead takes a –2 penalty to the Strike.\n\n---",
+          "text": "**Trigger** A creature within 30 feet attempts a melee [Strike](/action/strike-player-core) against you or an ally\n\n**Effect** You let loose a staccato chirp from the pipes that appears to come from somewhere else. The triggering creature must attempt a Will DC 31 save. On a failure, the creature redirects the Strike to another creature of your choice within reach of the melee Strike. If no other creatures are within range, the affected creature instead takes a –2 penalty to the Strike.\n\n---",
+          "effect": "You let loose a staccato chirp from the pipes that appears to come from somewhere else. The triggering creature must attempt a Will DC 31 save. On a failure, the creature redirects the Strike to another creature of your choice within reach of the melee [Strike](/action/strike-player-core). If no other creatures are within range, the affected creature instead takes a –2 penalty to the Strike.\n\n---",
           "trigger": "A creature within 30 feet attempts a melee Strike against you or an ally",
           "triggerBeforeDescription": true,
           "description": ""
@@ -1809,7 +1809,7 @@
     "systemVersion": "1.2.10",
     "name": "Chaos Falcon Feather",
     "slug": "chaos-falcon-feather-howl-of-the-wild",
-    "descr": "---\n\nWhen used as catalysts, *chaos falcon feathers* lend flexibility to spells that deal with elemental energy. For the duration of a catalyzed [Resist Energy](/spell/resist-energy-player-core) spell, you can Sustain the Spell on an adjacent target, touching them and changing the type of energy to which they have resistance. This reduces the remaining duration of the spell by 1 minute; if the spell has less than a minute remaining, it reduces the duration to 1 round.",
+    "descr": "---\n\nWhen used as catalysts, *chaos falcon feathers* lend flexibility to spells that deal with elemental energy. For the duration of a catalyzed [Resist Energy](/spell/resist-energy-player-core) spell, you can [Sustain](/action/sustain-player-core) the Spell on an adjacent target, touching them and changing the type of energy to which they have resistance. This reduces the remaining duration of the spell by 1 minute; if the spell has less than a minute remaining, it reduces the duration to 1 round.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -1870,7 +1870,7 @@
     "systemVersion": "1.2.10",
     "name": "Chimera Flail",
     "slug": "chimera-flail-howl-of-the-wild",
-    "descr": "The three spiked heads of this *+1 striking war flail* are fashioned to resemble the heads of a chimera. Preserved fragments of bone from the creature are fused with the metal of each head, replacing the typical weight at the end of the chain. Each head has been shrunk and preserved for use. You can have only one head slotted at a time and can use only the ability of the currently slotted head, while the other two hang off the pommel. Switching between heads requires an [Interact](/action/interact-player-core) action.\n\n---\n\n**Dragon** This head does piercing damage instead of the normal bludgeoning damage, plus 1 damage type based on the magical tradition of the chimera's dragon head. (**Arcane** force; **Divine** spirit; **Occult** mental; **Primal** acid, cold, electricity, fire, sonic, or poison, chosen at item creation)",
+    "descr": "The three spiked heads of this *+1 [striking](/item/striking-gm-core) [war flail](/item/war-flail-player-core)* are fashioned to resemble the heads of a [chimera](/creature/chimera-monster-core). Preserved fragments of bone from the creature are fused with the metal of each head, replacing the typical weight at the end of the chain. Each head has been shrunk and preserved for use. You can have only one head slotted at a time and can use only the ability of the currently slotted head, while the other two hang off the pommel. Switching between heads requires an [Interact](/action/interact-player-core) action.\n\n---\n\n**Dragon** This head does piercing damage instead of the normal bludgeoning damage, plus 1 damage type based on the magical tradition of the chimera's dragon head. (**Arcane** force; **Divine** spirit; **Occult** mental; **Primal** acid, cold, electricity, fire, sonic, or poison, chosen at item creation)",
     "data": {
       "level": 9,
       "rarity": "uncommon",
@@ -1914,9 +1914,9 @@
             "concentrate"
           ],
           "name": "Bursting Breath",
-          "text": "**Frequency** once per 10 minutes\n\n**Requirements** your last action was a successful Strike\n\n**Effect** You tap into the residual energy of the dragon head and release it as a small breath explosion. This does 2d6 untyped damage of the dragon's additional damage type in a 10-foot burst centered around one corner of the space the target occupies. After using this, the dragon head attachment loses its additional damage type. You can spend 10 minutes to rest and recharge the head.\n\n---\n\n**Lion** This head does piercing damage instead of the normal bludgeoning damage, plus 1 additional precision damage if the target is [Off Guard](/condition/off-guard-player-core).",
-          "effect": "You tap into the residual energy of the dragon head and release it as a small breath explosion. This does 2d6 untyped damage of the dragon's additional damage type in a 10-foot burst centered around one corner of the space the target occupies. After using this, the dragon head attachment loses its additional damage type. You can spend 10 minutes to rest and recharge the head.\n\n---\n\n**Lion** This head does piercing damage instead of the normal bludgeoning damage, plus 1 additional precision damage if the target is [Off Guard](/condition/off-guard-player-core).",
-          "description": "**Frequency** once per 10 minutes\n\n**Requirements** your last action was a successful Strike"
+          "text": "**Frequency** once per 10 minutes\n\n**Requirements** your last action was a successful [Strike](/action/strike-player-core)\n\n**Effect** You tap into the residual energy of the dragon head and release it as a small breath explosion. This does 2d6 untyped damage of the dragon's additional damage type in a 10-foot [burst](/rule/burst-rules-2385) centered around one corner of the space the target occupies. After using this, the dragon head attachment loses its additional damage type. You can spend 10 minutes to rest and recharge the head.\n\n---\n\n**Lion** This head does piercing damage instead of the normal bludgeoning damage, plus 1 additional precision damage if the target is [Off Guard](/condition/off-guard-player-core).",
+          "effect": "You tap into the residual energy of the dragon head and release it as a small breath explosion. This does 2d6 untyped damage of the dragon's additional damage type in a 10-foot [burst](/rule/burst-rules-2385) centered around one corner of the space the target occupies. After using this, the dragon head attachment loses its additional damage type. You can spend 10 minutes to rest and recharge the head.\n\n---\n\n**Lion** This head does piercing damage instead of the normal bludgeoning damage, plus 1 additional precision damage if the target is [Off Guard](/condition/off-guard-player-core).",
+          "description": "**Frequency** once per 10 minutes\n\n**Requirements** your last action was a successful [Strike](/action/strike-player-core)"
         },
         {
           "actions": "two",
@@ -1924,8 +1924,8 @@
             "concentrate"
           ],
           "name": "Pouncing Whirl",
-          "text": "**Frequency** once per 10 minutes\n\n**Requirements** you have not made an attack this turn\n\n**Effect** You tap into the predator speed of a lion. You Stride up to half your Speed and make a Strike against a target. If that creature is within reach of an ally, regardless if they would normally provide flanking or not, that creature is considered off-guard to your Strike. Your additional precision damage against an off-guard creature increases to 1d4. After using this, the lion head loses its additional precision damage. You can spend 10 minutes to rest and recharge the head.\n\n---\n\n**Goat** If your last action was to Stride at least half your Speed, this does an additional 1d4 force damage.",
-          "effect": "You tap into the predator speed of a lion. You Stride up to half your Speed and make a Strike against a target. If that creature is within reach of an ally, regardless if they would normally provide flanking or not, that creature is considered off-guard to your Strike. Your additional precision damage against an off-guard creature increases to 1d4. After using this, the lion head loses its additional precision damage. You can spend 10 minutes to rest and recharge the head.\n\n---\n\n**Goat** If your last action was to Stride at least half your Speed, this does an additional 1d4 force damage.",
+          "text": "**Frequency** once per 10 minutes\n\n**Requirements** you have not made an attack this turn\n\n**Effect** You tap into the predator speed of a lion. You [Stride](/action/stride-player-core) up to half your Speed and make a [Strike](/action/strike-player-core) against a target. If that creature is within reach of an ally, regardless if they would normally provide [flanking](/rule/flanking-rules-2375) or not, that creature is considered [off-guard](/condition/off-guard-player-core) to your Strike. Your additional precision damage against an off-guard creature increases to 1d4. After using this, the lion head loses its additional precision damage. You can spend 10 minutes to rest and recharge the head.\n\n---\n\n**Goat** If your last action was to Stride at least half your Speed, this does an additional 1d4 force damage.",
+          "effect": "You tap into the predator speed of a lion. You [Stride](/action/stride-player-core) up to half your Speed and make a [Strike](/action/strike-player-core) against a target. If that creature is within reach of an ally, regardless if they would normally provide [flanking](/rule/flanking-rules-2375) or not, that creature is considered [off-guard](/condition/off-guard-player-core) to your Strike. Your additional precision damage against an off-guard creature increases to 1d4. After using this, the lion head loses its additional precision damage. You can spend 10 minutes to rest and recharge the head.\n\n---\n\n**Goat** If your last action was to Stride at least half your Speed, this does an additional 1d4 force damage.",
           "description": "**Frequency** once per 10 minutes\n\n**Requirements** you have not made an attack this turn"
         },
         {
@@ -1934,8 +1934,8 @@
             "concentrate"
           ],
           "name": "Charging Horns",
-          "text": "**Frequency** once per 10 minutes\n\n**Effect** You swing the hammer around with the full force of a charging ram. Make a Strike against up to three enemies within your reach. The first two Strikes are at your current attack bonus, and the third is with the normal attack penalty. On a successful hit, the target takes an additional 1d6 force damage and is pushed back 5 feet, or 10 feet on a critical hit. After using this, the goat head loses its additional force damage. You can spend 10 minutes to rest and recharge the head.\n\n---",
-          "effect": "You swing the hammer around with the full force of a charging ram. Make a Strike against up to three enemies within your reach. The first two Strikes are at your current attack bonus, and the third is with the normal attack penalty. On a successful hit, the target takes an additional 1d6 force damage and is pushed back 5 feet, or 10 feet on a critical hit. After using this, the goat head loses its additional force damage. You can spend 10 minutes to rest and recharge the head.\n\n---",
+          "text": "**Frequency** once per 10 minutes\n\n**Effect** You swing the hammer around with the full force of a charging ram. Make a [Strike](/action/strike-player-core) against up to three enemies within your reach. The first two Strikes are at your current attack bonus, and the third is with the normal attack penalty. On a successful hit, the target takes an additional 1d6 force damage and is pushed back 5 feet, or 10 feet on a critical hit. After using this, the goat head loses its additional force damage. You can spend 10 minutes to rest and recharge the head.\n\n---",
+          "effect": "You swing the hammer around with the full force of a charging ram. Make a [Strike](/action/strike-player-core) against up to three enemies within your reach. The first two Strikes are at your current attack bonus, and the third is with the normal attack penalty. On a successful hit, the target takes an additional 1d6 force damage and is pushed back 5 feet, or 10 feet on a critical hit. After using this, the goat head loses its additional force damage. You can spend 10 minutes to rest and recharge the head.\n\n---",
           "description": "**Frequency** once per 10 minutes"
         }
       ],
@@ -2070,7 +2070,7 @@
     "systemVersion": "1.2.10",
     "name": "Constricting Meteor",
     "slug": "constricting-meteor-howl-of-the-wild",
-    "descr": "The weights of this *+1 striking meteor hammer* are shaped like snake heads, and anaconda scales adorn the chain.\n\n---",
+    "descr": "The weights of this *+1 [striking](/item/striking-gm-core) [meteor hammer](/item/meteor-hammer-tian-xia-character-guide-weapon-weapon-296)* are shaped like snake heads, and anaconda scales adorn the chain.\n\n---",
     "data": {
       "level": 8,
       "rarity": "uncommon",
@@ -2119,9 +2119,9 @@
             "concentrate"
           ],
           "name": "Coiling Chain",
-          "text": "**Requirements** Your last action was a successful melee Strike or [Trip](/action/trip-player-core) with the *constricting meteor*\n\n**Effect** The chain of the meteor hammer wraps around the target and squeezes. Attempt an Athletics check to [Grapple](/action/grapple-player-core) the creature with a +1 item bonus. In addition to being [Grabbed](/condition/grabbed-player-core) on a success, the target takes 1d10+7 bludgeoning damage.\n\n---",
-          "effect": "The chain of the meteor hammer wraps around the target and squeezes. Attempt an Athletics check to [Grapple](/action/grapple-player-core) the creature with a +1 item bonus. In addition to being [Grabbed](/condition/grabbed-player-core) on a success, the target takes 1d10+7 bludgeoning damage.\n\n---",
-          "description": "**Requirements** Your last action was a successful melee Strike or [Trip](/action/trip-player-core) with the *constricting meteor*"
+          "text": "**Requirements** Your last action was a successful melee [Strike](/action/strike-player-core) or [Trip](/action/trip-player-core) with the *constricting meteor*\n\n**Effect** The chain of the meteor hammer wraps around the target and squeezes. Attempt an [Athletics](/rule/athletics-skill-player-core) check to [Grapple](/action/grapple-player-core) the creature with a +1 item bonus. In addition to being [Grabbed](/condition/grabbed-player-core) on a success, the target takes 1d10+7 bludgeoning damage.\n\n---",
+          "effect": "The chain of the meteor hammer wraps around the target and squeezes. Attempt an [Athletics](/rule/athletics-skill-player-core) check to [Grapple](/action/grapple-player-core) the creature with a +1 item bonus. In addition to being [Grabbed](/condition/grabbed-player-core) on a success, the target takes 1d10+7 bludgeoning damage.\n\n---",
+          "description": "**Requirements** Your last action was a successful melee [Strike](/action/strike-player-core) or [Trip](/action/trip-player-core) with the *constricting meteor*"
         }
       ],
       "craftRequirements": "The initial raw materials must include the scales of a giant anaconda."
@@ -2157,7 +2157,7 @@
     "systemVersion": "1.2.10",
     "name": "Constricting Whip Tail",
     "slug": "constricting-whip-tail-howl-of-the-wild",
-    "descr": "You have a strong, prehensile tail. You gain a tail unarmed attack that deals 1d6 bludgeoning damage. This tail is in the brawling group. You gain a +1 item bonus to Acrobatics checks to [Balance](/action/balance-player-core) and to Athletics checks to Climb. You can also use your tail for the [Grab An Edge](/action/grab-an-edge-player-core) action, even if your hands are otherwise occupied.\n\nYou can use your tail unarmed attack to [Grapple](/action/grapple-player-core) even if you don't have a free hand. You gain a +2 item bonus to Athletics checks to Grapple.",
+    "descr": "You have a strong, prehensile tail. You gain a tail [unarmed](/trait/unarmed) attack that deals 1d6 bludgeoning damage. This tail is in the brawling group. You gain a +1 item bonus to [Acrobatics](/rule/acrobatics-skill-player-core) checks to [Balance](/action/balance-player-core) and to [Athletics](/rule/athletics-skill-player-core) checks to [Climb](/action/climb-player-core). You can also use your tail for the [Grab An Edge](/action/grab-an-edge-player-core) action, even if your hands are otherwise occupied.\n\nYou can use your tail unarmed attack to [Grapple](/action/grapple-player-core) even if you don't have a free hand. You gain a +2 item bonus to Athletics checks to Grapple.",
     "data": {
       "level": 7,
       "rarity": "common",
@@ -2213,7 +2213,7 @@
     "systemVersion": "1.2.10",
     "name": "Deadly Slashing Claws",
     "slug": "deadly-slashing-claws-howl-of-the-wild",
-    "descr": "Sharp claws have been grafted to your hands or feet, perhaps extending from your knuckles or the tips of your toes. You gain a claw unarmed attack that deals 1d6 slashing damage. These claws are in the brawling group and have the agile, deadly d8, and [finesse](/trait/finesse) traits.",
+    "descr": "Sharp claws have been grafted to your hands or feet, perhaps extending from your knuckles or the tips of your toes. You gain a claw [unarmed](/trait/unarmed) attack that deals 1d6 slashing damage. These claws are in the brawling group and have the [agile](/trait/agile), deadly d8, and [finesse](/trait/finesse) traits.",
     "data": {
       "level": 7,
       "rarity": "common",
@@ -2330,7 +2330,7 @@
     "systemVersion": "1.2.10",
     "name": "Distracting Carapace",
     "slug": "distracting-carapace-howl-of-the-wild",
-    "descr": "Your skin is studded with pieces of iridescent chitin that ripple like oil on water. When you move your body in a distracting way, your allies can take advantage to move stealthily. When you [Aid](/action/aid-player-core) an ally who is trying to [Create A Diversion](/action/create-a-diversion-player-core), instead of the usual effects of Aid, you can roll an Acrobatics or Performance check and use that result to determine the outcome of the diversion, instead of attempting a Deception check.",
+    "descr": "Your skin is studded with pieces of iridescent chitin that ripple like oil on water. When you move your body in a distracting way, your allies can take advantage to move stealthily. When you [Aid](/action/aid-player-core) an ally who is trying to [Create A Diversion](/action/create-a-diversion-player-core), instead of the usual effects of Aid, you can roll an [Acrobatics](/rule/acrobatics-skill-player-core) or [Performance](/rule/performance-skill-player-core) check and use that result to determine the outcome of the diversion, instead of attempting a [Deception](/rule/deception-skill-player-core) check.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -2387,7 +2387,7 @@
     "systemVersion": "1.2.10",
     "name": "Dweomerveil",
     "slug": "dweomerveil-howl-of-the-wild",
-    "descr": "This soft covering for the mouth and nose is made from the sleek fur of a dweomercat and is fastened with two gnarled teeth of the same beast. Each day during daily preparations, you must brush and oil the veil. At the conclusion of the activity, select one tradition of magic (arcane, divine, occult, or primal). You gain a +1 item bonus to all saves against magic from that tradition until your next daily preparations.\n\n---",
+    "descr": "This soft covering for the mouth and nose is made from the sleek fur of a [dweomercat](/creature/dweomercat-monster-core-2) and is fastened with two gnarled teeth of the same beast. Each day during daily preparations, you must brush and oil the veil. At the conclusion of the activity, select one tradition of magic ([arcane](/trait/arcane), [divine](/trait/divine), [occult](/trait/occult), or [primal](/trait/primal)). You gain a +1 item bonus to all saves against magic from that tradition until your next daily preparations.\n\n---",
     "data": {
       "level": 8,
       "rarity": "rare",
@@ -2413,11 +2413,11 @@
         {
           "actions": "reaction",
           "name": "Dimension Leap",
-          "text": "(concentration, teleportation)\n\n**Frequency** once per day\n\n**Trigger** You succeed at a saving throw against a spell from the chosen tradition\n\n**Effect** Your veil billows out and you disappear behind it. You use the traces of dweomercat magic to teleport yourself instantly to any unoccupied square within 30 feet. If you critically succeeded at the triggering save, you can instead teleport within 45 feet.\n\n---",
-          "effect": "Your veil billows out and you disappear behind it. You use the traces of dweomercat magic to teleport yourself instantly to any unoccupied square within 30 feet. If you critically succeeded at the triggering save, you can instead teleport within 45 feet.\n\n---",
+          "text": "(concentration, [teleportation](/trait/teleportation))\n\n**Frequency** once per day\n\n**Trigger** You succeed at a saving throw against a spell from the chosen tradition\n\n**Effect** Your veil billows out and you disappear behind it. You use the traces of [dweomercat](/creature/dweomercat-monster-core-2) magic to teleport yourself instantly to any unoccupied square within 30 feet. If you critically succeeded at the triggering save, you can instead teleport within 45 feet.\n\n---",
+          "effect": "Your veil billows out and you disappear behind it. You use the traces of [dweomercat](/creature/dweomercat-monster-core-2) magic to teleport yourself instantly to any unoccupied square within 30 feet. If you critically succeeded at the triggering save, you can instead teleport within 45 feet.\n\n---",
           "trigger": "You succeed at a saving throw against a spell from the chosen tradition",
           "triggerBeforeDescription": false,
-          "description": "(concentration, teleportation)\n\n**Frequency** once per day"
+          "description": "(concentration, [teleportation](/trait/teleportation))\n\n**Frequency** once per day"
         }
       ],
       "craftRequirements": "The initial raw materials must include the hide and teeth of a dweomercat."
@@ -2639,8 +2639,8 @@
             "visual"
           ],
           "name": "Spotlight",
-          "text": "**Frequency** once per day\n\n**Effect** Flipping a concealed lever in the lantern's handle triggers a small current to pass through the solution. The eggs brighten and emit a series of brilliant flashes in a 30-foot cone. Each creature in the area of effect must attempt a Fortitude DC 18 save.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is [Dazzled](/condition/dazzled-player-core) for 1 round.\n\n**Failure** The creature is [Blinded](/condition/blinded-player-core) for 1 round.\n\n**Critical Failure** The creature is blinded for 1 minute.\n\n---",
-          "effect": "Flipping a concealed lever in the lantern's handle triggers a small current to pass through the solution. The eggs brighten and emit a series of brilliant flashes in a 30-foot cone. Each creature in the area of effect must attempt a Fortitude DC 18 save.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is [Dazzled](/condition/dazzled-player-core) for 1 round.\n\n**Failure** The creature is [Blinded](/condition/blinded-player-core) for 1 round.\n\n**Critical Failure** The creature is blinded for 1 minute.\n\n---",
+          "text": "**Frequency** once per day\n\n**Effect** Flipping a concealed lever in the lantern's handle triggers a small current to pass through the solution. The eggs brighten and emit a series of brilliant flashes in a 30-foot [cone](/rule/cone-rules-2386). Each creature in the area of effect must attempt a Fortitude DC 18 save.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is [Dazzled](/condition/dazzled-player-core) for 1 round.\n\n**Failure** The creature is [Blinded](/condition/blinded-player-core) for 1 round.\n\n**Critical Failure** The creature is blinded for 1 minute.\n\n---",
+          "effect": "Flipping a concealed lever in the lantern's handle triggers a small current to pass through the solution. The eggs brighten and emit a series of brilliant flashes in a 30-foot [cone](/rule/cone-rules-2386). Each creature in the area of effect must attempt a Fortitude DC 18 save.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is [Dazzled](/condition/dazzled-player-core) for 1 round.\n\n**Failure** The creature is [Blinded](/condition/blinded-player-core) for 1 round.\n\n**Critical Failure** The creature is blinded for 1 minute.\n\n---",
           "description": "**Frequency** once per day"
         }
       ],
@@ -2709,7 +2709,7 @@
     "systemVersion": "1.2.10",
     "name": "Frogskin Tincture",
     "slug": "frogskin-tincture-howl-of-the-wild",
-    "descr": "---\n\nOnce you imbibe this bitter elixir, your skin exudes a toxin for 1 hour, affecting any creature that hits you with a jaws Strike or other bite attack. If you are Swallowed Whole by another creature, they are automatically exposed to the poison every round and take a –2 penalty to their saving throw against it.\n\n**Frogskin Tincture Poison** (poison)\n\n**Saving Throw** Fortitude DC 22\n\n**Maximum Duration** 6 rounds\n\n**Stage 1** 2d4 poison damage (1 round)\n\n**Stage 2** 2d6 poison damage and [Enfeebled 2](/condition/enfeebled-player-core) (1 round)\n\n**Stage 3** 3d6 poison damage, Enfeebled 3, and [Sickened 1](/condition/sickened-player-core) (1 round)",
+    "descr": "---\n\nOnce you imbibe this bitter elixir, your skin exudes a toxin for 1 hour, affecting any creature that hits you with a jaws [Strike](/action/strike-player-core) or other bite attack. If you are Swallowed Whole by another creature, they are automatically exposed to the poison every round and take a –2 penalty to their saving throw against it.\n\n**Frogskin Tincture Poison** ([poison](/trait/poison))\n\n**Saving Throw** Fortitude DC 22\n\n**Maximum Duration** 6 rounds\n\n**Stage 1** 2d4 poison damage (1 round)\n\n**Stage 2** 2d6 poison damage and [Enfeebled 2](/condition/enfeebled-player-core) (1 round)\n\n**Stage 3** 3d6 poison damage, Enfeebled 3, and [Sickened 1](/condition/sickened-player-core) (1 round)",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -2779,7 +2779,7 @@
     "systemVersion": "1.2.10",
     "name": "Fulmination Fang",
     "slug": "fulmination-fang-howl-of-the-wild",
-    "descr": "The stock and barrel of this *+1 striking gun sword* are lined with scales from a storm snake. Their insulating properties grant their wielder some protection against electricity.\n\n---",
+    "descr": "The stock and barrel of this *+1 [striking](/item/striking-gm-core) gun sword* are lined with scales from a [storm snake](/creature/storm-snake-howl-of-the-wild). Their insulating properties grant their wielder some protection against electricity.\n\n---",
     "data": {
       "level": 4,
       "rarity": "uncommon",
@@ -2822,8 +2822,8 @@
         {
           "actions": "reaction",
           "name": "Lightning Rod",
-          "text": "**Trigger** You take electricity damage\n\n**Effect** You gain resistance 5 to the triggering damage, and the *fulmination fang* crackles with the absorbed energy. You can Interact to change between the gun sword's current usage (melee to ranged, or ranged to melee). The next melee Strike you make with the *fulmination fang* within the next minute deals an additional 1d6 electricity damage. After a minute, the absorbed energy dissipates.\n\nEffect: Lightning Rod\n\n---",
-          "effect": "You gain resistance 5 to the triggering damage, and the *fulmination fang* crackles with the absorbed energy. You can Interact to change between the gun sword's current usage (melee to ranged, or ranged to melee). The next melee Strike you make with the *fulmination fang* within the next minute deals an additional 1d6 electricity damage. After a minute, the absorbed energy dissipates.\n\nEffect: Lightning Rod\n\n---",
+          "text": "**Trigger** You take electricity damage\n\n**Effect** You gain [resistance](/rule/resistance-rules-2318) 5 to the triggering damage, and the *fulmination fang* crackles with the absorbed energy. You can [Interact](/action/interact-player-core) to change between the gun sword's current usage (melee to ranged, or ranged to melee). The next melee [Strike](/action/strike-player-core) you make with the *fulmination fang* within the next minute deals an additional 1d6 electricity damage. After a minute, the absorbed energy dissipates.\n\nEffect: Lightning Rod\n\n---",
+          "effect": "You gain [resistance](/rule/resistance-rules-2318) 5 to the triggering damage, and the *fulmination fang* crackles with the absorbed energy. You can [Interact](/action/interact-player-core) to change between the gun sword's current usage (melee to ranged, or ranged to melee). The next melee [Strike](/action/strike-player-core) you make with the *fulmination fang* within the next minute deals an additional 1d6 electricity damage. After a minute, the absorbed energy dissipates.\n\nEffect: Lightning Rod\n\n---",
           "trigger": "You take electricity damage",
           "triggerBeforeDescription": true,
           "description": ""
@@ -2861,7 +2861,7 @@
     "systemVersion": "1.2.10",
     "name": "Giant Catch Pole",
     "slug": "giant-catch-pole-howl-of-the-wild",
-    "descr": "This sturdy pole has a rope attached to one end in a loop with the other end extending to the handle. You can pull the handle side of the rope to tighten the loop. Using this loop, you can [Grapple](/action/grapple-player-core) without having a free hand. A creature [grabbed](/condition/grabbed-player-core) this way receives a –2 circumstance penalty to attack rolls when Striking with an unarmed attack. Due to limitations in the size of the loop, a catch pole can only be used on creatures sized Medium or smaller.\n\nA giant catch pole is made from thicker steel and heavier rope. It functions the same as a catch pole but can be used to Grapple creatures up to your normal size limit. However, the implement is so ungainly that you are [Clumsy 1](/condition/clumsy-player-core) while wielding it.\n\nEffect: Catch Pole",
+    "descr": "This sturdy pole has a rope attached to one end in a loop with the other end extending to the handle. You can pull the handle side of the rope to tighten the loop. Using this loop, you can [Grapple](/action/grapple-player-core) without having a free hand. A creature [grabbed](/condition/grabbed-player-core) this way receives a –2 circumstance penalty to attack rolls when [Striking](/action/strike-player-core) with an unarmed attack. Due to limitations in the size of the loop, a catch pole can only be used on creatures sized Medium or smaller.\n\nA giant catch pole is made from thicker steel and heavier rope. It functions the same as a catch pole but can be used to Grapple creatures up to your normal size limit. However, the implement is so ungainly that you are [Clumsy 1](/condition/clumsy-player-core) while wielding it.\n\nEffect: Catch Pole",
     "data": {
       "level": 3,
       "rarity": "uncommon",
@@ -2897,7 +2897,7 @@
     "systemVersion": "1.2.10",
     "name": "Giant Squid Lash",
     "slug": "giant-squid-lash-howl-of-the-wild",
-    "descr": "Three dried tentacles from a giant squid studded with pufferfish spines have been twisted together to form this robust *+1 Wounding whip*. With a clever flick of the wrist, they can be unfurled into a deadly arc of poisonous barbs.\n\n---",
+    "descr": "Three dried tentacles from a giant squid studded with pufferfish spines have been twisted together to form this robust *+1 [Wounding](/item/wounding-gm-core) [whip](/item/whip-player-core)*. With a clever flick of the wrist, they can be unfurled into a deadly arc of poisonous barbs.\n\n---",
     "data": {
       "level": 10,
       "rarity": "uncommon",
@@ -2951,8 +2951,8 @@
             "manipulate"
           ],
           "name": "Poison Barrage",
-          "text": "**Frequency** once per hour\n\n**Effect** You lash out with the whip's three tentacles in a 15-foot cone. Each creature inside the cone must attempt a basic Fortitude DC 27 save or take 4d6 poison damage. On a critical failure, the creature also takes 1d6 persistent poison damage.\n\n---",
-          "effect": "You lash out with the whip's three tentacles in a 15-foot cone. Each creature inside the cone must attempt a basic Fortitude DC 27 save or take 4d6 poison damage. On a critical failure, the creature also takes 1d6 persistent poison damage.\n\n---",
+          "text": "**Frequency** once per hour\n\n**Effect** You lash out with the whip's three tentacles in a 15-foot [cone](/rule/cone-rules-2386). Each creature inside the cone must attempt a basic Fortitude DC 27 save or take 4d6 poison damage. On a critical failure, the creature also takes 1d6 [persistent poison damage](/condition/persistent-damage-player-core).\n\n---",
+          "effect": "You lash out with the whip's three tentacles in a 15-foot [cone](/rule/cone-rules-2386). Each creature inside the cone must attempt a basic Fortitude DC 27 save or take 4d6 poison damage. On a critical failure, the creature also takes 1d6 [persistent poison damage](/condition/persistent-damage-player-core).\n\n---",
           "description": "**Frequency** once per hour"
         }
       ],
@@ -3159,7 +3159,7 @@
     "systemVersion": "1.2.10",
     "name": "Goring Horn",
     "slug": "goring-horn-howl-of-the-wild",
-    "descr": "A beast's horn or horns have been grafted onto your skull. You gain a horn unarmed attack that deals 1d8 piercing damage. This horn is in the brawling group and has the forceful and [shove](/trait/shove) traits.",
+    "descr": "A beast's horn or horns have been grafted onto your skull. You gain a horn [unarmed](/trait/unarmed) attack that deals 1d8 piercing damage. This horn is in the brawling group and has the [forceful](/trait/forceful) and [shove](/trait/shove) traits.",
     "data": {
       "level": 7,
       "rarity": "common",
@@ -3266,7 +3266,7 @@
     "systemVersion": "1.2.10",
     "name": "High-contrast Goggles",
     "slug": "high-contrast-goggles-howl-of-the-wild",
-    "descr": "Made with a brightly colored leather strap, these goggles have a series of overlapping lenses in an array of colors spanning the spectrum of visible light. The effect of this is that every color is more vibrant and similar shades have higher contrast. This means that shapes of even similar colors tend to stand out more, allowing the wearer to see even camouflage easier. As an [Interact](/action/interact-player-core) action, you can set the lenses to make things stand out at your current location. Until you move, you gain a +1 item bonus to Perception checks when you [Seek](/action/seek-player-core).",
+    "descr": "Made with a brightly colored leather strap, these goggles have a series of overlapping lenses in an array of colors spanning the spectrum of visible light. The effect of this is that every color is more vibrant and similar shades have higher contrast. This means that shapes of even similar colors tend to stand out more, allowing the wearer to see even camouflage easier. As an [Interact](/action/interact-player-core) action, you can set the lenses to make things stand out at your current location. Until you move, you gain a +1 item bonus to [Perception](/rule/perception-rules-2298) checks when you [Seek](/action/seek-player-core).",
     "data": {
       "level": 4,
       "rarity": "uncommon",
@@ -3302,7 +3302,7 @@
     "systemVersion": "1.2.10",
     "name": "Hippogriff Feather",
     "slug": "hippogriff-feather-howl-of-the-wild",
-    "descr": "---\n\nTawny-colored hippogriff feathers can be up to 2 feet long. Used as a catalyst with a [Ghostly Carrier](/spell/ghostly-carrier-player-core) spell, a single *hippogriff feather* grants the hand semicorporeal wings that increase the hand's maneuverability. The hand has a range of only 60 feet, but its increased agility grants it a +1 status bonus to its AC and Reflex saves.",
+    "descr": "---\n\nTawny-colored [hippogriff](/creature/hippogriff-monster-core) feathers can be up to 2 feet long. Used as a catalyst with a [Ghostly Carrier](/spell/ghostly-carrier-player-core) spell, a single *hippogriff feather* grants the hand semicorporeal wings that increase the hand's maneuverability. The hand has a range of only 60 feet, but its increased agility grants it a +1 status bonus to its AC and Reflex saves.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -3363,7 +3363,7 @@
     "systemVersion": "1.2.10",
     "name": "Hippopotamus Klar",
     "slug": "hippopotamus-klar-howl-of-the-wild",
-    "descr": "This *+1 striking klar* is fashioned from the skull of a hippopotamus, with one of its canines acting as the blade. While wielding a *hippopotamus klar*, you gain a +1 item bonus to Intimidation checks.\n\n---",
+    "descr": "This *+1 [striking](/item/striking-gm-core) klar* is fashioned from the skull of a [hippopotamus](/creature/hippopotamus-monster-core-2), with one of its canines acting as the blade. While wielding a *hippopotamus klar*, you gain a +1 item bonus to [Intimidation](/rule/intimidation-skill-player-core) checks.\n\n---",
     "data": {
       "level": 10,
       "rarity": "uncommon",
@@ -3400,8 +3400,8 @@
             "manipulate"
           ],
           "name": "Engulfing Jaws",
-          "text": "**Frequency** once per day\n\n**Effect** The hippo jaws of the shield open impossibly wide. Make a melee Strike with the klar blade targeting two creatures adjacent to each other. Roll the attack and damage once and apply it to each creature separately. This counts as two attacks for your multiple attack penalty.\n\n---",
-          "effect": "The hippo jaws of the shield open impossibly wide. Make a melee Strike with the klar blade targeting two creatures adjacent to each other. Roll the attack and damage once and apply it to each creature separately. This counts as two attacks for your multiple attack penalty.\n\n---",
+          "text": "**Frequency** once per day\n\n**Effect** The hippo jaws of the shield open impossibly wide. Make a melee [Strike](/action/strike-player-core) with the klar blade targeting two creatures adjacent to each other. Roll the attack and damage once and apply it to each creature separately. This counts as two attacks for your [multiple attack penalty](/rule/multiple-attack-penalty-rules-2289).\n\n---",
+          "effect": "The hippo jaws of the shield open impossibly wide. Make a melee [Strike](/action/strike-player-core) with the klar blade targeting two creatures adjacent to each other. Roll the attack and damage once and apply it to each creature separately. This counts as two attacks for your [multiple attack penalty](/rule/multiple-attack-penalty-rules-2289).\n\n---",
           "description": "**Frequency** once per day"
         }
       ],
@@ -3436,7 +3436,7 @@
     "systemVersion": "1.2.10",
     "name": "Hive Mother Bottle",
     "slug": "hive-mother-bottle-howl-of-the-wild",
-    "descr": "---\n\nThis bottle is packed with dirt, though the shrunken corpse of an ankhrav hive mother is buried within. When you open the bottle, the effigy of a Huge ankhrav hive mother emerges, burrows up to 20 feet, and then erupts from the ground spraying acid, creating a 15-foot-by-15-foot pit that's 10 feet deep. Creatures standing in this area take 6d6 acid damage and 1d6 persistent acid damage (basic Reflex DC 24 save). A success or critical success means the creature also leaps to safety, landing in the nearest space adjacent to the pit. A failure or critical failure means the creature falls into the pit. Climbing out of the pit requires a successful Athletics DC 22 check.\n\n---",
+    "descr": "---\n\nThis bottle is packed with dirt, though the shrunken corpse of an [ankhrav hive mother](/creature/ankhrav-hive-mother-monster-core) is buried within. When you open the bottle, the effigy of a Huge ankhrav hive mother emerges, burrows up to 20 feet, and then erupts from the ground spraying acid, creating a 15-foot-by-15-foot pit that's 10 feet deep. Creatures standing in this area take 6d6 acid damage and 1d6 [persistent acid damage](/condition/persistent-damage-player-core) (basic Reflex DC 24 save). A success or critical success means the creature also leaps to safety, landing in the nearest space adjacent to the pit. A failure or critical failure means the creature falls into the pit. Climbing out of the pit requires a successful Athletics DC 22 check.\n\n---",
     "data": {
       "level": 8,
       "rarity": "uncommon",
@@ -3501,7 +3501,7 @@
     "systemVersion": "1.2.10",
     "name": "Hodag Leather",
     "slug": "hodag-leather-howl-of-the-wild",
-    "descr": "Dyed green and white and studded with the natural spines of a hodag, this *+1 Deathless studded leather armor* is an imposing sight, especially when its wearer is barreling towards you.\n\n---",
+    "descr": "Dyed green and white and studded with the natural spines of a [hodag](/creature/hodag-monster-core-2), this *+1 Deathless [studded leather armor](/item/studded-leather-armor-player-core)* is an imposing sight, especially when its wearer is barreling towards you.\n\n---",
     "data": {
       "level": 8,
       "rarity": "uncommon",
@@ -3538,8 +3538,8 @@
             "manipulate"
           ],
           "name": "Hodag Toss",
-          "text": "**Effect** You Stride up to your Speed and make a Strike at the end of your movement. If you succeed at your Strike, attempt an Athletics check against the creature's Fortitude DC. On a success, the creature is thrown 10 feet in a straight line in the direction of your choice and lands Prone. If the creature is knocked into a solid object, it takes 1d4 rounds.\n\n---",
-          "effect": "You Stride up to your Speed and make a Strike at the end of your movement. If you succeed at your Strike, attempt an Athletics check against the creature's Fortitude DC. On a success, the creature is thrown 10 feet in a straight line in the direction of your choice and lands Prone. If the creature is knocked into a solid object, it takes 1d4 rounds.\n\n---",
+          "text": "**Effect** You [Stride](/action/stride-player-core) up to your Speed and make a [Strike](/action/strike-player-core) at the end of your movement. If you succeed at your Strike, attempt an [Athletics](/rule/athletics-skill-player-core) check against the creature’s Fortitude DC. On a success, the creature is thrown 10 feet in a straight line in the direction of your choice and lands [prone](/condition/prone-player-core). If the creature is knocked into a solid object, it takes 1d6 bludgeoning damage before landing prone. You can instead toss the creature straight up into the air. The creature lands in the same square it occupied, and takes 1d6 bludgeoning damage as it lands prone. You can’t use this ability again for 1d4 rounds.",
+          "effect": "You [Stride](/action/stride-player-core) up to your Speed and make a [Strike](/action/strike-player-core) at the end of your movement. If you succeed at your Strike, attempt an [Athletics](/rule/athletics-skill-player-core) check against the creature’s Fortitude DC. On a success, the creature is thrown 10 feet in a straight line in the direction of your choice and lands [prone](/condition/prone-player-core). If the creature is knocked into a solid object, it takes 1d6 bludgeoning damage before landing prone. You can instead toss the creature straight up into the air. The creature lands in the same square it occupied, and takes 1d6 bludgeoning damage as it lands prone. You can’t use this ability again for 1d4 rounds.",
           "description": ""
         }
       ],
@@ -3573,7 +3573,7 @@
     "systemVersion": "1.2.10",
     "name": "Howler Pistol",
     "slug": "howler-pistol-howl-of-the-wild",
-    "descr": "Designed by a gunsmith as a personal challenge, a *howler pistol* strikes a miniature version of the *sonic horn* siege weapon's resonating orb with its hammer to generate beams of sonic energy. A *howler pistol* is a *+1 striking dragon mouth pistol* that deals sonic damage instead of piercing damage and doesn't have the [concussive](/trait/concussive) trait.\n\n---",
+    "descr": "Designed by a gunsmith as a personal challenge, a *howler pistol* strikes a miniature version of the *sonic horn* siege weapon's resonating orb with its hammer to generate beams of sonic energy. A *howler pistol* is a *+1 [striking](/item/striking-gm-core) dragon mouth pistol* that deals sonic damage instead of piercing damage and doesn't have the [concussive](/trait/concussive) trait.\n\n---",
     "data": {
       "level": 10,
       "rarity": "rare",
@@ -3609,8 +3609,8 @@
             "manipulate"
           ],
           "name": "Resonant Shatter",
-          "text": "**Frequency** once per day\n\n**Requirements** The *howler pistol* is loaded\n\n**Effect** You over-torque the *howler pistol*'s hammer to strike the resonating orb harder than normal. The gun fires a concentrated burst of sonic energy that shatters a nearby stone or rock surface, creating a 10-foot burst at a point of impact within the gun's first range increment. Creatures in the area take 5d6 piercing damage (basic Reflex DC 27 save).\n\n---",
-          "effect": "You over-torque the *howler pistol*'s hammer to strike the resonating orb harder than normal. The gun fires a concentrated burst of sonic energy that shatters a nearby stone or rock surface, creating a 10-foot burst at a point of impact within the gun's first range increment. Creatures in the area take 5d6 piercing damage (basic Reflex DC 27 save).\n\n---",
+          "text": "**Frequency** once per day\n\n**Requirements** The *howler pistol* is loaded\n\n**Effect** You over-torque the *howler pistol*'s hammer to strike the resonating orb harder than normal. The gun fires a concentrated burst of sonic energy that shatters a nearby stone or rock surface, creating a 10-foot [burst](/rule/burst-rules-2385) at a point of impact within the gun's first range increment. Creatures in the area take 5d6 piercing damage (basic Reflex DC 27 save).\n\n---",
+          "effect": "You over-torque the *howler pistol*'s hammer to strike the resonating orb harder than normal. The gun fires a concentrated burst of sonic energy that shatters a nearby stone or rock surface, creating a 10-foot [burst](/rule/burst-rules-2385) at a point of impact within the gun's first range increment. Creatures in the area take 5d6 piercing damage (basic Reflex DC 27 save).\n\n---",
           "description": "**Frequency** once per day\n\n**Requirements** The *howler pistol* is loaded"
         }
       ],
@@ -3644,7 +3644,7 @@
     "systemVersion": "1.2.10",
     "name": "Hydra Mutagen",
     "slug": "hydra-mutagen-howl-of-the-wild",
-    "descr": "---\n\nYou sprout a second head, increasing your awareness, intuition, and cognitive ability but also causing your physical capabilities to be impaired as both minds struggle to control a single body.\n\n**Benefit** For 10 minutes, you gain all-around vision and a +3 item bonus to all Intelligence- and Wisdom-based skill checks. Once during the mutagen's effect, if you fail or critically fail a Will saving throw against a mental effect, you can treat the result as one degree of success better.\n\n**Drawback** You are [Clumsy 1](/condition/clumsy-player-core) for 10 minutes.\n\nEffect: Hydra Mutagen",
+    "descr": "---\n\nYou sprout a second head, increasing your awareness, intuition, and cognitive ability but also causing your physical capabilities to be impaired as both minds struggle to control a single body.\n\n**Benefit** For 10 minutes, you gain [all-around vision](/action/all-around-vision-monster-core) and a +3 item bonus to all Intelligence- and Wisdom-based skill checks. Once during the mutagen's effect, if you fail or critically fail a Will saving throw against a [mental](/trait/mental) effect, you can treat the result as one degree of success better.\n\n**Drawback** You are [Clumsy 1](/condition/clumsy-player-core) for 10 minutes.\n\nEffect: Hydra Mutagen",
     "data": {
       "level": 13,
       "rarity": "common",
@@ -3714,7 +3714,7 @@
     "systemVersion": "1.2.10",
     "name": "Hydrocannon",
     "slug": "hydrocannon-howl-of-the-wild",
-    "descr": "This *+1 striking hand cannon* is crafted by wrapping the water-producing organ cluster of a grodair around its barrel, eliminating the need for ammunition, though the living tissue must be maintained with 1 sp of specialized nutrient feed each day. If not, its misfire check is Flat DC 10. If you fail this misfire check, the organ bursts, dealing an amount of bludgeoning damage equal to double the number of weapon damage dice to you and rendering the *hydrocannon* broken.\n\n---",
+    "descr": "This *+1 [striking](/item/striking-gm-core) hand cannon* is crafted by wrapping the water-producing organ cluster of a [grodair](/creature/grodair-monster-core-2) around its barrel, eliminating the need for ammunition, though the living tissue must be maintained with 1 sp of specialized nutrient feed each day. If not, its misfire check is Flat DC 10. If you fail this misfire check, the organ bursts, dealing an amount of bludgeoning damage equal to double the number of weapon damage dice to you and rendering the *hydrocannon* broken.\n\n---",
     "data": {
       "level": 5,
       "rarity": "uncommon",
@@ -3747,8 +3747,8 @@
         {
           "actions": "two",
           "name": "Tinker Shot",
-          "text": "(manipulation)\n\n**Frequency** once per minute\n\n**Effect** You fiddle with the pressure regulator on the *hydrocannon* and then make a ranged Strike with the gun. A successful attack has an additional effect depending on which modular configuration the *hydrocannon* is currently in.\n\n**Bludgeoning** The target is pushed 5 feet away from you; this forced movement is increased to 10 feet on a critical hit.\n\n**Piercing** The target takes a –10-foot circumstance penalty to its Speeds for 1 round.\n\n**Slashing** The target takes 1d6 bleed damage.\n\n---",
-          "effect": "You fiddle with the pressure regulator on the *hydrocannon* and then make a ranged Strike with the gun. A successful attack has an additional effect depending on which modular configuration the *hydrocannon* is currently in.\n\n**Bludgeoning** The target is pushed 5 feet away from you; this forced movement is increased to 10 feet on a critical hit.\n\n**Piercing** The target takes a –10-foot circumstance penalty to its Speeds for 1 round.\n\n**Slashing** The target takes 1d6 bleed damage.\n\n---",
+          "text": "(manipulation)\n\n**Frequency** once per minute\n\n**Effect** You fiddle with the pressure regulator on the *hydrocannon* and then make a ranged [Strike](/action/strike-player-core) with the gun. A successful attack has an additional effect depending on which modular configuration the *hydrocannon* is currently in.\n\n**Bludgeoning** The target is pushed 5 feet away from you; this [forced movement](/rule/forced-movement-rules-2364) is increased to 10 feet on a critical hit.\n\n**Piercing** The target takes a –10-foot circumstance penalty to its Speeds for 1 round.\n\n**Slashing** The target takes 1d6 bleed damage.\n\n---",
+          "effect": "You fiddle with the pressure regulator on the *hydrocannon* and then make a ranged [Strike](/action/strike-player-core) with the gun. A successful attack has an additional effect depending on which modular configuration the *hydrocannon* is currently in.\n\n**Bludgeoning** The target is pushed 5 feet away from you; this [forced movement](/rule/forced-movement-rules-2364) is increased to 10 feet on a critical hit.\n\n**Piercing** The target takes a –10-foot circumstance penalty to its Speeds for 1 round.\n\n**Slashing** The target takes 1d6 bleed damage.\n\n---",
           "description": "(manipulation)\n\n**Frequency** once per minute"
         }
       ],
@@ -3980,8 +3980,8 @@
             "manipulate"
           ],
           "name": "Dispelling Blast",
-          "text": "**Frequency** once per day\n\n**Effect** The *leydroth spellbreaker* emits a 30-foot cone of dispelling energy. Attempt a single counteract check at +25 against each spell or magical effect in the area, plus one item or effect on each creature in the area, with the effects of Dispel Magic.\n\n---",
-          "effect": "The *leydroth spellbreaker* emits a 30-foot cone of dispelling energy. Attempt a single counteract check at +25 against each spell or magical effect in the area, plus one item or effect on each creature in the area, with the effects of Dispel Magic.\n\n---",
+          "text": "**Frequency** once per day\n\n**Effect** The *leydroth spellbreaker* emits a 30-foot [cone](/rule/cone-rules-2386) of dispelling energy. Attempt a single counteract check at +25 against each spell or magical effect in the area, plus one item or effect on each creature in the area, with the effects of [Dispel Magic](/spell/dispel-magic-player-core).\n\n---",
+          "effect": "The *leydroth spellbreaker* emits a 30-foot [cone](/rule/cone-rules-2386) of dispelling energy. Attempt a single counteract check at +25 against each spell or magical effect in the area, plus one item or effect on each creature in the area, with the effects of [Dispel Magic](/spell/dispel-magic-player-core).\n\n---",
           "description": "**Frequency** once per day"
         }
       ],
@@ -4016,7 +4016,7 @@
     "systemVersion": "1.2.10",
     "name": "Mamlambo Scale",
     "slug": "mamlambo-scale-howl-of-the-wild",
-    "descr": "The faint glow beneath the thick, algae-green scales of this suit of *+1 resilient scale mail* hints at the armor's source.\n\n---",
+    "descr": "The faint glow beneath the thick, algae-green scales of this suit of *+1 [resilient](/item/resilient-gm-core) [scale mail](/item/scale-mail-player-core)* hints at the armor's source.\n\n---",
     "data": {
       "level": 10,
       "rarity": "rare",
@@ -4056,8 +4056,8 @@
             "visual"
           ],
           "name": "Luminous Lure",
-          "text": "**Frequency** Once per day\n\n**Effect** The *mamlambo scale* sheds dim light in a 20-foot emanation. The light has a duration of 1 minute, but you can extinguish the light with an [Interact](/action/interact-player-core) action. A creature that begins its turn in the light must attempt a Will DC 26 save. Regardless of the save's result, the creature is temporarily immune for 1 hour.\n\nEffect: Luminous Lure\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is [Slowed 1](/condition/slowed-player-core) for 1 round.\n\n**Failure** The creature is [Fascinated](/condition/fascinated-player-core), and for as long as it remains in the light, it must spend at least 1 of its actions on each of its turns to move closer to the source of the light. If the creature ends its movement adjacent to you, it is slowed 1 until it is out of the light or until you make a Strike against it.\n\n**Critical Failure** As failure, but the creature is also [Off Guard](/condition/off-guard-player-core) against the first Strike you make against it while it is slowed.\n\n---",
-          "effect": "The *mamlambo scale* sheds dim light in a 20-foot emanation. The light has a duration of 1 minute, but you can extinguish the light with an [Interact](/action/interact-player-core) action. A creature that begins its turn in the light must attempt a Will DC 26 save. Regardless of the save's result, the creature is temporarily immune for 1 hour.\n\nEffect: Luminous Lure\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is [Slowed 1](/condition/slowed-player-core) for 1 round.\n\n**Failure** The creature is [Fascinated](/condition/fascinated-player-core), and for as long as it remains in the light, it must spend at least 1 of its actions on each of its turns to move closer to the source of the light. If the creature ends its movement adjacent to you, it is slowed 1 until it is out of the light or until you make a Strike against it.\n\n**Critical Failure** As failure, but the creature is also [Off Guard](/condition/off-guard-player-core) against the first Strike you make against it while it is slowed.\n\n---",
+          "text": "**Frequency** Once per day\n\n**Effect** The *mamlambo scale* sheds [dim light](/rule/dim-light-rules-2403) in a 20-foot [emanation](/rule/emanation-rules-2387). The light has a duration of 1 minute, but you can extinguish the light with an [Interact](/action/interact-player-core) action. A creature that begins its turn in the light must attempt a Will DC 26 save. Regardless of the save's result, the creature is temporarily immune for 1 hour.\n\nEffect: Luminous Lure\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is [Slowed 1](/condition/slowed-player-core) for 1 round.\n\n**Failure** The creature is [Fascinated](/condition/fascinated-player-core), and for as long as it remains in the light, it must spend at least 1 of its actions on each of its turns to move closer to the source of the light. If the creature ends its movement adjacent to you, it is slowed 1 until it is out of the light or until you make a [Strike](/action/strike-player-core) against it.\n\n**Critical Failure** As failure, but the creature is also [Off Guard](/condition/off-guard-player-core) against the first Strike you make against it while it is slowed.\n\n---",
+          "effect": "The *mamlambo scale* sheds [dim light](/rule/dim-light-rules-2403) in a 20-foot [emanation](/rule/emanation-rules-2387). The light has a duration of 1 minute, but you can extinguish the light with an [Interact](/action/interact-player-core) action. A creature that begins its turn in the light must attempt a Will DC 26 save. Regardless of the save's result, the creature is temporarily immune for 1 hour.\n\nEffect: Luminous Lure\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is [Slowed 1](/condition/slowed-player-core) for 1 round.\n\n**Failure** The creature is [Fascinated](/condition/fascinated-player-core), and for as long as it remains in the light, it must spend at least 1 of its actions on each of its turns to move closer to the source of the light. If the creature ends its movement adjacent to you, it is slowed 1 until it is out of the light or until you make a [Strike](/action/strike-player-core) against it.\n\n**Critical Failure** As failure, but the creature is also [Off Guard](/condition/off-guard-player-core) against the first Strike you make against it while it is slowed.\n\n---",
           "description": "**Frequency** Once per day"
         }
       ],
@@ -4091,7 +4091,7 @@
     "systemVersion": "1.2.10",
     "name": "Mantis Plate",
     "slug": "mantis-plate-howl-of-the-wild",
-    "descr": "The beautiful plates of this *+2 resilient Greater Ready [full plate](/item/full-plate-player-core)* armor are shaped from the carapace of a deadly mantis, providing excellent protection with added flexibility. When wearing a suit of mantis plate, you gain a +2 item bonus to your Athletics DC.\n\n---",
+    "descr": "The beautiful plates of this *+2 [resilient](/item/resilient-gm-core) Greater Ready [full plate](/item/full-plate-player-core)* armor are shaped from the carapace of a [deadly mantis](/creature/deadly-mantis-monster-core), providing excellent protection with added flexibility. When wearing a suit of mantis plate, you gain a +2 item bonus to your [Athletics](/rule/athletics-skill-player-core) DC.\n\n---",
     "data": {
       "level": 13,
       "rarity": "rare",
@@ -4133,8 +4133,8 @@
             "manipulate"
           ],
           "name": "Mandible Vambraces",
-          "text": "**Effect** Make a melee Strike. If you succeed, the target is caught by the spikes on the armor's forearms, taking an additional 6d6 piercing damage (basic Reflex DC 30 save).\n\n---",
-          "effect": "Make a melee Strike. If you succeed, the target is caught by the spikes on the armor's forearms, taking an additional 6d6 piercing damage (basic Reflex DC 30 save).\n\n---",
+          "text": "**Effect** Make a melee [Strike](/action/strike-player-core). If you succeed, the target is caught by the spikes on the armor's forearms, taking an additional 6d6 piercing damage (basic Reflex DC 30 save).\n\n---",
+          "effect": "Make a melee [Strike](/action/strike-player-core). If you succeed, the target is caught by the spikes on the armor's forearms, taking an additional 6d6 piercing damage (basic Reflex DC 30 save).\n\n---",
           "description": ""
         }
       ],
@@ -4169,7 +4169,7 @@
     "systemVersion": "1.2.10",
     "name": "Mantle of the Tikbalang",
     "slug": "mantle-of-the-tikbalang-howl-of-the-wild",
-    "descr": "This long hide cloak is stitched with patches of the ebony hair of a tikbalang. While wearing this cloak, you take a –2 item penalty to saves against illusions but gain a +2 item bonus to Deception checks.\n\n---",
+    "descr": "This long hide cloak is stitched with patches of the ebony hair of a [tikbalang](/creature/tikbalang-monster-core-2). While wearing this cloak, you take a –2 item penalty to saves against illusions but gain a +2 item bonus to [Deception](/rule/deception-skill-player-core) checks.\n\n---",
     "data": {
       "level": 8,
       "rarity": "uncommon",
@@ -4236,7 +4236,7 @@
     "systemVersion": "1.2.10",
     "name": "Nightmare's Lament",
     "slug": "nightmare-s-lament-howl-of-the-wild",
-    "descr": "Ritually constructed from the bones of a nightmare, a *nightmare's lament* is a *+1 striking rapier pistol*. Thin wisps of dark smoke continually surround the red-flecked blade.\n\n---",
+    "descr": "Ritually constructed from the bones of a [nightmare](/creature/nightmare-monster-core), a *nightmare's lament* is a *+1 [striking](/item/striking-gm-core) rapier pistol*. Thin wisps of dark smoke continually surround the red-flecked blade.\n\n---",
     "data": {
       "level": 6,
       "rarity": "uncommon",
@@ -4415,7 +4415,7 @@
     "systemVersion": "1.2.10",
     "name": "Ommatophoric Mutagen",
     "slug": "ommatophoric-mutagen-howl-of-the-wild",
-    "descr": "---\n\nYour eyes bulge from their sockets and extend upwards from your head on long, prehensile stalks, greatly enhancing your eyesight and field of view but leaving you unable to close your eyes, increasing your vulnerability to harmful visual effects.\n\n**Benefit** You gain all-around vision, a +2 item bonus to visual Perception checks, and low-light vision if you don't already have it. These effects last for 1 minute.\n\n**Drawback** For 1 minute, you take a –2 penalty to saving throws against effects that have the [visual](/trait/visual) trait.\n\nEffect: Ommatophoric Mutagen",
+    "descr": "---\n\nYour eyes bulge from their sockets and extend upwards from your head on long, prehensile stalks, greatly enhancing your eyesight and field of view but leaving you unable to close your eyes, increasing your vulnerability to harmful visual effects.\n\n**Benefit** You gain [all-around vision](/action/all-around-vision-monster-core), a +2 item bonus to visual [Perception](/rule/perception-rules-2298) checks, and [low-light vision](/rule/low-light-vision-rules-2411) if you don't already have it. These effects last for 1 minute.\n\n**Drawback** For 1 minute, you take a –2 penalty to saving throws against effects that have the [visual](/trait/visual) trait.\n\nEffect: Ommatophoric Mutagen",
     "data": {
       "level": 7,
       "rarity": "uncommon",
@@ -4491,7 +4491,7 @@
     "systemVersion": "1.2.10",
     "name": "Orm Choker",
     "slug": "orm-choker-howl-of-the-wild",
-    "descr": "This elaborate choker is fashioned from the treated hide of a water orm. Its interior is lined with the creature's silky hair. While wearing an *orm choker*, your form blurs slightly around the edges, granting you a +1 item bonus to saving throws against detection, revelation, and scrying effects.\n\n---",
+    "descr": "This elaborate choker is fashioned from the treated hide of a [water orm](/creature/water-orm-monster-core-2). Its interior is lined with the creature's silky hair. While wearing an *orm choker*, your form blurs slightly around the edges, granting you a +1 item bonus to saving throws against [detection](/trait/detection), [revelation](/trait/revelation), and [scrying](/trait/scrying) effects.\n\n---",
     "data": {
       "level": 10,
       "rarity": "rare",
@@ -4517,9 +4517,9 @@
         {
           "actions": "three",
           "name": "Watery Form",
-          "text": "(concentration, water)\n\n**Frequency** once per day\n\n**Effect** You dissolve into liquid, appearing only as a stretch of flowing water. While in this form, you gain a swim Speed of 45 feet, you automatically succeed at Athletics checks to Swim, and you gain a +4 circumstance bonus to Stealth checks in water. However, you can't speak, use any of your other items or abilities, or enter a body of salt water while in this form. You can remain in this form for up to 1 hour, though you can return to your normal form using a single action that has the [concentrate](/trait/concentrate) trait.\n\nEffect: Watery Form\n\n---",
-          "effect": "You dissolve into liquid, appearing only as a stretch of flowing water. While in this form, you gain a swim Speed of 45 feet, you automatically succeed at Athletics checks to Swim, and you gain a +4 circumstance bonus to Stealth checks in water. However, you can't speak, use any of your other items or abilities, or enter a body of salt water while in this form. You can remain in this form for up to 1 hour, though you can return to your normal form using a single action that has the [concentrate](/trait/concentrate) trait.\n\nEffect: Watery Form\n\n---",
-          "description": "(concentration, water)\n\n**Frequency** once per day"
+          "text": "(concentration, [water](/trait/water))\n\n**Frequency** once per day\n\n**Effect** You dissolve into liquid, appearing only as a stretch of flowing water. While in this form, you gain a [swim Speed](/rule/swim-speed-rules-2351) of 45 feet, you automatically succeed at [Athletics](/rule/athletics-skill-player-core) checks to [Swim](/action/swim-player-core), and you gain a +4 circumstance bonus to [Stealth](/rule/stealth-skill-player-core) checks in water. However, you can't speak, use any of your other items or abilities, or enter a body of salt water while in this form. You can remain in this form for up to 1 hour, though you can return to your normal form using a single action that has the [concentrate](/trait/concentrate) trait.\n\nEffect: Watery Form\n\n---",
+          "effect": "You dissolve into liquid, appearing only as a stretch of flowing water. While in this form, you gain a [swim Speed](/rule/swim-speed-rules-2351) of 45 feet, you automatically succeed at [Athletics](/rule/athletics-skill-player-core) checks to [Swim](/action/swim-player-core), and you gain a +4 circumstance bonus to [Stealth](/rule/stealth-skill-player-core) checks in water. However, you can't speak, use any of your other items or abilities, or enter a body of salt water while in this form. You can remain in this form for up to 1 hour, though you can return to your normal form using a single action that has the [concentrate](/trait/concentrate) trait.\n\nEffect: Watery Form\n\n---",
+          "description": "(concentration, [water](/trait/water))\n\n**Frequency** once per day"
         }
       ],
       "craftRequirements": "The initial raw materials must include the hide and hair of a water orm."
@@ -4551,7 +4551,7 @@
     "systemVersion": "1.2.10",
     "name": "Pallesthetic Mutagen",
     "slug": "pallesthetic-mutagen-howl-of-the-wild",
-    "descr": "---\n\nYou gain unparalleled sensitivity to the tiniest of vibrations through solid surfaces and even the very air around you, but your eyes become useless.\n\n**Benefit** For 1 minute, you gain precise echolocation out to 40 feet, imprecise tremorsense out to 60 feet, and a +2 item bonus to Perception checks using either of these senses.\n\n**Drawback** You are [Blinded](/condition/blinded-player-core) for 1 minute.\n\nEffect: Pallesthetic Mutagen",
+    "descr": "---\n\nYou gain unparalleled sensitivity to the tiniest of vibrations through solid surfaces and even the very air around you, but your eyes become useless.\n\n**Benefit** For 1 minute, you gain precise echolocation out to 40 feet, imprecise [tremorsense](/rule/tremorsense-rules-2413) out to 60 feet, and a +2 item bonus to [Perception](/rule/perception-rules-2298) checks using either of these senses.\n\n**Drawback** You are [Blinded](/condition/blinded-player-core) for 1 minute.\n\nEffect: Pallesthetic Mutagen",
     "data": {
       "level": 9,
       "rarity": "uncommon",
@@ -4627,7 +4627,7 @@
     "systemVersion": "1.2.10",
     "name": "Pelagic Helmet",
     "slug": "pelagic-helmet-howl-of-the-wild",
-    "descr": "Most merfolk have no problem surfacing for a while, but constant existence in the air is exhausting and demoralizing. A clever artisan came up with this solution—a sturdy frame that goes on the shoulders and supports a bubble-like helmet filled with water. A mouthpiece lets the wearer speak to the outside world, and a plant-based filtration system keeps the water at the appropriate level of freshness or brackishness for the wearer. Over the years, these contraptions have spread to most of the world's oceans, though many merfolk don't use them—some find the devices just too heavy and would rather deal with the dryness. The helms are especially popular with abyssal merfolk, who tint the glass dark to protect from the too-bright surface.",
+    "descr": "Most [merfolk](/ancestry/merfolk-howl-of-the-wild) have no problem surfacing for a while, but constant existence in the air is exhausting and demoralizing. A clever artisan came up with this solution—a sturdy frame that goes on the shoulders and supports a bubble-like helmet filled with water. A mouthpiece lets the wearer speak to the outside world, and a plant-based filtration system keeps the water at the appropriate level of freshness or brackishness for the wearer. Over the years, these contraptions have spread to most of the world's oceans, though many merfolk don't use them—some find the devices just too heavy and would rather deal with the dryness. The helms are especially popular with abyssal merfolk, who tint the glass dark to protect from the too-bright surface.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -4852,7 +4852,7 @@
     "systemVersion": "1.2.10",
     "name": "Piercing Horn",
     "slug": "piercing-horn-howl-of-the-wild",
-    "descr": "A beast's horn or horns have been grafted onto your skull. You gain a horn unarmed attack that deals 1d8 piercing damage. This horn is in the brawling group.",
+    "descr": "A beast's horn or horns have been grafted onto your skull. You gain a horn [unarmed](/trait/unarmed) attack that deals 1d8 piercing damage. This horn is in the brawling group.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -4909,7 +4909,7 @@
     "systemVersion": "1.2.10",
     "name": "Portable Animal Blind",
     "slug": "portable-animal-blind-howl-of-the-wild",
-    "descr": "Simple blinds consist of a series of poles with a cloth to cover them. The cloth covering is styled to represent the natural surroundings such as green and brown leaf and wood patterns for forests, or gray rocks for underground environments. This cloth is either sheer enough to be seen through on one side, or sometimes has small slits cut in it, allowing someone behind it to see what is going on outside while remaining [Hidden](/condition/hidden-player-core). While not the most convincing camouflage, it's good enough to fool many animals and creatures with lower intelligence.\n\nPortable blinds are made of a wooden frame with camouflage material stretched over them, resembling a large kite. A hole in the center allows for a one-handed ranged weapon to be fired without obstruction. A single person can use the [Take Cover](/action/take-cover-player-core) action while carrying a portable blind. When you do so, you gain a +2 circumstance bonus to Stealth checks to [Hide](/action/hide-player-core) instead of the normal benefits of standard cover.\n\nEffect: Portable Animal Blind",
+    "descr": "Simple blinds consist of a series of poles with a cloth to cover them. The cloth covering is styled to represent the natural surroundings such as green and brown leaf and wood patterns for forests, or gray rocks for underground environments. This cloth is either sheer enough to be seen through on one side, or sometimes has small slits cut in it, allowing someone behind it to see what is going on outside while remaining [Hidden](/condition/hidden-player-core). While not the most convincing camouflage, it's good enough to fool many animals and creatures with lower intelligence.\n\nPortable blinds are made of a wooden frame with camouflage material stretched over them, resembling a large kite. A hole in the center allows for a one-handed ranged weapon to be fired without obstruction. A single person can use the [Take Cover](/action/take-cover-player-core) action while carrying a portable blind. When you do so, you gain a +2 circumstance bonus to [Stealth](/rule/stealth-skill-player-core) checks to [Hide](/action/hide-player-core) instead of the normal benefits of standard cover.\n\nEffect: Portable Animal Blind",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -4945,7 +4945,7 @@
     "systemVersion": "1.2.10",
     "name": "Sargassum Phial",
     "slug": "sargassum-phial-howl-of-the-wild",
-    "descr": "---\n\nA layer of vapor swirls just below the surface of this glass container holding a large, dried heap of fungal-encrusted seaweed. You can throw the phial up to 30 feet when you Activate it. When opened or thrown, a Medium sargassum heap effigy reconstitutes to release a hallucinogenic cloud in a 15-foot emanation, forcing each creature to attempt a Fortitude DC 20 save. On a failure, a creature rolls 1d4 to determine what it is hallucinating for the next 1d4 rounds (unless otherwise noted). At the beginning of their turn, an affected creature attempts a new save.\n\n**1** The target thinks they are sinking through the floor. It falls Prone and spends 1 action on its next turn flailing its limbs as if attempting to swim.\n\n**2** The target thinks an item they are holding turns into a viper. The target Releases the item and spends its next turn Fleeing from it.\n\n**3** The target thinks they have shrunk to 1/10 their normal size. For 1 round, it is Slowed 2, Enfeebled 2, and takes a –10-foot status penalty to its Speed.\n\n**4** The target believes they are melting. It drops everything it's holding and becomes slowed 2 and Clumsy 2 for 1 round.\n\n---",
+    "descr": "---\n\nA layer of vapor swirls just below the surface of this glass container holding a large, dried heap of fungal-encrusted seaweed. You can throw the phial up to 30 feet when you Activate it. When opened or thrown, a Medium [sargassum heap](/creature/sargassum-heap-monster-core) effigy reconstitutes to release a hallucinogenic cloud in a 15-foot emanation, forcing each creature to attempt a Fortitude DC 20 save. On a failure, a creature rolls 1d4 to determine what it is hallucinating for the next 1d4 rounds (unless otherwise noted). At the beginning of their turn, an affected creature attempts a new save.\n\n**1** The target thinks they are sinking through the floor. It falls [Prone](/condition/prone-player-core) and spends 1 action on its next turn flailing its limbs as if attempting to swim.\n\n**2** The target thinks an item they are holding turns into a viper. The target [Releases](/action/release-player-core) the item and spends its next turn [Fleeing](/condition/fleeing-player-core) from it.\n\n**3** The target thinks they have shrunk to 1/10 their normal size. For 1 round, it is [Slowed](/condition/slowed-player-core) 2, [Enfeebled](/condition/enfeebled-player-core) 2, and takes a –10-foot status penalty to its Speed.\n\n**4** The target believes they are melting. It drops everything it's holding and becomes slowed 2 and [Clumsy](/condition/clumsy-player-core) 2 for 1 round.\n\n---",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -5028,7 +5028,7 @@
     "systemVersion": "1.2.10",
     "name": "Sharpened Canines",
     "slug": "sharpened-canines-howl-of-the-wild",
-    "descr": "Some of your teeth have been replaced with those of a larger meat-eating predator. You gain a jaws unarmed attack that deals 1d6 piercing damage. These jaws are in the brawling group.",
+    "descr": "Some of your teeth have been replaced with those of a larger meat-eating predator. You gain a jaws [unarmed](/trait/unarmed) attack that deals 1d6 piercing damage. These jaws are in the brawling group.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -5085,7 +5085,7 @@
     "systemVersion": "1.2.10",
     "name": "Shuln Fang Katar",
     "slug": "shuln-fang-katar-howl-of-the-wild",
-    "descr": "This *+2 greater striking katar* masterfully crafted from the adamantine-laced fang of a shuln can puncture even the toughest of armors.\n\n---",
+    "descr": "This *+2 greater striking [katar](/item/katar-tian-xia-character-guide-weapon-weapon-369)* masterfully crafted from the adamantine-laced fang of a [shuln](/creature/shuln-monster-core) can puncture even the toughest of armors.\n\n---",
     "data": {
       "level": 12,
       "rarity": "rare",
@@ -5129,8 +5129,8 @@
             "concentrate"
           ],
           "name": "Piercing Critical",
-          "text": "**Frequency** once per round\n\n**Requirements** Your last action was to score a critical hit with the *shuln fang katar* against a creature that is wearing armor\n\n**Effect** You deal the same amount of damage as the critical hit to the creature's armor, bypassing any Hardness lower than 10, like adamantine.\n\n---",
-          "effect": "You deal the same amount of damage as the critical hit to the creature's armor, bypassing any Hardness lower than 10, like adamantine.\n\n---",
+          "text": "**Frequency** once per round\n\n**Requirements** Your last action was to score a critical hit with the *shuln fang katar* against a creature that is wearing armor\n\n**Effect** You deal the same amount of damage as the critical hit to the creature's armor, bypassing any [Hardness](/rule/hardness-rules-2183) lower than 10, like adamantine.\n\n---",
+          "effect": "You deal the same amount of damage as the critical hit to the creature's armor, bypassing any [Hardness](/rule/hardness-rules-2183) lower than 10, like adamantine.\n\n---",
           "description": "**Frequency** once per round\n\n**Requirements** Your last action was to score a critical hit with the *shuln fang katar* against a creature that is wearing armor"
         }
       ],
@@ -5202,7 +5202,7 @@
     "systemVersion": "1.2.10",
     "name": "Silvered Marp Fur",
     "slug": "silvered-marp-fur-howl-of-the-wild",
-    "descr": "---\n\nA marp that gnaws on silver rather than gold grows fur tipped with silver that can be further processed into a versatile spell catalyst. A spellcaster who uses *silvered marp fur* with an [Impaling Spike](/spell/impaling-spike-player-core) spell creates a silver spike rather than a cold iron one.",
+    "descr": "---\n\nA [marp](/creature/marp-howl-of-the-wild) that gnaws on silver rather than gold grows fur tipped with silver that can be further processed into a versatile spell catalyst. A spellcaster who uses *silvered marp fur* with an [Impaling Spike](/spell/impaling-spike-player-core) spell creates a silver spike rather than a cold iron one.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -5263,7 +5263,7 @@
     "systemVersion": "1.2.10",
     "name": "Skyfisher Vapors",
     "slug": "skyfisher-vapors-howl-of-the-wild",
-    "descr": "---\n\n*Skyfisher vapors* are only visible via their effect on a [Toxic Cloud](/spell/toxic-cloud-player-core) spell, or apparent lack thereof. These gases cause the conjured cloud to be as transparent as a skyfisher. The cloud is invisible, meaning it does not provide concealment, but it requires a successful Perception check against your spell DC to notice the cloud by faint distortions in the air. Your magical connection to the cloud means you always know where it is. This has no effect on its damage.",
+    "descr": "---\n\n*Skyfisher vapors* are only visible via their effect on a [Toxic Cloud](/spell/toxic-cloud-player-core) spell, or apparent lack thereof. These gases cause the conjured cloud to be as transparent as a skyfisher. The cloud is invisible, meaning it does not provide concealment, but it requires a successful [Perception](/rule/perception-rules-2298) check against your [spell DC](/rule/spell-dc-rules-2293) to notice the cloud by faint distortions in the air. Your magical connection to the cloud means you always know where it is. This has no effect on its damage.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -5324,7 +5324,7 @@
     "systemVersion": "1.2.10",
     "name": "Slashing Claws",
     "slug": "slashing-claws-howl-of-the-wild",
-    "descr": "Sharp claws have been grafted to your hands or feet, perhaps extending from your knuckles or the tips of your toes. You gain a claw unarmed attack that deals 1d4 slashing damage. These claws are in the brawling group and have the agile and [finesse](/trait/finesse) traits.",
+    "descr": "Sharp claws have been grafted to your hands or feet, perhaps extending from your knuckles or the tips of your toes. You gain a claw [unarmed](/trait/unarmed) attack that deals 1d4 slashing damage. These claws are in the brawling group and have the [agile](/trait/agile) and [finesse](/trait/finesse) traits.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -5381,7 +5381,7 @@
     "systemVersion": "1.2.10",
     "name": "Splithead Bow",
     "slug": "splithead-bow-howl-of-the-wild",
-    "descr": "This *+1 striking Hauling longbow* is lined with the flesh of a fallen hydra and ornate carvings on the grip that depict the hydra's number of heads it had before it was slain. When you wield the bow in combat, you regain 2 Hit Points at the start of each of your turns.\n\n---",
+    "descr": "This *+1 [striking](/item/striking-gm-core) Hauling [longbow](/item/longbow-player-core)* is lined with the flesh of a fallen [hydra](/creature/hydra-monster-core) and ornate carvings on the grip that depict the hydra's number of heads it had before it was slain. When you wield the bow in combat, you regain 2 Hit Points at the start of each of your turns.\n\n---",
     "data": {
       "level": 7,
       "rarity": "uncommon",
@@ -5422,8 +5422,8 @@
             "manipulate"
           ],
           "name": "Two-Headed Arrow",
-          "text": "**Effect** You imbue your arrow with the properties of a hydra, splitting it in two and sending each at a different foe. Make two ranged Strikes, each against a separate target. Both targets must be in your line of sight, and within 50 feet of you. Both Strikes count toward your multiple attack penalty, but the penalty doesn't increase until after you've made both attacks. Additionally, after using this ability, you do not regain Hit Points from wielding the bow on your next turn.\n\n---",
-          "effect": "You imbue your arrow with the properties of a hydra, splitting it in two and sending each at a different foe. Make two ranged Strikes, each against a separate target. Both targets must be in your line of sight, and within 50 feet of you. Both Strikes count toward your multiple attack penalty, but the penalty doesn't increase until after you've made both attacks. Additionally, after using this ability, you do not regain Hit Points from wielding the bow on your next turn.\n\n---",
+          "text": "**Effect** You imbue your arrow with the properties of a [hydra](/creature/hydra-monster-core), splitting it in two and sending each at a different foe. Make two ranged [Strikes](/action/strike-player-core), each against a separate target. Both targets must be in your line of sight, and within 50 feet of you. Both Strikes count toward your multiple attack penalty, but the penalty doesn't increase until after you've made both attacks. Additionally, after using this ability, you do not regain Hit Points from wielding the bow on your next turn.\n\n---",
+          "effect": "You imbue your arrow with the properties of a [hydra](/creature/hydra-monster-core), splitting it in two and sending each at a different foe. Make two ranged [Strikes](/action/strike-player-core), each against a separate target. Both targets must be in your line of sight, and within 50 feet of you. Both Strikes count toward your multiple attack penalty, but the penalty doesn't increase until after you've made both attacks. Additionally, after using this ability, you do not regain Hit Points from wielding the bow on your next turn.\n\n---",
           "description": ""
         },
         {
@@ -5432,8 +5432,8 @@
             "manipulate"
           ],
           "name": "Five-Headed Arrow",
-          "text": "**Frequency** once per day\n\n**Effect** You make a powerful Strike propelled by the ferocity of a hydra at a target within your first range increment. If your Strike is successful, the arrow deals damage as normal and then passes through the target, splitting into four pieces. Choose four other targets within 30 feet of the original target and make a single ranged Strike with your multiple attack penalty, comparing the result to each secondary target's AC. After using this ability, you do not regain Hit Points from wielding the bow until after your next daily preparations.\n\n---",
-          "effect": "You make a powerful Strike propelled by the ferocity of a hydra at a target within your first range increment. If your Strike is successful, the arrow deals damage as normal and then passes through the target, splitting into four pieces. Choose four other targets within 30 feet of the original target and make a single ranged Strike with your multiple attack penalty, comparing the result to each secondary target's AC. After using this ability, you do not regain Hit Points from wielding the bow until after your next daily preparations.\n\n---",
+          "text": "**Frequency** once per day\n\n**Effect** You make a powerful [Strike](/action/strike-player-core) propelled by the ferocity of a [hydra](/creature/hydra-monster-core) at a target within your first range increment. If your Strike is successful, the arrow deals damage as normal and then passes through the target, splitting into four pieces. Choose four other targets within 30 feet of the original target and make a single ranged Strike with your multiple attack penalty, comparing the result to each secondary target's AC. After using this ability, you do not regain Hit Points from wielding the bow until after your next daily preparations.\n\n---",
+          "effect": "You make a powerful [Strike](/action/strike-player-core) propelled by the ferocity of a [hydra](/creature/hydra-monster-core) at a target within your first range increment. If your Strike is successful, the arrow deals damage as normal and then passes through the target, splitting into four pieces. Choose four other targets within 30 feet of the original target and make a single ranged Strike with your multiple attack penalty, comparing the result to each secondary target's AC. After using this ability, you do not regain Hit Points from wielding the bow until after your next daily preparations.\n\n---",
           "description": "**Frequency** once per day"
         }
       ],
@@ -5468,7 +5468,7 @@
     "systemVersion": "1.2.10",
     "name": "Sportlebore Capsule",
     "slug": "sportlebore-capsule-howl-of-the-wild",
-    "descr": "---\n\nThis tiny capsule of soluble material is filled with a flavorless clear powder mixed with thousands of microscopic eggs laid by insidious parasites known as sportlebores. If the capsule or its contents are swallowed by an unwitting victim, the eggs rapidly hatch inside their unfortunate host, causing great abdominal pain. The target can't recover from the poison's enfeebled or [sickened](/condition/sickened-player-core) condition except by magic. After stage 3, the target returns to stage 1, but if it progresses to stage 3 a second time, the damage is doubled.\n\n**Saving Throw** Fortitude DC 22\n\n**Onset** 1 minute\n\n**Maximum Duration** 6 minutes\n\n**Stage 1** Sickened 1 (1 minute)\n\n**Stage 2** Enfeebled 1 and sickened 1 (1 minute)\n\n**Stage 3** 4d6 bludgeoning damage (basic Fortitude DC 23 save) and Enfeebled 2 as the affected target painfully vomits (1 minute)",
+    "descr": "---\n\nThis tiny capsule of soluble material is filled with a flavorless clear powder mixed with thousands of microscopic eggs laid by insidious parasites known as sportlebores. If the capsule or its contents are swallowed by an unwitting victim, the eggs rapidly hatch inside their unfortunate host, causing great abdominal pain. The target can't recover from the poison's [enfeebled](/condition/enfeebled-player-core) or [sickened](/condition/sickened-player-core) condition except by magic. After stage 3, the target returns to stage 1, but if it progresses to stage 3 a second time, the damage is doubled.\n\n**Saving Throw** Fortitude DC 22\n\n**Onset** 1 minute\n\n**Maximum Duration** 6 minutes\n\n**Stage 1** Sickened 1 (1 minute)\n\n**Stage 2** Enfeebled 1 and sickened 1 (1 minute)\n\n**Stage 3** 4d6 bludgeoning damage (basic Fortitude DC 23 save) and Enfeebled 2 as the affected target painfully vomits (1 minute)",
     "data": {
       "level": 7,
       "rarity": "common",
@@ -5719,7 +5719,7 @@
     "systemVersion": "1.2.10",
     "name": "Storm Herald",
     "slug": "storm-herald-howl-of-the-wild",
-    "descr": "This iridescent, black *+2 striking Shock Thundering fighting fan* is crafted from the crackling feathers of thunderbirds to resemble one of the beast's mighty wings. Channeling the avian's tempestuous nature, you are surrounded by a stormy shell of wind and electricity while wielding a *storm herald*, granting you resistance 5 to electricity and sonic damage.\n\n---",
+    "descr": "This iridescent, black *+2 [striking](/item/striking-gm-core) [Shock](/item/shock-gm-core) [Thundering](/item/thundering-gm-core) [fighting fan](/item/fighting-fan-tian-xia-character-guide-weapon-weapon-284)* is crafted from the crackling feathers of thunderbirds to resemble one of the beast's mighty wings. Channeling the avian's tempestuous nature, you are surrounded by a stormy shell of wind and electricity while wielding a *storm herald*, granting you resistance 5 to electricity and sonic damage.\n\n---",
     "data": {
       "level": 12,
       "rarity": "uncommon",
@@ -5826,7 +5826,7 @@
     "systemVersion": "1.2.10",
     "name": "Superior Catch Pole",
     "slug": "superior-catch-pole-howl-of-the-wild",
-    "descr": "This sturdy pole has a rope attached to one end in a loop with the other end extending to the handle. You can pull the handle side of the rope to tighten the loop. Using this loop, you can [Grapple](/action/grapple-player-core) without having a free hand. A creature [grabbed](/condition/grabbed-player-core) this way receives a –2 circumstance penalty to attack rolls when Striking with an unarmed attack. Due to limitations in the size of the loop, a catch pole can only be used on creatures sized Medium or smaller.\n\nA superior catch pole has a pole made of dawnsilver, and the loop at the end is silk rope, making it sturdier and more agile. It functions the same as a catch pole but gives you a +1 item bonus to Athletics checks made to Grapple with it.\n\nEffect: Catch Pole",
+    "descr": "This sturdy pole has a rope attached to one end in a loop with the other end extending to the handle. You can pull the handle side of the rope to tighten the loop. Using this loop, you can [Grapple](/action/grapple-player-core) without having a free hand. A creature [grabbed](/condition/grabbed-player-core) this way receives a –2 circumstance penalty to attack rolls when [Striking](/action/strike-player-core) with an unarmed attack. Due to limitations in the size of the loop, a catch pole can only be used on creatures sized Medium or smaller.\n\nA superior catch pole has a pole made of dawnsilver, and the loop at the end is silk rope, making it sturdier and more agile. It functions the same as a catch pole but gives you a +1 item bonus to [Athletics](/rule/athletics-skill-player-core) checks made to Grapple with it.\n\nEffect: Catch Pole",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -5898,7 +5898,7 @@
     "systemVersion": "1.2.10",
     "name": "Swooping Wings",
     "slug": "swooping-wings-howl-of-the-wild",
-    "descr": "A pair of feathered wings are anchored to your shoulder bones. You gain a 25-foot fly Speed.",
+    "descr": "A pair of feathered wings are anchored to your shoulder bones. You gain a 25-foot [fly Speed](/rule/fly-speed-rules-2350).",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -5955,7 +5955,7 @@
     "systemVersion": "1.2.10",
     "name": "Tarantula Ampoule",
     "slug": "tarantula-ampoule-howl-of-the-wild",
-    "descr": "---\n\nThe dried, shrunken corpse of a giant tarantula inside this smoked glass bottle is obscured by swirling vapor and cobwebs. You can throw the ampoule up to 30 feet when you Activate it. When you open or throw the ampoule, a Large giant tarantula effigy bursts forth and lunges at one adjacent creature. If the target fails a Fortitude DC 21 save, it takes 1d10+4 piercing damage. If the target critically fails the save, it's also exposed to tarantula venom.\n\n---\n\n**Giant Tarantula Venom** (poison)\n\n**Saving Throw** Fortitude DC 23\n\n**Maximum Duration** 8 rounds\n\n**Stage 1** 1d10 poison damage (1 round)\n\n**Stage 2** 1d12 poison damage, [Clumsy 1](/condition/clumsy-player-core), and [Off Guard](/condition/off-guard-player-core) (1 round)\n\n**Stage 3** 2d6 poison damage, Clumsy 2, and off-guard (1 round)\n\n**Stage 4** 2d6 poison damage and [Paralyzed](/condition/paralyzed-player-core) (1 round)\n\n---",
+    "descr": "---\n\nThe dried, shrunken corpse of a [giant tarantula](/creature/giant-tarantula-monster-core) inside this smoked glass bottle is obscured by swirling vapor and cobwebs. You can throw the ampoule up to 30 feet when you Activate it. When you open or throw the ampoule, a Large giant tarantula effigy bursts forth and lunges at one adjacent creature. If the target fails a Fortitude DC 21 save, it takes 1d10+4 piercing damage. If the target critically fails the save, it's also exposed to tarantula venom.\n\n---\n\n**Giant Tarantula Venom** (poison)\n\n**Saving Throw** Fortitude DC 23\n\n**Maximum Duration** 8 rounds\n\n**Stage 1** 1d10 poison damage (1 round)\n\n**Stage 2** 1d12 poison damage, [Clumsy 1](/condition/clumsy-player-core), and [Off Guard](/condition/off-guard-player-core) (1 round)\n\n**Stage 3** 2d6 poison damage, Clumsy 2, and off-guard (1 round)\n\n**Stage 4** 2d6 poison damage and [Paralyzed](/condition/paralyzed-player-core) (1 round)\n\n---",
     "data": {
       "level": 6,
       "rarity": "uncommon",
@@ -6089,7 +6089,7 @@
     "systemVersion": "1.2.10",
     "name": "Tidal Crossbow",
     "slug": "tidal-crossbow-howl-of-the-wild",
-    "descr": "The beak and talons of a tidehawk form the triggering mechanism of this *+2 greater striking crossbow*. Its grip is constantly damp, though this doesn't affect your ability to keep ahold of the weapon. When used in aquatic combat, a *tidal crossbow* doesn't have its range increments halved. A *tidal crossbow* deals 1d4 additional bludgeoning damage on a successful Strike. On a critical hit, the bow's additional damage is instead 1d4 bludgeoning splash damage, and the target must succeed at a Reflex DC 31 save or be pushed back 5 feet. The bow critical specialization effect applies to creatures with the [water](/trait/water) trait even if it wouldn't normally.\n\n---",
+    "descr": "The beak and talons of a tidehawk form the triggering mechanism of this *+2 greater striking [crossbow](/item/crossbow-player-core)*. Its grip is constantly damp, though this doesn't affect your ability to keep ahold of the weapon. When used in aquatic combat, a *tidal crossbow* doesn't have its range increments halved. A *tidal crossbow* deals 1d4 additional bludgeoning damage on a successful Strike. On a critical hit, the bow's additional damage is instead 1d4 bludgeoning splash damage, and the target must succeed at a Reflex DC 31 save or be pushed back 5 feet. The bow critical specialization effect applies to creatures with the [water](/trait/water) trait even if it wouldn't normally.\n\n---",
     "data": {
       "level": 13,
       "rarity": "rare",
@@ -6126,8 +6126,8 @@
             "water"
           ],
           "name": "Typhoon Swell",
-          "text": "**Frequency** once per day\n\n**Effect** The *tidal crossbow* produces a torrent of water in a 30-foot line, dealing 8d6 bludgeoning damage (basic Fortitude DC 30 save). Creatures that fail the save are also knocked Prone.\n\n---",
-          "effect": "The *tidal crossbow* produces a torrent of water in a 30-foot line, dealing 8d6 bludgeoning damage (basic Fortitude DC 30 save). Creatures that fail the save are also knocked Prone.\n\n---",
+          "text": "**Frequency** once per day\n\n**Effect** The *tidal crossbow* produces a torrent of water in a 30-foot [line](/rule/line-rules-2388), dealing 8d6 bludgeoning damage (basic Fortitude DC 30 save). Creatures that fail the save are also knocked [Prone](/condition/prone-player-core).\n\n---",
+          "effect": "The *tidal crossbow* produces a torrent of water in a 30-foot [line](/rule/line-rules-2388), dealing 8d6 bludgeoning damage (basic Fortitude DC 30 save). Creatures that fail the save are also knocked [Prone](/condition/prone-player-core).\n\n---",
           "description": "**Frequency** once per day"
         }
       ],
@@ -6260,7 +6260,7 @@
     "systemVersion": "1.2.10",
     "name": "Trollhound Pick",
     "slug": "trollhound-pick-howl-of-the-wild",
-    "descr": "This *+1 striking greatpick* bears a head studded with the tusks of a trollhound.\n\n---",
+    "descr": "This *+1 [striking](/item/striking-gm-core) [greatpick](/item/greatpick-player-core)* bears a head studded with the tusks of a [trollhound](/creature/trollhound-monster-core-2).\n\n---",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -6295,8 +6295,8 @@
             "manipulate"
           ],
           "name": "Ravenous Strike",
-          "text": "**Effect** You Strike with the *trollhound pick*, transferring a portion of a trollhound's legendary appetite to the target. A living enemy who takes damage from the attack must attempt a Will DC 19 save.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature suffers hunger pangs, becoming [Off Guard](/condition/off-guard-player-core) for 1 round.\n\n**Failure** The creature experiences gnawing hunger, becoming off-guard for 1 round and [Enfeebled 1](/condition/enfeebled-player-core) for 1 minute. If the creature consumes any amount of food or drink (including imbibing a potion), the enfeebled condition ends.\n\n**Critical Failure** As failure, but the creature is Enfeebled 2 and each instance of consuming food or drink reduces the penalty by 1.\n\n---",
-          "effect": "You Strike with the *trollhound pick*, transferring a portion of a trollhound's legendary appetite to the target. A living enemy who takes damage from the attack must attempt a Will DC 19 save.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature suffers hunger pangs, becoming [Off Guard](/condition/off-guard-player-core) for 1 round.\n\n**Failure** The creature experiences gnawing hunger, becoming off-guard for 1 round and [Enfeebled 1](/condition/enfeebled-player-core) for 1 minute. If the creature consumes any amount of food or drink (including imbibing a potion), the enfeebled condition ends.\n\n**Critical Failure** As failure, but the creature is Enfeebled 2 and each instance of consuming food or drink reduces the penalty by 1.\n\n---",
+          "text": "**Effect** You Strike with the *trollhound pick*, transferring a portion of a [trollhound](/creature/trollhound-monster-core-2)'s legendary appetite to the target. A living enemy who takes damage from the attack must attempt a Will DC 19 save.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature suffers hunger pangs, becoming [Off Guard](/condition/off-guard-player-core) for 1 round.\n\n**Failure** The creature experiences gnawing hunger, becoming off-guard for 1 round and [Enfeebled 1](/condition/enfeebled-player-core) for 1 minute. If the creature consumes any amount of food or drink (including imbibing a potion), the enfeebled condition ends.\n\n**Critical Failure** As failure, but the creature is Enfeebled 2 and each instance of consuming food or drink reduces the penalty by 1.\n\n---",
+          "effect": "You Strike with the *trollhound pick*, transferring a portion of a [trollhound](/creature/trollhound-monster-core-2)'s legendary appetite to the target. A living enemy who takes damage from the attack must attempt a Will DC 19 save.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature suffers hunger pangs, becoming [Off Guard](/condition/off-guard-player-core) for 1 round.\n\n**Failure** The creature experiences gnawing hunger, becoming off-guard for 1 round and [Enfeebled 1](/condition/enfeebled-player-core) for 1 minute. If the creature consumes any amount of food or drink (including imbibing a potion), the enfeebled condition ends.\n\n**Critical Failure** As failure, but the creature is Enfeebled 2 and each instance of consuming food or drink reduces the penalty by 1.\n\n---",
           "description": ""
         }
       ],
@@ -6366,7 +6366,7 @@
     "systemVersion": "1.2.10",
     "name": "Tubeworm Gland",
     "slug": "tubeworm-gland-howl-of-the-wild",
-    "descr": "Thanks to a graft from a hardy deep-sea invertebrate in your stomach, you can ingest food and water that would be toxic to others. You gain a +2 item bonus to Fortitude saving throws against ingested diseases and poisons.",
+    "descr": "Thanks to a graft from a hardy deep-sea invertebrate in your stomach, you can ingest food and water that would be toxic to others. You gain a +2 item bonus to Fortitude saving throws against ingested [diseases](/trait/disease) and [poisons](/trait/poison).",
     "data": {
       "level": 7,
       "rarity": "common",
@@ -6486,7 +6486,7 @@
     "systemVersion": "1.2.10",
     "name": "Viperous Elixir (Greater)",
     "slug": "viperous-elixir-greater-howl-of-the-wild",
-    "descr": "---\n\nYour teeth elongate into fangs with grooves that can channel a deadly venom. You gain a fangs unarmed attack that deals 1d6 piercing damage, unless you already have an unarmed bite attack that deals more damage. You gain the listed item bonus to unarmed attack and damage rolls when you Strike with your fangs or another bite attack.\n\nThe bonus is +3, your fangs inflict [Wyvern Poison](/item/wyvern-poison-player-core-2), and the duration is 10 minutes or until you hit and deal damage with your fangs three times, whichever comes first.\n\nEffect: Viperous Elixir (Greater)",
+    "descr": "---\n\nYour teeth elongate into fangs with grooves that can channel a deadly venom. You gain a fangs unarmed attack that deals 1d6 piercing damage, unless you already have an unarmed bite attack that deals more damage. You gain the listed item bonus to unarmed attack and damage rolls when you [Strike](/action/strike-player-core) with your fangs or another bite attack.\n\nThe bonus is +3, your fangs inflict [Wyvern Poison](/item/wyvern-poison-player-core-2), and the duration is 10 minutes or until you hit and deal damage with your fangs three times, whichever comes first.\n\nEffect: Viperous Elixir (Greater)",
     "data": {
       "level": 11,
       "rarity": "common",
@@ -6561,7 +6561,7 @@
     "systemVersion": "1.2.10",
     "name": "Viperous Elixir (Lesser)",
     "slug": "viperous-elixir-lesser-howl-of-the-wild",
-    "descr": "---\n\nYour teeth elongate into fangs with grooves that can channel a deadly venom. You gain a fangs unarmed attack that deals 1d6 piercing damage, unless you already have an unarmed bite attack that deals more damage. You gain the listed item bonus to unarmed attack and damage rolls when you Strike with your fangs or another bite attack.\n\nThe bonus is +1 item, your fangs inflict [Black Adder Venom](/item/black-adder-venom-player-core-2), and the duration is 1 minute or until you hit and deal damage with your fangs, whichever comes first.\n\nEffect: Viperous Elixir (Lesser)",
+    "descr": "---\n\nYour teeth elongate into fangs with grooves that can channel a deadly venom. You gain a fangs unarmed attack that deals 1d6 piercing damage, unless you already have an unarmed bite attack that deals more damage. You gain the listed item bonus to unarmed attack and damage rolls when you [Strike](/action/strike-player-core) with your fangs or another bite attack.\n\nThe bonus is +1 item, your fangs inflict [Black Adder Venom](/item/black-adder-venom-player-core-2), and the duration is 1 minute or until you hit and deal damage with your fangs, whichever comes first.\n\nEffect: Viperous Elixir (Lesser)",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -6636,7 +6636,7 @@
     "systemVersion": "1.2.10",
     "name": "Viperous Elixir (Moderate)",
     "slug": "viperous-elixir-moderate-howl-of-the-wild",
-    "descr": "---\n\nYour teeth elongate into fangs with grooves that can channel a deadly venom. You gain a fangs unarmed attack that deals 1d6 piercing damage, unless you already have an unarmed bite attack that deals more damage. You gain the listed item bonus to unarmed attack and damage rolls when you Strike with your fangs or another bite attack.\n\nThe bonus is +2, your fangs inflict [Giant Scorpion Venom](/item/giant-scorpion-venom-player-core-2), and the duration is 10 minutes or until you hit and deal damage with your fangs twice, whichever comes first.\n\nEffect: Viperous Elixir (Moderate)",
+    "descr": "---\n\nYour teeth elongate into fangs with grooves that can channel a deadly venom. You gain a fangs unarmed attack that deals 1d6 piercing damage, unless you already have an unarmed bite attack that deals more damage. You gain the listed item bonus to unarmed attack and damage rolls when you [Strike](/action/strike-player-core) with your fangs or another bite attack.\n\nThe bonus is +2, your fangs inflict [Giant Scorpion Venom](/item/giant-scorpion-venom-player-core-2), and the duration is 10 minutes or until you hit and deal damage with your fangs twice, whichever comes first.\n\nEffect: Viperous Elixir (Moderate)",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -6772,7 +6772,7 @@
     "systemVersion": "1.2.10",
     "name": "Whip Tail",
     "slug": "whip-tail-howl-of-the-wild",
-    "descr": "You have a strong, prehensile tail. You gain a tail unarmed attack that deals 1d6 bludgeoning damage. This tail is in the brawling group. You gain a +1 item bonus to Acrobatics checks to [Balance](/action/balance-player-core) and to Athletics checks to Climb. You can also use your tail for the [Grab An Edge](/action/grab-an-edge-player-core) action, even if your hands are otherwise occupied.",
+    "descr": "You have a strong, prehensile tail. You gain a tail [unarmed](/trait/unarmed) attack that deals 1d6 bludgeoning damage. This tail is in the brawling group. You gain a +1 item bonus to [Acrobatics](/rule/acrobatics-skill-player-core) checks to [Balance](/action/balance-player-core) and to [Athletics](/rule/athletics-skill-player-core) checks to [Climb](/action/climb-player-core). You can also use your tail for the [Grab An Edge](/action/grab-an-edge-player-core) action, even if your hands are otherwise occupied.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -6828,7 +6828,7 @@
     "systemVersion": "1.2.10",
     "name": "Whip-Tongue Sling",
     "slug": "whip-tongue-sling-howl-of-the-wild",
-    "descr": "This is a *+2 striking sling* made from the neck, jaw, and tongue of a mobogo to resemble its mouth. The tongue curls around each bullet, which is thrown with the snap of your wrist. Each throw causes a small croak to echo from the sling.\n\n---",
+    "descr": "This is a *+2 [striking](/item/striking-gm-core) [sling](/item/sling-player-core)* made from the neck, jaw, and tongue of a [mobogo](/creature/mobogo-monster-core-2) to resemble its mouth. The tongue curls around each bullet, which is thrown with the snap of your wrist. Each throw causes a small croak to echo from the sling.\n\n---",
     "data": {
       "level": 11,
       "rarity": "uncommon",
@@ -6863,8 +6863,8 @@
             "mental"
           ],
           "name": "Bolstering Croak",
-          "text": "**Frequency** once per day;\n\n**Effect** You raise your sling and work the handle to mimic a mobogo's croaking song. Allies within 25 feet gain a +1 status bonus to saves against fear effects for 1 round. You can Sustain this for up to 4 rounds. During this time, you can't use the sling to Strike or activate its Tongue Twister ability. After using Bolstering Croak, you can recharge it once per day by feeding the sling a number of gallons of water equal to double the number of rounds for which the Bolstering Croak was active. For example, if you activated but didn't sustain Bolstering Croak, you would require 2 gallons of water to recharge it. If you activated Bolstering Cloak and then Sustained for 1 round, you would require 4 gallons of water.\n\nEffect: Bolstering Croak\n\n---",
-          "effect": "You raise your sling and work the handle to mimic a mobogo's croaking song. Allies within 25 feet gain a +1 status bonus to saves against fear effects for 1 round. You can Sustain this for up to 4 rounds. During this time, you can't use the sling to Strike or activate its Tongue Twister ability. After using Bolstering Croak, you can recharge it once per day by feeding the sling a number of gallons of water equal to double the number of rounds for which the Bolstering Croak was active. For example, if you activated but didn't sustain Bolstering Croak, you would require 2 gallons of water to recharge it. If you activated Bolstering Cloak and then Sustained for 1 round, you would require 4 gallons of water.\n\nEffect: Bolstering Croak\n\n---",
+          "text": "**Frequency** once per day;\n\n**Effect** You raise your sling and work the handle to mimic a mobogo's croaking song. Allies within 25 feet gain a +1 status bonus to saves against [fear](/trait/fear) effects for 1 round. You can [Sustain](/action/sustain-player-core) this for up to 4 rounds. During this time, you can't use the sling to [Strike](/action/strike-player-core) or activate its Tongue Twister ability. After using Bolstering Croak, you can recharge it once per day by feeding the sling a number of gallons of water equal to double the number of rounds for which the Bolstering Croak was active. For example, if you activated but didn't sustain Bolstering Croak, you would require 2 gallons of water to recharge it. If you activated Bolstering Cloak and then Sustained for 1 round, you would require 4 gallons of water.\n\nEffect: Bolstering Croak\n\n---",
+          "effect": "You raise your sling and work the handle to mimic a mobogo's croaking song. Allies within 25 feet gain a +1 status bonus to saves against [fear](/trait/fear) effects for 1 round. You can [Sustain](/action/sustain-player-core) this for up to 4 rounds. During this time, you can't use the sling to [Strike](/action/strike-player-core) or activate its Tongue Twister ability. After using Bolstering Croak, you can recharge it once per day by feeding the sling a number of gallons of water equal to double the number of rounds for which the Bolstering Croak was active. For example, if you activated but didn't sustain Bolstering Croak, you would require 2 gallons of water to recharge it. If you activated Bolstering Cloak and then Sustained for 1 round, you would require 4 gallons of water.\n\nEffect: Bolstering Croak\n\n---",
           "description": "**Frequency** once per day"
         },
         {
@@ -6873,8 +6873,8 @@
             "manipulate"
           ],
           "name": "Tongue Twister",
-          "text": "**Requirements** The sling isn't loaded\n\n**Effect** You fully unfurl the sling's tongue to grab hold of a creature within 20 feet, and attempt to move them. Attempt an Athletics check against the creature's Fortitude DC. On a success, you can move the creature up to 15 feet into any space within 20 feet of you. If you target a willing ally with this ability, you automatically succeed at the Athletics check.\n\n---",
-          "effect": "You fully unfurl the sling's tongue to grab hold of a creature within 20 feet, and attempt to move them. Attempt an Athletics check against the creature's Fortitude DC. On a success, you can move the creature up to 15 feet into any space within 20 feet of you. If you target a willing ally with this ability, you automatically succeed at the Athletics check.\n\n---",
+          "text": "**Requirements** The sling isn't loaded\n\n**Effect** You fully unfurl the sling's tongue to grab hold of a creature within 20 feet, and attempt to move them. Attempt an [Athletics](/rule/athletics-skill-player-core) check against the creature's Fortitude DC. On a success, you can move the creature up to 15 feet into any space within 20 feet of you. If you target a willing ally with this ability, you automatically succeed at the Athletics check.\n\n---",
+          "effect": "You fully unfurl the sling's tongue to grab hold of a creature within 20 feet, and attempt to move them. Attempt an [Athletics](/rule/athletics-skill-player-core) check against the creature's Fortitude DC. On a success, you can move the creature up to 15 feet into any space within 20 feet of you. If you target a willing ally with this ability, you automatically succeed at the Athletics check.\n\n---",
           "description": "**Requirements** The sling isn't loaded"
         }
       ],
@@ -6907,7 +6907,7 @@
     "systemVersion": "1.2.10",
     "name": "Witchwarg Fur",
     "slug": "witchwarg-fur-howl-of-the-wild",
-    "descr": "---\n\nThe pelt of a witchwarg stays cold long after it leaves the creature's body. A tuft of this fur can freeze a [Fire Shield](/spell/fire-shield-player-core) spell into solid ice, inverting its usual effects. The spell's [fire](/trait/fire) trait is replaced with the [cold](/trait/cold) trait, you gain resistance to fire damage and environmental heat effects (instead of cold effects), the shield is immune to cold damage instead of fire damage, and its Hardness is halved against fire effects. The damage you deal to creatures that touch you or hit you with a melee or unarmed attack has its type changed to cold.",
+    "descr": "---\n\nThe pelt of a [witchwarg](/creature/witchwarg-monster-core) stays cold long after it leaves the creature's body. A tuft of this fur can freeze a [Fire Shield](/spell/fire-shield-player-core) spell into solid ice, inverting its usual effects. The spell's [fire](/trait/fire) trait is replaced with the [cold](/trait/cold) trait, you gain [resistance](/rule/resistance-rules-2318) to fire damage and environmental heat effects (instead of cold effects), the shield is immune to cold damage instead of fire damage, and its [Hardness](/rule/hardness-rules-2183) is halved against fire effects. The damage you deal to creatures that touch you or hit you with a melee or unarmed attack has its type changed to cold.",
     "data": {
       "level": 7,
       "rarity": "common",
@@ -6968,7 +6968,7 @@
     "systemVersion": "1.2.10",
     "name": "Wolliped Fleece",
     "slug": "wolliped-fleece-howl-of-the-wild",
-    "descr": "---\n\nA small bundle of *wolliped fleece* contains the memory of winter snows. Adding this catalyst to a casting of [Chilling Spray](/spell/chilling-spray-player-core-2) coats all squares within the area of effect with a thin layer of ice. These squares become difficult terrain until the beginning of your next turn.",
+    "descr": "---\n\nA small bundle of *wolliped fleece* contains the memory of winter snows. Adding this catalyst to a casting of [Chilling Spray](/spell/chilling-spray-player-core-2) coats all squares within the area of effect with a thin layer of ice. These squares become [difficult terrain](/rule/difficult-terrain-rules-2366) until the beginning of your next turn.",
     "data": {
       "level": 1,
       "rarity": "common",

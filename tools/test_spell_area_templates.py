@@ -198,7 +198,14 @@ process.stdout.write(JSON.stringify(fixtures));
         cwd=SYSTEM, text=True, capture_output=True, check=True,
     )
     assert json.loads(migrated.stdout) == converted, "native migration and builder disagree"
-    assert manual_reminders == 562, f"unexpected manual reminder count: {manual_reminders}"
+    for slug, printed in {
+        "daze-player-core": "1 round",
+        "foraging-friends-howl-of-the-wild": "10 minutes",
+        "weapon-surge-player-core": "until the start of your next turn",
+        "touch-of-undeath-player-core": "varies",
+    }.items():
+        assert records[slug]["data"]["durationText"] == printed, f"{slug}: lost printed duration"
+    assert manual_reminders == 559, f"unexpected manual reminder count: {manual_reminders}"
     # A missing or empty expiry type cannot turn a manual marker into a timer,
     # even when switching a GM-authored timed spell to manual leaves an amount.
     for original, result in zip(fixtures, converted):

@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "Accidental Shot",
     "slug": "accidental-shot-guns-and-gears-remastered",
-    "descr": "**Frequency** once per day\n\n**Effect** You make a Strike with a ranged weapon, rolling the attack and damage twice and using the better results for each. The attack ignores circumstance penalties to the attack roll and any flat check required due to the target being [Concealed](/condition/concealed-player-core) or [Hidden](/condition/hidden-player-core).",
+    "descr": "**Cost** Two Actions\n\n**Frequency** once per day\n\n**Effect** You make a Strike with a ranged weapon, rolling the attack and damage twice and using the better results for each. The attack ignores circumstance penalties to the attack roll and any flat check required due to the target being [Concealed](/condition/concealed-player-core) or [Hidden](/condition/hidden-player-core).",
     "data": {
       "rarity": "common",
       "traits": [
@@ -50,7 +50,7 @@
     "systemVersion": "1.2.10",
     "name": "Automaton Aim",
     "slug": "automaton-aim-guns-and-gears-remastered",
-    "descr": "You steady your body and observe the events of the battlefield to maximize the range of your next shot. You reduce the penalty for firing into your weapon's second range increment from –2 to 0 for the next ranged attack you make this turn. You can use this action a second time in the same turn to reduce the penalty from firing into your weapon's third range increment from –4 to 0 for the next ranged attack you make this turn.",
+    "descr": "**Cost** Single Action\n\nYou steady your body and observe the events of the battlefield to maximize the range of your next shot. You reduce the penalty for firing into your weapon's second range increment from –2 to 0 for the next ranged attack you make this turn. You can use this action a second time in the same turn to reduce the penalty from firing into your weapon's third range increment from –4 to 0 for the next ranged attack you make this turn.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -86,7 +86,7 @@
     "systemVersion": "1.2.10",
     "name": "Banshee Cry",
     "slug": "banshee-cry-guns-and-gears-remastered",
-    "descr": "**Trigger** A creature within 30 feet Casts a Spell or Activates an Item using a concentrate Activation\n\n**Effect** You set off a firework that explodes with a loud screech near the creature. The creature must attempt a Will save.\n\n**Success** The creature is unaffected.\n\n**Failure** The creature must use an additional action on the triggering action or activity, or it's disrupted.\n\n**Critical Failure** The triggering action is disrupted.",
+    "descr": "**Cost** Reaction\n\n**Trigger** A creature within 30 feet Casts a Spell or Activates an Item using a concentrate Activation\n\n**Effect** You set off a firework that explodes with a loud screech near the creature. The creature must attempt a Will save.\n\n**Success** The creature is unaffected.\n\n**Failure** The creature must use an additional action on the triggering action or activity, or it's disrupted.\n\n**Critical Failure** The triggering action is disrupted.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -122,7 +122,7 @@
     "systemVersion": "1.2.10",
     "name": "Bullet Dancer Stance",
     "slug": "bullet-dancer-stance-guns-and-gears-remastered",
-    "descr": "**Requirements** You're unarmored and wielding a simple firearm or simple combination weapon\n\n**Effect** You enter a specialized stance for a unique martial art centered around the use of simple firearms. While in this stance, the only Strikes you can make are those using bayonets, reinforced stocks, simple firearms, and simple combination weapons. You can use Flurry Of Blows with these weapons. You can use other monk feats or monk abilities you have that normally require unarmed attacks with bayonets, reinforced stocks, and the melee component of simple combination weapons, so long as the feat or ability doesn't require a single, specific Strike. You can also use them with simple firearms when attacking within half the first range increment.",
+    "descr": "**Cost** Single Action\n\n**Requirements** You're unarmored and wielding a simple firearm or simple combination weapon\n\n**Effect** You enter a specialized stance for a unique martial art centered around the use of simple firearms. While in this stance, the only Strikes you can make are those using bayonets, [reinforced stocks](/item/reinforced-stock-guns-and-gears-remastered), simple firearms, and simple [combination](/trait/combination) weapons. You can use Flurry Of Blows with these weapons. You can use other monk feats or monk abilities you have that normally require [unarmed](/trait/unarmed) attacks with [bayonets](/item/bayonet-guns-and-gears-remastered), reinforced stocks, and the melee component of simple combination weapons, so long as the feat or ability doesn't require a single, specific Strike. You can also use them with simple firearms when attacking within half the first range increment.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -166,7 +166,7 @@
     "systemVersion": "1.2.10",
     "name": "Call Gun",
     "slug": "call-gun-guns-and-gears-remastered",
-    "descr": "**Effect** You hold aloft a free hand and call the firearm or crossbow you chose during your daily preparations into your hand. As long as the weapon you chose is on the same plane, it appears in your hand.",
+    "descr": "**Cost** Single Action\n\n**Effect** You hold aloft a free hand and call the firearm or crossbow you chose during your daily preparations into your hand. As long as the weapon you chose is on the same plane, it appears in your hand.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -210,7 +210,7 @@
     "systemVersion": "1.2.10",
     "name": "Chassis Deflection",
     "slug": "chassis-deflection-guns-and-gears-remastered",
-    "descr": "**Trigger** A critical hit deals physical damage to you.\n\nAttempt a Flat DC 17. If you are successful, the attack becomes a normal hit.",
+    "descr": "**Cost** Reaction\n\n**Trigger** A critical hit deals physical damage to you.\n\nAttempt a Flat DC 17. If you are successful, the attack becomes a normal hit.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -254,7 +254,7 @@
     "systemVersion": "1.2.10",
     "name": "Clear a Path",
     "slug": "clear-a-path-guns-and-gears-remastered",
-    "descr": "**Requirements** You're wielding a two-handed firearm or two-handed crossbow.\n\nYou push outward with your weapon to clear some space before quickly reloading a fresh round. You make an Athletics check to [Shove](/action/shove-player-core) an opponent within your reach using your weapon, then Interact to reload. For this Shove, you don't need a free hand, and you add the weapon's item bonus on attack rolls (if any) to the Athletics check. If your last action or activity this round included a ranged Strike with the weapon, use the same multiple attack penalty as the last Strike you attempted with the weapon for the Shove; the Shove still counts toward your multiple attack penalty on further attacks.",
+    "descr": "**Cost** Single Action\n\n**Requirements** You're wielding a two-handed firearm or two-handed crossbow.\n\nYou push outward with your weapon to clear some space before quickly reloading a fresh round. You make an [Athletics](/rule/athletics-skill-player-core) check to [Shove](/action/shove-player-core) an opponent within your reach using your weapon, then Interact to reload. For this Shove, you don't need a free hand, and you add the weapon's item bonus on attack rolls (if any) to the Athletics check. If your last action or activity this round included a ranged Strike with the weapon, use the same multiple attack penalty as the last Strike you attempted with the weapon for the Shove; the Shove still counts toward your multiple attack penalty on further attacks.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -298,7 +298,7 @@
     "systemVersion": "1.2.10",
     "name": "Command a Construct",
     "slug": "command-a-construct-guns-and-gears-remastered",
-    "descr": "You instruct your construct companion to act as you instruct it, and according to its programming. Your construct companion gains 2 actions during this turn. See the [minion](/trait/minion) trait for details.",
+    "descr": "**Cost** Single Action\n\nYou instruct your construct companion to act as you instruct it, and according to its programming. Your construct companion gains 2 actions during this turn. See the [minion](/trait/minion) trait for details.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -348,7 +348,7 @@
     "systemVersion": "1.2.10",
     "name": "Coughing Dragon",
     "slug": "coughing-dragon-guns-and-gears-remastered",
-    "descr": "Choose either auditory or visual effects. The display gains that trait, and you attempt to counteract one or more effects in a 60-foot emanation that have this trait. On a success, the effect is suppressed until the start of your next turn, rather than ending entirely. Use your Fireworks Lore modifier as your counteract modifier, and your counteract rank is equal to half your level (rounded up). You can spend 2 versatile vials and 3 actions (instead of the usual Cost and actions) to create an even bigger coughing dragon display that attempts to counteract both auditory and visual effects at the same time.",
+    "descr": "**Cost** Two Actions\n\nChoose either [auditory](/trait/auditory) or [visual](/trait/visual) effects. The display gains that trait, and you attempt to counteract one or more effects in a 60-foot emanation that have this trait. On a success, the effect is suppressed until the start of your next turn, rather than ending entirely. Use your Fireworks Lore modifier as your counteract modifier, and your counteract rank is equal to half your level (rounded up). You can spend 2 versatile vials and 3 actions (instead of the usual Cost and actions) to create an even bigger coughing dragon display that attempts to counteract both auditory and visual effects at the same time.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -384,7 +384,7 @@
     "systemVersion": "1.2.10",
     "name": "Covered Reload",
     "slug": "covered-reload-guns-and-gears-remastered",
-    "descr": "You duck into a safe position or minimize your profile while reloading to make your next attack. Either [Take Cover](/action/take-cover-player-core) or attempt to [Hide](/action/hide-player-core), then Interact to reload. As normal, you must meet the requirements to Take Cover or Hide; you must be [Prone](/condition/prone-player-core), benefiting from cover, or near a feature that allows you to Take Cover, and you need to be benefiting from cover or [Concealed](/condition/concealed-player-core) to a creature to Hide from that creature.",
+    "descr": "**Cost** Single Action\n\nYou duck into a safe position or minimize your profile while reloading to make your next attack. Either [Take Cover](/action/take-cover-player-core) or attempt to [Hide](/action/hide-player-core), then Interact to reload. As normal, you must meet the requirements to Take Cover or Hide; you must be [Prone](/condition/prone-player-core), benefiting from cover, or near a feature that allows you to Take Cover, and you need to be benefiting from cover or [Concealed](/condition/concealed-player-core) to a creature to Hide from that creature.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -428,7 +428,7 @@
     "systemVersion": "1.2.10",
     "name": "Dispelling Bullet",
     "slug": "dispelling-bullet-guns-and-gears-remastered",
-    "descr": "You imprint a bullet with a field of disruptive energy built upon your magical signature, disrupting the magic of whatever it hits. Make a firearm or crossbow Strike against a foe you can see. If you hit, you attempt to counteract a spell effect active on the target (your choice, or the highest-level effect if you don't choose). Your counteract rank is equal to half your level (rounded up), and your counteract check modifier is equal to your class DC – 10.",
+    "descr": "**Cost** Two Actions\n\nYou imprint a bullet with a field of disruptive energy built upon your magical signature, disrupting the magic of whatever it hits. Make a firearm or crossbow Strike against a foe you can see. If you hit, you attempt to counteract a spell effect active on the target (your choice, or the highest-level effect if you don't choose). Your counteract rank is equal to half your level (rounded up), and your counteract check modifier is equal to your class DC – 10.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -478,7 +478,7 @@
     "systemVersion": "1.2.10",
     "name": "Drifter's Wake",
     "slug": "drifter-s-wake-guns-and-gears-remastered",
-    "descr": "You drift across the battlefield, striking down foes as you go. You Stride, and you can Strike up to three times at any points during your movement. Each attack must target a different enemy and must be made with a one-handed firearm, crossbow, melee weapon, or unarmed attack. Each attack counts toward your multiple attack penalty, but your multiple attack penalty doesn't increase until you've made all your attacks. Your movement doesn't trigger reactions.",
+    "descr": "**Cost** Three Actions\n\nYou drift across the battlefield, striking down foes as you go. You Stride, and you can Strike up to three times at any points during your movement. Each attack must target a different enemy and must be made with a one-handed firearm, crossbow, melee weapon, or [unarmed](/trait/unarmed) attack. Each attack counts toward your multiple attack penalty, but your multiple attack penalty doesn't increase until you've made all your attacks. Your movement doesn't trigger reactions.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -522,7 +522,7 @@
     "systemVersion": "1.2.10",
     "name": "Energy Shot",
     "slug": "energy-shot-guns-and-gears-remastered",
-    "descr": "**Trigger** You roll initiative.\n\nYou unleash a small surge of magical energy into your weapon, shrouding the bullet with potential energy and granting it the ability to deal energy damage to your foes to exploit their weaknesses. You can Interact to draw a ranged weapon. On your first three Strikes of this encounter with a firearm or crossbow, you deal an additional 1 acid, cold, fire or electricity damage per weapon damage die. You choose which damage type to deal as part of making each Strike.",
+    "descr": "**Cost** Free Action\n\n**Trigger** You roll initiative.\n\nYou unleash a small surge of magical energy into your weapon, shrouding the bullet with potential energy and granting it the ability to deal energy damage to your foes to exploit their weaknesses. You can [Interact](/action/interact-player-core) to draw a ranged weapon. On your first three Strikes of this encounter with a firearm or crossbow, you deal an additional 1 [acid](/trait/acid), [cold](/trait/cold), [fire](/trait/fire) or [electricity](/trait/electricity) damage per weapon damage die. You choose which damage type to deal as part of making each Strike.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -572,7 +572,7 @@
     "systemVersion": "1.2.10",
     "name": "Finish The Job",
     "slug": "finish-the-job-guns-and-gears-remastered",
-    "descr": "**Requirements** On your last action, you failed (but didn't critically fail) a Strike with a firearm or crossbow you're holding in one hand, and your other hand is either wielding a melee weapon or empty.\n\nYour last attack failed, but it set you up for another. Make a Strike with your other hand, using a one-handed melee weapon or unarmed attack. This Strike uses the same multiple attack penalty as the Strike that failed on the last action. Afterward, increase your multiple attack penalty normally.",
+    "descr": "**Cost** Single Action\n\n**Requirements** On your last action, you failed (but didn't critically fail) a Strike with a firearm or crossbow you're holding in one hand, and your other hand is either wielding a melee weapon or empty.\n\nYour last attack failed, but it set you up for another. Make a Strike with your other hand, using a one-handed melee weapon or unarmed attack. This Strike uses the same multiple attack penalty as the Strike that failed on the last action. Afterward, increase your multiple attack penalty normally.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -616,7 +616,7 @@
     "systemVersion": "1.2.10",
     "name": "Ghost Shot",
     "slug": "ghost-shot-guns-and-gears-remastered",
-    "descr": "Make a firearm or crossbow Strike. If you're [Hidden](/condition/hidden-player-core) from or [Undetected](/condition/undetected-player-core) by the target, the Strike adds the additional precision damage from [One Shot, One Kill](/action/one-shot-one-kill-guns-and-gears-remastered); if you would already receive that additional damage on the Strike, the effects aren't cumulative. If you were undetected or [Unnoticed](/condition/unnoticed-player-core) by any creatures, you're now hidden from them instead, or undetected if the shot was made with a silencer.",
+    "descr": "**Cost** Single Action\n\nMake a firearm or crossbow Strike. If you're [Hidden](/condition/hidden-player-core) from or [Undetected](/condition/undetected-player-core) by the target, the Strike adds the additional precision damage from [One Shot, One Kill](/action/one-shot-one-kill-guns-and-gears-remastered); if you would already receive that additional damage on the [Strike](/action/strike-player-core), the effects aren't cumulative. If you were undetected or [Unnoticed](/condition/unnoticed-player-core) by any creatures, you're now hidden from them instead, or undetected if the shot was made with a [silencer](/item/silencer-guns-and-gears-remastered).",
     "data": {
       "rarity": "common",
       "traits": [
@@ -666,7 +666,7 @@
     "systemVersion": "1.2.10",
     "name": "Goblin Jubilee",
     "slug": "goblin-jubilee-guns-and-gears-remastered",
-    "descr": "Chaos fills a 20-foot burst within 120 feet. All creatures in the area takes 3d6 fire, 3d6 sonic damage and must attempt a Fortitude save. Every 3 levels, the fire damage and sonic damage each increase by 1d6. You can expend 2 versatile vials instead of 1 to increase the fire and sonic damage by 1d6 each, or by 2d6 each at 16th level.\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is [Dazzled](/condition/dazzled-player-core) and [Deafened](/condition/deafened-player-core) until the end of its next turn and takes half damage.\n\n**Failure** The creature is dazzled and deafened for 1 minute and takes full damage.\n\n**Critical Failure** The creature is [Blinded](/condition/blinded-player-core) for 1 round, dazzled and deafened for 1 minute, and takes double damage.",
+    "descr": "**Cost** Three Actions\n\nChaos fills a 20-foot burst within 120 feet. All creatures in the area takes 3d6 fire, 3d6 sonic damage and must attempt a Fortitude save. Every 3 levels, the fire damage and sonic damage each increase by 1d6. You can expend 2 versatile vials instead of 1 to increase the fire and sonic damage by 1d6 each, or by 2d6 each at 16th level.\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is [Dazzled](/condition/dazzled-player-core) and [Deafened](/condition/deafened-player-core) until the end of its next turn and takes half damage.\n\n**Failure** The creature is dazzled and deafened for 1 minute and takes full damage.\n\n**Critical Failure** The creature is [Blinded](/condition/blinded-player-core) for 1 round, dazzled and deafened for 1 minute, and takes double damage.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -722,7 +722,7 @@
     "systemVersion": "1.2.10",
     "name": "Grim Swagger",
     "slug": "grim-swagger-guns-and-gears-remastered",
-    "descr": "**Requirements** You have a one-handed firearm or one-handed crossbow visibly worn or wielded.\n\nYou attempt to clear the room by promising a grim fate to anyone who doesn't do what you say, and quickly. Attempt a Deception or Intimidation check against the Will DCs of each creature within 30 feet, except for your allies. Regardless of whether you succeed or fail, each subject is temporarily immune to your Grim Swagger for 10 minutes.\n\nFor example, if you attempt a Deception check, you lie and boast about your prowess or the large group of friends on their way to back you up. If you attempt an Intimidation check, you promise everyone in the room that you're going to be the last thing they see.\n\n**Critical Success** The creature becomes [Frightened 3](/condition/frightened-player-core). If it's lower level than you, it's also [Fleeing](/condition/fleeing-player-core) for 1 round.\n\n**Success** The creature becomes Frightened 2.",
+    "descr": "**Cost** Two Actions\n\n**Requirements** You have a one-handed firearm or one-handed crossbow visibly worn or wielded.\n\nYou attempt to clear the room by promising a grim fate to anyone who doesn't do what you say, and quickly. Attempt a [Deception](/rule/deception-skill-player-core) or [Intimidation](/rule/intimidation-skill-player-core) check against the Will DCs of each creature within 30 feet, except for your allies. Regardless of whether you succeed or fail, each subject is temporarily immune to your Grim Swagger for 10 minutes.\n\nFor example, if you attempt a Deception check, you lie and boast about your prowess or the large group of friends on their way to back you up. If you attempt an Intimidation check, you promise everyone in the room that you're going to be the last thing they see.\n\n**Critical Success** The creature becomes [Frightened 3](/condition/frightened-player-core). If it's lower level than you, it's also [Fleeing](/condition/fleeing-player-core) for 1 round.\n\n**Success** The creature becomes Frightened 2.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -796,7 +796,7 @@
     "systemVersion": "1.2.10",
     "name": "Into the Fray",
     "slug": "into-the-fray-guns-and-gears-remastered",
-    "descr": "**Trigger** You roll initiative.\n\nYou know trouble can lurk around every corner, and your hands never stray far from your holsters. You can Interact to draw a one-handed ranged weapon and can then Interact to draw a one-handed melee weapon. As your first action on your first turn, you can Stride as a free action toward an enemy you can perceive. If you can't perceive any enemies or can't end your movement closer to one, you can't use this Stride.",
+    "descr": "**Cost** Free Action\n\n**Trigger** You roll initiative.\n\nYou know trouble can lurk around every corner, and your hands never stray far from your holsters. You can Interact to draw a one-handed ranged weapon and can then Interact to draw a one-handed melee weapon. As your first action on your first turn, you can Stride as a free action toward an enemy you can perceive. If you can't perceive any enemies or can't end your movement closer to one, you can't use this Stride.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -840,7 +840,7 @@
     "systemVersion": "1.2.10",
     "name": "Jumping Jenny",
     "slug": "jumping-jenny-guns-and-gears-remastered",
-    "descr": "Target a flying creature within 60 feet. Until the start of your next turn, each time that creature attempts to Fly, they must succeed at an Acrobatics check to Maneuver In Flight against the DC of [Launch Fireworks](/action/launch-fireworks-guns-and-gears-remastered), or the [Fly](/action/fly-player-core) action is disrupted. If all the creature's attempts to Fly are disrupted, at the end of its turn, it falls harmlessly to the ground below.",
+    "descr": "**Cost** Single Action\n\nTarget a flying creature within 60 feet. Until the start of your next turn, each time that creature attempts to Fly, they must succeed at an Acrobatics check to [Maneuver In Flight](/action/maneuver-in-flight-player-core) against the DC of [Launch Fireworks](/action/launch-fireworks-guns-and-gears-remastered), or the [Fly](/action/fly-player-core) action is disrupted. If all the creature's attempts to Fly are disrupted, at the end of its turn, it falls harmlessly to the ground below.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -876,7 +876,7 @@
     "systemVersion": "1.2.10",
     "name": "Launch Fireworks",
     "slug": "launch-fireworks-guns-and-gears-remastered",
-    "descr": "**Cost** 1 versatile vial\n\n**Requirements** You're holding or wearing an [Alchemist'S Toolkit](/item/alchemist-s-toolkit-player-core) and have a free hand\n\n**Effect** You set off a fireworks display. You can launch a normal firework to simply create a visual or audible signal within 20 feet or you can choose one of the following special effects. You can also use the comet, flower, or salute fireworks displays, and feats can add more options. A specific fireworks display takes the listed number of actions to launch and has the listed traits.\n\n**Comet** 1 (visual) You shoot a streak of shining light in a 60-foot line. All spaces in that line are lit with bright light until the start of your next turn. As part of this action, you can also [Point Out](/action/point-out-player-core) a single creature in the line, and your allies do not need to hear or understand you.\n\n**Flower** 1 (visual) You ignite a ring of sparks, creating a shape that might be reminiscent of a flower blooming in the sky. Each enemy in a 20-foot emanation must attempt a Fortitude save. On a failure, the enemy is [Dazzled](/condition/dazzled-player-core) for 1 round, and on a critical failure they are dazzled for 2 rounds.\n\n**Salute** 1 (auditory) You create a startling bang or whistle. When you launch a salute display, you can choose a [Confused](/condition/confused-player-core) or [Fascinated](/condition/fascinated-player-core) ally within 60 feet. If the ally you chose is fascinated, the noise is so violent that it acts as a hostile effect for the purpose of their fascinated condition (though it has no negative repercussions) automatically ending most applications of the fascinated condition. If they're confused, the sound is so loud and violent that it might snap the ally out of confusion. They can immediately attempt the flat check to remove the confused condition which normally occurs when a creature is damaged. If the confused condition has special rules that remove the flat check when taking damage or make the flat check harder, those rules also apply to the salute.",
+    "descr": "**Cost** 1 versatile vial\n\n**Requirements** You're holding or wearing an [Alchemist'S Toolkit](/item/alchemist-s-toolkit-player-core) and have a free hand\n\n**Effect** You set off a fireworks display. You can launch a normal firework to simply create a visual or audible signal within 20 feet or you can choose one of the following special effects. You can also use the comet, flower, or salute fireworks displays, and feats can add more options. A specific fireworks display takes the listed number of actions to launch and has the listed traits.\n\n**Comet** 1 ([visual](/trait/visual)) You shoot a streak of shining light in a 60-foot line. All spaces in that line are lit with bright light until the start of your next turn. As part of this action, you can also [Point Out](/action/point-out-player-core) a single creature in the line, and your allies do not need to hear or understand you.\n\n**Flower** 1 (visual) You ignite a ring of sparks, creating a shape that might be reminiscent of a flower blooming in the sky. Each enemy in a 20-foot emanation must attempt a Fortitude save. On a failure, the enemy is [Dazzled](/condition/dazzled-player-core) for 1 round, and on a critical failure they are dazzled for 2 rounds.\n\n**Salute** 1 ([auditory](/trait/auditory)) You create a startling bang or whistle. When you launch a salute display, you can choose a [Confused](/condition/confused-player-core) or [Fascinated](/condition/fascinated-player-core) ally within 60 feet. If the ally you chose is fascinated, the noise is so violent that it acts as a hostile effect for the purpose of their fascinated condition (though it has no negative repercussions) automatically ending most applications of the fascinated condition. If they're confused, the sound is so loud and violent that it might snap the ally out of confusion. They can immediately attempt the flat check to remove the confused condition which normally occurs when a creature is damaged. If the confused condition has special rules that remove the flat check when taking damage or make the flat check harder, those rules also apply to the salute.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -920,7 +920,7 @@
     "systemVersion": "1.2.10",
     "name": "Living Fortification",
     "slug": "living-fortification-guns-and-gears-remastered",
-    "descr": "**Trigger** You roll initiative.\n\nYou posture defensively with firearms or crossbows, acting like a walking tower. Interact to draw a firearm or crossbow. You then position that weapon defensively, as the [parry](/trait/parry) trait, gaining a +1 circumstance bonus to AC until the end of your first turn, or a +2 circumstance bonus if the chosen weapon has the parry trait.",
+    "descr": "**Cost** Free Action\n\n**Trigger** You roll initiative.\n\nYou posture defensively with firearms or crossbows, acting like a walking tower. Interact to draw a firearm or crossbow. You then position that weapon defensively, as the [parry](/trait/parry) trait, gaining a +1 circumstance bonus to AC until the end of your first turn, or a +2 circumstance bonus if the chosen weapon has the parry trait.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -964,7 +964,7 @@
     "systemVersion": "1.2.10",
     "name": "One Shot, One Kill",
     "slug": "one-shot-one-kill-guns-and-gears-remastered",
-    "descr": "**Trigger** You roll Stealth for initiative.\n\nYour first shot is the deadliest. Interact to draw a firearm or crossbow. Your first successful Strike with that weapon during this encounter deals an additional 1d6 precision damage. This precision damage increases to 2d6 at 9th level and 3d6 at 15th level.",
+    "descr": "**Cost** Free Action\n\n**Trigger** You roll [Stealth](/rule/stealth-skill-player-core) for initiative.\n\nYour first shot is the deadliest. Interact to draw a firearm or crossbow. Your first successful Strike with that weapon during this encounter deals an additional 1d6 precision damage. This precision damage increases to 2d6 at 9th level and 3d6 at 15th level.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1008,7 +1008,7 @@
     "systemVersion": "1.2.10",
     "name": "Overdrive",
     "slug": "overdrive-guns-and-gears-remastered",
-    "descr": "**Frequency** once per round\n\nTemporarily cranking the gizmos on your body into overdrive, you try to add greater power to your attacks. Attempt a Crafting DC @self.level check that has a standard DC for your level.\n\nEffect: Overdrive\n\n**Critical Success** Your gizmos go into a state of incredible efficiency called critical overdrive, adding great power to your attacks. Your Strikes deal additional damage equal to your Intelligence modifier for 1 minute. After the Overdrive ends, your gizmos become unusable as they cool down or reset, and you can't use Overdrive for 1 minute.\n\n**Success** Your gizmos go into overdrive, adding power to your attacks. As critical success, except the additional damage is equal to half your Intelligence modifier.\n\n**Failure** Your gizmos whine concerningly and begin to smoke. Your Strikes deal 1 additional fire damage for 1 minute.\n\n**Critical Failure** Whoops! Something explodes. You take fire damage equal to half your level (rounded up), and you can't use Overdrive again for 1d4 rounds as your gizmos reset.\n\n**Special** When under the effects of Overdrive, you can still use the Overdrive action. You can't extend your Overdrive's duration this way, but you can turn an overdrive into a critical overdrive if you critically succeed. A failure has no effect on your current Overdrive, and you end your Overdrive on a critical failure.",
+    "descr": "**Cost** Single Action\n\n**Frequency** once per round\n\nTemporarily cranking the gizmos on your body into overdrive, you try to add greater power to your attacks. Attempt a [Crafting](/rule/crafting-skill-player-core) DC @self.level check that has a standard DC for your level.\n\nEffect: Overdrive\n\n**Critical Success** Your gizmos go into a state of incredible efficiency called critical overdrive, adding great power to your attacks. Your Strikes deal additional damage equal to your Intelligence modifier for 1 minute. After the Overdrive ends, your gizmos become unusable as they cool down or reset, and you can't use Overdrive for 1 minute.\n\n**Success** Your gizmos go into overdrive, adding power to your attacks. As critical success, except the additional damage is equal to half your Intelligence modifier.\n\n**Failure** Your gizmos whine concerningly and begin to smoke. Your Strikes deal 1 additional fire damage for 1 minute.\n\n**Critical Failure** Whoops! Something explodes. You take fire damage equal to half your level (rounded up), and you can't use Overdrive again for 1d4 rounds as your gizmos reset.\n\n**Special** When under the effects of Overdrive, you can still use the Overdrive action. You can't extend your Overdrive's duration this way, but you can turn an overdrive into a critical overdrive if you critically succeed. A failure has no effect on your current Overdrive, and you end your Overdrive on a critical failure.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1058,7 +1058,7 @@
     "systemVersion": "1.2.10",
     "name": "Pistolero's Retort",
     "slug": "pistolero-s-retort-guns-and-gears-remastered",
-    "descr": "**Requirements** You're wielding a one-handed firearm or one-handed crossbow.\n\n**Trigger** A foe within the first range increment of the one-handed firearm or one-handed crossbow you're wielding critically fails an attack roll against you.\n\nYou punish your foe's failure with a shot. Make a Strike against the triggering foe with a one-handed firearm or one-handed crossbow.",
+    "descr": "**Cost** Reaction\n\n**Requirements** You're wielding a one-handed firearm or one-handed crossbow.\n\n**Trigger** A foe within the first range increment of the one-handed firearm or one-handed crossbow you're wielding critically fails an attack roll against you.\n\nYou punish your foe's failure with a shot. Make a Strike against the triggering foe with a one-handed firearm or one-handed crossbow.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1102,7 +1102,7 @@
     "systemVersion": "1.2.10",
     "name": "Raconteur's Reload",
     "slug": "raconteur-s-reload-guns-and-gears-remastered",
-    "descr": "Your rapid or forceful words draw the enemy's attention away from your hands long enough to chamber another bullet. Interact to reload and then attempt a Deception check to Create a Diversion or an Intimidation check to Demoralize.",
+    "descr": "**Cost** Single Action\n\nYour rapid or forceful words draw the enemy's attention away from your hands long enough to chamber another bullet. Interact to reload and then attempt a [Deception](/rule/deception-skill-player-core) check to [Create a Diversion](/action/create-a-diversion-player-core) or an [Intimidation](/rule/intimidation-skill-player-core) check to [Demoralize](/action/demoralize-player-core).",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1146,7 +1146,7 @@
     "systemVersion": "1.2.10",
     "name": "Recall Ammunition",
     "slug": "recall-ammunition-guns-and-gears-remastered",
-    "descr": "**Trigger** You miss with a firearm or crossbow Strike.\n\nYou create a bond to your ammunition, calling your missed shot back. The ammunition you just fired is reloaded back into your weapon. If the ammunition was a piece of magical or alchemical ammunition that normally requires one or more actions to activate, you must re-activate it before firing again.",
+    "descr": "**Cost** Reaction\n\n**Trigger** You miss with a firearm or crossbow Strike.\n\nYou create a bond to your ammunition, calling your missed shot back. The ammunition you just fired is reloaded back into your weapon. If the ammunition was a piece of magical or alchemical ammunition that normally requires one or more actions to activate, you must re-activate it before firing again.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1202,7 +1202,7 @@
     "systemVersion": "1.2.10",
     "name": "Reloading Strike",
     "slug": "reloading-strike-guns-and-gears-remastered",
-    "descr": "**Requirements** You're wielding a firearm or crossbow in one hand, and your other hand either wields a one-handed melee weapon or is empty.\n\nYou make a melee attack and reload in one fluid movement. Strike an opponent within reach with your one-handed melee weapon (or, if your other hand is empty, with an unarmed attack), and then Interact to reload. You don't need a free hand to reload in this way and this reload does not trigger reactions.",
+    "descr": "**Cost** Single Action\n\n**Requirements** You're wielding a firearm or crossbow in one hand, and your other hand either wields a one-handed melee weapon or is empty.\n\nYou make a melee attack and reload in one fluid movement. Strike an opponent within reach with your one-handed melee weapon (or, if your other hand is empty, with an [unarmed](/trait/unarmed) attack), and then Interact to reload. You don't need a free hand to reload in this way and this reload does not trigger reactions.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1246,7 +1246,7 @@
     "systemVersion": "1.2.10",
     "name": "Resist Magic",
     "slug": "resist-magic-guns-and-gears-remastered",
-    "descr": "**Trigger** You attempt a saving throw against a harmful magical effect but haven't rolled yet.\n\nYour innate magic protects you. You gain a +1 circumstance bonus to the triggering saving throw. Additionally, if the triggering effect is arcane, if you roll a success, you get a critical success instead.",
+    "descr": "**Cost** Reaction\n\n**Trigger** You attempt a saving throw against a harmful magical effect but haven't rolled yet.\n\nYour innate magic protects you. You gain a +1 circumstance bonus to the triggering saving throw. Additionally, if the triggering effect is arcane, if you roll a success, you get a critical success instead.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1282,7 +1282,7 @@
     "systemVersion": "1.2.10",
     "name": "Set Explosives",
     "slug": "set-explosives-guns-and-gears-remastered",
-    "descr": "**Requirements** You have 1 or 2 bombs in hand\n\n**Effect** You attach the bombs to an inanimate object within your reach, such as a door, wall, or column, and rig them to detonate at a set time. The bombs explode at a specific time you determine (such as after your next action or at the start of your next turn, to a maximum of 1 minute), dealing their damage and splash damage to the inanimate object. Combine this damage for the purpose of resistances and weaknesses, and this damage ignores an amount of the object's Hardness equal to your level. Any creatures adjacent to the hazard take the bombs' splash damage, also combined for the purpose of resistances and weaknesses. As a reminder, since you didn't throw the bombs, the [Bomber's Field Discovery](/feat/field-discovery-bomber-player-core-2) and similar effects don't apply. Making sure your timing is correct requires concentration, so you can't Set Explosives again while you're waiting for a previously set bomb to detonate.",
+    "descr": "**Cost** Two Actions\n\n**Requirements** You have 1 or 2 bombs in hand\n\n**Effect** You attach the bombs to an inanimate object within your reach, such as a door, wall, or column, and rig them to detonate at a set time. The bombs explode at a specific time you determine (such as after your next action or at the start of your next turn, to a maximum of 1 minute), dealing their damage and splash damage to the inanimate object. Combine this damage for the purpose of resistances and weaknesses, and this damage ignores an amount of the object's Hardness equal to your level. Any creatures adjacent to the hazard take the bombs' [splash](/trait/splash) damage, also combined for the purpose of resistances and weaknesses. As a reminder, since you didn't throw the bombs, the [Bomber's Field Discovery](/feat/field-discovery-bomber-player-core-2) and similar effects don't apply. Making sure your timing is correct requires concentration, so you can't Set Explosives again while you're waiting for a previously set bomb to detonate.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1326,7 +1326,7 @@
     "systemVersion": "1.2.10",
     "name": "Siegebreaker",
     "slug": "siegebreaker-guns-and-gears-remastered",
-    "descr": "**Requirements** You're wielding a firearm that has the kickback or scatter trait, or a two-handed crossbow.\n\nWith unbelievable force, you charge and smash your weapon into a target before digging in your heels and pulling the trigger. [Leap](/action/leap-player-core) or Stride, then make a Strike with the required firearm or crossbow against an adjacent target. This Strike deals an additional 3d8 bludgeoning damage and ignores 10 points of the target's Hardness (if any), or of their shield's Hardness if the target uses Shield Block.\n\nAfter the Strike, you become [Immobilized](/condition/immobilized-player-core) and position the required weapon defensively, as the [parry](/trait/parry) trait, gaining a +1 circumstance bonus to AC, or a +2 circumstance bonus if the chosen weapon has the parry trait. Both effects last until the start of your next turn. If a force would move you while you're immobilized in this way, it must succeed at an appropriate check against your class DC.",
+    "descr": "**Cost** Two Actions\n\n**Requirements** You're wielding a firearm that has the [kickback](/trait/kickback) or [scatter](/trait/scatter) trait, or a two-handed crossbow.\n\nWith unbelievable force, you charge and smash your weapon into a target before digging in your heels and pulling the trigger. [Leap](/action/leap-player-core) or Stride, then make a Strike with the required firearm or crossbow against an adjacent target. This Strike deals an additional 3d8 bludgeoning damage and ignores 10 points of the target's Hardness (if any), or of their shield's Hardness if the target uses [Shield Block](/action/shield-block-monster-core).\n\nAfter the Strike, you become [Immobilized](/condition/immobilized-player-core) and position the required weapon defensively, as the [parry](/trait/parry) trait, gaining a +1 circumstance bonus to AC, or a +2 circumstance bonus if the chosen weapon has the parry trait. Both effects last until the start of your next turn. If a force would move you while you're immobilized in this way, it must succeed at an appropriate check against your class DC.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1370,7 +1370,7 @@
     "systemVersion": "1.2.10",
     "name": "Spell-Woven Shot",
     "slug": "spell-woven-shot-guns-and-gears-remastered",
-    "descr": "**Requirements** You are wielding a loaded magic firearm or magic crossbow\n\n**Effect** You Cast a Spell that takes 1 or 2 actions to cast and requires a spell attack roll. The effects of the spell do not occur immediately but are imbued into the required weapon. Make a Strike with that weapon. Your spell flies with the ammunition, using your attack roll result to determine the effects of both the Strike and the spell. This counts as two attacks for your multiple attack penalty, but you don't apply the penalty until after you've completed the Spell-Woven Shot.",
+    "descr": "**Cost** Three Actions\n\n**Requirements** You are wielding a loaded magic firearm or magic crossbow\n\n**Effect** You Cast a Spell that takes 1 or 2 actions to cast and requires a spell attack roll. The effects of the spell do not occur immediately but are imbued into the required weapon. Make a Strike with that weapon. Your spell flies with the ammunition, using your attack roll result to determine the effects of both the Strike and the spell. This counts as two attacks for your multiple attack penalty, but you don't apply the penalty until after you've completed the [Spell-Woven Shot](/feat/spell-woven-shot-guns-and-gears-remastered).",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1406,7 +1406,7 @@
     "systemVersion": "1.2.10",
     "name": "Spellsling",
     "slug": "spellsling-guns-and-gears-remastered",
-    "descr": "**Requirements** You're wielding your bonded beast gun or another magic firearm\n\n**Effect** You Cast a Spell that takes 1 or 2 actions to cast and requires a spell attack roll. The effects of the spell do not occur immediately but are imbued into the beast gun you're wielding. Make a Strike with that beast gun. Your spell flies with the ammunition, using your attack roll result to determine the effects of both the Strike and the spell. Combine the Strike and spell's damage for the purpose of resistances and weaknesses. This counts as two attacks for the purposes of determining your multiple attack penalty, but you don't apply the penalty until after you've completed resolving the attack and spell.\n\n**Special** If you also have the [Spell Woven Shot](/action/spell-woven-shot-guns-and-gears-remastered) action you can load and activate a piece of magical ammunition as a free action before making a Spellsling attack once per 10 minutes.",
+    "descr": "**Cost** Three Actions\n\n**Requirements** You're wielding your bonded beast gun or another magic firearm\n\n**Effect** You Cast a Spell that takes 1 or 2 actions to cast and requires a spell attack roll. The effects of the spell do not occur immediately but are imbued into the beast gun you're wielding. Make a Strike with that beast gun. Your spell flies with the ammunition, using your attack roll result to determine the effects of both the Strike and the spell. Combine the Strike and spell's damage for the purpose of resistances and weaknesses. This counts as two attacks for the purposes of determining your multiple attack penalty, but you don't apply the penalty until after you've completed resolving the attack and spell.\n\n**Special** If you also have the [Spell Woven Shot](/action/spell-woven-shot-guns-and-gears-remastered) action you can load and activate a piece of magical ammunition as a free action before making a Spellsling attack once per 10 minutes.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1442,7 +1442,7 @@
     "systemVersion": "1.2.10",
     "name": "Spinning Crush",
     "slug": "spinning-crush-guns-and-gears-remastered",
-    "descr": "**Requirements** You're wielding a loaded firearm or loaded crossbow.\n\nYou go into a vicious spin, smashing your weapon into those nearby and increasing your momentum by firing. All creatures adjacent to you take 4d6 bludgeoning damage plus your Strength modifier; this increases to 6d6 if your firearm has a [striking](/item/striking-gm-core) rune, 8d6 if it has a greater striking rune, and 10d6 if it has a major striking rune. This ability does not apply other effects that increase damage with your firearm Strikes such as weapon specialization. Creatures affected by this attack must attempt a basic Reflex save. A creature that fails its save is also pushed 10 feet directly away from you.",
+    "descr": "**Cost** Three Actions\n\n**Requirements** You're wielding a loaded firearm or loaded crossbow.\n\nYou go into a vicious spin, smashing your weapon into those nearby and increasing your momentum by firing. All creatures adjacent to you take 4d6 bludgeoning damage plus your Strength modifier; this increases to 6d6 if your firearm has a [striking](/item/striking-gm-core) rune, 8d6 if it has a greater striking rune, and 10d6 if it has a major striking rune. This ability does not apply other effects that increase damage with your firearm Strikes such as weapon specialization. Creatures affected by this attack must attempt a basic Reflex save. A creature that fails its save is also pushed 10 feet directly away from you.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1486,7 +1486,7 @@
     "systemVersion": "1.2.10",
     "name": "Ten Paces",
     "slug": "ten-paces-guns-and-gears-remastered",
-    "descr": "**Trigger** You roll initiative.\n\nYou react to trouble with lightning speed, positioning yourself just right. You gain a +2 circumstance bonus to your initiative roll, and you can Interact to draw a one-handed firearm or one-handed crossbow. As your first action on your first turn, you can Step up to 10 feet as a free action.",
+    "descr": "**Cost** Free Action\n\n**Trigger** You roll initiative.\n\nYou react to trouble with lightning speed, positioning yourself just right. You gain a +2 circumstance bonus to your initiative roll, and you can Interact to draw a one-handed firearm or one-handed crossbow. As your first action on your first turn, you can Step up to 10 feet as a free action.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1530,7 +1530,7 @@
     "systemVersion": "1.2.10",
     "name": "Thoughtful Reload",
     "slug": "thoughtful-reload-guns-and-gears-remastered",
-    "descr": "As you sink deep into a state of analytical calm and focus on the foe before you, your hands reload a bullet instinctively. Attempt a Recall Knowledge check against an opponent you can see and then Interact to reload.",
+    "descr": "**Cost** Single Action\n\nAs you sink deep into a state of analytical calm and focus on the foe before you, your hands reload a bullet instinctively. Attempt a [Recall Knowledge](/action/recall-knowledge-player-core) check against an opponent you can see and then Interact to reload.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1574,7 +1574,7 @@
     "systemVersion": "1.2.10",
     "name": "Vital Shot",
     "slug": "vital-shot-guns-and-gears-remastered",
-    "descr": "Your careful shot against an unsuspecting opponent pierces a vital artery or organ. Make a ranged Strike. If the target is [Off Guard](/condition/off-guard-player-core), the Strike deals an extra die of weapon damage, and the foe takes persistent bleed damage equal to the amount of precision damage from your [One Shot, One Kill](/action/one-shot-one-kill-guns-and-gears-remastered).",
+    "descr": "**Cost** Two Actions\n\nYour careful shot against an unsuspecting opponent pierces a vital artery or organ. Make a ranged Strike. If the target is [Off Guard](/condition/off-guard-player-core), the Strike deals an extra die of weapon damage, and the foe takes [persistent bleed damage](/condition/persistent-damage-player-core) equal to the amount of precision damage from your [One Shot, One Kill](/action/one-shot-one-kill-guns-and-gears-remastered).",
     "data": {
       "rarity": "common",
       "traits": [

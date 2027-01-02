@@ -549,7 +549,7 @@
     "slug": "adlet-monster-core-2",
     "descr": "",
     "data": {
-      "level": 10,
+      "level": 9,
       "rarity": "common",
       "size": "medium",
       "traits": [
@@ -8066,10 +8066,10 @@
           },
           {
             "name": "Spray Water",
-            "text": "**Requirements** The berberoka is waterlogged.; **Effect** The berberoka sprays a blast of water in a 60-foot line. All creatures in the line take 6d8 bludgeoning damage (basic Reflex DC 35 save). On a failed save, a creature is knocked [Prone](/condition/prone-player-core) and pushed back 5 feet (10 feet on a critically failed save).",
+            "text": "**Requirements** The berberoka is waterlogged.; **Effect** The berberoka sprays a blast of water in a 60-foot line. All creatures in the line take 12d8 bludgeoning damage (basic Reflex DC 35 save). On a failed save, a creature is knocked [Prone](/condition/prone-player-core) and pushed back 5 feet (10 feet on a critically failed save).",
             "traits": [],
             "actions": "two",
-            "effect": "The berberoka sprays a blast of water in a 60-foot line. All creatures in the line take 6d8 bludgeoning damage (basic Reflex DC 35 save). On a failed save, a creature is knocked [Prone](/condition/prone-player-core) and pushed back 5 feet (10 feet on a critically failed save).",
+            "effect": "The berberoka sprays a blast of water in a 60-foot line. All creatures in the line take 12d8 bludgeoning damage (basic Reflex DC 35 save). On a failed save, a creature is knocked [Prone](/condition/prone-player-core) and pushed back 5 feet (10 feet on a critically failed save).",
             "description": "**Requirements** The berberoka is waterlogged."
           }
         ]

@@ -42,7 +42,7 @@
     "systemVersion": "1.2.10",
     "name": "(Cryptid, Experimental) Clobber",
     "slug": "cryptid-experimental-clobber-dark-archive",
-    "descr": "The experimental cryptid [Strikes](/action/strike-player-core) a creature. On a hit, the creature is [pushed](/rule/forced-movement-rules-2364) 5 feet (10 feet on a critical hit) and knocked [Prone](/condition/prone-player-core). If this causes the creature to collide with a solid object, the creature takes an additional 1d10 damage. If the experimental cryptid is at least 5th level, this Strike deals one additional weapon damage die of damage, and if the experimental cryptid is at least 15th level, this Strike deals two additional weapon damage dice of damage.",
+    "descr": "**Cost** Two Actions\n\nThe experimental cryptid [Strikes](/action/strike-player-core) a creature. On a hit, the creature is [pushed](/rule/forced-movement-rules-2364) 5 feet (10 feet on a critical hit) and knocked [Prone](/condition/prone-player-core). If this causes the creature to collide with a solid object, the creature takes an additional 1d10 damage. If the experimental cryptid is at least 5th level, this Strike deals one additional weapon damage die of damage, and if the experimental cryptid is at least 15th level, this Strike deals two additional weapon damage dice of damage.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -79,7 +79,7 @@
     "systemVersion": "1.2.10",
     "name": "(Cryptid, Experimental) Energy Wave",
     "slug": "cryptid-experimental-energy-wave-dark-archive",
-    "descr": "The experimental cryptid unleashes a 30-foot line of energy of a type specific to the experimental cryptid (typically electricity or fire). Creatures in the area take 1d6 damage per level of the cryptid with a [basic Reflex save](/rule/basic-saving-throws-rules-2297). The experimental cryptid can use this ability once every 1d4 rounds. This action has the damage type's trait. If the experiments that reshaped the creature were [magical](/trait/magical), this action also has the trait matching the magical tradition of the experiments ([arcane](/trait/arcane), [divine](/trait/divine), [occult](/trait/occult), or [primal](/trait/primal)).",
+    "descr": "**Cost** Two Actions\n\nThe experimental cryptid unleashes a 30-foot line of energy of a type specific to the experimental cryptid (typically electricity or fire). Creatures in the area take 1d6 damage per level of the cryptid with a [basic Reflex save](/rule/basic-saving-throws-rules-2297). The experimental cryptid can use this ability once every 1d4 rounds. This action has the damage type's trait. If the experiments that reshaped the creature were [magical](/trait/magical), this action also has the trait matching the magical tradition of the experiments ([arcane](/trait/arcane), [divine](/trait/divine), [occult](/trait/occult), or [primal](/trait/primal)).",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -152,7 +152,7 @@
     "systemVersion": "1.2.10",
     "name": "(Cryptid, Experimental) Power Surge",
     "slug": "cryptid-experimental-power-surge-dark-archive",
-    "descr": "The experimental cryptid draws on its augmentations to empower its attacks. It attempts a DC 5 flat check. On a success, the experimental cryptid deals 1d6 additional damage with its [Strikes](/action/strike-player-core) until the end of its turn. On a failure, the experimental cryptid takes that much damage instead. The damage and traits for Power Surge are the same as those of [Energy Wave](/action/cryptid-experimental-energy-wave-dark-archive).\n\nThis additional damage increases to 2d6 if the experimental cryptid is 9th level or higher, 3d6 if the experimental cryptid is 15th level or higher, and 4d6 if the experimental cryptid is 18th level or higher.",
+    "descr": "**Cost** Single Action\n\nThe experimental cryptid draws on its augmentations to empower its attacks. It attempts a DC 5 flat check. On a success, the experimental cryptid deals 1d6 additional damage with its [Strikes](/action/strike-player-core) until the end of its turn. On a failure, the experimental cryptid takes that much damage instead. The damage and traits for Power Surge are the same as those of [Energy Wave](/action/cryptid-experimental-energy-wave-dark-archive).\n\nThis additional damage increases to 2d6 if the experimental cryptid is 9th level or higher, 3d6 if the experimental cryptid is 15th level or higher, and 4d6 if the experimental cryptid is 18th level or higher.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -377,7 +377,7 @@
     "systemVersion": "1.2.10",
     "name": "(Cryptid, Primeval) Grasp for Life",
     "slug": "cryptid-primeval-grasp-for-life-dark-archive",
-    "descr": "**Frequency** once per week\n\n**Trigger** The primeval cryptid would be reduced to 0 Hit Points\n\n**Effect** The cryptid's will to live is second nature, and its second wind has allowed it to survive when others of its kind went extinct. The creature shrugs off death. Instead of being reduced to 0 Hit Points, its Hit Points become equal to four times its level (or 4 Hit Points for a level 0 creature).",
+    "descr": "**Cost** Free Action\n\n**Frequency** once per week\n\n**Trigger** The primeval cryptid would be reduced to 0 Hit Points\n\n**Effect** The cryptid's will to live is second nature, and its second wind has allowed it to survive when others of its kind went extinct. The creature shrugs off death. Instead of being reduced to 0 Hit Points, its Hit Points become equal to four times its level (or 4 Hit Points for a level 0 creature).",
     "data": {
       "rarity": "common",
       "traits": [
@@ -422,7 +422,7 @@
     "systemVersion": "1.2.10",
     "name": "(Cryptid, Primeval) Shockwave",
     "slug": "cryptid-primeval-shockwave-dark-archive",
-    "descr": "**Effect** The primeval cryptid creates a shock wave by stomping on the ground, beating its tail on the ground, or making another similarly violent, percussive slam. Creatures on the ground within 30 feet of the primeval cryptid take 1d6 bludgeoning damage per level of the primeval cryptid (minimum 2d6 damage), with a [basic Reflex save](/rule/basic-saving-throws-rules-2297). On a critical failure, a creature is also knocked [Prone](/condition/prone-player-core).",
+    "descr": "**Cost** Two Actions\n\n**Effect** The primeval cryptid creates a shock wave by stomping on the ground, beating its tail on the ground, or making another similarly violent, percussive slam. Creatures on the ground within 30 feet of the primeval cryptid take 1d6 bludgeoning damage per level of the primeval cryptid (minimum 2d6 damage), with a [basic Reflex save](/rule/basic-saving-throws-rules-2297). On a critical failure, a creature is also knocked [Prone](/condition/prone-player-core).",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -581,7 +581,7 @@
     "systemVersion": "1.2.10",
     "name": "(Cryptid, Rumored) Howl",
     "slug": "cryptid-rumored-howl-dark-archive",
-    "descr": "The rumored cryptid calls out with a wretched sound no living creature should make. Each creature in a 30-foot emanation must attempt a Will save. A creature that fails is [Frightened 1](/condition/frightened-player-core) (or Frightened 2 on a critical failure). A creature that succeeds is [temporarily immune](/rule/temporary-immunity-rules-2316) for 1 minute. The DC is the [high DC](/table/creature-building-spell-dc-and-attack-gm-core) for a creature of the rumored cryptid's level.",
+    "descr": "**Cost** Two Actions\n\nThe rumored cryptid calls out with a wretched sound no living creature should make. Each creature in a 30-foot emanation must attempt a Will save. A creature that fails is [Frightened 1](/condition/frightened-player-core) (or Frightened 2 on a critical failure). A creature that succeeds is [temporarily immune](/rule/temporary-immunity-rules-2316) for 1 minute. The DC is the [high DC](/table/creature-building-spell-dc-and-attack-gm-core) for a creature of the rumored cryptid's level.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -752,7 +752,7 @@
     "systemVersion": "1.2.10",
     "name": "(Cryptid, Rumored) Stalk",
     "slug": "cryptid-rumored-stalk-dark-archive",
-    "descr": "**Requirements** The rumored cryptid is [Undetected](/condition/undetected-player-core)\n\n**Effect** The rumored cryptid swiftly stalks prey from hiding. It [Strides](/action/stride-player-core), then [Strikes](/action/strike-player-core).",
+    "descr": "**Cost** Single Action\n\n**Requirements** The rumored cryptid is [Undetected](/condition/undetected-player-core)\n\n**Effect** The rumored cryptid swiftly stalks prey from hiding. It [Strides](/action/stride-player-core), then [Strikes](/action/strike-player-core).",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -789,7 +789,7 @@
     "systemVersion": "1.2.10",
     "name": "(Cryptid, Rumored) Vanishing Escape",
     "slug": "cryptid-rumored-vanishing-escape-dark-archive",
-    "descr": "The rumored cryptid breaks away and fades into the background. It [Strides](/action/stride-player-core), then [Hides](/action/hide-player-core).",
+    "descr": "**Cost** Single Action\n\nThe rumored cryptid breaks away and fades into the background. It [Strides](/action/stride-player-core), then [Hides](/action/hide-player-core).",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -898,7 +898,7 @@
     "systemVersion": "1.2.10",
     "name": "(Secret Society) Not Today!",
     "slug": "secret-society-not-today-dark-archive",
-    "descr": "**Frequency** once per day\n\n**Trigger** The secret society member is reduced to 0 Hit Points\n\n**Effect** Whether it's a fellow society member waiting in the wings to spirit them away, a clever contraption, a contingent spell, or some other means, a secret society member always has an escape plan. Instead of being reduced to 0 Hit Points, the secret society member remains at 1 Hit Point. They gain [temporary Hit Points](/rule/temporary-hit-points-rules-2321) equal to their level and then [Stride](/action/stride-player-core) twice. If they have the appropriate forms of movement, they can instead choose to [Burrow](/action/burrow-player-core), [Climb](/action/climb-player-core), [Fly](/action/fly-player-core), or [Swim](/action/swim-player-core).",
+    "descr": "**Cost** Reaction\n\n**Frequency** once per day\n\n**Trigger** The secret society member is reduced to 0 Hit Points\n\n**Effect** Whether it's a fellow society member waiting in the wings to spirit them away, a clever contraption, a contingent spell, or some other means, a secret society member always has an escape plan. Instead of being reduced to 0 Hit Points, the secret society member remains at 1 Hit Point. They gain [temporary Hit Points](/rule/temporary-hit-points-rules-2321) equal to their level and then [Stride](/action/stride-player-core) twice. If they have the appropriate forms of movement, they can instead choose to [Burrow](/action/burrow-player-core), [Climb](/action/climb-player-core), [Fly](/action/fly-player-core), or [Swim](/action/swim-player-core).",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -935,7 +935,7 @@
     "systemVersion": "1.2.10",
     "name": "(Secret Society) Prepared Diversion",
     "slug": "secret-society-prepared-diversion-dark-archive",
-    "descr": "**Frequency** once per hour\n\n**Effect** The secret society member has fellow members in all sorts of places, ready to make a distraction to help them duck from sight or make a quick attack against their foe. The secret society member either [Creates a Diversion](/action/create-a-diversion-player-core) or [Feints](/action/feint-player-core). If they Create A Diversion, it doesn't gain either the [auditory](/trait/auditory), [linguistic](/trait/linguistic), or [manipulate](/trait/manipulate) trait (since someone else has provided the diversion), and onlookers who have already been diverted by the secret society member don't receive a +4 circumstance bonus against the attempt. If they Feint, they don't need to be in melee reach of their target, and the benefit applies to both melee and ranged attacks against their target.",
+    "descr": "**Cost** Free Action\n\n**Frequency** once per hour\n\n**Effect** The secret society member has fellow members in all sorts of places, ready to make a distraction to help them duck from sight or make a quick attack against their foe. The secret society member either [Creates a Diversion](/action/create-a-diversion-player-core) or [Feints](/action/feint-player-core). If they Create A Diversion, it doesn't gain either the [auditory](/trait/auditory), [linguistic](/trait/linguistic), or [manipulate](/trait/manipulate) trait (since someone else has provided the diversion), and onlookers who have already been diverted by the secret society member don't receive a +4 circumstance bonus against the attempt. If they Feint, they don't need to be in melee reach of their target, and the benefit applies to both melee and ranged attacks against their target.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -972,7 +972,7 @@
     "systemVersion": "1.2.10",
     "name": "(Secret Society) Prepared Trap",
     "slug": "secret-society-prepared-trap-dark-archive",
-    "descr": "**Frequency** once per hour\n\n**Effect** The secret society member's agents trapped the area in advance, and the secret society member arms one such [snare](/rule/snares-rules-3315). The secret society member chooses an unoccupied space within 60 feet and activates a snare hidden there; the snare can be any common snare of the secret society's member's level – 2 or lower (minimum level 1). From this point on, creatures can trigger the snare as normal. During the activation, the secret society member must attempt a [Deception](/rule/deception-skill-player-core) check against the [Perception](/rule/perception-rules-2298) DCs of creatures observing them; on a failure, those creatures realize where the secret society member activated the snare.",
+    "descr": "**Cost** Single Action\n\n**Frequency** once per hour\n\n**Effect** The secret society member's agents trapped the area in advance, and the secret society member arms one such [snare](/rule/snares-rules-3315). The secret society member chooses an unoccupied space within 60 feet and activates a snare hidden there; the snare can be any common snare of the secret society's member's level – 2 or lower (minimum level 1). From this point on, creatures can trigger the snare as normal. During the activation, the secret society member must attempt a [Deception](/rule/deception-skill-player-core) check against the [Perception](/rule/perception-rules-2298) DCs of creatures observing them; on a failure, those creatures realize where the secret society member activated the snare.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1117,7 +1117,7 @@
     "systemVersion": "1.2.10",
     "name": "Accept Echo",
     "slug": "accept-echo-dark-archive",
-    "descr": "**Frequency** once per day\n\n**Effect** You allow the echo to inhabit your body, gaining a glowing aura around you, shining pale-green irises, a resonating voice, and the silhouette of the spirit around your own body, all of which can be seen clearly by others. While in this state, you become trained in the weapon you chose and an expert in the skill you chose. Additionally, while you're in this state, the echo can speak and interact with the Universe using your body, and you gain a +4 status bonus to all saves against possession effects, as the possessing spirit protects you from other possessions.\n\nThis state lasts for 10 minutes, after which the echo disappears completely until the next time you make your daily preparations. You can Dismiss this effect.\n\nAt 7th level you become a master of the skill you chose, at 13th level you become an expert with the weapon you chose, and at 15th level you become legendary with the skill you chose.",
+    "descr": "**Cost** Single Action\n\n**Frequency** once per day\n\n**Effect** You allow the echo to inhabit your body, gaining a glowing aura around you, shining pale-green irises, a resonating voice, and the silhouette of the spirit around your own body, all of which can be seen clearly by others. While in this state, you become trained in the weapon you chose and an expert in the skill you chose. Additionally, while you're in this state, the echo can speak and interact with the Universe using your body, and you gain a +4 status bonus to all saves against [possession](/trait/possession) effects, as the possessing spirit protects you from other possessions.\n\nThis state lasts for 10 minutes, after which the echo disappears completely until the next time you make your daily preparations. You can Dismiss this effect.\n\nAt 7th level you become a master of the skill you chose, at 13th level you become an expert with the weapon you chose, and at 15th level you become legendary with the skill you chose.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1167,7 +1167,7 @@
     "systemVersion": "1.2.10",
     "name": "Amulet's Abeyance",
     "slug": "amulet-s-abeyance-dark-archive",
-    "descr": "**Trigger** The target of your Exploit Vulnerability would damage you or an ally within 15 feet of you.\n\n**Requirements** You're holding your amulet implement and are benefiting from Exploit Vulnerability.\n\nYou forcefully present your amulet to turn away harm. You or a target ally within 15 feet gain resistance to all damage against the triggering damage. The resistance is equal to 2 + your level.",
+    "descr": "**Cost** Reaction\n\n**Trigger** The target of your Exploit Vulnerability would damage you or an ally within 15 feet of you.\n\n**Requirements** You're holding your amulet implement and are benefiting from Exploit Vulnerability.\n\nYou forcefully present your amulet to turn away harm. You or a target ally within 15 feet gain resistance to all damage against the triggering damage. The resistance is equal to 2 + your level.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1223,7 +1223,7 @@
     "systemVersion": "1.2.10",
     "name": "Assume a Role",
     "slug": "assume-a-role-dark-archive",
-    "descr": "**Requirements** You've spent at least 1 hour studying a creature whose role you intend to copy and have done so within the last 3 days. This could include meeting and learning from someone in that role, tailing and spying on someone, using magic to observe them at work, or some other method, as long as you have a visual source of information\n\n**Effect** You quickly and accurately learn how to do mundane jobs or at least copy the movements enough to appear as if you do. A chosen role can take many forms—from cook, cleaner, or librarian to cult member, priest, or duke—but it's always a role and never a specific individual. You perform the Impersonate activity to pass as a member of the role you observed and gain a +1 circumstance bonus to any Deception checks you attempt in your impersonation. This takes the normal amount of time it takes you to Impersonate. You also choose one Lore skill relevant to that role (such as Farming Lore for a farmer). While in your role, you gain a +1 circumstance bonus to checks for that Lore skill, and if you're untrained in it, you can use your level as your proficiency bonus. You stop assuming the role after 24 hours, if you start studying for a new role, or if you choose to.",
+    "descr": "**Requirements** You've spent at least 1 hour studying a creature whose role you intend to copy and have done so within the last 3 days. This could include meeting and learning from someone in that role, tailing and spying on someone, using magic to observe them at work, or some other method, as long as you have a visual source of information\n\n**Effect** You quickly and accurately learn how to do mundane jobs or at least copy the movements enough to appear as if you do. A chosen role can take many forms—from cook, cleaner, or librarian to cult member, priest, or duke—but it's always a role and never a specific individual. You perform the [Impersonate](/action/impersonate-player-core) activity to pass as a member of the role you observed and gain a +1 circumstance bonus to any [Deception](/rule/deception-skill-player-core) checks you attempt in your impersonation. This takes the normal amount of time it takes you to Impersonate. You also choose one Lore skill relevant to that role (such as Farming [Lore](/rule/lore-skill-player-core) for a farmer). While in your role, you gain a +1 circumstance bonus to checks for that Lore skill, and if you're untrained in it, you can use your level as your proficiency bonus. You stop assuming the role after 24 hours, if you start studying for a new role, or if you choose to.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1272,7 +1272,7 @@
     "systemVersion": "1.2.10",
     "name": "Calculate Threats",
     "slug": "calculate-threats-dark-archive",
-    "descr": "Your subconscious automatically calculates vectors and forces when your mind is unleashed, showing you the likely path of incoming attacks to avoid. You gain a +2 circumstance bonus to AC and Reflex saves until the beginning of your next turn.",
+    "descr": "**Cost** Single Action\n\nYour subconscious automatically calculates vectors and forces when your mind is unleashed, showing you the likely path of incoming attacks to avoid. You gain a +2 circumstance bonus to AC and Reflex saves until the beginning of your next turn.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1328,7 +1328,7 @@
     "systemVersion": "1.2.10",
     "name": "Daydream Trance",
     "slug": "daydream-trance-dark-archive",
-    "descr": "You fall into a half-sleeping trance. This lasts for 1 minute or until you fall [Unconscious](/condition/unconscious-player-core), whichever comes first. You can attempt to Dismiss your trance, but your attempt fails unless you succeed at a Will saving throw against your own class DC or spell DC, whichever is higher. Once your trance ends, you can't enter a Daydream Trance again for 1 minute. While you're in your trance, you gain the following effects:\n\nYou gain a +1 status bonus to Will saves. This bonus increases to +2 against mental effects. If you're legendary in Occultism, the bonus against mental effects increases to +3.\n\nYou take a –1 penalty to Perception checks and initiative rolls.",
+    "descr": "**Cost** Single Action\n\nYou fall into a half-sleeping trance. This lasts for 1 minute or until you fall [Unconscious](/condition/unconscious-player-core), whichever comes first. You can attempt to Dismiss your trance, but your attempt fails unless you succeed at a Will saving throw against your own class DC or spell DC, whichever is higher. Once your trance ends, you can't enter a Daydream Trance again for 1 minute. While you're in your trance, you gain the following effects:\n\nYou gain a +1 status bonus to Will saves. This bonus increases to +2 against mental effects. If you're legendary in Occultism, the bonus against [mental](/trait/mental) effects increases to +3.\n\nYou take a –1 penalty to Perception checks and initiative rolls.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1378,7 +1378,7 @@
     "systemVersion": "1.2.10",
     "name": "Dragon Breath",
     "slug": "dragon-breath-dark-archive",
-    "descr": "**Frequency** once per hour\n\n**Effect** You breathe deeply and exhale a line or cone of powerful breath, much like the dragon with which you made the pact. If the dragon had a cone-shaped breath, your breath is a 30-foot cone. If they had a line-shaped breath, your breath is a 60-foot line. If they had a burst-shaped breath, your breath is a 10-foot burst within 60 feet. No matter the shape, it deals 1d6 damage per level (0d6 untyped), of the same damage type as the dragon's breath, with a basic Reflex save, using the higher of your class DC or spell DC. This action has the same traits as the breath of the dragon you made the pact with.",
+    "descr": "**Cost** Two Actions\n\n**Frequency** once per hour.\n\n**Effect** You breathe deeply and exhale a line or cone of powerful breath, much like the dragon with which you made the pact. If the dragon had a cone-shaped breath, your breath is a 30-foot cone. If they had a line-shaped breath, your breath is a 60- foot line. If they had a burst-shaped breath, your breath is a 10-foot burst within 60 feet. No matter the shape, it deals 1d6 damage per level, of the same damage type as the dragon's breath, with a basic Reflex save, using the higher of your class DC or spell DC. This action has the same traits as the breath of the dragon you made the pact with.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1414,7 +1414,7 @@
     "systemVersion": "1.2.10",
     "name": "Drink from the Chalice",
     "slug": "drink-from-the-chalice-dark-archive",
-    "descr": "**Frequency** once per round\n\n**Requirements** You are holding your chalice implement.\n\nYou drink from the liquid that slowly collects in your chalice or administer it to an adjacent ally. The drinker chooses whether to take a small sip or to drain the contents.\n\n**Sip** A sip grants the drinker an amount of temporary Hit Points equal to your level (minimum 3) that last until the end of your next turn.\n\nEffect: Drink From The Chalice\n\n**Drain** (healing, vitality) Drinking deep instead heals the drinker 3 Hit Points for each level you have. After the chalice is drained, it's left with only its slowly collecting dregs; the chalice can't be drained again, though it can still be sipped from. If 10 minutes pass without anyone drinking from the chalice, it refills itself and can be drained again. If the drinker has void healing, it can still heal in this way, and the effect has the [void](/trait/void) trait instead of healing and vitality.",
+    "descr": "**Cost** Single Action\n\n**Frequency** once per round\n\n**Requirements** You are holding your chalice implement.\n\nYou drink from the liquid that slowly collects in your chalice or administer it to an adjacent ally. The drinker chooses whether to take a small sip or to drain the contents.\n\n**Sip** A sip grants the drinker an amount of [temporary Hit Points](/rule/temporary-hit-points-rules-2321) equal to your level (minimum 3) that last until the end of your next turn.\n\nEffect: Drink From The Chalice\n\n**Drain** ([healing](/trait/healing), [vitality](/trait/vitality)) Drinking deep instead heals the drinker 3 Hit Points for each level you have. After the chalice is drained, it's left with only its slowly collecting dregs; the chalice can't be drained again, though it can still be sipped from. If 10 minutes pass without anyone drinking from the chalice, it refills itself and can be drained again. If the drinker has void healing, it can still heal in this way, and the effect has the [void](/trait/void) trait instead of healing and vitality.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1470,7 +1470,7 @@
     "systemVersion": "1.2.10",
     "name": "Empty Vessel",
     "slug": "empty-vessel-dark-archive",
-    "descr": "**Frequency** once per day\n\n**Trigger** You would take mental damage or be affected by a mental effect\n\n**Effect** You gain a +2 circumstance bonus to Will saves and resistance to mental damage equal to your level against the triggering effect. This applies only to the initial effect, not successive saves, persistent mental damage, or other repeated effects.",
+    "descr": "**Cost** Reaction\n\n**Frequency** once per day\n\n**Trigger** You would take mental damage or be affected by a [mental](/trait/mental) effect\n\n**Effect** You gain a +2 circumstance bonus to Will saves and resistance to mental damage equal to your level against the triggering effect. This applies only to the initial effect, not successive saves, persistent mental damage, or other repeated effects.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1514,7 +1514,7 @@
     "systemVersion": "1.2.10",
     "name": "Entity's Resurgence",
     "slug": "entity-s-resurgence-dark-archive",
-    "descr": "**Trigger** You would be reduced to 0 Hit Points but not immediately killed\n\n**Effect** Instead of letting you fall [Unconscious](/condition/unconscious-player-core), your entity takes control. You remain at 1 Hit Point and gain temporary Hit Points equal to your level + your key attribute modifier that last for 1 minute. However, the entity is in control for 1 minute or until you fall unconscious, whichever comes first.\n\nWhile the entity is in control, you gain a +1 status bonus to attack rolls and damage rolls, and the GM usually controls your character, roleplaying the entity. The GM might decide to have you roleplay the entity instead, but they retain final say over any decisions you make. No matter the entity's nature, the entity is sure to wreak vengeance upon the foe who jeopardized the life of their vessel—even a malicious entity won't change allegiances or ignore danger except in the most extreme circumstances.",
+    "descr": "**Cost** Reaction\n\n**Trigger** You would be reduced to 0 Hit Points but not immediately killed\n\n**Effect** Instead of letting you fall [Unconscious](/condition/unconscious-player-core), your entity takes control. You remain at 1 Hit Point and gain temporary Hit Points equal to your level + your key attribute modifier that last for 1 minute. However, the entity is in control for 1 minute or until you fall unconscious, whichever comes first.\n\nWhile the entity is in control, you gain a +1 status bonus to attack rolls and damage rolls, and the GM usually controls your character, roleplaying the entity. The GM might decide to have you roleplay the entity instead, but they retain final say over any decisions you make. No matter the entity's nature, the entity is sure to wreak vengeance upon the foe who jeopardized the life of their vessel—even a malicious entity won't change allegiances or ignore danger except in the most extreme circumstances.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1550,7 +1550,7 @@
     "systemVersion": "1.2.10",
     "name": "Expel Maelstrom",
     "slug": "expel-maelstrom-dark-archive",
-    "descr": "**Requirements** You're in a curse maelstrom state\n\n**Effect** You expel the maelstrom from your body, sending the energy to reside in one unlucky creature within 60 feet. Your curse maelstrom state ends. The result depends on the creature's Will save.\n\n**Critical Success** The creature is unaffected, and the curse's energy dissipates harmlessly.\n\n**Success** The creature comes to house the maelstrom's wrath within it. It takes a -1 status penalty to all saving throws and skill checks for 1 minute.\n\n[Effect: Expel Maelstrom (Success)](/condition/effect-expel-maelstrom-success-dark-archive)\n\n**Failure** The maelstrom strikes deep into the creature's soul. It takes a -2 status penalty to all saving throws and skill checks for 10 minutes.\n\n**Critical Failure** The maelstrom pitches the creature into a single fit of utter misfortune before burrowing into its soul. As failure, but the creature also must roll twice and take the lower result on its next saving throw or skill check; this is a misfortune effect.\n\n[Effect: Expel Maelstrom (Failure or Critical Failure)](/condition/effect-expel-maelstrom-failure-or-critical-failure-dark-archive)",
+    "descr": "**Cost** Single Action\n\n**Requirements** You're in a curse maelstrom state\n\n**Effect** You expel the maelstrom from your body, sending the energy to reside in one unlucky creature within 60 feet. Your curse maelstrom state ends. The result depends on the creature's Will save.\n\n**Critical Success** The creature is unaffected, and the curse's energy dissipates harmlessly.\n\n**Success** The creature comes to house the maelstrom's wrath within it. It takes a -1 status penalty to all saving throws and skill checks for 1 minute.\n\n[Effect: Expel Maelstrom (Success)](/condition/effect-expel-maelstrom-success-dark-archive)\n\n**Failure** The maelstrom strikes deep into the creature's soul. It takes a -2 status penalty to all saving throws and skill checks for 10 minutes.\n\n**Critical Failure** The maelstrom pitches the creature into a single fit of utter misfortune before burrowing into its soul. As failure, but the creature also must roll twice and take the lower result on its next saving throw or skill check; this is a misfortune effect.\n\n[Effect: Expel Maelstrom (Failure or Critical Failure)](/condition/effect-expel-maelstrom-failure-or-critical-failure-dark-archive)",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1601,7 +1601,7 @@
     "systemVersion": "1.2.10",
     "name": "Exploit Vulnerability",
     "slug": "exploit-vulnerability-dark-archive",
-    "descr": "**Frequency** once per round\n\n**Requirements** You are holding your implement.\n\nYou scour your experiences and learning to identify something that might repel your foe. You retrieve an object from your esoterica with the appropriate supernatural qualities, then use your implement to stoke the remnants of its power into a blaze. Select a creature you can see and attempt an Esoteric Lore check against a standard DC for its level, as you retrieve the right object from your esoterica and use your implement to empower it. You gain the following effects until you Exploit Vulnerabilities again.\n\n**Critical Success** You remember the creature's weaknesses, and as you empower your esoterica, you have a flash of insight that grants even more knowledge about the creature. You learn all of the creature's resistances, weaknesses, and immunities, including the amounts of the resistances and weaknesses and any unusual weaknesses or vulnerabilities, such as an oni's bean panic. You can exploit either the creature's mortal weakness or personal antithesis (see below). Your unarmed and weapon Strikes against the creature also become magical if they weren't already.\n\n**Success** You recall an important fact about the creature, learning its highest weakness (or one of its highest weaknesses, if it has multiple with the same value) but not its other weaknesses, resistances, or immunities. You can exploit either the creature's mortal weakness or personal antithesis. Your unarmed and weapon Strikes against the creature also become magical if they weren't already.\n\n**Failure** Failing to recall a salient weakness about the creature, you instead attempt to exploit a more personal vulnerability. You can exploit only the creature's personal antithesis. Your unarmed and weapon Strikes against the creature also become magical if they weren't already.\n\n**Critical Failure** You couldn't remember the right object to use and become distracted while you rummage through your esoterica. You become [Off Guard](/condition/off-guard-player-core) until the start of your next turn.",
+    "descr": "**Cost** Single Action\n\n**Frequency** once per round\n\n**Requirements** You are holding your implement.\n\nYou scour your experiences and learning to identify something that might repel your foe. You retrieve an object from your esoterica with the appropriate supernatural qualities, then use your implement to stoke the remnants of its power into a blaze. Select a creature you can see and attempt an Esoteric Lore check against a standard DC for its level, as you retrieve the right object from your esoterica and use your implement to empower it. You gain the following effects until you Exploit Vulnerabilities again.\n\n**Critical Success** You remember the creature's weaknesses, and as you empower your esoterica, you have a flash of insight that grants even more knowledge about the creature. You learn all of the creature's resistances, weaknesses, and immunities, including the amounts of the resistances and weaknesses and any unusual weaknesses or vulnerabilities, such as an oni's bean panic. You can exploit either the creature's mortal weakness or personal antithesis (see below). Your unarmed and weapon Strikes against the creature also become magical if they weren't already.\n\n**Success** You recall an important fact about the creature, learning its highest weakness (or one of its highest weaknesses, if it has multiple with the same value) but not its other weaknesses, resistances, or immunities. You can exploit either the creature's mortal weakness or personal antithesis. Your unarmed and weapon Strikes against the creature also become magical if they weren't already.\n\n**Failure** Failing to recall a salient weakness about the creature, you instead attempt to exploit a more personal vulnerability. You can exploit only the creature's personal antithesis. Your unarmed and weapon Strikes against the creature also become magical if they weren't already.\n\n**Critical Failure** You couldn't remember the right object to use and become distracted while you rummage through your esoterica. You become [Off Guard](/condition/off-guard-player-core) until the start of your next turn.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1657,7 +1657,7 @@
     "systemVersion": "1.2.10",
     "name": "Fade Into Daydreams",
     "slug": "fade-into-daydreams-dark-archive",
-    "descr": "Your flights of imagination spill into the real world, causing you to become indistinct, hazy, or cloaked in figments. You become [Concealed](/condition/concealed-player-core) until the start of your next turn. This concealment can't be used to [Hide](/action/hide-player-core), as normal for concealing effects that leave your location obvious.",
+    "descr": "**Cost** Single Action\n\nYour flights of imagination spill into the real world, causing you to become indistinct, hazy, or cloaked in figments. You become [Concealed](/condition/concealed-player-core) until the start of your next turn. This concealment can't be used to [Hide](/action/hide-player-core), as normal for concealing effects that leave your location obvious.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1713,7 +1713,7 @@
     "systemVersion": "1.2.10",
     "name": "Fling Magic",
     "slug": "fling-magic-dark-archive",
-    "descr": "**Requirements** You are holding your wand implement.\n\nYou fling magical energy at a target within 60 feet, dealing d6s of damage instead of d4s. After you do, the wand's extra energy is discharged; you can't boost the wand's damage again, but can continue to Fling Magic normally. The extra energy recharges at the end of your next turn.\n\n**Special** This activity has the trait corresponding to the damage type you selected.",
+    "descr": "**Cost** Two Actions\n\n**Requirements** You are holding your wand implement\n\nYou fling magical energy at a target within 60 feet, dealing 3d4 damage, with a basic Reflex save against your class DC. The damage is of the type you selected when you gained your wand implement. At 3rd level and every 2 levels thereafter, the damage increases by 1d4.\n\nYou can expend more energy than usual to boost the effect of Fling Magic, dealing d6s of damage instead of d4s. After you do, the wand's extra energy is discharged; you can't boost the wand's damage again, but can continue to Fling Magic normally. The extra energy recharges at the end of your next turn.\n\n---\n\n**Special** This activity has the trait corresponding to the damage type you selected.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1775,7 +1775,7 @@
     "systemVersion": "1.2.10",
     "name": "Glimpse Vulnerability",
     "slug": "glimpse-vulnerability-dark-archive",
-    "descr": "**Frequency** once per round\n\n**Requirements** You are holding your implement\n\n**Effect** You glimpse a hidden vulnerability and then strengthen it to aid you. Select a creature you can see. Until you Glimpse Vulnerability again, that target gains weakness 2 against your unarmed and weapon Strikes.",
+    "descr": "**Cost** Single Action\n\n**Frequency** once per round\n\n**Requirements** You are holding your implement\n\n**Effect** You glimpse a hidden vulnerability and then strengthen it to aid you. Select a creature you can see. Until you Glimpse Vulnerability again, that target gains weakness 2 against your [unarmed](/trait/unarmed) and weapon Strikes.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1825,7 +1825,7 @@
     "systemVersion": "1.2.10",
     "name": "Implement's Interruption",
     "slug": "implement-s-interruption-dark-archive",
-    "descr": "**Trigger** The target of your Exploit Vulnerability uses a concentrate, manipulate, or move action, or leaves a square during a move action it's using.\n\n**Requirements** You're holding your weapon implement and are benefiting from Exploit Vulnerability against a creature. The creature must be within your reach if you're wielding a melee weapon, or within 10 feet if you're wielding a ranged weapon.\n\nYour weapon senses a moment of weakness and guides your hand to strike down a foe. Make a Strike against the triggering creature with your weapon implement. If your attack is a critical hit, you disrupt the triggering action. This Strike doesn't count toward your multiple attack penalty, and your multiple attack penalty doesn't apply to this Strike.",
+    "descr": "**Cost** Reaction\n\n**Trigger** The target of your Exploit Vulnerability uses a [concentrate](/trait/concentrate), [manipulate](/trait/manipulate), or [move](/trait/move) action, or leaves a square during a move action it's using.\n\n**Requirements** You're holding your weapon implement and are benefiting from Exploit Vulnerability against a creature. The creature must be within your reach if you're wielding a melee weapon, or within 10 feet if you're wielding a ranged weapon.\n\nYour weapon senses a moment of weakness and guides your hand to strike down a foe. Make a Strike against the triggering creature with your weapon implement. If your attack is a critical hit, you disrupt the triggering action. This Strike doesn't count toward your multiple attack penalty, and your multiple attack penalty doesn't apply to this Strike.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1875,7 +1875,7 @@
     "systemVersion": "1.2.10",
     "name": "Intensify Vulnerability",
     "slug": "intensify-vulnerability-dark-archive",
-    "descr": "**Prerequisites** [Exploit Vulnerability](/action/exploit-vulnerability-dark-archive)\n\n**Frequency** once per round\n\n**Requirements** You're benefiting from Exploit Vulnerability, you can see the subject, and you haven't used Exploit Vulnerability this round.\n\nYou present your implement and esoterica again, intensifying their effects on the target in a way unique to your implement. You gain the intensified vulnerability benefit from one of the implements you're holding, which lasts until the beginning of your next turn.",
+    "descr": "**Cost** Single Action\n\n**Prerequisites** [Exploit Vulnerability](/action/exploit-vulnerability-dark-archive)\n\n**Frequency** once per round\n\n**Requirements** You're benefiting from Exploit Vulnerability, you can see the subject, and you haven't used Exploit Vulnerability this round.\n\nYou present your implement and esoterica again, intensifying their effects on the target in a way unique to your implement. You gain the intensified vulnerability benefit from one of the implements you're holding, which lasts until the beginning of your next turn.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1937,7 +1937,7 @@
     "systemVersion": "1.2.10",
     "name": "Mirror's Reflection",
     "slug": "mirror-s-reflection-dark-archive",
-    "descr": "**Requirements** You're holding your mirror implement.\n\nYou reflect an illusory image of yourself into another unoccupied space within 15 feet that you can see. You are treated as being in both spaces until the start of your next turn. For example, you can attack, [Seek](/action/seek-player-core), and provide flanking—even with yourself. You occupy both spaces. Your mirror self mimics your actions exactly, but any effects you generate come from only one of your positions; you decide which each time you act. For example, if you made a melee Strike against a creature within reach of the reflection, you'd mime the actions of the Strike, but only the reflection would actually make the Strike. Anything that targets or would affect your reflection affects you and uses your statistics. Something that would target or affect both of you affects you only once. For example, a fireball that included both of you in its area would require only one save from you and damage you no more than once. When you move, you choose which square to move from, but the mirror effect ends (see below).\n\nSome events force you to determine which image is the real you, and then end the effect and cause your mirror self to disappear; this happens automatically at the start of your next turn. It also happens if you choose to move out of your space. Other benefits of this implement add more events that can end the reflection. The effect also ends when you fall [Unconscious](/condition/unconscious-player-core), at which point you decide which version is truly you.",
+    "descr": "**Cost** Single Action\n\n**Requirements** You're holding your mirror implement.\n\nYou reflect an illusory image of yourself into another unoccupied space within 15 feet that you can see. You are treated as being in both spaces until the start of your next turn. For example, you can attack, [Seek](/action/seek-player-core), and provide flanking—even with yourself. You occupy both spaces. Your mirror self mimics your actions exactly, but any effects you generate come from only one of your positions; you decide which each time you act. For example, if you made a melee Strike against a creature within reach of the reflection, you'd mime the actions of the Strike, but only the reflection would actually make the Strike. Anything that targets or would affect your reflection affects you and uses your statistics. Something that would target or affect both of you affects you only once. For example, a [fireball](/spell/fireball-player-core) that included both of you in its area would require only one save from you and damage you no more than once. When you move, you choose which square to move from, but the mirror effect ends (see below).\n\nSome events force you to determine which image is the real you, and then end the effect and cause your mirror self to disappear; this happens automatically at the start of your next turn. It also happens if you choose to move out of your space. Other benefits of this implement add more events that can end the reflection. The effect also ends when you fall [Unconscious](/condition/unconscious-player-core), at which point you decide which version is truly you.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1999,7 +1999,7 @@
     "systemVersion": "1.2.10",
     "name": "Mirror-Trickery",
     "slug": "mirror-trickery-dark-archive",
-    "descr": "**Frequency** once per day\n\n**Trigger** You would be hit by a Strike\n\n**Effect** You create an illusory duplicate at the last instant and attempt to trick your foe into striking it instead of you. The attacker attempts a Flat DC 11; on a failure, the attack hits the duplicate, changing the result from a critical success to a success or a success to a failure.",
+    "descr": "**Cost** Reaction\n\n**Frequency** once per day\n\n**Trigger** You would be hit by a Strike\n\n**Effect** You create an illusory duplicate at the last instant and attempt to trick your foe into striking it instead of you. The attacker attempts a Flat DC 11; on a failure, the attack hits the duplicate, changing the result from a critical success to a success or a success to a failure.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2061,7 +2061,7 @@
     "systemVersion": "1.2.10",
     "name": "Objection",
     "slug": "objection-dark-archive",
-    "descr": "**Frequency** once per minute\n\n**Trigger** You're about to attempt a saving throw against a linguistic effect\n\n**Effect** Your devil's eye crackles with infernal glee as you discover a loophole in the wording of the triggering effect. You roll your saving throw twice, taking the higher result.",
+    "descr": "**Cost** Reaction\n\n**Frequency** once per minute\n\n**Trigger** You're about to attempt a saving throw against a [linguistic](/trait/linguistic) effect\n\n**Effect** Your devil's eye crackles with infernal glee as you discover a loophole in the wording of the triggering effect. You roll your saving throw twice, taking the higher result.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2105,7 +2105,7 @@
     "systemVersion": "1.2.10",
     "name": "Play the Fool",
     "slug": "play-the-fool-dark-archive",
-    "descr": "You play a card in the mystical game of fey fool with Ded Bolota and Ded Bereza, empowering your attack with your own skills, based on the suit you selected. Choose the suit of spring, summer, fall, or winter. For spring, attempt an Acrobatics, Nature, or Performance check. For summer, attempt an Arcana, Diplomacy, or Society check. For fall, attempt an Athletics, Deception, or Religion check. For winter, attempt an Intimidation, Occultism, or Survival check. The outcome depends on your check result.\n\nA PC trained in Games Lore can roll using Games Lore for any of the suits instead of using one of the listed skills. The first time a given PC does this, the DC is 5 lower. The GM might allow similar Lore skills to work the same way.\n\n**Critical Success** You gain 2 Victory Points.\n\n**Success** You gain 1 Victory Point.\n\n**Failure** The fey gain 1 Victory Point.\n\n**Critical Failure** The fey gain 2 Victory Points.",
+    "descr": "**Cost** Single Action\n\nYou play a card in the mystical game of fey fool with Ded Bolota and Ded Bereza, empowering your attack with your own skills, based on the suit you selected. Choose the suit of spring, summer, fall, or winter. For spring, attempt an Acrobatics, Nature, or Performance check. For summer, attempt an Arcana, Diplomacy, or Society check. For fall, attempt an Athletics, Deception, or Religion check. For winter, attempt an Intimidation, Occultism, or Survival check. The outcome depends on your check result.\n\nA PC trained in Games Lore can roll using Games Lore for any of the suits instead of using one of the listed skills. The first time a given PC does this, the DC is 5 lower. The GM might allow similar Lore skills to work the same way.\n\n**Critical Success** You gain 2 Victory Points.\n\n**Success** You gain 1 Victory Point.\n\n**Failure** The fey gain 1 Victory Point.\n\n**Critical Failure** The fey gain 2 Victory Points.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2155,7 +2155,7 @@
     "systemVersion": "1.2.10",
     "name": "Psychic Defense",
     "slug": "psychic-defense-dark-archive",
-    "descr": "**Trigger** Your opponent uses a psychic manifestation against you.\n\n**Requirements** You're in a psychic duel and are psychically centered.\n\nYou gain the benefit matching your psychic center against the triggering manifestation. Then your psychic center is expended.\n\n**Armor of Insight (Perception)** Sensing the incoming attack, you make your mind resist psychic harm. You gain resistance equal to half your level (minimum 1) to mental damage against the triggering effect. This resistance is doubled if you're a master in Perception and tripled if you're legendary.\n\n**Empathic Orbit (Diplomacy)** Displaying empathy, you sow doubt in your attacker to diminish their resolve for psychic combat. The opponent is [Stupefied 1](/condition/stupefied-player-core) until the end of their next turn or Stupefied 2 if you're legendary in Diplomacy.\n\n**Ire's Spear (Intimidation)** Blazing anger surges in your mind, causing backlash to anyone who harms you. If the manifestation damages you, the opponent takes damage equal to the counteract rank of the manifestation it used against you. This damage is doubled if you're a master of Intimidation or tripled if you're legendary.\n\n**Rational Labyrinth (Occultism)** Analytically breaking down the attack, you realign your mind's defenses into a puzzle designed to confound it. You gain a +2 status bonus to your Will save or Will DC, or a +4 status bonus if the effect has the [emotion](/trait/emotion) trait.\n\n**Sensory Phantasm (Deception)** Using your guile, you send psychic illusions through your mental link to your foe, making yourself harder to pinpoint. You're [Concealed](/condition/concealed-player-core) against the opponent until the end of its next turn.",
+    "descr": "**Cost** Reaction\n\n**Trigger** Your opponent uses a psychic manifestation against you.\n\n**Requirements** You're in a psychic duel and are psychically centered.\n\nYou gain the benefit matching your psychic center against the triggering manifestation. Then your psychic center is expended.\n\n**Armor of Insight (Perception)** Sensing the incoming attack, you make your mind resist psychic harm. You gain resistance equal to half your level (minimum 1) to mental damage against the triggering effect. This resistance is doubled if you're a master in Perception and tripled if you're legendary.\n\n**Empathic Orbit (Diplomacy)** Displaying empathy, you sow doubt in your attacker to diminish their resolve for psychic combat. The opponent is [Stupefied 1](/condition/stupefied-player-core) until the end of their next turn or Stupefied 2 if you're legendary in Diplomacy.\n\n**Ire's Spear (Intimidation)** Blazing anger surges in your mind, causing backlash to anyone who harms you. If the manifestation damages you, the opponent takes damage equal to the counteract rank of the manifestation it used against you. This damage is doubled if you're a master of Intimidation or tripled if you're legendary.\n\n**Rational Labyrinth (Occultism)** Analytically breaking down the attack, you realign your mind's defenses into a puzzle designed to confound it. You gain a +2 status bonus to your Will save or Will DC, or a +4 status bonus if the effect has the [emotion](/trait/emotion) trait.\n\n**Sensory Phantasm (Deception)** Using your guile, you send psychic illusions through your mental link to your foe, making yourself harder to pinpoint. You're [Concealed](/condition/concealed-player-core) against the opponent until the end of its next turn.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2272,7 +2272,7 @@
     "systemVersion": "1.2.10",
     "name": "Recall the Teachings",
     "slug": "recall-the-teachings-dark-archive",
-    "descr": "The heightened power of your psyche lets you recall every lesson you've ever learned. You search your mind for the right teaching, which at first seems cryptic but comes into clarity when it's most relevant. Until the start of your next turn, you count as having prepared to [Aid](/action/aid-player-core) all allies within 30 feet of you. If you use the Aid reaction to help one of them during that time, you roll an Occultism check for Aid as you recall a lesson to help them. Most lessons take the form of short axioms, parables, or sayings, meaning that conveying them to your ally usually grants your Aid reaction the auditory and [linguistic](/trait/linguistic) traits.",
+    "descr": "**Cost** Single Action\n\nThe heightened power of your psyche lets you recall every lesson you've ever learned. You search your mind for the right teaching, which at first seems cryptic but comes into clarity when it's most relevant. Until the start of your next turn, you count as having prepared to [Aid](/action/aid-player-core) all allies within 30 feet of you. If you use the Aid reaction to help one of them during that time, you roll an [Occultism](/rule/occultism-skill-player-core) check for Aid as you recall a lesson to help them. Most lessons take the form of short axioms, parables, or sayings, meaning that conveying them to your ally usually grants your Aid reaction the [auditory](/trait/auditory) and [linguistic](/trait/linguistic) traits.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2328,7 +2328,7 @@
     "systemVersion": "1.2.10",
     "name": "Recenter",
     "slug": "recenter-dark-archive",
-    "descr": "**Requirements** You're in a psychic duel and are trained in the statistic matching the psychic center you are changing to.\n\nYou adopt the psychic center matching the emotion of your choice. If you were already psychically centered, you lose your old psychic center when you adopt the new one.",
+    "descr": "**Cost** Single Action\n\n**Requirements** You're in a psychic duel and are trained in the statistic matching the psychic center you are changing to.\n\nYou adopt the psychic center matching the emotion of your choice. If you were already psychically centered, you lose your old psychic center when you adopt the new one.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2372,7 +2372,7 @@
     "systemVersion": "1.2.10",
     "name": "Restore the Mind",
     "slug": "restore-the-mind-dark-archive",
-    "descr": "Your unleashed psyche gives you closer connections to the emotions of your allies, letting you project reassurance and strength that replenishes their mind and body. Choose one of the two benefits to grant one ally within 30 feet that you can see. That ally is then temporarily immune for 10 minutes.\n\nThe ally gains a +1 status bonus to saving throws against mental effects until your psyche ends.The ally regains Hit Points equal to 2 + double your level.",
+    "descr": "**Cost** Single Action\n\nYour unleashed psyche gives you closer connections to the emotions of your allies, letting you project reassurance and strength that replenishes their mind and body. Choose one of the two benefits to grant one ally within 30 feet that you can see. That ally is then temporarily immune for 10 minutes.\n\nThe ally gains a +1 status bonus to saving throws against [mental](/trait/mental) effects until your psyche ends.The ally regains Hit Points equal to 2 + double your level.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2440,7 +2440,7 @@
     "systemVersion": "1.2.10",
     "name": "Ring Bell",
     "slug": "ring-bell-dark-archive",
-    "descr": "**Trigger** The target of your Exploit Vulnerability makes a Strike or Casts a Spell that would affect you or one of your allies.\n\n**Requirements** You are holding your bell implement, and the triggering creature is within 30 feet of you.\n\nYour implement sings out abruptly, disrupting your foe. The piece played depends on whether the trigger was a Strike or Spell, and it applies to the triggering Strike or Spell, except where noted otherwise.\n\n**Distracting Cacophony** The trigger is a spell. You create a musical crash of sonic energy that assails the target and breaks its concentration. The target must succeed at a Fortitude save against your class DC or become [Stupefied 1](/condition/stupefied-player-core) until the end of your next turn (Stupefied 2 on a critical failure). The target doesn't have to attempt a flat check to avoid losing the triggering spell, but the discordant ring does lower the spell attack modifier or spell DC of the triggering spell from stupefied.**Disrupting Harmony** The trigger is a Strike. You create a strangely discordant harmony that sinks into your foe's body and throws its movements off. The target must succeed at a Will save against your class DC or become your choice of [Enfeebled 1](/condition/enfeebled-player-core) or [Clumsy 1](/condition/clumsy-player-core) until the end of your next turn (Enfeebled 2 or Clumsy 2 on a critical failure).",
+    "descr": "**Cost** Reaction\n\n**Trigger** The target of your Exploit Vulnerability makes a Strike or Casts a Spell that would affect you or one of your allies.\n\n**Requirements** You are holding your bell implement, and the triggering creature is within 30 feet of you.\n\nYour implement sings out abruptly, disrupting your foe. The piece played depends on whether the trigger was a Strike or Spell, and it applies to the triggering Strike or Spell, except where noted otherwise.\n\n**Distracting Cacophony** The trigger is a spell. You create a musical crash of sonic energy that assails the target and breaks its concentration. The target must succeed at a Fortitude save against your class DC or become [Stupefied 1](/condition/stupefied-player-core) until the end of your next turn (Stupefied 2 on a critical failure). The target doesn't have to attempt a flat check to avoid losing the triggering spell, but the discordant ring does lower the spell attack modifier or spell DC of the triggering spell from stupefied.**Disrupting Harmony** The trigger is a Strike. You create a strangely discordant harmony that sinks into your foe's body and throws its movements off. The target must succeed at a Will save against your class DC or become your choice of [Enfeebled 1](/condition/enfeebled-player-core) or [Clumsy 1](/condition/clumsy-player-core) until the end of your next turn (Enfeebled 2 or Clumsy 2 on a critical failure).",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2508,7 +2508,7 @@
     "systemVersion": "1.2.10",
     "name": "Set Free",
     "slug": "set-free-dark-archive",
-    "descr": "**Frequency** once per hour\n\n**Trigger** You attempt a check to remove or counteract an effect with the [Confused](/condition/confused-player-core), [Controlled](/condition/controlled-player-core), [Fascinated](/condition/fascinated-player-core), [Immobilized](/condition/immobilized-player-core), [Paralyzed](/condition/paralyzed-player-core), or [Restrained](/condition/restrained-player-core) conditions\n\n**Effect** You roll twice and use the better result.",
+    "descr": "**Cost** Reaction\n\n**Frequency** once per hour\n\n**Trigger** You attempt a check to remove or counteract an effect with the [Confused](/condition/confused-player-core), [Controlled](/condition/controlled-player-core), [Fascinated](/condition/fascinated-player-core), [Immobilized](/condition/immobilized-player-core), [Paralyzed](/condition/paralyzed-player-core), or [Restrained](/condition/restrained-player-core) conditions\n\n**Effect** You roll twice and use the better result.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2552,7 +2552,7 @@
     "systemVersion": "1.2.10",
     "name": "Thermal Eruption",
     "slug": "thermal-eruption-dark-archive",
-    "descr": "**Frequency** once per day\n\n**Effect** You concentrate your thermal energy and explode it outward. All creatures in a 20-foot emanation take 14d6 fire damage with a basic Reflex save. Afterward, you lose all effects of the Dormant Eruption feat until your next daily preparations.",
+    "descr": "**Cost** Two Actions\n\n**Frequency** once per day\n\n**Effect** You concentrate your thermal energy and explode it outward. All creatures in a 20-foot emanation take 14d6 fire damage with a basic Reflex save. Afterward, you lose all effects of the Dormant Eruption feat until your next daily preparations.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2602,7 +2602,7 @@
     "systemVersion": "1.2.10",
     "name": "Unleash Psyche",
     "slug": "unleash-psyche-dark-archive",
-    "descr": "**Trigger** Your turn begins.\n\n**Requirements** You're in an encounter, you Cast a Spell on your previous turn, and you aren't [Stupefied](/condition/stupefied-player-core).\n\nYou call on the depths of your mind and let psychic power flood through. Your Psyche remains Unleashed for 2 rounds or until your fall [Unconscious](/condition/unconscious-player-core), whichever comes first. You can't voluntarily quell your unleashed psyche. While your Psyche is Unleashed, the following effects occur.\n\nYou're constantly surrounded by the visual manifestation of your psychic magic.When you cast a damaging spell using your psychic spellcasting, you gain a status bonus to its damage equal to double the spell's rank. This applies only to the initial damage the spell deals when cast, and an individual creature takes this damage only once per spell, even if the spell would damage that creature multiple times.You can use actions that have the [psyche](/trait/psyche) trait. After your unleashed psyche subsides, your mind must recover from the strain of channeling its full power. You can't use Unleash Psyche again for 2 rounds, and you're Stupefied 1 for 2 rounds.",
+    "descr": "**Cost** Free Action\n\n**Trigger** Your turn begins.\n\n**Requirements** You're in an encounter, you Cast a Spell on your previous turn, and you aren't [Stupefied](/condition/stupefied-player-core).\n\nYou call on the depths of your mind and let psychic power flood through. Your Psyche remains Unleashed for 2 rounds or until your fall [Unconscious](/condition/unconscious-player-core), whichever comes first. You can't voluntarily quell your unleashed psyche. While your Psyche is Unleashed, the following effects occur.\n\nYou're constantly surrounded by the visual manifestation of your psychic magic.When you cast a damaging spell using your psychic spellcasting, you gain a status bonus to its damage equal to double the spell's rank. This applies only to the initial damage the spell deals when cast, and an individual creature takes this damage only once per spell, even if the spell would damage that creature multiple times.You can use actions that have the [psyche](/trait/psyche) trait. After your unleashed psyche subsides, your mind must recover from the strain of channeling its full power. You can't use Unleash Psyche again for 2 rounds, and you're Stupefied 1 for 2 rounds.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2646,7 +2646,7 @@
     "systemVersion": "1.2.10",
     "name": "Water Transfer",
     "slug": "water-transfer-dark-archive",
-    "descr": "**Frequency** once per minute\n\n**Requirements** You're on land and adjacent to a body of water\n\n**Effect** You sink into the water and emerge back onto land in another space within 120 feet that's adjacent to the same body of water. You can transport yourself, any items you're wearing and holding, and up to one other willing creature.",
+    "descr": "**Cost** Two Actions\n\n**Frequency** once per minute\n\n**Requirements** You're on land and adjacent to a body of water\n\n**Effect** You sink into the water and emerge back onto land in another space within 120 feet that's adjacent to the same body of water. You can transport yourself, any items you're wearing and holding, and up to one other willing creature.",
     "data": {
       "rarity": "common",
       "traits": [

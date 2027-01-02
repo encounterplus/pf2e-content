@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "Keeper Jotunborn",
     "slug": "keeper-jotunborn-battlecry",
-    "descr": "Your work as an iivlar keeper has granted you a greater understanding of these sacred creatures and the ability to track them, as elusive as they may be. You are trained in Survival, and you gain the [Survey Wildlife](/feat/survey-wildlife-player-core) skill feat. You gain a +1 circumstance bonus to [Track](/action/track-player-core) animals.",
+    "descr": "Your work as an iivlar keeper has granted you a greater understanding of these sacred creatures and the ability to track them, as elusive as they may be. You are trained in [Survival](/rule/survival-skill-player-core), and you gain the [Survey Wildlife](/feat/survey-wildlife-player-core) skill feat. You gain a +1 circumstance bonus to [Track](/action/track-player-core) animals.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -68,7 +68,7 @@
     "systemVersion": "1.2.10",
     "name": "Sage Jotunborn",
     "slug": "sage-jotunborn-battlecry",
-    "descr": "You were tasked with keeping oral and stitched histories for your family, your clan, or even an entire settlement. You are trained in Society. You also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for a lore skill of your choice.",
+    "descr": "You were tasked with keeping oral and stitched histories for your family, your clan, or even an entire settlement. You are trained in [Society](/rule/society-skill-player-core). You also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for a [lore](/rule/lore-skill-player-core) skill of your choice.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -130,7 +130,7 @@
     "systemVersion": "1.2.10",
     "name": "Weaver Jotunborn",
     "slug": "weaver-jotunborn-battlecry",
-    "descr": "You've mastered the art of iivlar silk weaving, a technique that requires a fine attention to detail. You are trained in Crafting. You gain a +1 circumstance bonus to Perception checks to [Seek](/action/seek-player-core) when searching for hidden details like secret doors or traps.",
+    "descr": "You've mastered the art of iivlar silk weaving, a technique that requires a fine attention to detail. You are trained in [Crafting](/rule/crafting-skill-player-core). You gain a +1 circumstance bonus to [Perception](/rule/perception-rules-3303) checks to [Seek](/action/seek-player-core) when searching for hidden details like secret doors or traps.",
     "data": {
       "rarity": "common",
       "traits": [],

@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "Aeronaut",
     "slug": "aeronaut-battlecry",
-    "descr": "Choose two attribute boosts. One must be to **Strength** or **Dexterity**, and one is a free attribute boost.\n\nYou're trained in the Athletics skill and the Piloting Lore skill. You gain the [Assurance](/feat/assurance-player-core) skill feat with Piloting Lore.",
+    "descr": "Choose two attribute boosts. One must be to **Strength** or **Dexterity**, and one is a free attribute boost.\n\nYou're trained in the [Athletics](/rule/athletics-skill-player-core) skill and the Piloting Lore skill. You gain the [Assurance](/feat/assurance-player-core) skill feat with Piloting Lore.",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -37,7 +37,7 @@
     "systemVersion": "1.2.10",
     "name": "Arcane Revolutionary",
     "slug": "arcane-revolutionary-battlecry",
-    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Intelligence**, and one is a free attribute boost.\n\nYou're trained in the Arcana skill and the Lore skill related to the settlement you liberated. You gain the [Quick Identification](/feat/quick-identification-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Intelligence**, and one is a free attribute boost.\n\nYou're trained in the [Arcana](/rule/arcana-skill-player-core) skill and the Lore skill related to the settlement you liberated. You gain the [Quick Identification](/feat/quick-identification-player-core) skill feat.",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -68,7 +68,7 @@
     "systemVersion": "1.2.10",
     "name": "Battle Mechanic",
     "slug": "battle-mechanic-battlecry",
-    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Crafting skill and the Vehicle Lore skill. You gain the [Quick Repair](/feat/quick-repair-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the [Crafting](/rule/crafting-skill-player-core) skill and the Vehicle Lore skill. You gain the [Quick Repair](/feat/quick-repair-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -99,7 +99,7 @@
     "systemVersion": "1.2.10",
     "name": "Battlefield Scrounger",
     "slug": "battlefield-scrounger-battlecry",
-    "descr": "Choose two attribute boosts. One must be to **Strength** or **Intelligence**, and one is a free attribute boost.\n\nYou're trained in the Crafting skill and the Warfare Lore skill. You gain the [Improvise Tool](/feat/improvise-tool-player-core-2) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Strength** or **Intelligence**, and one is a free attribute boost.\n\nYou're trained in the [Crafting](/rule/crafting-skill-player-core) skill and the Warfare Lore skill. You gain the [Improvise Tool](/feat/improvise-tool-player-core-2) skill feat.",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -130,7 +130,7 @@
     "systemVersion": "1.2.10",
     "name": "Combat Carpenter",
     "slug": "combat-carpenter-battlecry",
-    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Intelligence**, and one is a free attribute boost.\n\nYou're trained in the Crafting skill and the Engineering Lore skill. You gain the [Specialty Crafting](/feat/specialty-crafting-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Intelligence**, and one is a free attribute boost.\n\nYou're trained in the [Crafting](/rule/crafting-skill-player-core) skill and the Engineering Lore skill. You gain the [Specialty Crafting](/feat/specialty-crafting-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -161,7 +161,7 @@
     "systemVersion": "1.2.10",
     "name": "Combat Chaplain",
     "slug": "combat-chaplain-battlecry",
-    "descr": "Choose two attribute boosts. One must be to **Wisdom** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the Religion skill and the Lore skill associated with the deity you worship. You gain the [Recognize Spell](/feat/recognize-spell-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Wisdom** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the [Religion](/rule/religion-skill-player-core) skill and the Lore skill associated with the deity you worship. You gain the [Recognize Spell](/feat/recognize-spell-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -192,7 +192,7 @@
     "systemVersion": "1.2.10",
     "name": "Conscript",
     "slug": "conscript-battlecry",
-    "descr": "Choose two attribute boosts. One must be to **Strength** or **Constitution**, and one is a free attribute boost.\n\nYou're trained in the Society skill and the Warfare Lore skill. You gain the [Dubious Knowledge](/feat/dubious-knowledge-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Strength** or **Constitution**, and one is a free attribute boost.\n\nYou're trained in the [Society](/rule/society-skill-player-core) skill and the Warfare Lore skill. You gain the [Dubious Knowledge](/feat/dubious-knowledge-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -223,7 +223,7 @@
     "systemVersion": "1.2.10",
     "name": "Martial Musician",
     "slug": "martial-musician-battlecry",
-    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the Performance skill and the Warfare Lore skill. You gain the [Impressive Performance](/feat/impressive-performance-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the [Performance](/rule/performance-skill-player-core) skill and the Warfare Lore skill. You gain the [Impressive Performance](/feat/impressive-performance-player-core) skill feat.",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -254,7 +254,7 @@
     "systemVersion": "1.2.10",
     "name": "Plague Doctor",
     "slug": "plague-doctor-battlecry",
-    "descr": "Choose two attribute boosts. One must be in **Constitution** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Medicine skill and the Herbalism Lore skill. You gain the [Inoculation](/feat/inoculation-player-core-2) skill feat.",
+    "descr": "Choose two attribute boosts. One must be in **Constitution** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the [Medicine](/rule/medicine-skill-player-core) skill and the Herbalism Lore skill. You gain the [Inoculation](/feat/inoculation-player-core-2) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -285,7 +285,7 @@
     "systemVersion": "1.2.10",
     "name": "Quartermaster",
     "slug": "quartermaster-battlecry",
-    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the Intimidation skill and the Legal Lore skill. You gain the [Intimidating Glare](/feat/intimidating-glare-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the [Intimidation](/rule/intimidation-skill-player-core) skill and the Legal Lore skill. You gain the [Intimidating Glare](/feat/intimidating-glare-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -316,7 +316,7 @@
     "systemVersion": "1.2.10",
     "name": "Report Runner",
     "slug": "report-runner-battlecry",
-    "descr": "Choose two attribute boosts. One must be to **Strength** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Nature skill and the Stabling Lore skill. You gain the [Express Rider](/feat/express-rider-player-core-2) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Strength** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the [Nature](/rule/nature-skill-player-core) skill and the Stabling Lore skill. You gain the [Express Rider](/feat/express-rider-player-core-2) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -347,7 +347,7 @@
     "systemVersion": "1.2.10",
     "name": "Veteran",
     "slug": "veteran-battlecry",
-    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Athletics skill and the Warfare Lore skill. You gain the [Armor Assist](/feat/armor-assist-player-core-2) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the [Athletics](/rule/athletics-skill-player-core) skill and the Warfare Lore skill. You gain the [Armor Assist](/feat/armor-assist-player-core-2) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -378,7 +378,7 @@
     "systemVersion": "1.2.10",
     "name": "War Orphan",
     "slug": "war-orphan-battlecry",
-    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Constitution**, and one is a free attribute boost.\n\nYou're trained in the Thievery skill and the Underworld Lore skill. You gain the [Dirty Trick](/feat/dirty-trick-player-core-2) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Constitution**, and one is a free attribute boost.\n\nYou're trained in the [Thievery](/rule/thievery-skill-player-core) skill and the Underworld Lore skill. You gain the [Dirty Trick](/feat/dirty-trick-player-core-2) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],

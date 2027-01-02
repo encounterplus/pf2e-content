@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "Affix a Talisman",
     "slug": "affix-a-talisman-gm-core",
-    "descr": "**Requirements** You must use a [Repair Toolkit](/item/repair-toolkit-player-core)\n\nYou spend 10 minutes affixing a talisman to an item, placing the item on a stable surface and using the repair toolkit with both hands. You can also use this activity to remove a talisman. Attaching more than one talisman to an item deactivates all the talismans. They must be removed and re-affixed before they can be used again.",
+    "descr": "**Requirements** You must use a [Repair Toolkit](/item/repair-toolkit-player-core)\n\nYou spend 10 minutes affixing a [talisman](/trait/talisman) to an item, placing the item on a stable surface and using the repair toolkit with both hands. You can also use this activity to remove a talisman. Attaching more than one talisman to an item deactivates all the talismans. They must be removed and re-affixed before they can be used again.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -98,7 +98,7 @@
     "systemVersion": "1.2.10",
     "name": "Blazing Soul",
     "slug": "blazing-soul-gm-core",
-    "descr": "**Aspect** fire\n\nFire magic suffuses your body and soul, protecting you from lesser flames and allowing you to kindle even the smallest sparks into powerful infernos. You gain fire resistance 10. The first time each hour you are targeted by a fire effect that would deal damage, you regain 1d8 healing Hit Points per counteract rank of the effect, in addition to taking the damage.\n\n**Activate** r (concentrate)\n\n**Trigger** A creature within 60 feet is critically hit by or critically fails a save against a fire effect and is not reduced to 0 Hit Points\n\n**Effect** Flames roar forth from the triggering creature, dealing 6d6 fire damage to all creatures in a 15-foot burst centered on it, including that creature (basic Reflex). You aren't affected by the activation, though your allies are. If this damage reduces the triggering creature to 0 Hit Points, it's reduced to a fine ash, though its gear remains. You can't use this activation again for 1d4 rounds.",
+    "descr": "**Aspect** fire\n\nFire magic suffuses your body and soul, protecting you from lesser flames and allowing you to kindle even the smallest sparks into powerful infernos. You gain fire resistance 10. The first time each hour you are targeted by a fire effect that would deal damage, you regain 1d8 healing Hit Points per counteract rank of the effect, in addition to taking the damage.\n\n**Activate** r ([concentrate](/trait/concentrate))\n\n**Trigger** A creature within 60 feet is critically hit by or critically fails a save against a [fire](/trait/fire) effect and is not reduced to 0 Hit Points\n\n**Effect** Flames roar forth from the triggering creature, dealing 6d6 fire damage to all creatures in a 15-foot burst centered on it, including that creature (basic Reflex). You aren't affected by the activation, though your allies are. If this damage reduces the triggering creature to 0 Hit Points, it's reduced to a fine ash, though its gear remains. You can't use this activation again for 1d4 rounds.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -141,7 +141,7 @@
     "systemVersion": "1.2.10",
     "name": "Board",
     "slug": "board-gm-core",
-    "descr": "**Requirements** You are adjacent to a point of entry on the vehicle you are attempting to board.\n\nYou board a vehicle through an open top, a door, a portal, or a hatch; if you're already on board, you can instead use this action to disembark into an empty space adjacent to the vehicle's point of entry. Using this action while the vehicle is in motion is challenging, requiring a successful Acrobatics or Athletics check with a DC equal to the vehicle's AC.",
+    "descr": "**Cost** Single Action\n\n**Requirements** You are adjacent to a point of entry on the vehicle you are attempting to board.\n\nYou board a vehicle through an open top, a door, a portal, or a hatch; if you're already on board, you can instead use this action to disembark into an empty space adjacent to the vehicle's point of entry. Using this action while the vehicle is in motion is challenging, requiring a successful [Acrobatics](/rule/acrobatics-skill-player-core) or [Athletics](/rule/athletics-skill-player-core) check with a DC equal to the vehicle's AC.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -185,7 +185,7 @@
     "systemVersion": "1.2.10",
     "name": "Bottomless Reservoir",
     "slug": "bottomless-reservoir-gm-core",
-    "descr": "**Aspect** water\n\n**Activate** 1 (manipulate)\n\n**Effect** Your relic can absorb and release water, storing it in an endless reservoir. You either touch your relic to an adjacent body of water and absorb 1 gallon of it into the reservoir, or you release 1 gallon of a liquid from the reservoir. You can add another action to the activation to absorb water from a touched creature made entirely of water, like a water elemental. If you do, it takes 1d6 damage per relic level (basic Fortitude save).\n\n**Activate** r (manipulate)\n\n**Trigger** You are targeted by an acid or water effect\n\n**Effect** Your relic attempts to counteract the effect, expending 1 gallon of stored liquid. At the GM's discretion, you can use this ability on effects made of other liquids, such as blood.",
+    "descr": "**Cost** Single Action\n\n**Aspect** water\n\n**Activate** 1 ([manipulate](/trait/manipulate))\n\n**Effect** Your relic can absorb and release water, storing it in an endless reservoir. You either touch your relic to an adjacent body of water and absorb 1 gallon of it into the reservoir, or you release 1 gallon of a liquid from the reservoir. You can add another action to the activation to absorb water from a touched creature made entirely of water, like a water elemental. If you do, it takes 1d6 damage per relic level (basic Fortitude save).\n\n**Activate** r (manipulate)\n\n**Trigger** You are targeted by an [acid](/trait/acid) or [water](/trait/water) effect\n\n**Effect** Your relic attempts to counteract the effect, expending 1 gallon of stored liquid. At the GM's discretion, you can use this ability on effects made of other liquids, such as blood.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -278,7 +278,7 @@
     "systemVersion": "1.2.10",
     "name": "Bullying Press",
     "slug": "bullying-press-gm-core",
-    "descr": "**Trigger** You attempt a melee Strike against your opponent, but haven't rolled yet.\n\n**Requirements** You're in a duel, you're trained in Intimidation, and you rolled an Intimidation check for initiative this round.\n\nIf you hit, your opponent becomes [Frightened 1](/condition/frightened-player-core). If your opponent is using Perception for initiative when this ability is used, they become Frightened 2 instead.",
+    "descr": "**Cost** Reaction\n\n**Trigger** You attempt a melee Strike against your opponent, but haven't rolled yet.\n\n**Requirements** You're in a duel, you're trained in Intimidation, and you rolled an Intimidation check for initiative this round.\n\nIf you hit, your opponent becomes [Frightened 1](/condition/frightened-player-core). If your opponent is using Perception for initiative when this ability is used, they become Frightened 2 instead.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -322,7 +322,7 @@
     "systemVersion": "1.2.10",
     "name": "Change Tradition Focus",
     "slug": "change-tradition-focus-gm-core",
-    "descr": "**Requirements** You are in a duel and are trained in the skill for the tradition you're changing your focus to (Arcana for arcane, Occultism for occult, Nature for primal, or Religion for divine).\n\nYou change your tradition focus to another magical tradition.",
+    "descr": "**Cost** Single Action\n\n**Requirements** You are in a duel and are trained in the skill for the tradition you're changing your focus to (Arcana for arcane, Occultism for occult, Nature for primal, or Religion for divine).\n\nYou change your tradition focus to another magical tradition.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -358,7 +358,7 @@
     "systemVersion": "1.2.10",
     "name": "Death Gaze",
     "slug": "death-gaze-gm-core",
-    "descr": "**Aspect** death\n\n**Activate** 2 (concentrate, manipulate)\n\n**Effect** Your stare causes a creature's flesh to rot and wither away. Target a creature you can see within 30 feet. Your stare deals 1d6 void damage to the creature for every 2 levels the relic has (minimum 1d6; basic Fortitude save). An undead creature or other creature with void healing targeted this way is instead healed 1d6 healing HP per level of the relic and is temporarily immune to this effect for 10 minutes.",
+    "descr": "**Cost** Two Actions\n\n**Aspect** death\n\n**Activate** 2 ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Effect** Your stare causes a creature's flesh to rot and wither away. Target a creature you can see within 30 feet. Your stare deals 1d6 void damage to the creature for every 2 levels the relic has (minimum 1d6; basic Fortitude save). An undead creature or other creature with [void healing](/action/void-healing-monster-core) targeted this way is instead healed 1d6 healing HP per level of the relic and is temporarily immune to this effect for 10 minutes.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -402,7 +402,7 @@
     "systemVersion": "1.2.10",
     "name": "Deceptive Sidestep",
     "slug": "deceptive-sidestep-gm-core",
-    "descr": "**Trigger** An opponent hits, but does not critically hit you, with a melee Strike.\n\n**Requirements** You're in a duel, you're trained in Deception, and you rolled a Deception check for initiative this round.\n\nYou draw your enemy in and pull away at the last moment. The triggering opponent must roll again and take the second result. If your opponent is using Intimidation for initiative when this ability is used, they also take a -2 circumstance penalty to the second attack roll.",
+    "descr": "**Cost** Reaction\n\n**Trigger** An opponent hits, but does not critically hit you, with a melee Strike.\n\n**Requirements** You're in a duel, you're trained in Deception, and you rolled a Deception check for initiative this round.\n\nYou draw your enemy in and pull away at the last moment. The triggering opponent must roll again and take the second result. If your opponent is using Intimidation for initiative when this ability is used, they also take a -2 circumstance penalty to the second attack roll.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -495,7 +495,7 @@
     "systemVersion": "1.2.10",
     "name": "Drive",
     "slug": "drive-gm-core",
-    "descr": "**Requirements** You are piloting a vehicle.\n\nYou pilot your vehicle to move. Decide how many actions you intend to spend before you begin Driving. The effects depend on the number of actions you spend. You can't Drive through spaces occupied by creatures, even if they are allies.\n\n1 Attempt a piloting check. On a success, the vehicle moves up to its Speed and can turn normally. On a failure, the vehicle moves its Speed in a straight line. On a critical failure, the vehicle moves its Speed in a straight line and becomes uncontrolled\n\n2 (reckless) The vehicle moves up to twice its Speed in a straight line at the vehicle's current heading.\n\n3 (reckless) You take a –5 penalty on your piloting check to maintain control of the vehicle. The vehicle moves up to three times its Speed in a straight line at the vehicle's current heading.",
+    "descr": "**Cost** Single Action\n\n**Requirements** You are piloting a vehicle.\n\nYou pilot your vehicle to move. Decide how many actions you intend to spend before you begin Driving. The effects depend on the number of actions you spend. You can't Drive through spaces occupied by creatures, even if they are allies.\n\n1 Attempt a piloting check. On a success, the vehicle moves up to its Speed and can turn normally. On a failure, the vehicle moves its Speed in a straight line. On a critical failure, the vehicle moves its Speed in a straight line and becomes uncontrolled\n\n2 (reckless) The vehicle moves up to twice its Speed in a straight line at the vehicle's current heading.\n\n3 (reckless) You take a –5 penalty on your piloting check to maintain control of the vehicle. The vehicle moves up to three times its Speed in a straight line at the vehicle's current heading.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -539,7 +539,7 @@
     "systemVersion": "1.2.10",
     "name": "Dueling Counter",
     "slug": "dueling-counter-gm-core",
-    "descr": "**Trigger** Your opponent Casts a Spell from the same tradition as your tradition focus.\n\n**Requirements** You are in a duel and have a tradition focus.\n\nExpend a prepared spell or spell slot. You then attempt to counteract the triggering spell with the expended spell.",
+    "descr": "**Cost** Reaction\n\n**Trigger** Your opponent Casts a Spell from the same tradition as your tradition focus.\n\n**Requirements** You are in a duel and have a tradition focus.\n\nExpend a prepared spell or spell slot. You then attempt to counteract the triggering spell with the expended spell.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -767,7 +767,7 @@
     "systemVersion": "1.2.10",
     "name": "Grim Specter",
     "slug": "grim-specter-gm-core",
-    "descr": "**Aspect** death\n\n**Activate** 2 (concentrate, polymorph, void)\n\n**Frequency** once per day\n\n**Effect** You can call upon the terrifying powers that fuel your relic to transform yourself into a specter of death. You become incorporeal, having no physical body. You are immune to effects that require a physical body, including precision damage as well as exposure to most diseases and poisons. You also have resistance to all damage equal to half the relic's level; force damage, [Ghost Touch](/item/ghost-touch-gm-core) attacks, spirit damage, void damage, and vitality damage ignore this resistance, and the resistance doubles against non-magical damage.\n\nYou can move through solid objects. When inside an object, you can't perceive, attack, or Interact with anything outside it, and you're always [Slowed 1](/condition/slowed-player-core) on turns you start in an object. Corporeal creatures can pass through you but can't end their movement in your space. You can't attempt Strength-based checks against corporeal creatures or objects, unless those objects have the *ghost touch* property rune. Likewise, corporeal creatures can't attempt Strength-based checks against you.\n\nYou can Sustain the activation for up to 1 minute.",
+    "descr": "**Cost** Two Actions\n\n**Aspect** death\n\n**Activate** 2 ([concentrate](/trait/concentrate), [polymorph](/trait/polymorph), void)\n\n**Frequency** once per day\n\n**Effect** You can call upon the terrifying powers that fuel your relic to transform yourself into a specter of death. You become [incorporeal](/trait/incorporeal), having no physical body. You are immune to effects that require a physical body, including precision damage as well as exposure to most [diseases](/trait/disease) and [poisons](/trait/poison). You also have resistance to all damage equal to half the relic's level; [force](/trait/force) damage, [Ghost Touch](/item/ghost-touch-gm-core) attacks, [spirit](/trait/spirit) damage, [void](/trait/void) damage, and [vitality](/trait/vitality) damage ignore this resistance, and the resistance doubles against non-magical damage.\n\nYou can move through solid objects. When inside an object, you can't perceive, attack, or Interact with anything outside it, and you're always [Slowed 1](/condition/slowed-player-core) on turns you start in an object. Corporeal creatures can pass through you but can't end their movement in your space. You can't attempt Strength-based checks against corporeal creatures or objects, unless those objects have the *ghost touch* property rune. Likewise, corporeal creatures can't attempt Strength-based checks against you.\n\nYou can Sustain the activation for up to 1 minute.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -817,7 +817,7 @@
     "systemVersion": "1.2.10",
     "name": "Healing Wave",
     "slug": "healing-wave-gm-core",
-    "descr": "**Aspect** life\n\n**Activate** 2 (concentrate)\n\n**Frequency** once per hour\n\n**Effect** You release a wave of vitality energy in a 15-foot cone. You and each living target in the area regain 1d4 healing HP per level of the relic.",
+    "descr": "**Cost** Two Actions\n\n**Aspect** life\n\n**Activate** 2 ([concentrate](/trait/concentrate))\n\n**Frequency** once per hour\n\n**Effect** You release a wave of vitality energy in a 15-foot cone. You and each living target in the area regain 1d4 healing HP per level of the relic.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -867,7 +867,7 @@
     "systemVersion": "1.2.10",
     "name": "Incandescent Sight",
     "slug": "incandescent-sight-gm-core",
-    "descr": "**Aspect** fire\n\n**Activate** 2 (concentrate)\n\n**Frequency** once per day\n\n**Effect** Your eyes become attuned to heat signatures as your vision extends into the infrared, granting you a heatsight precise sense for 1 minute. Your heatsight can see temperature gradients out to a range of 30 feet, allowing you to detect living creatures and warm objects even in the dark. Warm objects block your heatsight even if they are transparent, such as hot water.",
+    "descr": "**Cost** Two Actions\n\n**Aspect** fire\n\n**Activate** 2 ([concentrate](/trait/concentrate))\n\n**Frequency** once per day\n\n**Effect** Your eyes become attuned to heat signatures as your vision extends into the infrared, granting you a heatsight precise sense for 1 minute. Your heatsight can see temperature gradients out to a range of 30 feet, allowing you to detect living creatures and warm objects even in the dark. Warm objects block your heatsight even if they are transparent, such as hot water.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -911,7 +911,7 @@
     "systemVersion": "1.2.10",
     "name": "Inextinguishable",
     "slug": "inextinguishable-gm-core",
-    "descr": "**Aspect** life\n\nYour connection to life force makes you more difficult to snuff out than others. You die from the [Dying](/condition/dying-player-core) condition at dying 5, rather than dying 4. If you roll a success on a save against a death or void effect, you get a critical success instead.",
+    "descr": "**Aspect** life\n\nYour connection to life force makes you more difficult to snuff out than others. You die from the [Dying](/condition/dying-player-core) condition at dying 5, rather than dying 4. If you roll a success on a save against a [death](/trait/death) or [void](/trait/void) effect, you get a critical success instead.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1003,7 +1003,7 @@
     "systemVersion": "1.2.10",
     "name": "Invest an Item",
     "slug": "invest-an-item-gm-core",
-    "descr": "You invest your energy in an item with the [invested](/trait/invested) trait as you don it. This process requires 1 or more [Interact](/action/interact-player-core) actions, usually taking the same amount of time it takes to don the item. Once you've Invested the Item, you benefit from its constant magical abilities as long as you meet its other requirements (for most invested items, the only other requirement is that you must be wearing the item). This investiture lasts until you remove the item.\n\nYou can invest no more than 10 items per day. If you remove an invested item, it loses its investiture. The item still counts against your daily limit after it loses its investiture. You reset the limit during your daily preparations, at which point you Invest your Items anew. If you're still wearing items you had invested the previous day, you can typically keep them invested on the new day, but they still count against your limit.",
+    "descr": "You invest your energy in an item with the [invested](/trait/invested) trait as you don it. This process requires 1 or more [Interact](/action/interact-player-core) actions, usually taking the same amount of time it takes to don the item. Once you've Invested the Item, you benefit from its constant magical abilities as long as you meet its other requirements (for most invested items, the only other requirement is that you must be wearing the item). This investiture lasts until you remove the item.\n\nYou can invest no more than 10 items per day. If you remove an invested item, it loses its investiture. The item still counts against your daily limit after it loses its investiture. You reset the limit during your [daily preparations](/rule/daily-preparations-rules-2575), at which point you Invest your Items anew. If you're still wearing items you had invested the previous day, you can typically keep them invested on the new day, but they still count against your limit.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1038,7 +1038,7 @@
     "systemVersion": "1.2.10",
     "name": "Jet Propulsion",
     "slug": "jet-propulsion-gm-core",
-    "descr": "**Aspect** fire\n\n**Activate** 1 (concentrate)\n\n**Frequency** once per hour\n\n**Effect** Flames from your relic channel through your body, erupting from your feet, hands, or other limbs with enough force to blast you across the ground and propel you through the air. For 1 minute, you gain a +10-foot status bonus to your Speed and gain a fly Speed equal to your new Speed or 20 feet, whichever is greater. You must end your turn on solid ground, or you fall.",
+    "descr": "**Cost** Single Action\n\n**Aspect** fire\n\n**Activate** 1 ([concentrate](/trait/concentrate))\n\n**Frequency** once per hour\n\n**Effect** Flames from your relic channel through your body, erupting from your feet, hands, or other limbs with enough force to blast you across the ground and propel you through the air. For 1 minute, you gain a +10-foot status bonus to your Speed and gain a fly Speed equal to your new Speed or 20 feet, whichever is greater. You must end your turn on solid ground, or you fall.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1082,7 +1082,7 @@
     "systemVersion": "1.2.10",
     "name": "Life Everlasting",
     "slug": "life-everlasting-gm-core",
-    "descr": "**Aspect** life\n\n**Activate** 2 (concentrate)\n\n**Frequency** once per day\n\n**Effect** Massive amounts of vitality energy surge forth. For 1 minute, you emit vitality energy in a 10-foot emanation centered on you. At the end of your turn, you (if you are living) and allied living creatures in the emanation regain 10 healing Hit Points. If you or an allied creature would die due to an increased [Dying](/condition/dying-player-core) value, you can Dismiss the activation as a free action to prevent the death; if you do, their dying value doesn't increase.",
+    "descr": "**Cost** Two Actions\n\n**Aspect** life\n\n**Activate** 2 ([concentrate](/trait/concentrate))\n\n**Frequency** once per day\n\n**Effect** Massive amounts of vitality energy surge forth. For 1 minute, you emit vitality energy in a 10-foot emanation centered on you. At the end of your turn, you (if you are living) and allied living creatures in the emanation regain 10 healing Hit Points. If you or an allied creature would die due to an increased [Dying](/condition/dying-player-core) value, you can Dismiss the activation as a free action to prevent the death; if you do, their dying value doesn't increase.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1132,7 +1132,7 @@
     "systemVersion": "1.2.10",
     "name": "Living Death",
     "slug": "living-death-gm-core",
-    "descr": "**Aspect** death\n\nYou stand on the threshold between the living and the dead. If you attempt a saving throw against an effect that would deal void damage to you, such as [Harm](/spell/harm-player-core), your outcome is one degree of success better than what you rolled. If you roll a critical success and the effect is capable of healing undead, you regain Hit Points equal to half the spell's full damage. Any vitality spell or effect that would heal you has only half the normal effect. All these effects apply only if you are a living creature.",
+    "descr": "**Aspect** death\n\nYou stand on the threshold between the living and the dead. If you attempt a saving throw against an effect that would deal void damage to you, such as [Harm](/spell/harm-player-core), your outcome is one degree of success better than what you rolled. If you roll a critical success and the effect is capable of healing [undead](/trait/undead), you regain Hit Points equal to half the spell's full damage. Any [vitality](/trait/vitality) spell or effect that would heal you has only half the normal effect. All these effects apply only if you are a living creature.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1175,7 +1175,7 @@
     "systemVersion": "1.2.10",
     "name": "Monsoon Curtain",
     "slug": "monsoon-curtain-gm-core",
-    "descr": "**Aspect** water\n\n**Activate** 3 (attack, concentrate)\n\n**Frequency** once per day\n\n**Effect** You call down a curtain of violent rain in a location within 120 feet. The wall is 5 feet thick, 30 feet long, up to 30 feet high, and lasts for 1 minute. The wall stands vertically, but you can shape its path. The wall has the following effects.\n\nIf a fire effect crosses through the wall, it either uses the outcome one degree of success worse than the result of its attack roll or its targets use the outcome one degree of success better than the result of their saving throw, as appropriate.\nCreatures with a weakness to water that cross the wall or start their turn in the wall take damage equal to their weakness.\nThe wall imposes a –2 status penalty to Perception checks to sense creatures or objects on the other side.",
+    "descr": "**Cost** Three Actions\n\n**Aspect** water\n\n**Activate** 3 ([attack](/trait/attack), [concentrate](/trait/concentrate))\n\n**Frequency** once per day\n\n**Effect** You call down a curtain of violent rain in a location within 120 feet. The wall is 5 feet thick, 30 feet long, up to 30 feet high, and lasts for 1 minute. The wall stands vertically, but you can shape its path. The wall has the following effects.\n\nIf a [fire](/trait/fire) effect crosses through the wall, it either uses the outcome one degree of success worse than the result of its attack roll or its targets use the outcome one degree of success better than the result of their saving throw, as appropriate.\nCreatures with a weakness to [water](/trait/water) that cross the wall or start their turn in the wall take damage equal to their weakness.\nThe wall imposes a –2 status penalty to Perception checks to sense creatures or objects on the other side.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1225,7 +1225,7 @@
     "systemVersion": "1.2.10",
     "name": "Petal Dance",
     "slug": "petal-dance-gm-core",
-    "descr": "**Aspect** plant\n\n**Activate** 2 (concentrate)\n\n**Frequency** once per hour\n\n**Effect** You discorporate into a cloud of petals and leaves. This grants you the [swarm](/trait/swarm) trait, immunity to falling damage, resistance 5 to bludgeoning and slashing damage, and weakness 5 to area and splash damage. You can fit into spaces only a few inches wide, moving your constituent petals through the gap. You don't gain the swarm mind ability, so you're still affected normally by mental effects. As a swarm, you can't speak, cast spells, use manipulate actions requiring your hands, activate your magic items, or make any of your Strikes with your normal body. You remain in this form for 1 minute or until you Dismiss the activation. At 13th level, the relic gains a reaction that triggers when you fall or take damage, applying this gift's resistances, weaknesses, and immunity to falling damage to the triggering effect.",
+    "descr": "**Cost** Two Actions\n\n**Aspect** plant\n\n**Activate** 2 ([concentrate](/trait/concentrate))\n\n**Frequency** once per hour\n\n**Effect** You discorporate into a cloud of petals and leaves. This grants you the [swarm](/trait/swarm) trait, immunity to [falling](/rule/falling-rules-2352) damage, resistance 5 to bludgeoning and slashing damage, and weakness 5 to area and [splash](/trait/splash) damage. You can fit into spaces only a few inches wide, moving your constituent petals through the gap. You don't gain the [swarm mind](/action/swarm-mind-monster-core) ability, so you're still affected normally by [mental](/trait/mental) effects. As a swarm, you can't speak, cast spells, use [manipulate](/trait/manipulate) actions requiring your hands, activate your magic items, or make any of your Strikes with your normal body. You remain in this form for 1 minute or until you Dismiss the activation. At 13th level, the relic gains a reaction that triggers when you fall or take damage, applying this gift's resistances, weaknesses, and immunity to falling damage to the triggering effect.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1269,7 +1269,7 @@
     "systemVersion": "1.2.10",
     "name": "Pierce the Veil",
     "slug": "pierce-the-veil-gm-core",
-    "descr": "**Aspect** death\n\n**Prerequisite** living death gift\n\nThe relic allows you to pierce the veil between life and death. While you are holding or wearing the relic, you have the void healing ability (as though you were undead; vitality energy harms you and void energy heals you). In addition, whenever you are healed by a void spell or effect, you gain resistance 5 to all damage (except force, [Ghost Touch](/item/ghost-touch-gm-core), spirit, and vitality) until the start of your next turn. Finally, you gain a +2 item bonus to all saves against death effects while you are the bearer of the relic; this increases to a +3 item bonus at 13th level.",
+    "descr": "**Aspect** death\n\n**Prerequisite** living death gift\n\nThe relic allows you to pierce the veil between life and death. While you are holding or wearing the relic, you have the [void healing](/action/void-healing-monster-core) ability (as though you were [undead](/trait/undead); vitality energy harms you and void energy heals you). In addition, whenever you are healed by a [void](/trait/void) spell or effect, you gain resistance 5 to all damage (except [force](/trait/force), [Ghost Touch](/item/ghost-touch-gm-core), [spirit](/trait/spirit), and [vitality](/trait/vitality)) until the start of your next turn. Finally, you gain a +2 item bonus to all saves against [death](/trait/death) effects while you are the bearer of the relic; this increases to a +3 item bonus at 13th level.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1361,7 +1361,7 @@
     "systemVersion": "1.2.10",
     "name": "Righteous Call",
     "slug": "righteous-call-gm-core",
-    "descr": "**Aspect** celestial\n\n**Activate** 2 (concentrate, manipulate)\n\n**Frequency** once per day\n\n**Effect** Holy magic fills your armaments, making them true weapons against evil. For 1 minute, your weapons and unarmed attacks gain the [holy](/item/holy-gm-core) weapon rune while you hold them. If a weapon is at its limit on property runes, you can choose one property rune on the weapon to go dormant while the holy rune takes effect. In addition, Strikes your allies make while they're within 30 feet of you gain the [holy](/trait/holy) trait.",
+    "descr": "**Cost** Two Actions\n\n**Aspect** celestial\n\n**Activate** 2 ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** once per day\n\n**Effect** Holy magic fills your armaments, making them true weapons against evil. For 1 minute, your weapons and unarmed attacks gain the [holy](/item/holy-gm-core) weapon rune while you hold them. If a weapon is at its limit on property runes, you can choose one property rune on the weapon to go dormant while the holy rune takes effect. In addition, Strikes your allies make while they're within 30 feet of you gain the [holy](/trait/holy) trait.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1405,7 +1405,7 @@
     "systemVersion": "1.2.10",
     "name": "Ripples and Waves",
     "slug": "ripples-and-waves-gm-core",
-    "descr": "**Aspect** water\n\nYou become attuned to the ebb and flow of all things, as if embodying water itself. You gain wavesense 60 feet as a precise sense and can cast 5th-rank [Hydraulic Push](/spell/hydraulic-push-player-core) at will as an innate spell.\n\n**Activate** 2 (concentrate)\n\n**Frequency** once per day\n\n**Effect** Ankle-deep water floods outward from you, filling a 60-foot emanation centered on you for 1 minute. Enemies within the area without a swim Speed treat the area as difficult terrain for movement on land. While the effect persists, you can have any water effects you generate originate from any point within the emanation, in addition to their normal range and area.",
+    "descr": "**Cost** Two Actions\n\n**Aspect** water\n\nYou become attuned to the ebb and flow of all things, as if embodying water itself. You gain wavesense 60 feet as a precise sense and can cast 5th-rank [Hydraulic Push](/spell/hydraulic-push-player-core) at will as an innate spell.\n\n**Activate** 2 ([concentrate](/trait/concentrate))\n\n**Frequency** once per day\n\n**Effect** Ankle-deep water floods outward from you, filling a 60-foot emanation centered on you for 1 minute. Enemies within the area without a swim Speed treat the area as difficult terrain for movement on land. While the effect persists, you can have any [water](/trait/water) effects you generate originate from any point within the emanation, in addition to their normal range and area.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1449,7 +1449,7 @@
     "systemVersion": "1.2.10",
     "name": "Run Over",
     "slug": "run-over-gm-core",
-    "descr": "**Requirements** You are piloting a vehicle.\n\n(reckless) You try to run over creatures with your vehicle, possibly also ramming one larger creature or object. If you maintain control of your vehicle, the vehicle moves up to twice its Speed in a straight line at the vehicle's current heading. You attempt to run over any creatures in your path two sizes smaller than the vehicle or smaller, and you can attempt to ram one target creature or object in your path one size smaller than the vehicle or larger.\n\nEach creature in your path, including a rammed target, takes the vehicle's collision damage (basic Reflex save at vehicle's collision DC). If the rammed target is a vehicle, its pilot can attempt a piloting check in place of this Reflex save, with the same results. If the target of your ram takes damage, you and your vehicle each take collision damage (no save) and your movement ends.",
+    "descr": "**Cost** Three Actions\n\n**Requirements** You are piloting a vehicle.\n\n(reckless) You try to run over creatures with your vehicle, possibly also ramming one larger creature or object. If you maintain control of your vehicle, the vehicle moves up to twice its Speed in a straight line at the vehicle's current heading. You attempt to run over any creatures in your path two sizes smaller than the vehicle or smaller, and you can attempt to ram one target creature or object in your path one size smaller than the vehicle or larger.\n\nEach creature in your path, including a rammed target, takes the vehicle's collision damage (basic Reflex save at vehicle's collision DC). If the rammed target is a vehicle, its pilot can attempt a piloting check in place of this Reflex save, with the same results. If the target of your ram takes damage, you and your vehicle each take collision damage (no save) and your movement ends.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1585,7 +1585,7 @@
     "systemVersion": "1.2.10",
     "name": "Sense Weakness",
     "slug": "sense-weakness-gm-core",
-    "descr": "**Trigger** You attempt a melee Strike against your opponent, but haven't rolled yet.\n\n**Requirements** You're in a duel, you're trained in Perception, and you rolled a Perception check for initiative this round.\n\nYou pick a precise moment to attack, giving you an edge. Your opponent is [Off Guard](/condition/off-guard-player-core) against the attack. If your opponent is using Deception for initiative when this ability is used, they are instead off-guard until the start of their next turn.",
+    "descr": "**Cost** Reaction\n\n**Trigger** You attempt a melee Strike against your opponent, but haven't rolled yet.\n\n**Requirements** You're in a duel, you're trained in Perception, and you rolled a Perception check for initiative this round.\n\nYou pick a precise moment to attack, giving you an edge. Your opponent is [Off Guard](/condition/off-guard-player-core) against the attack. If your opponent is using Deception for initiative when this ability is used, they are instead off-guard until the start of their next turn.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1621,7 +1621,7 @@
     "systemVersion": "1.2.10",
     "name": "Stop",
     "slug": "stop-gm-core",
-    "descr": "**Requirements** You are piloting a vehicle in motion.\n\nYou bring the vehicle to a stop.",
+    "descr": "**Cost** Single Action\n\n**Requirements** You are piloting a vehicle in motion.\n\nYou bring the vehicle to a stop.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1665,7 +1665,7 @@
     "systemVersion": "1.2.10",
     "name": "Take Control",
     "slug": "take-control-gm-core",
-    "descr": "**Requirements** You are aboard the vehicle and adjacent to its controls.\n\nYou grab the reins, the wheel, or some other mechanism to control the vehicle. Attempt a piloting check; on a success, you become the vehicle's pilot, or regain control of the vehicle if it was uncontrolled. Some vehicles have complicated controls that cause this action to become a multi-action activity.",
+    "descr": "**Cost** Single Action\n\n**Requirements** You are aboard the vehicle and adjacent to its controls.\n\nYou grab the reins, the wheel, or some other mechanism to control the vehicle. Attempt a piloting check; on a success, you become the vehicle's pilot, or regain control of the vehicle if it was uncontrolled. Some vehicles have complicated controls that cause this action to become a multi-action activity.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1709,7 +1709,7 @@
     "systemVersion": "1.2.10",
     "name": "Tidal Crash",
     "slug": "tidal-crash-gm-core",
-    "descr": "**Aspect** water\n\n**Activate** 2 (concentrate)\n\n**Effect** Your relic spews forth a dense sphere of water. Make a spell attack roll against a target within 30 feet. On a success, you deal 2 bludgeoning splash damage. At 3rd level and every 2 levels thereafter, increase the initial damage by 1d10 and the splash damage by 1.",
+    "descr": "**Cost** Two Actions\n\n**Aspect** water\n\n**Activate** 2 (concentrate)\n\n**Effect** Your relic spews forth a dense sphere of water. Make a spell attack roll against a target within 30 feet. On a success, you deal 2 bludgeoning [splash](/trait/splash) damage. At 3rd level and every 2 levels thereafter, increase the initial damage by 1d10 and the splash damage by 1.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1753,7 +1753,7 @@
     "systemVersion": "1.2.10",
     "name": "Tide of Death",
     "slug": "tide-of-death-gm-core",
-    "descr": "**Aspect** death\n\n**Prerequisite** death gaze gift\n\nYou can Activate [Death Gaze](/action/death-gaze-gm-core) with 3 actions instead of 2. If you do, it targets all living creatures within 30 feet except for you. If you have the void healing ability, you can include yourself to be healed.",
+    "descr": "**Aspect** death\n\n**Prerequisite** death gaze gift\n\nYou can Activate [Death Gaze](/action/death-gaze-gm-core) with 3 actions instead of 2. If you do, it targets all living creatures within 30 feet except for you. If you have the [void healing](/action/void-healing-monster-core) ability, you can include yourself to be healed.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1839,7 +1839,7 @@
     "systemVersion": "1.2.10",
     "name": "Wind Barrier",
     "slug": "wind-barrier-gm-core",
-    "descr": "**Aspect** air\n\n**Activate** 1 concentrate\n\n**Effect** An invisible barrier of air deflects ranged attacks, granting you a +2 circumstance bonus to AC against ranged attacks until the beginning of your next turn. At 13th level, this increases to a +3 circumstance bonus to AC against ranged attacks.",
+    "descr": "**Cost** Single Action\n\n**Aspect** air\n\n**Activate** 1 concentrate\n\n**Effect** An invisible barrier of air deflects ranged attacks, granting you a +2 circumstance bonus to AC against ranged attacks until the beginning of your next turn. At 13th level, this increases to a +3 circumstance bonus to AC against ranged attacks.",
     "data": {
       "rarity": "common",
       "traits": [

@@ -273,7 +273,7 @@
     "systemVersion": "1.2.10",
     "name": "(Warden of the Wild) Voice of Nature",
     "slug": "warden-of-the-wild-voice-of-nature-howl-of-the-wild",
-    "descr": "Though the Wardens of the Wild do not speak in words, they can communicate complex concepts flawlessly and wordlessly with any animal, beast, plant, or other creature of the natural world through prolonged eye contact. Sapient creatures with strong ties to the natural world, such as animal instinct barbarians or druids who speak the Wildsong, can somewhat understand a Warden of the Wild, though the meaning can be vague.",
+    "descr": "Though the Wardens of the Wild do not speak in words, they can communicate complex concepts flawlessly and wordlessly with any [animal](/trait/animal), [beast](/trait/beast), [plant](/trait/plant), or other creature of the natural world through prolonged eye contact. Sapient creatures with strong ties to the natural world, such as animal instinct barbarians or druids who speak the [Wildsong](/language/wildsong), can somewhat understand a Warden of the Wild, though the meaning can be vague.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -308,7 +308,7 @@
     "systemVersion": "1.2.10",
     "name": "(Warden of the Wild) Warden's Crown",
     "slug": "warden-of-the-wild-warden-s-crown-howl-of-the-wild",
-    "descr": "A Warden of the Wild's horned crown commands respect from wild creatures. Wild creatures native to a warden's biome automatically improve their attitude toward it by one step (up to friendly) and typically do not take hostile actions towards each other while in the warden's presence.",
+    "descr": "A Warden of the Wild's horned crown commands respect from wild creatures. Wild creatures native to a warden's biome automatically improve their attitude toward it by one step (up to [friendly](/condition/friendly-player-core)) and typically do not take [hostile actions](/rule/hostile-actions-rules-2251) towards each other while in the warden's presence.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -343,7 +343,7 @@
     "systemVersion": "1.2.10",
     "name": "Administer Ambient Magic",
     "slug": "administer-ambient-magic-howl-of-the-wild",
-    "descr": "**Frequency** once per hour\n\n**Effect** Your ostilli pulses a calm lavender color as it converts stored magic into a curative balm. You regain 0d4 healing Hit Points, and you can immediately attempt a flat check to recover from persistent bleed damage with the DC reduced to 10. This healing increases by 2d4 at 8th level and every 4 levels thereafter.",
+    "descr": "**Cost** Two Actions\n\n**Frequency** once per hour.\n\n**Effect** Your ostilli pulses a calm lavender color as it converts stored magic into a curative balm. You regain 2d4 Hit Points, and you can immediately attempt a flat check to recover from [persistent bleed damage](/condition/persistent-damage-player-core) with the DC reduced to 10. This healing increases by 2d4 at 8th level and every 4 levels thereafter.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -353,7 +353,7 @@
       "frequency": "once per hour",
       "requirements": "",
       "trigger": "",
-      "actions": "one",
+      "actions": "two",
       "traitLinks": [
         {
           "label": "healing",
@@ -387,7 +387,7 @@
     "systemVersion": "1.2.10",
     "name": "Bite and Sting",
     "slug": "bite-and-sting-howl-of-the-wild",
-    "descr": "**Requirements** Your swarm is outside your body\n\n**Effect** Each creature in your swarm's space takes 0d4 piercing damage with a basic Reflex save against your class DC or spell DC, whichever is higher. At 4th level and every 2 levels thereafter, the damage increases by 1d4.",
+    "descr": "**Cost** Single Action\n\n**Requirements** Your swarm is outside your body.\n\n**Effect** Each creature in your swarm's space takes 1d4 piercing damage with a basic Reflex save against your class DC or spell DC, whichever is higher. At 4th level and every 2 levels thereafter, the damage increases by 1d4.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -423,7 +423,7 @@
     "systemVersion": "1.2.10",
     "name": "Claw Stance",
     "slug": "claw-stance-howl-of-the-wild",
-    "descr": "**Effect** You extend the claws in your hands and focus your attention to take down single targets. The only Strikes you can make are frenzied claw unarmed attacks. These deal 1d6 slashing damage, are in the brawling group, and have the agile, finesse, grapple, unarmed, and versatile piercing traits.",
+    "descr": "**Cost** Single Action\n\n**Effect** You extend the claws in your hands and focus your attention to take down single targets. The only Strikes you can make are frenzied claw unarmed attacks. These deal 1d6 slashing damage, are in the brawling group, and have the [agile](/trait/agile), [finesse](/trait/finesse), [grapple](/trait/grapple), [unarmed](/trait/unarmed), and [versatile piercing](/trait/versatile) traits.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -467,7 +467,7 @@
     "systemVersion": "1.2.10",
     "name": "Dampening Harmonics",
     "slug": "dampening-harmonics-howl-of-the-wild",
-    "descr": "**Frequency** once per hour\n\n**Effect** You establish a force field that grants you resistance 10 to damage dealt by spells and magical abilities with the trait of your magiphage ability, except for force damage. The force field lasts for 10 minutes. Each time the field prevents damage, the duration decreases by 1 minute.",
+    "descr": "**Cost** Two Actions\n\n**Frequency** once per hour\n\n**Effect** You establish a force field that grants you resistance 10 to damage dealt by spells and magical abilities with the trait of your magiphage ability, except for force damage. The force field lasts for 10 minutes. Each time the field prevents damage, the duration decreases by 1 minute.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -511,7 +511,7 @@
     "systemVersion": "1.2.10",
     "name": "Dazzle Seeker",
     "slug": "dazzle-seeker-howl-of-the-wild",
-    "descr": "**Trigger** A creature attempts a flat check to target you due to you being [Concealed](/condition/concealed-player-core) from it\n\n**Effect** You flash your bright scales in the creature's eyes, making it hard for them to pinpoint your exact location. The creature must roll the flat check twice and take the worse result.",
+    "descr": "**Cost** Reaction\n\n**Trigger** A creature attempts a flat check to target you due to you being [Concealed](/condition/concealed-player-core) from it\n\n**Effect** You flash your bright scales in the creature's eyes, making it hard for them to pinpoint your exact location. The creature must roll the flat check twice and take the worse result.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -555,7 +555,7 @@
     "systemVersion": "1.2.10",
     "name": "Death Drone",
     "slug": "death-drone-howl-of-the-wild",
-    "descr": "The cicadas in your swarm make a droning sound that stimulates a fear response. Each creature within your swarm's space takes 6d4 mental damage and must attempt a Will save against your class DC or spell DC, whichever is higher.\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creatures takes half damage.\n\n**Failure** The creature takes full damage, is [Frightened 1](/condition/frightened-player-core), and takes a –2 circumstance penalty to Perception checks that require hearing.\n\n**Critical Failure** The creature takes double damage, is Frightened 2, and is [Deafened](/condition/deafened-player-core) until the start of your next turn.",
+    "descr": "**Cost** Two Actions\n\nThe cicadas in your swarm make a droning sound that stimulates a fear response. Each creature within your swarm's space takes 6d4 mental damage and must attempt a Will save against your class DC or spell DC, whichever is higher.\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creatures takes half damage.\n\n**Failure** The creature takes full damage, is [Frightened 1](/condition/frightened-player-core), and takes a –2 circumstance penalty to Perception checks that require hearing.\n\n**Critical Failure** The creature takes double damage, is Frightened 2, and is [Deafened](/condition/deafened-player-core) until the start of your next turn.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -611,7 +611,7 @@
     "systemVersion": "1.2.10",
     "name": "Devour Ambient Magic",
     "slug": "devour-ambient-magic-howl-of-the-wild",
-    "descr": "**Frequency** once per day\n\n**Trigger** A creature Casts a Spell with you as the only target\n\n**Effect** Your ostilli radiates cyan light as its tentacle-like filters attempt to consume the magical effect. You can attempt to counteract the triggering spell with an Arcana or Nature check and a counteract rank equal to half your level.",
+    "descr": "**Cost** Reaction\n\n**Frequency** once per day\n\n**Trigger** A creature Casts a Spell with you as the only target\n\n**Effect** Your ostilli radiates cyan light as its tentacle-like filters attempt to consume the magical effect. You can attempt to counteract the triggering spell with an [Arcana](/rule/arcana-skill-player-core) or [Nature](/rule/nature-skill-player-core) check and a counteract rank equal to half your level.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -655,7 +655,7 @@
     "systemVersion": "1.2.10",
     "name": "Drape Ambient Magic",
     "slug": "drape-ambient-magic-howl-of-the-wild",
-    "descr": "**Frequency** once per round\n\n**Effect** Your ostilli turns clear as it converts its stored magic into a bubble of refracting light around you. You become [Hidden](/condition/hidden-player-core) to all creatures until the end of your turn. If you Strike a creature, that creature is [Off Guard](/condition/off-guard-player-core) against that attack, and you then become observed.",
+    "descr": "**Cost** Single Action\n\n**Frequency** once per round\n\n**Effect** Your ostilli turns clear as it converts its stored magic into a bubble of refracting light around you. You become [Hidden](/condition/hidden-player-core) to all creatures until the end of your turn. If you Strike a creature, that creature is [Off Guard](/condition/off-guard-player-core) against that attack, and you then become [observed](/condition/observed-player-core).",
     "data": {
       "rarity": "common",
       "traits": [
@@ -699,7 +699,7 @@
     "systemVersion": "1.2.10",
     "name": "Familiar of Nimble Flight",
     "slug": "familiar-of-nimble-flight-howl-of-the-wild",
-    "descr": "Even if your familiar doesn't have wings, it can sometimes move as if carried aloft by the wind. When you Cast or Sustain a hex, your familiar can Fly up to 15 feet; this movement doesn't trigger reactions.",
+    "descr": "Even if your familiar doesn't have wings, it can sometimes move as if carried aloft by the wind. When you Cast or Sustain a hex, your familiar can [Fly](/action/fly-player-core) up to 15 feet; this movement doesn't trigger reactions.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -804,7 +804,7 @@
     "systemVersion": "1.2.10",
     "name": "I Defy You!",
     "slug": "i-defy-you-howl-of-the-wild",
-    "descr": "**Trigger** You fail a save against a mental effect\n\n**Frequency** once per hour\n\n**Effect** You reroll the triggering save and must take the second result.",
+    "descr": "**Cost** Reaction\n\n**Trigger** You fail a save against a [mental](/trait/mental) effect\n\n**Frequency** once per hour\n\n**Effect** You reroll the triggering save and must take the second result.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -854,7 +854,7 @@
     "systemVersion": "1.2.10",
     "name": "Lantern Beam",
     "slug": "lantern-beam-howl-of-the-wild",
-    "descr": "**Requirements** Your lantern light is shining\n\n**Effect** Your lenses focus your light into a searing beam. You deal 1d4 rounds. At 11th level and every two levels thereafter, the damage increases by 1d4.",
+    "descr": "**Cost** Single Action\n\n**Requirements** Your lantern light is shining.\n\n**Effect** Your lenses focus your light into a searing beam. You deal 5d4 fire damage to all creatures in a 30-foot line, with a basic Reflex saving throw against the higher of your class DC or spell DC. Your lantern light then extinguishes, and you can't use this ability or use your lantern light again for 1d4 rounds. At 11th level and every two levels thereafter, the damage increases by 1d4.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -910,7 +910,7 @@
     "systemVersion": "1.2.10",
     "name": "Lantern Strobe",
     "slug": "lantern-strobe-howl-of-the-wild",
-    "descr": "**Frequency** once per hour\n\n**Effect** As you pulse your lantern, your emitters flash erratically, disorienting your opponents that see it. Each opponent in a 15-foot cone must attempt a Fortitude save against your class DC or spell DC (whichever is higher). On a failure, the creature is [Dazzled](/condition/dazzled-player-core) for 1 round. On a critical failure, the creature is [Blinded](/condition/blinded-player-core) for 1 round and dazzled for the following round.",
+    "descr": "**Cost** Two Actions\n\n**Frequency** once per hour\n\n**Effect** As you pulse your lantern, your emitters flash erratically, disorienting your opponents that see it. Each opponent in a 15-foot cone must attempt a Fortitude save against your class DC or spell DC (whichever is higher). On a failure, the creature is [Dazzled](/condition/dazzled-player-core) for 1 round. On a critical failure, the creature is [Blinded](/condition/blinded-player-core) for 1 round and dazzled for the following round.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -966,7 +966,7 @@
     "systemVersion": "1.2.10",
     "name": "Raise Slabs",
     "slug": "raise-slabs-howl-of-the-wild",
-    "descr": "**Frequency** once per day\n\n**Effect** Thick slabs of stone rise around you before tilting over. You deal 0d6 bludgeoning damage to all adjacent creatures (basic Reflex against your class DC or spell DC, whichever is higher). On a critical failure, the creature is also knocked [Prone](/condition/prone-player-core). At 3rd level, and every 2 levels thereafter, this damage increases by 1d6.",
+    "descr": "**Cost** Two Actions\n\n**Frequency** once per day.\n\n**Effect** Thick slabs of stone rise around you before tilting over. You deal 1d6 bludgeoning damage to all adjacent creatures (basic Reflex against your class DC or spell DC, whichever is higher). On a critical failure, the creature is also knocked [prone](/condition/prone-player-core). At 3rd level, and every 2 levels thereafter, this damage increases by 1d6.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1016,7 +1016,7 @@
     "systemVersion": "1.2.10",
     "name": "Repel Ambient Magic",
     "slug": "repel-ambient-magic-howl-of-the-wild",
-    "descr": "Your ostilli glows green as it absorbs magic. Until the start of your next turn, you gain a +1 circumstance bonus to AC and saving throws against the next magical attack, cantrip, or spell that targets you. This bonus increases to +2 at 12th level.",
+    "descr": "**Cost** Single Action\n\nYour ostilli glows green as it absorbs magic. Until the start of your next turn, you gain a +1 circumstance bonus to AC and saving throws against the next [magical](/trait/magical) attack, cantrip, or spell that targets you. This bonus increases to +2 at 12th level.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1060,7 +1060,7 @@
     "systemVersion": "1.2.10",
     "name": "Shielding Wave",
     "slug": "shielding-wave-howl-of-the-wild",
-    "descr": "You raise a magical barrier of twisting currents. Until the start of your next turn, the first time you take acid or fire damage, you gain resistance to that damage equal to half your level (minimum 1). The resistance is equal to your level instead if you're submerged in water, if you already Cast a Spell with the [water](/trait/water) trait, or if you used another ability with the water trait this turn.",
+    "descr": "**Cost** Single Action\n\nYou raise a magical barrier of twisting currents. Until the start of your next turn, the first time you take acid or fire damage, you gain resistance to that damage equal to half your level (minimum 1). The resistance is equal to your level instead if you're submerged in water, if you already Cast a Spell with the [water](/trait/water) trait, or if you used another ability with the water trait this turn.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1110,7 +1110,7 @@
     "systemVersion": "1.2.10",
     "name": "Spit Ambient Magic",
     "slug": "spit-ambient-magic-howl-of-the-wild",
-    "descr": "**Frequency** once per round\n\n**Effect** Your ostilli flashes red as it regurgitates a dart of magic at a target within 30 feet. This magical dart deals 0d6 piercing damage (basic Reflex save against the higher of your class DC or spell DC). This damage increases by 1d6 at 6th level and every 4 levels thereafter.",
+    "descr": "**Cost** Single Action\n\n**Frequency** once per round.\n\n**Effect** Your ostilli flashes red as it regurgitates a dart of magic at a target within 30 feet. This magical dart deals 1d6 piercing damage (basic Reflex save against the higher of your class DC or spell DC). This damage increases by 1d6 at 6th level and every 4 levels thereafter.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1160,7 +1160,7 @@
     "systemVersion": "1.2.10",
     "name": "Stridulating Song",
     "slug": "stridulating-song-howl-of-the-wild",
-    "descr": "**Frequency** once per day\n\n**Effect** You circulate magic through your wings, causing them to vibrate at high speeds such that their scraping produces disruptive sounds. You focus the sound at one creature within 30 feet who must succeed at a Fortitude save against your class DC or spell DC (whichever is higher) or become [Sickened 1](/condition/sickened-player-core), or Sickened 2 on a critical failure, as the vibrations disrupt its inner equilibrium. You can Sustain the effect for up to 1 minute; the creature can't recover from the sickened condition as long as you continue your song and it can hear you.",
+    "descr": "**Cost** Two Actions\n\n**Frequency** once per day\n\n**Effect** You circulate magic through your wings, causing them to vibrate at high speeds such that their scraping produces disruptive sounds. You focus the sound at one creature within 30 feet who must succeed at a Fortitude save against your class DC or spell DC (whichever is higher) or become [Sickened 1](/condition/sickened-player-core), or Sickened 2 on a critical failure, as the vibrations disrupt its inner equilibrium. You can Sustain the effect for up to 1 minute; the creature can't recover from the sickened condition as long as you continue your song and it can hear you.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1210,7 +1210,7 @@
     "systemVersion": "1.2.10",
     "name": "Swarm Forth",
     "slug": "swarm-forth-howl-of-the-wild",
-    "descr": "**Requirements** Your swarm is within your body\n\n**Effect** Your swarm boils forth from your body into a space adjacent to yours. (Its space can overlap yours.) It remains separate from you until the end of your next turn, but you can Sustain the effect up to 1 minute. The effect also ends if you end your turn more than 60 feet away from the swarm. When you use Swarm Forth and each time you Sustain the effect, you can have the swarm Stride.",
+    "descr": "**Cost** Two Actions\n\n**Requirements** Your swarm is within your body\n\n**Effect** Your swarm boils forth from your body into a space adjacent to yours. (Its space can overlap yours.) It remains separate from you until the end of your next turn, but you can Sustain the effect up to 1 minute. The effect also ends if you end your turn more than 60 feet away from the swarm. When you use Swarm Forth and each time you Sustain the effect, you can have the swarm Stride.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1254,7 +1254,7 @@
     "systemVersion": "1.2.10",
     "name": "Talon Stance",
     "slug": "talon-stance-howl-of-the-wild",
-    "descr": "**Effect** You sway in a loose stance that lets you sweep in wide arcs with the claws on your feet. The only Strikes you can make are spinning talon unarmed attacks. These deal 1d8 slashing damage, are in the brawling group, and have the finesse, sweep, and [unarmed](/trait/unarmed) traits. You don't need a free hand to use spinning talon strikes.",
+    "descr": "**Cost** Single Action\n\n**Effect** You sway in a loose stance that lets you sweep in wide arcs with the claws on your feet. The only Strikes you can make are spinning talon unarmed attacks. These deal 1d8 slashing damage, are in the brawling group, and have the [finesse](/trait/finesse), [sweep](/trait/sweep), and [unarmed](/trait/unarmed) traits. You don't need a free hand to use spinning talon strikes.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1298,7 +1298,7 @@
     "systemVersion": "1.2.10",
     "name": "Trench Digging",
     "slug": "trench-digging-howl-of-the-wild",
-    "descr": "**Trigger** You're subjected to forced movement\n\n**Effect** You deploy your claw spikes to churn the earth asunder, creating difficult terrain in each square of ground you're moved through.",
+    "descr": "**Cost** Reaction\n\n**Trigger** You're subjected to [forced movement](/rule/forced-movement-rules-2364)\n\n**Effect** You deploy your claw spikes to churn the earth asunder, creating difficult terrain in each square of ground you're moved through.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1334,7 +1334,7 @@
     "systemVersion": "1.2.10",
     "name": "Turn Aside Ambient Magic",
     "slug": "turn-aside-ambient-magic-howl-of-the-wild",
-    "descr": "Your ostilli glows a faint yellow as it establishes a barrier. Choose acid, cold, electricity, fire, or sonic damage. Until the beginning of your next turn, you gain resistance against the chosen damage type equal to half your level.",
+    "descr": "**Cost** Single Action\n\nYour ostilli glows a faint yellow as it establishes a barrier. Choose acid, cold, electricity, fire, or sonic damage. Until the beginning of your next turn, you gain resistance against the chosen damage type equal to half your level.",
     "data": {
       "rarity": "common",
       "traits": [

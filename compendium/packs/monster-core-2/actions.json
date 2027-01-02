@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "(Divine Warden) Divine Destruction",
     "slug": "divine-warden-divine-destruction-monster-core-2",
-    "descr": "When the divine warden is reduced to 0 HP, it erupts with divine energy in a 30-foot emanation, dealing 1d6 spirit damage per level. Each creature in the area must attempt a Will DC 0 save with the following outcomes.\n\n**Critical Success** The creature takes half damage.\n\n**Success** The creature takes full damage.\n\n**Failure** The creature takes full damage and becomes temporarily cursed by the patron deity. The creature becomes [Enfeebled 1](/condition/enfeebled-player-core) and [Stupefied 1](/condition/stupefied-player-core) for 1 day; this is a curse effect that uses the Will save DC as the counteract DC.\n\n**Critical Failure** As failure, except the creature becomes Enfeebled 2 and Stupefied 2.",
+    "descr": "When the divine warden is reduced to 0 HP, it erupts with divine energy in a 30-foot emanation, dealing 1d6 spirit damage per level. Each creature in the area must attempt a Will DC 0 save with the following outcomes.\n\n**Critical Success** The creature takes half damage.\n\n**Success** The creature takes full damage.\n\n**Failure** The creature takes full damage and becomes temporarily cursed by the patron deity. The creature becomes [Enfeebled 1](/condition/enfeebled-player-core) and [Stupefied 1](/condition/stupefied-player-core) for 1 day; this is a [curse](/trait/curse) effect that uses the Will save DC as the counteract DC.\n\n**Critical Failure** As failure, except the creature becomes Enfeebled 2 and Stupefied 2.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -125,7 +125,7 @@
     "systemVersion": "1.2.10",
     "name": "(Divine Warden) Faith Bound",
     "slug": "divine-warden-faith-bound-monster-core-2",
-    "descr": "A divine warden can't attack a creature that openly wears or displays the religious symbol of the divine warden's patron deity unless that creature uses a hostile action against the divine warden first. If the divine warden is intelligent, it can also attack a creature it believes isn't faithful to its deity or who wears the religious symbol as a ruse (typically after succeeding at a Perception check to Sense Motive).",
+    "descr": "A divine warden can't attack a creature that openly wears or displays the religious symbol of the divine warden's patron deity unless that creature uses a hostile action against the divine warden first. If the divine warden is intelligent, it can also attack a creature it believes isn't faithful to its deity or who wears the religious symbol as a ruse (typically after succeeding at a Perception check to [Sense Motive](/action/sense-motive-player-core)).",
     "data": {
       "rarity": "common",
       "traits": [
@@ -238,7 +238,7 @@
     "systemVersion": "1.2.10",
     "name": "(Divine Warden) Sanctification",
     "slug": "divine-warden-sanctification-monster-core-2",
-    "descr": "Divine wardens are often sanctified, gaining the holy or [unholy](/trait/unholy) traits as preferred by their deity. If the deity doesn't have a preference, the warden isn't sanctified.",
+    "descr": "Divine wardens are often sanctified, gaining the [holy](/item/holy-gm-core) or [unholy](/trait/unholy) traits as preferred by their deity. If the deity doesn't have a preference, the warden isn't sanctified.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -316,7 +316,7 @@
     "systemVersion": "1.2.10",
     "name": "(Spawning Soulrider) Celestial Flare",
     "slug": "spawning-soulrider-celestial-flare-monster-core-2",
-    "descr": "Each enemy within 30 feet of the soulrider takes 2d6 spirit damage (basic Will DC 17 save). Creatures that fail the save are Blinded for 1 round. The spawning soulrider can't use Celestial Flare again for 1 minute.",
+    "descr": "**Cost** Two Actions\n\nEach enemy within 30 feet of the soulrider takes 2d6 spirit damage (basic Will DC 17 save). Creatures that fail the save are Blinded for 1 round. The spawning soulrider can't use Celestial Flare again for 1 minute.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -372,7 +372,7 @@
     "systemVersion": "1.2.10",
     "name": "(Spawning Soulrider) Fiendish Lunge",
     "slug": "spawning-soulrider-fiendish-lunge-monster-core-2",
-    "descr": "The spawning soulrider Strides or Swims twice, making a tail Strike at any point during its movement. The Strike deals an additional 1d4 spirit damage.",
+    "descr": "**Cost** Two Actions\n\nThe spawning soulrider [Strides](/action/stride-player-core) or [Swims](/action/swim-player-core) twice, making a tail [Strike](/action/strike-player-core) at any point during its movement. The Strike deals an additional 1d4 spirit damage.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -416,7 +416,7 @@
     "systemVersion": "1.2.10",
     "name": "(Spawning Soulrider) Monitor Escape",
     "slug": "spawning-soulrider-monitor-escape-monster-core-2",
-    "descr": "The soulrider's form blurs as it exploits loopholes in the multiverse. It teleports to an empty space within 60 feet.",
+    "descr": "**Cost** Two Actions\n\nThe soulrider's form blurs as it exploits loopholes in the multiverse. It teleports to an empty space within 60 feet.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -466,7 +466,7 @@
     "systemVersion": "1.2.10",
     "name": "(Swarm Strider) Clinging Remnants",
     "slug": "swarm-strider-clinging-remnants-monster-core-2",
-    "descr": "A swarm strider's melee Strikes and ranged Strikes made against targets within their weapon's first range increment deposit biting vermin on the target, dealing 1d4 persistent piercing damage, increasing to 2d4 at 5th level, 3d4 at 10th level, 4d4 at 15th level, and 5d4 at 20th level.",
+    "descr": "A swarm strider's melee Strikes and ranged Strikes made against targets within their weapon's first range increment deposit biting vermin on the target, dealing 1d4 [persistent piercing damage](/condition/persistent-damage-player-core), increasing to 2d4 at 5th level, 3d4 at 10th level, 4d4 at 15th level, and 5d4 at 20th level.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -536,7 +536,7 @@
     "systemVersion": "1.2.10",
     "name": "(Swarm Strider) Draw Bugs",
     "slug": "swarm-strider-draw-bugs-monster-core-2",
-    "descr": "The swarm strider draws more arthropods from the environment around them to reconstitute some of their damaged body. They regain the listed number of HP, which is typically 5 HP, increasing to 10 at 5th level, 15 at 10th level, and 20 at 15th level. At the GM's discretion, the swarm strider doesn't recover HP in areas where there aren't enough arthropods to call to themselves.",
+    "descr": "**Cost** Single Action\n\nThe swarm strider draws more arthropods from the environment around them to reconstitute some of their damaged body. They regain the listed number of HP, which is typically 5 HP, increasing to 10 at 5th level, 15 at 10th level, and 20 at 15th level. At the GM's discretion, the swarm strider doesn't recover HP in areas where there aren't enough arthropods to call to themselves.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -580,7 +580,7 @@
     "systemVersion": "1.2.10",
     "name": "(Swarm Strider) Squirming Embrace",
     "slug": "swarm-strider-squirming-embrace-monster-core-2",
-    "descr": "The swarm strider Strides. If they end their movement sharing a space with a creature, they deal 1d6 piercing damage to the creature, with a basic Reflex save. The save DC is the high spell DC for the swarm strider's level. The damage increases by 1d6 at 4th level and every 3 levels thereafter. The swarm strider can Burrow, Climb, Fly, or Swim instead of Striding if they have the corresponding movement type.",
+    "descr": "**Cost** Single Action\n\nThe swarm strider Strides. If they end their movement sharing a space with a creature, they deal 1d6 piercing damage to the creature, with a basic Reflex save. The save DC is the high spell DC for the swarm strider's level. The damage increases by 1d6 at 4th level and every 3 levels thereafter. The swarm strider can [Burrow](/action/burrow-player-core), [Climb](/action/climb-player-core), [Fly](/action/fly-player-core), or [Swim](/action/swim-player-core) instead of Striding if they have the corresponding movement type.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -616,7 +616,7 @@
     "systemVersion": "1.2.10",
     "name": "(Swarm Strider) Swarm Shape",
     "slug": "swarm-strider-swarm-shape-monster-core-2",
-    "descr": "The swarm strider collapses into a shapeless swarm of their constituent creatures. They drops all items in their possession. In this form, the swarm strider can't use attack actions and can't cast spells, but they can move through areas small enough for their constituent creatures to fit without having to Squeeze. They can use the same action to coalesce from their swarm shape back into their normal form.",
+    "descr": "**Cost** Single Action\n\nThe swarm strider collapses into a shapeless swarm of their constituent creatures. They drops all items in their possession. In this form, the swarm strider can't use [attack](/trait/attack) actions and can't cast spells, but they can move through areas small enough for their constituent creatures to fit without having to [Squeeze](/action/squeeze-player-core). They can use the same action to coalesce from their swarm shape back into their normal form.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -660,7 +660,7 @@
     "systemVersion": "1.2.10",
     "name": "(Vampire, Nosferatu Overlord) Air of Sickness",
     "slug": "vampire-nosferatu-overlord-air-of-sickness-monster-core-2",
-    "descr": "30 feet. A creature entering or starting its turn in the aura must attempt a Fortitude save with a moderate DC for the nosferatu's level. On a failure, the creature is [Sickened 1](/condition/sickened-player-core) and takes a –2 status penalty to saves made to resist diseases and remove the sickened condition for 1 hour.\n\nEffect: Air Of Sickness",
+    "descr": "30 feet. A creature entering or starting its turn in the aura must attempt a Fortitude save with a moderate DC for the nosferatu's level. On a failure, the creature is [Sickened 1](/condition/sickened-player-core) and takes a –2 status penalty to saves made to resist [diseases](/trait/disease) and remove the sickened condition for 1 hour.\n\nEffect: Air Of Sickness",
     "data": {
       "rarity": "common",
       "traits": [
@@ -703,7 +703,7 @@
     "systemVersion": "1.2.10",
     "name": "(Vampire, Nosferatu Overlord) Paralytic Fear",
     "slug": "vampire-nosferatu-overlord-paralytic-fear-monster-core-2",
-    "descr": "**Requirements** The nosferatu overlord's last action was a successful claw Strike\n\n**Effect** The nosferatu drags the target of the Strike close and freezes its mind in terror. The target must attempt a Will save with a moderate DC for the nosferatu's level.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target is [Immobilized](/condition/immobilized-player-core) by fear until the end of the nosferatu's next turn.\n\n**Failure** The target is [Restrained](/condition/restrained-player-core) and takes a –2 circumstance penalty to its Fortitude DC against the nosferatu's Drink Blood ability until the end of the nosferatu's next turn.\n\n**Critical Failure** As failure, and the target is [Frightened 2](/condition/frightened-player-core).",
+    "descr": "**Cost** Single Action\n\n**Requirements** The nosferatu overlord's last action was a successful claw Strike\n\n**Effect** The nosferatu drags the target of the Strike close and freezes its mind in terror. The target must attempt a Will save with a moderate DC for the nosferatu's level.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target is [Immobilized](/condition/immobilized-player-core) by fear until the end of the nosferatu's next turn.\n\n**Failure** The target is [Restrained](/condition/restrained-player-core) and takes a –2 circumstance penalty to its Fortitude DC against the nosferatu's Drink Blood ability until the end of the nosferatu's next turn.\n\n**Critical Failure** As failure, and the target is [Frightened 2](/condition/frightened-player-core).",
     "data": {
       "rarity": "common",
       "traits": [
@@ -814,7 +814,7 @@
     "systemVersion": "1.2.10",
     "name": "(Vampire, Nosferatu Thrall) Mortal Shield",
     "slug": "vampire-nosferatu-thrall-mortal-shield-monster-core-2",
-    "descr": "**Trigger** The thrall's master would take damage from a Strike or spell attack and is in an adjacent square\n\n**Effect** The thrall throws themself in front of their master, taking half the damage of the attack (before applying any weaknesses or resistances). The thrall's master takes the remaining damage, applying any weaknesses or resistances as normal.",
+    "descr": "**Cost** Reaction\n\n**Trigger** The thrall's master would take damage from a Strike or spell attack and is in an adjacent square\n\n**Effect** The thrall throws themself in front of their master, taking half the damage of the attack (before applying any weaknesses or resistances). The thrall's master takes the remaining damage, applying any weaknesses or resistances as normal.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -850,7 +850,7 @@
     "systemVersion": "1.2.10",
     "name": "(Vampire, Nosferatu Thrall) Rally",
     "slug": "vampire-nosferatu-thrall-rally-monster-core-2",
-    "descr": "**Trigger** The thrall ends their turn more than 30 feet away from their master\n\n**Effect** The thrall Strides up to their Speed toward their master.",
+    "descr": "**Cost** Reaction\n\n**Trigger** The thrall ends their turn more than 30 feet away from their master\n\n**Effect** The thrall Strides up to their Speed toward their master.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -886,7 +886,7 @@
     "systemVersion": "1.2.10",
     "name": "(Vampire, Nosferatu) Change Shape",
     "slug": "vampire-nosferatu-change-shape-monster-core-2",
-    "descr": "The nosferatu transforms into a swarm of pale-gray rats. They gain a land Speed of 30 feet and a climb Speed of 10 feet, and they become Large. In this swarm form, the nosferatu can take an action to deal each enemy in the swarm's space 2d10 piercing damage with a basic Reflex save, with a high DC for the nosferatu's level. A creature that fails its save is also exposed to plague of ancients.\n\nThe monster changes its shape indefinitely. It can use this action again to return to its natural shape or adopt a new shape. Unless otherwise noted, a monster cannot use Change Shape to appear as a specific individual. Using Change Shape counts as creating a disguise for the [Impersonate](/action/impersonate-player-core) use of Deception. The monster's transformation automatically defeats Perception DCs to determine whether the creature is a member of the ancestry or creature type into which it transformed, and it gains a +4 status bonus to its Deception DC to prevent others from seeing through its disguise. Change Shape abilities specify what shapes the monster can adopt. The monster doesn't gain any special abilities of the new shape, only its physical form. For example, in each shape, it replaces its normal Speeds and Strikes, and might potentially change its senses or size. Any changes are listed in its stat block.",
+    "descr": "**Cost** Single Action\n\nThe nosferatu transforms into a swarm of pale-gray rats. They gain a land Speed of 30 feet and a climb Speed of 10 feet, and they become Large. In this swarm form, the nosferatu can take an action to deal each enemy in the swarm's space 2d10 piercing damage with a basic Reflex save, with a high DC for the nosferatu's level. A creature that fails its save is also exposed to plague of ancients.\n\nThe monster changes its shape indefinitely. It can use this action again to return to its natural shape or adopt a new shape. Unless otherwise noted, a monster cannot use [Change Shape](/action/change-shape-monster-core) to appear as a specific individual. Using Change Shape counts as creating a disguise for the [Impersonate](/action/impersonate-player-core) use of Deception. The monster's transformation automatically defeats Perception DCs to determine whether the creature is a member of the ancestry or creature type into which it transformed, and it gains a +4 status bonus to its Deception DC to prevent others from seeing through its disguise. Change Shape abilities specify what shapes the monster can adopt. The monster doesn't gain any special abilities of the new shape, only its physical form. For example, in each shape, it replaces its normal Speeds and Strikes, and might potentially change its senses or size. Any changes are listed in its stat block.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -942,7 +942,7 @@
     "systemVersion": "1.2.10",
     "name": "(Vampire, Nosferatu) Command Thrall",
     "slug": "vampire-nosferatu-command-thrall-monster-core-2",
-    "descr": "**Requirements** One of the nosferatu's thralls is present and can hear the nosferatu\n\n**Effect** The nosferatu gives a single command to one of their thralls, which the thrall follows to the best of its ability during its next turn.",
+    "descr": "**Cost** Free Action\n\n**Requirements** One of the nosferatu's thralls is present and can hear the nosferatu\n\n**Effect** The nosferatu gives a single command to one of their thralls, which the thrall follows to the best of its ability during its next turn.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -998,7 +998,7 @@
     "systemVersion": "1.2.10",
     "name": "(Vampire, Nosferatu) Dominate",
     "slug": "vampire-nosferatu-dominate-monster-core-2",
-    "descr": "The nosferatu can cast [Dominate](/spell/dominate-player-core) at will as a divine innate spell. Casting it requires staring into the target's eyes, giving the spell the [visual](/trait/visual) trait. The save DC uses a high DC for the nosferatu's level, and a creature that succeeds is temporarily immune to that nosferatu's Dominate for 24 hours. Fully destroying the nosferatu ends the domination, but merely reducing the nosferatu to 0 HP is insufficient to break the spell.",
+    "descr": "**Cost** Two Actions\n\nThe nosferatu can cast [Dominate](/spell/dominate-player-core) at will as a divine innate spell. Casting it requires staring into the target's eyes, giving the spell the [visual](/trait/visual) trait. The save DC uses a high DC for the nosferatu's level, and a creature that succeeds is temporarily immune to that nosferatu's Dominate for 24 hours. Fully destroying the nosferatu ends the domination, but merely reducing the nosferatu to 0 HP is insufficient to break the spell.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1060,7 +1060,7 @@
     "systemVersion": "1.2.10",
     "name": "(Vampire, Nosferatu) Drink Blood",
     "slug": "vampire-nosferatu-drink-blood-monster-core-2",
-    "descr": "**Requirements** The nosferatu's last action was a successful fangs Strike\n\n**Effect** The nosferatu sinks their fangs into the targeted creature to drink its blood. This requires an Athletics check against the creature's Fortitude DC. On a success, the creature becomes [Drained 1](/condition/drained-player-core), and the nosferatu regains HP equal to 10% of their maximum HP, gaining any excess HP as temporary Hit Points. Drinking Blood from a creature that's already drained doesn't restore any HP to the nosferatu but increases the creature's drained condition value by 1, killing the victim when it reaches Drained 5. A nosferatu can also consume blood that's been emptied into a vessel for sustenance, but they gain no HP from doing so.\n\nThe target creature's drained condition value decreases by 1 per week. A blood transfusion, which requires a successful Medicine DC 20 check and sufficient blood or a blood donor, reduces the drained value by 1 after 10 minutes.",
+    "descr": "**Cost** Single Action\n\n**Requirements** The nosferatu's last action was a successful fangs Strike\n\n**Effect** The nosferatu sinks their fangs into the targeted creature to drink its blood. This requires an [Athletics](/rule/athletics-skill-player-core) check against the creature's Fortitude DC. On a success, the creature becomes [Drained 1](/condition/drained-player-core), and the nosferatu regains HP equal to 10% of their maximum HP, gaining any excess HP as temporary Hit Points. Drinking Blood from a creature that's already drained doesn't restore any HP to the nosferatu but increases the creature's drained condition value by 1, killing the victim when it reaches Drained 5. A nosferatu can also consume blood that's been emptied into a vessel for sustenance, but they gain no HP from doing so.\n\nThe target creature's drained condition value decreases by 1 per week. A blood transfusion, which requires a successful Medicine DC 20 check and sufficient blood or a blood donor, reduces the drained value by 1 after 10 minutes.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1104,7 +1104,7 @@
     "systemVersion": "1.2.10",
     "name": "(Vampire, Nosferatu) Nosferatu Vulnerabilities",
     "slug": "vampire-nosferatu-nosferatu-vulnerabilities-monster-core-2",
-    "descr": "**Revulsion** A nosferatu can't voluntarily come within 10 feet of brandished garlic or a brandished religious symbol of a deity with a holy sanctification option. To brandish garlic or a religious symbol, a creature must Interact to do so for 1 round (similar to Raising a Shield). If the nosferatu involuntarily comes within 10 feet of an object of their revulsion, they gain the [Fleeing](/condition/fleeing-player-core) condition, running from the object of their revulsion until they end an action beyond 10 feet. After 1 round of being exposed to the subject of their revulsion, a nosferatu can attempt a Will DC 25 save as a single action, which has the [concentrate](/trait/concentrate) trait. On a success, they overcome their revulsions for 1d6 rounds (or 1 hour on a critical success).**Stake** A magical wooden stake (such as one affected by a weapon *potency rune*, Runic Weapon, or similar magic) driven through the nosferatu's heart drops the nosferatu to 0 HP and prevents them from healing above 0 HP, even in their coffin. Staking a nosferatu requires 3 actions and works only if the nosferatu is Unconscious. If the stake is removed, the nosferatu can heal above 0 HP again, and if they're in their coffin, the 1-hour rest period begins once the stake is removed. If the nosferatu's head is severed and anointed with Holy Water while the stake is in place, the nosferatu is destroyed.\n\n**Sunlight** If exposed to direct sunlight, a nosferatu immediately becomes Slowed 1. The slowed value increases by 1 each time the nosferatu ends their turn in sunlight, and the condition ends when they're no longer in sunlight. If the nosferatu loses all their actions in this way, they're destroyed.",
+    "descr": "**Revulsion** A nosferatu can't voluntarily come within 10 feet of brandished garlic or a brandished religious symbol of a deity with a holy sanctification option. To brandish garlic or a religious symbol, a creature must Interact to do so for 1 round (similar to Raising a Shield). If the nosferatu involuntarily comes within 10 feet of an object of their revulsion, they gain the [Fleeing](/condition/fleeing-player-core) condition, running from the object of their revulsion until they end an action beyond 10 feet. After 1 round of being exposed to the subject of their revulsion, a nosferatu can attempt a Will DC 25 save as a single action, which has the [concentrate](/trait/concentrate) trait. On a success, they overcome their revulsions for 1d6 rounds (or 1 hour on a critical success).**Stake** A magical wooden stake (such as one affected by a weapon *potency rune*, [Runic Weapon](/spell/runic-weapon-player-core), or similar magic) driven through the nosferatu's heart drops the nosferatu to 0 HP and prevents them from healing above 0 HP, even in their coffin. Staking a nosferatu requires 3 actions and works only if the nosferatu is Unconscious. If the stake is removed, the nosferatu can heal above 0 HP again, and if they're in their coffin, the 1-hour rest period begins once the stake is removed. If the nosferatu's head is severed and anointed with [Holy Water](/item/holy-water-gm-core) while the stake is in place, the nosferatu is destroyed.\n\n**Sunlight** If exposed to direct sunlight, a nosferatu immediately becomes Slowed 1. The slowed value increases by 1 each time the nosferatu ends their turn in sunlight, and the condition ends when they're no longer in sunlight. If the nosferatu loses all their actions in this way, they're destroyed.",
     "data": {
       "rarity": "common",
       "traits": [],

@@ -13,7 +13,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Battle Harbinger Dedication",
+      "prerequisites": "[Battle Harbinger Dedication](/feat/battle-harbinger-dedication-divine-mysteries-feat-feat-7505)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -61,7 +61,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Battle Harbinger Dedication",
+      "prerequisites": "[Battle Harbinger Dedication](/feat/battle-harbinger-dedication-divine-mysteries-feat-feat-7505)",
       "frequency": "",
       "requirements": "",
       "trigger": "Your turn begins",
@@ -103,7 +103,7 @@
     "systemVersion": "1.2.10",
     "name": "Battle Harbinger Dedication",
     "slug": "battle-harbinger-dedication-divine-mysteries-feat-feat-7505",
-    "descr": "**Archetype** [Battle Harbinger](/archetype/battle-harbinger-divine-mysteries-archetype-archetype-304)\n\n**Prerequisites**\nbattle creed\n\n---\n\nYou have trained extensively in combat, battlefield tactics, and stamina, focusing on being an exceptional warrior for your faith in exchange for less time studying the traditional spells and scriptures. You become trained in your choice of Athletics or Acrobatics, if you are already trained in both skills, you instead become trained in another skill of your choice. You gain the [Toughness](/feat/toughness-player-core) general feat. If you already have this feat, you gain another general feat of your choice.\n\n## Battle Harbinger Dedication leads to...\n\n[Aura Enhancement](/feat/aura-enhancement-divine-mysteries-feat-feat-7506), [Aura Expertise](/feat/aura-expertise-divine-mysteries-feat-feat-7514), [Creed Magic](/feat/creed-magic-divine-mysteries-feat-feat-7510), [Exigent Aura](/feat/exigent-aura-divine-mysteries-feat-feat-7508), [Harbinger's Armament](/feat/harbinger-s-armament-divine-mysteries-feat-feat-7511), [Harbinger's Protection](/feat/harbinger-s-protection-divine-mysteries-feat-feat-7509), [Live the Creed](/feat/live-the-creed-divine-mysteries-feat-feat-7516), [Tandem Auras](/feat/tandem-auras-divine-mysteries-feat-feat-7513), [Tandem Onslaught](/feat/tandem-onslaught-divine-mysteries-feat-feat-7507), [Wither Away](/feat/wither-away-war-of-immortals)",
+    "descr": "**Archetype** [Battle Harbinger](/archetype/battle-harbinger-divine-mysteries-archetype-archetype-304)\n\n**Prerequisites**\nbattle creed\n\n---\n\nYou have trained extensively in combat, battlefield tactics, and stamina, focusing on being an exceptional warrior for your faith in exchange for less time studying the traditional spells and scriptures. You become trained in your choice of [Athletics](/rule/athletics-skill-player-core) or [Acrobatics](/rule/acrobatics-skill-player-core), if you are already trained in both skills, you instead become trained in another skill of your choice. You gain the [Toughness](/feat/toughness-player-core) general feat. If you already have this feat, you gain another general feat of your choice.\n\n## Battle Harbinger Dedication leads to...\n\n[Aura Enhancement](/feat/aura-enhancement-divine-mysteries-feat-feat-7506), [Aura Expertise](/feat/aura-expertise-divine-mysteries-feat-feat-7514), [Creed Magic](/feat/creed-magic-divine-mysteries-feat-feat-7510), [Exigent Aura](/feat/exigent-aura-divine-mysteries-feat-feat-7508), [Harbinger's Armament](/feat/harbinger-s-armament-divine-mysteries-feat-feat-7511), [Harbinger's Protection](/feat/harbinger-s-protection-divine-mysteries-feat-feat-7509), [Live the Creed](/feat/live-the-creed-divine-mysteries-feat-feat-7516), [Tandem Auras](/feat/tandem-auras-divine-mysteries-feat-feat-7513), [Tandem Onslaught](/feat/tandem-onslaught-divine-mysteries-feat-feat-7507), [Wither Away](/feat/wither-away-war-of-immortals)",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -163,18 +163,18 @@
     "systemVersion": "1.2.10",
     "name": "Celestial Form",
     "slug": "celestial-form-divine-mysteries-feat-feat-7525",
-    "descr": "**Prerequisites**\n[[Champion](/class/champion-player-core-2)] [holy](/trait/holy)\n\n---\n\nYou take on a celestial countenance, gaining the features of a type of celestial who serves your deity; for example, as an angel, you gain a halo and feathery wings. You gain a [fly Speed](/rule/fly-speed-rules-2350) equal to your Speed. You gain [darkvision](/rule/darkvision-and-greater-darkvision-rules-2410) if you don’t already have it, and you gain the celestial trait and the trait appropriate to the type of servitor you’ve become (archon, angel, or azata, for example).",
+    "descr": "**Prerequisites**\n[Champion](/class/champion-player-core-2) [holy](/trait/holy)\n\n---\n\nYou take on a celestial countenance, gaining the features of a type of celestial who serves your deity; for example, as an angel, you gain a halo and feathery wings. You gain a [fly Speed](/rule/fly-speed-rules-2350) equal to your Speed. You gain [darkvision](/rule/darkvision-and-greater-darkvision-rules-2410) if you don’t already have it, and you gain the celestial trait and the trait appropriate to the type of servitor you’ve become (archon, angel, or azata, for example).",
     "data": {
       "level": 18,
       "rarity": "common",
       "traits": [
         "champion"
       ],
-      "prerequisites": "[Champion] holy",
+      "prerequisites": "Champion holy",
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Prerequisites**\n[Champion] holy\n\n---\n\nYou take on a celestial countenance, gaining the features of a type of celestial who serves your deity; for example, as an angel, you gain a halo and feathery wings. You gain a fly Speed equal to your Speed. You gain darkvision if you don’t already have it, and you gain the celestial trait and the trait appropriate to the type of servitor you’ve become (archon, angel, or azata, for example).",
+      "benefits": "**Prerequisites**\nChampion holy\n\n---\n\nYou take on a celestial countenance, gaining the features of a type of celestial who serves your deity; for example, as an angel, you gain a halo and feathery wings. You gain a fly Speed equal to your Speed. You gain darkvision if you don’t already have it, and you gain the celestial trait and the trait appropriate to the type of servitor you’ve become (archon, angel, or azata, for example).",
       "traitLinks": [
         {
           "label": "champion",
@@ -211,7 +211,7 @@
     "systemVersion": "1.2.10",
     "name": "Challenge Insight",
     "slug": "challenge-insight-divine-mysteries-feat-feat-7562",
-    "descr": "**Archetype** Palatine Detective\n\n**Frequency**\nonce per day\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n**Trigger**\nA creature you can see [Casts a Spell](/action/cast-a-spell-player-core) that is from the divine or occult tradition.\n\n**Requirements**\nThe triggering caster must be able to hear and understand you.\n\n---\n\nYour deep grasp of the mystical lets you know exactly what to say to make others doubt how well they understand the source of their own power. Attempt a [counteract](/rule/counteracting-rules-3280) check against the triggering spell. Your counteract rank is half your level rounded up. You use your Occultism modifier as your counteract modifier if the triggering spell is from the occult tradition, or your Religion modifier if the triggering spell is from the divine tradition. If you successfully counteract the spell, the caster becomes [stupefied](/condition/stupefied-player-core) 1 until the end of their next turn.",
+    "descr": "**Archetype** Palatine Detective\n\n**Frequency**\nonce per day\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n**Trigger**\nA creature you can see [Casts a Spell](/action/cast-a-spell-player-core) that is from the divine or occult tradition.\n\n**Requirements**\nThe triggering caster must be able to hear and understand you.\n\n---\n\nYour deep grasp of the mystical lets you know exactly what to say to make others doubt how well they understand the source of their own power. Attempt a [counteract](/rule/counteracting-rules-3280) check against the triggering spell. Your counteract rank is half your level rounded up. You use your [Occultism](/rule/occultism-skill-player-core) modifier as your counteract modifier if the triggering spell is from the occult tradition, or your [Religion](/rule/religion-skill-player-core) modifier if the triggering spell is from the divine tradition. If you successfully counteract the spell, the caster becomes [stupefied](/condition/stupefied-player-core) 1 until the end of their next turn.",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -219,7 +219,7 @@
         "archetype",
         "auditory"
       ],
-      "prerequisites": "Palatine Detective Dedication",
+      "prerequisites": "[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)",
       "frequency": "once per day",
       "requirements": "The triggering caster must be able to hear and understand you.",
       "trigger": "A creature you can see Casts a Spell that is from the divine or occult tradition.",
@@ -275,7 +275,7 @@
         "concentrate",
         "sanctified"
       ],
-      "prerequisites": "Fear of God",
+      "prerequisites": "[Fear of God](/feat/fear-of-god-divine-mysteries-feat-feat-7530)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -334,7 +334,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Battle Harbinger Dedication",
+      "prerequisites": "[Battle Harbinger Dedication](/feat/battle-harbinger-dedication-divine-mysteries-feat-feat-7505)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -375,7 +375,7 @@
     "systemVersion": "1.2.10",
     "name": "Cursebreaker",
     "slug": "cursebreaker-divine-mysteries-feat-feat-7563",
-    "descr": "**Archetype** Palatine Detective\n\n**Frequency**\nonce per day\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n---\n\nUsing various implements and esoteric methods, you can attempt to remove a curse from an unfortunate victim. It takes 10 minutes to perform these rites on a willing creature, who must remain within your reach the entire time. Attempt to [counteract](/rule/counteracting-rules-3280) one [curse](/trait/curse) afflicting the creature; your counteract rank is half your level rounded up, and you use either your Occultism or Religion modifier as your counteract modifier. If the afflicted creature or the individual who placed the curse on the afflicted creature is the target of your active investigation through [Pursue a Lead](/action/pursue-a-lead-player-core-2), you gain a +1 circumstance bonus to this counteract check. If the curse comes from a cursed item or other external source, a success indicates that the target creature can rid itself of the cursed item, but it doesn’t remove the curse from the item.",
+    "descr": "**Archetype** Palatine Detective\n\n**Frequency**\nonce per day\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n---\n\nUsing various implements and esoteric methods, you can attempt to remove a curse from an unfortunate victim. It takes 10 minutes to perform these rites on a willing creature, who must remain within your reach the entire time. Attempt to [counteract](/rule/counteracting-rules-3280) one [curse](/trait/curse) afflicting the creature; your counteract rank is half your level rounded up, and you use either your [Occultism](/rule/occultism-skill-player-core) or [Religion](/rule/religion-skill-player-core) modifier as your counteract modifier. If the afflicted creature or the individual who placed the curse on the afflicted creature is the target of your active investigation through [Pursue a Lead](/action/pursue-a-lead-player-core-2), you gain a +1 circumstance bonus to this counteract check. If the curse comes from a cursed item or other external source, a success indicates that the target creature can rid itself of the cursed item, but it doesn’t remove the curse from the item.",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -385,7 +385,7 @@
         "healing",
         "manipulate"
       ],
-      "prerequisites": "Palatine Detective Dedication",
+      "prerequisites": "[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)",
       "frequency": "once per day",
       "requirements": "",
       "trigger": "",
@@ -441,7 +441,7 @@
     "systemVersion": "1.2.10",
     "name": "Declare Anathema",
     "slug": "declare-anathema-divine-mysteries-feat-feat-7536",
-    "descr": "**Archetype** [Mortal Herald](/archetype/mortal-herald-divine-mysteries-archetype-archetype-305)\n\n**Frequency**\nonce per 10 minutes\n\n**Prerequisites**\n[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528)\n\n---\n\nYou declare a creature you are aware of within 30 feet anathema, causing their friends and strangers to shy away from them. Attempt a Religion check against the target’s Will DC.\n\n**Critical Success** Any creature that attempts to target the anathema creature with a beneficial effect must succeed at a DC 5 [flat check](/rule/checks-rules-2278) or the action is disrupted. This curse remains until removed by [_cleanse affliction_](/spell/cleanse-affliction-player-core) or a similar effect, or an [atone](/ritual/atone-player-core) ritual. In addition, the creature gains [weakness](/rule/immunity-weakness-and-resistance-rules-2312) 10 to [spirit](/trait/spirit) damage for 1 minute.\n\n**Success** As critical success, but the curse lasts for 1 minute.\n\n**Failure** As critical success, but the curse lasts for 1 round and the target doesn’t gain weakness to spirit damage.\n\n**Critical Failure** The target is unaffected.",
+    "descr": "**Archetype** [Mortal Herald](/archetype/mortal-herald-divine-mysteries-archetype-archetype-305)\n\n**Frequency**\nonce per 10 minutes\n\n**Prerequisites**\n[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528)\n\n---\n\nYou declare a creature you are aware of within 30 feet anathema, causing their friends and strangers to shy away from them. Attempt a [Religion](/rule/religion-skill-player-core) check against the target’s Will DC.\n\n**Critical Success** Any creature that attempts to target the anathema creature with a beneficial effect must succeed at a DC 5 [flat check](/rule/checks-rules-2278) or the action is disrupted. This curse remains until removed by [_cleanse affliction_](/spell/cleanse-affliction-player-core) or a similar effect, or an [atone](/ritual/atone-player-core) ritual. In addition, the creature gains [weakness](/rule/immunity-weakness-and-resistance-rules-2312) 10 to [spirit](/trait/spirit) damage for 1 minute.\n\n**Success** As critical success, but the curse lasts for 1 minute.\n\n**Failure** As critical success, but the curse lasts for 1 round and the target doesn’t gain weakness to spirit damage.\n\n**Critical Failure** The target is unaffected.",
     "data": {
       "level": 16,
       "rarity": "common",
@@ -450,7 +450,7 @@
         "curse",
         "divine"
       ],
-      "prerequisites": "Mortal Herald Dedication",
+      "prerequisites": "[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528)",
       "frequency": "once per 10 minutes",
       "requirements": "",
       "trigger": "",
@@ -510,7 +510,7 @@
         "archetype",
         "divine"
       ],
-      "prerequisites": "Mortal Herald Dedication",
+      "prerequisites": "[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528)",
       "frequency": "once per hour",
       "requirements": "",
       "trigger": "",
@@ -566,7 +566,7 @@
         "divine",
         "sanctified"
       ],
-      "prerequisites": "Mortal Herald Dedication; fly Speed of at least 20 feet",
+      "prerequisites": "[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528); [fly Speed](/rule/fly-speed-rules-2350) of at least 20 feet",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -628,7 +628,7 @@
         "divine",
         "stance"
       ],
-      "prerequisites": "Mortal Herald Dedication",
+      "prerequisites": "[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -692,7 +692,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Mortal Herald Dedication",
+      "prerequisites": "[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -741,7 +741,7 @@
         "archetype",
         "healing"
       ],
-      "prerequisites": "Mortal Herald Dedication",
+      "prerequisites": "[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528)",
       "frequency": "once per hour",
       "requirements": "",
       "trigger": "",
@@ -795,7 +795,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Tandem Onslaught",
+      "prerequisites": "[Tandem Onslaught](/feat/tandem-onslaught-divine-mysteries-feat-feat-7507)",
       "frequency": "once per round",
       "requirements": "",
       "trigger": "You critically hit and Sustain a battle aura.",
@@ -893,7 +893,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Mortal Herald Dedication",
+      "prerequisites": "[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -941,7 +941,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Palatine Detective Dedication",
+      "prerequisites": "[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1037,7 +1037,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Battle Harbinger Dedication",
+      "prerequisites": "[Battle Harbinger Dedication](/feat/battle-harbinger-dedication-divine-mysteries-feat-feat-7505)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1133,7 +1133,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Mortal Herald Dedication",
+      "prerequisites": "[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1174,7 +1174,7 @@
     "systemVersion": "1.2.10",
     "name": "Fear of God",
     "slug": "fear-of-god-divine-mysteries-feat-feat-7530",
-    "descr": "**Archetype** [Mortal Herald](/archetype/mortal-herald-divine-mysteries-archetype-archetype-305)\n\n**Frequency**\nonce per 10 minutes\n\n**Prerequisites**\n[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528); Expert in Intimidation\n\n**Trigger**\nYou successfully [Demoralize](/action/demoralize-player-core) an enemy.\n\n---\n\nYou embed a divine fear into the triggering foe that lasts for 10 minutes. During that time, you ignore that creature’s temporary immunity to your Demoralize attempts and whenever you successfully Demoralize the triggering enemy, you can instead increase their existing [frightened](/condition/frightened-player-core) condition by 1 (or 2 on a critical success) to a maximum of frightened 4.\n\n## Fear of God leads to...\n\n[Chastise](/feat/chastise-divine-mysteries-feat-feat-7535)",
+    "descr": "**Archetype** [Mortal Herald](/archetype/mortal-herald-divine-mysteries-archetype-archetype-305)\n\n**Frequency**\nonce per 10 minutes\n\n**Prerequisites**\n[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528); Expert in [Intimidation](/rule/intimidation-skill-player-core)\n\n**Trigger**\nYou successfully [Demoralize](/action/demoralize-player-core) an enemy.\n\n---\n\nYou embed a divine fear into the triggering foe that lasts for 10 minutes. During that time, you ignore that creature’s temporary immunity to your Demoralize attempts and whenever you successfully Demoralize the triggering enemy, you can instead increase their existing [frightened](/condition/frightened-player-core) condition by 1 (or 2 on a critical success) to a maximum of frightened 4.\n\n## Fear of God leads to...\n\n[Chastise](/feat/chastise-divine-mysteries-feat-feat-7535)",
     "data": {
       "level": 14,
       "rarity": "common",
@@ -1183,7 +1183,7 @@
         "divine",
         "skill"
       ],
-      "prerequisites": "Mortal Herald Dedication; Expert in Intimidation",
+      "prerequisites": "[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528); Expert in [Intimidation](/rule/intimidation-skill-player-core)",
       "frequency": "once per 10 minutes",
       "requirements": "",
       "trigger": "You successfully Demoralize an enemy.",
@@ -1235,18 +1235,18 @@
     "systemVersion": "1.2.10",
     "name": "Fiendish Form",
     "slug": "fiendish-form-divine-mysteries-feat-feat-7526",
-    "descr": "**Prerequisites**\n[[Champion](/class/champion-player-core-2)] [unholy](/trait/unholy)\n\n---\n\nYour features reshape into those of a type of fiend who serves your [deity](/rule/deity-rules-2048); for example, as a demon you might have putrid scales, twisted horns, and red eyes. You gain a [fly Speed](/rule/fly-speed-rules-2350) equal to your Speed. You gain [darkvision](/rule/darkvision-and-greater-darkvision-rules-2410) if you don’t already have it, and you gain the fiend trait and the trait appropriate to the type of servitor you’ve become (such as daemon, demon, or devil).",
+    "descr": "**Prerequisites**\n[Champion](/class/champion-player-core-2) [unholy](/trait/unholy)\n\n---\n\nYour features reshape into those of a type of fiend who serves your [deity](/rule/deity-rules-2048); for example, as a demon you might have putrid scales, twisted horns, and red eyes. You gain a [fly Speed](/rule/fly-speed-rules-2350) equal to your Speed. You gain [darkvision](/rule/darkvision-and-greater-darkvision-rules-2410) if you don’t already have it, and you gain the fiend trait and the trait appropriate to the type of servitor you’ve become (such as daemon, demon, or devil).",
     "data": {
       "level": 18,
       "rarity": "uncommon",
       "traits": [
         "champion"
       ],
-      "prerequisites": "[Champion] unholy",
+      "prerequisites": "Champion unholy",
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Prerequisites**\n[Champion] unholy\n\n---\n\nYour features reshape into those of a type of fiend who serves your deity; for example, as a demon you might have putrid scales, twisted horns, and red eyes. You gain a fly Speed equal to your Speed. You gain darkvision if you don’t already have it, and you gain the fiend trait and the trait appropriate to the type of servitor you’ve become (such as daemon, demon, or devil).",
+      "benefits": "**Prerequisites**\nChampion unholy\n\n---\n\nYour features reshape into those of a type of fiend who serves your deity; for example, as a demon you might have putrid scales, twisted horns, and red eyes. You gain a fly Speed equal to your Speed. You gain darkvision if you don’t already have it, and you gain the fiend trait and the trait appropriate to the type of servitor you’ve become (such as daemon, demon, or devil).",
       "traitLinks": [
         {
           "label": "champion",
@@ -1292,7 +1292,7 @@
         "divine",
         "mythic"
       ],
-      "prerequisites": "Mortal Herald Dedication",
+      "prerequisites": "[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528)",
       "frequency": "",
       "requirements": "",
       "trigger": "Your turn begins.",
@@ -1353,7 +1353,7 @@
         "mythic",
         "teleportation"
       ],
-      "prerequisites": "Mortal Herald Dedication",
+      "prerequisites": "[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528)",
       "frequency": "once per hour",
       "requirements": "",
       "trigger": "",
@@ -1414,7 +1414,7 @@
         "divine",
         "mythic"
       ],
-      "prerequisites": "Mortal Herald Dedication",
+      "prerequisites": "[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528)",
       "frequency": "",
       "requirements": "",
       "trigger": "Your turn begins.",
@@ -1475,7 +1475,7 @@
         "divine",
         "sanctified"
       ],
-      "prerequisites": "Herald's Weapon",
+      "prerequisites": "[Herald's Weapon](/feat/herald-s-weapon-divine-mysteries-feat-feat-7532)",
       "frequency": "",
       "requirements": "Your last action was a Strike made with a weapon or unarmed attack empowered by Herald’s Weapon.",
       "trigger": "",
@@ -1527,14 +1527,14 @@
     "systemVersion": "1.2.10",
     "name": "Free from Bonds",
     "slug": "free-from-bonds-divine-mysteries-feat-feat-7539",
-    "descr": "**Archetype** [Mortal Herald](/archetype/mortal-herald-divine-mysteries-archetype-archetype-305)\n\n**Prerequisites**\n[Flash of Omnipresence](/feat/flash-of-omnipresence-divine-mysteries-feat-feat-7531)\n\n---\n\nAs a mortal herald, you cannot easily be captured, nor can your allies. If you are [grabbed](/condition/grabbed-player-core) or [restrained](/condition/restrained-player-core) when you use Flash of Omnipresence, the creature or effect that is imparting that condition on you takes [spirit](/trait/spirit) damage equal to your level. If you teleport adjacent to a grabbed or restrained ally using Flash of Omnipresence, attempt a Religion check against the hard DC for the level of the creature or effect that is imparting that condition. On a success, your ally no longer has that condition.",
+    "descr": "**Archetype** [Mortal Herald](/archetype/mortal-herald-divine-mysteries-archetype-archetype-305)\n\n**Prerequisites**\n[Flash of Omnipresence](/feat/flash-of-omnipresence-divine-mysteries-feat-feat-7531)\n\n---\n\nAs a mortal herald, you cannot easily be captured, nor can your allies. If you are [grabbed](/condition/grabbed-player-core) or [restrained](/condition/restrained-player-core) when you use Flash of Omnipresence, the creature or effect that is imparting that condition on you takes [spirit](/trait/spirit) damage equal to your level. If you teleport adjacent to a grabbed or restrained ally using Flash of Omnipresence, attempt a [Religion](/rule/religion-skill-player-core) check against the hard DC for the level of the creature or effect that is imparting that condition. On a success, your ally no longer has that condition.",
     "data": {
       "level": 16,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Flash of Omnipresence",
+      "prerequisites": "[Flash of Omnipresence](/feat/flash-of-omnipresence-divine-mysteries-feat-feat-7531)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1584,7 +1584,7 @@
         "mental",
         "visual"
       ],
-      "prerequisites": "Mortal Herald Dedication; fly Speed of at least 20 feet",
+      "prerequisites": "[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528); [fly Speed](/rule/fly-speed-rules-2350) of at least 20 feet",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1643,7 +1643,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Harbinger's Armament",
+      "prerequisites": "[Harbinger's Armament](/feat/harbinger-s-armament-divine-mysteries-feat-feat-7511)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1691,7 +1691,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Esoteric Spellcasting",
+      "prerequisites": "[Esoteric Spellcasting](/feat/esoteric-spellcasting-divine-mysteries-feat-feat-7558)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1732,7 +1732,7 @@
     "systemVersion": "1.2.10",
     "name": "Guiding Words",
     "slug": "guiding-words-divine-mysteries-feat-feat-7548",
-    "descr": "**Archetype** [Mortal Herald](/archetype/mortal-herald-divine-mysteries-archetype-archetype-305)\n\n**Frequency**\nonce per 10 minutes\n\n**Prerequisites**\n[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528); Master in Diplomacy\n\n---\n\nYour words speak divine truth, guiding blades and arrows to their mark. Choose an ally within 30 feet and attempt a Diplomacy check. The [DC](/rule/level-based-dcs-rules-2629) is equal to the [hard difficulty](/rule/adjusting-difficulty-rules-2630) DC of the level of your ally. On a success, the first time the targeted ally makes an attack roll before the end of their next turn, they roll the attack twice and use the better result. Regardless of the result, the target becomes immune to Guiding Words for 10 minutes.",
+    "descr": "**Archetype** [Mortal Herald](/archetype/mortal-herald-divine-mysteries-archetype-archetype-305)\n\n**Frequency**\nonce per 10 minutes\n\n**Prerequisites**\n[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528); Master in [Diplomacy](/rule/diplomacy-skill-player-core)\n\n---\n\nYour words speak divine truth, guiding blades and arrows to their mark. Choose an ally within 30 feet and attempt a Diplomacy check. The [DC](/rule/level-based-dcs-rules-2629) is equal to the [hard difficulty](/rule/adjusting-difficulty-rules-2630) DC of the level of your ally. On a success, the first time the targeted ally makes an attack roll before the end of their next turn, they roll the attack twice and use the better result. Regardless of the result, the target becomes immune to Guiding Words for 10 minutes.",
     "data": {
       "level": 18,
       "rarity": "common",
@@ -1744,7 +1744,7 @@
         "fortune",
         "linguistic"
       ],
-      "prerequisites": "Mortal Herald Dedication; Master in Diplomacy",
+      "prerequisites": "[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528); Master in [Diplomacy](/rule/diplomacy-skill-player-core)",
       "frequency": "once per 10 minutes",
       "requirements": "",
       "trigger": "",
@@ -1818,7 +1818,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Battle Harbinger Dedication",
+      "prerequisites": "[Battle Harbinger Dedication](/feat/battle-harbinger-dedication-divine-mysteries-feat-feat-7505)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1866,7 +1866,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Battle Harbinger Dedication",
+      "prerequisites": "[Battle Harbinger Dedication](/feat/battle-harbinger-dedication-divine-mysteries-feat-feat-7505)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1915,7 +1915,7 @@
         "archetype",
         "divine"
       ],
-      "prerequisites": "Shield the Faithful",
+      "prerequisites": "[Shield the Faithful](/feat/shield-the-faithful-divine-mysteries-feat-feat-7534)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1970,7 +1970,7 @@
         "sanctified",
         "spirit"
       ],
-      "prerequisites": "Herald's Weapon",
+      "prerequisites": "[Herald's Weapon](/feat/herald-s-weapon-divine-mysteries-feat-feat-7532)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2030,7 +2030,7 @@
         "archetype",
         "divine"
       ],
-      "prerequisites": "Mortal Herald Dedication",
+      "prerequisites": "[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528)",
       "frequency": "once per hour",
       "requirements": "",
       "trigger": "",
@@ -2090,7 +2090,7 @@
         "sanctified",
         "spirit"
       ],
-      "prerequisites": "Mortal Herald Dedication",
+      "prerequisites": "[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528)",
       "frequency": "once per day",
       "requirements": "",
       "trigger": "",
@@ -2162,7 +2162,7 @@
     "systemVersion": "1.2.10",
     "name": "Invisible Hand",
     "slug": "invisible-hand-divine-mysteries-feat-feat-7542",
-    "descr": "**Archetype** [Mortal Herald](/archetype/mortal-herald-divine-mysteries-archetype-archetype-305)\n\n**Prerequisites**\n[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528); Master in Stealth\n\n---\n\nSometimes your deity requires you to act in the shadows, accomplishing things without drawing attention to yourself— or them. Once per day, when you roll Stealth for initiative at the start of a combat, you can choose to be [invisible](/condition/invisible-player-core) for 1 minute. If you spend a [Mythic Point](/rule/mythic-points-rules-3323) while beginning the [Avoid Notice](/action/avoid-notice-player-core) exploration activity, you are invisible for as long as you continue to Avoid Notice.",
+    "descr": "**Archetype** [Mortal Herald](/archetype/mortal-herald-divine-mysteries-archetype-archetype-305)\n\n**Prerequisites**\n[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528); Master in [Stealth](/rule/stealth-skill-player-core)\n\n---\n\nSometimes your deity requires you to act in the shadows, accomplishing things without drawing attention to yourself— or them. Once per day, when you roll Stealth for initiative at the start of a combat, you can choose to be [invisible](/condition/invisible-player-core) for 1 minute. If you spend a [Mythic Point](/rule/mythic-points-rules-3323) while beginning the [Avoid Notice](/action/avoid-notice-player-core) exploration activity, you are invisible for as long as you continue to Avoid Notice.",
     "data": {
       "level": 16,
       "rarity": "common",
@@ -2170,7 +2170,7 @@
         "archetype",
         "mythic"
       ],
-      "prerequisites": "Mortal Herald Dedication; Master in Stealth",
+      "prerequisites": "[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528); Master in [Stealth](/rule/stealth-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2223,7 +2223,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Battle Harbinger Dedication",
+      "prerequisites": "[Battle Harbinger Dedication](/feat/battle-harbinger-dedication-divine-mysteries-feat-feat-7505)",
       "frequency": "once per 10 minutes",
       "requirements": "",
       "trigger": "",
@@ -2273,7 +2273,7 @@
         "archetype",
         "spellshape"
       ],
-      "prerequisites": "Mortal Herald Dedication",
+      "prerequisites": "[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2327,7 +2327,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Mortal Herald Dedication",
+      "prerequisites": "[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2375,7 +2375,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Mortal Herald Dedication",
+      "prerequisites": "[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2416,7 +2416,7 @@
     "systemVersion": "1.2.10",
     "name": "Mortal Herald Dedication",
     "slug": "mortal-herald-dedication-divine-mysteries-feat-feat-7528",
-    "descr": "**Archetype** [Mortal Herald](/archetype/mortal-herald-divine-mysteries-archetype-archetype-305)\n\n**Prerequisites**\nWorshiper of a specific deity; Master in Religion or your deity’s divine skill\n\n---\n\nYou become a mortal herald of your [deity](/rule/deity-rules-2048), gaining power in return for your service. Others intuitively sense your connection with your deity, which subtly influences the way they act around you. You become bound by your deity’s anathema. Depending on your deity, their sanctification can make you [holy](/trait/holy) or [unholy](/trait/unholy). This gives you the holy or unholy trait, which commits you to one side of a struggle over the souls of the planes and can be referenced in other abilities. If you “can be” holy or unholy according to your deity, you make that choice, and if you “must be” holy or unholy you gain the trait automatically. If you gain the opposing trait in some way, you lose the previous trait until you complete an [atone](/ritual/atone-player-core) ritual.\n\nIn addition, once per day, you can cast [_heal_](/spell/heal-player-core) as a 6th-rank innate divine spell. You can only target yourself with the spell, but you gain the benefits of the 2-action version when you spend 1 action to cast it. In addition, if you would be reduced to 0 Hit Points but not immediately killed, you can cast the spell as a free action before you become unconscious. This spell is automatically heightened to a rank equal to half your level.\n\n**Special** If you have void healing, you instead cast [_harm_](/spell/harm-player-core).\n\n## Mortal Herald Dedication leads to...\n\n[Declare Anathema](/feat/declare-anathema-divine-mysteries-feat-feat-7536), [Deific Font](/feat/deific-font-divine-mysteries-feat-feat-7543), [Dive of the Divine](/feat/dive-of-the-divine-divine-mysteries-feat-feat-7537), [Divine Presence](/feat/divine-presence-divine-mysteries-feat-feat-7544), [Domain Embodiment](/feat/domain-embodiment-divine-mysteries-feat-feat-7529), [Ease the Burden](/feat/ease-the-burden-divine-mysteries-feat-feat-7551), [Enter Divine Realm](/feat/enter-divine-realm-divine-mysteries-feat-feat-7552), [Eyes of God](/feat/eyes-of-god-divine-mysteries-feat-feat-7545), [Fear of God](/feat/fear-of-god-divine-mysteries-feat-feat-7530), [Flash of Omipotence](/feat/flash-of-omipotence-divine-mysteries-feat-feat-7553), [Flash of Omnipresence](/feat/flash-of-omnipresence-divine-mysteries-feat-feat-7531), [Flash of Omniscience](/feat/flash-of-omniscience-divine-mysteries-feat-feat-7546), [Glory on High](/feat/glory-on-high-divine-mysteries-feat-feat-7547), [Guiding Words](/feat/guiding-words-divine-mysteries-feat-feat-7548), [Herald's Weapon](/feat/herald-s-weapon-divine-mysteries-feat-feat-7532), [Heraldic Proclamation](/feat/heraldic-proclamation-divine-mysteries-feat-feat-7541), [Invisible Hand](/feat/invisible-hand-divine-mysteries-feat-feat-7542), [Marked For Rebuke](/feat/marked-for-rebuke-divine-mysteries-feat-feat-7549), [Moment of Apotheosis](/feat/moment-of-apotheosis-divine-mysteries-feat-feat-7555), [Mortal Ascension](/feat/mortal-ascension-divine-mysteries-feat-feat-7533), [Shield the Faithful](/feat/shield-the-faithful-divine-mysteries-feat-feat-7534), [Spark of Immortality](/feat/spark-of-immortality-divine-mysteries-feat-feat-7556), [Stand for the Fallen](/feat/stand-for-the-fallen-divine-mysteries-feat-feat-7550)",
+    "descr": "**Archetype** [Mortal Herald](/archetype/mortal-herald-divine-mysteries-archetype-archetype-305)\n\n**Prerequisites**\nWorshiper of a specific deity; Master in Religion or your deity’s divine skill\n\n---\n\nYou become a mortal herald of your [deity](/rule/deity-rules-2048), gaining power in return for your service. Others intuitively sense your connection with your deity, which subtly influences the way they act around you. You become bound by your deity’s anathema. Depending on your deity, their sanctification can make you [holy](/trait/holy) or [unholy](/trait/unholy). This gives you the holy or unholy trait, which commits you to one side of a struggle over the souls of the planes and can be referenced in other abilities. If you “can be” holy or unholy according to your deity, you make that choice, and if you “must be” holy or unholy you gain the trait automatically. If you gain the opposing trait in some way, you lose the previous trait until you complete an [atone](/ritual/atone-player-core) ritual.\n\nIn addition, once per day, you can cast [_heal_](/spell/heal-player-core) as a 6th-rank innate divine spell. You can only target yourself with the spell, but you gain the benefits of the 2-action version when you spend 1 action to cast it. In addition, if you would be reduced to 0 Hit Points but not immediately killed, you can cast the spell as a free action before you become unconscious. This spell is automatically heightened to a rank equal to half your level.\n\n**Special** If you have [void healing](/action/void-healing-monster-core), you instead cast [_harm_](/spell/harm-player-core).\n\n## Mortal Herald Dedication leads to...\n\n[Declare Anathema](/feat/declare-anathema-divine-mysteries-feat-feat-7536), [Deific Font](/feat/deific-font-divine-mysteries-feat-feat-7543), [Dive of the Divine](/feat/dive-of-the-divine-divine-mysteries-feat-feat-7537), [Divine Presence](/feat/divine-presence-divine-mysteries-feat-feat-7544), [Domain Embodiment](/feat/domain-embodiment-divine-mysteries-feat-feat-7529), [Ease the Burden](/feat/ease-the-burden-divine-mysteries-feat-feat-7551), [Enter Divine Realm](/feat/enter-divine-realm-divine-mysteries-feat-feat-7552), [Eyes of God](/feat/eyes-of-god-divine-mysteries-feat-feat-7545), [Fear of God](/feat/fear-of-god-divine-mysteries-feat-feat-7530), [Flash of Omipotence](/feat/flash-of-omipotence-divine-mysteries-feat-feat-7553), [Flash of Omnipresence](/feat/flash-of-omnipresence-divine-mysteries-feat-feat-7531), [Flash of Omniscience](/feat/flash-of-omniscience-divine-mysteries-feat-feat-7546), [Glory on High](/feat/glory-on-high-divine-mysteries-feat-feat-7547), [Guiding Words](/feat/guiding-words-divine-mysteries-feat-feat-7548), [Herald's Weapon](/feat/herald-s-weapon-divine-mysteries-feat-feat-7532), [Heraldic Proclamation](/feat/heraldic-proclamation-divine-mysteries-feat-feat-7541), [Invisible Hand](/feat/invisible-hand-divine-mysteries-feat-feat-7542), [Marked For Rebuke](/feat/marked-for-rebuke-divine-mysteries-feat-feat-7549), [Moment of Apotheosis](/feat/moment-of-apotheosis-divine-mysteries-feat-feat-7555), [Mortal Ascension](/feat/mortal-ascension-divine-mysteries-feat-feat-7533), [Shield the Faithful](/feat/shield-the-faithful-divine-mysteries-feat-feat-7534), [Spark of Immortality](/feat/spark-of-immortality-divine-mysteries-feat-feat-7556), [Stand for the Fallen](/feat/stand-for-the-fallen-divine-mysteries-feat-feat-7550)",
     "data": {
       "level": 12,
       "rarity": "rare",
@@ -2632,14 +2632,14 @@
     "systemVersion": "1.2.10",
     "name": "Open the Blazing Eye",
     "slug": "open-the-blazing-eye-divine-mysteries-feat-feat-7565",
-    "descr": "**Archetype** Palatine Detective\n\n**Frequency**\nonce per day\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n---\n\nThanks to your diligence in the study of divine and occult mysteries, you can focus to temporarily attain a perception beyond the ordinary. A lightless flame appears in the center of your forehead. For 1 minute, you gain the benefits of a [_see the unseen_](/spell/see-the-unseen-player-core) spell. In addition, when you attempt a [Strike](/action/strike-player-core) during this time against a creature about which you could [Recall Knowledge](/rule/recall-knowledge-rules-2638) using Occultism or Religion, the attack ignores circumstance penalties to the attack roll and any [flat check](/rule/checks-rules-2278) required due to the target being [concealed](/condition/concealed-player-core) or [hidden](/condition/hidden-player-core).",
+    "descr": "**Archetype** Palatine Detective\n\n**Frequency**\nonce per day\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n---\n\nThanks to your diligence in the study of divine and occult mysteries, you can focus to temporarily attain a perception beyond the ordinary. A lightless flame appears in the center of your forehead. For 1 minute, you gain the benefits of a [_see the unseen_](/spell/see-the-unseen-player-core) spell. In addition, when you attempt a [Strike](/action/strike-player-core) during this time against a creature about which you could [Recall Knowledge](/rule/recall-knowledge-rules-2638) using [Occultism](/rule/occultism-skill-player-core) or [Religion](/rule/religion-skill-player-core), the attack ignores circumstance penalties to the attack roll and any [flat check](/rule/checks-rules-2278) required due to the target being [concealed](/condition/concealed-player-core) or [hidden](/condition/hidden-player-core).",
     "data": {
       "level": 10,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Palatine Detective Dedication",
+      "prerequisites": "[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)",
       "frequency": "once per day",
       "requirements": "",
       "trigger": "",
@@ -2741,14 +2741,14 @@
     "systemVersion": "1.2.10",
     "name": "Palatine Enchantment",
     "slug": "palatine-enchantment-divine-mysteries-feat-feat-7560",
-    "descr": "**Archetype** Palatine Detective\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n---\n\nYou have found yourself facing supernatural beings often and have learned how to combat them. Whenever you [Devise a Stratagem](/action/devise-a-stratagem-player-core-2) against a creature about which you could Recall Knowledge using Occultism or Religion, you can make the subsequent [Strike](/action/strike-player-core) against that creature as if the weapon has either a [ghost touch](/item/ghost-touch-gm-core) or [vitalizing](/item/vitalizing-gm-core) property rune.",
+    "descr": "**Archetype** Palatine Detective\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n---\n\nYou have found yourself facing supernatural beings often and have learned how to combat them. Whenever you [Devise a Stratagem](/action/devise-a-stratagem-player-core-2) against a creature about which you could Recall Knowledge using [Occultism](/rule/occultism-skill-player-core) or [Religion](/rule/religion-skill-player-core), you can make the subsequent [Strike](/action/strike-player-core) against that creature as if the weapon has either a [ghost touch](/item/ghost-touch-gm-core) or [vitalizing](/item/vitalizing-gm-core) property rune.",
     "data": {
       "level": 6,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Palatine Detective Dedication",
+      "prerequisites": "[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2789,14 +2789,14 @@
     "systemVersion": "1.2.10",
     "name": "Palatine Strike",
     "slug": "palatine-strike-divine-mysteries-feat-feat-7561",
-    "descr": "**Archetype** Palatine Detective\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n---\n\nYour strikes are particularly deadly against supernatural creatures. Whenever you deal precision damage with strategic strike to a creature about which you have successfully used Occultism or Religion to [Recall Knowledge](/action/recall-knowledge-player-core), you deal an additional 2d6 precision damage with your strategic strike.",
+    "descr": "**Archetype** Palatine Detective\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n---\n\nYour strikes are particularly deadly against supernatural creatures. Whenever you deal precision damage with strategic strike to a creature about which you have successfully used [Occultism](/rule/occultism-skill-player-core) or [Religion](/rule/religion-skill-player-core) to [Recall Knowledge](/action/recall-knowledge-player-core), you deal an additional 2d6 precision damage with your strategic strike.",
     "data": {
       "level": 8,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Palatine Detective Dedication",
+      "prerequisites": "[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2837,18 +2837,18 @@
     "systemVersion": "1.2.10",
     "name": "Pale Horse",
     "slug": "pale-horse-divine-mysteries-feat-feat-7523",
-    "descr": "**Prerequisites**\n[Faithful Steed](/feat/faithful-steed-player-core-2); [[Champion](/class/champion-player-core-2)] unholy\n\n---\n\nYour mount becomes a grotesque creature of foreboding when you ride it. Its appearance transforms as flames erupt from its skin, a whorl of void energy surrounds it, or poison leaks from its flesh. When you [Mount](/action/mount-player-core) your faithful steed, you can choose [fire](/trait/fire), [poison](/trait/poison), or [void](/trait/void). As long as you ride it, your steed gains [resistance](/rule/immunity-weakness-and-resistance-rules-2312) 10 to the chosen damage type, and any creature that touches your steed takes 1d6 damage of the chosen type; this includes hitting the steed with an unarmed attack or with a melee weapon [Strike](/action/strike-player-core) while adjacent to the steed. This damage increases to 2d6 at 16th level and 3d6 at 20th level.",
+    "descr": "**Prerequisites**\n[Faithful Steed](/feat/faithful-steed-player-core-2); [Champion](/class/champion-player-core-2) unholy\n\n---\n\nYour mount becomes a grotesque creature of foreboding when you ride it. Its appearance transforms as flames erupt from its skin, a whorl of void energy surrounds it, or poison leaks from its flesh. When you [Mount](/action/mount-player-core) your faithful steed, you can choose [fire](/trait/fire), [poison](/trait/poison), or [void](/trait/void). As long as you ride it, your steed gains [resistance](/rule/immunity-weakness-and-resistance-rules-2312) 10 to the chosen damage type, and any creature that touches your steed takes 1d6 damage of the chosen type; this includes hitting the steed with an unarmed attack or with a melee weapon [Strike](/action/strike-player-core) while adjacent to the steed. This damage increases to 2d6 at 16th level and 3d6 at 20th level.",
     "data": {
       "level": 12,
       "rarity": "uncommon",
       "traits": [
         "champion"
       ],
-      "prerequisites": "Faithful Steed; [Champion] unholy",
+      "prerequisites": "[Faithful Steed](/feat/faithful-steed-player-core-2); [Champion](/class/champion-player-core-2) unholy",
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Prerequisites**\nFaithful Steed; [Champion] unholy\n\n---\n\nYour mount becomes a grotesque creature of foreboding when you ride it. Its appearance transforms as flames erupt from its skin, a whorl of void energy surrounds it, or poison leaks from its flesh. When you Mount your faithful steed, you can choose fire, poison, or void. As long as you ride it, your steed gains resistance 10 to the chosen damage type, and any creature that touches your steed takes 1d6 damage of the chosen type; this includes hitting the steed with an unarmed attack or with a melee weapon Strike while adjacent to the steed. This damage increases to 2d6 at 16th level and 3d6 at 20th level.",
+      "benefits": "**Prerequisites**\nFaithful Steed; Champion unholy\n\n---\n\nYour mount becomes a grotesque creature of foreboding when you ride it. Its appearance transforms as flames erupt from its skin, a whorl of void energy surrounds it, or poison leaks from its flesh. When you Mount your faithful steed, you can choose fire, poison, or void. As long as you ride it, your steed gains resistance 10 to the chosen damage type, and any creature that touches your steed takes 1d6 damage of the chosen type; this includes hitting the steed with an unarmed attack or with a melee weapon Strike while adjacent to the steed. This damage increases to 2d6 at 16th level and 3d6 at 20th level.",
       "traitLinks": [
         {
           "label": "champion",
@@ -2892,7 +2892,7 @@
       "traits": [
         "champion"
       ],
-      "prerequisites": "Desperate Prayer",
+      "prerequisites": "[Desperate Prayer](/feat/desperate-prayer-player-core-2)",
       "frequency": "once per day",
       "requirements": "Your focus pool is currently empty.",
       "trigger": "",
@@ -2934,18 +2934,18 @@
     "systemVersion": "1.2.10",
     "name": "Sense Holiness",
     "slug": "sense-holiness-divine-mysteries-feat-feat-7520",
-    "descr": "**Prerequisites**\n[[Champion](/class/champion-player-core-2)] [unholy](/trait/unholy)\n\n---\n\nThe presence of goodness sickens you with its saccharine self-righteousness. You can sense the presence of creatures with the [holy](/trait/holy) trait within 120 feet. This functions as a vague sense, similar to humans’ sense of smell. A holy creature using a disguise or otherwise trying to hide its presence attempts a Deception check against your [Perception](/rule/perception-rules-3303) DC to hide its sanctification from you. If the creature succeeds at its Deception check, it is then temporarily immune to your Sense Holiness for 1 day.",
+    "descr": "**Prerequisites**\n[Champion](/class/champion-player-core-2) [unholy](/trait/unholy)\n\n---\n\nThe presence of goodness sickens you with its saccharine self-righteousness. You can sense the presence of creatures with the [holy](/trait/holy) trait within 120 feet. This functions as a vague sense, similar to humans’ sense of smell. A holy creature using a disguise or otherwise trying to hide its presence attempts a [Deception](/rule/deception-skill-player-core) check against your [Perception](/rule/perception-rules-3303) DC to hide its sanctification from you. If the creature succeeds at its Deception check, it is then temporarily immune to your Sense Holiness for 1 day.",
     "data": {
       "level": 8,
       "rarity": "uncommon",
       "traits": [
         "champion"
       ],
-      "prerequisites": "[Champion] unholy",
+      "prerequisites": "Champion unholy",
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Prerequisites**\n[Champion] unholy\n\n---\n\nThe presence of goodness sickens you with its saccharine self-righteousness. You can sense the presence of creatures with the holy trait within 120 feet. This functions as a vague sense, similar to humans’ sense of smell. A holy creature using a disguise or otherwise trying to hide its presence attempts a Deception check against your Perception DC to hide its sanctification from you. If the creature succeeds at its Deception check, it is then temporarily immune to your Sense Holiness for 1 day.",
+      "benefits": "**Prerequisites**\nChampion unholy\n\n---\n\nThe presence of goodness sickens you with its saccharine self-righteousness. You can sense the presence of creatures with the holy trait within 120 feet. This functions as a vague sense, similar to humans’ sense of smell. A holy creature using a disguise or otherwise trying to hide its presence attempts a Deception check against your Perception DC to hide its sanctification from you. If the creature succeeds at its Deception check, it is then temporarily immune to your Sense Holiness for 1 day.",
       "traitLinks": [
         {
           "label": "champion",
@@ -2982,18 +2982,18 @@
     "systemVersion": "1.2.10",
     "name": "Sense Unholiness",
     "slug": "sense-unholiness-divine-mysteries-feat-feat-7521",
-    "descr": "**Archetype** Exorcist (Level 14)\n\n**Prerequisites**\n[[Champion](/class/champion-player-core-2)] [holy](/trait/holy)\n\n---\n\nYou sense the truly wicked as a queasy or foreboding feeling. You can sense the presence of creatures with the [unholy](/trait/unholy) trait within 120 feet. This functions as a vague sense, similar to humans’ sense of smell. An unholy creature using a disguise or otherwise trying to hide its presence attempts a Deception check against your [Perception](/rule/perception-rules-3303) DC to hide its sanctification from you. If the creature succeeds at its Deception check, it is then temporarily immune to your Sense Unholiness for 1 day.",
+    "descr": "**Archetype** Exorcist (Level 14)\n\n**Prerequisites**\n[Champion](/class/champion-player-core-2) [holy](/trait/holy)\n\n---\n\nYou sense the truly wicked as a queasy or foreboding feeling. You can sense the presence of creatures with the [unholy](/trait/unholy) trait within 120 feet. This functions as a vague sense, similar to humans’ sense of smell. An unholy creature using a disguise or otherwise trying to hide its presence attempts a [Deception](/rule/deception-skill-player-core) check against your [Perception](/rule/perception-rules-3303) DC to hide its sanctification from you. If the creature succeeds at its Deception check, it is then temporarily immune to your Sense Unholiness for 1 day.",
     "data": {
       "level": 8,
       "rarity": "common",
       "traits": [
         "champion"
       ],
-      "prerequisites": "[Champion] holy",
+      "prerequisites": "Champion holy",
       "frequency": "",
       "requirements": "",
       "trigger": "",
-      "benefits": "**Archetype** Exorcist (Level 14)\n\n**Prerequisites**\n[Champion] holy\n\n---\n\nYou sense the truly wicked as a queasy or foreboding feeling. You can sense the presence of creatures with the unholy trait within 120 feet. This functions as a vague sense, similar to humans’ sense of smell. An unholy creature using a disguise or otherwise trying to hide its presence attempts a Deception check against your Perception DC to hide its sanctification from you. If the creature succeeds at its Deception check, it is then temporarily immune to your Sense Unholiness for 1 day.",
+      "benefits": "**Archetype** Exorcist (Level 14)\n\n**Prerequisites**\nChampion holy\n\n---\n\nYou sense the truly wicked as a queasy or foreboding feeling. You can sense the presence of creatures with the unholy trait within 120 feet. This functions as a vague sense, similar to humans’ sense of smell. An unholy creature using a disguise or otherwise trying to hide its presence attempts a Deception check against your Perception DC to hide its sanctification from you. If the creature succeeds at its Deception check, it is then temporarily immune to your Sense Unholiness for 1 day.",
       "traitLinks": [
         {
           "label": "champion",
@@ -3040,7 +3040,7 @@
         "divine",
         "sanctified"
       ],
-      "prerequisites": "Mortal Herald Dedication",
+      "prerequisites": "[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528)",
       "frequency": "once per hour",
       "requirements": "",
       "trigger": "",
@@ -3105,7 +3105,7 @@
         "archetype",
         "mythic"
       ],
-      "prerequisites": "Mortal Herald Dedication",
+      "prerequisites": "[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3214,7 +3214,7 @@
         "concentrate",
         "divine"
       ],
-      "prerequisites": "Mortal Herald Dedication",
+      "prerequisites": "[Mortal Herald Dedication](/feat/mortal-herald-dedication-divine-mysteries-feat-feat-7528)",
       "frequency": "",
       "requirements": "",
       "trigger": "An ally takes damage that would bring them to 0 Hit Points.",
@@ -3273,7 +3273,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Battle Harbinger Dedication",
+      "prerequisites": "[Battle Harbinger Dedication](/feat/battle-harbinger-dedication-divine-mysteries-feat-feat-7505)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3321,7 +3321,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Battle Harbinger Dedication",
+      "prerequisites": "[Battle Harbinger Dedication](/feat/battle-harbinger-dedication-divine-mysteries-feat-feat-7505)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -3362,7 +3362,7 @@
     "systemVersion": "1.2.10",
     "name": "Text Decoder",
     "slug": "text-decoder-divine-mysteries-feat-feat-7559",
-    "descr": "**Archetype** Palatine Detective\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n---\n\nThanks to your constant involvement with cryptic texts, you have attained an almost-supernatural ability to decipher complex codes and understand ancient writings. You can always use Occultism or Religion when you [Decipher Writing](/action/decipher-writing-player-core), no matter the subject matter. In addition, you can ignore language constraints when Deciphering Writing, and when you critically fail to Decipher Writing, you get a failure instead.",
+    "descr": "**Archetype** Palatine Detective\n\n**Prerequisites**\n[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)\n\n---\n\nThanks to your constant involvement with cryptic texts, you have attained an almost-supernatural ability to decipher complex codes and understand ancient writings. You can always use [Occultism](/rule/occultism-skill-player-core) or [Religion](/rule/religion-skill-player-core) when you [Decipher Writing](/action/decipher-writing-player-core), no matter the subject matter. In addition, you can ignore language constraints when Deciphering Writing, and when you critically fail to Decipher Writing, you get a failure instead.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -3370,7 +3370,7 @@
         "archetype",
         "skill"
       ],
-      "prerequisites": "Palatine Detective Dedication",
+      "prerequisites": "[Palatine Detective Dedication](/feat/palatine-detective-dedication-divine-mysteries-feat-feat-7557)",
       "frequency": "",
       "requirements": "",
       "trigger": "",

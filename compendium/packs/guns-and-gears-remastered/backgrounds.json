@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "Anti-Tech Activist",
     "slug": "anti-tech-activist-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the Intimidation skill and the Guild Lore skill. You gain the [Group Coercion](/feat/group-coercion-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the [Intimidation](/rule/intimidation-skill-player-core) skill and the Guild Lore skill. You gain the [Group Coercion](/feat/group-coercion-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -37,7 +37,7 @@
     "systemVersion": "1.2.10",
     "name": "Back-Alley Doctor",
     "slug": "back-alley-doctor-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Medicine skill and the Underworld Lore skill. You gain the [Risky Surgery](/feat/risky-surgery-player-core-2) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the [Medicine](/rule/medicine-skill-player-core) skill and the Underworld Lore skill. You gain the [Risky Surgery](/feat/risky-surgery-player-core-2) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -68,7 +68,7 @@
     "systemVersion": "1.2.10",
     "name": "Cannoneer",
     "slug": "cannoneer-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One boost must be to **Dexterity** or **Strength**, and one is a free attribute boost.\n\nYou're trained in the Athletics skill and the Warfare Lore skill. You gain the [Hefty Hauler](/feat/hefty-hauler-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One boost must be to **Dexterity** or **Strength**, and one is a free attribute boost.\n\nYou're trained in the [Athletics](/rule/athletics-skill-player-core) skill and the Warfare Lore skill. You gain the [Hefty Hauler](/feat/hefty-hauler-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -130,7 +130,7 @@
     "systemVersion": "1.2.10",
     "name": "Clockfighter",
     "slug": "clockfighter-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the Crafting skill and the Gladiatorial Lore skill. You gain the [Experienced Professional](/feat/experienced-professional-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the [Crafting](/rule/crafting-skill-player-core) skill and the Gladiatorial Lore skill. You gain the [Experienced Professional](/feat/experienced-professional-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -161,7 +161,7 @@
     "systemVersion": "1.2.10",
     "name": "Clockwork Researcher",
     "slug": "clockwork-researcher-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Intelligence**, and one is a free attribute boost.\n\nYou're trained in the Society skill and the Engineering Lore skill. You gain the [Crafter'S Appraisal](/feat/crafter-s-appraisal-player-core-2) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Intelligence**, and one is a free attribute boost.\n\nYou're trained in the [Society](/rule/society-skill-player-core) skill and the Engineering Lore skill. You gain the [Crafter'S Appraisal](/feat/crafter-s-appraisal-player-core-2) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -192,7 +192,7 @@
     "systemVersion": "1.2.10",
     "name": "Codebreaker",
     "slug": "codebreaker-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Society skill and the Cryptography Lore skill. You gain the [Glean Contents](/feat/glean-contents-player-core-2) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the [Society](/rule/society-skill-player-core) skill and the Cryptography Lore skill. You gain the [Glean Contents](/feat/glean-contents-player-core-2) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -223,7 +223,7 @@
     "systemVersion": "1.2.10",
     "name": "Deputy",
     "slug": "deputy-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Survival skill and the Hunting Lore skill. You gain the [Experienced Tracker](/feat/experienced-tracker-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the [Survival](/rule/survival-skill-player-core) skill and the Hunting Lore skill. You gain the [Experienced Tracker](/feat/experienced-tracker-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -285,7 +285,7 @@
     "systemVersion": "1.2.10",
     "name": "Disciple of the Gear",
     "slug": "disciple-of-the-gear-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Crafting skill and the Lore skill for the deity you worship. You gain the [Quick Repair](/feat/quick-repair-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the [Crafting](/rule/crafting-skill-player-core) skill and the Lore skill for the deity you worship. You gain the [Quick Repair](/feat/quick-repair-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -316,7 +316,7 @@
     "systemVersion": "1.2.10",
     "name": "Driver",
     "slug": "driver-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Strength** or **Dexterity**, and one is a free attribute boost.\n\nYou're trained in the Acrobatics skill and either the Driving Lore or Piloting Lore skill. You gain the [Assurance](/feat/assurance-player-core) skill feat with the chosen lore.",
+    "descr": "Choose two attribute boosts. One must be to **Strength** or **Dexterity**, and one is a free attribute boost.\n\nYou're trained in the [Acrobatics](/rule/acrobatics-skill-player-core) skill and either the Driving Lore or Piloting Lore skill. You gain the [Assurance](/feat/assurance-player-core) skill feat with the chosen lore.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -347,7 +347,7 @@
     "systemVersion": "1.2.10",
     "name": "Farmsteader",
     "slug": "farmsteader-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Survival skill and the Farming Lore skill. You gain the [Forager](/feat/forager-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the [Survival](/rule/survival-skill-player-core) skill and the Farming Lore skill. You gain the [Forager](/feat/forager-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -378,7 +378,7 @@
     "systemVersion": "1.2.10",
     "name": "Fireworks Performer",
     "slug": "fireworks-performer-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the Performance skill and the Fireworks Lore skill. You gain the [Fascinating Performance](/feat/fascinating-performance-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the [Performance](/rule/performance-skill-player-core) skill and the Fireworks Lore skill. You gain the [Fascinating Performance](/feat/fascinating-performance-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -440,7 +440,7 @@
     "systemVersion": "1.2.10",
     "name": "Gunsmith",
     "slug": "gunsmith-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One of these boosts must be to **Intelligence** or **Dexterity**, and one is a free attribute boost.\n\nYou're trained in the Crafting skill and the Engineering Lore skill. You gain the [Quick Repair](/feat/quick-repair-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One of these boosts must be to **Intelligence** or **Dexterity**, and one is a free attribute boost.\n\nYou're trained in the [Crafting](/rule/crafting-skill-player-core) skill and the Engineering Lore skill. You gain the [Quick Repair](/feat/quick-repair-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -471,7 +471,7 @@
     "systemVersion": "1.2.10",
     "name": "Hired Killer",
     "slug": "hired-killer-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One boost must be to **Strength** or **Dexterity**, and one is a free attribute boost.\n\nYou're trained in the Stealth skill and the Underworld Lore skill. You gain the [Terrain Stalker](/feat/terrain-stalker-player-core) skill feat, choosing a terrain appropriate for where you make your kills.",
+    "descr": "Choose two attribute boosts. One boost must be to **Strength** or **Dexterity**, and one is a free attribute boost.\n\nYou're trained in the [Stealth](/rule/stealth-skill-player-core) skill and the Underworld Lore skill. You gain the [Terrain Stalker](/feat/terrain-stalker-player-core) skill feat, choosing a terrain appropriate for where you make your kills.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -502,7 +502,7 @@
     "systemVersion": "1.2.10",
     "name": "Hounded Thief",
     "slug": "hounded-thief-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Thievery skill and the Underworld Lore skill. You gain the [Pickpocket](/feat/pickpocket-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the [Thievery](/rule/thievery-skill-player-core) skill and the Underworld Lore skill. You gain the [Pickpocket](/feat/pickpocket-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -533,7 +533,7 @@
     "systemVersion": "1.2.10",
     "name": "Junk Collector",
     "slug": "junk-collector-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Intelligence**, and one is a free attribute boost.\n\nYou're trained in the Crafting skill and your choice of either the Engineering Lore or Mining Lore skill. You gain the [Crafter'S Appraisal](/feat/crafter-s-appraisal-player-core-2) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Intelligence**, and one is a free attribute boost.\n\nYou're trained in the [Crafting](/rule/crafting-skill-player-core) skill and your choice of either the Engineering Lore or Mining Lore skill. You gain the [Crafter'S Appraisal](/feat/crafter-s-appraisal-player-core-2) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -564,7 +564,7 @@
     "systemVersion": "1.2.10",
     "name": "Junker",
     "slug": "junker-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Strength** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Athletics skill and the Lore skill of the terrain in which you scavenge. You gain the [Hefty Hauler](/feat/hefty-hauler-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Strength** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the [Athletics](/rule/athletics-skill-player-core) skill and the Lore skill of the terrain in which you scavenge. You gain the [Hefty Hauler](/feat/hefty-hauler-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -595,7 +595,7 @@
     "systemVersion": "1.2.10",
     "name": "Mechanic",
     "slug": "mechanic-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Strength** or **Intelligence**, and one is a free attribute boost.\n\nYou're trained in the Crafting skill and the Engineering Lore skill. You gain the [Quick Repair](/feat/quick-repair-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Strength** or **Intelligence**, and one is a free attribute boost.\n\nYou're trained in the [Crafting](/rule/crafting-skill-player-core) skill and the Engineering Lore skill. You gain the [Quick Repair](/feat/quick-repair-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -626,7 +626,7 @@
     "systemVersion": "1.2.10",
     "name": "Mechanical Symbiosis",
     "slug": "mechanical-symbiosis-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Arcana skill and an additional skill in which the clockwork entity is well-versed, determined by the GM. Any time you attempt a skill check for the entity's skill, the GM can offer you a +1 circumstance bonus to the check, as though the entity were Aiding you. If you accept but fail the check, the entity clenches up and you are [Stunned 1](/condition/stunned-player-core) (Stunned 2 on a critical failure).",
+    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the [Arcana](/rule/arcana-skill-player-core) skill and an additional skill in which the clockwork entity is well-versed, determined by the GM. Any time you attempt a skill check for the entity's skill, the GM can offer you a +1 circumstance bonus to the check, as though the entity were [Aiding](/action/aid-player-core) you. If you accept but fail the check, the entity clenches up and you are [Stunned 1](/condition/stunned-player-core) (Stunned 2 on a critical failure).",
     "data": {
       "rarity": "rare",
       "traits": [],
@@ -657,7 +657,7 @@
     "systemVersion": "1.2.10",
     "name": "Medicinal Clocksmith",
     "slug": "medicinal-clocksmith-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Medicine skill and the Engineering Lore skill. You gain the [Risky Surgery](/feat/risky-surgery-player-core-2) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the [Medicine](/rule/medicine-skill-player-core) skill and the Engineering Lore skill. You gain the [Risky Surgery](/feat/risky-surgery-player-core-2) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -688,7 +688,7 @@
     "systemVersion": "1.2.10",
     "name": "Otherworldly Mission",
     "slug": "otherworldly-mission-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Wisdom** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in Religion. Once per adventure, you can ask the voice you believe to be a deity for orders and get some kind of instruction-you never get any kind of explanation, simply a command to go somewhere or do something. Following those commands isn't always safe, but it's usually interesting.",
+    "descr": "Choose two attribute boosts. One must be to **Wisdom** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in [Religion](/rule/religion-skill-player-core). Once per adventure, you can ask the voice you believe to be a deity for orders and get some kind of instruction-you never get any kind of explanation, simply a command to go somewhere or do something. Following those commands isn't always safe, but it's usually interesting.",
     "data": {
       "rarity": "rare",
       "traits": [],
@@ -719,7 +719,7 @@
     "systemVersion": "1.2.10",
     "name": "Press-Ganged (G&G)",
     "slug": "press-ganged-g-g-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Strength** or **Constitution**, and one is a free attribute boost.\n\nYou're trained in the Athletics skill and the Labor Lore skill. You gain the [Armor Assist](/feat/armor-assist-player-core-2) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Strength** or **Constitution**, and one is a free attribute boost.\n\nYou're trained in the [Athletics](/rule/athletics-skill-player-core) skill and the Labor Lore skill. You gain the [Armor Assist](/feat/armor-assist-player-core-2) skill feat.",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -750,7 +750,7 @@
     "systemVersion": "1.2.10",
     "name": "Printer",
     "slug": "printer-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the Society skill and the Scribing Lore skill. You gain the [Multilingual](/feat/multilingual-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the [Society](/rule/society-skill-player-core) skill and the Scribing Lore skill. You gain the [Multilingual](/feat/multilingual-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -781,7 +781,7 @@
     "systemVersion": "1.2.10",
     "name": "Saloon Entertainer",
     "slug": "saloon-entertainer-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Charisma** or **Dexterity**, and one is a free attribute boost.\n\nYou're trained in the Performance skill and a lore skill of your choice. You gain the [Virtuosic Performer](/feat/virtuosic-performer-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Charisma** or **Dexterity**, and one is a free attribute boost.\n\nYou're trained in the [Performance](/rule/performance-skill-player-core) skill and a lore skill of your choice. You gain the [Virtuosic Performer](/feat/virtuosic-performer-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -812,7 +812,7 @@
     "systemVersion": "1.2.10",
     "name": "Saved by Clockwork",
     "slug": "saved-by-clockwork-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Strength** or **Intelligence**, and one is a free attribute boost.\n\nYou're trained in the Crafting skill. Every day you must perform 10 minutes of maintenance and wind up your clockwork parts, or you risk failure of the components, with consequences depending on what you replaced (determined by you and the GM). Your clockwork components allow you to react to danger with alacrity. You gain a +2 circumstance bonus to initiative rolls.",
+    "descr": "Choose two attribute boosts. One must be to **Strength** or **Intelligence**, and one is a free attribute boost.\n\nYou're trained in the [Crafting](/rule/crafting-skill-player-core) skill. Every day you must perform 10 minutes of maintenance and wind up your clockwork parts, or you risk failure of the components, with consequences depending on what you replaced (determined by you and the GM). Your clockwork components allow you to react to danger with alacrity. You gain a +2 circumstance bonus to initiative rolls.",
     "data": {
       "rarity": "rare",
       "traits": [],
@@ -843,7 +843,7 @@
     "systemVersion": "1.2.10",
     "name": "Sheriff",
     "slug": "sheriff-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the Intimidation skill and the Hunting Lore skill. You gain the [Group Coercion](/feat/group-coercion-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the [Intimidation](/rule/intimidation-skill-player-core) skill and the Hunting Lore skill. You gain the [Group Coercion](/feat/group-coercion-player-core) skill feat.",
     "data": {
       "rarity": "uncommon",
       "traits": [],
@@ -874,7 +874,7 @@
     "systemVersion": "1.2.10",
     "name": "Spotter",
     "slug": "spotter-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Stealth skill and the Scouting Lore skill. You gain the [Terrain Stalker](/feat/terrain-stalker-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the [Stealth](/rule/stealth-skill-player-core) skill and the Scouting Lore skill. You gain the [Terrain Stalker](/feat/terrain-stalker-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -905,7 +905,7 @@
     "systemVersion": "1.2.10",
     "name": "Tall Tale",
     "slug": "tall-tale-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in Performance. You gain the [Impressive Performance](/feat/impressive-performance-player-core) skill feat. You can gain the [Leverage Connections](/feat/leverage-connections-player-core-2) skill feat later without being expert in Society or having Courtly Graces-this represents less traditional social connections and more the way that your legend has spread, and you've learned to leverage your legend, with people wanting to meet you and see you for themselves.",
+    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in [Performance](/rule/performance-skill-player-core). You gain the [Impressive Performance](/feat/impressive-performance-player-core) skill feat. You can gain the [Leverage Connections](/feat/leverage-connections-player-core-2) skill feat later without being expert in [Society](/rule/society-skill-player-core) or having [Courtly Graces](/feat/courtly-graces-player-core)-this represents less traditional social connections and more the way that your legend has spread, and you've learned to leverage your legend, with people wanting to meet you and see you for themselves.",
     "data": {
       "rarity": "rare",
       "traits": [],
@@ -936,7 +936,7 @@
     "systemVersion": "1.2.10",
     "name": "Tech-Reliant",
     "slug": "tech-reliant-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Intelligence**, and one is a free attribute boost.\n\nYou're trained in the Crafting skill and the Medicine skill. You gain the [Battle Medicine](/feat/battle-medicine-player-core) skill feat, and a +1 circumstance bonus to saving throws against spells. Healing spells, healing magic items, and magical effects with the [healing](/trait/healing) trait have no effect on you.",
+    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Intelligence**, and one is a free attribute boost.\n\nYou're trained in the [Crafting](/rule/crafting-skill-player-core) skill and the [Medicine](/rule/medicine-skill-player-core) skill. You gain the [Battle Medicine](/feat/battle-medicine-player-core) skill feat, and a +1 circumstance bonus to saving throws against spells. Healing spells, healing magic items, and magical effects with the [healing](/trait/healing) trait have no effect on you.",
     "data": {
       "rarity": "rare",
       "traits": [],
@@ -967,7 +967,7 @@
     "systemVersion": "1.2.10",
     "name": "Toymaker",
     "slug": "toymaker-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the Crafting skill and the Mercantile Lore skill. You gain the [Specialty Crafting](/feat/specialty-crafting-player-core) skill feat, choosing Artistry, Blacksmithing, Glassmaking, Leatherworking, Tailoring, or Woodworking as your specialty.",
+    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the [Crafting](/rule/crafting-skill-player-core) skill and the Mercantile Lore skill. You gain the [Specialty Crafting](/feat/specialty-crafting-player-core) skill feat, choosing Artistry, Blacksmithing, Glassmaking, Leatherworking, Tailoring, or Woodworking as your specialty.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -998,7 +998,7 @@
     "systemVersion": "1.2.10",
     "name": "Undertaker",
     "slug": "undertaker-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Medicine skill and a Lore skill specializing in one local type of undead. You gain the [Forensic Acumen](/feat/forensic-acumen-player-core-2) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the [Medicine](/rule/medicine-skill-player-core) skill and a Lore skill specializing in one local type of [undead](/trait/undead). You gain the [Forensic Acumen](/feat/forensic-acumen-player-core-2) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1029,7 +1029,7 @@
     "systemVersion": "1.2.10",
     "name": "Wandering Preacher",
     "slug": "wandering-preacher-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One boost must be to **Constitution** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Religion skill and a Lore skill associated with the deity you preach for. You gain the [Pilgrim'S Token](/feat/pilgrim-s-token-player-core-2) skill feat.",
+    "descr": "Choose two attribute boosts. One boost must be to **Constitution** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the [Religion](/rule/religion-skill-player-core) skill and a Lore skill associated with the deity you preach for. You gain the [Pilgrim'S Token](/feat/pilgrim-s-token-player-core-2) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1060,7 +1060,7 @@
     "systemVersion": "1.2.10",
     "name": "Wished Alive",
     "slug": "wished-alive-guns-and-gears-remastered",
-    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the Diplomacy skill. Once per day, you can fervently wish for something you could work towards achieving as a single action which has the [concentrate](/trait/concentrate) trait. If you do, you gain a +2 circumstance bonus on the first skill check you attempt before the end of your turn to fulfill that wish.",
+    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the [Diplomacy](/rule/diplomacy-skill-player-core) skill. Once per day, you can fervently wish for something you could work towards achieving as a single action which has the [concentrate](/trait/concentrate) trait. If you do, you gain a +2 circumstance bonus on the first skill check you attempt before the end of your turn to fulfill that wish.",
     "data": {
       "rarity": "rare",
       "traits": [],

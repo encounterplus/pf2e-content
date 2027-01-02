@@ -31,8 +31,16 @@
       ],
       "abilities": [
         {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Choose a number of additional languages equal to your Intelligence modifier (minimum 0). Choose from the [common languages](/rule/languages-rules-2080), or any other languages to which you have access."
+        },
+        {
           "name": "Big Sharp Teeth",
-          "text": "Your mouth bristles with razor-sharp teeth. You gain a jaws unarmed attack that deals 1d4 piercing damage. Your jaws are in the brawling group and have the finesse and [unarmed](/trait/unarmed) traits."
+          "text": "Your mouth bristles with razor-sharp teeth. You gain a jaws unarmed attack that deals 1d4 piercing damage. Your jaws are in the brawling group and have the [finesse](/trait/finesse) and [unarmed](/trait/unarmed) traits."
         },
         {
           "name": "Darkvision",
@@ -40,7 +48,7 @@
         },
         {
           "name": "Wings",
-          "text": "Your wings might not be as strong as other dragonets’, but can still prevent you from uncontrolled falls. You take no damage from falling, regardless of the distance you fall."
+          "text": "Your wings might not be as strong as other dragonets’, but can still prevent you from uncontrolled falls. You take no [damage from falling](/rule/falling-rules-2352), regardless of the distance you fall."
         }
       ],
       "summary": "",

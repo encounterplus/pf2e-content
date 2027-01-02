@@ -341,7 +341,7 @@
     "systemVersion": "1.2.10",
     "name": "(Special Forces Bond) Shield Wall",
     "slug": "special-forces-bond-shield-wall-battlecry",
-    "descr": "**Prerequisites** Shield Block\n\n**Requirements** You're wielding a shield.\n\nYou've equipped your troop with shields, and they raise them at your command. You Raise your Shield, and both you and your troop gain a +2 circumstance bonus to AC and Reflex saves until the start of your next turn.",
+    "descr": "**Cost** Single Action\n\n**Prerequisites** Shield Block\n\n**Requirements** You're wielding a shield.\n\nYou've equipped your troop with shields, and they raise them at your command. You Raise your Shield, and both you and your troop gain a +2 circumstance bonus to AC and Reflex saves until the start of your next turn.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -467,7 +467,7 @@
     "systemVersion": "1.2.10",
     "name": "(Special Forces) Inescapable Onslaught",
     "slug": "special-forces-inescapable-onslaught-battlecry",
-    "descr": "**Trigger** A creature adjacent to the troop uses a move action that would cause it to no longer be adjacent\n\n**Effect** The troop uses the 2-action version of one of its offensive abilities that has an emanation, but only the triggering creature is affected. In addition, if the creature critically fails its saving throw, the move action is disrupted. If the offensive ability could be used only once per round, this reaction ignores that limit.",
+    "descr": "**Cost** Reaction\n\n**Trigger** A creature adjacent to the troop uses a move action that would cause it to no longer be adjacent\n\n**Effect** The troop uses the 2-action version of one of its offensive abilities that has an emanation, but only the triggering creature is affected. In addition, if the creature critically fails its saving throw, the move action is disrupted. If the offensive ability could be used only once per round, this reaction ignores that limit.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -503,7 +503,7 @@
     "systemVersion": "1.2.10",
     "name": "Alley-Oop",
     "slug": "alley-oop-battlecry",
-    "descr": "Your team excels at sharing resources and delivering them exactly where they need to be. Signal a squadmate within the aura of your banner who is holding or wearing a consumable that can be activated as a single action. That squadmate can toss their consumable to any other squadmate within the aura of your banner as a free action, and the receiving squadmate can catch and activate the consumable as a reaction. If the receiving squadmate chooses not to catch the consumable or if they don't have a free hand to catch it with, it lands on the ground in their space.\n\n**Special** If the consumable is a piece of activated ammunition and the receiving squadmate is wielding a compatible weapon that takes 1 or fewer actions to reload, they can load the ammunition into their weapon as part of the reaction used to catch and activate it. The ammunition remains activated until the end of their next turn.",
+    "descr": "**Cost** Single Action\n\nYour team excels at sharing resources and delivering them exactly where they need to be. Signal a squadmate within the aura of your banner who is holding or wearing a [consumable](/trait/consumable) that can be activated as a single action. That squadmate can toss their consumable to any other squadmate within the aura of your banner as a free action, and the receiving squadmate can catch and activate the consumable as a reaction. If the receiving squadmate chooses not to catch the consumable or if they don't have a free hand to catch it with, it lands on the ground in their space.\n\n**Special** If the consumable is a piece of activated ammunition and the receiving squadmate is wielding a compatible weapon that takes 1 or fewer actions to reload, they can load the ammunition into their weapon as part of the reaction used to catch and activate it. The ammunition remains activated until the end of their next turn.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -553,7 +553,7 @@
     "systemVersion": "1.2.10",
     "name": "Bloody Guillotine",
     "slug": "bloody-guillotine-battlecry",
-    "descr": "**Frequency** once per day\n\nYour squad performs a brutal combination attack that levels an enemy and attempts to put them down permanently. Choose and signal up to three squadmates within the aura of your commander's banner. Each squadmate can Stride up to half their Speed directly toward a single enemy you designate as a free action. Any who end their movement adjacent to the designated target can attempt to [Trip](/action/trip-player-core) or Strike it as a reaction.\n\nThe first time a [Prone](/condition/prone-player-core) enemy is successfully dealt damage by a Strike from this tactic, they must immediately attempt a Fortitude save against your class DC or die; this is a death and incapacitation effect. All enemies who witness a creature slain by Bloody Guillotine must succeed at a Will save against your class DC or become [Sickened 1](/condition/sickened-player-core) for 1 round (Sickened 2 for 1 round on a critical failure); this is an emotion and mental effect.",
+    "descr": "**Cost** Two Actions\n\n**Frequency** once per day\n\nYour squad performs a brutal combination attack that levels an enemy and attempts to put them down permanently. Choose and signal up to three squadmates within the aura of your commander's banner. Each squadmate can [Stride](/action/stride-player-core) up to half their Speed directly toward a single enemy you designate as a free action. Any who end their movement adjacent to the designated target can attempt to [Trip](/action/trip-player-core) or [Strike](/action/strike-player-core) it as a reaction.\n\nThe first time a [Prone](/condition/prone-player-core) enemy is successfully dealt damage by a Strike from this tactic, they must immediately attempt a Fortitude save against your class DC or die; this is a [death](/trait/death) and [incapacitation](/trait/incapacitation) effect. All enemies who witness a creature slain by Bloody Guillotine must succeed at a Will save against your class DC or become [Sickened 1](/condition/sickened-player-core) for 1 round (Sickened 2 for 1 round on a critical failure); this is an [emotion](/trait/emotion) and [mental](/trait/mental) effect.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -603,7 +603,7 @@
     "systemVersion": "1.2.10",
     "name": "Buckle-Cut Blitz",
     "slug": "buckle-cut-blitz-battlecry",
-    "descr": "Your squad dashes past enemies, slicing their boot laces and breaking their belt buckles. Signal up to two squadmates within the aura of your commander's banner; these squadmates can Stride up to their Speed as a reaction. Each enemy they are adjacent to at any point during this movement must attempt a Reflex save against your class DC or become [Clumsy 1](/condition/clumsy-player-core) for 1 round (Clumsy 2 on a critical failure).",
+    "descr": "**Cost** Two Actions\n\nYour squad dashes past enemies, slicing their boot laces and breaking their belt buckles. Signal up to two squadmates within the aura of your commander's banner; these squadmates can [Stride](/action/stride-player-core) up to their Speed as a reaction. Each enemy they are adjacent to at any point during this movement must attempt a Reflex save against your class DC or become [Clumsy 1](/condition/clumsy-player-core) for 1 round (Clumsy 2 on a critical failure).",
     "data": {
       "rarity": "common",
       "traits": [
@@ -702,7 +702,7 @@
     "systemVersion": "1.2.10",
     "name": "Coordinating Maneuvers",
     "slug": "coordinating-maneuvers-battlecry",
-    "descr": "Your team works to slip enemies into a disadvantageous position. Signal one squadmate within the aura of your banner; that squadmate can immediately Step as a free action. If they end this movement next to an opponent, they can attempt to [Reposition](/action/reposition-player-core) that target as a reaction.",
+    "descr": "**Cost** Single Action\n\nYour team works to slip enemies into a disadvantageous position. Signal one squadmate within the aura of your banner; that squadmate can immediately [Step](/action/step-player-core) as a free action. If they end this movement next to an opponent, they can attempt to [Reposition](/action/reposition-player-core) that target as a reaction.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -758,7 +758,7 @@
     "systemVersion": "1.2.10",
     "name": "Crescent Spray",
     "slug": "crescent-spray-battlecry",
-    "descr": "**Requirements** You are wielding a crescent cross\n\n**Effects** You Strike up to three times with the ranged version of your crescent cross. If it is currently in its melee configuration, you can swap it to its ranged configuration as a free action before attempting these Strikes. You must have a bolt already chambered for each Strike and can Interact to swap to a different capacity chamber as a free action between each Strike. Each attack counts toward your multiple attack penalty, but you do not increase your penalty until you have made all your attacks.",
+    "descr": "**Cost** Two Actions\n\n**Requirements** You are wielding a crescent cross\n\n**Effects** You Strike up to three times with the ranged version of your crescent cross. If it is currently in its melee configuration, you can swap it to its ranged configuration as a free action before attempting these Strikes. You must have a bolt already chambered for each Strike and can Interact to swap to a different capacity chamber as a free action between each Strike. Each attack counts toward your [multiple attack penalty](/rule/multiple-attack-penalty-rules-2289), but you do not increase your penalty until you have made all your attacks.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -802,7 +802,7 @@
     "systemVersion": "1.2.10",
     "name": "Cry Havoc!",
     "slug": "cry-havoc-battlecry",
-    "descr": "**Frequency** once per day\n\nYour squad rallies with a resounding clangor that drowns out all other sounds of war. Choose an enemy you are observing and signal all squadmates within the aura of your commander's banner. All squadmates can Stride up to twice their Speed directly toward the target as a reaction, yelling and trampling. When any squadmate enters a square adjacent to any enemy, that enemy must attempt a basic Fortitude save against your class DC or take 2d6 bludgeoning damage and 2d6 sonic damage damage, plus an additional 2d6 bludgeoning and 2d6 sonic damage for every squadmate participating in Cry Havoc! (enemies who critically fail are [Deafened](/condition/deafened-player-core) for 1 round). Regardless of the outcome, the enemy is then temporarily immune to any further damage from Cry Havoc! for 24 hours.\n\nSquadmates can use Cry Havoc! while Burrowing, Climbing, Flying, or Swimming instead of Striding if they have the corresponding movement type.",
+    "descr": "**Cost** Three Actions\n\n**Frequency** once per day\n\nYour squad rallies with a resounding clangor that drowns out all other sounds of war. Choose an enemy you are observing and signal all squadmates within the aura of your commander's banner. All squadmates can [Stride](/action/stride-player-core) up to twice their Speed directly toward the target as a reaction, yelling and trampling. When any squadmate enters a square adjacent to any enemy, that enemy must attempt a basic Fortitude save against your class DC or take 2d6 bludgeoning damage and 2d6 sonic damage damage, plus an additional 2d6 bludgeoning and 2d6 sonic damage for every squadmate participating in Cry Havoc! (enemies who critically fail are [Deafened](/condition/deafened-player-core) for 1 round). Regardless of the outcome, the enemy is then temporarily immune to any further damage from Cry Havoc! for 24 hours.\n\nSquadmates can use Cry Havoc! while [Burrowing](/action/burrow-player-core), [Climbing](/action/climb-player-core), [Flying](/action/fly-player-core), or [Swimming](/action/swim-player-core) instead of Striding if they have the corresponding movement type.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -858,7 +858,7 @@
     "systemVersion": "1.2.10",
     "name": "Defensive Retreat",
     "slug": "defensive-retreat-battlecry",
-    "descr": "You call for a careful retreat. Signal all squadmates within the aura of your banner; each can immediately Step up to three times as a free action. Each Step must take them farther away from at least one [hostile](/condition/hostile-player-core) creature they are observing and can only take them closer to a hostile creature if doing so is the only way for them to move toward safety (such as if they're surrounded).",
+    "descr": "**Cost** Two Actions\n\nYou call for a careful retreat. Signal all squadmates within the aura of your banner; each can immediately [Step](/action/step-player-core) up to three times as a free action. Each Step must take them farther away from at least one [hostile](/condition/hostile-player-core) creature they are observing and can only take them closer to a hostile creature if doing so is the only way for them to move toward safety (such as if they're surrounded).",
     "data": {
       "rarity": "common",
       "traits": [
@@ -914,7 +914,7 @@
     "systemVersion": "1.2.10",
     "name": "Demoralizing Charge",
     "slug": "demoralizing-charge-battlecry",
-    "descr": "Your team's coordinated assault strikes fear into your enemies' hearts. Signal up to two squadmates within the aura of your commander's banner; as a free action, those squadmates can immediately Stride toward an enemy they are observing.\n\nIf they end this movement adjacent to an enemy, they can attempt to Strike that enemy as a reaction. For each of these Strikes that are successful, the target enemy must succeed at a Will save against your class DC or become [Frightened 1](/condition/frightened-player-core) (Frightened 2 on a critical failure); this is an emotion, fear, and mental effect.\n\nIf both Strikes target the same enemy, that enemy attempts the save only once after the final attack and takes a –1 circumstance penalty to their Will save to resist this effect (this penalty increases to –2 if both Strikes are successful or to –3 if both Strikes are successful and either is a critical hit.)",
+    "descr": "**Cost** Two Actions\n\nYour team's coordinated assault strikes fear into your enemies' hearts. Signal up to two squadmates within the aura of your commander's banner; as a free action, those squadmates can immediately [Stride](/action/stride-player-core) toward an enemy they are observing.\n\nIf they end this movement adjacent to an enemy, they can attempt to [Strike](/action/strike-player-core) that enemy as a reaction. For each of these Strikes that are successful, the target enemy must succeed at a Will save against your class DC or become [Frightened 1](/condition/frightened-player-core) (Frightened 2 on a critical failure); this is an [emotion](/trait/emotion), [fear](/trait/fear), and [mental](/trait/mental) effect.\n\nIf both Strikes target the same enemy, that enemy attempts the save only once after the final attack and takes a –1 circumstance penalty to their Will save to resist this effect (this penalty increases to –2 if both Strikes are successful or to –3 if both Strikes are successful and either is a critical hit.)",
     "data": {
       "rarity": "common",
       "traits": [
@@ -970,7 +970,7 @@
     "systemVersion": "1.2.10",
     "name": "Direct Follower",
     "slug": "direct-follower-battlecry",
-    "descr": "You issue an order to your follower, granting them 2 actions. This action has the auditory or [visual](/trait/visual) trait depending on the method of communication used, but it must have one or the other. You can Direct your Follower to perform any of the following basic actions: [Crawl](/action/crawl-player-core), Drop Prone, [Escape](/action/escape-player-core), Interact, [Leap](/action/leap-player-core), Release, [Seek](/action/seek-player-core), [Sense Motive](/action/sense-motive-player-core), Stand, Step, Stride, and Strike. They can only use the Strikes listed in their stat blocks. Followers that gain a burrow Speed or fly Speed can use Burrow or Fly, respectively. You can also direct your follower to use skill actions for which they meet the prerequisites. Finally, you can direct the follower to perform any actions listed in their stat block. Unlike an animal companion's support actions, these special actions don't impose restrictions on the other actions a follower can use on this turn.",
+    "descr": "**Cost** Single Action\n\nYou issue an order to your follower, granting them 2 actions. This action has the [auditory](/trait/auditory) or [visual](/trait/visual) trait depending on the method of communication used, but it must have one or the other. You can Direct your Follower to perform any of the following [basic actions](/rule/basic-actions-rules-2343): [Crawl](/action/crawl-player-core), [Drop Prone](/action/drop-prone-player-core), [Escape](/action/escape-player-core), [Interact](/action/interact-player-core), [Leap](/action/leap-player-core), [Release](/action/release-player-core), [Seek](/action/seek-player-core), [Sense Motive](/action/sense-motive-player-core), [Stand](/action/stand-player-core), [Step](/action/step-player-core), [Stride](/action/stride-player-core), and [Strike](/action/strike-player-core). They can only use the Strikes listed in their stat blocks. Followers that gain a burrow Speed or fly Speed can use [Burrow](/action/burrow-player-core) or [Fly](/action/fly-player-core), respectively. You can also direct your follower to use [skill actions](/rule/skill-actions-rules-2136) for which they meet the prerequisites. Finally, you can direct the follower to perform any actions listed in their stat block. Unlike an animal companion's support actions, these special actions don't impose restrictions on the other actions a follower can use on this turn.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1014,7 +1014,7 @@
     "systemVersion": "1.2.10",
     "name": "Double Team",
     "slug": "double-team-battlecry",
-    "descr": "Your team works together to set an enemy up for a vicious attack. Signal one squadmate who has an opponent within their reach. That ally can [Shove](/action/shove-player-core) or [Reposition](/action/reposition-player-core) an opponent as a free action. If their maneuver is successful and the target ends their movement adjacent to a different squadmate, the second squadmate can attempt a melee Strike against that target as a reaction.",
+    "descr": "**Cost** Two Actions\n\nYour team works together to set an enemy up for a vicious attack. Signal one squadmate who has an opponent within their reach. That ally can [Shove](/action/shove-player-core) or [Reposition](/action/reposition-player-core) an opponent as a free action. If their maneuver is successful and the target ends their movement adjacent to a different squadmate, the second squadmate can attempt a melee Strike against that target as a reaction.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1064,7 +1064,7 @@
     "systemVersion": "1.2.10",
     "name": "End It!",
     "slug": "end-it-battlecry",
-    "descr": "**Requirements** You and your allies currently outnumber enemies on the battlefield, and you or a squadmate have reduced an enemy to 0 Hit Points since the start of your last turn.\n\nAt your proclamation that victory is already at hand, your allies march forward with an authoritative stomp, scattering your enemies in terror. Signal all squadmates within the aura of your banner; you and each ally can Step as a free action directly toward a [hostile](/condition/hostile-player-core) creature. Any hostile creatures within 10 feet of a squadmate after this movement must attempt a Will save against your class DC; on a failure they become [Fleeing](/condition/fleeing-player-core) for 1 round, and on a critical failure they become fleeing for 1 round and [Frightened 2](/condition/frightened-player-core). This is an emotion, fear, and mental effect.",
+    "descr": "**Cost** Two Actions\n\n**Requirements** You and your allies currently outnumber enemies on the battlefield, and you or a squadmate have reduced an enemy to 0 Hit Points since the start of your last turn.\n\nAt your proclamation that victory is already at hand, your allies march forward with an authoritative stomp, scattering your enemies in terror. Signal all squadmates within the aura of your banner; you and each ally can [Step](/action/step-player-core) as a free action directly toward a [hostile](/condition/hostile-player-core) creature. Any hostile creatures within 10 feet of a squadmate after this movement must attempt a Will save against your class DC; on a failure they become [Fleeing](/condition/fleeing-player-core) for 1 round, and on a critical failure they become fleeing for 1 round and [Frightened 2](/condition/frightened-player-core). This is an [emotion](/trait/emotion), [fear](/trait/fear), and [mental](/trait/mental) effect.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1126,7 +1126,7 @@
     "systemVersion": "1.2.10",
     "name": "Engineer's Efficiency",
     "slug": "engineer-s-efficiency-battlecry",
-    "descr": "**Frequency** once per turn\n\n**Requirements** You are adjacent to your light mortar\n\n**Effect** You Aim your light mortar and then either Load or Launch it.",
+    "descr": "**Cost** Single Action\n\n**Frequency** once per turn\n\n**Requirements** You are adjacent to your light mortar\n\n**Effect** You Aim your light mortar and then either Load or Launch it.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1162,7 +1162,7 @@
     "systemVersion": "1.2.10",
     "name": "Executioner's Volley",
     "slug": "executioner-s-volley-battlecry",
-    "descr": "**Frequency** once per day\n\nYou command your squadmates to act as a lethal firing squad. You and each squadmate within the aura of your commander's banner can attempt a ranged Strike as a reaction against a single target you choose; combine the damage from all attacks for the purpose of resistances and weaknesses. If the designated target is a living creature, these attacks gain the [death](/trait/death) trait. If the designated target dies as a result of this tactic, all other enemies within the affected area of your commander's banner must succeed at a Will save against your class DC or be [Frightened 2](/condition/frightened-player-core); this is an emotion, fear, and mental effect.\n\n**Special** If one of your squadmates knows or has prepared a cantrip with a range of 30 feet or more that deals damage and requires 2 or fewer actions to cast, they can cast it targeting the designated enemy instead of taking the other actions normally granted by this tactic, gaining all other listed benefits.",
+    "descr": "**Cost** Two Actions\n\n**Frequency** once per day\n\nYou command your squadmates to act as a lethal firing squad. You and each squadmate within the aura of your commander's banner can attempt a ranged Strike as a reaction against a single target you choose; combine the damage from all attacks for the purpose of resistances and weaknesses. If the designated target is a living creature, these attacks gain the [death](/trait/death) trait. If the designated target dies as a result of this tactic, all other enemies within the affected area of your commander's banner must succeed at a Will save against your class DC or be [Frightened 2](/condition/frightened-player-core); this is an [emotion](/trait/emotion), [fear](/trait/fear), and [mental](/trait/mental) effect.\n\n**Special** If one of your squadmates knows or has prepared a cantrip with a range of 30 feet or more that deals damage and requires 2 or fewer actions to cast, they can cast it targeting the designated enemy instead of taking the other actions normally granted by this tactic, gaining all other listed benefits.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1212,7 +1212,7 @@
     "systemVersion": "1.2.10",
     "name": "Gather to Me!",
     "slug": "gather-to-me-battlecry",
-    "descr": "You signal your team to move into position together. Signal all squadmates; each can immediately Stride as a reaction, though each must end their movement inside your banner's aura, or as close to your banner's aura as their movement Speed allows.\n\nSquadmates can use Gather to Me! while Burrowing, Climbing, Flying, or Swimming instead of Striding if they have the corresponding movement type.",
+    "descr": "**Cost** Single Action\n\nYou signal your team to move into position together. Signal all squadmates; each can immediately Stride as a reaction, though each must end their movement inside your banner's aura, or as close to your banner's aura as their movement Speed allows.\n\nSquadmates can use Gather to Me! while [Burrowing](/action/burrow-player-core), [Climbing](/action/climb-player-core), [Flying](/action/fly-player-core), or [Swimming](/action/swim-player-core) instead of Striding if they have the corresponding movement type.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1262,7 +1262,7 @@
     "systemVersion": "1.2.10",
     "name": "Guerrilla Assault",
     "slug": "guerrilla-assault-battlecry",
-    "descr": "**Frequency** once per round\n\n**Effect** You Interact to reload a sling or blowgun and then Strike. If the Strike is successful and you were undetected or unnoticed by the target when you made the attack, you are now [Hidden](/condition/hidden-player-core) from the target after the attack, as they cannot tell where the attack came from.",
+    "descr": "**Cost** Single Action\n\n**Frequency** once per round\n\n**Effect** You Interact to reload a sling or blowgun and then Strike. If the Strike is successful and you were undetected or unnoticed by the target when you made the attack, you are now [Hidden](/condition/hidden-player-core) from the target after the attack, as they cannot tell where the attack came from.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1298,7 +1298,7 @@
     "systemVersion": "1.2.10",
     "name": "Haunting Visage",
     "slug": "haunting-visage-battlecry",
-    "descr": "**Requirements** Your eidolon is condensed.\n\nYour eidolon suddenly shifts itself into a terrifying shape of its choosing, rather than a simple mound, by closely controlling the positioning of its component bodies. The eidolon attempts to Demoralize a creature within 15 feet; this Demoralize attempt loses the [auditory](/trait/auditory) trait, gains the [visual](/trait/visual) trait, and the eidolon doesn't take a –4 circumstance penalty to the check if they don't share a language with their target. On a success or critical success, the target is additionally [Off Guard](/condition/off-guard-player-core) for 1 round.",
+    "descr": "**Cost** Single Action\n\n**Requirements** Your eidolon is condensed.\n\nYour eidolon suddenly shifts itself into a terrifying shape of its choosing, rather than a simple mound, by closely controlling the positioning of its component bodies. The eidolon attempts to [Demoralize](/action/demoralize-player-core) a creature within 15 feet; this Demoralize attempt loses the [auditory](/trait/auditory) trait, gains the [visual](/trait/visual) trait, and the eidolon doesn't take a –4 circumstance penalty to the check if they don't share a language with their target. On a success or critical success, the target is additionally [Off Guard](/condition/off-guard-player-core) for 1 round.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1360,7 +1360,7 @@
     "systemVersion": "1.2.10",
     "name": "Infiltrator's Draw",
     "slug": "infiltrator-s-draw-battlecry",
-    "descr": "**Frequency** once per round\n\n**Effect** You Interact to draw a gauntlet bow, hand crossbow, or repeating hand crossbow, then Strike with it. Alternatively, you can Strike with a loaded hand crossbow or repeating hand crossbow you're already holding and then Interact to stow it.",
+    "descr": "**Cost** Single Action\n\n**Frequency** once per round\n\n**Effect** You Interact to draw a [gauntlet bow](/item/gauntlet-bow-battlecry), [hand crossbow](/item/hand-crossbow-player-core), or [repeating hand crossbow](/item/repeating-hand-crossbow-battlecry), then Strike with it. Alternatively, you can Strike with a loaded hand crossbow or repeating hand crossbow you're already holding and then Interact to stow it.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1396,7 +1396,7 @@
     "systemVersion": "1.2.10",
     "name": "Insta-Ballista",
     "slug": "insta-ballista-battlecry",
-    "descr": "**Frequency** once per day\n\nYour squad quickly assembles a special impromptu ballista and fires it to lethal effect. Signal all squadmates you previously chose to participate in this tactic (see Special); these squadmates must be within the aura of your commander's banner. They can all Stride as a free action to assemble into a close formation; as long as all the chosen squadmates end their movement no more than 10 feet away from any of the other chosen squadmates. They quickly assemble an impromptu ballista and fire it at an enemy of your choice within 200 feet.\n\nThis is a ranged Strike using your proficiency bonus with martial weapons and gets an item bonus to the attack roll you make with it equal to the number of assisting squadmates (maximum +4). It deals 10d12 piercing damage. Once the attack is completed, the pieces of the impromptu ballista fall apart.\n\n**Special** You must choose all squadmates who will participate in this tactic at the time you prepare it. Those squadmates must carry the pieces of your impromptu ballista, which can be made out of easily scavenged materials; these pieces are 8 Bulk in total and can be divided in 1 Bulk increments among any number of the chosen squadmates.",
+    "descr": "**Cost** Two Actions\n\n**Frequency** once per day\n\nYour squad quickly assembles a special impromptu ballista and fires it to lethal effect. Signal all squadmates you previously chose to participate in this tactic (see Special); these squadmates must be within the aura of your commander's banner. They can all Stride as a free action to assemble into a close formation; as long as all the chosen squadmates end their movement no more than 10 feet away from any of the other chosen squadmates. They quickly assemble an impromptu ballista and fire it at an enemy of your choice within 200 feet.\n\nThis is a ranged Strike using your proficiency bonus with martial weapons and gets an item bonus to the attack roll you make with it equal to the number of assisting squadmates (maximum +4). It deals 10d12 piercing damage. Once the attack is completed, the pieces of the impromptu ballista fall apart.\n\n**Special** You must choose all squadmates who will participate in this tactic at the time you prepare it. Those squadmates must carry the pieces of your impromptu ballista, which can be made out of easily scavenged materials; these pieces are 8 Bulk in total and can be divided in 1 Bulk increments among any number of the chosen squadmates.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1452,7 +1452,7 @@
     "systemVersion": "1.2.10",
     "name": "Intercept Attack",
     "slug": "intercept-attack-battlecry",
-    "descr": "**Trigger** An ally within 10 feet of you takes physical damage.\n\nYou fling yourself in the way of oncoming harm to protect an ally. You can Step, but you must end your movement adjacent to the triggering ally. You take the damage instead of the triggering ally. Apply your own immunities, weaknesses, and resistances to the damage, not the ally's.\n\n**Special** You can extend this ability to an ally within 15 feet of you if the damage comes from your taunted enemy. If this ally is farther than you can Step to reach, you can Stride instead of Stepping; you still must end the movement adjacent to your ally.",
+    "descr": "**Cost** Reaction\n\n**Trigger** An ally within 10 feet of you takes physical damage.\n\nYou fling yourself in the way of oncoming harm to protect an ally. You can [Step](/action/step-player-core), but you must end your movement adjacent to the triggering ally. You take the damage instead of the triggering ally. Apply your own immunities, weaknesses, and resistances to the damage, not the ally's.\n\n**Special** You can extend this ability to an ally within 15 feet of you if the damage comes from your taunted enemy. If this ally is farther than you can Step to reach, you can [Stride](/action/stride-player-core) instead of Stepping; you still must end the movement adjacent to your ally.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1496,7 +1496,7 @@
     "systemVersion": "1.2.10",
     "name": "Mirrored Wall",
     "slug": "mirrored-wall-battlecry",
-    "descr": "**Frequency** once per 10 minutes\n\n**Requirements** At least one of your squadmates is in bright light or has a focused light source available, such as a bull's-eye lantern.\n\nYour squadmates have polished their shields to a reflective sheen and now position them to reflect a blinding light into your enemy's eyes. All of your squadmates can Raise a Shield or cast [Shield](/spell/shield-player-core) as a reaction.\n\nThen, signal a squadmate within the aura of your commander's banner who currently has a shield raised (including spellcasting allies with an active casting of the *shield* cantrip), and choose an enemy within 60 feet. The formation bounces light off the raised shield and into the enemy's eyes; the target must succeed at a Fortitude saving throw against your class DC or become [Blinded](/condition/blinded-player-core) for 1 round (on a critical failure, the creature remains [Dazzled](/condition/dazzled-player-core) for 3 rounds after the blindness ends).\n\nYou can signal additional allies with raised shields to participate in this tactic; the target takes a circumstance penalty on this save equal to the number of additional participating squadmates (to a maximum –4 circumstance penalty to the target's save).",
+    "descr": "**Cost** Two Actions\n\n**Frequency** once per 10 minutes\n\n**Requirements** At least one of your squadmates is in [bright light](/rule/bright-light-rules-2402) or has a focused light source available, such as a bull's-eye lantern.\n\nYour squadmates have polished their shields to a reflective sheen and now position them to reflect a blinding light into your enemy's eyes. All of your squadmates can [Raise a Shield](/action/raise-a-shield-player-core) or cast [Shield](/spell/shield-player-core) as a reaction.\n\nThen, signal a squadmate within the aura of your commander's banner who currently has a shield raised (including spellcasting allies with an active casting of the *shield* cantrip), and choose an enemy within 60 feet. The formation bounces light off the raised shield and into the enemy's eyes; the target must succeed at a Fortitude saving throw against your class DC or become [Blinded](/condition/blinded-player-core) for 1 round (on a critical failure, the creature remains [Dazzled](/condition/dazzled-player-core) for 3 rounds after the blindness ends).\n\nYou can signal additional allies with raised shields to participate in this tactic; the target takes a circumstance penalty on this save equal to the number of additional participating squadmates (to a maximum –4 circumstance penalty to the target's save).",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1552,7 +1552,7 @@
     "systemVersion": "1.2.10",
     "name": "Mobbing Assault",
     "slug": "mobbing-assault-battlecry",
-    "descr": "**Requirements** Your horde has been raised\n\n**Effect** Each enemy in a 5-foot emanation around your horde takes 2d6 bludgeoning damage (if your horde is zombies) or 2d6 slashing damage (if your horde is skeletons) with a basic Reflex save against your spell DC. At 10th level and every 4 levels thereafter, the damage increases by 2d6.",
+    "descr": "**Cost** Single Action\n\n**Requirements** Your horde has been raised\n\n**Effect** Each enemy in a 5-foot emanation around your horde takes 2d6 bludgeoning damage (if your horde is zombies) or 2d6 slashing damage (if your horde is skeletons) with a basic Reflex save against your spell DC. At 10th level and every 4 levels thereafter, the damage increases by 2d6.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1596,7 +1596,7 @@
     "systemVersion": "1.2.10",
     "name": "Mountaineering Training",
     "slug": "mountaineering-training-battlecry",
-    "descr": "Your instructions make it easier for you and your allies to scale dangerous surfaces. Signal all squadmates; until the end of your next turn, you and each ally gain a climb Speed of 20 feet.\n\nEffect: Mountaineering Training\n\n**Special** If you have this tactic prepared, you can use Warfare Lore in place of Athletics for checks you make to Climb.",
+    "descr": "**Cost** Single Action\n\nYour instructions make it easier for you and your allies to scale dangerous surfaces. Signal all squadmates; until the end of your next turn, you and each ally gain a [climb Speed](/rule/climb-speed-rules-2349) of 20 feet.\n\nEffect: Mountaineering Training\n\n**Special** If you have this tactic prepared, you can use Warfare Lore in place of [Athletics](/rule/athletics-skill-player-core) for checks you make to Climb.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1646,7 +1646,7 @@
     "systemVersion": "1.2.10",
     "name": "Naval Training",
     "slug": "naval-training-battlecry",
-    "descr": "Your instructions make it easier for you and your allies to swim through dangerous waters. Signal all squadmates; until the end of your next turn, you and each ally gain a swim Speed of 20 feet.\n\nEffect: Naval Training\n\n**Special** If you have this tactic prepared, you can use Warfare Lore in place of Athletics for checks you make to Swim.",
+    "descr": "**Cost** Single Action\n\nYour instructions make it easier for you and your allies to swim through dangerous waters. Signal all squadmates; until the end of your next turn, you and each ally gain a [swim Speed](/rule/swim-speed-rules-2351) of 20 feet.\n\nEffect: Naval Training\n\n**Special** If you have this tactic prepared, you can use Warfare Lore in place of [Athletics](/rule/athletics-skill-player-core) for checks you make to Swim.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1696,7 +1696,7 @@
     "systemVersion": "1.2.10",
     "name": "Passage of Lines",
     "slug": "passage-of-lines-battlecry",
-    "descr": "You command your allies to regroup, allowing endangered units to fall back while rested units press the advantage. Signal all squadmates within the aura of your commander's banner; each can swap positions with another willing ally adjacent to them. An ally can't swap into a space it can't fit into, and if one of the allies occupies more squares than the other, the smaller ally can move into any part of the larger ally's space as long as the two remain adjacent after the swap.",
+    "descr": "**Cost** Single Action\n\nYou command your allies to regroup, allowing endangered units to fall back while rested units press the advantage. Signal all squadmates within the aura of your commander's banner; each can swap positions with another willing ally adjacent to them. An ally can't swap into a space it can't fit into, and if one of the allies occupies more squares than the other, the smaller ally can move into any part of the larger ally's space as long as the two remain adjacent after the swap.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1746,7 +1746,7 @@
     "systemVersion": "1.2.10",
     "name": "Pincer Attack",
     "slug": "pincer-attack-battlecry",
-    "descr": "You call for an aggressive formation designed for exploiting enemies' vulnerabilities. Signal all squadmates; each can Step as a reaction. If any of your allies ends this movement adjacent to an opponent, that opponent is [Off Guard](/condition/off-guard-player-core) to melee attacks from you and all other squadmates who responded to Pincer Attack until the start of your next turn.",
+    "descr": "**Cost** Single Action\n\nYou call for an aggressive formation designed for exploiting enemies' vulnerabilities. Signal all squadmates; each can [Step](/action/step-player-core) as a reaction. If any of your allies ends this movement adjacent to an opponent, that opponent is [Off Guard](/condition/off-guard-player-core) to melee attacks from you and all other squadmates who responded to Pincer Attack until the start of your next turn.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1796,7 +1796,7 @@
     "systemVersion": "1.2.10",
     "name": "Piranha Assault",
     "slug": "piranha-assault-battlecry",
-    "descr": "**Frequency** once per 10 minutes\n\nYou know that a thousand small bites can fell a large foe just as surely a single well-placed hit. Designate a creature within the aura of your commander's banner and signal all squadmates; for 1 minute, each time they attack that creature and deal damage to it of a type the creature resists, they ignore an amount of that creature's resistance equal to your level.",
+    "descr": "**Cost** Single Action\n\n**Frequency** once per 10 minutes\n\nYou know that a thousand small bites can fell a large foe just as surely a single well-placed hit. Designate a creature within the aura of your commander's banner and signal all squadmates; for 1 minute, each time they attack that creature and deal damage to it of a type the creature resists, they ignore an amount of that creature's resistance equal to your level.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1846,7 +1846,7 @@
     "systemVersion": "1.2.10",
     "name": "Pop, Drop, and Lock",
     "slug": "pop-drop-and-lock-battlecry",
-    "descr": "**Frequency** once per 10 minutes\n\nYou command your squadmates to perform a devastating coordinated takedown. Signal up to three squadmates within the aura of your commander's banner who all have the same enemy within their reach; the squadmates can attempt to Strike, [Trip](/action/trip-player-core), or [Grapple](/action/grapple-player-core) the opponent as a reaction. Each squadmate can only attempt one specific action granted by this tactic, the actions can be attempted in any order and a specific action can only be attempted once as part of this tactic.",
+    "descr": "**Cost** Two Actions\n\n**Frequency** once per 10 minutes\n\nYou command your squadmates to perform a devastating coordinated takedown. Signal up to three squadmates within the aura of your commander's banner who all have the same enemy within their reach; the squadmates can attempt to [Strike](/action/strike-player-core), [Trip](/action/trip-player-core), or [Grapple](/action/grapple-player-core) the opponent as a reaction. Each squadmate can only attempt one specific action granted by this tactic, the actions can be attempted in any order and a specific action can only be attempted once as part of this tactic.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1902,7 +1902,7 @@
     "systemVersion": "1.2.10",
     "name": "Protective Screen",
     "slug": "protective-screen-battlecry",
-    "descr": "You've trained your allies in a technique designed to protect war mages. Signal one squadmate; as a reaction, that squadmate Strides directly toward any other squadmate who is within the aura of your banner. If the first squadmate ends their movement adjacent to another squadmate, the second squadmate does not trigger reactions when casting spells or making ranged attacks until the end of their next turn or until they are no longer adjacent to the first squadmate, whichever comes first. If the first squadmate ends their movement adjacent to more than one other squadmate, the first squadmate must choose which of the adjacent squadmates gains this benefit.",
+    "descr": "**Cost** Single Action\n\nYou've trained your allies in a technique designed to protect war mages. Signal one squadmate; as a reaction, that squadmate Strides directly toward any other squadmate who is within the aura of your banner. If the first squadmate ends their movement adjacent to another squadmate, the second squadmate does not trigger reactions when casting spells or making ranged attacks until the end of their next turn or until they are no longer adjacent to the first squadmate, whichever comes first. If the first squadmate ends their movement adjacent to more than one other squadmate, the first squadmate must choose which of the adjacent squadmates gains this benefit.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -1958,7 +1958,7 @@
     "systemVersion": "1.2.10",
     "name": "Raise the Horde",
     "slug": "raise-the-horde-battlecry",
-    "descr": "**Frequency** once per 10 minutes\n\n**Effect** Your undead horde appears in an unoccupied space within 30 feet. Choose whether your horde consists of skeletons or zombies, which affects the type of damage it deals with Mobbing Assault. Your horde remains summoned until the end of your next turn, but you can Sustain the effect for up to 1 minute. The effect also ends if you end your turn more than 120 feet away from the horde. When you first use Raise the Horde and each time you Sustain the effect, you can have the horde Stride.\n\nWhen Raise the Horde ends, the undead that comprise your horde collapse lifelessly to the ground and quickly rot away. They can no longer be targeted or used for actions.",
+    "descr": "**Cost** Two Actions\n\n**Frequency** once per 10 minutes\n\n**Effect** Your undead horde appears in an unoccupied space within 30 feet. Choose whether your horde consists of skeletons or zombies, which affects the type of damage it deals with Mobbing Assault. Your horde remains summoned until the end of your next turn, but you can [Sustain](/action/sustain-player-core) the effect for up to 1 minute. The effect also ends if you end your turn more than 120 feet away from the horde. When you first use Raise the Horde and each time you Sustain the effect, you can have the horde Stride.\n\nWhen Raise the Horde ends, the undead that comprise your horde collapse lifelessly to the ground and quickly rot away. They can no longer be targeted or used for actions.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2014,7 +2014,7 @@
     "systemVersion": "1.2.10",
     "name": "Ready, Aim, Fire!",
     "slug": "ready-aim-fire-battlecry",
-    "descr": "**Frequency** once per 10 minutes\n\nYou signal a volley of ranged attacks from your allies. Choose an enemy and signal up to three squadmates within the aura of your commander's banner; your squadmates can Interact to reload as a free action and attempt a ranged Strike against the enemy as a reaction\n\n**Special** If one of your squadmates knows or has prepared a cantrip with a range of 30 feet or more that deals damage and requires 2 or fewer actions to cast, they can cast it targeting the enemy instead of taking the other actions normally granted by this tactic.",
+    "descr": "**Cost** Two Actions\n\n**Frequency** once per 10 minutes\n\nYou signal a volley of ranged attacks from your allies. Choose an enemy and signal up to three squadmates within the aura of your commander's banner; your squadmates can [Interact](/action/interact-player-core) to reload as a free action and attempt a ranged [Strike](/action/strike-player-core) against the enemy as a reaction\n\n**Special** If one of your squadmates knows or has prepared a cantrip with a range of 30 feet or more that deals damage and requires 2 or fewer actions to cast, they can cast it targeting the enemy instead of taking the other actions normally granted by this tactic.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2070,7 +2070,7 @@
     "systemVersion": "1.2.10",
     "name": "Redistribute",
     "slug": "redistribute-battlecry",
-    "descr": "**Frequency** once per 10 minutes\n\n**Trigger** An enemy's Strike against your eidolon is a critical hit.\n\nYour eidolon rearranges its component bodies in response to a powerful blow, mitigating the worst of the damage they would have taken. The triggering critical hit becomes a hit. Your eidolon immediately switches forms, from condensed to dispersed or from dispersed to condensed.",
+    "descr": "**Cost** Reaction\n\n**Frequency** once per 10 minutes\n\n**Trigger** An enemy's Strike against your eidolon is a critical hit.\n\nYour eidolon rearranges its component bodies in response to a powerful blow, mitigating the worst of the damage they would have taken. The triggering critical hit becomes a hit. Your eidolon immediately switches forms, from condensed to dispersed or from dispersed to condensed.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2114,7 +2114,7 @@
     "systemVersion": "1.2.10",
     "name": "Reload!",
     "slug": "reload-battlecry",
-    "descr": "Your drill instruction kicks in, and your allies rapidly reload their weapons to prepare for the next volley. Signal all squadmates; each can immediately Interact to reload as a reaction.\n\n**Special** When leading a siege weapon crew, you can use this tactic to command your squadmates to Load a siege weapon instead.",
+    "descr": "**Cost** Single Action\n\nYour drill instruction kicks in, and your allies rapidly reload their weapons to prepare for the next volley. Signal all squadmates; each can immediately [Interact](/action/interact-player-core) to [reload](/rule/reload-rules-2196) as a reaction.\n\n**Special** When leading a siege weapon crew, you can use this tactic to command your squadmates to Load a siege weapon instead.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2164,7 +2164,7 @@
     "systemVersion": "1.2.10",
     "name": "Roaring Charge",
     "slug": "roaring-charge-battlecry",
-    "descr": "**Frequency** once per 10 minutes\n\nYou and your squad surge forward with a mighty roar. Signal all squadmates within the aura of your commander's banner. As a reaction, these squadmates can Stride up to twice their Speed directly toward any enemy they are observing.\n\nAny creature within 10 feet of a squadmate once all movement from this tactic has been completed must attempt a Will save against your class DC with the following results. This is an emotion, fear, incapacitation, and mental effect.\n\n**Critical Success** No effect.\n\n**Success** The target is [Frightened 1](/condition/frightened-player-core).\n\n**Failure** The target is Frightened 2.\n\n**Critical Failure** The target is Frightened 3 and [Fleeing](/condition/fleeing-player-core) for 1 round.",
+    "descr": "**Cost** Two Actions\n\n**Frequency** once per 10 minutes\n\nYou and your squad surge forward with a mighty roar. Signal all squadmates within the aura of your commander's banner. As a reaction, these squadmates can [Stride](/action/stride-player-core) up to twice their Speed directly toward any enemy they are observing.\n\nAny creature within 10 feet of a squadmate once all movement from this tactic has been completed must attempt a Will save against your class DC with the following results. This is an [emotion](/trait/emotion), [fear](/trait/fear), [incapacitation](/trait/incapacitation), and [mental](/trait/mental) effect.\n\n**Critical Success** No effect.\n\n**Success** The target is [Frightened 1](/condition/frightened-player-core).\n\n**Failure** The target is Frightened 2.\n\n**Critical Failure** The target is Frightened 3 and [Fleeing](/condition/fleeing-player-core) for 1 round.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2214,7 +2214,7 @@
     "systemVersion": "1.2.10",
     "name": "Sanguine Revitalization",
     "slug": "sanguine-revitalization-battlecry",
-    "descr": "**Frequency** once per day\n\nYour squad is rejuvenated by the arterial spray of your enemies. Choose a creature within the aura of your commander's banner and signal all squadmates within the aura who are wielding a piercing or slashing melee weapon, or who have a piercing or slashing melee unarmed attack. Those allies can Stride up to half their Speed as a free action. If they end this movement within reach of the designated target, they can Strike the target with the required weapon or unarmed attack as a reaction.\n\nOnce all Strikes are completed, if the target took damage and is not immune to bleed damage, it must succeed at a Fortitude saving throw against your class DC or take 10 points of persistent bleed damage. The target takes a circumstance penalty on their save equal to the number of successful Strikes made as part of this tactic (up to a maximum –4 circumstance penalty).\n\nEffect: Sanguine Revitalization\n\nYour squadmates are energized by the display of your enemy's imminent defeat; each squadmate in a 20-foot emanation is healed for 10d6 healing Hit Points.",
+    "descr": "**Cost** Two Actions\n\n**Frequency** once per day\n\nYour squad is rejuvenated by the arterial spray of your enemies. Choose a creature within the aura of your commander's banner and signal all squadmates within the aura who are wielding a piercing or slashing melee weapon, or who have a piercing or slashing melee unarmed attack. Those allies can [Stride](/action/stride-player-core) up to half their Speed as a free action. If they end this movement within reach of the designated target, they can Strike the target with the required weapon or unarmed attack as a reaction.\n\nOnce all Strikes are completed, if the target took damage and is not immune to bleed damage, it must succeed at a Fortitude saving throw against your class DC or take 10 points of persistent bleed damage. The target takes a circumstance penalty on their save equal to the number of successful Strikes made as part of this tactic (up to a maximum –4 circumstance penalty).\n\nEffect: Sanguine Revitalization\n\nYour squadmates are energized by the display of your enemy's imminent defeat; each squadmate in a 20-foot [emanation](/rule/emanation-rules-2387) is healed for 10d6 healing Hit Points.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2264,7 +2264,7 @@
     "systemVersion": "1.2.10",
     "name": "Shields Up!",
     "slug": "shields-up-battlecry",
-    "descr": "You signal your allies to ready their defenses. Signal all squadmates within the aura of your commander's banner; each can immediately Raise a Shield as a reaction. Squadmates who are wielding a parry weapon can instead position that weapon defensively as a reaction.\n\n**Special** If one of your squadmates knows or has prepared the [Shield](/spell/shield-player-core) cantrip, they can cast it as a reaction instead of taking the actions normally granted by this tactic.",
+    "descr": "**Cost** Single Action\n\nYou signal your allies to ready their defenses. Signal all squadmates within the aura of your commander's banner; each can immediately [Raise a Shield](/action/raise-a-shield-player-core) as a reaction. Squadmates who are wielding a [parry](/trait/parry) weapon can instead position that weapon defensively as a reaction.\n\n**Special** If one of your squadmates knows or has prepared the [Shield](/spell/shield-player-core) cantrip, they can cast it as a reaction instead of taking the actions normally granted by this tactic.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2314,7 +2314,7 @@
     "systemVersion": "1.2.10",
     "name": "Shootist's Draw",
     "slug": "shootist-s-draw-battlecry",
-    "descr": "**Frequency** once per round\n\n**Effect** You Interact to draw a [Hand Crossbow](/item/hand-crossbow-player-core) and Strike with it, or you Strike with a loaded hand crossbow you're already holding and then Interact to stow it.",
+    "descr": "**Cost** Single Action\n\n**Frequency** once per round\n\n**Effect** You Interact to draw a [Hand Crossbow](/item/hand-crossbow-player-core) and Strike with it, or you Strike with a loaded hand crossbow you're already holding and then Interact to stow it.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -2350,7 +2350,7 @@
     "systemVersion": "1.2.10",
     "name": "Sickening Assault",
     "slug": "sickening-assault-battlecry",
-    "descr": "**Frequency** once per minute\n\n**Requirements** Your eidolon is dispersed.\n\nYour eidolon focuses on inflicting the most damage possible on its foes. If your eidolon's next action is to use [Swarming Assault](/action/swarming-assault-battlecry), the number of damage dice of the Swarming Assault are doubled. Additionally, creatures that fail their Reflex save against that Swarming Assault are [Sickened 2](/condition/sickened-player-core) (Sickened 4 on a critical failure).",
+    "descr": "**Cost** Free Action\n\n**Frequency** once per minute\n\n**Requirements** Your eidolon is dispersed.\n\nYour eidolon focuses on inflicting the most damage possible on its foes. If your eidolon's next action is to use [Swarming Assault](/action/swarming-assault-battlecry), the number of damage dice of the Swarming Assault are doubled. Additionally, creatures that fail their Reflex save against that Swarming Assault are [Sickened 2](/condition/sickened-player-core) (Sickened 4 on a critical failure).",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2400,7 +2400,7 @@
     "systemVersion": "1.2.10",
     "name": "Slip and Sizzle",
     "slug": "slip-and-sizzle-battlecry",
-    "descr": "Your team executes a brutal technique designed to knock down an opponent and blast them with magical devastation. Signal up to two squadmates within the aura of your commander's banner; one of these squadmates must be adjacent to an opponent and the other must be capable of casting a spell that deals damage. The first squadmate can attempt to [Trip](/action/trip-player-core) the adjacent opponent as a reaction. If this Trip is successful, the second squadmate can cast a ranged spell that deals damage and takes 2 or fewer actions to cast. This spell is cast as a reaction and must either target the tripped opponent or include the tripped opponent in the spell's area.\n\nIf the second squadmate cast a spell using slots or Focus Points as part of this tactic, they are [Slowed 1](/condition/slowed-player-core) until the end of their next turn and do not gain a reaction when they regain actions at the start of their next turn.",
+    "descr": "**Cost** Two Actions\n\nYour team executes a brutal technique designed to knock down an opponent and blast them with magical devastation. Signal up to two squadmates within the aura of your commander's banner; one of these squadmates must be adjacent to an opponent and the other must be capable of casting a spell that deals damage. The first squadmate can attempt to [Trip](/action/trip-player-core) the adjacent opponent as a reaction. If this Trip is successful, the second squadmate can cast a ranged spell that deals damage and takes 2 or fewer actions to cast. This spell is cast as a reaction and must either target the tripped opponent or include the tripped opponent in the spell's area.\n\nIf the second squadmate cast a spell using slots or Focus Points as part of this tactic, they are [Slowed 1](/condition/slowed-player-core) until the end of their next turn and do not gain a reaction when they regain actions at the start of their next turn.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2450,7 +2450,7 @@
     "systemVersion": "1.2.10",
     "name": "Spread Propaganda",
     "slug": "spread-propaganda-battlecry",
-    "descr": "You spread propaganda about a faction (which may include an army, organization, or other particular group of people). This takes as long as it would normally take for you to Gather Information (typically 2 hours). At the end of this time, the GM rolls a secret Deception check to see how effective you were at spreading propaganda.\n\n**Critical Success** Your propaganda spreads effectively, and for the next month, creatures that succeed on checks to Gather Information learn your propaganda over facts about the subject. It cannot be traced back to you. You also learn information as if you succeeded at a [Recall Knowledge](/action/recall-knowledge-player-core) check about the faction.\n\n**Success** As critical success, but the propaganda persists for 1 week and can be traced back to you by a character who critically succeeds at the skill check to Gather Information.\n\n**Failure** Your propaganda fails to take hold.\n\n**Critical Failure** Your propaganda is stunningly ineffective, and you take a –4 circumstance penalty to Deception checks to spread propaganda about the same subject for 1 week. In addition, the subject and its enemies become aware that you attempted to spread propaganda.",
+    "descr": "You spread propaganda about a faction (which may include an army, organization, or other particular group of people). This takes as long as it would normally take for you to [Gather Information](/action/gather-information-player-core) (typically 2 hours). At the end of this time, the GM rolls a secret Deception check to see how effective you were at spreading propaganda.\n\n**Critical Success** Your propaganda spreads effectively, and for the next month, creatures that succeed on checks to Gather Information learn your propaganda over facts about the subject. It cannot be traced back to you. You also learn information as if you succeeded at a [Recall Knowledge](/action/recall-knowledge-player-core) check about the faction.\n\n**Success** As critical success, but the propaganda persists for 1 week and can be traced back to you by a character who critically succeeds at the skill check to Gather Information.\n\n**Failure** Your propaganda fails to take hold.\n\n**Critical Failure** Your propaganda is stunningly ineffective, and you take a –4 circumstance penalty to Deception checks to spread propaganda about the same subject for 1 week. In addition, the subject and its enemies become aware that you attempted to spread propaganda.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2499,7 +2499,7 @@
     "systemVersion": "1.2.10",
     "name": "Strike Hard!",
     "slug": "strike-hard-battlecry",
-    "descr": "You command an ally to attack. Signal a squadmate within the aura of your commander's banner. That ally immediately attempts a Strike as a reaction.",
+    "descr": "**Cost** Two Actions\n\nYou command an ally to attack. Signal a squadmate within the aura of your commander's banner. That ally immediately attempts a Strike as a reaction.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2555,7 +2555,7 @@
     "systemVersion": "1.2.10",
     "name": "Stupefying Raid",
     "slug": "stupefying-raid-battlecry",
-    "descr": "Your team dashes about in a series of maneuvers that leave the enemy befuddled. Signal up to two squadmates within the aura of your commander's banner; these squadmates can Stride up to their Speed as a reaction. Each enemy they are adjacent to at any point during this movement must attempt a Will save against your class DC or become [Stupefied 1](/condition/stupefied-player-core) for 1 round (Stupefied 2 on a critical failure); this is a mental effect.",
+    "descr": "**Cost** Two Actions\n\nYour team dashes about in a series of maneuvers that leave the enemy befuddled. Signal up to two squadmates within the aura of your commander's banner; these squadmates can [Stride](/action/stride-player-core) up to their Speed as a reaction. Each enemy they are adjacent to at any point during this movement must attempt a Will save against your class DC or become [Stupefied 1](/condition/stupefied-player-core) for 1 round (Stupefied 2 on a critical failure); this is a [mental](/trait/mental) effect.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2605,7 +2605,7 @@
     "systemVersion": "1.2.10",
     "name": "Swarming Assault",
     "slug": "swarming-assault-battlecry",
-    "descr": "**Requirements** Your eidolon is dispersed.\n\nYour eidolon swarms over each creature occupying its space, biting, pecking, clawing, or making similar attacks with its component bodies. It deals 1d4 rounds.\n\nAt 3rd level and every 2 levels thereafter, the damage increases by 1d6.",
+    "descr": "**Cost** Two Actions\n\n**Requirements** Your eidolon is dispersed\n\nYour eidolon swarms over each creature occupying its space, biting, pecking, clawing, or making similar attacks with its component bodies. It deals 1d6 damage to each creature in the area, with a basic Reflex save against your spell DC. You choose each time your eidolon uses Swarming Assault whether it deals piercing or slashing damage. Your eidolon then can't use Swarming Assault again for the next 1d4 rounds. \n\nAt 3rd level and every 2 levels thereafter, the damage increases by 1d6.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2649,7 +2649,7 @@
     "systemVersion": "1.2.10",
     "name": "Tactical Takedown",
     "slug": "tactical-takedown-battlecry",
-    "descr": "You direct a coordinated maneuver that sends an enemy tumbling down. Signal up to two squadmates within the aura of your commander's banner. Each of those allies can Stride up to half their Speed as a reaction. If they both end this movement adjacent to an enemy, that enemy must succeed at a Reflex save against your class DC or fall [Prone](/condition/prone-player-core).",
+    "descr": "**Cost** Two Actions\n\nYou direct a coordinated maneuver that sends an enemy tumbling down. Signal up to two squadmates within the aura of your commander's banner. Each of those allies can [Stride](/action/stride-player-core) up to half their Speed as a reaction. If they both end this movement adjacent to an enemy, that enemy must succeed at a Reflex save against your class DC or fall [Prone](/condition/prone-player-core).",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2699,7 +2699,7 @@
     "systemVersion": "1.2.10",
     "name": "Take the High Ground",
     "slug": "take-the-high-ground-battlecry",
-    "descr": "Your ally leaps to secure the high ground with a little help from the squad. Signal a squadmate within the aura of your commander's banner; as a free action, that squadmate can Stride directly toward any other squadmate you are both observing. If the first squadmate ends this movement adjacent to another squadmate, the first squadmate can immediately [Leap](/action/leap-player-core) up to 25 feet horizontally or 15 feet vertically as a reaction, boosted by the other squadmate. This distance increases to 40 feet horizontally or 25 feet vertically if you have legendary proficiency in Warfare Lore.",
+    "descr": "**Cost** Single Action\n\nYour ally leaps to secure the high ground with a little help from the squad. Signal a squadmate within the aura of your commander's banner; as a free action, that squadmate can [Stride](/action/stride-player-core) directly toward any other squadmate you are both observing. If the first squadmate ends this movement adjacent to another squadmate, the first squadmate can immediately [Leap](/action/leap-player-core) up to 25 feet horizontally or 15 feet vertically as a reaction, boosted by the other squadmate. This distance increases to 40 feet horizontally or 25 feet vertically if you have legendary proficiency in Warfare Lore.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2749,7 +2749,7 @@
     "systemVersion": "1.2.10",
     "name": "Taunt",
     "slug": "taunt-battlecry",
-    "descr": "With an attention-grabbing gesture, noise, cutting remark, or threatening shout, you attempt to draw an enemy to you instead of your allies. Taunt gains the [auditory](/trait/auditory) trait, [visual](/trait/visual) trait, or both, depending on how you draw the target's attention. Even mindless creatures are drawn to your taunts. Choose an enemy within 30 feet to be your taunted enemy. If your taunted enemy takes a hostile action that includes at least one of your allies but doesn't include you, they take a –1 circumstance penalty to their attack rolls and DCs for that action, and they also become [Off Guard](/condition/off-guard-player-core) until the start of their next turn.\n\nYour enemy remains taunted until the start of your next turn, and you can have only one Taunt in effect at a time. Taunting a new enemy ends this effect on any current target.",
+    "descr": "**Cost** Single Action\n\nWith an attention-grabbing gesture, noise, cutting remark, or threatening shout, you attempt to draw an enemy to you instead of your allies. Taunt gains the [auditory](/trait/auditory) trait, [visual](/trait/visual) trait, or both, depending on how you draw the target's attention. Even [mindless](/trait/mindless) creatures are drawn to your taunts. Choose an enemy within 30 feet to be your taunted enemy. If your taunted enemy takes a hostile action that includes at least one of your allies but doesn't include you, they take a –1 circumstance penalty to their attack rolls and DCs for that action, and they also become [Off Guard](/condition/off-guard-player-core) until the start of their next turn.\n\nYour enemy remains taunted until the start of your next turn, and you can have only one Taunt in effect at a time. Taunting a new enemy ends this effect on any current target.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2799,7 +2799,7 @@
     "systemVersion": "1.2.10",
     "name": "The Bigger They Are",
     "slug": "the-bigger-they-are-battlecry",
-    "descr": "Regardless of your individual strengths, collectively your squad has the power to move mountains and topple giants. Signal a squadmate within the aura of your commander's banner. That squadmate can attempt to [Reposition](/action/reposition-player-core), [Shove](/action/shove-player-core), or [Trip](/action/trip-player-core) a target within their reach. Each other squadmate who is adjacent to the original squadmate or the target can attempt to assist with the maneuver as a reaction\n\nFor each squadmate who assists in this way, the original squadmate increases the maximum size of creature they can target (for example, if a total of two squadmates participated in this maneuver, the initial squadmate could target a creature up to two sizes larger than them.) The original squadmate gains a circumstance bonus on their check to Reposition, Shove, or Trip equal to the number of additional squadmates who assisted in the maneuver (maximum +4).\n\nEffect: The Bigger They Are (Commander)",
+    "descr": "**Cost** Single Action\n\nRegardless of your individual strengths, collectively your squad has the power to move mountains and topple giants. Signal a squadmate within the aura of your commander's banner. That squadmate can attempt to [Reposition](/action/reposition-player-core), [Shove](/action/shove-player-core), or [Trip](/action/trip-player-core) a target within their reach. Each other squadmate who is adjacent to the original squadmate or the target can attempt to assist with the maneuver as a reaction\n\nFor each squadmate who assists in this way, the original squadmate increases the maximum size of creature they can target (for example, if a total of two squadmates participated in this maneuver, the initial squadmate could target a creature up to two sizes larger than them.) The original squadmate gains a circumstance bonus on their check to Reposition, Shove, or Trip equal to the number of additional squadmates who assisted in the maneuver (maximum +4).\n\nEffect: The Bigger They Are (Commander)",
     "data": {
       "rarity": "common",
       "traits": [
@@ -2855,7 +2855,7 @@
     "systemVersion": "1.2.10",
     "name": "Valkyrie's Charge",
     "slug": "valkyrie-s-charge-battlecry",
-    "descr": "**Frequency** once per day\n\nYou and your allies defy death and defeat to make a glorious final charge. You restore 80 healing Hit Points to each squadmate within the aura of your commander's banner; this effect has the [healing](/trait/healing) trait. If an affected ally was [Unconscious](/condition/unconscious-player-core) due to their Hit Points being reduced to 0, they can immediately Stand and pick up any dropped weapons as a free action. Then, each affected squadmate can, as a free action, [Stride](/action/stride-player-core) up to twice their Speed directly toward an enemy they are observing; if they end this movement with an enemy within their reach, they can attempt to Strike that enemy as a reaction.\n\nSquadmates can use Valkyrie's Charge while Burrowing, Climbing, Flying, or Swimming instead of Striding if they have the corresponding movement type.",
+    "descr": "**Cost** Three Actions\n\n**Frequency** once per day\n\nYou and your allies defy death and defeat to make a glorious final charge. You restore 80 healing Hit Points to each squadmate within the aura of your commander's banner; this effect has the [healing](/trait/healing) trait. If an affected ally was [Unconscious](/condition/unconscious-player-core) due to their Hit Points being reduced to 0, they can immediately [Stand](/action/stand-player-core) and pick up any dropped weapons as a free action. Then, each affected squadmate can, as a free action, [Stride](/action/stride-player-core) up to twice their Speed directly toward an enemy they are observing; if they end this movement with an enemy within their reach, they can attempt to Strike that enemy as a reaction.\n\nSquadmates can use Valkyrie's Charge while [Burrowing](/action/burrow-player-core), [Climbing](/action/climb-player-core), [Flying](/action/fly-player-core), or [Swimming](/action/swim-player-core) instead of Striding if they have the corresponding movement type.",
     "data": {
       "rarity": "common",
       "traits": [

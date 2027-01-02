@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "Adventurer's Pack",
     "slug": "adventurer-s-pack-player-core",
-    "descr": "This item is the starter kit for an adventurer, containing the essential items for exploration and survival. The Bulk value is for the entire pack together, but see the descriptions of individual items as necessary.\n\nThe pack contains the following items: a backpack, a bedroll, 10 pieces of chalk, flint and steel, 50 feet of rope, 2 weeks' rations, soap, 5 torches, and a waterskin.",
+    "descr": "This item is the starter kit for an adventurer, containing the essential items for exploration and survival. The Bulk value is for the entire pack together, but see the descriptions of individual items as necessary.\n\nThe pack contains the following items: a [backpack](/item/backpack-player-core), a [bedroll](/item/bedroll-player-core), 10 pieces of [chalk](/item/chalk-player-core), [flint and steel](/item/flint-and-steel-player-core), 50 feet of [rope](/item/rope-player-core), 2 weeks' [rations](/item/rations-player-core), [soap](/item/soap-player-core), 5 torches, and a [waterskin](/item/waterskin-player-core).",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -42,7 +42,7 @@
     "systemVersion": "1.2.10",
     "name": "Alchemist's Lab",
     "slug": "alchemist-s-lab-player-core",
-    "descr": "You need an alchemist's lab to Craft alchemical items during downtime.",
+    "descr": "You need an alchemist's lab to [Craft](/action/craft-player-core) alchemical items during downtime.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -78,7 +78,7 @@
     "systemVersion": "1.2.10",
     "name": "Alchemist's Lab (Expanded)",
     "slug": "alchemist-s-lab-expanded-player-core",
-    "descr": "You need an alchemist's lab to Craft alchemical items during downtime.\n\nAn expanded alchemist's lab gives a +1 item bonus to Crafting checks to create alchemical items.",
+    "descr": "You need an alchemist's lab to [Craft](/action/craft-player-core) alchemical items during downtime.\n\nAn expanded alchemist's lab gives a +1 item bonus to [Crafting](/rule/crafting-skill-player-core) checks to create alchemical items.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -245,7 +245,7 @@
     "systemVersion": "1.2.10",
     "name": "Artisan's Toolkit",
     "slug": "artisan-s-toolkit-player-core",
-    "descr": "You need these tools to create items from raw materials with the Craft skill. Different sets are needed for different work, as determined by the GM; for example, a blacksmith's toolkit differs from a woodworker's toolkit. If you wear your artisan's toolkit, you can draw and replace it as part of the action that uses it.",
+    "descr": "You need these tools to create items from raw materials with the [Craft](/action/craft-player-core) skill. Different sets are needed for different work, as determined by the GM; for example, a blacksmith's toolkit differs from a woodworker's toolkit. If you wear your artisan's toolkit, you can draw and replace it as part of the action that uses it.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -281,7 +281,7 @@
     "systemVersion": "1.2.10",
     "name": "Artisan's Toolkit (Sterling)",
     "slug": "artisan-s-toolkit-sterling-player-core",
-    "descr": "You need these tools to create items from raw materials with the Craft skill. Sterling artisan's tools give you a +1 item bonus to the check.\n\nDifferent sets are needed for different work, as determined by the GM; for example, a blacksmith's toolkit differs from a woodworker's toolkit. If you wear your artisan's toolkit, you can draw and replace it as part of the action that uses it.",
+    "descr": "You need these tools to create items from raw materials with the [Craft](/action/craft-player-core) skill. Sterling artisan's tools give you a +1 item bonus to the check.\n\nDifferent sets are needed for different work, as determined by the GM; for example, a blacksmith's toolkit differs from a woodworker's toolkit. If you wear your artisan's toolkit, you can draw and replace it as part of the action that uses it.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -917,7 +917,7 @@
     "systemVersion": "1.2.10",
     "name": "Caltrops",
     "slug": "caltrops-player-core",
-    "descr": "These four-pronged metal spikes can damage a creature's feet. You can scatter caltrops in an empty square adjacent to you with an [Interact](/action/interact-player-core) action. The first creature that moves into that square must succeed at a Acrobatics DC 14 check or take 1d4 piercing damage and 1 persistent bleed damage. A creature taking persistent bleed damage from caltrops takes a –5-foot penalty to its Speed. Spending an Interact action to pluck the caltrops free reduces the DC to stop the bleeding. Once a creature takes damage from caltrops, enough are ruined that other creatures moving into the square are safe. Deployed caltrops can be salvaged and reused if no creatures took damage from them. Otherwise, enough are ruined that they can't be salvaged.\n\nEffect: Caltrops",
+    "descr": "These four-pronged metal spikes can damage a creature's feet. You can scatter caltrops in an empty square adjacent to you with an [Interact](/action/interact-player-core) action. The first creature that moves into that square must succeed at a Acrobatics DC 14 check or take 1d4 piercing damage and 1 [persistent bleed damage](/condition/persistent-damage-player-core). A creature taking persistent bleed damage from caltrops takes a –5-foot penalty to its Speed. Spending an Interact action to pluck the caltrops free reduces the DC to stop the bleeding. Once a creature takes damage from caltrops, enough are ruined that other creatures moving into the square are safe. Deployed caltrops can be salvaged and reused if no creatures took damage from them. Otherwise, enough are ruined that they can't be salvaged.\n\nEffect: Caltrops",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -953,7 +953,7 @@
     "systemVersion": "1.2.10",
     "name": "Candle",
     "slug": "candle-player-core",
-    "descr": "A lit candle sheds dim light in a 10‐foot radius for 8 hours.",
+    "descr": "A lit candle sheds [dim light](/rule/dim-light-rules-2403) in a 10‐foot radius for 8 hours.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -1350,7 +1350,7 @@
     "systemVersion": "1.2.10",
     "name": "Climbing Kit",
     "slug": "climbing-kit-player-core",
-    "descr": "This satchel includes 50 feet of rope, pulleys, a dozen pitons, a hammer, a grappling hook, and one set of crampons. Climbing kits allow you to attach yourself to the wall you're Climbing, moving half as quickly as usual (minimum 5 feet) but letting you attempt a Flat DC 5 whenever you critically fail to prevent a fall. A single kit has only enough materials for one climber; each climber needs their own kit. If you wear your climbing kit, you can access it as part of a [Climb](/action/climb-player-core) action.",
+    "descr": "This satchel includes 50 feet of [rope](/item/rope-player-core), pulleys, a dozen pitons, a hammer, a [grappling hook](/item/grappling-hook-player-core), and one set of crampons. Climbing kits allow you to attach yourself to the wall you're Climbing, moving half as quickly as usual (minimum 5 feet) but letting you attempt a Flat DC 5 whenever you critically fail to prevent a fall. A single kit has only enough materials for one climber; each climber needs their own kit. If you wear your climbing kit, you can access it as part of a [Climb](/action/climb-player-core) action.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -1386,7 +1386,7 @@
     "systemVersion": "1.2.10",
     "name": "Climbing Kit (Extreme)",
     "slug": "climbing-kit-extreme-player-core",
-    "descr": "This satchel includes 50 feet of rope, pulleys, a dozen pitons, a hammer, a grappling hook, and one set of crampons. Climbing kits allow you to attach yourself to the wall you're Climbing, moving half as quickly as usual (minimum 5 feet) but letting you attempt a Flat DC 5 whenever you critically fail to prevent a fall.\n\nYou gain a +1 item bonus to Athletics checks to Climb while using an extreme climbing kit. A single kit has only enough materials for one climber; each climber needs their own kit. If you wear your climbing kit, you can access it as part of a [Climb](/action/climb-player-core) action.",
+    "descr": "This satchel includes 50 feet of [rope](/item/rope-player-core), pulleys, a dozen pitons, a hammer, a [grappling hook](/item/grappling-hook-player-core), and one set of crampons. Climbing kits allow you to attach yourself to the wall you're Climbing, moving half as quickly as usual (minimum 5 feet) but letting you attempt a Flat DC 5 whenever you critically fail to prevent a fall.\n\nYou gain a +1 item bonus to [Athletics](/rule/athletics-skill-player-core) checks to Climb while using an extreme climbing kit. A single kit has only enough materials for one climber; each climber needs their own kit. If you wear your climbing kit, you can access it as part of a [Climb](/action/climb-player-core) action.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -1422,7 +1422,7 @@
     "systemVersion": "1.2.10",
     "name": "Clothing (Cold-Weather)",
     "slug": "clothing-cold-weather-player-core",
-    "descr": "",
+    "descr": "See [Temperature](/rule/temperature-rules-2820) for the effects of cold and protective clothing.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -1808,7 +1808,7 @@
     "systemVersion": "1.2.10",
     "name": "Concealed Sheath",
     "slug": "concealed-sheath-player-core",
-    "descr": "This leather sheath is large enough to hold an item of up to light Bulk and is typically used for daggers, wands, thieves' tools, and similar objects.\n\nYou can affix it to the inside of a boot, under a bracer or sleeve, or in other inconspicuous locations to gain a +1 item bonus to Stealth checks and DCs to hide or conceal the item within.",
+    "descr": "This leather sheath is large enough to hold an item of up to light Bulk and is typically used for daggers, wands, thieves' tools, and similar objects.\n\nYou can affix it to the inside of a boot, under a bracer or sleeve, or in other inconspicuous locations to gain a +1 item bonus to [Stealth](/rule/stealth-skill-player-core) checks and DCs to hide or conceal the item within.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -1995,7 +1995,7 @@
     "systemVersion": "1.2.10",
     "name": "Crowbar",
     "slug": "crowbar-player-core",
-    "descr": "When Forcing Open an object that doesn't have an easy grip, a crowbar makes it easier to gain the necessary leverage. Without a crowbar, prying something open takes a -2 item penalty to the Athletics check to Force Open.",
+    "descr": "When Forcing Open an object that doesn't have an easy grip, a crowbar makes it easier to gain the necessary leverage. Without a crowbar, prying something open takes a -2 item penalty to the [Athletics](/rule/athletics-skill-player-core) check to Force Open.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -2031,7 +2031,7 @@
     "systemVersion": "1.2.10",
     "name": "Crowbar (Levered)",
     "slug": "crowbar-levered-player-core",
-    "descr": "When Forcing Open an object that doesn't have an easy grip, a crowbar makes it easier to gain the necessary leverage. Without a crowbar, prying something open takes a -2 item penalty to the Athletics check to Force Open.\n\nA levered crowbar grants you a +1 item bonus to Athletics checks to Force Open anything that can be pried open.",
+    "descr": "When Forcing Open an object that doesn't have an easy grip, a crowbar makes it easier to gain the necessary leverage. Without a crowbar, prying something open takes a -2 item penalty to the [Athletics](/rule/athletics-skill-player-core) check to Force Open.\n\nA levered crowbar grants you a +1 item bonus to Athletics checks to Force Open anything that can be pried open.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -2263,7 +2263,7 @@
     "systemVersion": "1.2.10",
     "name": "Disguise Kit",
     "slug": "disguise-kit-player-core",
-    "descr": "This small wooden box contains cosmetics, false facial hair, spirit gum, and a few simple wigs. You usually need a disguise kit to set up a disguise in order to Impersonate someone using the Deception skill. If you've crafted a large number of disguises, you can replenish your cosmetics supply with replacement cosmetics suitable for the type of your disguise kit. You can draw and replace a worn disguise kit as part of the action that uses it.",
+    "descr": "This small wooden box contains cosmetics, false facial hair, spirit gum, and a few simple wigs. You usually need a disguise kit to set up a disguise in order to [Impersonate](/action/impersonate-player-core) someone using the [Deception](/rule/deception-skill-player-core) skill. If you've crafted a large number of disguises, you can replenish your cosmetics supply with replacement cosmetics suitable for the type of your disguise kit. You can draw and replace a worn disguise kit as part of the action that uses it.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -2299,7 +2299,7 @@
     "systemVersion": "1.2.10",
     "name": "Disguise Kit (Elite Cosmetics)",
     "slug": "disguise-kit-elite-cosmetics-player-core",
-    "descr": "This small wooden box contains cosmetics, false facial hair, spirit gum, and a few simple wigs. You usually need a disguise kit to set up a disguise in order to Impersonate someone using the Deception skill. An elite disguise kit adds a +1 item bonus to relevant checks. If you've crafted a large number of disguises, you can replenish your cosmetics supply with replacement cosmetics suitable for the type of your disguise kit.",
+    "descr": "This small wooden box contains cosmetics, false facial hair, spirit gum, and a few simple wigs. You usually need a disguise kit to set up a disguise in order to [Impersonate](/action/impersonate-player-core) someone using the [Deception](/rule/deception-skill-player-core) skill. An elite disguise kit adds a +1 item bonus to relevant checks. If you've crafted a large number of disguises, you can replenish your cosmetics supply with replacement cosmetics suitable for the type of your disguise kit.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -2335,7 +2335,7 @@
     "systemVersion": "1.2.10",
     "name": "Disguise Kit (Elite)",
     "slug": "disguise-kit-elite-player-core",
-    "descr": "This small wooden box contains cosmetics, false facial hair, spirit gum, and a few simple wigs. You usually need a disguise kit to set up a disguise in order to Impersonate someone using the Deception skill. An elite disguise kit adds a +1 item bonus to relevant checks. If you've crafted a large number of disguises, you can replenish your cosmetics supply with replacement cosmetics suitable for the type of your disguise kit. You can draw and replace a worn disguise kit as part of the action that uses it.",
+    "descr": "This small wooden box contains cosmetics, false facial hair, spirit gum, and a few simple wigs. You usually need a disguise kit to set up a disguise in order to [Impersonate](/action/impersonate-player-core) someone using the [Deception](/rule/deception-skill-player-core) skill. An elite disguise kit adds a +1 item bonus to relevant checks. If you've crafted a large number of disguises, you can replenish your cosmetics supply with replacement cosmetics suitable for the type of your disguise kit. You can draw and replace a worn disguise kit as part of the action that uses it.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -2371,7 +2371,7 @@
     "systemVersion": "1.2.10",
     "name": "Disguise Kit (Replacement Cosmetics)",
     "slug": "disguise-kit-replacement-cosmetics-player-core",
-    "descr": "This small wooden box contains cosmetics, false facial hair, spirit gum, and a few simple wigs. You usually need a disguise kit to set up a disguise in order to Impersonate someone using the Deception skill. If you've crafted a large number of disguises, you can replenish your cosmetics supply with replacement cosmetics suitable for the type of your disguise kit.",
+    "descr": "This small wooden box contains cosmetics, false facial hair, spirit gum, and a few simple wigs. You usually need a disguise kit to set up a disguise in order to [Impersonate](/action/impersonate-player-core) someone using the [Deception](/rule/deception-skill-player-core) skill. If you've crafted a large number of disguises, you can replenish your cosmetics supply with replacement cosmetics suitable for the type of your disguise kit.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -2474,7 +2474,7 @@
     "systemVersion": "1.2.10",
     "name": "Dueling Cape",
     "slug": "dueling-cape-player-core",
-    "descr": "You can pull a dueling cape you're wearing from your shoulder and wrap it around your arm with an [Interact](/action/interact-player-core) action. While wielding the dueling cape this way, the cape uses that arm and hand, and you can't hold anything else in that hand.\n\nWhile you do so, you can spend an action to hold it in a protective position, giving you a +1 circumstance bonus to AC and to Deception checks to [Feint](/action/feint-player-core) until the start of your next turn.\n\nEffect: Dueling Cape",
+    "descr": "You can pull a dueling cape you're wearing from your shoulder and wrap it around your arm with an [Interact](/action/interact-player-core) action. While wielding the dueling cape this way, the cape uses that arm and hand, and you can't hold anything else in that hand.\n\nWhile you do so, you can spend an action to hold it in a protective position, giving you a +1 circumstance bonus to AC and to [Deception](/rule/deception-skill-player-core) checks to [Feint](/action/feint-player-core) until the start of your next turn.\n\nEffect: Dueling Cape",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -2737,7 +2737,7 @@
     "systemVersion": "1.2.10",
     "name": "Filcher's Fork",
     "slug": "filcher-s-fork-player-core",
-    "descr": "This halfling weapon looks like a long, two-pronged fork and is used as both a weapon and a cooking implement.",
+    "descr": "This [halfling](/ancestry/halfling-player-core) weapon looks like a long, two-pronged fork and is used as both a weapon and a cooking implement.",
     "data": {
       "level": 0,
       "rarity": "uncommon",
@@ -3074,7 +3074,7 @@
     "systemVersion": "1.2.10",
     "name": "Gauntlet",
     "slug": "gauntlet-player-core",
-    "descr": "A pair of these metal gloves comes with full plate, half plate, and splint armor; they can also be purchased separately and worn with other types of armor. They not only protect your hands but also transform your hands into lethal weapons.",
+    "descr": "A pair of these metal gloves comes with [full plate](/item/full-plate-player-core), [half plate](/item/half-plate-player-core), and splint armor; they can also be purchased separately and worn with other types of armor. They not only protect your hands but also transform your hands into lethal weapons.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -3251,7 +3251,7 @@
     "systemVersion": "1.2.10",
     "name": "Gnome Hooked Hammer",
     "slug": "gnome-hooked-hammer-player-core",
-    "descr": "This gnome tool and weapon features a hammer at one end and a curved pick on the other. It's such a strange and awkward weapon that others think the gnomes are slightly erratic for using it.",
+    "descr": "This [gnome](/ancestry/gnome-player-core) tool and weapon features a hammer at one end and a curved pick on the other. It's such a strange and awkward weapon that others think the gnomes are slightly erratic for using it.",
     "data": {
       "level": 0,
       "rarity": "uncommon",
@@ -3702,7 +3702,7 @@
     "systemVersion": "1.2.10",
     "name": "Half Plate",
     "slug": "half-plate-player-core",
-    "descr": "Half plate consists of most of the upper body plates used in full plate, with lighter or sparser steel plate protection for the arms and legs. This provides some of the protection of full plate with greater flexibility and speed. A suit of this armor comes with an undercoat of [Padded Armor](/item/padded-armor-player-core) and a pair of [gauntlets](/item/gauntlet-player-core).",
+    "descr": "Half plate consists of most of the upper body plates used in [full plate](/item/full-plate-player-core), with lighter or sparser steel plate protection for the arms and legs. This provides some of the protection of full plate with greater flexibility and speed. A suit of this armor comes with an undercoat of [Padded Armor](/item/padded-armor-player-core) and a pair of [gauntlets](/item/gauntlet-player-core).",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -3943,7 +3943,7 @@
     "systemVersion": "1.2.10",
     "name": "Healer's Toolkit",
     "slug": "healer-s-toolkit-player-core",
-    "descr": "This kit of bandages, herbs, and suturing tools is necessary for Medicine checks to [Administer First Aid](/action/administer-first-aid-player-core), [Treat Disease](/action/treat-disease-player-core), [Treat Poison](/action/treat-poison-player-core), or [Treat Wounds](/action/treat-wounds-player-core). If you wear your healer's toolkit, you can draw and replace its tools as part of the action that uses them.",
+    "descr": "This kit of bandages, herbs, and suturing tools is necessary for [Medicine](/rule/medicine-skill-player-core) checks to [Administer First Aid](/action/administer-first-aid-player-core), [Treat Disease](/action/treat-disease-player-core), [Treat Poison](/action/treat-poison-player-core), or [Treat Wounds](/action/treat-wounds-player-core). If you wear your healer's toolkit, you can draw and replace its tools as part of the action that uses them.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -3979,7 +3979,7 @@
     "systemVersion": "1.2.10",
     "name": "Healer's Toolkit (Expanded)",
     "slug": "healer-s-toolkit-expanded-player-core",
-    "descr": "This kit of bandages, herbs, and suturing tools is necessary for Medicine checks to [Administer First Aid](/action/administer-first-aid-player-core), [Treat Disease](/action/treat-disease-player-core), [Treat Poison](/action/treat-poison-player-core), or [Treat Wounds](/action/treat-wounds-player-core). Expanded healer's toolkits provide a +1 item bonus to such checks. If you wear your healer's toolkit, you can draw and replace its tools as part of the action that uses them.",
+    "descr": "This kit of bandages, herbs, and suturing tools is necessary for [Medicine](/rule/medicine-skill-player-core) checks to [Administer First Aid](/action/administer-first-aid-player-core), [Treat Disease](/action/treat-disease-player-core), [Treat Poison](/action/treat-poison-player-core), or [Treat Wounds](/action/treat-wounds-player-core). Expanded healer's toolkits provide a +1 item bonus to such checks. If you wear your healer's toolkit, you can draw and replace its tools as part of the action that uses them.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -4805,7 +4805,7 @@
     "systemVersion": "1.2.10",
     "name": "Lantern (Bull's Eye)",
     "slug": "lantern-bull-s-eye-player-core",
-    "descr": "A lantern sheds bright light and requires 1 pint of oil to function for 6 hours. A bull's-eye lantern emits its light in a 60-foot cone (and dim light in the next 60 feet).",
+    "descr": "A lantern sheds [bright light](/rule/bright-light-rules-2402) and requires 1 pint of oil to function for 6 hours. A bull's-eye lantern emits its light in a 60-foot cone (and [dim light](/rule/dim-light-rules-2403) in the next 60 feet).",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -4841,7 +4841,7 @@
     "systemVersion": "1.2.10",
     "name": "Lantern (Hooded)",
     "slug": "lantern-hooded-player-core",
-    "descr": "A lantern sheds bright light and requires 1 pint of oil to function for 6 hours. A hooded lantern sheds light in a 30-foot radius (and dim light in the next 30 feet) and is equipped with shutters, which you can close to block the light. Closing or opening the shutters takes an [Interact](/action/interact-player-core) action.",
+    "descr": "A lantern sheds [bright light](/rule/bright-light-rules-2402) and requires 1 pint of oil to function for 6 hours. A hooded lantern sheds light in a 30-foot radius (and [dim light](/rule/dim-light-rules-2403) in the next 30 feet) and is equipped with shutters, which you can close to block the light. Closing or opening the shutters takes an [Interact](/action/interact-player-core) action.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -5685,7 +5685,7 @@
     "systemVersion": "1.2.10",
     "name": "Manacles (Average)",
     "slug": "manacles-average-player-core",
-    "descr": "You can manacle someone who is willing or otherwise at your mercy as an exploration activity taking 10-30 seconds depending on the creature's size and how many manacles you apply. A two-legged creature with its legs bound takes a –15-foot circumstance penalty to its Speeds, and a two-handed creature with its wrists bound has to succeed at a Flat DC 5 any time it uses a manipulate action or else that action fails. This DC may be higher depending on how tightly the manacles constrain the hands. A creature bound to a stationary object is immobilized. For creatures with more or fewer limbs, the GM determines what effect manacles have, if any. Freeing a creature from average manacles requires four successful Thievery DC 27 checks.\n\nEffect: Manacles",
+    "descr": "You can manacle someone who is willing or otherwise at your mercy as an exploration activity taking 10-30 seconds depending on the creature's size and how many manacles you apply. A two-legged creature with its legs bound takes a –15-foot circumstance penalty to its Speeds, and a two-handed creature with its wrists bound has to succeed at a Flat DC 5 any time it uses a manipulate action or else that action fails. This DC may be higher depending on how tightly the manacles constrain the hands. A creature bound to a stationary object is [immobilized](/condition/immobilized-player-core). For creatures with more or fewer limbs, the GM determines what effect manacles have, if any. Freeing a creature from average manacles requires four successful Thievery DC 27 checks.\n\nEffect: Manacles",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -5721,7 +5721,7 @@
     "systemVersion": "1.2.10",
     "name": "Manacles (Good)",
     "slug": "manacles-good-player-core",
-    "descr": "You can manacle someone who is willing or otherwise at your mercy as an exploration activity taking 10-30 seconds depending on the creature's size and how many manacles you apply. A two-legged creature with its legs bound takes a –15-foot circumstance penalty to its Speeds, and a two-handed creature with its wrists bound has to succeed at a Flat DC 5 any time it uses a manipulate action or else that action fails. This DC may be higher depending on how tightly the manacles constrain the hands. A creature bound to a stationary object is immobilized. For creatures with more or fewer limbs, the GM determines what effect manacles have, if any. Freeing a creature from good manacles requires five successful Thievery DC 32 checks.\n\nEffect: Manacles",
+    "descr": "You can manacle someone who is willing or otherwise at your mercy as an exploration activity taking 10-30 seconds depending on the creature's size and how many manacles you apply. A two-legged creature with its legs bound takes a –15-foot circumstance penalty to its Speeds, and a two-handed creature with its wrists bound has to succeed at a Flat DC 5 any time it uses a manipulate action or else that action fails. This DC may be higher depending on how tightly the manacles constrain the hands. A creature bound to a stationary object is [immobilized](/condition/immobilized-player-core). For creatures with more or fewer limbs, the GM determines what effect manacles have, if any. Freeing a creature from good manacles requires five successful Thievery DC 32 checks.\n\nEffect: Manacles",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -5757,7 +5757,7 @@
     "systemVersion": "1.2.10",
     "name": "Manacles (Poor)",
     "slug": "manacles-poor-player-core",
-    "descr": "You can manacle someone who is willing or otherwise at your mercy as an exploration activity taking 10-30 seconds depending on the creature's size and how many manacles you apply. A two-legged creature with its legs bound takes a –15-foot circumstance penalty to its Speeds, and a two-handed creature with its wrists bound has to succeed at a Flat DC 5 any time it uses a manipulate action or else that action fails. This DC may be higher depending on how tightly the manacles constrain the hands. A creature bound to a stationary object is immobilized. For creatures with more or fewer limbs, the GM determines what effect manacles have, if any. Freeing a creature from poor manacles requires two successful Thievery DC 17 checks.\n\nEffect: Manacles",
+    "descr": "You can manacle someone who is willing or otherwise at your mercy as an exploration activity taking 10-30 seconds depending on the creature's size and how many manacles you apply. A two-legged creature with its legs bound takes a –15-foot circumstance penalty to its Speeds, and a two-handed creature with its wrists bound has to succeed at a Flat DC 5 any time it uses a manipulate action or else that action fails. This DC may be higher depending on how tightly the manacles constrain the hands. A creature bound to a stationary object is [immobilized](/condition/immobilized-player-core). For creatures with more or fewer limbs, the GM determines what effect manacles have, if any. Freeing a creature from poor manacles requires two successful Thievery DC 17 checks.\n\nEffect: Manacles",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -5793,7 +5793,7 @@
     "systemVersion": "1.2.10",
     "name": "Manacles (Simple)",
     "slug": "manacles-simple-player-core",
-    "descr": "You can manacle someone who is willing or otherwise at your mercy as an exploration activity taking 10-30 seconds depending on the creature's size and how many manacles you apply. A two-legged creature with its legs bound takes a –15-foot circumstance penalty to its Speeds, and a two-handed creature with its wrists bound has to succeed at a Flat DC 5 any time it uses a manipulate action or else that action fails. This DC may be higher depending on how tightly the manacles constrain the hands. A creature bound to a stationary object is immobilized. For creatures with more or fewer limbs, the GM determines what effect manacles have, if any. Freeing a creature from simple manacles requires three successful Thievery DC 22 checks.\n\nEffect: Manacles",
+    "descr": "You can manacle someone who is willing or otherwise at your mercy as an exploration activity taking 10-30 seconds depending on the creature's size and how many manacles you apply. A two-legged creature with its legs bound takes a –15-foot circumstance penalty to its Speeds, and a two-handed creature with its wrists bound has to succeed at a Flat DC 5 any time it uses a manipulate action or else that action fails. This DC may be higher depending on how tightly the manacles constrain the hands. A creature bound to a stationary object is [immobilized](/condition/immobilized-player-core). For creatures with more or fewer limbs, the GM determines what effect manacles have, if any. Freeing a creature from simple manacles requires three successful Thievery DC 22 checks.\n\nEffect: Manacles",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -5829,7 +5829,7 @@
     "systemVersion": "1.2.10",
     "name": "Manacles (Superior)",
     "slug": "manacles-superior-player-core",
-    "descr": "You can manacle someone who is willing or otherwise at your mercy as an exploration activity taking 10-30 seconds depending on the creature's size and how many manacles you apply. A two-legged creature with its legs bound takes a –15-foot circumstance penalty to its Speeds, and a two-handed creature with its wrists bound has to succeed at a Flat DC 5 any time it uses a manipulate action or else that action fails. This DC may be higher depending on how tightly the manacles constrain the hands. A creature bound to a stationary object is immobilized. For creatures with more or fewer limbs, the GM determines what effect manacles have, if any. Freeing a creature from superior manacles requires six successful Thievery DC 42 checks.\n\nEffect: Manacles",
+    "descr": "You can manacle someone who is willing or otherwise at your mercy as an exploration activity taking 10-30 seconds depending on the creature's size and how many manacles you apply. A two-legged creature with its legs bound takes a –15-foot circumstance penalty to its Speeds, and a two-handed creature with its wrists bound has to succeed at a Flat DC 5 any time it uses a manipulate action or else that action fails. This DC may be higher depending on how tightly the manacles constrain the hands. A creature bound to a stationary object is [immobilized](/condition/immobilized-player-core). For creatures with more or fewer limbs, the GM determines what effect manacles have, if any. Freeing a creature from superior manacles requires six successful Thievery DC 42 checks.\n\nEffect: Manacles",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -6143,7 +6143,7 @@
     "systemVersion": "1.2.10",
     "name": "Musical Instrument (Virtuoso handheld)",
     "slug": "musical-instrument-virtuoso-handheld-player-core",
-    "descr": "Handheld instruments include bagpipes, a small set of chimes, small drums, fiddles and viols, flutes and recorders, small harps, lutes, trumpets, and similarly sized instruments. The GM might rule that an especially large handheld instrument (like a tuba) has greater Bulk. Heavy instruments such as large drums, a full set of chimes, and keyboard instruments are less portable and generally need to be stationary while played.\n\nA virtuoso instrument is more finely made and gives a +1 item bonus to Performance checks using that instrument.",
+    "descr": "Handheld instruments include bagpipes, a small set of chimes, small drums, fiddles and viols, flutes and recorders, small harps, lutes, trumpets, and similarly sized instruments. The GM might rule that an especially large handheld instrument (like a tuba) has greater Bulk. Heavy instruments such as large drums, a full set of chimes, and keyboard instruments are less portable and generally need to be stationary while played.\n\nA virtuoso instrument is more finely made and gives a +1 item bonus to [Performance](/rule/performance-skill-player-core) checks using that instrument.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -6179,7 +6179,7 @@
     "systemVersion": "1.2.10",
     "name": "Musical Instrument (Virtuoso heavy)",
     "slug": "musical-instrument-virtuoso-heavy-player-core",
-    "descr": "Handheld instruments include bagpipes, a small set of chimes, small drums, fiddles and viols, flutes and recorders, small harps, lutes, trumpets, and similarly sized instruments. The GM might rule that an especially large handheld instrument (like a tuba) has greater Bulk. Heavy instruments such as large drums, a full set of chimes, and keyboard instruments are less portable and generally need to be stationary while played.\n\nA virtuoso instrument is more finely made and gives a +1 item bonus to Performance checks using that instrument.",
+    "descr": "Handheld instruments include bagpipes, a small set of chimes, small drums, fiddles and viols, flutes and recorders, small harps, lutes, trumpets, and similarly sized instruments. The GM might rule that an especially large handheld instrument (like a tuba) has greater Bulk. Heavy instruments such as large drums, a full set of chimes, and keyboard instruments are less portable and generally need to be stationary while played.\n\nA virtuoso instrument is more finely made and gives a +1 item bonus to [Performance](/rule/performance-skill-player-core) checks using that instrument.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -6215,7 +6215,7 @@
     "systemVersion": "1.2.10",
     "name": "Net",
     "slug": "net-player-core",
-    "descr": "You can use a net either on its own or attached to a rope. When attached to a rope, you can use the net to [Grapple](/action/grapple-player-core) a Medium or smaller creature up to 10 feet away (instead of only adjacent creatures). You can continue to Grapple to keep your hold on the target so long as the target remains within 10 feet and you continue to hold the net. The [grabbed](/condition/grabbed-player-core) creature gains a +2 circumstance bonus to Escape unless you are adjacent to them, and it can attempt a Athletics DC 16 check to Force Open the net entirely. Once the target is no longer grabbed, the net is unwieldy until refolded with an [Interact](/action/interact-player-core) action with the [concentrate](/trait/concentrate) trait that requires two hands; if used without being refolded, Grapple checks made with the net take a -2 penalty.\n\nWhen the net is unattached, you can attempt a ranged attack roll using your simple weapon proficiency against a Medium or smaller creature within 20 feet. On a hit, the target is off-guard and takes a -10- foot circumstance penalty to its Speeds until it Escapes, and on a critical hit, it's also immobilized until it Escapes. The Escape DC is 16 (Escape). A creature adjacent to the target can Interact to remove the net.",
+    "descr": "You can use a net either on its own or attached to a rope. When attached to a rope, you can use the net to [Grapple](/action/grapple-player-core) a Medium or smaller creature up to 10 feet away (instead of only adjacent creatures). You can continue to Grapple to keep your hold on the target so long as the target remains within 10 feet and you continue to hold the net. The [grabbed](/condition/grabbed-player-core) creature gains a +2 circumstance bonus to [Escape](/action/escape-player-core) unless you are adjacent to them, and it can attempt a Athletics DC 16 check to [Force Open](/action/force-open-player-core) the net entirely. Once the target is no longer grabbed, the net is unwieldy until refolded with an [Interact](/action/interact-player-core) action with the [concentrate](/trait/concentrate) trait that requires two hands; if used without being refolded, Grapple checks made with the net take a -2 penalty.\n\nWhen the net is unattached, you can attempt a ranged attack roll using your simple weapon proficiency against a Medium or smaller creature within 20 feet. On a hit, the target is [off-guard](/condition/off-guard-player-core) and takes a -10- foot circumstance penalty to its Speeds until it Escapes, and on a critical hit, it's also immobilized until it Escapes. The Escape DC is 16 (Escape). A creature adjacent to the target can Interact to remove the net.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -6354,7 +6354,7 @@
     "systemVersion": "1.2.10",
     "name": "Orc Knuckle Dagger",
     "slug": "orc-knuckle-dagger-player-core",
-    "descr": "This stout, metal blade of orc design has a horizontal basket hilt with blades jutting from each end, or sometimes one blade like that of a katar.",
+    "descr": "This stout, metal blade of [orc](/ancestry/orc-player-core) design has a horizontal basket hilt with blades jutting from each end, or sometimes one blade like that of a katar.",
     "data": {
       "level": 0,
       "rarity": "uncommon",
@@ -6648,7 +6648,7 @@
     "systemVersion": "1.2.10",
     "name": "Piton",
     "slug": "piton-player-core",
-    "descr": "These small spikes can be used as anchors to make climbing easier. To affix a piton, you must hold it in one hand and use a hammer to drive it in with your other hand. You can attach a rope to the hammered piton so that you don't fall all the way to the ground on a critical failure while Climbing.",
+    "descr": "These small spikes can be used as anchors to make climbing easier. To affix a piton, you must hold it in one hand and use a hammer to drive it in with your other hand. You can attach a rope to the hammered piton so that you don't fall all the way to the ground on a critical failure while [Climbing](/action/climb-player-core).",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -7052,7 +7052,7 @@
     "systemVersion": "1.2.10",
     "name": "Repair Toolkit",
     "slug": "repair-toolkit-player-core",
-    "descr": "A repair kit allows you to perform simple repairs while traveling. It contains a portable anvil, tongs, woodworking tools, a whetstone, and oils for conditioning leather and wood. You can use a repair kit to Repair items using the Crafting skill. You can draw and replace a worn repair toolkit as part of the action that uses it.",
+    "descr": "A repair kit allows you to perform simple repairs while traveling. It contains a portable anvil, tongs, woodworking tools, a whetstone, and oils for conditioning leather and wood. You can use a repair kit to [Repair](/action/repair-player-core) items using the [Crafting](/rule/crafting-skill-player-core) skill. You can draw and replace a worn repair toolkit as part of the action that uses it.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -7088,7 +7088,7 @@
     "systemVersion": "1.2.10",
     "name": "Repair Toolkit (Superb)",
     "slug": "repair-toolkit-superb-player-core",
-    "descr": "A repair kit allows you to perform simple repairs while traveling. It contains a portable anvil, tongs, woodworking tools, a whetstone, and oils for conditioning leather and wood. You can use a repair kit to Repair items using the Crafting skill. A superb repair kit gives you a +1 item bonus to the check. You can draw and replace a worn repair toolkit as part of the action that uses it.",
+    "descr": "A repair kit allows you to perform simple repairs while traveling. It contains a portable anvil, tongs, woodworking tools, a whetstone, and oils for conditioning leather and wood. You can use a repair kit to [Repair](/action/repair-player-core) items using the [Crafting](/rule/crafting-skill-player-core) skill. A superb repair kit gives you a +1 item bonus to the check. You can draw and replace a worn repair toolkit as part of the action that uses it.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -7466,7 +7466,7 @@
     "systemVersion": "1.2.10",
     "name": "Scholarly Journal",
     "slug": "scholarly-journal-player-core",
-    "descr": "Scholarly journals are uncommon. Each scholarly journal is a folio on a very specific topic, such as vampires or the history of a single town or neighborhood of a city. If you spend 1 minute referencing an academic journal before attempting a skill check to Recall Knowledge about the subject, you gain a +1 item bonus to the check. A compendium of journals costs five times as much as a single journal and requires both hands to use; each compendium contains several journals and grants its bonus on a broader topic, such as all undead or a whole city. The GM determines what scholarly journals are available in any location.",
+    "descr": "Scholarly journals are uncommon. Each scholarly journal is a folio on a very specific topic, such as vampires or the history of a single town or neighborhood of a city. If you spend 1 minute referencing an academic journal before attempting a skill check to [Recall Knowledge](/action/recall-knowledge-player-core) about the subject, you gain a +1 item bonus to the check. A compendium of journals costs five times as much as a single journal and requires both hands to use; each compendium contains several journals and grants its bonus on a broader topic, such as all [undead](/trait/undead) or a whole city. The GM determines what scholarly journals are available in any location.",
     "data": {
       "level": 3,
       "rarity": "uncommon",
@@ -7503,7 +7503,7 @@
     "systemVersion": "1.2.10",
     "name": "Scholarly Journal Compendium",
     "slug": "scholarly-journal-compendium-player-core",
-    "descr": "Scholarly journals are uncommon. Each scholarly journal is a folio on a very specific topic, such as vampires or the history of a single town or neighborhood of a city. If you spend 1 minute referencing an academic journal before attempting a skill check to Recall Knowledge about the subject, you gain a +1 item bonus to the check. A compendium of journals costs five times as much as a single journal and requires both hands to use; each compendium contains several journals and grants its bonus on a broader topic, such as all undead or a whole city. The GM determines what scholarly journals are available in any location.",
+    "descr": "Scholarly journals are uncommon. Each scholarly journal is a folio on a very specific topic, such as vampires or the history of a single town or neighborhood of a city. If you spend 1 minute referencing an academic journal before attempting a skill check to [Recall Knowledge](/action/recall-knowledge-player-core) about the subject, you gain a +1 item bonus to the check. A compendium of journals costs five times as much as a single journal and requires both hands to use; each compendium contains several journals and grants its bonus on a broader topic, such as all [undead](/trait/undead) or a whole city. The GM determines what scholarly journals are available in any location.",
     "data": {
       "level": 3,
       "rarity": "uncommon",
@@ -8339,7 +8339,7 @@
     "systemVersion": "1.2.10",
     "name": "Spiked Gauntlet",
     "slug": "spiked-gauntlet-player-core",
-    "descr": "Providing the same defensive function as a standard gauntlet, this version has a group of spikes protruding from the knuckles.",
+    "descr": "Providing the same defensive function as a standard [gauntlet](/item/gauntlet-player-core), this version has a group of spikes protruding from the knuckles.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -8771,7 +8771,7 @@
     "systemVersion": "1.2.10",
     "name": "Survey Map",
     "slug": "survey-map-player-core",
-    "descr": "Maps are uncommon. Most maps you can find are simple and functional. A survey map details a single location in excellent detail. One of these maps gives you a +1 item bonus to Survival checks and any skill checks to Recall Knowledge, provided the checks are related to the location detailed on the map. The GM determines what maps are available in any location.",
+    "descr": "Maps are uncommon. Most maps you can find are simple and functional. A survey map details a single location in excellent detail. One of these maps gives you a +1 item bonus to [Survival](/rule/survival-skill-player-core) checks and any skill checks to [Recall Knowledge](/action/recall-knowledge-player-core), provided the checks are related to the location detailed on the map. The GM determines what maps are available in any location.",
     "data": {
       "level": 3,
       "rarity": "uncommon",
@@ -8807,7 +8807,7 @@
     "systemVersion": "1.2.10",
     "name": "Survey Map (Atlas)",
     "slug": "survey-map-atlas-player-core",
-    "descr": "Maps are uncommon. Most maps you can find are simple and functional. A survey map details a single location in excellent detail.\n\nOne of these maps gives you a +1 item bonus to Survival checks and any skill checks to Recall Knowledge, provided the checks are related to the location detailed on the map.\n\nMaps sometimes come in atlases, containing a number of maps of the same quality, often on similar topics. An atlas costs five times as much as a single map and requires both hands to use.\n\nThe GM determines what maps are available in any location.",
+    "descr": "Maps are uncommon. Most maps you can find are simple and functional. A survey map details a single location in excellent detail.\n\nOne of these maps gives you a +1 item bonus to [Survival](/rule/survival-skill-player-core) checks and any skill checks to [Recall Knowledge](/action/recall-knowledge-player-core), provided the checks are related to the location detailed on the map.\n\nMaps sometimes come in atlases, containing a number of maps of the same quality, often on similar topics. An atlas costs five times as much as a single map and requires both hands to use.\n\nThe GM determines what maps are available in any location.",
     "data": {
       "level": 3,
       "rarity": "uncommon",
@@ -9139,7 +9139,7 @@
     "systemVersion": "1.2.10",
     "name": "Thieves' Toolkit",
     "slug": "thieves-toolkit-player-core",
-    "descr": "You need a thieves' toolkit to [Pick Locks](/action/pick-a-lock-player-core) or [Disable Devices](/action/disable-a-device-player-core) (of some types) using the Thievery skill.\n\nIf your thieves' toolkit is broken, you can repair it by replacing the lock picks with [Replacement Picks](/item/thieves-toolkit-replacement-picks-player-core) appropriate to your toolkit; this doesn't require using the [Repair](/action/repair-player-core) action. If you wear your thieves' toolkit, you can draw and replace it as part of the action that uses it.",
+    "descr": "You need a thieves' toolkit to [Pick Locks](/action/pick-a-lock-player-core) or [Disable Devices](/action/disable-a-device-player-core) (of some types) using the [Thievery](/rule/thievery-skill-player-core) skill.\n\nIf your thieves' toolkit is [broken](/condition/broken-player-core), you can repair it by replacing the lock picks with [Replacement Picks](/item/thieves-toolkit-replacement-picks-player-core) appropriate to your toolkit; this doesn't require using the [Repair](/action/repair-player-core) action. If you wear your thieves' toolkit, you can draw and replace it as part of the action that uses it.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -9211,7 +9211,7 @@
     "systemVersion": "1.2.10",
     "name": "Thieves' Toolkit (Infiltrator)",
     "slug": "thieves-toolkit-infiltrator-player-core",
-    "descr": "You need a thieves' toolkit to [Pick Locks](/action/pick-a-lock-player-core) or [Disable Devices](/action/disable-a-device-player-core) (of some types) using the Thievery skill. An infiltrator thieves' toolkit add a +1 item bonus to checks to Pick Locks and Disable Devices.\n\nIf your thieves' toolkit is broken, you can repair it by replacing the lock picks with [Replacement Picks](/item/thieves-toolkit-infiltrator-picks-player-core) appropriate to your tools; this doesn't require using the [Repair](/action/repair-player-core) action. If you wear your thieves' toolkit, you can draw and replace it as part of the action that uses it.",
+    "descr": "You need a thieves' toolkit to [Pick Locks](/action/pick-a-lock-player-core) or [Disable Devices](/action/disable-a-device-player-core) (of some types) using the [Thievery](/rule/thievery-skill-player-core) skill. An infiltrator thieves' toolkit add a +1 item bonus to checks to Pick Locks and Disable Devices.\n\nIf your thieves' toolkit is [broken](/condition/broken-player-core), you can repair it by replacing the lock picks with [Replacement Picks](/item/thieves-toolkit-infiltrator-picks-player-core) appropriate to your tools; this doesn't require using the [Repair](/action/repair-player-core) action. If you wear your thieves' toolkit, you can draw and replace it as part of the action that uses it.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -9435,7 +9435,7 @@
     "systemVersion": "1.2.10",
     "name": "Torch",
     "slug": "torch-player-core",
-    "descr": "A torch sheds bright light in a 20-foot radius (and dim light to the next 20 feet) for 1 hour. It can be used as an improvised weapon that deals 1d4 bludgeoning damage plus 1 fire damage.",
+    "descr": "A torch sheds [bright light](/rule/bright-light-rules-2402) in a 20-foot radius (and [dim light](/rule/dim-light-rules-2403) to the next 20 feet) for 1 hour. It can be used as an improvised weapon that deals 1d4 bludgeoning damage plus 1 fire damage.",
     "data": {
       "level": 0,
       "rarity": "common",

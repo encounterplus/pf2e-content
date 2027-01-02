@@ -4205,7 +4205,7 @@
     "systemVersion": "1.2.10",
     "name": "Persistent Damage",
     "slug": "persistent-damage-player-core",
-    "descr": "You are taking damage from an ongoing effect, such as from being lit on fire. This appears as \"X persistent [type] damage,\" where \"X\" is the amount of damage dealt and \"[type]\" is the damage type. Like normal damage, it can be doubled or halved based on the results of an attack roll or saving throw. Instead of taking persistent damage immediately, you take it at the end of each of your turns as long as you have the condition, rolling any damage dice anew each time. After you take persistent damage, roll a Flat DC 15 to see if you recover from the persistent damage. If you succeed, the condition ends.",
+    "descr": "You are taking damage from an ongoing effect, such as from being lit on fire. This appears as \"X persistent [type] damage,\" where \"X\" is the amount of damage dealt and \"[type]\" is the damage type. Like normal damage, it can be doubled or halved based on the results of an attack roll or saving throw. Instead of taking persistent damage immediately, you take it at the end of each of your turns as long as you have the condition, rolling any damage dice anew each time. After you take persistent damage, roll a Flat DC 15 to see if you recover from the persistent damage. If you succeed, the condition ends.\n\n**Assisted Recovery** You or an ally can usually spend 2 actions on a suitable intervention for one type of persistent damage. You can benefit once per round. Attempt an extra DC 15 flat check immediately. The GM may lower the DC to 10 for an especially effective method, end the damage without a check, or adjust the action cost.\n\n**Multiple Sources** Resolve different damage types separately. For the same type, keep only the higher amount. The GM decides when the damage ends naturally, usually after 1 minute.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -4395,7 +4395,7 @@
     "systemVersion": "1.2.10",
     "name": "Sickened",
     "slug": "sickened-player-core",
-    "descr": "Rules",
+    "descr": "You feel ill. Sickened always includes a value. You take a status penalty equal to this value on all your checks and DCs. You can't willingly ingest anything—including elixirs and potions—while sickened.\n\nYou can spend a single action retching in an attempt to recover, which lets you immediately attempt a Fortitude save against the DC of the effect that made you sickened. On a success, you reduce your sickened value by 1 (or by 2 on a critical success).",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -9289,7 +9289,7 @@
     "systemVersion": "1.2.10",
     "name": "Spell Effect: Vital Beacon",
     "slug": "spell-effect-vital-beacon-player-core",
-    "descr": "Granted by Vital Beacon\n\nEither you or an ally can use an [Interact](/action/interact-player-core) action to supplicate and lay hands upon you to regain (item level)d((2+2*effect value)) healing vitality Hit Points. This healing decreases each time the beacon heals someone.",
+    "descr": "Granted by [Vital Beacon](/spell/vital-beacon-player-core). Once per round, you or an ally can [Interact](/action/interact-player-core) to receive healing. Roll one die per spell rank. The first use heals d10s, then d8s, then d6s, then d4s. The spell ends after the fourth use.",
     "data": {
       "rarity": "common",
       "traits": [],

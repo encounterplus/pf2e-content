@@ -14,7 +14,7 @@
         "archetype",
         "stance"
       ],
-      "prerequisites": "Undersea Privateer Dedication",
+      "prerequisites": "[Undersea Privateer Dedication](/feat/undersea-privateer-dedication-hellfire-dispatches-feat-feat-8915)",
       "frequency": "",
       "requirements": "You’re in or under water.",
       "trigger": "",
@@ -68,7 +68,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Snarecrafter Dedication",
+      "prerequisites": "[Snarecrafter Dedication](/feat/snarecrafter-dedication-player-core-2)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -117,7 +117,7 @@
         "archetype",
         "skill"
       ],
-      "prerequisites": "Undersea Privateer Dedication",
+      "prerequisites": "[Undersea Privateer Dedication](/feat/undersea-privateer-dedication-hellfire-dispatches-feat-feat-8915)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -170,7 +170,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Snarecrafter Dedication",
+      "prerequisites": "[Snarecrafter Dedication](/feat/snarecrafter-dedication-player-core-2)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -218,7 +218,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Undersea Privateer Dedication; you have a Swim speed",
+      "prerequisites": "[Undersea Privateer Dedication](/feat/undersea-privateer-dedication-hellfire-dispatches-feat-feat-8915); you have a Swim speed",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -266,7 +266,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Undersea Privateer Dedication",
+      "prerequisites": "[Undersea Privateer Dedication](/feat/undersea-privateer-dedication-hellfire-dispatches-feat-feat-8915)",
       "frequency": "once per round",
       "requirements": "You’re underwater.",
       "trigger": "",
@@ -315,7 +315,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Undersea Privateer Dedication",
+      "prerequisites": "[Undersea Privateer Dedication](/feat/undersea-privateer-dedication-hellfire-dispatches-feat-feat-8915)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -366,7 +366,7 @@
         "attack",
         "manipulate"
       ],
-      "prerequisites": "Anchor Stance",
+      "prerequisites": "[Anchor Stance](/feat/anchor-stance-hellfire-dispatches-feat-feat-8916)",
       "frequency": "",
       "requirements": "You're in Anchor Stance, and your target is within 5 feet of the edge of a water vehicle or already in the water.",
       "trigger": "",
@@ -425,7 +425,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Undersea Privateer Dedication; Propelled Leap",
+      "prerequisites": "[Undersea Privateer Dedication](/feat/undersea-privateer-dedication-hellfire-dispatches-feat-feat-8915); [Propelled Leap](/feat/propelled-leap-hellfire-dispatches-feat-feat-8925)",
       "frequency": "",
       "requirements": "",
       "trigger": "You reach the top of your Propelled Leap.",
@@ -467,14 +467,14 @@
     "systemVersion": "1.2.10",
     "name": "Ship's Shadow",
     "slug": "ship-s-shadow-hellfire-dispatches-feat-feat-8924",
-    "descr": "**Archetype** [Undersea Privateer](/archetype/undersea-privateer-hellfire-dispatches-archetype-archetype-379)\n\n**Prerequisites**\n[Undersea Privateer Dedication](/feat/undersea-privateer-dedication-hellfire-dispatches-feat-feat-8915); Expert in Stealth\n\n---\n\nAfter extensive training around and on board ships, you've learned how to use their size and contours to conceal yourself. When in the water within 20 feet of a sea vehicle or climbing aboard one, you can move at your full Speed while [Sneaking](/action/sneak-player-core).",
+    "descr": "**Archetype** [Undersea Privateer](/archetype/undersea-privateer-hellfire-dispatches-archetype-archetype-379)\n\n**Prerequisites**\n[Undersea Privateer Dedication](/feat/undersea-privateer-dedication-hellfire-dispatches-feat-feat-8915); Expert in [Stealth](/rule/stealth-skill-player-core)\n\n---\n\nAfter extensive training around and on board ships, you've learned how to use their size and contours to conceal yourself. When in the water within 20 feet of a sea vehicle or climbing aboard one, you can move at your full Speed while [Sneaking](/action/sneak-player-core).",
     "data": {
       "level": 10,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Undersea Privateer Dedication; Expert in Stealth",
+      "prerequisites": "[Undersea Privateer Dedication](/feat/undersea-privateer-dedication-hellfire-dispatches-feat-feat-8915); Expert in [Stealth](/rule/stealth-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -522,7 +522,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Undersea Privateer Dedication",
+      "prerequisites": "[Undersea Privateer Dedication](/feat/undersea-privateer-dedication-hellfire-dispatches-feat-feat-8915)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -563,7 +563,7 @@
     "systemVersion": "1.2.10",
     "name": "Slippery as an Eel",
     "slug": "slippery-as-an-eel-hellfire-dispatches-feat-feat-8920",
-    "descr": "**Archetype** [Undersea Privateer](/archetype/undersea-privateer-hellfire-dispatches-archetype-archetype-379)\n\n**Prerequisites**\n[Undersea Privateer Dedication](/feat/undersea-privateer-dedication-hellfire-dispatches-feat-feat-8915); Trained in Acrobatics\n\n---\n\nYou mimic the serpentine movements of an eel. While underwater, you gain a +2 circumstance bonus to Acrobatics checks to [Escape](/action/escape-player-core), [Squeeze](/action/squeeze-player-core), and [Tumble Through](/action/tumble-through-player-core).",
+    "descr": "**Archetype** [Undersea Privateer](/archetype/undersea-privateer-hellfire-dispatches-archetype-archetype-379)\n\n**Prerequisites**\n[Undersea Privateer Dedication](/feat/undersea-privateer-dedication-hellfire-dispatches-feat-feat-8915); Trained in [Acrobatics](/rule/acrobatics-skill-player-core)\n\n---\n\nYou mimic the serpentine movements of an eel. While underwater, you gain a +2 circumstance bonus to Acrobatics checks to [Escape](/action/escape-player-core), [Squeeze](/action/squeeze-player-core), and [Tumble Through](/action/tumble-through-player-core).",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -571,7 +571,7 @@
         "archetype",
         "skill"
       ],
-      "prerequisites": "Undersea Privateer Dedication; Trained in Acrobatics",
+      "prerequisites": "[Undersea Privateer Dedication](/feat/undersea-privateer-dedication-hellfire-dispatches-feat-feat-8915); Trained in [Acrobatics](/rule/acrobatics-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -617,7 +617,7 @@
     "systemVersion": "1.2.10",
     "name": "Stealthy as an Octopus",
     "slug": "stealthy-as-an-octopus-hellfire-dispatches-feat-feat-8921",
-    "descr": "**Archetype** [Undersea Privateer](/archetype/undersea-privateer-hellfire-dispatches-archetype-archetype-379)\n\n**Prerequisites**\n[Undersea Privateer Dedication](/feat/undersea-privateer-dedication-hellfire-dispatches-feat-feat-8915); Expert in Stealth\n\n---\n\nYou're an expert at using the dark of the ocean to conceal yourself. As long as you're separated from a creature by 20 or more feet of water, the turbulence of the water grants you enough cover to attempt to [Hide](/action/hide-player-core) from that creature.",
+    "descr": "**Archetype** [Undersea Privateer](/archetype/undersea-privateer-hellfire-dispatches-archetype-archetype-379)\n\n**Prerequisites**\n[Undersea Privateer Dedication](/feat/undersea-privateer-dedication-hellfire-dispatches-feat-feat-8915); Expert in [Stealth](/rule/stealth-skill-player-core)\n\n---\n\nYou're an expert at using the dark of the ocean to conceal yourself. As long as you're separated from a creature by 20 or more feet of water, the turbulence of the water grants you enough cover to attempt to [Hide](/action/hide-player-core) from that creature.",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -625,7 +625,7 @@
         "archetype",
         "skill"
       ],
-      "prerequisites": "Undersea Privateer Dedication; Expert in Stealth",
+      "prerequisites": "[Undersea Privateer Dedication](/feat/undersea-privateer-dedication-hellfire-dispatches-feat-feat-8915); Expert in [Stealth](/rule/stealth-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -679,7 +679,7 @@
         "archetype",
         "fortune"
       ],
-      "prerequisites": "Dandy Dedication",
+      "prerequisites": "[Dandy Dedication](/feat/dandy-dedication-player-core-2)",
       "frequency": "",
       "requirements": "",
       "trigger": "An ally within 30 feet fails a Will saving throw against a mental effect.",
@@ -733,7 +733,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Undersea Privateer Dedication",
+      "prerequisites": "[Undersea Privateer Dedication](/feat/undersea-privateer-dedication-hellfire-dispatches-feat-feat-8915)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -782,7 +782,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Undersea Privateer Dedication",
+      "prerequisites": "[Undersea Privateer Dedication](/feat/undersea-privateer-dedication-hellfire-dispatches-feat-feat-8915)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -823,7 +823,7 @@
     "systemVersion": "1.2.10",
     "name": "Undersea Privateer Dedication",
     "slug": "undersea-privateer-dedication-hellfire-dispatches-feat-feat-8915",
-    "descr": "**Archetype** [Undersea Privateer](/archetype/undersea-privateer-hellfire-dispatches-archetype-archetype-379)\n\n**Prerequisites**\nTrained in Athletics\n\n---\n\nYour training has taught you the basics of underwater combat. You become an expert in Athletics and gain the [Underwater Marauder](/feat/underwater-marauder-player-core) skill feat. If you're at least an expert in the weapon you're using when fighting in or underwater, you get the critical specialization effect of that weapon when you get a critical hit with it.\n\n## Undersea Privateer Dedication leads to...\n\n[Anchor Stance](/feat/anchor-stance-hellfire-dispatches-feat-feat-8916), [Boarding Party](/feat/boarding-party-hellfire-dispatches-feat-feat-8922), [Fast Swimmer](/feat/fast-swimmer-hellfire-dispatches-feat-feat-8917), [Float Free](/feat/float-free-hellfire-dispatches-feat-feat-8919), [Propelled Leap](/feat/propelled-leap-hellfire-dispatches-feat-feat-8925), [Sailfish Strike](/feat/sailfish-strike-hellfire-dispatches-feat-feat-8927), [Ship's Shadow](/feat/ship-s-shadow-hellfire-dispatches-feat-feat-8924), [Shroud of the Seas](/feat/shroud-of-the-seas-hellfire-dispatches-feat-feat-8926), [Slippery as an Eel](/feat/slippery-as-an-eel-hellfire-dispatches-feat-feat-8920), [Stealthy as an Octopus](/feat/stealthy-as-an-octopus-hellfire-dispatches-feat-feat-8921), [Tidal Wave](/feat/tidal-wave-hellfire-dispatches-feat-feat-8928), [Trained Swimmer](/feat/trained-swimmer-hellfire-dispatches-feat-feat-8918)",
+    "descr": "**Archetype** [Undersea Privateer](/archetype/undersea-privateer-hellfire-dispatches-archetype-archetype-379)\n\n**Prerequisites**\nTrained in [Athletics](/rule/athletics-skill-player-core)\n\n---\n\nYour training has taught you the basics of underwater combat. You become an expert in Athletics and gain the [Underwater Marauder](/feat/underwater-marauder-player-core) skill feat. If you're at least an expert in the weapon you're using when fighting in or underwater, you get the critical specialization effect of that weapon when you get a critical hit with it.\n\n## Undersea Privateer Dedication leads to...\n\n[Anchor Stance](/feat/anchor-stance-hellfire-dispatches-feat-feat-8916), [Boarding Party](/feat/boarding-party-hellfire-dispatches-feat-feat-8922), [Fast Swimmer](/feat/fast-swimmer-hellfire-dispatches-feat-feat-8917), [Float Free](/feat/float-free-hellfire-dispatches-feat-feat-8919), [Propelled Leap](/feat/propelled-leap-hellfire-dispatches-feat-feat-8925), [Sailfish Strike](/feat/sailfish-strike-hellfire-dispatches-feat-feat-8927), [Ship's Shadow](/feat/ship-s-shadow-hellfire-dispatches-feat-feat-8924), [Shroud of the Seas](/feat/shroud-of-the-seas-hellfire-dispatches-feat-feat-8926), [Slippery as an Eel](/feat/slippery-as-an-eel-hellfire-dispatches-feat-feat-8920), [Stealthy as an Octopus](/feat/stealthy-as-an-octopus-hellfire-dispatches-feat-feat-8921), [Tidal Wave](/feat/tidal-wave-hellfire-dispatches-feat-feat-8928), [Trained Swimmer](/feat/trained-swimmer-hellfire-dispatches-feat-feat-8918)",
     "data": {
       "level": 2,
       "rarity": "uncommon",
@@ -831,7 +831,7 @@
         "archetype",
         "dedication"
       ],
-      "prerequisites": "Trained in Athletics",
+      "prerequisites": "Trained in [Athletics](/rule/athletics-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",

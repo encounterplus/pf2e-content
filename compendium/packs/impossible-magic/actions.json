@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "Act Together",
     "slug": "act-together-impossible-magic-action-action-4268",
-    "descr": "**Frequency** once per round\n\nYou and your eidolon act as one. Either you or your eidolon takes an action or activity using the same number of actions as Act Together, and the other takes a single action.\n\n For example, if you spent 2 actions to Act Together, you could cast [_breathe fire_](/spell/breathe-fire-player-core) (2 actions) and your eidolon could Strike (1 action), or your eidolon could use their Dragon Breath (2 actions) and you could Stride (1 action).\n\n This lets you each use separate [exploration activities](/rule/exploration-activities-rules-2442) like [Avoid Notice](/action/avoid-notice-player-core) as you travel.",
+    "descr": "**Cost** Single Action to Three Actions\n\n**Frequency** once per round\n\nYou and your eidolon act as one. Either you or your eidolon takes an action or activity using the same number of actions as Act Together, and the other takes a single action.\n\n For example, if you spent 2 actions to Act Together, you could cast [_breathe fire_](/spell/breathe-fire-player-core) (2 actions) and your eidolon could Strike (1 action), or your eidolon could use their Dragon Breath (2 actions) and you could Stride (1 action).\n\n This lets you each use separate [exploration activities](/rule/exploration-activities-rules-2442) like [Avoid Notice](/action/avoid-notice-player-core) as you travel.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -58,7 +58,7 @@
     "systemVersion": "1.2.10",
     "name": "Arcane Cascade",
     "slug": "arcane-cascade-impossible-magic-action-action-4261",
-    "descr": "---\n\nYou cycle arcane power through your body and weapon using specialized forms, breathing, or footwork. While you're in the stance, your melee [Strikes](/action/strike-player-core) gain the [arcane](/trait/arcane) trait (making them magical) and deal 1 extra force damage, and you gain [resistance](/rule/resistance-rules-2318) 1 to damage from spells. If you have the weapon specialization class feature, the damage and resistance increase to 2, and if you have greater weapon specialization, they increase to 3.\n\n If you [Cast a Spell](/action/cast-a-spell-player-core) and then enter Arcane Cascade on the same turn, you can change the damage from the stance to any one damage type that spell could deal instead of force.",
+    "descr": "**Cost** Single Action\n\nYou cycle arcane power through your body and weapon using specialized forms, breathing, or footwork. While you're in the stance, your melee [Strikes](/action/strike-player-core) gain the [arcane](/trait/arcane) trait (making them magical) and deal 1 extra force damage, and you gain [resistance](/rule/resistance-rules-2318) 1 to damage from spells. If you have the weapon specialization class feature, the damage and resistance increase to 2, and if you have greater weapon specialization, they increase to 3.\n\n If you [Cast a Spell](/action/cast-a-spell-player-core) and then enter Arcane Cascade on the same turn, you can change the damage from the stance to any one damage type that spell could deal instead of force.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -163,7 +163,7 @@
     "systemVersion": "1.2.10",
     "name": "Double Spellstrike",
     "slug": "double-spellstrike-impossible-magic-action-action-4262",
-    "descr": "**Frequency** once per day\n\n**Requirements** Your Spellstrike is charged.\n\nYou [Spellstrike](/action/spellstrike-impossible-magic-action-action-4260), but you cast two spells instead of one. The combined rank of the spells must be 10 or less, and they must both meet the normal criteria for spells you can cast in a Spellstrike.",
+    "descr": "**Cost** Two Actions\n\n**Frequency** once per day\n\n**Requirements** Your Spellstrike is charged.\n\nYou [Spellstrike](/action/spellstrike-impossible-magic-action-action-4260), but you cast two spells instead of one. The combined rank of the spells must be 10 or less, and they must both meet the normal criteria for spells you can cast in a Spellstrike.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -210,7 +210,7 @@
     "systemVersion": "1.2.10",
     "name": "Fuel Impossible Spell",
     "slug": "fuel-impossible-spell-impossible-magic-action-action-4271",
-    "descr": "---\n\nYou put more of yourself on the line to draw forth the hidden potentials behind an impossible spell. You empower the effect of one of your active impossible spells further as detailed under the spell's description. Every time you Fuel an Impossible Spell, you become [doomed](/condition/doomed-player-core) 1 or increase your doomed condition by 1 if you' re already doomed.",
+    "descr": "**Cost** Single Action\n\nYou put more of yourself on the line to draw forth the hidden potentials behind an impossible spell. You empower the effect of one of your active impossible spells further as detailed under the spell's description. Every time you Fuel an Impossible Spell, you become [doomed](/condition/doomed-player-core) 1 or increase your doomed condition by 1 if you' re already doomed.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -257,7 +257,7 @@
     "systemVersion": "1.2.10",
     "name": "Inevitable Return",
     "slug": "inevitable-return-impossible-magic-action-action-4263",
-    "descr": "**Trigger** A Small or Medium enemy within 30 feet dies.\n\nThe deaths of those around you simply fuel your undead army. You create a thrall in the triggering corpse’s space. This thrall is the same size as the triggering creature.",
+    "descr": "**Cost** Reaction\n\n**Trigger** A Small or Medium enemy within 30 feet dies.\n\nThe deaths of those around you simply fuel your undead army. You create a thrall in the triggering corpse’s space. This thrall is the same size as the triggering creature.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -316,7 +316,7 @@
     "systemVersion": "1.2.10",
     "name": "Invoke Rune",
     "slug": "invoke-rune-impossible-magic-action-action-4265",
-    "descr": "---\n\nYou utter the names of up to two of your runes within 30 feet, and each of which blazes with power, applying the effect in its Invocation entry. An invoked rune then fades away, its task completed. Though you can invoke up to two runes with a single Invoke Rune action, creatures that would be affected by multiple copies of the same rune are affected only once, as normal for duplicate effects.",
+    "descr": "**Cost** Single Action\n\nYou utter the names of up to two of your runes within 30 feet, and each of which blazes with power, applying the effect in its Invocation entry. An invoked rune then fades away, its task completed. Though you can invoke up to two runes with a single Invoke Rune action, creatures that would be affected by multiple copies of the same rune are affected only once, as normal for duplicate effects.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -375,7 +375,7 @@
     "systemVersion": "1.2.10",
     "name": "Manifest Eidolon",
     "slug": "manifest-eidolon-impossible-magic-action-action-4267",
-    "descr": "---\n\nYour eidolon appears in an open space adjacent to you, and can then take a single action. If your eidolon was already manifested, you unmanifest them instead.\n\n The conduit that allows your eidolon to manifest is also a tether between you. Your eidolon must remain within 100 feet of you at all times and can't willingly go beyond that limit. If forced beyond this distance, or if you are reduced to 0 Hit Points or your eidolon were to die, your eidolon's physical form unmanifests, and you need to use Manifest Eidolon to manifest them again.\n\n**Special** This activity has the trait matching your eidolon's tradition ([arcane](/trait/arcane), [divine](/trait/divine), [occult](/trait/occult), or [primal](/trait/primal)).",
+    "descr": "**Cost** Three Actions\n\nYour eidolon appears in an open space adjacent to you, and can then take a single action. If your eidolon was already manifested, you unmanifest them instead.\n\n The conduit that allows your eidolon to manifest is also a tether between you. Your eidolon must remain within 100 feet of you at all times and can't willingly go beyond that limit. If forced beyond this distance, or if you are reduced to 0 Hit Points or your eidolon were to die, your eidolon's physical form unmanifests, and you need to use Manifest Eidolon to manifest them again.\n\n**Special** This activity has the trait matching your eidolon's tradition ([arcane](/trait/arcane), [divine](/trait/divine), [occult](/trait/occult), or [primal](/trait/primal)).",
     "data": {
       "rarity": "common",
       "traits": [
@@ -440,7 +440,7 @@
     "systemVersion": "1.2.10",
     "name": "Share Senses",
     "slug": "share-senses-impossible-magic-action-action-4269",
-    "descr": "**Requirements** Your eidolon is manifested.\n\nYou project your senses into your eidolon, allowing you to perceive through them. When you do, you lose all sensory information from your own body but can sense through your eidolon's body for up to 1 minute. You can Dismiss this effect.\n\n**Special** This action has the trait matching your eidolon's tradition ([arcane](/trait/arcane), [divine](/trait/divine), [occult](/trait/occult), or [primal](/trait/primal)). Your eidolon can also use this ability. When they do, they project their senses into your body.",
+    "descr": "**Cost** Single Action\n\n**Requirements** Your eidolon is manifested.\n\nYou project your senses into your eidolon, allowing you to perceive through them. When you do, you lose all sensory information from your own body but can sense through your eidolon's body for up to 1 minute. You can Dismiss this effect.\n\n**Special** This action has the trait matching your eidolon's tradition ([arcane](/trait/arcane), [divine](/trait/divine), [occult](/trait/occult), or [primal](/trait/primal)). Your eidolon can also use this ability. When they do, they project their senses into your body.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -499,7 +499,7 @@
     "systemVersion": "1.2.10",
     "name": "Spellstrike",
     "slug": "spellstrike-impossible-magic-action-action-4260",
-    "descr": "**Frequency** until recharged (see below)\n\nYou channel a spell into a punch or sword thrust to deliver a combined attack. You cast a spell that takes 1 or 2 actions to cast and requires either a spell attack roll or a saving throw. You imbue its effects into an attack instead of executing the spell normally. Make a melee [Strike](/action/strike-player-core) with a weapon or unarmed attack. This counts as two attacks for your multiple attack penalty, but you don't apply the penalty until after you've completed the Spellstrike. The infusion of spell energy grants your Strike the [arcane](/trait/arcane) trait, making it magical. If the spell required a spell attack roll, use your Strike's results to determine the effects of both the Strike and the spell. If the spell required a save, the target of the Strike rolls its saving throw normally regardless of your attack roll's result unless your Strike was a critical failure, in which case your spell is disrupted. Combine the Strike and spell's damage for the purpose of [resistances](/rule/resistance-rules-2318) and [weaknesses](/rule/weakness-rules-2317).\n\n After you use Spellstrike, you can't do so again until you recharge your Spellstrike as a single action, which has the [concentrate](/trait/concentrate) trait. You also recharge your Spellstrike when you cast a conflux spell that takes at least 1 action to cast; casting a focus spell of another type doesn't recharge your Spellstrike.",
+    "descr": "**Cost** Two Actions\n\n**Frequency** until recharged (see below)\n\nYou channel a spell into a punch or sword thrust to deliver a combined attack. You cast a spell that takes 1 or 2 actions to cast and requires either a spell attack roll or a saving throw. You imbue its effects into an attack instead of executing the spell normally. Make a melee [Strike](/action/strike-player-core) with a weapon or unarmed attack. This counts as two attacks for your multiple attack penalty, but you don't apply the penalty until after you've completed the Spellstrike. The infusion of spell energy grants your Strike the [arcane](/trait/arcane) trait, making it magical. If the spell required a spell attack roll, use your Strike's results to determine the effects of both the Strike and the spell. If the spell required a save, the target of the Strike rolls its saving throw normally regardless of your attack roll's result unless your Strike was a critical failure, in which case your spell is disrupted. Combine the Strike and spell's damage for the purpose of [resistances](/rule/resistance-rules-2318) and [weaknesses](/rule/weakness-rules-2317).\n\n After you use Spellstrike, you can't do so again until you recharge your Spellstrike as a single action, which has the [concentrate](/trait/concentrate) trait. You also recharge your Spellstrike when you cast a conflux spell that takes at least 1 action to cast; casting a focus spell of another type doesn't recharge your Spellstrike.",
     "data": {
       "rarity": "common",
       "traits": [
@@ -546,7 +546,7 @@
     "systemVersion": "1.2.10",
     "name": "Trace Rune",
     "slug": "trace-rune-impossible-magic-action-action-4264",
-    "descr": "---\n\nYour fingers dance, glowing light leaving behind the image of a rune. You apply one rune to an adjacent target matching the rune's Usage entry. You can have any number of runes traced at a time, but each rune remains only until the end of your next turn.\n\n If you spend 2 actions to Trace a Rune, you draw the rune in the air, causing it to appear on a target within 30 feet.",
+    "descr": "**Cost** Single Action or Two Actions\n\nYour fingers dance, glowing light leaving behind the image of a rune. You apply one rune to an adjacent target matching the rune's Usage entry. You can have any number of runes traced at a time, but each rune remains only until the end of your next turn.\n\n If you spend 2 actions to Trace a Rune, you draw the rune in the air, causing it to appear on a target within 30 feet.",
     "data": {
       "rarity": "common",
       "traits": [

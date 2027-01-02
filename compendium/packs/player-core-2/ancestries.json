@@ -39,6 +39,24 @@
           "label": "humanoid",
           "slug": "humanoid"
         }
+      ],
+      "abilities": [
+        {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Choose a number of additional languages equal to your Intelligence modifier (minimum 0). Choose from [Draconic](/language/draconic), [Elven](/language/elven), [Gnomish](/language/gnomish), [Goblin](/language/goblin), [Halfling](/language/halfling), [Iruxi](/language/iruxi), [Jotun](/language/jotun), [Fey](/language/fey), or any other languages to which you have access."
+        },
+        {
+          "name": "Low-Light Vision",
+          "text": "You can see in [dim light](/rule/dim-light-rules-2403) as though it were [bright light](/rule/bright-light-rules-2402), so you ignore the [concealed](/condition/concealed-player-core) condition due to dim light."
+        },
+        {
+          "name": "Land on Your Feet",
+          "text": "When you fall, you take only half the normal damage and don't land [prone](/condition/prone-player-core)."
+        }
       ]
     },
     "attributes": {
@@ -100,6 +118,20 @@
         {
           "label": "humanoid",
           "slug": "humanoid"
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Choose a number of additional languages equal to your Intelligence modifier (minimum 0). Choose from [Draconic](/language/draconic), [Dwarven](/language/dwarven), [Jotun](/language/jotun), [Halfling](/language/halfling), [Kholo](/language/kholo), [Orcish](/language/orcish), or any other languages to which you have access."
+        },
+        {
+          "name": "Darkvision",
+          "text": "You can see in [darkness](/rule/darkness-rules-2404) and [dim light](/rule/dim-light-rules-2403) just as well as you can see in [bright light](/rule/bright-light-rules-2402), though your vision in darkness is in black and white."
         }
       ]
     },
@@ -163,6 +195,24 @@
           "label": "kholo",
           "slug": "kholo"
         }
+      ],
+      "abilities": [
+        {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Choose a number of additional languages equal to your Intelligence modifier (minimum 0). Choose from [Draconic](/language/draconic), [Elven](/language/elven), [Fey](/language/fey), [Iruxi](/language/iruxi), [Necril](/language/necril), [Orcish](/language/orcish), or any other languages to which you have access."
+        },
+        {
+          "name": "Bite",
+          "text": "You have a jaws [unarmed](/trait/unarmed) attack that deals 1d6 piercing damage. Your jaws are in the brawling group."
+        },
+        {
+          "name": "Low-Light Vision",
+          "text": "You can see in [dim light](/rule/dim-light-rules-2403) as though it were [bright light](/rule/bright-light-rules-2402), so you ignore the [concealed](/condition/concealed-player-core) condition due to dim light."
+        }
       ]
     },
     "attributes": {
@@ -224,6 +274,20 @@
         {
           "label": "kobold",
           "slug": "kobold"
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Choose a number of additional languages equal to your Intelligence modifier (minimum 0). Choose from [Aklo](/language/aklo), [Diabolic](/language/diabolic), [Draconic](/language/draconic), [Dwarven](/language/dwarven), [Empyrean](/language/empyrean), [Fey](/language/fey), [Gnomish](/language/gnomish), [Petran](/language/petran), or any other languages to which you have access."
+        },
+        {
+          "name": "Darkvision",
+          "text": "You can see in [darkness](/rule/darkness-rules-2404) and [dim light](/rule/dim-light-rules-2403) just as well as you can see in [bright light](/rule/bright-light-rules-2402), though your vision in darkness is in black and white."
         }
       ]
     },
@@ -287,6 +351,24 @@
           "label": "lizardfolk",
           "slug": "lizardfolk"
         }
+      ],
+      "abilities": [
+        {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Choose a number of additional languages equal to your Intelligence modifier (minimum 0). Choose from [Amurrun](/language/amurrun), [Boggard](/language/boggard), [Draconic](/language/draconic), [Elven](/language/elven), [Fey](/language/fey), [Jotun](/language/jotun), [Thalassic](/language/thalassic), or any other languages to which you have access."
+        },
+        {
+          "name": "Claws",
+          "text": "You have a claw [unarmed](/trait/unarmed) attack that deals 1d4 slashing damage, is in the brawling group, and has the [agile](/trait/agile) and [finesse](/trait/finesse) traits."
+        },
+        {
+          "name": "Aquatic Adaptation",
+          "text": "You gain the [Breath Control](/feat/breath-control-player-core) general feat as a bonus feat."
+        }
       ]
     },
     "attributes": {
@@ -349,6 +431,24 @@
           "label": "ratfolk",
           "slug": "ratfolk"
         }
+      ],
+      "abilities": [
+        {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Choose a number of additional languages equal to your Intelligence modifier (minimum 0). Choose from [Aklo](/language/aklo), [Draconic](/language/draconic), [Dwarven](/language/dwarven), [Gnomish](/language/gnomish), [Goblin](/language/goblin), [Halfling](/language/halfling), [Kholo](/language/kholo), [Orcish](/language/orcish), [Sakvroth](/language/sakvroth), or any other languages to which you have access."
+        },
+        {
+          "name": "Low-Light Vision",
+          "text": "You can see in [dim light](/rule/dim-light-rules-2403) as though it were [bright light](/rule/bright-light-rules-2402), so you ignore the [concealed](/condition/concealed-player-core) condition due to dim light."
+        },
+        {
+          "name": "Sharp Teeth",
+          "text": "You have a jaws [unarmed](/trait/unarmed) attack that deals 1d4 piercing damage, is in the brawling group, and has the [agile](/trait/agile) and [finesse](/trait/finesse) traits."
+        }
       ]
     },
     "attributes": {
@@ -407,6 +507,24 @@
         {
           "label": "tengu",
           "slug": "tengu"
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Choose a number of additional languages equal to your Intelligence modifier (minimum 0). Choose from [Dwarven](/language/dwarven), [Elven](/language/elven), [Halfling](/language/halfling), [Gnomish](/language/gnomish), [Goblin](/language/goblin), [Fey](/language/fey), or any other languages to which you have access."
+        },
+        {
+          "name": "Low-Light Vision",
+          "text": "You can see in [dim light](/rule/dim-light-rules-2403) as though it were [bright light](/rule/bright-light-rules-2402), so you ignore the [concealed](/condition/concealed-player-core) condition due to dim light."
+        },
+        {
+          "name": "Sharp Beak",
+          "text": "You have a beak [unarmed](/trait/unarmed) attack that deals 1d6 piercing damage. Your beak is in the brawling weapon group and has the [finesse](/trait/finesse) and unarmed traits."
         }
       ]
     },
@@ -469,6 +587,24 @@
         {
           "label": "tripkee",
           "slug": "tripkee"
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Free Attribute Boost",
+          "text": "Choose one additional attribute to boost. See [Attribute Boosts & Flaws](/rule/attribute-boosts-flaws-rules-2079)."
+        },
+        {
+          "name": "Additional Languages",
+          "text": "Choose a number of additional languages equal to your Intelligence modifier (minimum 0). Choose from [Boggard](/language/boggard), [Chthonian](/language/chthonian), [Draconic](/language/draconic), [Elven](/language/elven), [Fey](/language/fey), [Iruxi](/language/iruxi), [Thalassic](/language/thalassic), or any other languages to which you have access."
+        },
+        {
+          "name": "Low-Light Vision",
+          "text": "You can see in [dim light](/rule/dim-light-rules-2403) as though it were [bright light](/rule/bright-light-rules-2402), so you ignore the [concealed](/condition/concealed-player-core) condition due to dim light."
+        },
+        {
+          "name": "Natural Climber",
+          "text": "You gain a +2 circumstance bonus to [Athletics](/rule/athletics-skill-player-core) checks to [Climb](/action/climb-player-core)."
         }
       ]
     },

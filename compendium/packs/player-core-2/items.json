@@ -306,7 +306,7 @@
     "systemVersion": "1.2.10",
     "name": "Alchemist Goggles",
     "slug": "alchemist-goggles-player-core-2",
-    "descr": "These brass goggles are engraved with flame patterns and have thick, heavy lenses.\n\nWhile worn, they give you a +1 item bonus to Crafting checks to [Craft](/action/craft-player-core) alchemical items. When making Strikes with alchemical bombs, you ignore lesser cover.\n\nIf your Strike with an alchemical bomb fails (but doesn't critically fail), you gain a +1 item bonus to the splash damage the target of the Strike takes.",
+    "descr": "These brass goggles are engraved with flame patterns and have thick, heavy lenses.\n\nWhile worn, they give you a +1 item bonus to Crafting checks to [Craft](/action/craft-player-core) alchemical items. When making [Strikes](/action/strike-player-core) with alchemical bombs, you ignore lesser [cover](/rule/cover-rules-2372).\n\nIf your Strike with an alchemical bomb fails (but doesn't critically fail), you gain a +1 item bonus to the splash damage the target of the Strike takes.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -356,7 +356,7 @@
     "systemVersion": "1.2.10",
     "name": "Alchemist Goggles (Greater)",
     "slug": "alchemist-goggles-greater-player-core-2",
-    "descr": "These brass goggles are engraved with flame patterns and have thick, heavy lenses.\n\nWhile worn, they give you a +2 item bonus to Crafting checks to [Craft](/action/craft-player-core) alchemical items. When making Strikes with alchemical bombs, you ignore lesser cover.\n\nIf your Strike with an alchemical bomb fails (but doesn't critically fail), you gain a +2 item bonus to the splash damage the target of the Strike takes.",
+    "descr": "These brass goggles are engraved with flame patterns and have thick, heavy lenses.\n\nWhile worn, they give you a +2 item bonus to Crafting checks to [Craft](/action/craft-player-core) alchemical items. When making [Strikes](/action/strike-player-core) with alchemical bombs, you ignore lesser [cover](/rule/cover-rules-2372).\n\nIf your Strike with an alchemical bomb fails (but doesn't critically fail), you gain a +2 item bonus to the splash damage the target of the Strike takes.",
     "data": {
       "level": 11,
       "rarity": "common",
@@ -406,7 +406,7 @@
     "systemVersion": "1.2.10",
     "name": "Alchemist Goggles (Major)",
     "slug": "alchemist-goggles-major-player-core-2",
-    "descr": "These brass goggles are engraved with flame patterns and have thick, heavy lenses.\n\nWhile worn, they give you a +3 item bonus to Crafting checks to [Craft](/action/craft-player-core) alchemical items. When making Strikes with alchemical bombs, you ignore lesser cover.\n\nIf your Strike with an alchemical bomb fails (but doesn't critically fail), you gain a +3 item bonus to the splash damage the target of the Strike takes.",
+    "descr": "These brass goggles are engraved with flame patterns and have thick, heavy lenses.\n\nWhile worn, they give you a +3 item bonus to Crafting checks to [Craft](/action/craft-player-core) alchemical items. When making [Strikes](/action/strike-player-core) with alchemical bombs, you ignore lesser [cover](/rule/cover-rules-2372).\n\nIf your Strike with an alchemical bomb fails (but doesn't critically fail), you gain a +3 item bonus to the splash damage the target of the Strike takes.",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -513,7 +513,7 @@
     "systemVersion": "1.2.10",
     "name": "Arsenic",
     "slug": "arsenic-player-core-2",
-    "descr": "This toxin is a compound of arsenic and other substances. You can't reduce your sickened condition while affected.\n\n---",
+    "descr": "This toxin is a compound of arsenic and other substances. You can't reduce your [sickened](/condition/sickened-player-core) condition while affected.\n\n---",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -753,7 +753,7 @@
         }
       ],
       "activation": {
-        "actions": "one",
+        "actions": "two",
         "traits": [
           "manipulate"
         ],
@@ -889,7 +889,7 @@
     "systemVersion": "1.2.10",
     "name": "Bestial Mutagen (Greater)",
     "slug": "bestial-mutagen-greater-player-core-2",
-    "descr": "---\n\nYour features transform into something bestial and lumbering.\n\n**Benefit** You gain a +3 item bonus to Athletics checks and unarmed attack rolls. You gain a claw unarmed attack (3d8 slashing damage) with the [agile](/trait/agile) trait and a jaws unarmed attack (3d10 piercing damage). [Striking](/item/striking-gm-core) runes don't modify the damage caused by these attacks.\n\n**Drawback** You take a -2 penalty to Reflex saves, Acrobatics checks, and Stealth Checks.\n\n**Duration** 1 hour.\n\nEffect: Bestial Mutagen (Greater)",
+    "descr": "---\n\nYour features transform into something bestial and lumbering.\n\n**Benefit** You gain a +3 item bonus to [Athletics](/rule/athletics-skill-player-core) checks and unarmed attack rolls. You gain a claw unarmed attack (3d8 slashing damage) with the [agile](/trait/agile) trait and a jaws unarmed attack (3d10 piercing damage). [Striking](/item/striking-gm-core) runes don't modify the damage caused by these attacks.\n\n**Drawback** You take a -2 penalty to Reflex saves, [Acrobatics](/rule/acrobatics-skill-player-core) checks, and [Stealth](/rule/stealth-skill-player-core) Checks.\n\n**Duration** 1 hour.\n\nEffect: Bestial Mutagen (Greater)",
     "data": {
       "level": 11,
       "rarity": "common",
@@ -964,7 +964,7 @@
     "systemVersion": "1.2.10",
     "name": "Bestial Mutagen (Lesser)",
     "slug": "bestial-mutagen-lesser-player-core-2",
-    "descr": "---\n\nYour features transform into something bestial and lumbering.\n\n**Benefit** You gain a +1 item bonus to Athletics checks and unarmed attack rolls. You gain a claw unarmed attack (1d4 slashing damage) with the [agile](/trait/agile) trait and a jaws unarmed attack (1d6 piercing damage). [Striking](/item/striking-gm-core) runes don't modify the damage caused by these attacks.\n\n**Drawback** You take a -2 penalty to Reflex saves, Acrobatics checks, and Stealth Checks.\n\n**Duration** 1 minute.\n\nEffect: Bestial Mutagen (Lesser)",
+    "descr": "---\n\nYour features transform into something bestial and lumbering.\n\n**Benefit** You gain a +1 item bonus to [Athletics](/rule/athletics-skill-player-core) checks and unarmed attack rolls. You gain a claw unarmed attack (1d4 slashing damage) with the [agile](/trait/agile) trait and a jaws unarmed attack (1d6 piercing damage). [Striking](/item/striking-gm-core) runes don't modify the damage caused by these attacks.\n\n**Drawback** You take a -2 penalty to Reflex saves, [Acrobatics](/rule/acrobatics-skill-player-core) checks, and [Stealth](/rule/stealth-skill-player-core) Checks.\n\n**Duration** 1 minute.\n\nEffect: Bestial Mutagen (Lesser)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -1039,7 +1039,7 @@
     "systemVersion": "1.2.10",
     "name": "Bestial Mutagen (Major)",
     "slug": "bestial-mutagen-major-player-core-2",
-    "descr": "---\n\nYour features transform into something bestial and lumbering.\n\n**Benefit** You gain a +4 item bonus to Athletics checks and unarmed attack rolls. You gain a claw unarmed attack (4d8 slashing damage) with the [agile](/trait/agile) trait and a jaws unarmed attack (4d10 piercing damage). [Striking](/item/striking-gm-core) runes don't modify the damage caused by these attacks. You gain weapon specialization with the claw and jaws, or greater weapon specialization if you already have weapon specialization with these unarmed attacks.\n\n**Drawback** You take a -2 penalty to Reflex saves, Acrobatics checks, and Stealth Checks.\n\n**Duration** 1 hour.\n\nEffect: Bestial Mutagen (Major)",
+    "descr": "---\n\nYour features transform into something bestial and lumbering.\n\n**Benefit** You gain a +4 item bonus to [Athletics](/rule/athletics-skill-player-core) checks and unarmed attack rolls. You gain a claw unarmed attack (4d8 slashing damage) with the [agile](/trait/agile) trait and a jaws unarmed attack (4d10 piercing damage). [Striking](/item/striking-gm-core) runes don't modify the damage caused by these attacks. You gain weapon specialization with the claw and jaws, or greater weapon specialization if you already have weapon specialization with these unarmed attacks.\n\n**Drawback** You take a -2 penalty to Reflex saves, [Acrobatics](/rule/acrobatics-skill-player-core) checks, and [Stealth](/rule/stealth-skill-player-core) Checks.\n\n**Duration** 1 hour.\n\nEffect: Bestial Mutagen (Major)",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -1114,7 +1114,7 @@
     "systemVersion": "1.2.10",
     "name": "Bestial Mutagen (Moderate)",
     "slug": "bestial-mutagen-moderate-player-core-2",
-    "descr": "---\n\nYour features transform into something bestial and lumbering.\n\n**Benefit** You gain a +2 item bonus to Athletics checks and unarmed attack rolls. You gain a claw unarmed attack (2d6 slashing damage) with the [agile](/trait/agile) trait and a jaws unarmed attack (2d8 piercing damage). [Striking](/item/striking-gm-core) runes don't modify the damage caused by these attacks.\n\n**Drawback** You take a -2 penalty to Reflex saves, Acrobatics checks, and Stealth Checks.\n\n**Duration** 10 minutes.\n\nEffect: Bestial Mutagen (Moderate)",
+    "descr": "---\n\nYour features transform into something bestial and lumbering.\n\n**Benefit** You gain a +2 item bonus to [Athletics](/rule/athletics-skill-player-core) checks and unarmed attack rolls. You gain a claw unarmed attack (2d6 slashing damage) with the [agile](/trait/agile) trait and a jaws unarmed attack (2d8 piercing damage). [Striking](/item/striking-gm-core) runes don't modify the damage caused by these attacks.\n\n**Drawback** You take a -2 penalty to Reflex saves, [Acrobatics](/rule/acrobatics-skill-player-core) checks, and [Stealth](/rule/stealth-skill-player-core) Checks.\n\n**Duration** 10 minutes.\n\nEffect: Bestial Mutagen (Moderate)",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -1777,7 +1777,7 @@
     "systemVersion": "1.2.10",
     "name": "Blight Bomb (Greater)",
     "slug": "blight-bomb-greater-player-core-2",
-    "descr": "---\n\nBlight bombs contain volatile toxic chemicals that rot flesh. A blight bomb deals 3d4 poison damage, 3d4 persistent poison damage, and 3 poison splash damage. You gain a +2 item bonus to attack rolls.",
+    "descr": "---\n\nBlight bombs contain volatile toxic chemicals that rot flesh. A blight bomb deals 3d4 poison damage, 3d4 [persistent poison damage](/condition/persistent-damage-player-core), and 3 poison splash damage. You gain a +2 item bonus to attack rolls.",
     "data": {
       "level": 11,
       "rarity": "common",
@@ -1857,7 +1857,7 @@
     "systemVersion": "1.2.10",
     "name": "Blight Bomb (Lesser)",
     "slug": "blight-bomb-lesser-player-core-2",
-    "descr": "---\n\nBlight bombs contain volatile toxic chemicals that rot flesh. A blight bomb deals 1d4 poison damage, 1d4 persistent poison damage, and 1 poison splash damage.",
+    "descr": "---\n\nBlight bombs contain volatile toxic chemicals that rot flesh. A blight bomb deals 1d4 poison damage, 1d4 [persistent poison damage](/condition/persistent-damage-player-core), and 1 poison splash damage.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -1937,7 +1937,7 @@
     "systemVersion": "1.2.10",
     "name": "Blight Bomb (Major)",
     "slug": "blight-bomb-major-player-core-2",
-    "descr": "---\n\nBlight bombs contain volatile toxic chemicals that rot flesh. A blight bomb deals 4d4 poison damage, 4d4 persistent poison damage, and 4 poison splash damage. You gain a +3 item bonus to attack rolls.",
+    "descr": "---\n\nBlight bombs contain volatile toxic chemicals that rot flesh. A blight bomb deals 4d4 poison damage, 4d4 [persistent poison damage](/condition/persistent-damage-player-core), and 4 poison splash damage. You gain a +3 item bonus to attack rolls.",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -2017,7 +2017,7 @@
     "systemVersion": "1.2.10",
     "name": "Blight Bomb (Moderate)",
     "slug": "blight-bomb-moderate-player-core-2",
-    "descr": "---\n\nBlight bombs contain volatile toxic chemicals that rot flesh. A blight bomb deals 2d4 poison damage, 2d4 persistent poison damage, and 2 poison splash damage. You gain a +1 item bonus to attack rolls.",
+    "descr": "---\n\nBlight bombs contain volatile toxic chemicals that rot flesh. A blight bomb deals 2d4 poison damage, 2d4 [persistent poison damage](/condition/persistent-damage-player-core), and 2 poison splash damage. You gain a +1 item bonus to attack rolls.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -3024,7 +3024,7 @@
     "systemVersion": "1.2.10",
     "name": "Caltrop Snare",
     "slug": "caltrop-snare-player-core-2",
-    "descr": "This snare consists of a hidden canister of [Caltrops](/item/caltrops-player-core) attached to a trip wire. When the snare is triggered, it flings the caltrops into either the snare's square or a square adjacent to the snare. You choose which square when you set up the snare.\n\nIf the caltrops scatter into the same square as a creature, that creature must attempt the Acrobatics check immediately.\n\n---",
+    "descr": "This snare consists of a hidden canister of [Caltrops](/item/caltrops-player-core) attached to a trip wire. When the snare is triggered, it flings the caltrops into either the snare's square or a square adjacent to the snare. You choose which square when you set up the snare.\n\nIf the caltrops scatter into the same square as a creature, that creature must attempt the [Acrobatics](/rule/acrobatics-skill-player-core) check immediately.\n\n---",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -3349,7 +3349,7 @@
     "systemVersion": "1.2.10",
     "name": "Chalice of Justice",
     "slug": "chalice-of-justice-player-core-2",
-    "descr": "This gleaming golden sword is a *+2 greater striking holy cold iron longsword* given only to the worthiest heroes of a holy faith. It's made of a sacred, secret alloy that makes the blade both cold iron and silver. If you're unholy, you're [Drained 2](/condition/drained-player-core) while holding a *chalice of justice*. You can't recover from this condition while holding the weapon.\n\n---",
+    "descr": "This gleaming golden sword is a *+2 greater striking [holy](/item/holy-gm-core) cold iron [longsword](/item/longsword-player-core)* given only to the worthiest heroes of a holy faith. It's made of a sacred, secret alloy that makes the blade both cold iron and silver. If you're [unholy](/trait/unholy), you're [Drained 2](/condition/drained-player-core) while holding a *chalice of justice*. You can't recover from this condition while holding the weapon.\n\n---",
     "data": {
       "level": 14,
       "rarity": "uncommon",
@@ -3388,8 +3388,8 @@
             "manipulate"
           ],
           "name": "Sip of Justice",
-          "text": "**Frequency** once per day\n\n**Effect** The pommel of the weapon transmutes into the shape of a miniature chalice. You drink deep from the chalice and regain HP equal to the chalice's level. If you're holy, you regain double the HP, and for 1 minute, whenever you critically hit an unholy creature with the *chalice of justice*, the creature takes 2d6 persistent spirit damage, and it's [Slowed 1](/condition/slowed-player-core) for 1 round. The persistent spirit damage has the [holy](/trait/holy) trait.\n\nEffect: Sip Of Justice\n\n---",
-          "effect": "The pommel of the weapon transmutes into the shape of a miniature chalice. You drink deep from the chalice and regain HP equal to the chalice's level. If you're holy, you regain double the HP, and for 1 minute, whenever you critically hit an unholy creature with the *chalice of justice*, the creature takes 2d6 persistent spirit damage, and it's [Slowed 1](/condition/slowed-player-core) for 1 round. The persistent spirit damage has the [holy](/trait/holy) trait.\n\nEffect: Sip Of Justice\n\n---",
+          "text": "**Frequency** once per day\n\n**Effect** The pommel of the weapon transmutes into the shape of a miniature chalice. You drink deep from the chalice and regain HP equal to the chalice's level. If you're holy, you regain double the HP, and for 1 minute, whenever you critically hit an unholy creature with the *chalice of justice*, the creature takes 2d6 [persistent spirit damage](/condition/persistent-damage-player-core), and it's [Slowed 1](/condition/slowed-player-core) for 1 round. The persistent spirit damage has the [holy](/trait/holy) trait.\n\nEffect: Sip Of Justice\n\n---",
+          "effect": "The pommel of the weapon transmutes into the shape of a miniature chalice. You drink deep from the chalice and regain HP equal to the chalice's level. If you're holy, you regain double the HP, and for 1 minute, whenever you critically hit an unholy creature with the *chalice of justice*, the creature takes 2d6 [persistent spirit damage](/condition/persistent-damage-player-core), and it's [Slowed 1](/condition/slowed-player-core) for 1 round. The persistent spirit damage has the [holy](/trait/holy) trait.\n\nEffect: Sip Of Justice\n\n---",
           "description": "**Frequency** once per day"
         }
       ],
@@ -3558,7 +3558,7 @@
     "systemVersion": "1.2.10",
     "name": "Cognitive Mutagen (Greater)",
     "slug": "cognitive-mutagen-greater-player-core-2",
-    "descr": "---\n\nYour mind becomes clear, but physical matters seem ephemeral.\n\n**Benefit** You gain a +3 item bonus to Arcana, Crafting, Lore, Occultism, and Society checks and all checks to [Recall Knowledge](/action/recall-knowledge-player-core). Your critical failures on Recall Knowledge checks become failures instead. You become trained in one Intelligence-based skill [Arcana, Crafting, Lore, Occultism, Society], chosen at creation.\n\n**Drawback** You take a -2 penalty to weapon and unarmed attack rolls, Athletics checks, and acrobatics checks. You can carry 2 less Bulk than normal before becoming encumbered, and the maximum Bulk you can carry is reduced by 4.\n\n**Duration** 1 hour.\n\nEffect: Cognitive Mutagen (Greater)",
+    "descr": "---\n\nYour mind becomes clear, but physical matters seem ephemeral.\n\n**Benefit** You gain a +3 item bonus to Arcana, Crafting, Lore, Occultism, and Society checks and all checks to [Recall Knowledge](/action/recall-knowledge-player-core). Your critical failures on Recall Knowledge checks become failures instead. You become trained in one Intelligence-based skill [Arcana, Crafting, Lore, Occultism, Society], chosen at creation.\n\n**Drawback** You take a -2 penalty to weapon and unarmed attack rolls, [Athletics](/rule/athletics-skill-player-core) checks, and [acrobatics](/rule/acrobatics-skill-player-core) checks. You can carry 2 less Bulk than normal before becoming [encumbered](/condition/encumbered-player-core), and the maximum Bulk you can carry is reduced by 4.\n\n**Duration** 1 hour.\n\nEffect: Cognitive Mutagen (Greater)",
     "data": {
       "level": 11,
       "rarity": "common",
@@ -3633,7 +3633,7 @@
     "systemVersion": "1.2.10",
     "name": "Cognitive Mutagen (Lesser)",
     "slug": "cognitive-mutagen-lesser-player-core-2",
-    "descr": "---\n\nYour mind becomes clear, but physical matters seem ephemeral.\n\n**Benefit** You gain a +1 item bonus to Arcana, Crafting, Lore, Occultism, and Society checks and all checks to [Recall Knowledge](/action/recall-knowledge-player-core). Your critical failures on Recall Knowledge checks become failures instead.\n\n**Drawback** You take a -2 penalty to weapon and unarmed attack rolls, Athletics checks, and acrobatics checks. You can carry 2 less Bulk than normal before becoming encumbered, and the maximum Bulk you can carry is reduced by 4.\n\n**Duration** 1 minute.\n\nEffect: Cognitive Mutagen (Lesser)",
+    "descr": "---\n\nYour mind becomes clear, but physical matters seem ephemeral.\n\n**Benefit** You gain a +1 item bonus to Arcana, Crafting, Lore, Occultism, and Society checks and all checks to [Recall Knowledge](/action/recall-knowledge-player-core). Your critical failures on Recall Knowledge checks become failures instead.\n\n**Drawback** You take a -2 penalty to weapon and unarmed attack rolls, [Athletics](/rule/athletics-skill-player-core) checks, and [acrobatics](/rule/acrobatics-skill-player-core) checks. You can carry 2 less Bulk than normal before becoming [encumbered](/condition/encumbered-player-core), and the maximum Bulk you can carry is reduced by 4.\n\n**Duration** 1 minute.\n\nEffect: Cognitive Mutagen (Lesser)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -3708,7 +3708,7 @@
     "systemVersion": "1.2.10",
     "name": "Cognitive Mutagen (Major)",
     "slug": "cognitive-mutagen-major-player-core-2",
-    "descr": "---\n\nYour mind becomes clear, but physical matters seem ephemeral.\n\n**Benefit** You gain a +4 item bonus to Arcana, Crafting, Lore, Occultism, and Society checks and all checks to [Recall Knowledge](/action/recall-knowledge-player-core). Your critical failures on Recall Knowledge checks become failures instead. You become trained in one skill, chosen at creation.\n\n**Drawback** You take a -2 penalty to weapon and unarmed attack rolls, Athletics checks, and acrobatics checks. You can carry 2 less Bulk than normal before becoming encumbered, and the maximum Bulk you can carry is reduced by 4.\n\n**Duration** 1 hour.\n\nEffect: Cognitive Mutagen (Major)",
+    "descr": "---\n\nYour mind becomes clear, but physical matters seem ephemeral.\n\n**Benefit** You gain a +4 item bonus to Arcana, Crafting, Lore, Occultism, and Society checks and all checks to [Recall Knowledge](/action/recall-knowledge-player-core). Your critical failures on Recall Knowledge checks become failures instead. You become trained in one skill, chosen at creation.\n\n**Drawback** You take a -2 penalty to weapon and unarmed attack rolls, [Athletics](/rule/athletics-skill-player-core) checks, and [acrobatics](/rule/acrobatics-skill-player-core) checks. You can carry 2 less Bulk than normal before becoming [encumbered](/condition/encumbered-player-core), and the maximum Bulk you can carry is reduced by 4.\n\n**Duration** 1 hour.\n\nEffect: Cognitive Mutagen (Major)",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -3783,7 +3783,7 @@
     "systemVersion": "1.2.10",
     "name": "Cognitive Mutagen (Moderate)",
     "slug": "cognitive-mutagen-moderate-player-core-2",
-    "descr": "---\n\nYour mind becomes clear, but physical matters seem ephemeral.\n\n**Benefit** You gain a +2 item bonus to Arcana, Crafting, Lore, Occultism, and Society checks and all checks to [Recall Knowledge](/action/recall-knowledge-player-core). Your critical failures on Recall Knowledge checks become failures instead.\n\n**Drawback** You take a -2 penalty to weapon and unarmed attack rolls, Athletics checks, and acrobatics checks. You can carry 2 less Bulk than normal before becoming encumbered, and the maximum Bulk you can carry is reduced by 4.\n\n**Duration** 10 minutes.\n\nEffect: Cognitive Mutagen (Moderate)",
+    "descr": "---\n\nYour mind becomes clear, but physical matters seem ephemeral.\n\n**Benefit** You gain a +2 item bonus to Arcana, Crafting, Lore, Occultism, and Society checks and all checks to [Recall Knowledge](/action/recall-knowledge-player-core). Your critical failures on Recall Knowledge checks become failures instead.\n\n**Drawback** You take a -2 penalty to weapon and unarmed attack rolls, [Athletics](/rule/athletics-skill-player-core) checks, and [acrobatics](/rule/acrobatics-skill-player-core) checks. You can carry 2 less Bulk than normal before becoming [encumbered](/condition/encumbered-player-core), and the maximum Bulk you can carry is reduced by 4.\n\n**Duration** 10 minutes.\n\nEffect: Cognitive Mutagen (Moderate)",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -3858,7 +3858,7 @@
     "systemVersion": "1.2.10",
     "name": "Comprehension Elixir (Greater)",
     "slug": "comprehension-elixir-greater-player-core-2",
-    "descr": "---\n\nThis bitter draught opens your mind to the potential of the written word. For the listed duration after drinking this elixir, you can understand any words you read, so long as they are written in a [common](/language/common) language. This elixir doesn't automatically allow you to understand codes or extremely esoteric passages-you still need to attempt a skill check to Decipher Writing. The duration is 10 minutes.",
+    "descr": "---\n\nThis bitter draught opens your mind to the potential of the written word. For the listed duration after drinking this elixir, you can understand any words you read, so long as they are written in a [common](/language/common) language. This elixir doesn't automatically allow you to understand codes or extremely esoteric passages-you still need to attempt a skill check to [Decipher Writing](/action/decipher-writing-player-core). The duration is 10 minutes.",
     "data": {
       "level": 7,
       "rarity": "common",
@@ -3927,7 +3927,7 @@
     "systemVersion": "1.2.10",
     "name": "Comprehension Elixir (Lesser)",
     "slug": "comprehension-elixir-lesser-player-core-2",
-    "descr": "---\n\nThis bitter draught opens your mind to the potential of the written word. For the listed duration after drinking this elixir, you can understand any words you read, so long as they are written in a [common](/language/common) language. This elixir doesn't automatically allow you to understand codes or extremely esoteric passages-you still need to attempt a skill check to Decipher Writing. The duration is 1 minute.",
+    "descr": "---\n\nThis bitter draught opens your mind to the potential of the written word. For the listed duration after drinking this elixir, you can understand any words you read, so long as they are written in a [common](/language/common) language. This elixir doesn't automatically allow you to understand codes or extremely esoteric passages-you still need to attempt a skill check to [Decipher Writing](/action/decipher-writing-player-core). The duration is 1 minute.",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -4185,7 +4185,7 @@
     "systemVersion": "1.2.10",
     "name": "Corrosive Ammunition",
     "slug": "corrosive-ammunition-player-core-2",
-    "descr": "---\n\nThis peculiar ammunition is coated in yellow dust that leaves a stain on anything it touches. When activated corrosive ammunition hits a target, it dissolves across the target's armor. The armor takes 1d8 persistent acid damage that ignores the armor's Hardness; if the target isn't wearing armor, it takes the acid damage instead. This damage occurs at the end of the target's turns.\n\nThe creature can end this effect by spending an [Interact](/action/interact-player-core) action to wipe off the corrosive dust, and otherwise the effect ends once the armor becomes broken.",
+    "descr": "---\n\nThis peculiar ammunition is coated in yellow dust that leaves a stain on anything it touches. When activated corrosive ammunition hits a target, it dissolves across the target's armor. The armor takes 1d8 persistent acid damage that ignores the armor's Hardness; if the target isn't wearing armor, it takes the acid damage instead. This damage occurs at the end of the target's turns.\n\nThe creature can end this effect by spending an [Interact](/action/interact-player-core) action to wipe off the corrosive dust, and otherwise the effect ends once the armor becomes [broken](/condition/broken-player-core).",
     "data": {
       "level": 7,
       "rarity": "common",
@@ -4670,7 +4670,7 @@
     "systemVersion": "1.2.10",
     "name": "Deadweight Snare",
     "slug": "deadweight-snare-player-core-2",
-    "descr": "This snare is made of magnetized weights and heavy ropes rigged to a trip wire or pressure plate. When a creature enters the square, the magnets and ropes deploy, weighing down the creature's weapons and limbs. The creature must attempt a Reflex DC 18 save.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature takes a -1 status penalty to attack rolls for 1 round or until it Escapes.\n\nEffect: Deadweight Snare (Success)\n\n**Failure** The creature takes a -2 status penalty to attack rolls for 1 minute or until it Escapes (DC 18).\n\n**Critical Failure** As failure, but the creature drops any metallic items it's holding.\n\nEffect: Deadweight Snare (Failure/Critical Failure)",
+    "descr": "This snare is made of magnetized weights and heavy ropes rigged to a trip wire or pressure plate. When a creature enters the square, the magnets and ropes deploy, weighing down the creature's weapons and limbs. The creature must attempt a Reflex DC 18 save.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature takes a -1 status penalty to attack rolls for 1 round or until it Escapes.\n\nEffect: Deadweight Snare (Success)\n\n**Failure** The creature takes a -2 status penalty to attack rolls for 1 minute or until it [Escapes](/action/escape-player-core) (DC 18).\n\n**Critical Failure** As failure, but the creature drops any metallic items it's holding.\n\nEffect: Deadweight Snare (Failure/Critical Failure)",
     "data": {
       "level": 2,
       "rarity": "uncommon",
@@ -4865,7 +4865,7 @@
     "systemVersion": "1.2.10",
     "name": "Dragonplate",
     "slug": "dragonplate-player-core-2",
-    "descr": "This suit of +2 *greater resilient dragonhide full plate* makes you look like a fearsome dragon. The armor comes in many different varieties depending on the type of dragon from which it's made, though they usually conform to the four magical traditions.\n\n---",
+    "descr": "This suit of +2 *greater resilient dragonhide [full plate](/item/full-plate-player-core)* makes you look like a fearsome dragon. The armor comes in many different varieties depending on the type of dragon from which it's made, though they usually conform to the four magical traditions.\n\n---",
     "data": {
       "level": 16,
       "rarity": "uncommon",
@@ -5239,7 +5239,7 @@
     "systemVersion": "1.2.10",
     "name": "Dust of Corpse Animation",
     "slug": "dust-of-corpse-animation-player-core-2",
-    "descr": "---\n\nThis black pouch contains what appears to be fine bone dust. Pouring the dust in a special pattern over a corpse turns it into an undead creature. The type of undead created depends on the condition of the corpse, resulting in either a *skeleton* or a *zombie*. If the undead's level would be greater than 3, the dust fails to animate it. The body must be of an appropriate size and type for the undead you wish to create-for example, you must sprinkle the dust on a horse's skeleton to animate a *skeletal horse*. If more than one undead in the level range is appropriate, such as *skeletal guard* or *skeletal champion* for a Medium humanoid skeleton, you choose.\n\nThe animated undead has the *[minion](/trait/minion)* trait, meaning it can use 2 actions when you Command it. You can issue a Command for the current turn as part of the activation. The undead creature remains animated for 1 minute before collapsing back into its corpse form. As usual, you can have a maximum of four minions under your control.",
+    "descr": "---\n\nThis black pouch contains what appears to be fine bone dust. Pouring the dust in a special pattern over a corpse turns it into an undead creature. The type of undead created depends on the condition of the corpse, resulting in either a *skeleton* or a *zombie*. If the undead's level would be greater than 3, the dust fails to animate it. The body must be of an appropriate size and type for the undead you wish to create-for example, you must sprinkle the dust on a horse's skeleton to animate a *skeletal horse*. If more than one undead in the level range is appropriate, such as *skeletal guard* or *[skeletal champion](/creature/skeletal-champion-monster-core)* for a Medium humanoid skeleton, you choose.\n\nThe animated undead has the *[minion](/trait/minion)* trait, meaning it can use 2 actions when you Command it. You can issue a Command for the current turn as part of the activation. The undead creature remains animated for 1 minute before collapsing back into its corpse form. As usual, you can have a maximum of four minions under your control.",
     "data": {
       "level": 8,
       "rarity": "uncommon",
@@ -5296,7 +5296,7 @@
     "systemVersion": "1.2.10",
     "name": "Dust of Corpse Animation (Greater)",
     "slug": "dust-of-corpse-animation-greater-player-core-2",
-    "descr": "---\n\nThis black pouch contains what appears to be fine bone dust. Pouring the dust in a special pattern over a corpse turns it into an undead creature. The type of undead created depends on the condition of the corpse, resulting in either a *skeleton* or a *zombie*. If the undead's level would be greater than 11, the dust fails to animate it. The body must be of an appropriate size and type for the undead you wish to create-for example, you must sprinkle the dust on a horse's skeleton to animate a *skeletal horse*. If more than one undead in the level range is appropriate, such as *skeletal guard* or *skeletal champion* for a Medium humanoid skeleton, you choose.\n\nThe animated undead has the *[minion](/trait/minion)* trait, meaning it can use 2 actions when you Command it. You can issue a Command for the current turn as part of the activation. The undead creature remains animated for 1 minute before collapsing back into its corpse form. As usual, you can have a maximum of four minions under your control.",
+    "descr": "---\n\nThis black pouch contains what appears to be fine bone dust. Pouring the dust in a special pattern over a corpse turns it into an undead creature. The type of undead created depends on the condition of the corpse, resulting in either a *skeleton* or a *zombie*. If the undead's level would be greater than 11, the dust fails to animate it. The body must be of an appropriate size and type for the undead you wish to create-for example, you must sprinkle the dust on a horse's skeleton to animate a *skeletal horse*. If more than one undead in the level range is appropriate, such as *skeletal guard* or *[skeletal champion](/creature/skeletal-champion-monster-core)* for a Medium humanoid skeleton, you choose.\n\nThe animated undead has the *[minion](/trait/minion)* trait, meaning it can use 2 actions when you Command it. You can issue a Command for the current turn as part of the activation. The undead creature remains animated for 1 minute before collapsing back into its corpse form. As usual, you can have a maximum of four minions under your control.",
     "data": {
       "level": 16,
       "rarity": "uncommon",
@@ -5378,9 +5378,9 @@
       "activations": [
         {
           "name": "Replicate Earth",
-          "text": "1 minute (concentrate, manipulate)\n\n**Frequency** once per day\n\n---\n\n**Effect** You hold the box closed and, while envisioning the terrain, turn the box clockwise three times. When you open the box, the sand reveals, in miniature, the stone terrain surrounding you, to a range of 60 feet. This shows details of paths, hills, embankments, boulders, and even artificial structures like walls and ditches, as long as they're made of stone and earth. If you're underground, it reveals tunnels and voids in the earth within 60 feet at your current depth. The sand maintains its shape until you close the box.",
+          "text": "1 minute ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** once per day\n\n---\n\n**Effect** You hold the box closed and, while envisioning the terrain, turn the box clockwise three times. When you open the box, the sand reveals, in miniature, the stone terrain surrounding you, to a range of 60 feet. This shows details of paths, hills, embankments, boulders, and even artificial structures like walls and ditches, as long as they're made of stone and earth. If you're underground, it reveals tunnels and voids in the earth within 60 feet at your current depth. The sand maintains its shape until you close the box.",
           "effect": "You hold the box closed and, while envisioning the terrain, turn the box clockwise three times. When you open the box, the sand reveals, in miniature, the stone terrain surrounding you, to a range of 60 feet. This shows details of paths, hills, embankments, boulders, and even artificial structures like walls and ditches, as long as they're made of stone and earth. If you're underground, it reveals tunnels and voids in the earth within 60 feet at your current depth. The sand maintains its shape until you close the box.",
-          "description": "1 minute (concentrate, manipulate)\n\n**Frequency** once per day\n\n---"
+          "description": "1 minute ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** once per day\n\n---"
         }
       ]
     },
@@ -5739,7 +5739,7 @@
     "systemVersion": "1.2.10",
     "name": "Engulfing Snare",
     "slug": "engulfing-snare-player-core-2",
-    "descr": "You arrange a spiky cage of bones, particularly tough vegetation, or other material to spring up when disturbed. The snare deals Escaping or by destroying the cage (AC 30, Fort +18, Ref +24, Hardness 5, HP 30, object immunities).\n\n**Critical Failure** As failure, but the creature takes double damage.",
+    "descr": "You arrange a spiky cage of bones, particularly tough vegetation, or other material to spring up when disturbed. The snare deals 10d8 piercing damage to the first creature to enter this square; that creature must attempt a DC 34 Reflex save.\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is knocked aside by the snare's deployment, takes half damage, and is [off-guard](/condition/off-guard-player-core) until the end of its next turn.\n\n**Failure** The creature is captured by the cage, taking full damage and falling [prone](/condition/prone-player-core). It's [immobilized](/condition/immobilized-player-core) while it remains within the cage. It can get free by [Escaping](/action/escape-player-core) (DC 34) or by destroying the cage (AC 30, Fort +18, Ref +24, Hardness 5, HP 30, object immunities).\n\n**Critical Failure** As failure, but the creature takes double damage.",
     "data": {
       "level": 14,
       "rarity": "common",
@@ -5801,7 +5801,7 @@
     "systemVersion": "1.2.10",
     "name": "Everlasting Adhesive",
     "slug": "everlasting-adhesive-player-core-2",
-    "descr": "---\n\nThis peculiar amber adhesive bonds two surfaces together almost inseparably. A single flask covers an area up to 1 square foot and must be used all at once to form a single bond between two surfaces. If the activation is interrupted, the bond fails, and the adhesive is wasted.\n\nOnce two surfaces are joined with everlasting adhesive, a creature can separate them only with a successful Athletics DC 50 check. The adhered objects tend to break before the adhesive does unless they're particularly durable, though a creature determined to separate the objects can break off the parts connected by the everlasting adhesive and later Repair the objects.\n\nThe adhesive can affect creatures only if they're willing, and its bond can be broken by exfoliating the outermost layer of skin.",
+    "descr": "---\n\nThis peculiar amber adhesive bonds two surfaces together almost inseparably. A single flask covers an area up to 1 square foot and must be used all at once to form a single bond between two surfaces. If the activation is interrupted, the bond fails, and the adhesive is wasted.\n\nOnce two surfaces are joined with everlasting adhesive, a creature can separate them only with a successful Athletics DC 50 check. The adhered objects tend to break before the adhesive does unless they're particularly durable, though a creature determined to separate the objects can break off the parts connected by the everlasting adhesive and later [Repair](/action/repair-player-core) the objects.\n\nThe adhesive can affect creatures only if they're willing, and its bond can be broken by exfoliating the outermost layer of skin.",
     "data": {
       "level": 7,
       "rarity": "common",
@@ -6064,7 +6064,7 @@
     "systemVersion": "1.2.10",
     "name": "Fire-Jump Ring",
     "slug": "fire-jump-ring-player-core-2",
-    "descr": "This black, metal ring is inset with rubies that occasionally give off wisps of smoke. It grants you a +2 item bonus to Athletics checks.",
+    "descr": "This black, metal ring is inset with rubies that occasionally give off wisps of smoke. It grants you a +2 item bonus to [Athletics](/rule/athletics-skill-player-core) checks.",
     "data": {
       "level": 10,
       "rarity": "uncommon",
@@ -6265,7 +6265,7 @@
     "systemVersion": "1.2.10",
     "name": "Flying Blade Wheel Snare",
     "slug": "flying-blade-wheel-snare-player-core-2",
-    "descr": "When a creature enters the square, a deadly flying wheel of spinning blades launches at it, making a Strike with an attack modifier of +35 and dealing 8d8 slashing damage. Once on each of your turns, you can use an [Interact](/action/interact-player-core) action within 120 feet of the wheel to cause it to Fly up to 60 feet toward the creature it's chasing and make another Strike if it's within 5 feet of its target after it moves. After 1 minute, the spinning ceases and the wheel falls to the ground. Creatures can destroy the wheel to stop it (AC 37, Fort +29, Ref +20, HP 200, Hardness 10, object immunities).",
+    "descr": "When a creature enters the square, a deadly flying wheel of spinning blades launches at it, making a [Strike](/action/strike-player-core) with an attack modifier of +35 and dealing 8d8 slashing damage. Once on each of your turns, you can use an [Interact](/action/interact-player-core) action within 120 feet of the wheel to cause it to [Fly](/action/fly-player-core) up to 60 feet toward the creature it's chasing and make another Strike if it's within 5 feet of its target after it moves. After 1 minute, the spinning ceases and the wheel falls to the ground. Creatures can destroy the wheel to stop it (AC 37, Fort +29, Ref +20, HP 200, Hardness 10, object immunities).",
     "data": {
       "level": 20,
       "rarity": "common",
@@ -6469,7 +6469,7 @@
     "systemVersion": "1.2.10",
     "name": "Four-Ways Dogslicer",
     "slug": "four-ways-dogslicer-player-core-2",
-    "descr": "This *+2 striking dogslicer* is obviously the work of a brilliant but scrappy artisan who valued versatility over safety. Four toothy gems line the blade's cutting edge, three of which glow-one with fiery red light, one with a chill blue, and one that gives off sparks-while the last is a glistening black. Each of these gems embodies a weapon property rune, but only one rune can be active at a time.\n\n---",
+    "descr": "This *+2 [striking](/item/striking-gm-core) [dogslicer](/item/dogslicer-player-core)* is obviously the work of a brilliant but scrappy artisan who valued versatility over safety. Four toothy gems line the blade's cutting edge, three of which glow-one with fiery red light, one with a chill blue, and one that gives off sparks-while the last is a glistening black. Each of these gems embodies a weapon property rune, but only one rune can be active at a time.\n\n---",
     "data": {
       "level": 12,
       "rarity": "uncommon",
@@ -6533,8 +6533,8 @@
             "manipulate"
           ],
           "name": "Gem Twist",
-          "text": "**Effect** You twist the gem along the blade corresponding with the desired weapon rune: red for *flaming*, blue for *frost*, or yellow for *shock*. You take 1d6 untyped damage of the type the chosen rune deals. You can instead twist the black gem to disable the active property rune, taking no damage.",
-          "effect": "You twist the gem along the blade corresponding with the desired weapon rune: red for *flaming*, blue for *frost*, or yellow for *shock*. You take 1d6 untyped damage of the type the chosen rune deals. You can instead twist the black gem to disable the active property rune, taking no damage.",
+          "text": "**Effect** You twist the gem along the blade corresponding with the desired weapon rune: red for *[flaming](/item/flaming-gm-core)*, blue for *[frost](/item/frost-gm-core)*, or yellow for *[shock](/item/shock-gm-core)*. You take 1d6 untyped damage of the type the chosen rune deals. You can instead twist the black gem to disable the active property rune, taking no damage.",
+          "effect": "You twist the gem along the blade corresponding with the desired weapon rune: red for *[flaming](/item/flaming-gm-core)*, blue for *[frost](/item/frost-gm-core)*, or yellow for *[shock](/item/shock-gm-core)*. You take 1d6 untyped damage of the type the chosen rune deals. You can instead twist the black gem to disable the active property rune, taking no damage.",
           "description": ""
         }
       ]
@@ -6635,7 +6635,7 @@
     "systemVersion": "1.2.10",
     "name": "Frost Vial (Greater)",
     "slug": "frost-vial-greater-player-core-2",
-    "descr": "---\n\nThe bright blue liquid reagents in this vial rapidly absorb heat when exposed to air. A frost vial deals 3d6 cold damage and 3 cold splash damage. On a hit, the target takes a –10-foot status penalty to its Speeds until the end of its next turn. You gain a +2 item bonus to attack rolls.\n\nEffect: Frost Vial",
+    "descr": "---\n\nThe bright blue liquid reagents in this vial rapidly absorb heat when exposed to air. A frost vial deals 3d6 cold damage and 3 cold [splash](/trait/splash) damage. On a hit, the target takes a –10-foot status penalty to its Speeds until the end of its next turn. You gain a +2 item bonus to attack rolls.\n\nEffect: Frost Vial",
     "data": {
       "level": 11,
       "rarity": "common",
@@ -6715,7 +6715,7 @@
     "systemVersion": "1.2.10",
     "name": "Frost Vial (Lesser)",
     "slug": "frost-vial-lesser-player-core-2",
-    "descr": "---\n\nThe bright blue liquid reagents in this vial rapidly absorb heat when exposed to air. A frost vial deals 1d6 cold damage and 1 cold splash damage. On a hit, the target takes a –5-foot status penalty to its Speeds until the end of its next turn.\n\nEffect: Frost Vial",
+    "descr": "---\n\nThe bright blue liquid reagents in this vial rapidly absorb heat when exposed to air. A frost vial deals 1d6 cold damage and 1 cold [splash](/trait/splash) damage. On a hit, the target takes a –5-foot status penalty to its Speeds until the end of its next turn.\n\nEffect: Frost Vial",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -6795,7 +6795,7 @@
     "systemVersion": "1.2.10",
     "name": "Frost Vial (Major)",
     "slug": "frost-vial-major-player-core-2",
-    "descr": "---\n\nThe bright blue liquid reagents in this vial rapidly absorb heat when exposed to air. A frost vial deals 4d6 cold damage and 4 cold splash damage. On a hit, the target takes a –15-foot status penalty to its Speeds until the end of its next turn. You gain a +3 item bonus to attack rolls.\n\nEffect: Frost Vial",
+    "descr": "---\n\nThe bright blue liquid reagents in this vial rapidly absorb heat when exposed to air. A frost vial deals 4d6 cold damage and 4 cold [splash](/trait/splash) damage. On a hit, the target takes a –15-foot status penalty to its Speeds until the end of its next turn. You gain a +3 item bonus to attack rolls.\n\nEffect: Frost Vial",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -6875,7 +6875,7 @@
     "systemVersion": "1.2.10",
     "name": "Frost Vial (Moderate)",
     "slug": "frost-vial-moderate-player-core-2",
-    "descr": "---\n\nThe bright blue liquid reagents in this vial rapidly absorb heat when exposed to air. A frost vial deals 2d6 cold damage and 2 cold splash damage. On a hit, the target takes a –10-foot status penalty to its Speeds until the end of its next turn. You gain a +1 item bonus to attack rolls.\n\nEffect: Frost Vial",
+    "descr": "---\n\nThe bright blue liquid reagents in this vial rapidly absorb heat when exposed to air. A frost vial deals 2d6 cold damage and 2 cold [splash](/trait/splash) damage. On a hit, the target takes a –10-foot status penalty to its Speeds until the end of its next turn. You gain a +1 item bonus to attack rolls.\n\nEffect: Frost Vial",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -6955,7 +6955,7 @@
     "systemVersion": "1.2.10",
     "name": "Ghost Charge (Greater)",
     "slug": "ghost-charge-greater-player-core-2",
-    "descr": "---\n\nThese spring-loaded metal canisters contain a mixture of chemicals and salts that drain and disintegrate nearby undead creatures.\n\nA *ghost charge* gives a +2 item bonus to attack rolls, deals 3d8 vitality damage and 3 vitality splash damage, though as usual for vitality damage, this damage harms only undead and creatures with void healing. A primary target that takes damage from a *ghost charge* becomes [Enfeebled 2](/condition/enfeebled-player-core) until the start of your next turn.\n\n*Ghost charges* are designed to explode even on contact with a spiritual substance, making them ideal for damaging incorporeal undead.",
+    "descr": "---\n\nThese spring-loaded metal canisters contain a mixture of chemicals and salts that drain and disintegrate nearby undead creatures.\n\nA *ghost charge* gives a +2 item bonus to attack rolls, deals 3d8 vitality damage and 3 vitality splash damage, though as usual for [vitality](/trait/vitality) damage, this damage harms only undead and creatures with [void healing](/action/void-healing-monster-core). A primary target that takes damage from a *ghost charge* becomes [Enfeebled 2](/condition/enfeebled-player-core) until the start of your next turn.\n\n*Ghost charges* are designed to explode even on contact with a spiritual substance, making them ideal for damaging [incorporeal](/trait/incorporeal) undead.",
     "data": {
       "level": 11,
       "rarity": "common",
@@ -7035,7 +7035,7 @@
     "systemVersion": "1.2.10",
     "name": "Ghost Charge (Lesser)",
     "slug": "ghost-charge-lesser-player-core-2",
-    "descr": "---\n\nThese spring-loaded metal canisters contain a mixture of chemicals and salts that drain and disintegrate nearby undead creatures.\n\nA *ghost charge* deals 1d8 vitality damage and 1 vitality splash damage, though as usual for vitality damage, this damage harms only undead and creatures with void healing. A primary target that takes damage from a *ghost charge* becomes [Enfeebled 1](/condition/enfeebled-player-core) until the start of your next turn.\n\n*Ghost charges* are designed to explode even on contact with a spiritual substance, making them ideal for damaging incorporeal undead.",
+    "descr": "---\n\nThese spring-loaded metal canisters contain a mixture of chemicals and salts that drain and disintegrate nearby undead creatures.\n\nA *ghost charge* deals 1d8 vitality damage and 1 vitality splash damage, though as usual for [vitality](/trait/vitality) damage, this damage harms only undead and creatures with [void healing](/action/void-healing-monster-core). A primary target that takes damage from a *ghost charge* becomes [Enfeebled 1](/condition/enfeebled-player-core) until the start of your next turn.\n\n*Ghost charges* are designed to explode even on contact with a spiritual substance, making them ideal for damaging [incorporeal](/trait/incorporeal) undead.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -7115,7 +7115,7 @@
     "systemVersion": "1.2.10",
     "name": "Ghost Charge (Major)",
     "slug": "ghost-charge-major-player-core-2",
-    "descr": "---\n\nThese spring-loaded metal canisters contain a mixture of chemicals and salts that drain and disintegrate nearby undead creatures.\n\nA *ghost charge* gives a +3 item bonus to attack rolls, deals 4d8 vitality damage and 4 vitality splash damage, though as usual for vitality damage, this damage harms only undead and creatures with void healing. A primary target that takes damage from a *ghost charge* becomes [Enfeebled 2](/condition/enfeebled-player-core) until the start of your next turn.\n\n*Ghost charges* are designed to explode even on contact with a spiritual substance, making them ideal for damaging incorporeal undead.",
+    "descr": "---\n\nThese spring-loaded metal canisters contain a mixture of chemicals and salts that drain and disintegrate nearby undead creatures.\n\nA *ghost charge* gives a +3 item bonus to attack rolls, deals 4d8 vitality damage and 4 vitality splash damage, though as usual for [vitality](/trait/vitality) damage, this damage harms only undead and creatures with [void healing](/action/void-healing-monster-core). A primary target that takes damage from a *ghost charge* becomes [Enfeebled 2](/condition/enfeebled-player-core) until the start of your next turn.\n\n*Ghost charges* are designed to explode even on contact with a spiritual substance, making them ideal for damaging [incorporeal](/trait/incorporeal) undead.",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -7195,7 +7195,7 @@
     "systemVersion": "1.2.10",
     "name": "Ghost Charge (Moderate)",
     "slug": "ghost-charge-moderate-player-core-2",
-    "descr": "---\n\nThese spring-loaded metal canisters contain a mixture of chemicals and salts that drain and disintegrate nearby undead creatures.\n\nA *ghost charge* gives a +1 item bonus to attack rolls, deals 2d8 vitality damage and 2 vitality splash damage, though as usual for vitality damage, this damage harms only undead and creatures with void healing. A primary target that takes damage from a *ghost charge* becomes [Enfeebled 1](/condition/enfeebled-player-core) until the start of your next turn.\n\n*Ghost charges* are designed to explode even on contact with a spiritual substance, making them ideal for damaging incorporeal undead.",
+    "descr": "---\n\nThese spring-loaded metal canisters contain a mixture of chemicals and salts that drain and disintegrate nearby undead creatures.\n\nA *ghost charge* gives a +1 item bonus to attack rolls, deals 2d8 vitality damage and 2 vitality splash damage, though as usual for [vitality](/trait/vitality) damage, this damage harms only undead and creatures with [void healing](/action/void-healing-monster-core). A primary target that takes damage from a *ghost charge* becomes [Enfeebled 1](/condition/enfeebled-player-core) until the start of your next turn.\n\n*Ghost charges* are designed to explode even on contact with a spiritual substance, making them ideal for damaging [incorporeal](/trait/incorporeal) undead.",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -7298,7 +7298,11 @@
         }
       ],
       "activation": {
-        "text": "10 minutes (manipulate)"
+        "text": "",
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ]
       }
     },
     "attributes": {
@@ -7328,7 +7332,7 @@
     "systemVersion": "1.2.10",
     "name": "Ghoul Hide",
     "slug": "ghoul-hide-player-core-2",
-    "descr": "Stitched together from pieces of ghoul skin, this suit of *+1 hide armor* grants you a +1 item bonus to saving throws against curses and makes you immune to the stench of ghouls. Ghoul hide with a [resilient](/item/resilient-gm-core) rune increases the resilient rune's item bonus to saving throws against curses by 1 (maximum +4).",
+    "descr": "Stitched together from pieces of ghoul skin, this suit of *+1 [hide armor](/item/hide-armor-player-core)* grants you a +1 item bonus to saving throws against [curses](/trait/curse) and makes you immune to the stench of ghouls. Ghoul hide with a [resilient](/item/resilient-gm-core) rune increases the resilient rune's item bonus to saving throws against curses by 1 (maximum +4).",
     "data": {
       "level": 6,
       "rarity": "uncommon",
@@ -7550,8 +7554,8 @@
             "concentrate"
           ],
           "name": "Dazzling Feint",
-          "text": "**Frequency** once per day\n\n**Trigger** You Feint\n\n**Requirements** You have the glamorous buckler raised\n\n---\n\n**Effect** As you Feint, the glamorous buckler sparkles mightily. On a successful Feint, the target is [Dazzled](/condition/dazzled-player-core) for 1 round.",
-          "effect": "As you Feint, the glamorous buckler sparkles mightily. On a successful Feint, the target is [Dazzled](/condition/dazzled-player-core) for 1 round.",
+          "text": "**Frequency** once per day\n\n**Trigger** You [Feint](/action/feint-player-core)\n\n**Requirements** You have the glamorous buckler raised\n\n---\n\n**Effect** As you Feint, the glamorous buckler sparkles mightily. On a successful Feint, the target is [Dazzled](/condition/dazzled-player-core) for 1 round.",
+          "effect": "As you [Feint](/action/feint-player-core), the glamorous buckler sparkles mightily. On a successful Feint, the target is [Dazzled](/condition/dazzled-player-core) for 1 round.",
           "trigger": "You Feint",
           "triggerBeforeDescription": false,
           "triggerParagraphBreak": true,
@@ -7585,7 +7589,7 @@
     "systemVersion": "1.2.10",
     "name": "Grasping Snare",
     "slug": "grasping-snare-player-core-2",
-    "descr": "You rig vines and ropes to hold a creature in place. The first creature to enter the square must attempt a Reflex DC 26 save with the following effects.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature takes a –5-foot status penalty to its Speed for 1 minute or until it Escapes.\n\n**Failure** The creature is [Immobilized](/condition/immobilized-player-core) for 1 round, then takes a –5-foot status penalty to its Speed for 1 minute. Both effects end early if it Escapes (DC 26).\n\n**Critical Failure** The creature is immobilized for 1 minute or until it Escapes (DC 26).\n\nEffect: Grasping Snare",
+    "descr": "You rig vines and ropes to hold a creature in place. The first creature to enter the square must attempt a Reflex DC 26 save with the following effects.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature takes a –5-foot status penalty to its Speed for 1 minute or until it Escapes.\n\n**Failure** The creature is [Immobilized](/condition/immobilized-player-core) for 1 round, then takes a –5-foot status penalty to its Speed for 1 minute. Both effects end early if it Escapes (DC 26).\n\n**Critical Failure** The creature is immobilized for 1 minute or until it [Escapes](/action/escape-player-core) (DC 26).\n\nEffect: Grasping Snare",
     "data": {
       "level": 8,
       "rarity": "uncommon",
@@ -7716,7 +7720,7 @@
     "systemVersion": "1.2.10",
     "name": "Guise of the Smirking Devil",
     "slug": "guise-of-the-smirking-devil-player-core-2",
-    "descr": "This ice-blue half-mask is adorned with a wicked silver grin that covers the wearer's mouth, leaving the rest of the face uncovered. You gain a +2 item bonus to Intimidation checks.",
+    "descr": "This ice-blue half-mask is adorned with a wicked silver grin that covers the wearer's mouth, leaving the rest of the face uncovered. You gain a +2 item bonus to [Intimidation](/rule/intimidation-skill-player-core) checks.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -7792,7 +7796,7 @@
     "systemVersion": "1.2.10",
     "name": "Guise of the Smirking Devil (Greater)",
     "slug": "guise-of-the-smirking-devil-greater-player-core-2",
-    "descr": "This ice-blue half-mask is adorned with a wicked silver grin that covers the wearer's mouth, leaving the rest of the face uncovered. You gain a +3 item bonus to Intimidation checks.",
+    "descr": "This ice-blue half-mask is adorned with a wicked silver grin that covers the wearer's mouth, leaving the rest of the face uncovered. You gain a +3 item bonus to [Intimidation](/rule/intimidation-skill-player-core) checks.",
     "data": {
       "level": 19,
       "rarity": "common",
@@ -8298,7 +8302,7 @@
     "systemVersion": "1.2.10",
     "name": "Hobbling Snare",
     "slug": "hobbling-snare-player-core-2",
-    "descr": "You rig vines, ropes, or wires to cinch tight around a creature that triggers this snare. The first creature to enter the square must attempt a Reflex DC 20 save.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature takes a –5-foot status penalty to its Speed for 1 minute or until it Escapes.\n\n**Failure** As success, but the penalty is -10 feet.\n\n**Critical Failure** As success, but the penalty is -20 feet.\n\nEffect: Hobbling Snare",
+    "descr": "You rig vines, ropes, or wires to cinch tight around a creature that triggers this snare. The first creature to enter the square must attempt a DC 20 Reflex save.\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature takes a –5-foot status penalty to its Speed for 1 minute or until it [Escapes](/action/escape-player-core) (DC 18).\n\n**Failure** As success, but the penalty is –10 feet.\n\n**Critical Failure** As success, but the penalty is –20 feet.",
     "data": {
       "level": 4,
       "rarity": "uncommon",
@@ -8360,7 +8364,7 @@
     "systemVersion": "1.2.10",
     "name": "Holy Chain",
     "slug": "holy-chain-player-core-2",
-    "descr": "This suit of *+2 resilient chain mail* is made of fine white links of a strange and slightly translucent pale metal, and the sleeves and skirt are fashioned into smaller trails that resemble feathers. Unlike normal chain mail, *holy chain* has no Speed reduction, its armor check penalty is 0, and its Bulk is 1.\n\nYou gain a +1 circumstance bonus to AC and saving throws against fiends. You appear radiant while you wear the armor, giving you a +2 item bonus to Diplomacy checks against all creatures except fiends.\n\nIf you're unholy, you're [Drained 2](/condition/drained-player-core) while wearing *holy chain*. You can't recover from this condition while wearing the armor.\n\n---",
+    "descr": "This suit of *+2 [resilient](/item/resilient-gm-core) [chain mail](/item/chain-mail-player-core)* is made of fine white links of a strange and slightly translucent pale metal, and the sleeves and skirt are fashioned into smaller trails that resemble feathers. Unlike normal chain mail, *holy chain* has no Speed reduction, its armor check penalty is 0, and its Bulk is 1.\n\nYou gain a +1 circumstance bonus to AC and saving throws against fiends. You appear radiant while you wear the armor, giving you a +2 item bonus to Diplomacy checks against all creatures except fiends.\n\nIf you're [unholy](/trait/unholy), you're [Drained 2](/condition/drained-player-core) while wearing *holy chain*. You can't recover from this condition while wearing the armor.\n\n---",
     "data": {
       "level": 13,
       "rarity": "common",
@@ -8442,7 +8446,7 @@
     "systemVersion": "1.2.10",
     "name": "Hunter's Bane",
     "slug": "hunter-s-bane-player-core-2",
-    "descr": "**Usage** affixed to armor\n\n---\n\nThis talisman is a ring of dried, interwoven pieces of straw. When you activate the *hunter's bane*, you sense the exact location of the attacker. It becomes [Observed](/condition/observed-player-core) by you if it was hidden from you or becomes hidden from you if it was undetected. If the attacker is behind lead, the *hunter's bane* has no effect.",
+    "descr": "**Usage** affixed to armor\n\n---\n\nThis talisman is a ring of dried, interwoven pieces of straw. When you activate the *hunter's bane*, you sense the exact location of the attacker. It becomes [Observed](/condition/observed-player-core) by you if it was [hidden](/condition/hidden-player-core) from you or becomes hidden from you if it was [undetected](/condition/undetected-player-core). If the attacker is behind lead, the *hunter's bane* has no effect.",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -8574,7 +8578,7 @@
     "systemVersion": "1.2.10",
     "name": "Infiltrator's Accessory",
     "slug": "infiltrator-s-accessory-player-core-2",
-    "descr": "This elegant *+1 striking sword cane* serves equally well as a fashionable accessory and hidden weapon suitable for high-society events where weapons aren't typically permitted.",
+    "descr": "This elegant *+1 [striking](/item/striking-gm-core) [sword cane](/item/sword-cane-tian-xia-character-guide-weapon-weapon-400)* serves equally well as a fashionable accessory and hidden weapon suitable for high-society events where weapons aren't typically permitted.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -9265,7 +9269,7 @@
     "systemVersion": "1.2.10",
     "name": "King's Sleep",
     "slug": "king-s-sleep-player-core-2",
-    "descr": "King's sleep is an insidious long-term poison that can seem like a disease or even death from natural causes on a venerable target. The drained condition from king's sleep is cumulative with each failed save and can't be removed while the poison lasts.\n\n---",
+    "descr": "King's sleep is an insidious long-term poison that can seem like a disease or even death from natural causes on a venerable target. The [drained](/condition/drained-player-core) condition from king's sleep is cumulative with each failed save and can't be removed while the poison lasts.\n\n---",
     "data": {
       "level": 18,
       "rarity": "common",
@@ -9409,7 +9413,7 @@
     "systemVersion": "1.2.10",
     "name": "Lethargy Poison",
     "slug": "lethargy-poison-player-core-2",
-    "descr": "Lethargy poison is commonly used in hit-and-run tactics by attackers who want their victims alive; the ambusher retreats until the poison sets in and the victim falls unconscious. Further exposure to lethargy poison doesn't require the target to attempt additional saving throws; only failing a saving throw against an ongoing exposure can progress its stage.\n\n---",
+    "descr": "Lethargy poison is commonly used in hit-and-run tactics by attackers who want their victims alive; the ambusher retreats until the poison sets in and the victim falls [unconscious](/condition/unconscious-player-core). Further exposure to lethargy poison doesn't require the target to attempt additional saving throws; only failing a saving throw against an ongoing exposure can progress its stage.\n\n---",
     "data": {
       "level": 2,
       "rarity": "uncommon",
@@ -9456,7 +9460,7 @@
         "traits": [
           "manipulate"
         ],
-        "text": "**Saving Throw** Fortitude DC 18\n\n**Maximum Duration** 4 hours\n\n**Stage 1** Slowed 1 (1 round)\n\n**Stage 2** slowed 1 (1 minute)\n\n**Stage 3** Unconscious with no Perception check to wake up (1 round)\n\n**Stage 4** unconscious with no Perception check to wake up (1d4 hours)."
+        "text": "**Saving Throw** Fortitude DC 18\n\n**Maximum Duration** 4 hours\n\n**Stage 1** [Slowed](/condition/slowed-player-core) 1 (1 round)\n\n**Stage 2** slowed 1 (1 minute)\n\n**Stage 3** Unconscious with no Perception check to wake up (1 round)\n\n**Stage 4** unconscious with no Perception check to wake up (1d4 hours)."
       }
     },
     "attributes": {
@@ -9552,7 +9556,7 @@
     "systemVersion": "1.2.10",
     "name": "Mariner's Splint",
     "slug": "mariner-s-splint-player-core-2",
-    "descr": "This suit of *+1 splint mail* is worn by veteran sailors aboard warships who want as much protection as possible but still need to remain mobile enough to climb up rigging or swim should the need arise. The plates are arranged for maximum flexibility and the undercoat of padded armor is often no more than a cotton shrift. The armor grants you a +1 item bonus to Athletics checks to Climb or Swim and increases the distance you move when you successfully Climb or Swim by 5 feet.",
+    "descr": "This suit of *+1 [splint mail](/item/splint-mail-player-core)* is worn by veteran sailors aboard warships who want as much protection as possible but still need to remain mobile enough to [climb](/action/climb-player-core) up rigging or [swim](/action/swim-player-core) should the need arise. The plates are arranged for maximum flexibility and the undercoat of padded armor is often no more than a cotton shrift. The armor grants you a +1 item bonus to Athletics checks to Climb or Swim and increases the distance you move when you successfully Climb or Swim by 5 feet.",
     "data": {
       "level": 5,
       "rarity": "uncommon",
@@ -9862,7 +9866,7 @@
     "systemVersion": "1.2.10",
     "name": "Mudrock Snare",
     "slug": "mudrock-snare-player-core-2",
-    "descr": "Fired clay covers a shallow pit of thin mud interspersed with fragile vials of a quick-drying agent. The first creature to step into the square breaks through the clay and sinks into the pit, fracturing the vials and releasing the chemicals that harden the mud. That creature must attempt a Fortitude DC 29 save as the mud solidifies over its legs.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature takes a –5-foot circumstance penalty to its Speed for 1 minute or until it Escapes.\n\n**Failure** The creature is [Stunned 2](/condition/stunned-player-core), and it takes a –10-foot circumstance penalty to its Speed for 1 minute or until it Escapes (DC 27).\n\n**Critical Failure** The creature is Stunned 3, and it's [Immobilized](/condition/immobilized-player-core) for 1 minute or until it Escapes (DC 27).\n\nEffect: Mudrock Snare",
+    "descr": "Fired clay covers a shallow pit of thin mud interspersed with fragile vials of a quick-drying agent. The first creature to step into the square breaks through the clay and sinks into the pit, fracturing the vials and releasing the chemicals that harden the mud. That creature must attempt a Fortitude DC 29 save as the mud solidifies over its legs.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature takes a –5-foot circumstance penalty to its Speed for 1 minute or until it Escapes.\n\n**Failure** The creature is [Stunned 2](/condition/stunned-player-core), and it takes a –10-foot circumstance penalty to its Speed for 1 minute or until it [Escapes](/action/escape-player-core) (DC 27).\n\n**Critical Failure** The creature is Stunned 3, and it's [Immobilized](/condition/immobilized-player-core) for 1 minute or until it Escapes (DC 27).\n\nEffect: Mudrock Snare",
     "data": {
       "level": 10,
       "rarity": "uncommon",
@@ -9998,7 +10002,7 @@
     "systemVersion": "1.2.10",
     "name": "Nethershade",
     "slug": "nethershade-player-core-2",
-    "descr": "This oily substance imposes tenebrous effects. The enfeebled condition from nethershade lasts for 24 hours.\n\n---",
+    "descr": "This oily substance imposes tenebrous effects. The [enfeebled](/condition/enfeebled-player-core) condition from nethershade lasts for 24 hours.\n\n---",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -10171,7 +10175,7 @@
         }
       ],
       "activation": {
-        "actions": "two",
+        "actions": "one",
         "traits": [
           "manipulate"
         ],
@@ -10234,7 +10238,7 @@
         }
       ],
       "activation": {
-        "actions": "two",
+        "actions": "one",
         "traits": [
           "manipulate"
         ],
@@ -10269,7 +10273,7 @@
     "systemVersion": "1.2.10",
     "name": "Oil of Revelation",
     "slug": "oil-of-revelation-player-core-2",
-    "descr": "---\n\nThis bright oil, first created by humans as a tool to help them fight in darkness, holds flecks of tiny gemstones in suspension and smells like a struck matchstick.\n\nThe first time a weapon coated with this oil damages a creature, the wound glows with light for 1 minute. If the creature is [Invisible](/condition/invisible-player-core), the light's position means it's merely [Hidden](/condition/hidden-player-core) to creatures that would otherwise be unable to see it, rather than undetected. The light also negates the [Concealed](/condition/concealed-player-core) condition due to lighting conditions. If the coated weapon doesn't damage a creature within 1 hour, the oil sloughs off and loses its power.",
+    "descr": "---\n\nThis bright oil, first created by humans as a tool to help them fight in darkness, holds flecks of tiny gemstones in suspension and smells like a struck matchstick.\n\nThe first time a weapon coated with this oil damages a creature, the wound glows with light for 1 minute. If the creature is [Invisible](/condition/invisible-player-core), the light's position means it's merely [Hidden](/condition/hidden-player-core) to creatures that would otherwise be unable to see it, rather than [undetected](/condition/undetected-player-core). The light also negates the [Concealed](/condition/concealed-player-core) condition due to lighting conditions. If the coated weapon doesn't damage a creature within 1 hour, the oil sloughs off and loses its power.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -10394,7 +10398,7 @@
     "systemVersion": "1.2.10",
     "name": "Onslaught Hide",
     "slug": "onslaught-hide-player-core-2",
-    "descr": "This *+1 resilient hide armor* is decorated with the horns of many slain beasts. It has an armor check penalty of –1 instead of –2. When you use the [Sudden Charge](/feat/sudden-charge-player-core) class feat while wearing this armor, your Strike deals an additional 1d8 untyped damage.",
+    "descr": "This *+1 [resilient](/item/resilient-gm-core) [hide armor](/item/hide-armor-player-core)* is decorated with the horns of many slain beasts. It has an armor check penalty of –1 instead of –2. When you use the [Sudden Charge](/feat/sudden-charge-player-core) class feat while wearing this armor, your [Strike](/action/strike-player-core) deals an additional 1d8 untyped damage.",
     "data": {
       "level": 9,
       "rarity": "common",
@@ -10451,7 +10455,7 @@
     "systemVersion": "1.2.10",
     "name": "Philosopher's Stone",
     "slug": "philosopher-s-stone-player-core-2",
-    "descr": "---\n\nAn alchemist with the [Craft Philosopher'S Stone](/feat/craft-philosopher-s-stone-player-core-2) feat adds the formula for this item to their formula book. This allows them to create a philosopher's stone once per month during their daily preparations using advanced alchemy. Unlike other items created with advanced alchemy, the philosopher's stone remains potent for 1 month or until the alchemist creates a new one. This is the only way to create a philosopher's stone.\n\nAt a glance, a philosopher's stone appears to be an ordinary, sooty piece of natural rock. Breaking the rock open with a [Force Open](/action/force-open-player-core) action (DC 35) reveals a cavity at the stone's heart. The cavity is lined with a rare type of quicksilver that can transmute base metals into precious metals or create an elixir of rejuvenation.\n\nTo use the quicksilver, you must be legendary in Crafting and have the [Alchemical Crafting](/feat/alchemical-crafting-player-core) feat. You can then use the stone's quicksilver for one of two effects.\n\nYou can apply the stone's quicksilver to an infused [Elixir Of Life (True)](/item/elixir-of-life-true-gm-core) using an [Interact](/action/interact-player-core) action. This turns the elixir into an infused [Elixir Of Rejuvenation](/item/elixir-of-rejuvenation-player-core-2) instantaneously. This doesn't require any crafting time or additional materials.\n\nYou can spend up to a month of downtime applying the quicksilver either to iron to create silver or to lead to create gold. Treat this as a 20th-level task to [Earn Income](/action/earn-income-player-core) using Crafting, except that you create 500 gp worth of your chosen metal per day on a success or 750 gp worth per day on a critical success.",
+    "descr": "---\n\nAn [alchemist](/class/alchemist-player-core-2) with the [Craft Philosopher'S Stone](/feat/craft-philosopher-s-stone-player-core-2) feat adds the formula for this item to their formula book. This allows them to create a philosopher's stone once per month during their daily preparations using advanced alchemy. Unlike other items created with advanced alchemy, the philosopher's stone remains potent for 1 month or until the alchemist creates a new one. This is the only way to create a philosopher's stone.\n\nAt a glance, a philosopher's stone appears to be an ordinary, sooty piece of natural rock. Breaking the rock open with a [Force Open](/action/force-open-player-core) action (DC 35) reveals a cavity at the stone's heart. The cavity is lined with a rare type of quicksilver that can transmute base metals into precious metals or create an elixir of rejuvenation.\n\nTo use the quicksilver, you must be legendary in [Crafting](/rule/crafting-skill-player-core) and have the [Alchemical Crafting](/feat/alchemical-crafting-player-core) feat. You can then use the stone's quicksilver for one of two effects.\n\nYou can apply the stone's quicksilver to an [infused](/trait/infused) [Elixir Of Life (True)](/item/elixir-of-life-true-gm-core) using an [Interact](/action/interact-player-core) action. This turns the elixir into an infused [Elixir Of Rejuvenation](/item/elixir-of-rejuvenation-player-core-2) instantaneously. This doesn't require any crafting time or additional materials.\n\nYou can spend up to a month of [downtime](/rule/downtime-rules-2008) applying the quicksilver either to iron to create silver or to lead to create gold. Treat this as a 20th-level task to [Earn Income](/action/earn-income-player-core) using Crafting, except that you create 500 gp worth of your chosen metal per day on a success or 750 gp worth per day on a critical success.",
     "data": {
       "level": 20,
       "rarity": "uncommon",
@@ -10508,7 +10512,7 @@
     "systemVersion": "1.2.10",
     "name": "Pilgrim's Token",
     "slug": "pilgrim-s-token-player-core-2",
-    "descr": "This wooden religious symbol is a small token of protection from a site holy to your faith. As long as this religious symbol is in your possession, when you tie an adversary's initiative roll, you go first.\n\nIf you lose this religious symbol, you must purchase or Craft a replacement and attune it. Such a token usually costs at least 1 sp, and the attunement takes 10 minutes of prayer. You can also attune a different religious symbol with the same amount of time, but you lose the benefit of the previous religious symbol.",
+    "descr": "This wooden religious symbol is a small token of protection from a site holy to your faith. As long as this religious symbol is in your possession, when you tie an adversary's initiative roll, you go first.\n\nIf you lose this religious symbol, you must purchase or [Craft](/action/craft-player-core) a replacement and attune it. Such a token usually costs at least 1 sp, and the attunement takes 10 minutes of prayer. You can also attune a different religious symbol with the same amount of time, but you lose the benefit of the previous religious symbol.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -11174,7 +11178,7 @@
     "systemVersion": "1.2.10",
     "name": "Potion of Disguise (Greater)",
     "slug": "potion-of-disguise-greater-player-core-2",
-    "descr": "---\n\nUpon imbibing this potion, you take on the appearance of a specific type of creature for 2d12 hours. The type of creature is determined when the potion is created. For example, you might have a *potion of elf disguise* or *potion of frog disguise*. Drinking the potion doesn't impart the knowledge of how long the effect lasts; the GM rolls the duration in secret.\n\nThe disguise doesn't change your traits or statistics, nor does it give you any of the special abilities of the creature you're imitating. It might affect what items you can hold or wear (for example, your new form might lack opposable thumbs). The potion shrinks you down to a minimum of size Tiny, or increases your size if the creature is larger than you, to a maximum of Large. This does not change any of your statistics, with the exception of reducing your reach to 0 as a Tiny creature. The creature has to be of a specific kind, such as \"leopard\" or \"lion\" rather than just \"cat\", or \"fire giant\" or \"ogre\" rather than just \"giant\", but the potion can't cause you to mimic a specific individual creature.\n\nThe effects of this potion use the same rules as the Impersonate activity of Deception. Onlookers always assume you're the chosen type of creature unless they're actively Seeking. You gain a +4 status bonus to your Deception DC against such Perception checks and add your level even if untrained.\n\nWhile drinking a *greater potion of disguise*, if you picture the specific form you want to transform into, the potion will change you into that form. You can attempt to Impersonate a specific individual, though you still need to roll Deception.",
+    "descr": "---\n\nUpon imbibing this potion, you take on the appearance of a specific type of creature for 2d12 hours. The type of creature is determined when the potion is created. For example, you might have a *potion of elf disguise* or *potion of frog disguise*. Drinking the potion doesn't impart the knowledge of how long the effect lasts; the GM rolls the duration in secret.\n\nThe disguise doesn't change your traits or statistics, nor does it give you any of the special abilities of the creature you're imitating. It might affect what items you can hold or wear (for example, your new form might lack opposable thumbs). The potion shrinks you down to a minimum of size Tiny, or increases your size if the creature is larger than you, to a maximum of Large. This does not change any of your statistics, with the exception of reducing your reach to 0 as a Tiny creature. The creature has to be of a specific kind, such as \"leopard\" or \"lion\" rather than just \"cat\", or \"fire giant\" or \"ogre\" rather than just \"giant\", but the potion can't cause you to mimic a specific individual creature.\n\nThe effects of this potion use the same rules as the [Impersonate](/action/impersonate-player-core) activity of Deception. Onlookers always assume you're the chosen type of creature unless they're actively Seeking. You gain a +4 status bonus to your Deception DC against such Perception checks and add your level even if untrained.\n\nWhile drinking a *greater potion of disguise*, if you picture the specific form you want to transform into, the potion will change you into that form. You can attempt to Impersonate a specific individual, though you still need to roll Deception.",
     "data": {
       "level": 11,
       "rarity": "uncommon",
@@ -11243,7 +11247,7 @@
     "systemVersion": "1.2.10",
     "name": "Potion of Disguise (Lesser)",
     "slug": "potion-of-disguise-lesser-player-core-2",
-    "descr": "---\n\nUpon imbibing this potion, you take on the appearance of a specific type of creature for 2d12 hours. The type of creature is determined when the potion is created. For example, you might have a *potion of elf disguise* or *potion of frog disguise*. Drinking the potion doesn't impart the knowledge of how long the effect lasts; the GM rolls the duration in secret.\n\nThe disguise doesn't change your traits or statistics, nor does it give you any of the special abilities of the creature you're imitating. It might affect what items you can hold or wear (for example, your new form might lack opposable thumbs). The potion shrinks you down to a minimum of size Small, or maintains your size if the creature is your size or larger. For example, if you are Medium and drink a *potion of fire giant disguise*, you'll take on the appearance of a fire giant but remain Medium. The creature has to be of a specific kind, such as \"leopard\" or \"lion\" rather than just \"cat\", or \"fire giant\" or \"ogre\" rather than just \"giant\", but the potion can't cause you to mimic a specific individual creature.\n\nThe effects of this potion use the same rules as the Impersonate activity of Deception. Onlookers always assume you're the chosen type of creature unless they're actively Seeking. You gain a +4 status bonus to your Deception DC against such Perception checks and add your level even if untrained.\n\n---",
+    "descr": "---\n\nUpon imbibing this potion, you take on the appearance of a specific type of creature for 2d12 hours. The type of creature is determined when the potion is created. For example, you might have a *potion of elf disguise* or *potion of frog disguise*. Drinking the potion doesn't impart the knowledge of how long the effect lasts; the GM rolls the duration in secret.\n\nThe disguise doesn't change your traits or statistics, nor does it give you any of the special abilities of the creature you're imitating. It might affect what items you can hold or wear (for example, your new form might lack opposable thumbs). The potion shrinks you down to a minimum of size Small, or maintains your size if the creature is your size or larger. For example, if you are Medium and drink a *potion of fire giant disguise*, you'll take on the appearance of a fire giant but remain Medium. The creature has to be of a specific kind, such as \"leopard\" or \"lion\" rather than just \"cat\", or \"fire giant\" or \"ogre\" rather than just \"giant\", but the potion can't cause you to mimic a specific individual creature.\n\nThe effects of this potion use the same rules as the [Impersonate](/action/impersonate-player-core) activity of Deception. Onlookers always assume you're the chosen type of creature unless they're actively Seeking. You gain a +4 status bonus to your Deception DC against such Perception checks and add your level even if untrained.\n\n---",
     "data": {
       "level": 5,
       "rarity": "uncommon",
@@ -11313,7 +11317,7 @@
     "systemVersion": "1.2.10",
     "name": "Potion of Disguise (Moderate)",
     "slug": "potion-of-disguise-moderate-player-core-2",
-    "descr": "---\n\nUpon imbibing this potion, you take on the appearance of a specific type of creature for 2d12 hours. The type of creature is determined when the potion is created. For example, you might have a *potion of elf disguise* or *potion of frog disguise*. Drinking the potion doesn't impart the knowledge of how long the effect lasts; the GM rolls the duration in secret.\n\nThe disguise doesn't change your traits or statistics, nor does it give you any of the special abilities of the creature you're imitating. It might affect what items you can hold or wear (for example, your new form might lack opposable thumbs). The potion shrinks you down to a minimum of size Tiny, or increases your size if the creature is larger than you, to a maximum of Large. This does not change any of your statistics, with the exception of reducing your reach to 0 as a Tiny creature. The creature has to be of a specific kind, such as \"leopard\" or \"lion\" rather than just \"cat\", or \"fire giant\" or \"ogre\" rather than just \"giant\", but the potion can't cause you to mimic a specific individual creature.\n\nThe effects of this potion use the same rules as the Impersonate activity of Deception. Onlookers always assume you're the chosen type of creature unless they're actively Seeking. You gain a +4 status bonus to your Deception DC against such Perception checks and add your level even if untrained.\n\n---",
+    "descr": "---\n\nUpon imbibing this potion, you take on the appearance of a specific type of creature for 2d12 hours. The type of creature is determined when the potion is created. For example, you might have a *potion of elf disguise* or *potion of frog disguise*. Drinking the potion doesn't impart the knowledge of how long the effect lasts; the GM rolls the duration in secret.\n\nThe disguise doesn't change your traits or statistics, nor does it give you any of the special abilities of the creature you're imitating. It might affect what items you can hold or wear (for example, your new form might lack opposable thumbs). The potion shrinks you down to a minimum of size Tiny, or increases your size if the creature is larger than you, to a maximum of Large. This does not change any of your statistics, with the exception of reducing your reach to 0 as a Tiny creature. The creature has to be of a specific kind, such as \"leopard\" or \"lion\" rather than just \"cat\", or \"fire giant\" or \"ogre\" rather than just \"giant\", but the potion can't cause you to mimic a specific individual creature.\n\nThe effects of this potion use the same rules as the [Impersonate](/action/impersonate-player-core) activity of Deception. Onlookers always assume you're the chosen type of creature unless they're actively Seeking. You gain a +4 status bonus to your Deception DC against such Perception checks and add your level even if untrained.\n\n---",
     "data": {
       "level": 8,
       "rarity": "uncommon",
@@ -12069,7 +12073,7 @@
     "systemVersion": "1.2.10",
     "name": "Prognostic Veil",
     "slug": "prognostic-veil-player-core-2",
-    "descr": "This gauzy purple veil is embroidered with symbols of divinatory significance. As your curse worsens, the veil ripples in an ever-increasing unseen wind. You gain a +2 item bonus to Religion checks.",
+    "descr": "This gauzy purple veil is embroidered with symbols of divinatory significance. As your curse worsens, the veil ripples in an ever-increasing unseen wind. You gain a +2 item bonus to [Religion](/rule/religion-skill-player-core) checks.",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -12108,8 +12112,8 @@
             "concentrate"
           ],
           "name": "Twist the Skeins of Fate",
-          "text": "**Frequency** once per day\n\n**Trigger** An ally within 30 feet is about to attempt a saving throw\n\n**Requirements** You have the [Cursebound](/condition/cursebound-player-core-2) condition\n\n---\n\n**Effect** The ally gains a status bonus to the saving throw equal to the value of your cursebound condition.\n\n[Effect: Twist The Skeins Of Fate](/condition/effect-twist-the-skeins-of-fate-player-core-2)\n\n---",
-          "effect": "The ally gains a status bonus to the saving throw equal to the value of your cursebound condition.\n\n[Effect: Twist The Skeins Of Fate](/condition/effect-twist-the-skeins-of-fate-player-core-2)\n\n---",
+          "text": "**Frequency** once per day\n\n**Trigger** An ally within 30 feet is about to attempt a saving throw\n\n**Requirements** You have the [Cursebound](/condition/cursebound-player-core-2) condition\n\n---\n\n**Effect** The ally gains a status bonus to the saving throw equal to the value of your [cursebound](/trait/cursebound) condition.\n\n[Effect: Twist The Skeins Of Fate](/condition/effect-twist-the-skeins-of-fate-player-core-2)\n\n---",
+          "effect": "The ally gains a status bonus to the saving throw equal to the value of your [cursebound](/trait/cursebound) condition.\n\n[Effect: Twist The Skeins Of Fate](/condition/effect-twist-the-skeins-of-fate-player-core-2)\n\n---",
           "trigger": "An ally within 30 feet is about to attempt a saving throw",
           "triggerBeforeDescription": false,
           "triggerParagraphBreak": true,
@@ -12145,7 +12149,7 @@
     "systemVersion": "1.2.10",
     "name": "Prognostic Veil (Greater)",
     "slug": "prognostic-veil-greater-player-core-2",
-    "descr": "This gauzy purple veil is embroidered with symbols of divinatory significance. As your curse worsens, the veil ripples in an ever-increasing unseen wind. You gain a +3 item bonus to Religion checks.",
+    "descr": "This gauzy purple veil is embroidered with symbols of divinatory significance. As your curse worsens, the veil ripples in an ever-increasing unseen wind. You gain a +3 item bonus to [Religion](/rule/religion-skill-player-core) checks.",
     "data": {
       "level": 18,
       "rarity": "common",
@@ -12184,8 +12188,8 @@
             "concentrate"
           ],
           "name": "Twist the Skeins of Fate",
-          "text": "**Frequency** once per day\n\n**Trigger** An ally within 30 feet is about to attempt a saving throw or an attack roll\n\n**Requirements** You have the [Cursebound](/condition/cursebound-player-core-2) condition\n\n---\n\n**Effect** The ally gains a status bonus to the saving throw or attack roll equal to the value of your cursebound condition.\n\n[Effect: Twist The Skeins Of Fate](/condition/effect-twist-the-skeins-of-fate-player-core-2)\n\n---",
-          "effect": "The ally gains a status bonus to the saving throw or attack roll equal to the value of your cursebound condition.\n\n[Effect: Twist The Skeins Of Fate](/condition/effect-twist-the-skeins-of-fate-player-core-2)\n\n---",
+          "text": "**Frequency** once per day\n\n**Trigger** An ally within 30 feet is about to attempt a saving throw or an attack roll\n\n**Requirements** You have the [Cursebound](/condition/cursebound-player-core-2) condition\n\n---\n\n**Effect** The ally gains a status bonus to the saving throw or attack roll equal to the value of your [cursebound](/trait/cursebound) condition.\n\n[Effect: Twist The Skeins Of Fate](/condition/effect-twist-the-skeins-of-fate-player-core-2)\n\n---",
+          "effect": "The ally gains a status bonus to the saving throw or attack roll equal to the value of your [cursebound](/trait/cursebound) condition.\n\n[Effect: Twist The Skeins Of Fate](/condition/effect-twist-the-skeins-of-fate-player-core-2)\n\n---",
           "trigger": "An ally within 30 feet is about to attempt a saving throw or an attack roll",
           "triggerBeforeDescription": false,
           "triggerParagraphBreak": true,
@@ -12221,7 +12225,7 @@
     "systemVersion": "1.2.10",
     "name": "Quicksilver Mutagen (Greater)",
     "slug": "quicksilver-mutagen-greater-player-core-2",
-    "descr": "---\n\nYou become swifter and nimbler but also fragile.\n\n**Benefit** You gain a +3 item bonus to Acrobatics checks, Stealth checks, Thievery checks, Reflex saves, and Dexterity-based attack rolls, and you gain a +15 foot status bonus to your Speed.\n\n**Drawback** You take damage equal to twice your level; you can't recover Hit Points lost this way by any means while the mutagen lasts. You take a -2 penalty to Fortitude saves.\n\n**Duration** 1 hour.\n\nEffect: Quicksilver Mutagen (Greater)",
+    "descr": "---\n\nYou become swifter and nimbler but also fragile.\n\n**Benefit** You gain a +3 item bonus to [Acrobatics](/rule/acrobatics-skill-player-core) checks, [Stealth](/rule/stealth-skill-player-core) checks, [Thievery](/rule/thievery-skill-player-core) checks, Reflex saves, and Dexterity-based attack rolls, and you gain a +15 foot status bonus to your Speed.\n\n**Drawback** You take damage equal to twice your level; you can't recover Hit Points lost this way by any means while the mutagen lasts. You take a -2 penalty to Fortitude saves.\n\n**Duration** 1 hour.\n\nEffect: Quicksilver Mutagen (Greater)",
     "data": {
       "level": 11,
       "rarity": "common",
@@ -12296,7 +12300,7 @@
     "systemVersion": "1.2.10",
     "name": "Quicksilver Mutagen (Lesser)",
     "slug": "quicksilver-mutagen-lesser-player-core-2",
-    "descr": "---\n\nYou become swifter and nimbler but also fragile.\n\n**Benefit** You gain a +1 item bonus to Acrobatics checks, Stealth checks, Thievery checks, Reflex saves, and Dexterity-based attack rolls, and you gain a +5 foot status bonus to your Speed.\n\n**Drawback** You take damage equal to twice your level; you can't recover Hit Points lost this way by any means while the mutagen lasts. You take a -2 penalty to Fortitude saves.\n\n**Duration** 1 minute.\n\nEffect: Quicksilver Mutagen (Lesser)",
+    "descr": "---\n\nYou become swifter and nimbler but also fragile.\n\n**Benefit** You gain a +1 item bonus to [Acrobatics](/rule/acrobatics-skill-player-core) checks, [Stealth](/rule/stealth-skill-player-core) checks, [Thievery](/rule/thievery-skill-player-core) checks, Reflex saves, and Dexterity-based attack rolls, and you gain a +5 foot status bonus to your Speed.\n\n**Drawback** You take damage equal to twice your level; you can't recover Hit Points lost this way by any means while the mutagen lasts. You take a -2 penalty to Fortitude saves.\n\n**Duration** 1 minute.\n\nEffect: Quicksilver Mutagen (Lesser)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -12371,7 +12375,7 @@
     "systemVersion": "1.2.10",
     "name": "Quicksilver Mutagen (Major)",
     "slug": "quicksilver-mutagen-major-player-core-2",
-    "descr": "---\n\nYou become swifter and nimbler but also fragile.\n\n**Benefit** You gain a +4 item bonus to Acrobatics checks, Stealth checks, Thievery checks, Reflex saves, and Dexterity-based attack rolls, and you gain a +20 foot status bonus to your Speed.\n\n**Drawback** You take damage equal to twice your level; you can't recover Hit Points lost this way by any means while the mutagen lasts. You take a -2 penalty to Fortitude saves.\n\n**Duration** 1 hour.\n\nEffect: Quicksilver Mutagen (Major)",
+    "descr": "---\n\nYou become swifter and nimbler but also fragile.\n\n**Benefit** You gain a +4 item bonus to [Acrobatics](/rule/acrobatics-skill-player-core) checks, [Stealth](/rule/stealth-skill-player-core) checks, [Thievery](/rule/thievery-skill-player-core) checks, Reflex saves, and Dexterity-based attack rolls, and you gain a +20 foot status bonus to your Speed.\n\n**Drawback** You take damage equal to twice your level; you can't recover Hit Points lost this way by any means while the mutagen lasts. You take a -2 penalty to Fortitude saves.\n\n**Duration** 1 hour.\n\nEffect: Quicksilver Mutagen (Major)",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -12446,7 +12450,7 @@
     "systemVersion": "1.2.10",
     "name": "Quicksilver Mutagen (Moderate)",
     "slug": "quicksilver-mutagen-moderate-player-core-2",
-    "descr": "---\n\nYou become swifter and nimbler but also fragile.\n\n**Benefit** You gain a +2 item bonus to Acrobatics checks, Stealth checks, Thievery checks, Reflex saves, and Dexterity-based attack rolls, and you gain a +10 foot status bonus to your Speed.\n\n**Drawback** You take damage equal to twice your level; you can't recover Hit Points lost this way by any means while the mutagen lasts. You take a -2 penalty to Fortitude saves.\n\n**Duration** 10 minutes.\n\nEffect: Quicksilver Mutagen (Moderate)",
+    "descr": "---\n\nYou become swifter and nimbler but also fragile.\n\n**Benefit** You gain a +2 item bonus to [Acrobatics](/rule/acrobatics-skill-player-core) checks, [Stealth](/rule/stealth-skill-player-core) checks, [Thievery](/rule/thievery-skill-player-core) checks, Reflex saves, and Dexterity-based attack rolls, and you gain a +10 foot status bonus to your Speed.\n\n**Drawback** You take damage equal to twice your level; you can't recover Hit Points lost this way by any means while the mutagen lasts. You take a -2 penalty to Fortitude saves.\n\n**Duration** 10 minutes.\n\nEffect: Quicksilver Mutagen (Moderate)",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -12740,9 +12744,9 @@
       "activations": [
         {
           "name": "Fireball Trap",
-          "text": "10 minutes (manipulate)\n\n**Frequency** once per day\n\n**Effect** You create the effects of a Rune Trap trap ritual containing [Fireball](/spell/fireball-player-core). You can have only one trapped rune from a *ring of maniacal devices* active at a time, even if you have multiple rings, and the rune disappears if you lose your investiture in the ring.",
-          "effect": "You create the effects of a Rune Trap trap ritual containing [Fireball](/spell/fireball-player-core). You can have only one trapped rune from a *ring of maniacal devices* active at a time, even if you have multiple rings, and the rune disappears if you lose your investiture in the ring.",
-          "description": "10 minutes (manipulate)\n\n**Frequency** once per day"
+          "text": "10 minutes ([manipulate](/trait/manipulate))\n\n**Frequency** once per day\n\n**Effect** You create the effects of a [Rune Trap](/ritual/rune-trap-player-core) trap ritual containing [Fireball](/spell/fireball-player-core). You can have only one trapped rune from a *ring of maniacal devices* active at a time, even if you have multiple rings, and the rune disappears if you lose your investiture in the ring.",
+          "effect": "You create the effects of a [Rune Trap](/ritual/rune-trap-player-core) trap ritual containing [Fireball](/spell/fireball-player-core). You can have only one trapped rune from a *ring of maniacal devices* active at a time, even if you have multiple rings, and the rune disappears if you lose your investiture in the ring.",
+          "description": "10 minutes ([manipulate](/trait/manipulate))\n\n**Frequency** once per day"
         }
       ]
     },
@@ -12798,9 +12802,9 @@
       "activations": [
         {
           "name": "Fireball Trap",
-          "text": "10 minutes (manipulate)\n\n**Frequency** once per day\n\n**Effect** You create the effects of a [Rune Trap](/ritual/rune-trap-player-core) ritual containing your choice of either a 7th-rank [Howling Blizzard](/spell/howling-blizzard-player-core) or 7th-rank [Fireball](/spell/fireball-player-core). You can have only one trapped rune from a *ring of maniacal devices* active at a time, even if you have multiple rings, and the rune disappears if you lose your investiture in the ring.",
+          "text": "10 minutes ([manipulate](/trait/manipulate))\n\n**Frequency** once per day\n\n**Effect** You create the effects of a [Rune Trap](/ritual/rune-trap-player-core) ritual containing your choice of either a 7th-rank [Howling Blizzard](/spell/howling-blizzard-player-core) or 7th-rank [Fireball](/spell/fireball-player-core). You can have only one trapped rune from a *ring of maniacal devices* active at a time, even if you have multiple rings, and the rune disappears if you lose your investiture in the ring.",
           "effect": "You create the effects of a [Rune Trap](/ritual/rune-trap-player-core) ritual containing your choice of either a 7th-rank [Howling Blizzard](/spell/howling-blizzard-player-core) or 7th-rank [Fireball](/spell/fireball-player-core). You can have only one trapped rune from a *ring of maniacal devices* active at a time, even if you have multiple rings, and the rune disappears if you lose your investiture in the ring.",
-          "description": "10 minutes (manipulate)\n\n**Frequency** once per day"
+          "description": "10 minutes ([manipulate](/trait/manipulate))\n\n**Frequency** once per day"
         }
       ]
     },
@@ -12903,7 +12907,7 @@
         "magical"
       ],
       "category": "worn",
-      "price": "17000 gp",
+      "price": "13,000 gp",
       "usage": "worn",
       "bulk": "—",
       "traitLinks": [
@@ -13019,7 +13023,7 @@
     "systemVersion": "1.2.10",
     "name": "Serene Mutagen (Greater)",
     "slug": "serene-mutagen-greater-player-core-2",
-    "descr": "---\n\nYou gain inner serenity, but you find violence off-putting.\n\n**Benefit** You gain a +3 item bonus to Will saves and Perception, Medicine, Nature, Religion, and Survival checks. This bonus improves to +4 when you attempt Will saves against mental effects. When you roll a success on a Will save against a mental effect, you get a critical success instead.\n\n**Drawback** You take a -1 penalty to attack rolls and save DCs of offensive spells, and a -1 penalty per damage die to all weapon, unarmed attack, and spell damage.\n\n**Duration** 1 hour.\n\nEffect: Serene Mutagen (Greater)",
+    "descr": "---\n\nYou gain inner serenity, but you find violence off-putting.\n\n**Benefit** You gain a +3 item bonus to Will saves and Perception, [Medicine](/rule/medicine-skill-player-core), [Nature](/rule/nature-skill-player-core), [Religion](/rule/religion-skill-player-core), and [Survival](/rule/survival-skill-player-core) checks. This bonus improves to +4 when you attempt Will saves against mental effects. When you roll a success on a Will save against a mental effect, you get a critical success instead.\n\n**Drawback** You take a -1 penalty to attack rolls and save DCs of offensive spells, and a -1 penalty per damage die to all weapon, unarmed attack, and spell damage.\n\n**Duration** 1 hour.\n\nEffect: Serene Mutagen (Greater)",
     "data": {
       "level": 11,
       "rarity": "common",
@@ -13094,7 +13098,7 @@
     "systemVersion": "1.2.10",
     "name": "Serene Mutagen (Lesser)",
     "slug": "serene-mutagen-lesser-player-core-2",
-    "descr": "---\n\nYou gain inner serenity, but you find violence off-putting.\n\n**Benefit** You gain a +1 item bonus to Will saves and Perception, Medicine, Nature, Religion, and Survival checks. This bonus improves to +2 when you attempt Will saves against mental effects.\n\n**Drawback** You take a -1 penalty to attack rolls and save DCs of offensive spells, and a -1 penalty per damage die to all weapon, unarmed attack, and spell damage.\n\n**Duration** 1 minute.\n\nEffect: Serene Mutagen (Lesser)",
+    "descr": "---\n\nYou gain inner serenity, but you find violence off-putting.\n\n**Benefit** You gain a +1 item bonus to Will saves and Perception, [Medicine](/rule/medicine-skill-player-core), [Nature](/rule/nature-skill-player-core), [Religion](/rule/religion-skill-player-core), and [Survival](/rule/survival-skill-player-core) checks. This bonus improves to +2 when you attempt Will saves against mental effects.\n\n**Drawback** You take a -1 penalty to attack rolls and save DCs of offensive spells, and a -1 penalty per damage die to all weapon, unarmed attack, and spell damage.\n\n**Duration** 1 minute.\n\nEffect: Serene Mutagen (Lesser)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -13169,7 +13173,7 @@
     "systemVersion": "1.2.10",
     "name": "Serene Mutagen (Major)",
     "slug": "serene-mutagen-major-player-core-2",
-    "descr": "---\n\nYou gain inner serenity, but you find violence off-putting.\n\n**Benefit** You gain a +4 item bonus to Will saves and Perception, Medicine, Nature, Religion, and Survival checks. When you roll a success on a Will save against a mental effect, you get a critical success instead, and your critical failures on Will saves against mental effects become failures instead.\n\n**Drawback** You take a -1 penalty to attack rolls and save DCs of offensive spells, and a -1 penalty per damage die to all weapon, unarmed attack, and spell damage.\n\n**Duration** 1 hour.\n\nEffect: Serene Mutagen (Major)",
+    "descr": "---\n\nYou gain inner serenity, but you find violence off-putting.\n\n**Benefit** You gain a +4 item bonus to Will saves and Perception, [Medicine](/rule/medicine-skill-player-core), [Nature](/rule/nature-skill-player-core), [Religion](/rule/religion-skill-player-core), and [Survival](/rule/survival-skill-player-core) checks. When you roll a success on a Will save against a mental effect, you get a critical success instead, and your critical failures on Will saves against mental effects become failures instead.\n\n**Drawback** You take a -1 penalty to attack rolls and save DCs of offensive spells, and a -1 penalty per damage die to all weapon, unarmed attack, and spell damage.\n\n**Duration** 1 hour.\n\nEffect: Serene Mutagen (Major)",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -13244,7 +13248,7 @@
     "systemVersion": "1.2.10",
     "name": "Serene Mutagen (Moderate)",
     "slug": "serene-mutagen-moderate-player-core-2",
-    "descr": "---\n\nYou gain inner serenity, but you find violence off-putting.\n\n**Benefit** You gain a +2 item bonus to Will saves and Perception, Medicine, Nature, Religion, and Survival checks. This bonus improves to +3 when you attempt Will saves against mental effects.\n\n**Drawback** You take a -1 penalty to attack rolls and save DCs of offensive spells, and a -1 penalty per damage die to all weapon, unarmed attack, and spell damage.\n\n**Duration** 10 minutes.\n\nEffect: Serene Mutagen (Moderate)",
+    "descr": "---\n\nYou gain inner serenity, but you find violence off-putting.\n\n**Benefit** You gain a +2 item bonus to Will saves and Perception, [Medicine](/rule/medicine-skill-player-core), [Nature](/rule/nature-skill-player-core), [Religion](/rule/religion-skill-player-core), and [Survival](/rule/survival-skill-player-core) checks. This bonus improves to +3 when you attempt Will saves against mental effects.\n\n**Drawback** You take a -1 penalty to attack rolls and save DCs of offensive spells, and a -1 penalty per damage die to all weapon, unarmed attack, and spell damage.\n\n**Duration** 10 minutes.\n\nEffect: Serene Mutagen (Moderate)",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -13349,7 +13353,7 @@
       "activation": {
         "actions": "one",
         "type": "Interact",
-        "text": "This shimmering paste has many properties of a [Shield](/spell/shield-player-core) spell. When you slather it onto a creature or object, the target gains a +1 circumstance bonus to AC for 1 round. The first time a physical attack or a force barrage hits the target during that round, the oil prevents 5 damage from that attack or spell, and then the oil's effect ends.\n\nEffect: Shielding Salve"
+        "text": "This shimmering paste has many properties of a [Shield](/spell/shield-player-core) spell. When you slather it onto a creature or object, the target gains a +1 circumstance bonus to AC for 1 round. The first time a physical attack or a [force barrage](/spell/force-barrage-player-core) hits the target during that round, the oil prevents 5 damage from that attack or spell, and then the oil's effect ends.\n\nEffect: Shielding Salve"
       }
     },
     "attributes": {
@@ -13442,7 +13446,7 @@
     "systemVersion": "1.2.10",
     "name": "Silvertongue Mutagen (Greater)",
     "slug": "silvertongue-mutagen-greater-player-core-2",
-    "descr": "---\n\nYour features become striking, and your voice becomes musical and commanding, though emotion clouds your reason.\n\n**Benefit** You gain a +3 item bonus to Deception, Diplomacy, Intimidation and Performance checks. Your critical failures with any of these skills become failures instead.\n\n**Drawback** You take a -2 item penalty to Arcana, Crafting, Lore, Occultism, and Society checks. Choose one skill in which you are trained; for the duration, you become untrained in that skill. All your failures to [Recall Knowledge](/action/recall-knowledge-player-core) become critical failures.\n\n**Duration** 1 hour.\n\nEffect: Silvertongue Mutagen (Greater)",
+    "descr": "---\n\nYour features become striking, and your voice becomes musical and commanding, though emotion clouds your reason.\n\n**Benefit** You gain a +3 item bonus to [Deception](/rule/deception-skill-player-core), [Diplomacy](/rule/diplomacy-skill-player-core), [Intimidation](/rule/intimidation-skill-player-core) and [Performance](/rule/performance-skill-player-core) checks. Your critical failures with any of these skills become failures instead.\n\n**Drawback** You take a -2 item penalty to [Arcana](/rule/arcana-skill-player-core), [Crafting](/rule/crafting-skill-player-core), [Lore](/rule/lore-skill-player-core), [Occultism](/rule/occultism-skill-player-core), and [Society](/rule/society-skill-player-core) checks. Choose one skill in which you are trained; for the duration, you become untrained in that skill. All your failures to [Recall Knowledge](/action/recall-knowledge-player-core) become critical failures.\n\n**Duration** 1 hour.\n\nEffect: Silvertongue Mutagen (Greater)",
     "data": {
       "level": 11,
       "rarity": "common",
@@ -13517,7 +13521,7 @@
     "systemVersion": "1.2.10",
     "name": "Silvertongue Mutagen (Lesser)",
     "slug": "silvertongue-mutagen-lesser-player-core-2",
-    "descr": "---\n\nYour features become striking, and your voice becomes musical and commanding, though emotion clouds your reason.\n\n**Benefit** You gain a +1 item bonus to Deception, Diplomacy, Intimidation and Performance checks. Your critical failures with any of these skills become failures instead.\n\n**Drawback** You take a -2 item penalty to Arcana, Crafting, Lore, Occultism, and Society checks. Choose one skill in which you are trained; for the duration, you become untrained in that skill. All your failures to [Recall Knowledge](/action/recall-knowledge-player-core) become critical failures.\n\n**Duration** 1 minute.\n\nEffect: Silvertongue Mutagen (Lesser)",
+    "descr": "---\n\nYour features become striking, and your voice becomes musical and commanding, though emotion clouds your reason.\n\n**Benefit** You gain a +1 item bonus to [Deception](/rule/deception-skill-player-core), [Diplomacy](/rule/diplomacy-skill-player-core), [Intimidation](/rule/intimidation-skill-player-core) and [Performance](/rule/performance-skill-player-core) checks. Your critical failures with any of these skills become failures instead.\n\n**Drawback** You take a -2 item penalty to [Arcana](/rule/arcana-skill-player-core), [Crafting](/rule/crafting-skill-player-core), [Lore](/rule/lore-skill-player-core), [Occultism](/rule/occultism-skill-player-core), and [Society](/rule/society-skill-player-core) checks. Choose one skill in which you are trained; for the duration, you become untrained in that skill. All your failures to [Recall Knowledge](/action/recall-knowledge-player-core) become critical failures.\n\n**Duration** 1 minute.\n\nEffect: Silvertongue Mutagen (Lesser)",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -13592,7 +13596,7 @@
     "systemVersion": "1.2.10",
     "name": "Silvertongue Mutagen (Major)",
     "slug": "silvertongue-mutagen-major-player-core-2",
-    "descr": "---\n\nYour features become striking, and your voice becomes musical and commanding, though emotion clouds your reason.\n\n**Benefit** You gain a +4 item bonus to Deception, Diplomacy, Intimidation and Performance checks. Your critical failures with any of these skills become failures instead.\n\n**Drawback** You take a -2 item penalty to Arcana, Crafting, Lore, Occultism, and Society checks. Choose one skill in which you are trained; for the duration, you become untrained in that skill. All your failures to [Recall Knowledge](/action/recall-knowledge-player-core) become critical failures.\n\n**Duration** 1 hour.\n\nEffect: Silvertongue Mutagen (Major)",
+    "descr": "---\n\nYour features become striking, and your voice becomes musical and commanding, though emotion clouds your reason.\n\n**Benefit** You gain a +4 item bonus to [Deception](/rule/deception-skill-player-core), [Diplomacy](/rule/diplomacy-skill-player-core), [Intimidation](/rule/intimidation-skill-player-core) and [Performance](/rule/performance-skill-player-core) checks. Your critical failures with any of these skills become failures instead.\n\n**Drawback** You take a -2 item penalty to [Arcana](/rule/arcana-skill-player-core), [Crafting](/rule/crafting-skill-player-core), [Lore](/rule/lore-skill-player-core), [Occultism](/rule/occultism-skill-player-core), and [Society](/rule/society-skill-player-core) checks. Choose one skill in which you are trained; for the duration, you become untrained in that skill. All your failures to [Recall Knowledge](/action/recall-knowledge-player-core) become critical failures.\n\n**Duration** 1 hour.\n\nEffect: Silvertongue Mutagen (Major)",
     "data": {
       "level": 17,
       "rarity": "common",
@@ -13667,7 +13671,7 @@
     "systemVersion": "1.2.10",
     "name": "Silvertongue Mutagen (Moderate)",
     "slug": "silvertongue-mutagen-moderate-player-core-2",
-    "descr": "---\n\nYour features become striking, and your voice becomes musical and commanding, though emotion clouds your reason.\n\n**Benefit** You gain a +2 item bonus to Deception, Diplomacy, Intimidation and Performance checks. Your critical failures with any of these skills become failures instead.\n\n**Drawback** You take a -2 item penalty to Arcana, Crafting, Lore, Occultism, and Society checks. Choose one skill in which you are trained; for the duration, you become untrained in that skill. All your failures to [Recall Knowledge](/action/recall-knowledge-player-core) become critical failures.\n\n**Duration** 10 minutes.\n\nEffect: Silvertongue Mutagen (Moderate)",
+    "descr": "---\n\nYour features become striking, and your voice becomes musical and commanding, though emotion clouds your reason.\n\n**Benefit** You gain a +2 item bonus to [Deception](/rule/deception-skill-player-core), [Diplomacy](/rule/diplomacy-skill-player-core), [Intimidation](/rule/intimidation-skill-player-core) and [Performance](/rule/performance-skill-player-core) checks. Your critical failures with any of these skills become failures instead.\n\n**Drawback** You take a -2 item penalty to [Arcana](/rule/arcana-skill-player-core), [Crafting](/rule/crafting-skill-player-core), [Lore](/rule/lore-skill-player-core), [Occultism](/rule/occultism-skill-player-core), and [Society](/rule/society-skill-player-core) checks. Choose one skill in which you are trained; for the duration, you become untrained in that skill. All your failures to [Recall Knowledge](/action/recall-knowledge-player-core) become critical failures.\n\n**Duration** 10 minutes.\n\nEffect: Silvertongue Mutagen (Moderate)",
     "data": {
       "level": 3,
       "rarity": "common",
@@ -13776,8 +13780,8 @@
             "manipulate"
           ],
           "name": "Administer Stitch",
-          "text": "---\n\n**Effect** You Administer First Aid without requiring Healer'S Toolkit. You either gain a +2 item bonus to the Medicine check, or you can use the skinstitch salve's Medicine modifier of 1d20+13 instead of your own.",
-          "effect": "You Administer First Aid without requiring Healer'S Toolkit. You either gain a +2 item bonus to the Medicine check, or you can use the skinstitch salve's Medicine modifier of 1d20+13 instead of your own.",
+          "text": "---\n\n**Effect** You [Administer First Aid](/action/administer-first-aid-player-core) without requiring Healer'S Toolkit. You either gain a +2 item bonus to the [Medicine](/rule/medicine-skill-player-core) check, or you can use the skinstitch salve's Medicine modifier of 1d20+13 instead of your own.",
+          "effect": "You [Administer First Aid](/action/administer-first-aid-player-core) without requiring Healer'S Toolkit. You either gain a +2 item bonus to the [Medicine](/rule/medicine-skill-player-core) check, or you can use the skinstitch salve's Medicine modifier of 1d20+13 instead of your own.",
           "description": "---"
         },
         {
@@ -13786,8 +13790,8 @@
             "manipulate"
           ],
           "name": "Stitch Wounds",
-          "text": "---\n\n**Trigger** You Treat Wounds or use Battle Medicine\n\n**Effect** You gain a +2 item bonus to the triggering Medicine check. If you roll a success on the Medicine check, you get a critical success instead.\n\nEffect: Skinstitch Salve",
-          "effect": "You gain a +2 item bonus to the triggering Medicine check. If you roll a success on the Medicine check, you get a critical success instead.\n\nEffect: Skinstitch Salve",
+          "text": "---\n\n**Trigger** You [Treat Wounds](/action/treat-wounds-player-core) or use [Battle Medicine](/feat/battle-medicine-player-core)\n\n**Effect** You gain a +2 item bonus to the triggering [Medicine](/rule/medicine-skill-player-core) check. If you roll a success on the Medicine check, you get a critical success instead.\n\nEffect: Skinstitch Salve",
+          "effect": "You gain a +2 item bonus to the triggering [Medicine](/rule/medicine-skill-player-core) check. If you roll a success on the Medicine check, you get a critical success instead.\n\nEffect: Skinstitch Salve",
           "trigger": "You Treat Wounds or use Battle Medicine",
           "triggerBeforeDescription": false,
           "description": "---"
@@ -13833,7 +13837,7 @@
         "sleep"
       ],
       "category": "ammunition",
-      "price": "11 gp",
+      "price": "10 gp",
       "usage": "",
       "bulk": "—",
       "traitLinks": [
@@ -13892,7 +13896,7 @@
     "systemVersion": "1.2.10",
     "name": "Slumber Wine",
     "slug": "slumber-wine-player-core-2",
-    "descr": "Slumber wine sees its greatest use in matters of social intrigue, where an absence can be more devastating than injury. Characters unconscious from slumber wine can't wake up by any means while the poison lasts, don't need to eat or drink while unconscious in this way, and appear to be recently dead unless an examiner succeeds at a Medicine DC 40 check.\n\n---",
+    "descr": "Slumber wine sees its greatest use in matters of social intrigue, where an absence can be more devastating than injury. Characters [unconscious](/condition/unconscious-player-core) from slumber wine can't wake up by any means while the poison lasts, don't need to eat or drink while unconscious in this way, and appear to be recently dead unless an examiner succeeds at a Medicine DC 40 check.\n\n---",
     "data": {
       "level": 12,
       "rarity": "common",
@@ -13967,7 +13971,7 @@
     "systemVersion": "1.2.10",
     "name": "Snagging Hook Snare",
     "slug": "snagging-hook-snare-player-core-2",
-    "descr": "This snare snags a creature with its wicked metal hooks. The first creature to enter the square takes 5d8 piercing damage and 5d8 slashing damage, with a basic Reflex DC 29 save.\n\nOn a critical failure, the hooks piercing its flesh make the creature [Immobilized](/condition/immobilized-player-core) until it successfully Escapes.",
+    "descr": "This snare snags a creature with its wicked metal hooks. The first creature to enter the square takes 5d8 piercing damage and 5d8 slashing damage, with a basic Reflex DC 29 save.\n\nOn a critical failure, the hooks piercing its flesh make the creature [Immobilized](/condition/immobilized-player-core) until it successfully [Escapes](/action/escape-player-core).",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -14029,7 +14033,7 @@
     "systemVersion": "1.2.10",
     "name": "Spellguard Blade",
     "slug": "spellguard-blade-player-core-2",
-    "descr": "The guard of this *+1 striking main-gauche* is inscribed with eldritch glyphs that guard against magic.\n\nWhen you are benefiting from the +1 circumstance bonus to AC from this weapon's [parry](/trait/parry) trait, you also apply that circumstance bonus to your saving throws against spells that target you.\n\nEffect: Spellguard Blade",
+    "descr": "The guard of this *+1 [striking](/item/striking-gm-core) [main-gauche](/item/main-gauche-player-core)* is inscribed with eldritch glyphs that guard against magic.\n\nWhen you are benefiting from the +1 circumstance bonus to AC from this weapon's [parry](/trait/parry) trait, you also apply that circumstance bonus to your saving throws against spells that target you.\n\nEffect: Spellguard Blade",
     "data": {
       "level": 7,
       "rarity": "common",
@@ -15421,7 +15425,7 @@
     "systemVersion": "1.2.10",
     "name": "Surging Serum (Greater)",
     "slug": "surging-serum-greater-player-core-2",
-    "descr": "---\n\nInvoluntary jolts and surges of energy move through the drinker's body as it restores normal muscle control. When you drink this elixir, it attempts to counteract each effect that's inflicting the Clumsy or [Enfeebled](/condition/enfeebled-player-core) condition on you, using a 6th-rank counteract and a +19 counteract modifier.",
+    "descr": "---\n\nInvoluntary jolts and surges of energy move through the drinker's body as it restores normal muscle control. When you drink this elixir, it attempts to counteract each effect that's inflicting the [Clumsy](/condition/clumsy-player-core) or [Enfeebled](/condition/enfeebled-player-core) condition on you, using a 6th-rank counteract and a +19 counteract modifier.",
     "data": {
       "level": 12,
       "rarity": "common",
@@ -15490,7 +15494,7 @@
     "systemVersion": "1.2.10",
     "name": "Surging Serum (Lesser)",
     "slug": "surging-serum-lesser-player-core-2",
-    "descr": "---\n\nInvoluntary jolts and surges of energy move through the drinker's body as it restores normal muscle control. When you drink this elixir, it attempts to counteract each effect that's inflicting the Clumsy or [Enfeebled](/condition/enfeebled-player-core) condition on you, using a 2nd-rank counteract and a +8 counteract modifier.",
+    "descr": "---\n\nInvoluntary jolts and surges of energy move through the drinker's body as it restores normal muscle control. When you drink this elixir, it attempts to counteract each effect that's inflicting the [Clumsy](/condition/clumsy-player-core) or [Enfeebled](/condition/enfeebled-player-core) condition on you, using a 2nd-rank counteract and a +8 counteract modifier.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -15559,7 +15563,7 @@
     "systemVersion": "1.2.10",
     "name": "Surging Serum (Major)",
     "slug": "surging-serum-major-player-core-2",
-    "descr": "---\n\nInvoluntary jolts and surges of energy move through the drinker's body as it restores normal muscle control. When you drink this elixir, it attempts to counteract each effect that's inflicting the Clumsy or [Enfeebled](/condition/enfeebled-player-core) condition on you, using a 9th-rank counteract and a +28 counteract modifier.",
+    "descr": "---\n\nInvoluntary jolts and surges of energy move through the drinker's body as it restores normal muscle control. When you drink this elixir, it attempts to counteract each effect that's inflicting the [Clumsy](/condition/clumsy-player-core) or [Enfeebled](/condition/enfeebled-player-core) condition on you, using a 9th-rank counteract and a +28 counteract modifier.",
     "data": {
       "level": 18,
       "rarity": "common",
@@ -15628,7 +15632,7 @@
     "systemVersion": "1.2.10",
     "name": "Surging Serum (Minor)",
     "slug": "surging-serum-minor-player-core-2",
-    "descr": "---\n\nInvoluntary jolts and surges of energy move through the drinker's body as it restores normal muscle control. When you drink this elixir, it attempts to counteract each effect that's inflicting the Clumsy or [Enfeebled](/condition/enfeebled-player-core) condition on you, using a 1st-rank counteract and a +6 counteract modifier.",
+    "descr": "---\n\nInvoluntary jolts and surges of energy move through the drinker's body as it restores normal muscle control. When you drink this elixir, it attempts to counteract each effect that's inflicting the [Clumsy](/condition/clumsy-player-core) or [Enfeebled](/condition/enfeebled-player-core) condition on you, using a 1st-rank counteract and a +6 counteract modifier.",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -15697,7 +15701,7 @@
     "systemVersion": "1.2.10",
     "name": "Surging Serum (Moderate)",
     "slug": "surging-serum-moderate-player-core-2",
-    "descr": "---\n\nInvoluntary jolts and surges of energy move through the drinker's body as it restores normal muscle control. When you drink this elixir, it attempts to counteract each effect that's inflicting the Clumsy or [Enfeebled](/condition/enfeebled-player-core) condition on you, using a 4th-rank counteract and a +14 counteract modifier.",
+    "descr": "---\n\nInvoluntary jolts and surges of energy move through the drinker's body as it restores normal muscle control. When you drink this elixir, it attempts to counteract each effect that's inflicting the [Clumsy](/condition/clumsy-player-core) or [Enfeebled](/condition/enfeebled-player-core) condition on you, using a 4th-rank counteract and a +14 counteract modifier.",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -15835,7 +15839,7 @@
     "systemVersion": "1.2.10",
     "name": "Taper of Sanctification",
     "slug": "taper-of-sanctification-player-core-2",
-    "descr": "---\n\nThis thin golden candle bears the symbol of a specific deity emblazoned on its surface, surrounded by the iconography of that deity's faith. A *taper of sanctification* must be dedicated to a deity who can be sanctified to holy or unholy, and has the corresponding trait. If the deity's sanctification lists both options, the crafter must choose one when the candle is made.\n\nOnce lit, this candle burns for 1 hour, and it can't be extinguished. When a willing creature spends the full hour within 10 feet of the lit candle engaging in prayer to the deity, that creature's Strikes gain the holy or [unholy](/trait/unholy) trait (as appropriate for the candle) until the next time that creature makes their daily preparations. During this time, the creature is bound by the deity's anathema. If they violate anathema, they lose the benefit of the *taper of sanctification*. A holy creature can't benefit from an unholy *taper of sanctification*, nor can an unholy creature benefit from a holy one.\n\nEffect: Taper Of Sanctification",
+    "descr": "---\n\nThis thin golden candle bears the symbol of a specific deity emblazoned on its surface, surrounded by the iconography of that deity's faith. A *taper of sanctification* must be dedicated to a deity who can be sanctified to [holy](/trait/holy) or unholy, and has the corresponding trait. If the deity's sanctification lists both options, the crafter must choose one when the candle is made.\n\nOnce lit, this candle burns for 1 hour, and it can't be extinguished. When a willing creature spends the full hour within 10 feet of the lit candle engaging in prayer to the deity, that creature's [Strikes](/action/strike-player-core) gain the holy or [unholy](/trait/unholy) trait (as appropriate for the candle) until the next time that creature makes their daily preparations. During this time, the creature is bound by the deity's anathema. If they violate anathema, they lose the benefit of the *taper of sanctification*. A holy creature can't benefit from an unholy *taper of sanctification*, nor can an unholy creature benefit from a holy one.\n\nEffect: Taper Of Sanctification",
     "data": {
       "level": 13,
       "rarity": "uncommon",
@@ -16165,7 +16169,7 @@
     "systemVersion": "1.2.10",
     "name": "Thunder Sling",
     "slug": "thunder-sling-player-core-2",
-    "descr": "Tengu use these specialized slings to fire darts further and with greater force than when thrown by hand. A thunder sling uses darts as ammunition. It can also hurl blowgun darts as ammunition but deals 1d4 piercing damage instead of 1d6 when used this way.",
+    "descr": "Tengu use these specialized slings to fire darts further and with greater force than when thrown by hand. A thunder sling uses [darts](/item/dart-player-core) as ammunition. It can also hurl [blowgun darts](/item/blowgun-darts-player-core) as ammunition but deals 1d4 piercing damage instead of 1d6 when used this way.",
     "data": {
       "level": 0,
       "rarity": "uncommon",
@@ -16477,7 +16481,7 @@
     "systemVersion": "1.2.10",
     "name": "Twisting Twine (Greater)",
     "slug": "twisting-twine-greater-player-core-2",
-    "descr": "This ball of hempen twine resists efforts to unravel it by hand.",
+    "descr": "This ball of hempen twine resists efforts to unravel it by hand.\n\nThe activation has no frequency limit. Use a +15 Athletics modifier.",
     "data": {
       "level": 7,
       "rarity": "common",
@@ -16645,7 +16649,7 @@
     "systemVersion": "1.2.10",
     "name": "Unholy Plate",
     "slug": "unholy-plate-player-core-2",
-    "descr": "Crafted from black iron, this crude suit of *+2 resilient full plate* is designed to make you look like a horned demon with your face peering out of the screaming maw of the beast.\n\nWhile wearing the armor, you can attack with the helmet's horns. They're a martial melee weapon with the effects of a +2 weapon potency rune. They deal 2d8 piercing damage and have the deadly d12 and [unholy](/trait/unholy) traits. On a critical hit with the horns, the target must succeed at a Fortitude DC 30 or become [Drained 1](/condition/drained-player-core) (or Drained 2 on a critical failure). The horns can't be etched with any runes.\n\nIf you're holy, you're Drained 2 and can't recover from this condition while wearing unholy plate.\n\n---",
+    "descr": "Crafted from black iron, this crude suit of *+2 [resilient](/item/resilient-gm-core) [full plate](/item/full-plate-player-core)* is designed to make you look like a horned demon with your face peering out of the screaming maw of the beast.\n\nWhile wearing the armor, you can attack with the helmet's horns. They're a martial melee weapon with the effects of a +2 weapon potency rune. They deal 2d8 piercing damage and have the [deadly](/trait/deadly) d12 and [unholy](/trait/unholy) traits. On a critical hit with the horns, the target must succeed at a Fortitude DC 30 or become [Drained 1](/condition/drained-player-core) (or Drained 2 on a critical failure). The horns can't be etched with any runes.\n\nIf you're [holy](/trait/holy), you're Drained 2 and can't recover from this condition while wearing unholy plate.\n\n---",
     "data": {
       "level": 13,
       "rarity": "common",
@@ -16885,7 +16889,7 @@
     "systemVersion": "1.2.10",
     "name": "Viper Arrow",
     "slug": "viper-arrow-player-core-2",
-    "descr": "---\n\nThe shaft of this arrow is covered in fine green scales, and its iron head comes to a pair of points almost like fangs.\n\nAfter an activated viper arrow hits a target, the arrow transforms into a [Viper](/creature/viper-monster-core). The target is affected by the viper's poison, as if it had been bitten. The viper then lands in an open space adjacent to the target.\n\nThe viper has the [summoned](/trait/summoned) trait and acts at the end of your turn, even though you didn't use the Sustain a Spell action. It is under the GM's control, but it generally attacks the creature the arrow struck. The viper vanishes after 1 minute or when slain.",
+    "descr": "---\n\nThe shaft of this arrow is covered in fine green scales, and its iron head comes to a pair of points almost like fangs.\n\nAfter an activated viper arrow hits a target, the arrow transforms into a [Viper](/creature/viper-monster-core). The target is affected by the viper's poison, as if it had been bitten. The viper then lands in an open space adjacent to the target.\n\nThe viper has the [summoned](/trait/summoned) trait and acts at the end of your turn, even though you didn't use the [Sustain](/action/sustain-player-core) a Spell action. It is under the GM's control, but it generally attacks the creature the arrow struck. The viper vanishes after 1 minute or when slain.",
     "data": {
       "level": 4,
       "rarity": "common",
@@ -18382,7 +18386,7 @@
     "systemVersion": "1.2.10",
     "name": "Warleader's Bulwark",
     "slug": "warleader-s-bulwark-player-core-2",
-    "descr": "This *+1 resilient breastplate* is made from shining bronze overlaid with reinforcing golden panels emblazoned with images of loyal soldiers. Wearing this breastplate grants you a commanding aura. You gain a +2 item bonus to Diplomacy checks, but you take a -2 item penalty to Stealth checks to [Hide](/action/hide-player-core) and [Sneak](/action/sneak-player-core) and Deception checks to [Impersonate](/action/impersonate-player-core).\n\n---",
+    "descr": "This *+1 [resilient](/item/resilient-gm-core) [breastplate](/item/breastplate-player-core)* is made from shining bronze overlaid with reinforcing golden panels emblazoned with images of loyal soldiers. Wearing this breastplate grants you a commanding aura. You gain a +2 item bonus to [Diplomacy](/rule/diplomacy-skill-player-core) checks, but you take a -2 item penalty to Stealth checks to [Hide](/action/hide-player-core) and [Sneak](/action/sneak-player-core) and Deception checks to [Impersonate](/action/impersonate-player-core).\n\n---",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -18451,7 +18455,7 @@
     "systemVersion": "1.2.10",
     "name": "Warleader's Bulwark (Greater)",
     "slug": "warleader-s-bulwark-greater-player-core-2",
-    "descr": "This *+2 resilient breastplate* is made from shining bronze overlaid with reinforcing golden panels emblazoned with images of loyal soldiers. Wearing this breastplate grants you a commanding aura. You gain a +3 item bonus to Diplomacy checks, but you take a -3 item penalty to Stealth checks to [Hide](/action/hide-player-core) and [Sneak](/action/sneak-player-core) and Deception checks to [Impersonate](/action/impersonate-player-core).\n\n---",
+    "descr": "This *+2 resilient [breastplate](/item/breastplate-player-core)* is made from shining bronze overlaid with reinforcing golden panels emblazoned with images of loyal soldiers. Wearing this breastplate grants you a commanding aura. You gain a +3 item bonus to [Diplomacy](/rule/diplomacy-skill-player-core) checks, but you take a -3 item penalty to Stealth checks to [Hide](/action/hide-player-core) and [Sneak](/action/sneak-player-core) and Deception checks to [Impersonate](/action/impersonate-player-core).\n\n---",
     "data": {
       "level": 18,
       "rarity": "common",

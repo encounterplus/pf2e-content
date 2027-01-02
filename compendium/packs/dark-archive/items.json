@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "Amulet Implement",
     "slug": "amulet-implement-dark-archive",
-    "descr": "",
+    "descr": "Thaumaturge implement. See [Amulet](/feat/amulet-dark-archive) for the benefits of this implement.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -42,7 +42,7 @@
     "systemVersion": "1.2.10",
     "name": "Baleblood Draft",
     "slug": "baleblood-draft-dark-archive",
-    "descr": "---\n\nThis vial of murky, acrid-smelling liquid is derived from a blend of strange blood, typically coming from aberrations and cryptids. It has no special properties when used alone, but if you drink one shortly before drinking an alchemical elixir, you enhance the elixir's duration.\n\nAfter drinking a baleblood draft, the next elixir you drink within 1 minute that has a duration of at least 1 minute and at most 1 hour has its duration extended by 50% (so a lesser cheetah's elixir lasts for a minute and a half instead of 1 minute).\n\nHowever, after pairing baleblood draft with another elixir, you suffer an eerie side effect for 1 week. This side effect never causes serious harm, although it might be inconvenient and is always ominous in appearance. All elixirs made in the same batch cause the same side effect. Drinking another draft with the same side effect extends the side effect's duration by another week, and drinking one with a different side effect causes you to suffer both effects simultaneously.",
+    "descr": "---\n\nThis vial of murky, acrid-smelling liquid is derived from a blend of strange blood, typically coming from aberrations and cryptids. It has no special properties when used alone, but if you drink one shortly before drinking an alchemical [elixir](/trait/elixir), you enhance the elixir's duration.\n\nAfter drinking a baleblood draft, the next elixir you drink within 1 minute that has a duration of at least 1 minute and at most 1 hour has its duration extended by 50% (so a lesser cheetah's elixir lasts for a minute and a half instead of 1 minute).\n\nHowever, after pairing baleblood draft with another elixir, you suffer an eerie side effect for 1 week. This side effect never causes serious harm, although it might be inconvenient and is always ominous in appearance. All elixirs made in the same batch cause the same side effect. Drinking another draft with the same side effect extends the side effect's duration by another week, and drinking one with a different side effect causes you to suffer both effects simultaneously.",
     "data": {
       "level": 10,
       "rarity": "rare",
@@ -106,7 +106,7 @@
     "systemVersion": "1.2.10",
     "name": "Bell Implement",
     "slug": "bell-implement-dark-archive",
-    "descr": "",
+    "descr": "Thaumaturge implement. See [Bell](/feat/bell-dark-archive) for the benefits of this implement.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -167,9 +167,9 @@
       "activations": [
         {
           "name": "Study Memory",
-          "text": "1 hour (concentrate, manipulate)\n\n**Requirements** You aren't drained\n\n---\n\n**Effect** You open the book while trying to learn information about any topic. *The Book of Lost Days* permits you to view another's memory, which contains information about that subject commensurate to rolling a total of 40 to [Recall Knowledge](/action/recall-knowledge-player-core) about the topic, with additional context provided on a success or critical success.\n\nThe price for this knowledge is the memory of a day in your past, and the vitality of a day in your future. You lose the memory of that day completely, and the total of all the knowledge you learned on that date is added to the book's repository of information. The book, not you, chooses which memories are taken, preferring days with concentrated emotional resonance, and thus tends to steal significant life moments. This loss affects only your memories; it has no effect on your level, class, feats, or other character choices.\n\nYour natural lifespan is also shortened by 1 day. The loss of this life energy causes you to be [Drained 2](/condition/drained-player-core). You can't reduce the drained condition for 2 days, after which you can recover normally from the condition.\n\nCreatures have occasionally managed to use the *Book of Lost Days* not to gain others' knowledge but to wipe their minds clean of painful memories or deadly secrets. Their memories aren't destroyed but merely stored in the book, where someone else might later retrieve them.",
+          "text": "1 hour ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Requirements** You aren't drained\n\n---\n\n**Effect** You open the book while trying to learn information about any topic. *The Book of Lost Days* permits you to view another's memory, which contains information about that subject commensurate to rolling a total of 40 to [Recall Knowledge](/action/recall-knowledge-player-core) about the topic, with additional context provided on a success or critical success.\n\nThe price for this knowledge is the memory of a day in your past, and the vitality of a day in your future. You lose the memory of that day completely, and the total of all the knowledge you learned on that date is added to the book's repository of information. The book, not you, chooses which memories are taken, preferring days with concentrated emotional resonance, and thus tends to steal significant life moments. This loss affects only your memories; it has no effect on your level, class, feats, or other character choices.\n\nYour natural lifespan is also shortened by 1 day. The loss of this life energy causes you to be [Drained 2](/condition/drained-player-core). You can't reduce the drained condition for 2 days, after which you can recover normally from the condition.\n\nCreatures have occasionally managed to use the *Book of Lost Days* not to gain others' knowledge but to wipe their minds clean of painful memories or deadly secrets. Their memories aren't destroyed but merely stored in the book, where someone else might later retrieve them.",
           "effect": "You open the book while trying to learn information about any topic. *The Book of Lost Days* permits you to view another's memory, which contains information about that subject commensurate to rolling a total of 40 to [Recall Knowledge](/action/recall-knowledge-player-core) about the topic, with additional context provided on a success or critical success.\n\nThe price for this knowledge is the memory of a day in your past, and the vitality of a day in your future. You lose the memory of that day completely, and the total of all the knowledge you learned on that date is added to the book's repository of information. The book, not you, chooses which memories are taken, preferring days with concentrated emotional resonance, and thus tends to steal significant life moments. This loss affects only your memories; it has no effect on your level, class, feats, or other character choices.\n\nYour natural lifespan is also shortened by 1 day. The loss of this life energy causes you to be [Drained 2](/condition/drained-player-core). You can't reduce the drained condition for 2 days, after which you can recover normally from the condition.\n\nCreatures have occasionally managed to use the *Book of Lost Days* not to gain others' knowledge but to wipe their minds clean of painful memories or deadly secrets. Their memories aren't destroyed but merely stored in the book, where someone else might later retrieve them.",
-          "description": "1 hour (concentrate, manipulate)\n\n**Requirements** You aren't drained\n\n---"
+          "description": "1 hour ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Requirements** You aren't [drained](/condition/drained-player-core)\n\n---"
         }
       ]
     },
@@ -300,9 +300,9 @@
       "activations": [
         {
           "name": "Mirror, Mirror",
-          "text": "1 minute (concentrate, manipulate)\n\n**Frequency** once per week\n\n---\n\n**Effect** You activate the *calamity glass* and obtain a vision related to a likely action or event within the next 48 hours. The *calamity glass* decides what vision to show, though if you think about a specific event, the vision is typically at least tangentially related.\n\nNo matter what, the mirror shows only tragedies. The mirror's visions are accurate but misleading, as they depict tragedies that could be averted but in so doing might lead to greater suffering.\n\nFor example, a *calamity glass* might show a family starving as the result of harbor officials turning away a boatload of improperly documented grain. Without intervention, this future will come to pass. What the mirror didn't show is the grain was improperly labeled and carelessly stored, resulting in its contamination with poisonous mold capable of killing hundreds. Purifying and then distributing the grain would avert both the *calamity glass'*s vision and the greater suffering its curse attempted to create.",
+          "text": "1 minute ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** once per week\n\n---\n\n**Effect** You activate the *calamity glass* and obtain a vision related to a likely action or event within the next 48 hours. The *calamity glass* decides what vision to show, though if you think about a specific event, the vision is typically at least tangentially related.\n\nNo matter what, the mirror shows only tragedies. The mirror's visions are accurate but misleading, as they depict tragedies that could be averted but in so doing might lead to greater suffering.\n\nFor example, a *calamity glass* might show a family starving as the result of harbor officials turning away a boatload of improperly documented grain. Without intervention, this future will come to pass. What the mirror didn't show is the grain was improperly labeled and carelessly stored, resulting in its contamination with poisonous mold capable of killing hundreds. Purifying and then distributing the grain would avert both the *calamity glass'*s vision and the greater suffering its curse attempted to create.",
           "effect": "You activate the *calamity glass* and obtain a vision related to a likely action or event within the next 48 hours. The *calamity glass* decides what vision to show, though if you think about a specific event, the vision is typically at least tangentially related.\n\nNo matter what, the mirror shows only tragedies. The mirror's visions are accurate but misleading, as they depict tragedies that could be averted but in so doing might lead to greater suffering.\n\nFor example, a *calamity glass* might show a family starving as the result of harbor officials turning away a boatload of improperly documented grain. Without intervention, this future will come to pass. What the mirror didn't show is the grain was improperly labeled and carelessly stored, resulting in its contamination with poisonous mold capable of killing hundreds. Purifying and then distributing the grain would avert both the *calamity glass'*s vision and the greater suffering its curse attempted to create.",
-          "description": "1 minute (concentrate, manipulate)\n\n**Frequency** once per week\n\n---"
+          "description": "1 minute ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))\n\n**Frequency** once per week\n\n---"
         }
       ]
     },
@@ -415,7 +415,7 @@
         }
       ],
       "activation": {
-        "text": "10 minutes (manipulate)"
+        "text": "10 minutes ([manipulate](/trait/manipulate))"
       }
     },
     "attributes": {
@@ -546,8 +546,8 @@
             "manipulate"
           ],
           "name": "Track Teleportation",
-          "text": "**Frequency** once per minute\n\n---\n\n**Effect** You point the compass of transpositional awareness at an extant teleportation effect (such as a magical portal) or the site of a teleportation effect that existed within the last 1 minute (such as the space where a creature just cast [Translocate](/spell/translocate-player-core)). Attempt an Occultism check to determine to where the effect leads or led. The DC of this check is the effect's counteract DC. On a success, you know roughly the destination of the teleportation effect. On a critical success, you ascertain the exact destination within mere feet for local effects (such as *translocate*) or within a few miles for long-range effects (such as [Teleport](/spell/teleport-player-core), [Interplanar Teleport](/spell/interplanar-teleport-player-core), or interdimensional portals).",
-          "effect": "You point the compass of transpositional awareness at an extant teleportation effect (such as a magical portal) or the site of a teleportation effect that existed within the last 1 minute (such as the space where a creature just cast [Translocate](/spell/translocate-player-core)). Attempt an Occultism check to determine to where the effect leads or led. The DC of this check is the effect's counteract DC. On a success, you know roughly the destination of the teleportation effect. On a critical success, you ascertain the exact destination within mere feet for local effects (such as *translocate*) or within a few miles for long-range effects (such as [Teleport](/spell/teleport-player-core), [Interplanar Teleport](/spell/interplanar-teleport-player-core), or interdimensional portals).",
+          "text": "**Frequency** once per minute\n\n---\n\n**Effect** You point the compass of transpositional awareness at an extant [teleportation](/trait/teleportation) effect (such as a magical portal) or the site of a teleportation effect that existed within the last 1 minute (such as the space where a creature just cast [Translocate](/spell/translocate-player-core)). Attempt an Occultism check to determine to where the effect leads or led. The DC of this check is the effect's counteract DC. On a success, you know roughly the destination of the teleportation effect. On a critical success, you ascertain the exact destination within mere feet for local effects (such as *translocate*) or within a few miles for long-range effects (such as [Teleport](/spell/teleport-player-core), [Interplanar Teleport](/spell/interplanar-teleport-player-core), or interdimensional portals).",
+          "effect": "You point the compass of transpositional awareness at an extant [teleportation](/trait/teleportation) effect (such as a magical portal) or the site of a teleportation effect that existed within the last 1 minute (such as the space where a creature just cast [Translocate](/spell/translocate-player-core)). Attempt an Occultism check to determine to where the effect leads or led. The DC of this check is the effect's counteract DC. On a success, you know roughly the destination of the teleportation effect. On a critical success, you ascertain the exact destination within mere feet for local effects (such as *translocate*) or within a few miles for long-range effects (such as [Teleport](/spell/teleport-player-core), [Interplanar Teleport](/spell/interplanar-teleport-player-core), or interdimensional portals).",
           "description": "**Frequency** once per minute\n\n---"
         },
         {
@@ -592,7 +592,7 @@
     "systemVersion": "1.2.10",
     "name": "Conrasu Coin (Arbiter)",
     "slug": "conrasu-coin-arbiter-dark-archive",
-    "descr": "---\n\nThese wooden discs sometimes form spontaneously at the Wood Pile, a secret conrasu location suffused with extraplanar energy. A conrasu coin can be activated to call upon the power of a specific type of aeon.\n\nThis coin has small wings like an arbiter, the messenger and diplomat aeon. When you activate the coin, you gain a +2 circumstance bonus on the Diplomacy check, which increases to a +3 circumstance bonus to Make An Impression on a creature with the [aeon](/trait/aeon) trait.",
+    "descr": "---\n\nThese wooden discs sometimes form spontaneously at the Wood Pile, a secret conrasu location suffused with extraplanar energy. A conrasu coin can be activated to call upon the power of a specific type of aeon.\n\nThis coin has small wings like an arbiter, the messenger and diplomat aeon. When you activate the coin, you gain a +2 circumstance bonus on the Diplomacy check, which increases to a +3 circumstance bonus to [Make An Impression](/action/make-an-impression-player-core) on a creature with the [aeon](/trait/aeon) trait.",
     "data": {
       "level": 3,
       "rarity": "uncommon",
@@ -718,7 +718,7 @@
     "systemVersion": "1.2.10",
     "name": "Cryolite Eye",
     "slug": "cryolite-eye-dark-archive",
-    "descr": "You tore your eye from the socket and offered it to whatever spirit would take it. In return, you received a glass eye in its place. This eye allows you to see as normal, and when you succeed at a Perception check against an illusion, you get a critical success instead. Once per day, from any distance, the entity that holds your *bargained contract* can overwhelm your cryolite eye with magical energy, causing images to float over your vision that inflict the [Dazzled](/condition/dazzled-player-core) condition on you for 1 minute.",
+    "descr": "You tore your eye from the socket and offered it to whatever spirit would take it. In return, you received a glass eye in its place. This eye allows you to see as normal, and when you succeed at a Perception check against an [illusion](/trait/illusion), you get a critical success instead. Once per day, from any distance, the entity that holds your *bargained contract* can overwhelm your cryolite eye with magical energy, causing images to float over your vision that inflict the [Dazzled](/condition/dazzled-player-core) condition on you for 1 minute.",
     "data": {
       "level": 6,
       "rarity": "rare",
@@ -787,7 +787,7 @@
     "systemVersion": "1.2.10",
     "name": "Dog-Bone Knife",
     "slug": "dog-bone-knife-dark-archive",
-    "descr": "The blade of this *+1 striking dagger* is made from the thigh bone of a canine that died in the act of protecting its master. A werecreature or other creature willingly under the effects of a non-permanent polymorph effect damaged by a *dog-bone knife* must succeed at a Will DC 19 save or immediately revert to its natural form-this has no effect on a creature unwillingly polymorphed. On a successful save, the creature is temporarily immune to this effect for 1 minute. Kushtakas and other creatures vulnerable to canines take a -2 circumstance penalty to saves against this effect, and this weapon overcomes any resistance such creatures have to physical attacks.",
+    "descr": "The blade of this *+1 striking [dagger](/item/dagger-player-core)* is made from the thigh bone of a canine that died in the act of protecting its master. A werecreature or other creature willingly under the effects of a non-permanent [polymorph](/trait/polymorph) effect damaged by a *dog-bone knife* must succeed at a Will DC 19 save or immediately revert to its natural form-this has no effect on a creature unwillingly polymorphed. On a successful save, the creature is temporarily immune to this effect for 1 minute. Kushtakas and other creatures vulnerable to canines take a -2 circumstance penalty to saves against this effect, and this weapon overcomes any resistance such creatures have to physical attacks.",
     "data": {
       "level": 5,
       "rarity": "uncommon",
@@ -958,7 +958,7 @@
         }
       ],
       "activation": {
-        "text": "1 minute (concentrate, manipulate)"
+        "text": "1 minute ([concentrate](/trait/concentrate), [manipulate](/trait/manipulate))"
       }
     },
     "attributes": {
@@ -1059,7 +1059,7 @@
     "systemVersion": "1.2.10",
     "name": "Hand-Hewed Face",
     "slug": "hand-hewed-face-dark-archive",
-    "descr": "At the crossroads under a new moon, you traded your face for one that you can mold as though it were clay, sealed with a ribbon worn around your neck to hide the seam. Your true appearance changes to that of a generic member of your ancestry. You can shape your facial features with your hands and thus don't need a disguise kit to Impersonate, and you don't take circumstance penalties to Impersonate someone due to the difference in your facial features. Once per day, from any distance, the entity that holds your *bargained contract* can change their appearance to match your appearance from before you sealed the contract, or the appearance you're currently using through Impersonate. When they do, your face transforms to your new true appearance—that of a generic member of your ancestry—and you become [Stunned 3](/condition/stunned-player-core) by the sudden backlash.",
+    "descr": "At the crossroads under a new moon, you traded your face for one that you can mold as though it were clay, sealed with a ribbon worn around your neck to hide the seam. Your true appearance changes to that of a generic member of your ancestry. You can shape your facial features with your hands and thus don't need a disguise kit to [Impersonate](/action/impersonate-player-core), and you don't take circumstance penalties to Impersonate someone due to the difference in your facial features. Once per day, from any distance, the entity that holds your *bargained contract* can change their appearance to match your appearance from before you sealed the contract, or the appearance you're currently using through Impersonate. When they do, your face transforms to your new true appearance—that of a generic member of your ancestry—and you become [Stunned 3](/condition/stunned-player-core) by the sudden backlash.",
     "data": {
       "level": 7,
       "rarity": "rare",
@@ -1093,9 +1093,9 @@
             "manipulate"
           ],
           "name": "Fresh Face",
-          "text": "**Requirements** You have used Impersonate and molded your face into a different face\n\n---\n\n**Effect** You peel your current face from your skin, revealing the true generic appearance from your *bargained contract*. This allows you to duck out of sight and remove the facial component of your disguise almost immediately, though clothing or other elements might still give you away.",
+          "text": "**Requirements** You have used [Impersonate](/action/impersonate-player-core) and molded your face into a different face\n\n---\n\n**Effect** You peel your current face from your skin, revealing the true generic appearance from your *bargained contract*. This allows you to duck out of sight and remove the facial component of your disguise almost immediately, though clothing or other elements might still give you away.",
           "effect": "You peel your current face from your skin, revealing the true generic appearance from your *bargained contract*. This allows you to duck out of sight and remove the facial component of your disguise almost immediately, though clothing or other elements might still give you away.",
-          "description": "**Requirements** You have used Impersonate and molded your face into a different face\n\n---"
+          "description": "**Requirements** You have used [Impersonate](/action/impersonate-player-core) and molded your face into a different face\n\n---"
         }
       ]
     },
@@ -1128,7 +1128,7 @@
     "systemVersion": "1.2.10",
     "name": "Hoax-Hunter's Kit",
     "slug": "hoax-hunter-s-kit-dark-archive",
-    "descr": "This wooden box unfolds into a stack of hinged trays holding calipers, magnifying lenses, acids and reagents, comparison sketches of species commonly mistaken for one another, and glass slides for specimen testing. When you use this kit to study accounts of a creature or what it left behind (such as spoor, tracks, or fur samples), you gain a +1 item bonus to [Recall Knowledge](/action/recall-knowledge-player-core) about the creature or to Track the creature. In addition, if you fail to Recall Knowledge about the creature (but don't critically fail), you're able to eliminate at least one possibility of a common type of animal. For instance, you might be able to verify the creature isn't an ankhrav, even if you get no further information.",
+    "descr": "This wooden box unfolds into a stack of hinged trays holding calipers, magnifying lenses, acids and reagents, comparison sketches of species commonly mistaken for one another, and glass slides for specimen testing. When you use this kit to study accounts of a creature or what it left behind (such as spoor, tracks, or fur samples), you gain a +1 item bonus to [Recall Knowledge](/action/recall-knowledge-player-core) about the creature or to [Track](/action/track-player-core) the creature. In addition, if you fail to Recall Knowledge about the creature (but don't critically fail), you're able to eliminate at least one possibility of a common type of animal. For instance, you might be able to verify the creature isn't an ankhrav, even if you get no further information.",
     "data": {
       "level": 3,
       "rarity": "uncommon",
@@ -1198,8 +1198,8 @@
             "mental"
           ],
           "name": "Cannibal Call",
-          "text": "**Frequency** once per hour\n\n**Requirements** You're trained in Performance\n\n---\n\n**Effect** You blow the horn, creating a low growling sound. Creatures other than you in a 60-foot emanation must attempt a Will DC 30 save. Those who fail become overwhelmed with an animalistic rage and the urge to consume flesh for 1 round, or 1 minute on a critical failure. They indiscriminately attack the nearest target unaffected by the magic of the horn unless there are no such targets, at which point they set on each other. While affected, they gain a jaws unarmed attack that deals 1d8 piercing damage, deal an additional 2 damage with unarmed attacks, and lose the ability to use any weaponry. They also gain a +2 status bonus to saving throws against mental effects, can detect bleeding creatures and open wounds as an imprecise sense with a range of 30 feet, and gain a +10-foot status bonus to their Speed. Lastly, they take a –1 penalty to AC and are unable to use concentrate actions other than Seeking. Creatures who critically succeed are temporarily immune for 24 hours.\n\n---",
-          "effect": "You blow the horn, creating a low growling sound. Creatures other than you in a 60-foot emanation must attempt a Will DC 30 save. Those who fail become overwhelmed with an animalistic rage and the urge to consume flesh for 1 round, or 1 minute on a critical failure. They indiscriminately attack the nearest target unaffected by the magic of the horn unless there are no such targets, at which point they set on each other. While affected, they gain a jaws unarmed attack that deals 1d8 piercing damage, deal an additional 2 damage with unarmed attacks, and lose the ability to use any weaponry. They also gain a +2 status bonus to saving throws against mental effects, can detect bleeding creatures and open wounds as an imprecise sense with a range of 30 feet, and gain a +10-foot status bonus to their Speed. Lastly, they take a –1 penalty to AC and are unable to use concentrate actions other than Seeking. Creatures who critically succeed are temporarily immune for 24 hours.\n\n---",
+          "text": "**Frequency** once per hour\n\n**Requirements** You're trained in Performance\n\n---\n\n**Effect** You blow the horn, creating a low growling sound. Creatures other than you in a 60-foot emanation must attempt a Will DC 30 save. Those who fail become overwhelmed with an animalistic rage and the urge to consume flesh for 1 round, or 1 minute on a critical failure. They indiscriminately attack the nearest target unaffected by the magic of the horn unless there are no such targets, at which point they set on each other. While affected, they gain a jaws unarmed attack that deals 1d8 piercing damage, deal an additional 2 damage with unarmed attacks, and lose the ability to use any weaponry. They also gain a +2 status bonus to saving throws against [mental](/trait/mental) effects, can detect bleeding creatures and open wounds as an imprecise sense with a range of 30 feet, and gain a +10-foot status bonus to their Speed. Lastly, they take a –1 penalty to AC and are unable to use [concentrate](/trait/concentrate) actions other than Seeking. Creatures who critically succeed are temporarily immune for 24 hours.\n\n---",
+          "effect": "You blow the horn, creating a low growling sound. Creatures other than you in a 60-foot emanation must attempt a Will DC 30 save. Those who fail become overwhelmed with an animalistic rage and the urge to consume flesh for 1 round, or 1 minute on a critical failure. They indiscriminately attack the nearest target unaffected by the magic of the horn unless there are no such targets, at which point they set on each other. While affected, they gain a jaws unarmed attack that deals 1d8 piercing damage, deal an additional 2 damage with unarmed attacks, and lose the ability to use any weaponry. They also gain a +2 status bonus to saving throws against [mental](/trait/mental) effects, can detect bleeding creatures and open wounds as an imprecise sense with a range of 30 feet, and gain a +10-foot status bonus to their Speed. Lastly, they take a –1 penalty to AC and are unable to use [concentrate](/trait/concentrate) actions other than Seeking. Creatures who critically succeed are temporarily immune for 24 hours.\n\n---",
           "description": "**Frequency** once per hour\n\n**Requirements** You're trained in Performance\n\n---"
         }
       ],
@@ -1302,7 +1302,7 @@
     "systemVersion": "1.2.10",
     "name": "Lantern Implement",
     "slug": "lantern-implement-dark-archive",
-    "descr": "",
+    "descr": "Thaumaturge implement. See [Lantern](/feat/lantern-dark-archive) for the benefits of this implement.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -1373,7 +1373,7 @@
           ],
           "name": "Fix Focus",
           "text": "**Frequency** once per day\n\n**Trigger** You start your turn [Off Guard](/condition/off-guard-player-core) or [Confused](/condition/confused-player-core)\n\n---\n\n**Effect** A speck of ash from the vial sealing your *bargained contract* appears out of nowhere on your tongue, bringing your senses into focus. You suppress the Off Guard or Confused condition until the start of your next turn. You can use this free action when you're confused, even though you normally can't take actions of your choice when confused.",
-          "effect": "A speck of ash from the vial sealing your *bargained contract* appears out of nowhere on your tongue, bringing your senses into focus. You suppress the Off Guard or Confused condition until the start of your next turn. You can use this free action when you're confused, even though you normally can't take actions of your choice when confused.",
+          "effect": "A speck of ash from the vial sealing your *bargained contract* appears out of nowhere on your tongue, bringing your senses into focus. You suppress the Off Guard or [Confused](/condition/confused-player-core) condition until the start of your next turn. You can use this free action when you're confused, even though you normally can't take actions of your choice when confused.",
           "trigger": "You start your turn [Off Guard](/condition/off-guard-player-core) or [Confused](/condition/confused-player-core)",
           "triggerBeforeDescription": false,
           "triggerParagraphBreak": true,
@@ -1447,7 +1447,7 @@
     "systemVersion": "1.2.10",
     "name": "Mirror Implement",
     "slug": "mirror-implement-dark-archive",
-    "descr": "",
+    "descr": "Thaumaturge implement. See [Mirror](/feat/mirror-dark-archive) for the benefits of this implement.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -1699,7 +1699,7 @@
       "activations": [
         {
           "name": "Hide Message",
-          "text": "1 minute (manipulate)\n\n---\n\n**Effect** You tap the letters of your secret message one at a time, causing the letters to glow momentarily before fading to their standard ink color, and a symbol of your choice appears at the corner of the page. The next time someone taps the symbol with a writing instrument, the chosen letters glow again, revealing the secret message, and then the power of the parchment is spent.",
+          "text": "1 minute ([manipulate](/trait/manipulate))\n\n---\n\n**Effect** You tap the letters of your secret message one at a time, causing the letters to glow momentarily before fading to their standard ink color, and a symbol of your choice appears at the corner of the page. The next time someone taps the symbol with a writing instrument, the chosen letters glow again, revealing the secret message, and then the power of the parchment is spent.",
           "effect": "You tap the letters of your secret message one at a time, causing the letters to glow momentarily before fading to their standard ink color, and a symbol of your choice appears at the corner of the page. The next time someone taps the symbol with a writing instrument, the chosen letters glow again, revealing the secret message, and then the power of the parchment is spent.",
           "description": "1 minute (manipulate)\n\n---"
         }
@@ -1734,7 +1734,7 @@
     "systemVersion": "1.2.10",
     "name": "Regalia Implement",
     "slug": "regalia-implement-dark-archive",
-    "descr": "",
+    "descr": "Thaumaturge implement. See [Regalia](/feat/regalia-dark-archive) for the benefits of this implement.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -1948,7 +1948,7 @@
     "systemVersion": "1.2.10",
     "name": "Self-Emptying Pocket",
     "slug": "self-emptying-pocket-dark-archive",
-    "descr": "You never perform to an empty crowd after promising any profits to a phantom in a playhouse, sealed by holes that appear in your pockets. By meeting with the attendees at your events, you can use Performance instead of Diplomacy to Gather Information. When you would use Performance to [Earn Income](/action/earn-income-player-core), you don't earn any gold pieces, as the money disappears before you can even count it.\n\nThe entity that holds your *bargained contract* can influence your reception any time you perform for a crowd or Activate the pocket. If they influence your performance favorably, you gain a +2 item bonus to your Performance check. If they influence your performance unfavorably, you take a -2 item penalty to your Performance check. If you've failed to earn the entity money in quite a while, it often influences your performance unfavorably.\n\n---",
+    "descr": "You never perform to an empty crowd after promising any profits to a phantom in a playhouse, sealed by holes that appear in your pockets. By meeting with the attendees at your events, you can use Performance instead of Diplomacy to [Gather Information](/action/gather-information-player-core). When you would use Performance to [Earn Income](/action/earn-income-player-core), you don't earn any gold pieces, as the money disappears before you can even count it.\n\nThe entity that holds your *bargained contract* can influence your reception any time you perform for a crowd or Activate the pocket. If they influence your performance favorably, you gain a +2 item bonus to your Performance check. If they influence your performance unfavorably, you take a -2 item penalty to your Performance check. If you've failed to earn the entity money in quite a while, it often influences your performance unfavorably.\n\n---",
     "data": {
       "level": 9,
       "rarity": "rare",
@@ -1982,8 +1982,8 @@
             "concentrate"
           ],
           "name": "Beguiling Presence",
-          "text": "**Frequency** once per day\n\n---\n\n**Effect** You exercise all of your charm on a creature, turning a chance meeting into an impromptu performance that commands attention. Attempt a single Performance check against the Perception DC of the creature. On a success, the creature is affected as though by a successful Deception check to Create A Diversion. The entity that holds your contract can influence this performance as well.",
-          "effect": "You exercise all of your charm on a creature, turning a chance meeting into an impromptu performance that commands attention. Attempt a single Performance check against the Perception DC of the creature. On a success, the creature is affected as though by a successful Deception check to Create A Diversion. The entity that holds your contract can influence this performance as well.",
+          "text": "**Frequency** once per day\n\n---\n\n**Effect** You exercise all of your charm on a creature, turning a chance meeting into an impromptu performance that commands attention. Attempt a single [Performance](/rule/performance-skill-player-core) check against the Perception DC of the creature. On a success, the creature is affected as though by a successful Deception check to [Create A Diversion](/action/create-a-diversion-player-core). The entity that holds your contract can influence this performance as well.",
+          "effect": "You exercise all of your charm on a creature, turning a chance meeting into an impromptu performance that commands attention. Attempt a single [Performance](/rule/performance-skill-player-core) check against the Perception DC of the creature. On a success, the creature is affected as though by a successful Deception check to [Create A Diversion](/action/create-a-diversion-player-core). The entity that holds your contract can influence this performance as well.",
           "description": "**Frequency** once per day\n\n---"
         }
       ]
@@ -2356,7 +2356,7 @@
     "systemVersion": "1.2.10",
     "name": "Taleteller's Ring",
     "slug": "taleteller-s-ring-dark-archive",
-    "descr": "Smiling faces are inscribed about this silver band. You become a fluent weaver of fictions, gaining a +2 item bonus to Deception checks to [Lie](/action/lie-player-core), Deception DCs against Sense Motive, and Performance checks for storytelling. Whenever you're under suspicion or being questioned by an authority figure, you find yourself compulsively spinning absurd, tall tales that are so unconvincing that they make you look guilty even when you're innocent. The ring's bonuses vanish, and any listener can quickly determine you're lying. Nevertheless, you're completely unable to be honest in such situations.",
+    "descr": "Smiling faces are inscribed about this silver band. You become a fluent weaver of fictions, gaining a +2 item bonus to Deception checks to [Lie](/action/lie-player-core), Deception DCs against [Sense Motive](/action/sense-motive-player-core), and [Performance](/rule/performance-skill-player-core) checks for storytelling. Whenever you're under suspicion or being questioned by an authority figure, you find yourself compulsively spinning absurd, tall tales that are so unconvincing that they make you look guilty even when you're innocent. The ring's bonuses vanish, and any listener can quickly determine you're lying. Nevertheless, you're completely unable to be honest in such situations.",
     "data": {
       "level": 9,
       "rarity": "rare",
@@ -2412,7 +2412,7 @@
     "systemVersion": "1.2.10",
     "name": "Tome Implement",
     "slug": "tome-implement-dark-archive",
-    "descr": "",
+    "descr": "Thaumaturge implement. See [Tome](/feat/tome-dark-archive) for the benefits of this implement.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -2454,7 +2454,7 @@
       "rarity": "uncommon",
       "traits": [],
       "category": "worn",
-      "price": "15 gp",
+      "price": "1 gp, 5 sp",
       "usage": "worn",
       "bulk": "—",
       "traitLinks": []
@@ -2484,7 +2484,7 @@
     "systemVersion": "1.2.10",
     "name": "Vial of the Immortal Wellspring",
     "slug": "vial-of-the-immortal-wellspring-dark-archive",
-    "descr": "At a wellspring, you gave your blood to a force of nature and received a vial from the wellspring's heart in return. Once per 10 minutes, when your dying value would increase above 3, you instead become [Unconscious](/condition/unconscious-player-core) and are no longer dying; this doesn't prevent you from being killed by death effects or the [doomed](/condition/doomed-player-core) condition. Once per day, from any distance, the entity that holds your *bargained contract* can possess you and control your actions, leaving you unaware of what goes on. This possession automatically succeeds, regardless of any countermeasures you might take. Normally this lasts for only 1 round if during an encounter, or no longer than a few minutes during exploration. However, the more you rely on the power of the wellspring's heart to survive death, the longer it can possess you the next time it chooses to do so, doubling the amount of time with each use, to a maximum duration of 1 day. Once the entity possesses you, this duration resets.\n\n---",
+    "descr": "At a wellspring, you gave your blood to a force of nature and received a vial from the wellspring's heart in return. Once per 10 minutes, when your [dying](/condition/dying-player-core) value would increase above 3, you instead become [Unconscious](/condition/unconscious-player-core) and are no longer dying; this doesn't prevent you from being killed by [death](/trait/death) effects or the [doomed](/condition/doomed-player-core) condition. Once per day, from any distance, the entity that holds your *bargained contract* can possess you and control your actions, leaving you unaware of what goes on. This possession automatically succeeds, regardless of any countermeasures you might take. Normally this lasts for only 1 round if during an encounter, or no longer than a few minutes during exploration. However, the more you rely on the power of the wellspring's heart to survive death, the longer it can possess you the next time it chooses to do so, doubling the amount of time with each use, to a maximum duration of 1 day. Once the entity possesses you, this duration resets.\n\n---",
     "data": {
       "level": 20,
       "rarity": "rare",
@@ -2553,7 +2553,7 @@
     "systemVersion": "1.2.10",
     "name": "Wand Implement",
     "slug": "wand-implement-dark-archive",
-    "descr": "",
+    "descr": "Thaumaturge implement. See [Wand](/feat/wand-dark-archive) for the benefits of this implement.",
     "data": {
       "level": 0,
       "rarity": "common",
@@ -2589,7 +2589,7 @@
     "systemVersion": "1.2.10",
     "name": "Wine of the Blood",
     "slug": "wine-of-the-blood-dark-archive",
-    "descr": "---\n\nThis wine, prepared using the blood of a creature with overwhelming vitality, soothes the body, mind, and spirit with a temporary sense of euphoria and rest. When you drink wine of the blood, you recover 2d10 Hit Points. Additionally, the wine attempts to counteract every negative emotion effect affecting you, with a counteract rank of 3 and a counteract modifier of +9. Lastly, you gain a +1 status bonus to all Will saves and a +2 status bonus against emotion effects for 1 minute.",
+    "descr": "---\n\nThis wine, prepared using the blood of a creature with overwhelming vitality, soothes the body, mind, and spirit with a temporary sense of euphoria and rest. When you drink wine of the blood, you recover 2d10 Hit Points. Additionally, the wine attempts to counteract every negative [emotion](/trait/emotion) effect affecting you, with a counteract rank of 3 and a counteract modifier of +9. Lastly, you gain a +1 status bonus to all Will saves and a +2 status bonus against emotion effects for 1 minute.",
     "data": {
       "level": 5,
       "rarity": "rare",

@@ -6,7 +6,7 @@
     "systemVersion": "1.2.10",
     "name": "Attacked from Within",
     "slug": "attacked-from-within-shining-kingdoms",
-    "descr": "You assert your power over the target's own spirit as you reach deep into its soul in order to discover a moment of excruciating anguish, debilitating humiliation, or abject despair. The target takes 12d8 spirit damage and must attempt a Will save.\n\n---\n\n**Critical Success** The target takes no damage, with a brief sensation of pain followed by a pleasant memory.\n\n**Success** The target takes half damage and is [Frightened 1](/condition/frightened-player-core).\n\n**Failure** The target takes full damage and is Frightened 2.\n\n**Critical Failure** The target takes double damage and is frightened 2 and [Off Guard](/condition/off-guard-player-core) for 1 round.\n\n---\n\n**Heightened (+1)** The damage increases by 2d8.",
+    "descr": "You assert your power over the target's own spirit as you reach deep into its soul in order to discover a moment of excruciating anguish, debilitating humiliation, or abject despair. The target takes 12d8 [spirit](/trait/spirit) damage and must attempt a Will save.\n\n---\n\n**Critical Success** The target takes no damage, with a brief sensation of pain followed by a pleasant memory.\n\n**Success** The target takes half damage and is [Frightened 1](/condition/frightened-player-core).\n\n**Failure** The target takes full damage and is Frightened 2.\n\n**Critical Failure** The target takes double damage and is frightened 2 and [Off Guard](/condition/off-guard-player-core) for 1 round.\n\n---\n\n**Heightened (+1)** The damage increases by 2d8.",
     "data": {
       "rank": 7,
       "rarity": "uncommon",
@@ -152,7 +152,7 @@
     "systemVersion": "1.2.10",
     "name": "Capital Dividend",
     "slug": "capital-dividend-shining-kingdoms",
-    "descr": "You remain at 1 Hit Point, and your skin takes on a slight warm glow.\n\nFor the next minute, any time you would regain Hit Points from a healing effect, this magic amplifies the effect, and you regain an additional 8 Hit Points.\n\n---\n\n**Heightened (+1)** The additional healing increases by 2 Hit Points.\n\nSpell Effect: Capital Dividend",
+    "descr": "You remain at 1 Hit Point, and your skin takes on a slight warm glow.\n\nFor the next minute, any time you would regain Hit Points from a [healing](/trait/healing) effect, this magic amplifies the effect, and you regain an additional 8 Hit Points.\n\n---\n\n**Heightened (+1)** The additional healing increases by 2 Hit Points.\n\nSpell Effect: Capital Dividend",
     "data": {
       "rank": 4,
       "rarity": "uncommon",
@@ -219,7 +219,7 @@
     "systemVersion": "1.2.10",
     "name": "Defended by Spirits",
     "slug": "defended-by-spirits-shining-kingdoms",
-    "descr": "You entreat a spirit or the spiritual energies in your location to surround and protect an ally from an certain foe. Each time the enemy attacks and damages the ally, the enemy takes 1d6 spirit damage. The enemy is aware of these spirits and has a general sense that attacking the ally will draw the spirits' ire.\n\n---\n\n**Heightened (+2)** The damage increases by 1d6.",
+    "descr": "You entreat a spirit or the spiritual energies in your location to surround and protect an ally from an certain foe. Each time the enemy attacks and damages the ally, the enemy takes 1d6 [spirit](/trait/spirit) damage. The enemy is aware of these spirits and has a general sense that attacking the ally will draw the spirits' ire.\n\n---\n\n**Heightened (+2)** The damage increases by 1d6.",
     "data": {
       "rank": 1,
       "rarity": "uncommon",
@@ -369,7 +369,7 @@
     "systemVersion": "1.2.10",
     "name": "Echo Jump",
     "slug": "echo-jump-shining-kingdoms",
-    "descr": "You teleport to an unoccupied space within range, leaving behind a faint echo of your form that explodes with magical force. Each creature within a 10-foot emanation from your previous location takes 4d8 force damage.\n\n---\n\n**Heightened (+2)** The range increases by 10 feet, and the damage increases by 3d8.",
+    "descr": "You teleport to an unoccupied space within range, leaving behind a faint echo of your form that explodes with magical force. Each creature within a 10-foot [emanation](/rule/emanation-rules-2387) from your previous location takes 4d8 [force](/trait/force) damage.\n\n---\n\n**Heightened (+2)** The range increases by 10 feet, and the damage increases by 3d8.",
     "data": {
       "rank": 3,
       "rarity": "uncommon",
@@ -448,7 +448,7 @@
     "systemVersion": "1.2.10",
     "name": "Elemental Sheath",
     "slug": "elemental-sheath-shining-kingdoms",
-    "descr": "You coat yourself in nature's power. Choose air, earth, fire, metal, water, or wood; the spell gains that trait. You become completely covered by armor formed from that element, gaining a +1 circumstance bonus to AC and resistance 5 to two types of damage based on the element you choose.\n\n**Air** bludgeoning and electricity\n\n**Earth** bludgeoning and poison\n\n**Fire** fire and slashing\n\n**Metal** acid and slashing\n\n**Water** cold and piercing\n\n**Wood** piercing and void.\n\n---\n\n**Heightened (+2)** The resistance increases by 5.\n\nSpell Effect: Elemental Sheath",
+    "descr": "You coat yourself in nature's power. Choose [air](/trait/air), [earth](/trait/earth), [fire](/trait/fire), [metal](/trait/metal), [water](/trait/water), or [wood](/trait/wood); the spell gains that trait. You become completely covered by armor formed from that element, gaining a +1 circumstance bonus to AC and resistance 5 to two types of damage based on the element you choose.\n\n**Air** bludgeoning and [electricity](/trait/electricity)\n\n**Earth** bludgeoning and [poison](/trait/poison)\n\n**Fire** fire and slashing\n\n**Metal** acid and slashing\n\n**Water** [cold](/trait/cold) and piercing\n\n**Wood** piercing and [void](/trait/void).\n\n---\n\n**Heightened (+2)** The resistance increases by 5.\n\nSpell Effect: Elemental Sheath",
     "data": {
       "rank": 4,
       "rarity": "uncommon",
@@ -587,7 +587,7 @@
     "systemVersion": "1.2.10",
     "name": "Forest of Gates",
     "slug": "forest-of-gates-shining-kingdoms",
-    "descr": "You transport yourself and your allies to a peaceful extraplanar realm of towering trees, each of which holds a misty gateway to another location. When you Cast this Spell, you choose a specific destination within 1,000 miles that you can identify by its position relative to your starting position and by its appearance (or other identifying features). Incorrect knowledge of the location causes the spell to fail. You and your allies walk for 1 hour through the forest, and each of you regains Hit Points and reduces the value of any doomed or [drained](/condition/drained-player-core) condition as if you'd taken a full night's rest. At the end of the journey, you attempt a Arcana DC 40 or Nature DC 40 check to find the correct gate to your desired location.\n\n---\n\n**Critical Success** You and your allies arrive within 1,000 feet of your desired location.\n\n**Success** You and your allies arrive within 1 mile of your desired location.\n\n**Failure** You and your allies arrive within 10 miles of your desired location.\n\n**Critical Failure** You and your allies exit the forest within 1 mile of your original location.",
+    "descr": "You transport yourself and your allies to a peaceful extraplanar realm of towering trees, each of which holds a misty gateway to another location. When you Cast this Spell, you choose a specific destination within 1,000 miles that you can identify by its position relative to your starting position and by its appearance (or other identifying features). Incorrect knowledge of the location causes the spell to fail. You and your allies walk for 1 hour through the forest, and each of you regains Hit Points and reduces the value of any [doomed](/condition/doomed-player-core) or [drained](/condition/drained-player-core) condition as if you'd taken a full night's rest. At the end of the journey, you attempt a Arcana DC 40 or Nature DC 40 check to find the correct gate to your desired location.\n\n---\n\n**Critical Success** You and your allies arrive within 1,000 feet of your desired location.\n\n**Success** You and your allies arrive within 1 mile of your desired location.\n\n**Failure** You and your allies arrive within 10 miles of your desired location.\n\n**Critical Failure** You and your allies exit the forest within 1 mile of your original location.",
     "data": {
       "rank": 9,
       "rarity": "uncommon",
@@ -599,7 +599,7 @@
       "cost": "",
       "cast": "10 minutes",
       "range": "1000 miles",
-      "targets": "you and up to 6 willing creatures",
+      "targets": "you and up to 6 willing creatures touched",
       "requirements": "",
       "traditions": [
         "arcane",
@@ -654,7 +654,7 @@
     "systemVersion": "1.2.10",
     "name": "Friendly Push",
     "slug": "friendly-push-shining-kingdoms",
-    "descr": "You exert magical force to propel a willing creature up to 10 feet in a straight line, including upward, though if they aren't on solid ground or have another way to maintain their height (such as a fly Speed) when the movement ends, they fall. When you Sustain the spell, you can move them again or choose a new target within range and move them instead.\n\nYou can cast this spell on an [Unconscious](/condition/unconscious-player-core) ally, and if you do, the movement from this spell doesn't trigger reactions.\n\n---\n\n**Heightened (4th)** The distance increases to 20 feet.\n\n**Heightened (7th)** The distance increases to 30 feet.",
+    "descr": "You exert magical force to propel a willing creature up to 10 feet in a straight [line](/rule/line-rules-2388), including upward, though if they aren't on solid ground or have another way to maintain their height (such as a [fly Speed](/rule/fly-speed-rules-2350)) when the movement ends, they fall. When you [Sustain](/action/sustain-player-core) the spell, you can move them again or choose a new target within range and move them instead.\n\nYou can cast this spell on an [Unconscious](/condition/unconscious-player-core) ally, and if you do, the movement from this spell doesn't trigger reactions.\n\n---\n\n**Heightened (4th)** The distance increases to 20 feet.\n\n**Heightened (7th)** The distance increases to 30 feet.",
     "data": {
       "rank": 1,
       "rarity": "uncommon",
@@ -868,7 +868,7 @@
     "systemVersion": "1.2.10",
     "name": "Menacing Lament",
     "slug": "menacing-lament-shining-kingdoms",
-    "descr": "You wail a dirge for your enemies. Enemies in the area are [Off Guard](/condition/off-guard-player-core) against your attacks and gain no benefits from flanking you for the duration.",
+    "descr": "You wail a dirge for your enemies. Enemies in the area are [Off Guard](/condition/off-guard-player-core) against your attacks and gain no benefits from [flanking](/rule/flanking-rules-2375) you for the duration.",
     "data": {
       "rank": 2,
       "rarity": "uncommon",
@@ -951,7 +951,7 @@
     "systemVersion": "1.2.10",
     "name": "Pain of Ages",
     "slug": "pain-of-ages-shining-kingdoms",
-    "descr": "You sense a spiritual resonance of deep anguish in the earth beneath your feet, the walls surrounding you, or the fragments of souls left behind in a place of calamity. You draw on this reservoir of pain and unleash its force against your enemies, dealing 8d8 spirit damage. On a critical failure, the creature is also [Stunned](/condition/stunned-player-core) for 1 round as it reels from the impact of so much anguish.\n\n---\n\n**Heightened (+1)** The damage increases by 2d8.",
+    "descr": "You sense a spiritual resonance of deep anguish in the earth beneath your feet, the walls surrounding you, or the fragments of souls left behind in a place of calamity. You draw on this reservoir of pain and unleash its force against your enemies, dealing 8d8 [spirit](/trait/spirit) damage. On a critical failure, the creature is also [Stunned](/condition/stunned-player-core) for 1 round as it reels from the impact of so much anguish.\n\n---\n\n**Heightened (+1)** The damage increases by 2d8.",
     "data": {
       "rank": 6,
       "rarity": "uncommon",
@@ -1023,7 +1023,7 @@
     "systemVersion": "1.2.10",
     "name": "Radiant Globe",
     "slug": "radiant-globe-shining-kingdoms",
-    "descr": "You create a dome of brilliant light that destroys projectiles attempting to pass through it. Ammunition from physical ranged attacks—such as arrows, bolts, sling bullets, and other objects of similar size—is destroyed in a flash of light when it passes into or out of the globe's area. Attackers targeting creatures or objects through the globe's surface with physical ranged attacks must succeed at a Fortitude save or become [Dazzled](/condition/dazzled-player-core) for 1 round ([Blinded](/condition/blinded-player-core) for 1 round on a critical failure).",
+    "descr": "You create a dome of brilliant light that destroys projectiles attempting to pass through it. Ammunition from physical ranged attacks—such as [arrows](/item/arrows-player-core), [bolts](/item/bolts-player-core), [sling bullets](/item/sling-bullets-player-core), and other objects of similar size—is destroyed in a flash of light when it passes into or out of the globe's area. Attackers targeting creatures or objects through the globe's surface with physical ranged attacks must succeed at a Fortitude save or become [Dazzled](/condition/dazzled-player-core) for 1 round ([Blinded](/condition/blinded-player-core) for 1 round on a critical failure).",
     "data": {
       "rank": 3,
       "rarity": "uncommon",
@@ -1165,7 +1165,7 @@
     "systemVersion": "1.2.10",
     "name": "Spirit Ward",
     "slug": "spirit-ward-shining-kingdoms",
-    "descr": "You draw on nearby spiritual energy or on echoes of the spirits you've invoked throughout your life to temporarily ward living flesh against dangerous spirits. You grant the target a +1 status bonus to saving throws against spells and effects caused by creatures that have the [spirit](/trait/spirit) trait and haunts. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.\n\n1 The spell has a range of touch.\n\n2 (concentrate) The spell has a range of 30 feet. If you target a living creature, the bonus increases to +2.\n\n3 (concentrate) You create a ward in a 30-foot emanation. This targets you and all your allies in the burst.\n\nSpell Effect: Spirit Ward",
+    "descr": "You draw on nearby spiritual energy or on echoes of the spirits you've invoked throughout your life to temporarily ward living flesh against dangerous spirits. You grant the target a +1 status bonus to saving throws against spells and effects caused by creatures that have the [spirit](/trait/spirit) trait and haunts. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.\n\n1 The spell has a range of touch.\n\n2 ([concentrate](/trait/concentrate)) The spell has a range of 30 feet. If you target a living creature, the bonus increases to +2.\n\n3 (concentrate) You create a ward in a 30-foot [emanation](/rule/emanation-rules-2387). This targets you and all your allies in the burst.\n\nSpell Effect: Spirit Ward",
     "data": {
       "rank": 1,
       "rarity": "uncommon",
@@ -1225,7 +1225,7 @@
     "systemVersion": "1.2.10",
     "name": "Spiritual Renewal",
     "slug": "spiritual-renewal-shining-kingdoms",
-    "descr": "You draw upon the restorative power of the spirits around you. The target gains fast healing 8.\n\n---\n\n**Heightened (+1)** The fast healing increases by 2.\n\nSpell Effect: Spiritual Renewal",
+    "descr": "You draw upon the restorative power of the spirits around you. The target gains [fast healing](/action/fast-healing-monster-core) 8.\n\n---\n\n**Heightened (+1)** The fast healing increases by 2.\n\nSpell Effect: Spiritual Renewal",
     "data": {
       "rank": 4,
       "rarity": "uncommon",
@@ -1677,7 +1677,7 @@
     "systemVersion": "1.2.10",
     "name": "Veil of Spirits",
     "slug": "veil-of-spirits-shining-kingdoms",
-    "descr": "You draw on the essence of spiritual energy surrounding you to manifest a misty veil. When a creature that isn't immune to spirit damage begins its turn within the area, it must attempt a Reflex save. You can Dismiss the veil.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is [Dazzled](/condition/dazzled-player-core) until the beginning of its next turn.\n\n**Failure** The creature is dazzled and gains a weakness to spirit damage equal to half your level until the beginning of its next turn as spiritual energy clings to it. A creature with spiritsense can't use that imprecise sense while it's dazzled in this way.\n\n**Critical Failure** As failure, but the weakness is equal to your level.\n\nSpell Effect: Veil Of Spirits",
+    "descr": "You draw on the essence of spiritual energy surrounding you to manifest a misty veil. When a creature that isn't immune to spirit damage begins its turn within the area, it must attempt a Reflex save. You can [Dismiss](/action/dismiss-player-core) the veil.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is [Dazzled](/condition/dazzled-player-core) until the beginning of its next turn.\n\n**Failure** The creature is dazzled and gains a weakness to spirit damage equal to half your level until the beginning of its next turn as spiritual energy clings to it. A creature with spiritsense can't use that imprecise sense while it's dazzled in this way.\n\n**Critical Failure** As failure, but the weakness is equal to your level.\n\nSpell Effect: Veil Of Spirits",
     "data": {
       "rank": 2,
       "rarity": "uncommon",
@@ -1753,7 +1753,7 @@
     "systemVersion": "1.2.10",
     "name": "Vicious Howl",
     "slug": "vicious-howl-shining-kingdoms",
-    "descr": "You howl with passion for your cause, empowering yourself to push beyond your limits. You gain a number of temporary Hit Points equal to your level and a +4 circumstance bonus to damage. If you reduce a fiend to 0 Hit Points during this duration, you regain a number of Hit Points equal to the creature's level.\n\nSpell Effect: Vicious Howl",
+    "descr": "You howl with passion for your cause, empowering yourself to push beyond your limits. You gain a number of [temporary Hit Points](/rule/temporary-hit-points-rules-2321) equal to your level and a +4 circumstance bonus to damage. If you reduce a fiend to 0 Hit Points during this duration, you regain a number of Hit Points equal to the creature's level.\n\nSpell Effect: Vicious Howl",
     "data": {
       "rank": 4,
       "rarity": "uncommon",

@@ -54,7 +54,7 @@
     "systemVersion": "1.2.10",
     "name": "Aquatic Elf Warrior",
     "slug": "aquatic-elf-warrior-high-seas-feat-feat-8991",
-    "descr": "---\n\nYou have trained in the use of weapons both above and below water. You have familiarity with crossbows, heavy crossbows, daggers, longspears, spears, and tridents—for the purposes of proficiency, you treat any of these that are martial weapons as simple weapons and any that are advanced weapons as martial weapons. You don’t take a –2 circumstance penalty to melee slashing or bludgeoning attacks while underwater.",
+    "descr": "---\n\nYou have trained in the use of weapons both above and below water. You have familiarity with [crossbows](/item/crossbow-player-core), [heavy crossbows](/item/heavy-crossbow-tian-xia-character-guide-weapon-weapon-428), [daggers](/item/dagger-player-core), [longspears](/item/longspear-player-core), [spears](/item/spear-tian-xia-character-guide-weapon-weapon-365), and [tridents](/item/trident-player-core)—for the purposes of proficiency, you treat any of these that are martial weapons as simple weapons and any that are advanced weapons as martial weapons. You don’t take a –2 circumstance penalty to melee slashing or bludgeoning attacks while underwater.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -109,7 +109,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Marine Marauder Dedication",
+      "prerequisites": "[Marine Marauder Dedication](/feat/marine-marauder-dedication-high-seas-feat-feat-9030)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -157,7 +157,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Marine Marauder Dedication",
+      "prerequisites": "[Marine Marauder Dedication](/feat/marine-marauder-dedication-high-seas-feat-feat-9030)",
       "frequency": "",
       "requirements": "You’re underwater.",
       "trigger": "A creature targets you with a ranged attack and you can see the attacker.",
@@ -199,14 +199,14 @@
     "systemVersion": "1.2.10",
     "name": "Bounce Boost",
     "slug": "bounce-boost-high-seas-feat-feat-9001",
-    "descr": "**Prerequisites**\nTrained in Athletics\n\n**Trigger**\nAn adjacent ally attempts to [High Jump](/action/high-jump-player-core) or [Long Jump](/action/long-jump-player-core).\n\n---\n\nYou’ve learned to use your own athletic abilities and springy legs to help others who need a boost with their leaps. The triggering ally gains a +1 circumstance bonus to their Athletics check to High Jump or Long Jump. This bonus increases to +2 if you’re an expert in Athletics, +3 if you’re a master, and +4 if you’re legendary. Additionally, the triggering ally’s [Leap](/action/leap-player-core) distance on a successful check increases by 2 feet for a High Jump or 5 feet for a Long Jump, even if it would allow the ally to Leap further than their land Speed.",
+    "descr": "**Prerequisites**\nTrained in [Athletics](/rule/athletics-skill-player-core)\n\n**Trigger**\nAn adjacent ally attempts to [High Jump](/action/high-jump-player-core) or [Long Jump](/action/long-jump-player-core).\n\n---\n\nYou’ve learned to use your own athletic abilities and springy legs to help others who need a boost with their leaps. The triggering ally gains a +1 circumstance bonus to their Athletics check to High Jump or Long Jump. This bonus increases to +2 if you’re an expert in Athletics, +3 if you’re a master, and +4 if you’re legendary. Additionally, the triggering ally’s [Leap](/action/leap-player-core) distance on a successful check increases by 2 feet for a High Jump or 5 feet for a Long Jump, even if it would allow the ally to Leap further than their land Speed.",
     "data": {
       "level": 1,
       "rarity": "common",
       "traits": [
         "tripkee"
       ],
-      "prerequisites": "Trained in Athletics",
+      "prerequisites": "Trained in [Athletics](/rule/athletics-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "An adjacent ally attempts to High Jump or Long Jump.",
@@ -358,7 +358,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Marine Marauder Dedication",
+      "prerequisites": "[Marine Marauder Dedication](/feat/marine-marauder-dedication-high-seas-feat-feat-9030)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -399,14 +399,14 @@
     "systemVersion": "1.2.10",
     "name": "Decisive Swimmer",
     "slug": "decisive-swimmer-high-seas-feat-feat-8985",
-    "descr": "**Prerequisites**\nTrained in Athletics\n\n---\n\nYou are a talented athlete trained to compete in swimming competitions, and would sometimes be asked to help your community settle disputes with others by participating in swimming races. When settling disputes with other [aquatic](/trait/aquatic) or [amphibious](/trait/amphibious) people, you can use Athletics instead of Diplomacy to [Request](/action/request-player-core).",
+    "descr": "**Prerequisites**\nTrained in [Athletics](/rule/athletics-skill-player-core)\n\n---\n\nYou are a talented athlete trained to compete in swimming competitions, and would sometimes be asked to help your community settle disputes with others by participating in swimming races. When settling disputes with other [aquatic](/trait/aquatic) or [amphibious](/trait/amphibious) people, you can use Athletics instead of [Diplomacy](/rule/diplomacy-skill-player-core) to [Request](/action/request-player-core).",
     "data": {
       "level": 1,
       "rarity": "common",
       "traits": [
         "athamaru"
       ],
-      "prerequisites": "Trained in Athletics",
+      "prerequisites": "Trained in [Athletics](/rule/athletics-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -454,7 +454,7 @@
       "traits": [
         "elf"
       ],
-      "prerequisites": "Aquatic Elf heritage",
+      "prerequisites": "[Aquatic Elf](/heritage/aquatic-elf-high-seas-heritage-heritage-435) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -543,7 +543,7 @@
     "systemVersion": "1.2.10",
     "name": "Friend of the Sea",
     "slug": "friend-of-the-sea-high-seas-feat-feat-8992",
-    "descr": "---\n\nYou have established a companionship with a sea creature, often carrying them in a small, waterfilled globe when you are on land. You gain the [Pet](/feat/pet-player-core) general feat. Your pet must be [aquatic](/trait/aquatic), and it gains the darkvision and tough abilities in addition to the two abilities you normally choose for a pet.",
+    "descr": "---\n\nYou have established a companionship with a sea creature, often carrying them in a small, waterfilled globe when you are on land. You gain the [Pet](/feat/pet-player-core) general feat. Your pet must be [aquatic](/trait/aquatic), and it gains the [darkvision](/action/darkvision-monster-core) and tough abilities in addition to the two abilities you normally choose for a pet.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -714,7 +714,7 @@
       "traits": [
         "merfolk"
       ],
-      "prerequisites": "Spray Ink; Cecaelia Merfolk heritage",
+      "prerequisites": "[Spray Ink](/feat/spray-ink-high-seas-feat-feat-8997); [Cecaelia Merfolk](/heritage/cecaelia-merfolk-high-seas-heritage-heritage-436) heritage",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -762,7 +762,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Marine Marauder Dedication",
+      "prerequisites": "[Marine Marauder Dedication](/feat/marine-marauder-dedication-high-seas-feat-feat-9030)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -803,14 +803,14 @@
     "systemVersion": "1.2.10",
     "name": "Marine Combat Training",
     "slug": "marine-combat-training-high-seas-feat-feat-9033",
-    "descr": "**Archetype** [Marine Marauder](/archetype/marine-marauder-high-seas-archetype-archetype-385)\n\n**Prerequisites**\n[Marine Marauder Dedication](/feat/marine-marauder-dedication-high-seas-feat-feat-9030)\n\n---\n\nYou’re skilled with weapons that can be easily handled underwater. You have familiarity with harpoons and tridents, treating them as simple weapons for the purposes of proficiency. Additionally, you don’t halve the range increment of harpoons and [spear](/item/spear-player-core) weapons when throwing them underwater.\n\nAt 5th level, whenever you get a critical hit with one of these weapons, you get its [critical specialization](/rule/critical-specialization-rules-2203) effect.",
+    "descr": "**Archetype** [Marine Marauder](/archetype/marine-marauder-high-seas-archetype-archetype-385)\n\n**Prerequisites**\n[Marine Marauder Dedication](/feat/marine-marauder-dedication-high-seas-feat-feat-9030)\n\n---\n\nYou’re skilled with weapons that can be easily handled underwater. You have familiarity with [harpoons](/item/harpoon-treasure-vault-remastered) and [tridents](/item/trident-player-core), treating them as simple weapons for the purposes of proficiency. Additionally, you don’t halve the range increment of harpoons and [spear](/item/spear-player-core) weapons when throwing them underwater.\n\nAt 5th level, whenever you get a critical hit with one of these weapons, you get its [critical specialization](/rule/critical-specialization-rules-2203) effect.",
     "data": {
       "level": 4,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Marine Marauder Dedication",
+      "prerequisites": "[Marine Marauder Dedication](/feat/marine-marauder-dedication-high-seas-feat-feat-9030)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -858,7 +858,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Marine Marauder Dedication; you have a swim Speed",
+      "prerequisites": "[Marine Marauder Dedication](/feat/marine-marauder-dedication-high-seas-feat-feat-9030); you have a [swim Speed](/rule/swim-speed-rules-2351)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -899,7 +899,7 @@
     "systemVersion": "1.2.10",
     "name": "Marine Marauder Dedication",
     "slug": "marine-marauder-dedication-high-seas-feat-feat-9030",
-    "descr": "**Archetype** [Marine Marauder](/archetype/marine-marauder-high-seas-archetype-archetype-385)\n\n**Prerequisites**\nTrained in Athletics\n\n---\n\nYou’re as skilled in combat underwater as on land. You gain the [Underwater Marauder](/feat/underwater-marauder-player-core) skill feat, and when you roll a success on an Athletics check to [Swim](/action/swim-player-core), you get a critical success instead. In addition, checks to [Escape](/action/escape-player-core) or [Force Open](/action/force-open-player-core) nets you use are attempted against your class DC instead of the listed DC, and you can keep hold of a target you’ve grappled with a net with one hand.\n\n## Marine Marauder Dedication leads to...\n\n[Aquatic Passage](/feat/aquatic-passage-high-seas-feat-feat-9036), [Aquatic Pirouette](/feat/aquatic-pirouette-high-seas-feat-feat-9031), [Concealing Currents](/feat/concealing-currents-high-seas-feat-feat-9037), [Like a Fish in Water](/feat/like-a-fish-in-water-high-seas-feat-feat-9032), [Marine Combat Training](/feat/marine-combat-training-high-seas-feat-feat-9033), [Marine Jet](/feat/marine-jet-high-seas-feat-feat-9041), [Pressure Change](/feat/pressure-change-high-seas-feat-feat-9039), [Reactive Tangle](/feat/reactive-tangle-high-seas-feat-feat-9034), [Reel 'Em In](/feat/reel-em-in-high-seas-feat-feat-9042), [Shark Attack](/feat/shark-attack-high-seas-feat-feat-9038), [Stay Here!](/feat/stay-here-high-seas-feat-feat-9040), [Surface Rush](/feat/surface-rush-high-seas-feat-feat-9035), [Take in the Catch](/feat/take-in-the-catch-high-seas-feat-feat-9043)",
+    "descr": "**Archetype** [Marine Marauder](/archetype/marine-marauder-high-seas-archetype-archetype-385)\n\n**Prerequisites**\nTrained in [Athletics](/rule/athletics-skill-player-core)\n\n---\n\nYou’re as skilled in combat underwater as on land. You gain the [Underwater Marauder](/feat/underwater-marauder-player-core) skill feat, and when you roll a success on an Athletics check to [Swim](/action/swim-player-core), you get a critical success instead. In addition, checks to [Escape](/action/escape-player-core) or [Force Open](/action/force-open-player-core) nets you use are attempted against your class DC instead of the listed DC, and you can keep hold of a target you’ve grappled with a net with one hand.\n\n## Marine Marauder Dedication leads to...\n\n[Aquatic Passage](/feat/aquatic-passage-high-seas-feat-feat-9036), [Aquatic Pirouette](/feat/aquatic-pirouette-high-seas-feat-feat-9031), [Concealing Currents](/feat/concealing-currents-high-seas-feat-feat-9037), [Like a Fish in Water](/feat/like-a-fish-in-water-high-seas-feat-feat-9032), [Marine Combat Training](/feat/marine-combat-training-high-seas-feat-feat-9033), [Marine Jet](/feat/marine-jet-high-seas-feat-feat-9041), [Pressure Change](/feat/pressure-change-high-seas-feat-feat-9039), [Reactive Tangle](/feat/reactive-tangle-high-seas-feat-feat-9034), [Reel 'Em In](/feat/reel-em-in-high-seas-feat-feat-9042), [Shark Attack](/feat/shark-attack-high-seas-feat-feat-9038), [Stay Here!](/feat/stay-here-high-seas-feat-feat-9040), [Surface Rush](/feat/surface-rush-high-seas-feat-feat-9035), [Take in the Catch](/feat/take-in-the-catch-high-seas-feat-feat-9043)",
     "data": {
       "level": 2,
       "rarity": "common",
@@ -907,7 +907,7 @@
         "archetype",
         "dedication"
       ],
-      "prerequisites": "Trained in Athletics",
+      "prerequisites": "Trained in [Athletics](/rule/athletics-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -960,7 +960,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Marine Marauder Dedication",
+      "prerequisites": "[Marine Marauder Dedication](/feat/marine-marauder-dedication-high-seas-feat-feat-9030)",
       "frequency": "",
       "requirements": "You have a swim Speed, are underwater, and have a creature grabbed or restrained.",
       "trigger": "",
@@ -1057,7 +1057,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Marine Marauder Dedication",
+      "prerequisites": "[Marine Marauder Dedication](/feat/marine-marauder-dedication-high-seas-feat-feat-9030)",
       "frequency": "",
       "requirements": "You’re holding a net.",
       "trigger": "A Medium or smaller creature within your reach uses a move action or leaves a square during a move action it’s using.",
@@ -1099,14 +1099,14 @@
     "systemVersion": "1.2.10",
     "name": "Reel 'Em In",
     "slug": "reel-em-in-high-seas-feat-feat-9042",
-    "descr": "**Archetype** [Marine Marauder](/archetype/marine-marauder-high-seas-archetype-archetype-385)\n\n**Prerequisites**\n[Marine Marauder Dedication](/feat/marine-marauder-dedication-high-seas-feat-feat-9030)\n\n**Requirements**\nYou’re wielding a [harpoon](/item/harpoon-treasure-vault-remastered), a [spear](/item/spear-player-core) weapon, or a [net](/item/net-player-core) attached to a [rope](/item/rope-player-core).\n\n---\n\nYou’ve developed combat techniques inspired by the methods fishermen use to catch large fish. Make a [Strike](/action/strike-player-core) with a required weapon or [Grapple](/action/grapple-player-core) with a net. If the attack hits, you can attempt an Athletics check against the target’s Fortitude DC. On a success, you pull the target 10 feet closer to you.",
+    "descr": "**Archetype** [Marine Marauder](/archetype/marine-marauder-high-seas-archetype-archetype-385)\n\n**Prerequisites**\n[Marine Marauder Dedication](/feat/marine-marauder-dedication-high-seas-feat-feat-9030)\n\n**Requirements**\nYou’re wielding a [harpoon](/item/harpoon-treasure-vault-remastered), a [spear](/item/spear-player-core) weapon, or a [net](/item/net-player-core) attached to a [rope](/item/rope-player-core).\n\n---\n\nYou’ve developed combat techniques inspired by the methods fishermen use to catch large fish. Make a [Strike](/action/strike-player-core) with a required weapon or [Grapple](/action/grapple-player-core) with a net. If the attack hits, you can attempt an [Athletics](/rule/athletics-skill-player-core) check against the target’s Fortitude DC. On a success, you pull the target 10 feet closer to you.",
     "data": {
       "level": 10,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Marine Marauder Dedication",
+      "prerequisites": "[Marine Marauder Dedication](/feat/marine-marauder-dedication-high-seas-feat-feat-9030)",
       "frequency": "",
       "requirements": "You’re wielding a harpoon, a spear weapon, or a net attached to a rope.",
       "trigger": "",
@@ -1204,7 +1204,7 @@
         "archetype",
         "flourish"
       ],
-      "prerequisites": "Marine Marauder Dedication",
+      "prerequisites": "[Marine Marauder Dedication](/feat/marine-marauder-dedication-high-seas-feat-feat-9030)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1306,7 +1306,7 @@
       "traits": [
         "merfolk"
       ],
-      "prerequisites": "Cecaelia Merfolk heritage",
+      "prerequisites": "[Cecaelia Merfolk](/heritage/cecaelia-merfolk-high-seas-heritage-heritage-436) heritage",
       "frequency": "once per hour",
       "requirements": "",
       "trigger": "A creature hits you with a melee Strike.",
@@ -1356,7 +1356,7 @@
         "archetype",
         "flourish"
       ],
-      "prerequisites": "Marine Marauder Dedication",
+      "prerequisites": "[Marine Marauder Dedication](/feat/marine-marauder-dedication-high-seas-feat-feat-9030)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1403,7 +1403,7 @@
     "systemVersion": "1.2.10",
     "name": "Steal for the Depths",
     "slug": "steal-for-the-depths-high-seas-feat-feat-8998",
-    "descr": "**Requirements**\nYou are swimming in water at least 10 feet deep.\n\n---\n\nYou reach out and grab an adjacent creature (on nearby land or in the water) and pull it below the surface. Attempt an Athletics check to [Grapple](/action/grapple-player-core) the creature. On a success, if the creature is on land, in addition to the normal effects of Grapple, you pull the creature into the water in a space adjacent to you. If the creature is already in the water, on a success, in addition the normal effects of Grapple, you drag the creature 10 feet deeper into the water, moving 10 feet with the creature. Moving a creature into water or deeper into water using Steal for the Depths is [forced movement](/rule/forced-movement-rules-2364) for the creature but not for you.",
+    "descr": "**Requirements**\nYou are swimming in water at least 10 feet deep.\n\n---\n\nYou reach out and grab an adjacent creature (on nearby land or in the water) and pull it below the surface. Attempt an [Athletics](/rule/athletics-skill-player-core) check to [Grapple](/action/grapple-player-core) the creature. On a success, if the creature is on land, in addition to the normal effects of Grapple, you pull the creature into the water in a space adjacent to you. If the creature is already in the water, on a success, in addition the normal effects of Grapple, you drag the creature 10 feet deeper into the water, moving 10 feet with the creature. Moving a creature into water or deeper into water using Steal for the Depths is [forced movement](/rule/forced-movement-rules-2364) for the creature but not for you.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -1520,7 +1520,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Marine Marauder Dedication",
+      "prerequisites": "[Marine Marauder Dedication](/feat/marine-marauder-dedication-high-seas-feat-feat-9030)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1562,7 +1562,7 @@
     "systemVersion": "1.2.10",
     "name": "Swimming Charge",
     "slug": "swimming-charge-high-seas-feat-feat-8987",
-    "descr": "**Requirements**\nYou are swimming in water.\n\n---\n\nYou swim directly into a foe, attempting to push them out of the way. [Swim](/action/swim-player-core) up to your Speed, attempting to enter the space of a foe that’s your size or smaller. Roll an Athletics check and compare the result of the Fortitude DC of the target creature. If the foe can’t move into an empty space (if it is surrounded by solid objects or other creatures, for example), you automatically critically fail this check.\n\n**Critical Success** The target takes bludgeoning damage equal to your level plus twice your Strength modifier and must move into the empty space directly behind it; you move into the space it vacated. The target must move even if doing so places it in harm’s way.\n\n**Success** As critical success, but the damage is equal to your level plus your Strength modifier.\n\n**Failure** The target takes bludgeoning damage equal to your Strength modifier and you end your movement before entering its space.\n\n**Critical Failure** The target is unaffected and you end your movement before entering its space.",
+    "descr": "**Requirements**\nYou are swimming in water.\n\n---\n\nYou swim directly into a foe, attempting to push them out of the way. [Swim](/action/swim-player-core) up to your Speed, attempting to enter the space of a foe that’s your size or smaller. Roll an [Athletics](/rule/athletics-skill-player-core) check and compare the result of the Fortitude DC of the target creature. If the foe can’t move into an empty space (if it is surrounded by solid objects or other creatures, for example), you automatically critically fail this check.\n\n**Critical Success** The target takes bludgeoning damage equal to your level plus twice your Strength modifier and must move into the empty space directly behind it; you move into the space it vacated. The target must move even if doing so places it in harm’s way.\n\n**Success** As critical success, but the damage is equal to your level plus your Strength modifier.\n\n**Failure** The target takes bludgeoning damage equal to your Strength modifier and you end your movement before entering its space.\n\n**Critical Failure** The target is unaffected and you end your movement before entering its space.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -1618,7 +1618,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Marine Marauder Dedication",
+      "prerequisites": "[Marine Marauder Dedication](/feat/marine-marauder-dedication-high-seas-feat-feat-9030)",
       "frequency": "",
       "requirements": "You’re holding a net.",
       "trigger": "",

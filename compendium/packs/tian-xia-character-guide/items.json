@@ -2526,8 +2526,8 @@
             "fortune"
           ],
           "name": "Sutra of the Flawless Servant",
-          "text": "**Frequency** once per hour;; **Trigger** An ally within 30 feet fails a saving throw against an temperature environmental effect; **Effect** You offer a prayer for your divine protection to extend to your companion. The creature rerolls the triggering saving throw with a +2 item bonus. They must take the new result, even if it is worse.\n\n**Destruction** The navaratna must be swallowed by a fiendish divine lion; the lion must then by killed by drowning in a lake of naga venom and left to rot for a year. At the stroke of midnight on the final day, the artifact is destroyed.",
-          "effect": "You offer a prayer for your divine protection to extend to your companion. The creature rerolls the triggering saving throw with a +2 item bonus. They must take the new result, even if it is worse.\n\n**Destruction** The navaratna must be swallowed by a fiendish divine lion; the lion must then by killed by drowning in a lake of naga venom and left to rot for a year. At the stroke of midnight on the final day, the artifact is destroyed.",
+          "text": "**Frequency** once per hour;; **Trigger** An ally within 30 feet fails a saving throw against an [temperature](/rule/temperature-rules-2820) environmental effect; **Effect** You offer a prayer for your divine protection to extend to your companion. The creature rerolls the triggering saving throw with a +2 item bonus. They must take the new result, even if it is worse.\n\n**Destruction** The navaratna must be swallowed by a fiendish [divine](/trait/divine) [lion](/creature/lion-monster-core); the lion must then by killed by drowning in a lake of naga venom and left to rot for a year. At the stroke of midnight on the final day, the artifact is destroyed.",
+          "effect": "You offer a prayer for your divine protection to extend to your companion. The creature rerolls the triggering saving throw with a +2 item bonus. They must take the new result, even if it is worse.\n\n**Destruction** The navaratna must be swallowed by a fiendish [divine](/trait/divine) [lion](/creature/lion-monster-core); the lion must then by killed by drowning in a lake of naga venom and left to rot for a year. At the stroke of midnight on the final day, the artifact is destroyed.",
           "trigger": "An ally within 30 feet fails a saving throw against an temperature environmental effect",
           "triggerBeforeDescription": false,
           "description": "**Frequency** once per hour"
@@ -4562,7 +4562,7 @@
       ],
       "activation": {
         "type": "Cast a Spell",
-        "text": "**Frequency** once per day, plus overcharge; **Effect** You cast cleanse affliction, clear mind, or sound body of the indicated level. If your [counteract](/rule/counteracting-rules-2250) check would be sufficient only to suppress the effect until the beginning of your next turn, instead of to fully counteract it, then you can [Sustain](/action/sustain-player-core) the Activation of the wand each round to suppress the effect for an additional round, to a maximum of 1 minute. You Sustain the Activation by shaking the wand, so if at any point you release or otherwise drop the wand, the effect immediately stops being suppressed and resumes on the target as normal."
+        "text": "**Frequency** once per day, plus overcharge; **Effect** You cast [cleanse affliction](/spell/cleanse-affliction-player-core), [clear mind](/spell/clear-mind-player-core), or [sound body](/spell/sound-body-player-core) of the indicated level. If your [counteract](/rule/counteracting-rules-2250) check would be sufficient only to suppress the effect until the beginning of your next turn, instead of to fully counteract it, then you can [Sustain](/action/sustain-player-core) the Activation of the wand each round to suppress the effect for an additional round, to a maximum of 1 minute. You Sustain the Activation by shaking the wand, so if at any point you release or otherwise drop the wand, the effect immediately stops being suppressed and resumes on the target as normal."
       }
     },
     "attributes": {
@@ -4618,7 +4618,7 @@
       ],
       "activation": {
         "type": "Cast a Spell",
-        "text": "**Frequency** once per day, plus overcharge; **Effect** You cast cleanse affliction, clear mind, or sound body of the indicated level. If your [counteract](/rule/counteracting-rules-2250) check would be sufficient only to suppress the effect until the beginning of your next turn, instead of to fully counteract it, then you can [Sustain](/action/sustain-player-core) the Activation of the wand each round to suppress the effect for an additional round, to a maximum of 1 minute. You Sustain the Activation by shaking the wand, so if at any point you release or otherwise drop the wand, the effect immediately stops being suppressed and resumes on the target as normal."
+        "text": "**Frequency** once per day, plus overcharge; **Effect** You cast [cleanse affliction](/spell/cleanse-affliction-player-core), [clear mind](/spell/clear-mind-player-core), or [sound body](/spell/sound-body-player-core) of the indicated level. If your [counteract](/rule/counteracting-rules-2250) check would be sufficient only to suppress the effect until the beginning of your next turn, instead of to fully counteract it, then you can [Sustain](/action/sustain-player-core) the Activation of the wand each round to suppress the effect for an additional round, to a maximum of 1 minute. You Sustain the Activation by shaking the wand, so if at any point you release or otherwise drop the wand, the effect immediately stops being suppressed and resumes on the target as normal."
       }
     },
     "attributes": {
@@ -4674,7 +4674,7 @@
       ],
       "activation": {
         "type": "Cast a Spell",
-        "text": "**Frequency** once per day, plus overcharge; **Effect** You cast cleanse affliction, clear mind, or sound body of the indicated level. If your [counteract](/rule/counteracting-rules-2250) check would be sufficient only to suppress the effect until the beginning of your next turn, instead of to fully counteract it, then you can [Sustain](/action/sustain-player-core) the Activation of the wand each round to suppress the effect for an additional round, to a maximum of 1 minute. You Sustain the Activation by shaking the wand, so if at any point you release or otherwise drop the wand, the effect immediately stops being suppressed and resumes on the target as normal."
+        "text": "**Frequency** once per day, plus overcharge; **Effect** You cast [cleanse affliction](/spell/cleanse-affliction-player-core), [clear mind](/spell/clear-mind-player-core), or [sound body](/spell/sound-body-player-core) of the indicated level. If your [counteract](/rule/counteracting-rules-2250) check would be sufficient only to suppress the effect until the beginning of your next turn, instead of to fully counteract it, then you can [Sustain](/action/sustain-player-core) the Activation of the wand each round to suppress the effect for an additional round, to a maximum of 1 minute. You Sustain the Activation by shaking the wand, so if at any point you release or otherwise drop the wand, the effect immediately stops being suppressed and resumes on the target as normal."
       }
     },
     "attributes": {
@@ -4730,7 +4730,7 @@
       ],
       "activation": {
         "type": "Cast a Spell",
-        "text": "**Frequency** once per day, plus overcharge; **Effect** You cast cleanse affliction, clear mind, or sound body of the indicated level. If your [counteract](/rule/counteracting-rules-2250) check would be sufficient only to suppress the effect until the beginning of your next turn, instead of to fully counteract it, then you can [Sustain](/action/sustain-player-core) the Activation of the wand each round to suppress the effect for an additional round, to a maximum of 1 minute. You Sustain the Activation by shaking the wand, so if at any point you release or otherwise drop the wand, the effect immediately stops being suppressed and resumes on the target as normal."
+        "text": "**Frequency** once per day, plus overcharge; **Effect** You cast [cleanse affliction](/spell/cleanse-affliction-player-core), [clear mind](/spell/clear-mind-player-core), or [sound body](/spell/sound-body-player-core) of the indicated level. If your [counteract](/rule/counteracting-rules-2250) check would be sufficient only to suppress the effect until the beginning of your next turn, instead of to fully counteract it, then you can [Sustain](/action/sustain-player-core) the Activation of the wand each round to suppress the effect for an additional round, to a maximum of 1 minute. You Sustain the Activation by shaking the wand, so if at any point you release or otherwise drop the wand, the effect immediately stops being suppressed and resumes on the target as normal."
       }
     },
     "attributes": {
@@ -4786,7 +4786,7 @@
       ],
       "activation": {
         "type": "Cast a Spell",
-        "text": "**Frequency** once per day, plus overcharge; **Effect** You cast cleanse affliction, clear mind, or sound body of the indicated level. If your [counteract](/rule/counteracting-rules-2250) check would be sufficient only to suppress the effect until the beginning of your next turn, instead of to fully counteract it, then you can [Sustain](/action/sustain-player-core) the Activation of the wand each round to suppress the effect for an additional round, to a maximum of 1 minute. You Sustain the Activation by shaking the wand, so if at any point you release or otherwise drop the wand, the effect immediately stops being suppressed and resumes on the target as normal."
+        "text": "**Frequency** once per day, plus overcharge; **Effect** You cast [cleanse affliction](/spell/cleanse-affliction-player-core), [clear mind](/spell/clear-mind-player-core), or [sound body](/spell/sound-body-player-core) of the indicated level. If your [counteract](/rule/counteracting-rules-2250) check would be sufficient only to suppress the effect until the beginning of your next turn, instead of to fully counteract it, then you can [Sustain](/action/sustain-player-core) the Activation of the wand each round to suppress the effect for an additional round, to a maximum of 1 minute. You Sustain the Activation by shaking the wand, so if at any point you release or otherwise drop the wand, the effect immediately stops being suppressed and resumes on the target as normal."
       }
     },
     "attributes": {
@@ -4842,7 +4842,7 @@
       ],
       "activation": {
         "type": "Cast a Spell",
-        "text": "**Frequency** once per day, plus overcharge; **Effect** You cast cleanse affliction, clear mind, or sound body of the indicated level. If your [counteract](/rule/counteracting-rules-2250) check would be sufficient only to suppress the effect until the beginning of your next turn, instead of to fully counteract it, then you can [Sustain](/action/sustain-player-core) the Activation of the wand each round to suppress the effect for an additional round, to a maximum of 1 minute. You Sustain the Activation by shaking the wand, so if at any point you release or otherwise drop the wand, the effect immediately stops being suppressed and resumes on the target as normal."
+        "text": "**Frequency** once per day, plus overcharge; **Effect** You cast [cleanse affliction](/spell/cleanse-affliction-player-core), [clear mind](/spell/clear-mind-player-core), or [sound body](/spell/sound-body-player-core) of the indicated level. If your [counteract](/rule/counteracting-rules-2250) check would be sufficient only to suppress the effect until the beginning of your next turn, instead of to fully counteract it, then you can [Sustain](/action/sustain-player-core) the Activation of the wand each round to suppress the effect for an additional round, to a maximum of 1 minute. You Sustain the Activation by shaking the wand, so if at any point you release or otherwise drop the wand, the effect immediately stops being suppressed and resumes on the target as normal."
       }
     },
     "attributes": {
@@ -4898,7 +4898,7 @@
       ],
       "activation": {
         "type": "Cast a Spell",
-        "text": "**Frequency** once per day, plus overcharge; **Effect** You cast cleanse affliction, clear mind, or sound body of the indicated level. If your [counteract](/rule/counteracting-rules-2250) check would be sufficient only to suppress the effect until the beginning of your next turn, instead of to fully counteract it, then you can [Sustain](/action/sustain-player-core) the Activation of the wand each round to suppress the effect for an additional round, to a maximum of 1 minute. You Sustain the Activation by shaking the wand, so if at any point you release or otherwise drop the wand, the effect immediately stops being suppressed and resumes on the target as normal."
+        "text": "**Frequency** once per day, plus overcharge; **Effect** You cast [cleanse affliction](/spell/cleanse-affliction-player-core), [clear mind](/spell/clear-mind-player-core), or [sound body](/spell/sound-body-player-core) of the indicated level. If your [counteract](/rule/counteracting-rules-2250) check would be sufficient only to suppress the effect until the beginning of your next turn, instead of to fully counteract it, then you can [Sustain](/action/sustain-player-core) the Activation of the wand each round to suppress the effect for an additional round, to a maximum of 1 minute. You Sustain the Activation by shaking the wand, so if at any point you release or otherwise drop the wand, the effect immediately stops being suppressed and resumes on the target as normal."
       }
     },
     "attributes": {
@@ -4954,7 +4954,7 @@
       ],
       "activation": {
         "type": "Cast a Spell",
-        "text": "**Frequency** once per day, plus overcharge; **Effect** You cast cleanse affliction, clear mind, or sound body of the indicated level. If your [counteract](/rule/counteracting-rules-2250) check would be sufficient only to suppress the effect until the beginning of your next turn, instead of to fully counteract it, then you can [Sustain](/action/sustain-player-core) the Activation of the wand each round to suppress the effect for an additional round, to a maximum of 1 minute. You Sustain the Activation by shaking the wand, so if at any point you release or otherwise drop the wand, the effect immediately stops being suppressed and resumes on the target as normal."
+        "text": "**Frequency** once per day, plus overcharge; **Effect** You cast [cleanse affliction](/spell/cleanse-affliction-player-core), [clear mind](/spell/clear-mind-player-core), or [sound body](/spell/sound-body-player-core) of the indicated level. If your [counteract](/rule/counteracting-rules-2250) check would be sufficient only to suppress the effect until the beginning of your next turn, instead of to fully counteract it, then you can [Sustain](/action/sustain-player-core) the Activation of the wand each round to suppress the effect for an additional round, to a maximum of 1 minute. You Sustain the Activation by shaking the wand, so if at any point you release or otherwise drop the wand, the effect immediately stops being suppressed and resumes on the target as normal."
       }
     },
     "attributes": {
@@ -5010,7 +5010,7 @@
       ],
       "activation": {
         "type": "Cast a Spell",
-        "text": "**Frequency** once per day, plus overcharge; **Effect** You cast cleanse affliction, clear mind, or sound body of the indicated level. If your [counteract](/rule/counteracting-rules-2250) check would be sufficient only to suppress the effect until the beginning of your next turn, instead of to fully counteract it, then you can [Sustain](/action/sustain-player-core) the Activation of the wand each round to suppress the effect for an additional round, to a maximum of 1 minute. You Sustain the Activation by shaking the wand, so if at any point you release or otherwise drop the wand, the effect immediately stops being suppressed and resumes on the target as normal."
+        "text": "**Frequency** once per day, plus overcharge; **Effect** You cast [cleanse affliction](/spell/cleanse-affliction-player-core), [clear mind](/spell/clear-mind-player-core), or [sound body](/spell/sound-body-player-core) of the indicated level. If your [counteract](/rule/counteracting-rules-2250) check would be sufficient only to suppress the effect until the beginning of your next turn, instead of to fully counteract it, then you can [Sustain](/action/sustain-player-core) the Activation of the wand each round to suppress the effect for an additional round, to a maximum of 1 minute. You Sustain the Activation by shaking the wand, so if at any point you release or otherwise drop the wand, the effect immediately stops being suppressed and resumes on the target as normal."
       }
     },
     "attributes": {
@@ -5043,7 +5043,7 @@
     "systemVersion": "1.2.10",
     "name": "Worldringer",
     "slug": "worldringer-tian-xia-character-guide-equipment-equipment-3477",
-    "descr": "**Usage** held in 1 or 2 hands\n\n**Bulk** 1\n\n**Base Weapon** [Khakkhara](/item/khakkhara-tian-xia-character-guide-weapon-weapon-412)\n\n---\n\nThis +1 [striking](/item/striking-gm-core) khakkhara is topped by an ornate finial depiction of a small-statured traveler with animal companions. While the rings of a khakkhara are normally meant to alert others of one’s presence, the magic of the worldringer enhances the chimes to entreat upon those who hear it.\n\n## Worldringer\n\n**Price** 160 gp\n\n## Worldringer (Greater)\n\n**Price** 4,200 gp\n\n---\n\nThe weapon is a +2 greater striking khakkhara. Chimes of Command grants you the choice of casting summon lesser servitor or command as 5th-rank spells (DC 33).",
+    "descr": "**Usage** held in 1 or 2 hands\n\n**Bulk** 1\n\n**Base Weapon** [Khakkhara](/item/khakkhara-tian-xia-character-guide-weapon-weapon-412)\n\n---\n\nThis +1 [striking](/item/striking-gm-core) khakkhara is topped by an ornate finial depiction of a small-statured traveler with animal companions. While the rings of a khakkhara are normally meant to alert others of one’s presence, the magic of the worldringer enhances the chimes to entreat upon those who hear it.\n\n## Worldringer\n\n**Price** 160 gp\n\n## Worldringer (Greater)\n\n**Price** 4,200 gp\n\n---\n\nThe weapon is a +2 greater striking khakkhara. Chimes of Command grants you the choice of casting summon lesser servitor or [command](/spell/command-player-core) as 5th-rank spells (DC 33).",
     "data": {
       "level": 5,
       "rarity": "uncommon",
@@ -5103,7 +5103,7 @@
     "systemVersion": "1.2.10",
     "name": "Worldringer",
     "slug": "worldringer-tian-xia-character-guide-equipment-equipment-3477-3376",
-    "descr": "**Usage** held in 1 or 2 hands\n\n**Bulk** 1\n\n**Base Weapon** [Khakkhara](/item/khakkhara-tian-xia-character-guide-weapon-weapon-412)\n\n---\n\nThis +1 [striking](/item/striking-gm-core) khakkhara is topped by an ornate finial depiction of a small-statured traveler with animal companions. While the rings of a khakkhara are normally meant to alert others of one’s presence, the magic of the worldringer enhances the chimes to entreat upon those who hear it.\n\n## Worldringer\n\n**Price** 160 gp\n\n## Worldringer (Greater)\n\n**Price** 4,200 gp\n\n---\n\nThe weapon is a +2 greater striking khakkhara. Chimes of Command grants you the choice of casting summon lesser servitor or command as 5th-rank spells (DC 33).",
+    "descr": "**Usage** held in 1 or 2 hands\n\n**Bulk** 1\n\n**Base Weapon** [Khakkhara](/item/khakkhara-tian-xia-character-guide-weapon-weapon-412)\n\n---\n\nThis +1 [striking](/item/striking-gm-core) khakkhara is topped by an ornate finial depiction of a small-statured traveler with animal companions. While the rings of a khakkhara are normally meant to alert others of one’s presence, the magic of the worldringer enhances the chimes to entreat upon those who hear it.\n\n## Worldringer\n\n**Price** 160 gp\n\n## Worldringer (Greater)\n\n**Price** 4,200 gp\n\n---\n\nThe weapon is a +2 greater striking khakkhara. Chimes of Command grants you the choice of casting summon lesser servitor or [command](/spell/command-player-core) as 5th-rank spells (DC 33).",
     "data": {
       "level": 5,
       "rarity": "uncommon",
@@ -5163,7 +5163,7 @@
     "systemVersion": "1.2.10",
     "name": "Worldringer (Greater)",
     "slug": "worldringer-greater-tian-xia-character-guide-equipment-equipment-3477-3377",
-    "descr": "**Usage** held in 1 or 2 hands\n\n**Bulk** 1\n\n**Base Weapon** [Khakkhara](/item/khakkhara-tian-xia-character-guide-weapon-weapon-412)\n\n---\n\nThis +1 [striking](/item/striking-gm-core) khakkhara is topped by an ornate finial depiction of a small-statured traveler with animal companions. While the rings of a khakkhara are normally meant to alert others of one’s presence, the magic of the worldringer enhances the chimes to entreat upon those who hear it.\n\n## Worldringer\n\n**Price** 160 gp\n\n## Worldringer (Greater)\n\n**Price** 4,200 gp\n\n---\n\nThe weapon is a +2 greater striking khakkhara. Chimes of Command grants you the choice of casting summon lesser servitor or command as 5th-rank spells (DC 33).",
+    "descr": "**Usage** held in 1 or 2 hands\n\n**Bulk** 1\n\n**Base Weapon** [Khakkhara](/item/khakkhara-tian-xia-character-guide-weapon-weapon-412)\n\n---\n\nThis +1 [striking](/item/striking-gm-core) khakkhara is topped by an ornate finial depiction of a small-statured traveler with animal companions. While the rings of a khakkhara are normally meant to alert others of one’s presence, the magic of the worldringer enhances the chimes to entreat upon those who hear it.\n\n## Worldringer\n\n**Price** 160 gp\n\n## Worldringer (Greater)\n\n**Price** 4,200 gp\n\n---\n\nThe weapon is a +2 greater striking khakkhara. Chimes of Command grants you the choice of casting summon lesser servitor or [command](/spell/command-player-core) as 5th-rank spells (DC 33).",
     "data": {
       "level": 14,
       "rarity": "uncommon",

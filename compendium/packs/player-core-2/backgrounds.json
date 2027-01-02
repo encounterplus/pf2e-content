@@ -68,7 +68,7 @@
     "systemVersion": "1.2.10",
     "name": "Barber",
     "slug": "barber-player-core-2",
-    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Medicine skill and the Surgery Lore skill. You gain the [Risky Surgery](/feat/risky-surgery-player-core-2) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the [Medicine](/rule/medicine-skill-player-core) skill and the Surgery Lore skill. You gain the [Risky Surgery](/feat/risky-surgery-player-core-2) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -99,7 +99,7 @@
     "systemVersion": "1.2.10",
     "name": "Bookkeeper",
     "slug": "bookkeeper-player-core-2",
-    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Society skill and the Accounting Lore skill. You gain the Eye For Numbers skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the [Society](/rule/society-skill-player-core) skill and the Accounting Lore skill. You gain the Eye For Numbers skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -130,7 +130,7 @@
     "systemVersion": "1.2.10",
     "name": "Courier",
     "slug": "courier-player-core-2",
-    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Intelligence**, and one is a free attribute boost.\n\nYou're trained in the Society skill and the Lore skill for the city in which you were raised. You gain the [Glean Contents](/feat/glean-contents-player-core-2) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Intelligence**, and one is a free attribute boost.\n\nYou're trained in the [Society](/rule/society-skill-player-core) skill and the Lore skill for the city in which you were raised. You gain the [Glean Contents](/feat/glean-contents-player-core-2) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -161,7 +161,7 @@
     "systemVersion": "1.2.10",
     "name": "Cursed",
     "slug": "cursed-player-core-2",
-    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Charisma**, and one is a free attribute boost.\n\nYou are trained in Occultism and Curse Lore. You gain the [Warding Sign](/action/warding-sign-player-core-2) reaction. You and the GM should determine the full effects of the curse, though you've staved most of them off for now. The GM determines the curse's lingering manifestations on you, which usually include at least a constant or very frequent thematic effect and occasional more dangerous effects.",
+    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Charisma**, and one is a free attribute boost.\n\nYou are trained in [Occultism](/rule/occultism-skill-player-core) and Curse Lore. You gain the [Warding Sign](/action/warding-sign-player-core-2) reaction. You and the GM should determine the full effects of the curse, though you've staved most of them off for now. The GM determines the curse's lingering manifestations on you, which usually include at least a constant or very frequent thematic effect and occasional more dangerous effects.",
     "data": {
       "rarity": "rare",
       "traits": [],
@@ -192,7 +192,7 @@
     "systemVersion": "1.2.10",
     "name": "Feral Child",
     "slug": "feral-child-player-core-2",
-    "descr": "Choose one ability boost. It must be **Strength**, **Dexterity**, or **Constitution**.\n\nYou are trained in Nature and Survival. You gain low-light vision (or darkvision if you already had low-light vision), imprecise scent with a range of 30 feet, and the [Forager](/feat/forager-player-core) skill feat.",
+    "descr": "Choose one ability boost. It must be **Strength**, **Dexterity**, or **Constitution**.\n\nYou are trained in [Nature](/rule/nature-skill-player-core) and [Survival](/rule/survival-skill-player-core). You gain [low-light vision](/rule/low-light-vision-rules-2411) (or darkvision if you already had low-light vision), imprecise scent with a range of 30 feet, and the [Forager](/feat/forager-player-core) skill feat.",
     "data": {
       "rarity": "rare",
       "traits": [],
@@ -223,7 +223,7 @@
     "systemVersion": "1.2.10",
     "name": "Feybound",
     "slug": "feybound-player-core-2",
-    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Charisma**, and one is a free attribute boost.\n\nYou are trained in Fey Lore and gain the [Fey'S Fortune](/action/fey-s-fortune-player-core-2) free action. You must follow some rule or limitation as part of your pact with the fey. If you violate the rule, you lose Fey's Fortune until you receive the effects of a successful [Atone](/ritual/atone-player-core) ritual using the Nature skill. The exact limitation is up to you and the GM, but the most common requirement is that you must fulfill a single request from any fey who knows your name.",
+    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Charisma**, and one is a free attribute boost.\n\nYou are trained in Fey Lore and gain the [Fey'S Fortune](/action/fey-s-fortune-player-core-2) free action. You must follow some rule or limitation as part of your pact with the fey. If you violate the rule, you lose Fey's Fortune until you receive the effects of a successful [Atone](/ritual/atone-player-core) ritual using the [Nature](/rule/nature-skill-player-core) skill. The exact limitation is up to you and the GM, but the most common requirement is that you must fulfill a single request from any fey who knows your name.",
     "data": {
       "rarity": "rare",
       "traits": [],
@@ -254,7 +254,7 @@
     "systemVersion": "1.2.10",
     "name": "Haunted",
     "slug": "haunted-player-core-2",
-    "descr": "Choose two attribute boosts. One must be to **Wisdom** or **Charisma**, and one is a free attribute boost.\n\nYou are trained in Occultism and an additional skill in which the haunting entity is well-versed, determined by the GM. Any time you attempt a skill check for the entity's skill, the GM can offer you a +1 circumstance bonus to the check, as though the entity were [Aiding](/action/aid-player-core) you. If you accept but fail the check, you are [Frightened 2](/condition/frightened-player-core) (Frightened 4 on a critical failure). The initial Frightened value can't be reduced by effects that would reduce or prevent the condition (such as a fighter's bravery).",
+    "descr": "Choose two attribute boosts. One must be to **Wisdom** or **Charisma**, and one is a free attribute boost.\n\nYou are trained in [Occultism](/rule/occultism-skill-player-core) and an additional skill in which the haunting entity is well-versed, determined by the GM. Any time you attempt a skill check for the entity's skill, the GM can offer you a +1 circumstance bonus to the check, as though the entity were [Aiding](/action/aid-player-core) you. If you accept but fail the check, you are [Frightened 2](/condition/frightened-player-core) (Frightened 4 on a critical failure). The initial Frightened value can't be reduced by effects that would reduce or prevent the condition (such as a fighter's bravery).",
     "data": {
       "rarity": "rare",
       "traits": [],
@@ -285,7 +285,7 @@
     "systemVersion": "1.2.10",
     "name": "Insurgent",
     "slug": "insurgent-player-core-2",
-    "descr": "Choose two attribute boosts. One must be to **Strength** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Deception skill and the Warfare Lore skill. You gain the [Lengthy Diversion](/feat/lengthy-diversion-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Strength** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the [Deception](/rule/deception-skill-player-core) skill and the Warfare Lore skill. You gain the [Lengthy Diversion](/feat/lengthy-diversion-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -316,7 +316,7 @@
     "systemVersion": "1.2.10",
     "name": "Outrider",
     "slug": "outrider-player-core-2",
-    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Nature skill and the Plains Lore skill. You gain the [Express Rider](/feat/express-rider-player-core-2) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the [Nature](/rule/nature-skill-player-core) skill and the Plains Lore skill. You gain the [Express Rider](/feat/express-rider-player-core-2) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -347,7 +347,7 @@
     "systemVersion": "1.2.10",
     "name": "Pilgrim",
     "slug": "pilgrim-player-core-2",
-    "descr": "Choose two attribute boosts. One must be to **Wisdom** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the Religion skill and the Lore skill for your patron deity. You gain the [Pilgrim'S Token](/feat/pilgrim-s-token-player-core-2) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Wisdom** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the [Religion](/rule/religion-skill-player-core) skill and the [Lore](/rule/lore-skill-player-core) skill for your patron deity. You gain the [Pilgrim'S Token](/feat/pilgrim-s-token-player-core-2) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -378,7 +378,7 @@
     "systemVersion": "1.2.10",
     "name": "Refugee",
     "slug": "refugee-player-core-2",
-    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Society skill and a Lore skill related to the settlement you came from. You gain the [Streetwise](/feat/streetwise-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the [Society](/rule/society-skill-player-core) skill and a Lore skill related to the settlement you came from. You gain the [Streetwise](/feat/streetwise-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -409,7 +409,7 @@
     "systemVersion": "1.2.10",
     "name": "Root Worker",
     "slug": "root-worker-player-core-2",
-    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Occultism skill and the Herbalism Lore skill. You gain the [Root Magic](/feat/root-magic-player-core-2) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the [Occultism](/rule/occultism-skill-player-core) skill and the Herbalism Lore skill. You gain the [Root Magic](/feat/root-magic-player-core-2) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -440,7 +440,7 @@
     "systemVersion": "1.2.10",
     "name": "Royalty",
     "slug": "royalty-player-core-2",
-    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Charisma**, and one is a free attribute boost.\n\nYou are trained in Society. You gain the [Courtly Graces](/feat/courtly-graces-player-core) skill feat and can influence commoners in your family's territory, as well as nobility anywhere. If you later gain the [Leverage Connections](/feat/leverage-connections-player-core-2) skill feat, you automatically have common and noble connections within any community in your royal family's territory and have noble connections in large communities outside your territory.",
+    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Charisma**, and one is a free attribute boost.\n\nYou are trained in [Society](/rule/society-skill-player-core). You gain the [Courtly Graces](/feat/courtly-graces-player-core) skill feat and can influence commoners in your family's territory, as well as nobility anywhere. If you later gain the [Leverage Connections](/feat/leverage-connections-player-core-2) skill feat, you automatically have common and noble connections within any community in your royal family's territory and have noble connections in large communities outside your territory.",
     "data": {
       "rarity": "rare",
       "traits": [],
@@ -471,7 +471,7 @@
     "systemVersion": "1.2.10",
     "name": "Saboteur",
     "slug": "saboteur-player-core-2",
-    "descr": "Choose two attribute boosts. One must be to **Strength** or **Dexterity**, and one is a free attribute boost.\n\nYou're trained in the Thievery skill and the Engineering Lore skill. You gain the [Concealing Legerdemain](/feat/concealing-legerdemain-player-core-2) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Strength** or **Dexterity**, and one is a free attribute boost.\n\nYou're trained in the [Thievery](/rule/thievery-skill-player-core) skill and the Engineering Lore skill. You gain the [Concealing Legerdemain](/feat/concealing-legerdemain-player-core-2) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -502,7 +502,7 @@
     "systemVersion": "1.2.10",
     "name": "Scavenger",
     "slug": "scavenger-player-core-2",
-    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Survival skill and the Lore skill for the settlement you grew up scavenging in. You gain the [Forager](/feat/forager-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Intelligence** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the [Survival](/rule/survival-skill-player-core) skill and the Lore skill for the settlement you grew up scavenging in. You gain the [Forager](/feat/forager-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -533,7 +533,7 @@
     "systemVersion": "1.2.10",
     "name": "Servant",
     "slug": "servant-player-core-2",
-    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the Society skill and the Labor Lore skill. You gain the [Read Lips](/feat/read-lips-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Dexterity** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the [Society](/rule/society-skill-player-core) skill and the Labor Lore skill. You gain the [Read Lips](/feat/read-lips-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -564,7 +564,7 @@
     "systemVersion": "1.2.10",
     "name": "Squire",
     "slug": "squire-player-core-2",
-    "descr": "Choose two attribute boosts. One must be to **Strength** or **Constitution**, and one is a free attribute boost.\n\nYou're trained in the Athletics skill and your choice of the Heraldry Lore or Warfare Lore skill. You gain the [Armor Assist](/feat/armor-assist-player-core-2) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Strength** or **Constitution**, and one is a free attribute boost.\n\nYou're trained in the [Athletics](/rule/athletics-skill-player-core) skill and your choice of the Heraldry Lore or Warfare Lore skill. You gain the [Armor Assist](/feat/armor-assist-player-core-2) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -595,7 +595,7 @@
     "systemVersion": "1.2.10",
     "name": "Tax Collector",
     "slug": "tax-collector-player-core-2",
-    "descr": "Choose two attribute boosts. One must be to **Strength** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the Intimidation skill and the Lore skill for the settlement that employed you. You gain the [Quick Coercion](/feat/quick-coercion-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Strength** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the [Intimidation](/rule/intimidation-skill-player-core) skill and the Lore skill for the settlement that employed you. You gain the [Quick Coercion](/feat/quick-coercion-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -626,7 +626,7 @@
     "systemVersion": "1.2.10",
     "name": "Ward",
     "slug": "ward-player-core-2",
-    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the Performance skill and the Genealogy Lore skill. You gain the [Fascinating Performance](/feat/fascinating-performance-player-core) skill feat.",
+    "descr": "Choose two attribute boosts. One must be to **Constitution** or **Charisma**, and one is a free attribute boost.\n\nYou're trained in the [Performance](/rule/performance-skill-player-core) skill and the Genealogy Lore skill. You gain the [Fascinating Performance](/feat/fascinating-performance-player-core) skill feat.",
     "data": {
       "rarity": "common",
       "traits": [],

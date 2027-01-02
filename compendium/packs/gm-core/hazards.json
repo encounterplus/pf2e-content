@@ -1861,7 +1861,7 @@
       "complexity": "simple",
       "stealth": 6,
       "ac": {
-        "value": 16,
+        "value": 18,
         "details": ""
       },
       "hp": {
@@ -1871,8 +1871,8 @@
       },
       "hardness": 0,
       "saves": {
-        "fortitude": 10,
-        "reflex": 8,
+        "fortitude": 11,
+        "reflex": 3,
         "will": 0
       },
       "disable": "Survival DC 19 (trained) to safely dislodge the snow, or deal any amount of fire damage to destroy the hazard without triggering it",

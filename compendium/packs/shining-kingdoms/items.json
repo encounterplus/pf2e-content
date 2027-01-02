@@ -90,7 +90,14 @@
           "label": "magical",
           "slug": "magical"
         }
-      ]
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
     },
     "attributes": {
       "remaster": true,
@@ -169,7 +176,7 @@
     "systemVersion": "1.2.10",
     "name": "Keep Stone Amulet",
     "slug": "keep-stone-amulet-shining-kingdoms",
-    "descr": "The superior adamantine-lead alloy known as keep stone is as highly prized as it is expensive, and for good reason: keep stone combines the Hardness and durability of the finest metal with inherent magical protection. Not only does the metal itself resist magical effects, but anyone in proximity to a large amount of it also enjoys a degree of protection from divination magic. Dwarven crafters have attempted to make this extra protection more portable and more affordable in the form of *keep stone amulets*. Each amulet is unique in its exact shape, size, thickness, and decorations, but typically, a keep stone amulet is roughly palm-sized and engraved with clan symbols, holy aphorisms, or a favorite line of poetry.\n\nWhile wearing a *keep stone amulet*, if you're the target of a spell with the detection or [scrying](/trait/scrying) trait, the caster must succeed at a Flat DC 5 or lose the spell.\n\n---",
+    "descr": "The superior adamantine-lead alloy known as keep stone is as highly prized as it is expensive, and for good reason: keep stone combines the Hardness and durability of the finest metal with inherent magical protection. Not only does the metal itself resist magical effects, but anyone in proximity to a large amount of it also enjoys a degree of protection from divination magic. Dwarven crafters have attempted to make this extra protection more portable and more affordable in the form of *keep stone amulets*. Each amulet is unique in its exact shape, size, thickness, and decorations, but typically, a keep stone amulet is roughly palm-sized and engraved with clan symbols, holy aphorisms, or a favorite line of poetry.\n\nWhile wearing a *keep stone amulet*, if you're the target of a spell with the [detection](/trait/detection) or [scrying](/trait/scrying) trait, the caster must succeed at a Flat DC 5 or lose the spell.\n\n---",
     "data": {
       "level": 19,
       "rarity": "rare",
@@ -264,8 +271,8 @@
             "concentrate"
           ],
           "name": "Read the Ribbon's Story",
-          "text": "**Trigger** You attempt a skill check to Recall Knowledge but haven't rolled yet\n\n---\n\n**Effect** The memory ribbon grants you a +2 item bonus to the triggering skill check to Recall Knowledge. Afterward, the ribbon becomes non-magical.",
-          "effect": "The memory ribbon grants you a +2 item bonus to the triggering skill check to Recall Knowledge. Afterward, the ribbon becomes non-magical.",
+          "text": "**Trigger** You attempt a skill check to [Recall Knowledge](/action/recall-knowledge-player-core) but haven't rolled yet\n\n---\n\n**Effect** The memory ribbon grants you a +2 item bonus to the triggering skill check to Recall Knowledge. Afterward, the ribbon becomes non-magical.",
+          "effect": "The memory ribbon grants you a +2 item bonus to the triggering skill check to [Recall Knowledge](/action/recall-knowledge-player-core). Afterward, the ribbon becomes non-magical.",
           "trigger": "You attempt a skill check to Recall Knowledge but haven't rolled yet",
           "triggerBeforeDescription": true,
           "triggerParagraphBreak": true,
@@ -331,8 +338,8 @@
             "sonic"
           ],
           "name": "Chiming Steps",
-          "text": "**Frequency** once per day\n\n---\n\n**Effect** Stride up to half your Speed. The crystals ring out with pleasant-sounding chimes that reverberate painfully in the ears of others. Each creature that you pass adjacent to during your Stride takes 4d8 sonic damage (basic Fortitude DC 24 save); a creature takes this damage only once. A creature who critically fails the save is also Deafened for 1 minute.",
-          "effect": "Stride up to half your Speed. The crystals ring out with pleasant-sounding chimes that reverberate painfully in the ears of others. Each creature that you pass adjacent to during your Stride takes 4d8 sonic damage (basic Fortitude DC 24 save); a creature takes this damage only once. A creature who critically fails the save is also Deafened for 1 minute.",
+          "text": "**Frequency** once per day\n\n---\n\n**Effect** [Stride](/action/stride-player-core) up to half your Speed. The crystals ring out with pleasant-sounding chimes that reverberate painfully in the ears of others. Each creature that you pass adjacent to during your Stride takes 4d8 [sonic](/trait/sonic) damage (basic Fortitude DC 24 save); a creature takes this damage only once. A creature who critically fails the save is also [Deafened](/condition/deafened-player-core) for 1 minute.",
+          "effect": "[Stride](/action/stride-player-core) up to half your Speed. The crystals ring out with pleasant-sounding chimes that reverberate painfully in the ears of others. Each creature that you pass adjacent to during your Stride takes 4d8 [sonic](/trait/sonic) damage (basic Fortitude DC 24 save); a creature takes this damage only once. A creature who critically fails the save is also [Deafened](/condition/deafened-player-core) for 1 minute.",
           "description": "**Frequency** once per day\n\n---"
         }
       ]
@@ -364,7 +371,7 @@
     "systemVersion": "1.2.10",
     "name": "Shawl of Seasons",
     "slug": "shawl-of-seasons-shining-kingdoms",
-    "descr": "This woven shawl changes its color, material, and abilities with the seasons. In its usual state, it reflects the current season of the environment the wearer is in. The handsome embroidery grants you a +2 item bonus to Diplomacy checks to [Make An Impression](/action/make-an-impression-player-core).",
+    "descr": "This woven shawl changes its color, material, and abilities with the seasons. In its usual state, it reflects the current season of the environment the wearer is in. The handsome embroidery grants you a +2 item bonus to [Diplomacy](/rule/diplomacy-skill-player-core) checks to [Make An Impression](/action/make-an-impression-player-core).",
     "data": {
       "level": 5,
       "rarity": "uncommon",
@@ -389,9 +396,9 @@
       "activations": [
         {
           "name": "Change of Seasons",
-          "text": "10 minutes (concentrate)\n\n**Frequency** once per day\n\n---\n\n**Effect** You arrange the shawl on your shoulders to gain the benefits of a season of your choice until your next daily preparations. If the season you choose is the current season, you also gain a +1 item bonus to Fortitude saving throws.\n\n**Spring** The shawl becomes smooth silk covered in delicate flowers. You gain a +5-foot item bonus to your Speed.**Summer** The shawl becomes light cotton with the hues of fresh grass. You're protected from the effects of severe heat.**Fall** The shawl becomes thin leather with an ombre of red and orange leaves. You treat falls as 10 feet shorter.**Winter** The shawl becomes warm wool as white as snow. You're protected from the effects of severe cold.",
+          "text": "10 minutes ([concentrate](/trait/concentrate))\n\n**Frequency** once per day\n\n---\n\n**Effect** You arrange the shawl on your shoulders to gain the benefits of a season of your choice until your next daily preparations. If the season you choose is the current season, you also gain a +1 item bonus to Fortitude saving throws.\n\n**Spring** The shawl becomes smooth silk covered in delicate flowers. You gain a +5-foot item bonus to your Speed.**Summer** The shawl becomes light cotton with the hues of fresh grass. You're protected from the effects of severe heat.**Fall** The shawl becomes thin leather with an ombre of red and orange leaves. You treat falls as 10 feet shorter.**Winter** The shawl becomes warm wool as white as snow. You're protected from the effects of severe cold.",
           "effect": "You arrange the shawl on your shoulders to gain the benefits of a season of your choice until your next daily preparations. If the season you choose is the current season, you also gain a +1 item bonus to Fortitude saving throws.\n\n**Spring** The shawl becomes smooth silk covered in delicate flowers. You gain a +5-foot item bonus to your Speed.**Summer** The shawl becomes light cotton with the hues of fresh grass. You're protected from the effects of severe heat.**Fall** The shawl becomes thin leather with an ombre of red and orange leaves. You treat falls as 10 feet shorter.**Winter** The shawl becomes warm wool as white as snow. You're protected from the effects of severe cold.",
-          "description": "10 minutes (concentrate)\n\n**Frequency** once per day\n\n---"
+          "description": "10 minutes ([concentrate](/trait/concentrate))\n\n**Frequency** once per day\n\n---"
         }
       ]
     },
@@ -521,8 +528,8 @@
             "subtle"
           ],
           "name": "Bark",
-          "text": "**Frequency** once per hour\n\n---\n\n**Effect** The hunting dog makes a single bark that only you and a single target of your choice within 30 feet can hear. If the target is a supporter of Eutropia, you gain a +2 circumstance bonus to Diplomacy checks against them for the next minute.\n\nEffect: Taldogis Badge",
-          "effect": "The hunting dog makes a single bark that only you and a single target of your choice within 30 feet can hear. If the target is a supporter of Eutropia, you gain a +2 circumstance bonus to Diplomacy checks against them for the next minute.\n\nEffect: Taldogis Badge",
+          "text": "**Frequency** once per hour\n\n---\n\n**Effect** The hunting dog makes a single bark that only you and a single target of your choice within 30 feet can hear. If the target is a supporter of Eutropia, you gain a +2 circumstance bonus to [Diplomacy](/rule/diplomacy-skill-player-core) checks against them for the next minute.\n\nEffect: Taldogis Badge",
+          "effect": "The hunting dog makes a single bark that only you and a single target of your choice within 30 feet can hear. If the target is a supporter of Eutropia, you gain a +2 circumstance bonus to [Diplomacy](/rule/diplomacy-skill-player-core) checks against them for the next minute.\n\nEffect: Taldogis Badge",
           "description": "**Frequency** once per hour\n\n---"
         }
       ]
@@ -554,7 +561,7 @@
     "systemVersion": "1.2.10",
     "name": "The Dancers' Song",
     "slug": "the-dancers-song-shining-kingdoms",
-    "descr": "A pair of conjoined sahkils known as The Dancers created this poison for the Ninth Army. While stupefied by this poison, a creature can't treat any creature as its ally.\n\n**Saving Throw** Fortitude DC 23\n\n**Onset** 1 minute\n\n**Maximum Duration** 6 days\n\n**Stage 1** 2d8 poison damage and [Stupefied 1](/condition/stupefied-player-core) (1 day)\n\n**Stage 2** 3d8 poison damage and Stupefied 2 (2 days)\n\n**Stage 3** 4d8 poison damage and Stupefied 4 (3 days)",
+    "descr": "While stupefied by this poison, a creature can't treat any creature as its ally.\n\n**Saving Throw** Fortitude DC 23\n\n**Onset** 1 minute\n\n**Maximum Duration** 6 days\n\n**Stage 1** 2d8 [poison](/trait/poison) damage and [Stupefied 1](/condition/stupefied-player-core) (1 day)\n\n**Stage 2** 3d8 poison damage and Stupefied 2 (2 days)\n\n**Stage 3** 4d8 poison damage and Stupefied 4 (3 days)",
     "data": {
       "level": 7,
       "rarity": "rare",
@@ -585,7 +592,12 @@
           "label": "poison",
           "slug": "poison"
         }
-      ]
+      ],
+      "activation": {
+        "actions": "one",
+        "type": "Interact",
+        "text": ""
+      }
     },
     "attributes": {
       "remaster": true,

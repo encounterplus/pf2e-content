@@ -102,7 +102,7 @@
     "systemVersion": "1.2.10",
     "name": "Convergent Tides",
     "slug": "convergent-tides-rival-academies",
-    "descr": "Your footwork is like the convergence of tides, granting your body supernatural power and fluidity. While you're in Arcane Cascade stance, you ignore difficult terrain caused by water, such as walking along a flooded path or swimming in rough water.",
+    "descr": "Your footwork is like the convergence of tides, granting your body supernatural power and fluidity. While you're in [Arcane Cascade](/action/arcane-cascade-impossible-magic-action-action-4261) stance, you ignore difficult terrain caused by water, such as walking along a flooded path or swimming in rough water.",
     "data": {
       "level": 2,
       "rarity": "uncommon",
@@ -110,7 +110,7 @@
         "magus",
         "water"
       ],
-      "prerequisites": "Arcane Cascade",
+      "prerequisites": "[Arcane Cascade](/action/arcane-cascade-impossible-magic-action-action-4261)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -164,7 +164,7 @@
         "exploration",
         "fire"
       ],
-      "prerequisites": "Campfire Chronicler Dedication",
+      "prerequisites": "[Campfire Chronicler Dedication](/feat/campfire-chronicler-dedication-rival-academies)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -274,7 +274,7 @@
     "systemVersion": "1.2.10",
     "name": "Culvert's Collapse",
     "slug": "culvert-s-collapse-rival-academies",
-    "descr": "**Requirements** You are in Flood Stance and were damaged by an enemy since your previous turn.\n\n---\n\nUnder your foes' onslaught, the water within your violent blood stirs. Your killing intent swells, your agonies marshaling your inevitable resurgence. Make a flooded river Strike against the enemy who dealt damage to you since your previous turn. That Strike deals an additional 1d8 bleed damage.",
+    "descr": "**Requirements** You are in [Flood Stance](/feat/flood-stance-rival-academies) and were damaged by an enemy since your previous turn.\n\n---\n\nUnder your foes' onslaught, the water within your violent blood stirs. Your killing intent swells, your agonies marshaling your inevitable resurgence. Make a flooded river Strike against the enemy who dealt damage to you since your previous turn. That Strike deals an additional 1d8 bleed damage.",
     "data": {
       "level": 6,
       "rarity": "uncommon",
@@ -282,7 +282,7 @@
         "monk",
         "water"
       ],
-      "prerequisites": "Flood Stance",
+      "prerequisites": "[Flood Stance](/feat/flood-stance-rival-academies)",
       "frequency": "",
       "requirements": "You are in Flood Stance and were damaged by an enemy since your previous turn",
       "trigger": "",
@@ -326,7 +326,7 @@
     "systemVersion": "1.2.10",
     "name": "Divert Streamflow",
     "slug": "divert-streamflow-rival-academies",
-    "descr": "**Trigger** You're damaged by a melee Strike by a creature in your reach.\n\n---\n\nWith a brief gesture, you adapt swiftly to an attack like a flowing stream. Attempt an Athletics check to [Reposition](/action/reposition-player-core) the creature who dealt the triggering damage. If you're successful, you can Step as a free action.",
+    "descr": "**Trigger** You're damaged by a melee Strike by a creature in your reach.\n\n---\n\nWith a brief gesture, you adapt swiftly to an attack like a flowing stream. Attempt an Athletics check to [Reposition](/action/reposition-player-core) the creature who dealt the triggering damage. If you're successful, you can [Step](/action/step-player-core) as a free action.",
     "data": {
       "level": 4,
       "rarity": "uncommon",
@@ -425,7 +425,7 @@
         "archetype",
         "divine"
       ],
-      "prerequisites": "Campfire Chronicler Dedication",
+      "prerequisites": "[Campfire Chronicler Dedication](/feat/campfire-chronicler-dedication-rival-academies)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -468,7 +468,7 @@
     "systemVersion": "1.2.10",
     "name": "Flood Stance",
     "slug": "flood-stance-rival-academies",
-    "descr": "The lessons of the flood teach a stance that distributes and circulates a single breath through the body and allows your punches to contain the focused power of a torrent of water. While in this stance, you hold your breath for up to 10 minutes and leave the stance if you stop holding your breath. You do not lose additional air if you attack, are critically hit, or critically fail a save. You still lose all remaining air if you speak, including to Cast a Spell. The only Strikes you can make are flooded river unarmed attacks. These deal 1d8 bludgeoning damage; are in the brawling group; have the nonlethal, trip, unarmed, and [water](/trait/water) traits; and don't take the normal penalty for being used underwater. They also gain the [forceful](/trait/forceful) trait while you're underwater.",
+    "descr": "The lessons of the flood teach a stance that distributes and circulates a single breath through the body and allows your punches to contain the focused power of a torrent of water. While in this stance, you hold your breath for up to 10 minutes and leave the stance if you stop holding your breath. You do not lose additional air if you attack, are critically hit, or critically fail a save. You still lose all remaining air if you speak, including to Cast a Spell. The only Strikes you can make are flooded river unarmed attacks. These deal 1d8 bludgeoning damage; are in the brawling group; have the [nonlethal](/trait/nonlethal), [trip](/trait/trip), [unarmed](/trait/unarmed), and [water](/trait/water) traits; and don't take the normal penalty for being used underwater. They also gain the [forceful](/trait/forceful) trait while you're underwater.",
     "data": {
       "level": 1,
       "rarity": "uncommon",
@@ -624,7 +624,7 @@
         "archetype",
         "divine"
       ],
-      "prerequisites": "Campfire Chronicler Dedication",
+      "prerequisites": "[Campfire Chronicler Dedication](/feat/campfire-chronicler-dedication-rival-academies)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -810,14 +810,14 @@
     "systemVersion": "1.2.10",
     "name": "Listener's Boon",
     "slug": "listener-s-boon-rival-academies",
-    "descr": "Isthralei has given you a gift to assist you on your journey. You gain the [Domain Initiate](/feat/domain-initiate-player-core) feat for the domain of fire, knowledge, protection, or travel. You can Refocus by spending 10 minutes telling stories of your travels or listening to others' stories of theirs. You gain the trained proficiency rank in spell attack modifier and spell DC, increasing to expert at 11th level.\n\n---\n\n**Special** You can select this feat multiple times, selecting a different domain each time and gaining its domain spell.",
+    "descr": "Isthralei has given you a gift to assist you on your journey. You gain the [Domain Initiate](/feat/domain-initiate-player-core) feat for the domain of [fire](/domain/fire), [knowledge](/domain/knowledge), [protection](/domain/protection), or [travel](/domain/travel). You can Refocus by spending 10 minutes telling stories of your travels or listening to others' stories of theirs. You gain the trained proficiency rank in spell attack modifier and spell DC, increasing to expert at 11th level.\n\n---\n\n**Special** You can select this feat multiple times, selecting a different domain each time and gaining its domain spell.",
     "data": {
       "level": 4,
       "rarity": "common",
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Campfire Chronicler Dedication",
+      "prerequisites": "[Campfire Chronicler Dedication](/feat/campfire-chronicler-dedication-rival-academies)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -855,7 +855,7 @@
     "systemVersion": "1.2.10",
     "name": "Maelstrom Flow",
     "slug": "maelstrom-flow-rival-academies",
-    "descr": "**Frequency** once per hour\n\n**Requirements** You're wielding an improvised weapon.\n\n---\n\nYou pour energy into an improvised weapon, speeding its destruction to grant it power. The overloaded energy grants your improvised weapon the effect of the astral, corrosive, extending, or [frost](/item/frost-gm-core) rune for 1 minute, after which the item is destroyed. If the item has a Hardness greater than your level, or if it's an artifact, cursed item, or other item that's difficult to break or destroy, it is not destroyed, and this ability only lasts until the end of your turn.\n\nThis effect doesn't count against the number of property runes a weapon can have based on its potency rune, but a given weapon can only have one application of Maelstrom Flow at a time.",
+    "descr": "**Frequency** once per hour\n\n**Requirements** You're wielding an improvised weapon.\n\n---\n\nYou pour energy into an improvised weapon, speeding its destruction to grant it power. The overloaded energy grants your improvised weapon the effect of the [astral](/item/astral-gm-core), [corrosive](/item/corrosive-gm-core), [extending](/item/extending-gm-core), or [frost](/item/frost-gm-core) rune for 1 minute, after which the item is destroyed. If the item has a Hardness greater than your level, or if it's an artifact, cursed item, or other item that's difficult to break or destroy, it is not destroyed, and this ability only lasts until the end of your turn.\n\nThis effect doesn't count against the number of property runes a weapon can have based on its potency rune, but a given weapon can only have one application of Maelstrom Flow at a time.",
     "data": {
       "level": 10,
       "rarity": "uncommon",
@@ -910,7 +910,7 @@
         "archetype",
         "divine"
       ],
-      "prerequisites": "Pactbinder Dedication",
+      "prerequisites": "[Pactbinder Dedication](/feat/pactbinder-dedication-dark-archive)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -960,7 +960,7 @@
       "traits": [
         "archetype"
       ],
-      "prerequisites": "Pactbinder Dedication",
+      "prerequisites": "[Pactbinder Dedication](/feat/pactbinder-dedication-dark-archive)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1006,7 +1006,7 @@
         "archetype",
         "occult"
       ],
-      "prerequisites": "Pactbinder Dedication",
+      "prerequisites": "[Pactbinder Dedication](/feat/pactbinder-dedication-dark-archive)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1057,7 +1057,7 @@
         "arcane",
         "archetype"
       ],
-      "prerequisites": "Pactbinder Dedication",
+      "prerequisites": "[Pactbinder Dedication](/feat/pactbinder-dedication-dark-archive)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1101,7 +1101,7 @@
     "systemVersion": "1.2.10",
     "name": "Performer's Treatment",
     "slug": "performer-s-treatment-rival-academies",
-    "descr": "With your experience as a performer, you can keep a set of medical tools handy at all times. You can wear a healer's toolkit as part of any costume or disguise. Creatures will generally only notice the toolkit it if they use a [Seek](/action/seek-player-core) action and succeed at a Perception check against your Performance DC. In addition, you can realize at the last moment when you should just be pretending to avoid doing any lasting harm.\n\nWhen you critically fail a Medicine check to Administer First Aid, [Treat Disease](/action/treat-disease-player-core), [Treat Poison](/action/treat-poison-player-core), or [Treat Wounds](/action/treat-wounds-player-core), you can attempt a Performance check against the patient's Perception DC. On a success, your critical failure at the Medicine check becomes a failure.",
+    "descr": "With your experience as a performer, you can keep a set of medical tools handy at all times. You can wear a [healer's toolkit](/item/healer-s-toolkit-player-core) as part of any costume or disguise. Creatures will generally only notice the toolkit it if they use a [Seek](/action/seek-player-core) action and succeed at a Perception check against your Performance DC. In addition, you can realize at the last moment when you should just be pretending to avoid doing any lasting harm.\n\nWhen you critically fail a Medicine check to [Administer First Aid](/action/administer-first-aid-player-core), [Treat Disease](/action/treat-disease-player-core), [Treat Poison](/action/treat-poison-player-core), or [Treat Wounds](/action/treat-wounds-player-core), you can attempt a Performance check against the patient's Perception DC. On a success, your critical failure at the Medicine check becomes a failure.",
     "data": {
       "level": 2,
       "rarity": "rare",
@@ -1109,7 +1109,7 @@
         "general",
         "skill"
       ],
-      "prerequisites": "expert in Medicine; expert in Performance",
+      "prerequisites": "expert in [Medicine](/rule/medicine-skill-player-core); expert in [Performance](/rule/performance-skill-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1205,7 +1205,7 @@
         "archetype",
         "divine"
       ],
-      "prerequisites": "Campfire Chronicler Dedication",
+      "prerequisites": "[Campfire Chronicler Dedication](/feat/campfire-chronicler-dedication-rival-academies)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1248,7 +1248,7 @@
     "systemVersion": "1.2.10",
     "name": "Reflective Ripple Stance",
     "slug": "reflective-ripple-stance-rival-academies",
-    "descr": "**Requirements** You're unarmored.\n\n---\n\nYou enter a stance of fluid grace as small amounts of water flow with your movements and attacks. You can make flowing wave attacks that deal 1d6 bludgeoning damage. They are in the brawling group and have the agile, disarm, finesse, nonlethal, trip, unarmed, and [water](/trait/water) traits. While in Reflective Ripple Stance, you gain a +1 circumstance bonus to Athletics checks to [Disarm](/action/disarm-player-core), [Swim](/action/swim-player-core), or [Trip](/action/trip-player-core), and you gain a +2 circumstance bonus to your Reflex DC to avoid being Disarmed and Tripped.\n\n---\n\n**Special** This feat gains your choice of either the divine or [occult](/trait/occult) trait, matching your qi spell tradition if possible.",
+    "descr": "**Requirements** You're unarmored.\n\n---\n\nYou enter a stance of fluid grace as small amounts of water flow with your movements and attacks. You can make flowing wave attacks that deal 1d6 bludgeoning damage. They are in the brawling group and have the [agile](/trait/agile), [disarm](/trait/disarm), [finesse](/trait/finesse), [nonlethal](/trait/nonlethal), [trip](/trait/trip), [unarmed](/trait/unarmed), and [water](/trait/water) traits. While in Reflective Ripple Stance, you gain a +1 circumstance bonus to Athletics checks to [Disarm](/action/disarm-player-core), [Swim](/action/swim-player-core), or [Trip](/action/trip-player-core), and you gain a +2 circumstance bonus to your Reflex DC to avoid being Disarmed and Tripped.\n\n---\n\n**Special** This feat gains your choice of either the [divine](/trait/divine) or [occult](/trait/occult) trait, matching your qi spell tradition if possible.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -1306,7 +1306,7 @@
     "systemVersion": "1.2.10",
     "name": "Resurgent Maelstrom",
     "slug": "resurgent-maelstrom-rival-academies",
-    "descr": "While fate may conspire to strip you of your armaments, you're never helpless. For you, anything can be a dangerous weapon, bolstered by the might of towering waves and crushing tides. You know these tools are transient, and so you think nothing of shattering and reforming them with your magic.\n\nYour attacks with improvised weapons do not take the normal –2 item penalty. While you wield an improvised weapon, streams of water flow from your limbs to surround the weapon, granting it the [water](/trait/water) trait. These improvised weapons have a minimum damage die of 1d6, or 1d4 if the improvised weapon is agile.\n\nEffects that apply runes to your unarmed attacks, like [Runic Body](/spell/runic-body-player-core) and [Handwraps of Might Blows](/item/handwraps-of-mighty-blows-gm-core), also apply those runes to your non-magical improvised weapons. The improvised weapon also gains an additional trait, depending on how many hands it takes to wield. A one-handed improvised weapon gains the [backstabber](/trait/backstabber) trait; if it would already have the backstabber trait, double the amount of additional precision damage. A two-handed improvised weapon gains the [forceful](/trait/forceful) trait; if it would already have the forceful trait, treat the number of weapon damage dice the weapon has as 1 higher for the purpose of calculating the additional damage.\n\nWhile you're in Arcane Cascade stance , you can manipulate the water around your improvised weapon, making it cut like a knife or bash with the force of falling rocks. The weapon gains the [versatile](/trait/versatile) traits for the types of damage that it doesn't normally deal. For instance, an improvised weapon that normally deals bludgeoning damage gains the versatile P and versatile S traits.\n\n**Conflux Spell** [Turbulent Tide](/spell/turbulent-tide-rival-academies)\n\n**Studious Spells** 7th: [Water Walk](/spell/water-walk-player-core), 11th: [Aqueous Orb](/spell/aqueous-orb-player-core), 13th: [Unfettered Movement](/spell/unfettered-movement-player-core)",
+    "descr": "While fate may conspire to strip you of your armaments, you're never helpless. For you, anything can be a dangerous weapon, bolstered by the might of towering waves and crushing tides. You know these tools are transient, and so you think nothing of shattering and reforming them with your magic.\n\nYour attacks with [improvised weapons](/rule/improvised-weapons-rules-2192) do not take the normal –2 item penalty. While you wield an improvised weapon, streams of water flow from your limbs to surround the weapon, granting it the [water](/trait/water) trait. These improvised weapons have a minimum damage die of 1d6, or 1d4 if the improvised weapon is [agile](/trait/agile).\n\nEffects that apply runes to your unarmed attacks, like [Runic Body](/spell/runic-body-player-core) and [Handwraps of Might Blows](/item/handwraps-of-mighty-blows-gm-core), also apply those runes to your non-magical improvised weapons. The improvised weapon also gains an additional trait, depending on how many hands it takes to wield. A one-handed improvised weapon gains the [backstabber](/trait/backstabber) trait; if it would already have the backstabber trait, double the amount of additional precision damage. A two-handed improvised weapon gains the [forceful](/trait/forceful) trait; if it would already have the forceful trait, treat the number of weapon damage dice the weapon has as 1 higher for the purpose of calculating the additional damage.\n\nWhile you're in Arcane Cascade stance , you can manipulate the water around your improvised weapon, making it cut like a knife or bash with the force of falling rocks. The weapon gains the [versatile](/trait/versatile) traits for the types of damage that it doesn't normally deal. For instance, an improvised weapon that normally deals bludgeoning damage gains the versatile P and versatile S traits.\n\n**Conflux Spell** [Turbulent Tide](/spell/turbulent-tide-rival-academies)\n\n**Studious Spells** 7th: [Water Walk](/spell/water-walk-player-core), 11th: [Aqueous Orb](/spell/aqueous-orb-player-core), 13th: [Unfettered Movement](/spell/unfettered-movement-player-core)",
     "data": {
       "level": 1,
       "rarity": "uncommon",
@@ -1352,7 +1352,7 @@
     "systemVersion": "1.2.10",
     "name": "Rippling Spin",
     "slug": "rippling-spin-rival-academies",
-    "descr": "**Trigger** You're hit by a physical melee attack by an attacker you can see that's in reach.\n\n**Requirements** You're in Reflective Ripple Stance.\n\n---\n\nAfter the triggering attack is done, Step. You must end this Step within the attacker's reach. Then, you can attempt an Athletics check to [Disarm](/action/disarm-player-core) or [Trip](/action/trip-player-core) the attacker.",
+    "descr": "**Trigger** You're hit by a physical melee attack by an attacker you can see that's in reach.\n\n**Requirements** You're in [Reflective Ripple Stance](/feat/reflective-ripple-stance-rival-academies).\n\n---\n\nAfter the triggering attack is done, [Step](/action/step-player-core). You must end this Step within the attacker's reach. Then, you can attempt an Athletics check to [Disarm](/action/disarm-player-core) or [Trip](/action/trip-player-core) the attacker.",
     "data": {
       "level": 8,
       "rarity": "common",
@@ -1362,7 +1362,7 @@
         "occult",
         "water"
       ],
-      "prerequisites": "Reflective Ripple Stance",
+      "prerequisites": "[Reflective Ripple Stance](/feat/reflective-ripple-stance-rival-academies)",
       "frequency": "",
       "requirements": "You're in Reflective Ripple Stance",
       "trigger": "You're hit by a physical melee attack by an attacker you can see that's in reach",
@@ -1514,7 +1514,7 @@
     "systemVersion": "1.2.10",
     "name": "Snakebird's Shadow",
     "slug": "snakebird-s-shadow-rival-academies",
-    "descr": "**Requirements** You are in Waterfowl Stance and are wielding a monk weapon from the sword group.\n\n---\n\nGanhil developed this technique through observing the sharp-beaked darters fishing Prada Hanam's waters, seeking to match their speed and suppleness with the elemental flash of his blade. Make a melee Strike with the required weapon against each enemy in a 15-foot line as razor-sharp shadows of water surge from your blade. Each attack counts toward your multiple attack penalty, but you do not increase your penalty until you have made all your attacks.",
+    "descr": "**Requirements** You are in [Waterfowl Stance](/feat/waterfowl-stance-rival-academies) and are wielding a monk weapon from the sword group.\n\n---\n\nGanhil developed this technique through observing the sharp-beaked darters fishing Prada Hanam's waters, seeking to match their speed and suppleness with the elemental flash of his blade. Make a melee Strike with the required weapon against each enemy in a 15-foot line as razor-sharp shadows of water surge from your blade. Each attack counts toward your multiple attack penalty, but you do not increase your penalty until you have made all your attacks.",
     "data": {
       "level": 8,
       "rarity": "uncommon",
@@ -1524,7 +1524,7 @@
         "occult",
         "water"
       ],
-      "prerequisites": "Waterfowl Stance",
+      "prerequisites": "[Waterfowl Stance](/feat/waterfowl-stance-rival-academies)",
       "frequency": "",
       "requirements": "You are in Waterfowl Stance and are wielding a monk weapon from the sword group",
       "trigger": "",
@@ -1591,7 +1591,7 @@
         "linguistic",
         "mental"
       ],
-      "prerequisites": "Campfire Chronicler Dedication",
+      "prerequisites": "[Campfire Chronicler Dedication](/feat/campfire-chronicler-dedication-rival-academies)",
       "frequency": "once per day",
       "requirements": "",
       "trigger": "",
@@ -1763,7 +1763,7 @@
     "systemVersion": "1.2.10",
     "name": "Talent Envy",
     "slug": "talent-envy-rival-academies",
-    "descr": "You give off a bedazzling glow with every performance, sparking feelings of severe envy and inadequacy in those who compare their talent to yours. Once per minute when you succeed at a check using the type of performance that you chose with Virtuosic Performer, you can attempt to [Demoralize](/action/demoralize-player-core) an onlooker of your choice within 60 feet as a free action. If you critically succeeded on your Performance check, improve the degree of success for your Demoralize check by one step.",
+    "descr": "You give off a bedazzling glow with every performance, sparking feelings of severe envy and inadequacy in those who compare their talent to yours. Once per minute when you succeed at a check using the type of performance that you chose with [Virtuosic Performer](/feat/virtuosic-performer-player-core), you can attempt to [Demoralize](/action/demoralize-player-core) an onlooker of your choice within 60 feet as a free action. If you critically succeeded on your Performance check, improve the degree of success for your Demoralize check by one step.",
     "data": {
       "level": 7,
       "rarity": "rare",
@@ -1771,7 +1771,7 @@
         "general",
         "skill"
       ],
-      "prerequisites": "expert in Performance; Virtuosic Performer",
+      "prerequisites": "expert in [Performance](/rule/performance-skill-player-core); [Virtuosic Performer](/feat/virtuosic-performer-player-core)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1822,7 +1822,7 @@
         "archetype",
         "divine"
       ],
-      "prerequisites": "Campfire Chronicler Dedication",
+      "prerequisites": "[Campfire Chronicler Dedication](/feat/campfire-chronicler-dedication-rival-academies)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -1930,7 +1930,7 @@
     "systemVersion": "1.2.10",
     "name": "Wake to Strife",
     "slug": "wake-to-strife-rival-academies",
-    "descr": "**Requirements** A creature within your reach is [Prone](/condition/prone-player-core) or swimming.\n\n---\n\nYou summon the explosive power of a geyser beneath a foe. The required creature must attempt a Fortitude save against your class DC as elemental water confounds their senses; if the creature is prone, they can Stand as a free action.\n\n---\n\n**Critical Success** The target is unaffected.\n\n**Success** The target is [Sickened 1](/condition/sickened-player-core).\n\n**Failure** The target is Sickened 2. If you have a free hand and they are not larger than you, you can attempt an Athletics check to [Grapple](/action/grapple-player-core) them as a free action.\n\n**Critical Failure** As failure, but if you succeed at the Athletics check to Grapple them, you get a critical success instead.",
+    "descr": "**Requirements** A creature within your reach is [Prone](/condition/prone-player-core) or swimming.\n\n---\n\nYou summon the explosive power of a geyser beneath a foe. The required creature must attempt a Fortitude save against your class DC as elemental water confounds their senses; if the creature is prone, they can [Stand](/action/stand-player-core) as a free action.\n\n---\n\n**Critical Success** The target is unaffected.\n\n**Success** The target is [Sickened 1](/condition/sickened-player-core).\n\n**Failure** The target is Sickened 2. If you have a free hand and they are not larger than you, you can attempt an Athletics check to [Grapple](/action/grapple-player-core) them as a free action.\n\n**Critical Failure** As failure, but if you succeed at the Athletics check to Grapple them, you get a critical success instead.",
     "data": {
       "level": 8,
       "rarity": "uncommon",
@@ -1997,7 +1997,7 @@
         "stance",
         "water"
       ],
-      "prerequisites": "Monastic Weaponry",
+      "prerequisites": "[Monastic Weaponry](/feat/monastic-weaponry-player-core-2)",
       "frequency": "",
       "requirements": "",
       "trigger": "",
@@ -2098,7 +2098,7 @@
     "systemVersion": "1.2.10",
     "name": "Wave Spiral",
     "slug": "wave-spiral-rival-academies",
-    "descr": "**Frequency** once per minute\n\n**Requirements** You're in Reflective Ripple Stance.\n\n---\n\nYou dip and spin, unleashing a wide whirlpool of water. Make an Athletics check to [Trip](/action/trip-player-core) each creature standing on the ground in a 10-foot emanation. These attacks all count toward your multiple attack penalty, but the penalty doesn't increase until after you make all the attacks.",
+    "descr": "**Frequency** once per minute\n\n**Requirements** You're in [Reflective Ripple Stance](/feat/reflective-ripple-stance-rival-academies).\n\n---\n\nYou dip and spin, unleashing a wide whirlpool of water. Make an Athletics check to [Trip](/action/trip-player-core) each creature standing on the ground in a 10-foot emanation. These attacks all count toward your multiple attack penalty, but the penalty doesn't increase until after you make all the attacks.",
     "data": {
       "level": 12,
       "rarity": "common",
@@ -2108,7 +2108,7 @@
         "occult",
         "water"
       ],
-      "prerequisites": "Reflective Ripple Stance",
+      "prerequisites": "[Reflective Ripple Stance](/feat/reflective-ripple-stance-rival-academies)",
       "frequency": "once per minute",
       "requirements": "You're in Reflective Ripple Stance",
       "trigger": "",
