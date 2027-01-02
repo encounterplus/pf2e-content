@@ -1,0 +1,44 @@
+[
+  {
+    "id": "F14C003C-4868-5BC5-AD63-E83B4F02A018",
+    "kind": "Trait",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Critical Fusion",
+    "slug": "critical-fusion",
+    "descr": "When you make a melee attack with a loaded [combination](/trait/combination) weapon, you can replace its normal melee [critical specialization effect](/rule/critical-specialization-rules-2203) with one of the following effects.\n\n**Firearm only** Discharge the firearm and use the firearm group’s critical specialization effect instead.\n\n**Any ranged component** Discharge it to deal 2 extra damage per weapon damage die.\n\nEither choice expends the shot. You normally need to reload before firing again.",
+    "data": {
+      "type": "weapon",
+      "rarity": "common",
+      "traits": [],
+      "code": "critical-fusion",
+      "aonGroups": [
+        "Weapon"
+      ],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "aonGroups": [
+        "Weapon"
+      ],
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "treasure-vault-remastered",
+      "weapon"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 217,
+        "url": "https://2e.aonprd.com/Traits.aspx?ID=402"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  }
+]

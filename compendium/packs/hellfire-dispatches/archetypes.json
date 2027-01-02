@@ -1,5 +1,292 @@
 [
   {
+    "id": "52723782-058C-520D-B542-DB82E5A05212",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Divinity Aspirant",
+    "slug": "divinity-aspirant-hellfire-dispatches",
+    "descr": "**Dedication** [Divinity Aspirant Dedication](/feat/divinity-aspirant-dedication-hellfire-dispatches)\n\nTaking feats from this archetype doesn’t itself confer godhood. The GM and players decide whether and how that happens.\n\n**Related feats**\n- 4 · [For the Fallen!](/feat/for-the-fallen-hellfire-dispatches-feat-feat-8878)\n- 4 · [Minor Deific Power](/feat/minor-deific-power-hellfire-dispatches-feat-feat-8879)\n- 4 · [Secret of the Ascendant](/feat/secret-of-the-ascendant-hellfire-dispatches)\n- 6 · [Freedom of the Reveler](/feat/freedom-of-the-reveler-hellfire-dispatches)\n- 6 · [Valor of the Ascendant](/feat/valor-of-the-ascendant-hellfire-dispatches)\n- 8 · [Advanced Deific Power](/feat/advanced-deific-power-hellfire-dispatches-feat-feat-8883)\n- 8 · [Innovation of Humanity](/feat/innovation-of-humanity-hellfire-dispatches)\n- 10 · [Gather Disciples](/feat/gather-disciples-hellfire-dispatches-feat-feat-8885)\n- 12 · [Greater Deific Power](/feat/greater-deific-power-hellfire-dispatches-feat-feat-8886)\n- 18 · [Major Deific Power](/feat/major-deific-power-hellfire-dispatches-feat-feat-8887)",
+    "data": {
+      "rarity": "uncommon",
+      "traits": [],
+      "level": 2,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "hellfire-dispatches",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "hellfire-dispatches",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Hellfire Dispatches",
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=376",
+        "page": 48
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "C87B3839-E9D2-556B-ADBC-892246FD276F",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Infernal Knight",
+    "slug": "infernal-knight-hellfire-dispatches",
+    "descr": "**Access** You're from the designated region.\n\n**Dedication** [Infernal Knight Dedication](/feat/infernal-knight-dedication-hellfire-dispatches)\n\n**Edicts** Apply the lessons of the infernal plane to establish order in the mortal world and uphold the law.\n\n**Anathema** Undermining the order’s governing codes.\n\n**Orders** Choose the applicable order for the benefits granted by your feats. Lesser orders use the corresponding benefits below. The order numbers refer to the sequence of the five lesser orders on the cited page.\n\n[Binding Order](/rule/binding-order-hellfire-dispatches) · also lesser order 3\n\n[Portal Order](/rule/portal-order-hellfire-dispatches)\n\n[Fivefold Order](/rule/fivefold-order-hellfire-dispatches)\n\n[Conquest Order](/rule/conquest-order-hellfire-dispatches) · also lesser order 2\n\n[Purging Order](/rule/purging-order-hellfire-dispatches) · also lesser order 1\n\n[Censure Order](/rule/censure-order-hellfire-dispatches) · also lesser order 5\n\n[Investigation Order](/rule/investigation-order-hellfire-dispatches) · also lesser order 4\n\n**Related feats**\n- 4 · [Ardent Candidate](/feat/ardent-candidate-hellfire-dispatches)\n- 4 · [Candidate's Protection](/feat/candidate-s-protection-hellfire-dispatches)\n- 4 · [Diabolic Certitude](/feat/diabolic-certitude-hellfire-dispatches-feat-feat-8815)\n- 4 · [Mortification](/feat/mortification-hellfire-dispatches-feat-feat-8816)\n- 6 · [Infernal Knight Masked Adept Preferment](/feat/infernal-knight-masked-adept-preferment-hellfire-dispatches)\n- 6 · [Infernal Knight Preferment](/feat/infernal-knight-preferment-hellfire-dispatches)\n- 6 · [Infernal Knight-Errant](/feat/infernal-knight-errant-hellfire-dispatches)\n- 8 · [Infernal Knight Mobility](/feat/infernal-knight-mobility-hellfire-dispatches)\n- 8 · [Masked Casting](/feat/masked-casting-hellfire-dispatches-feat-feat-8821)\n- 8 · [Order Training](/feat/order-training-hellfire-dispatches-feat-feat-8822)\n- 8 · [Sense Iniquity](/feat/sense-iniquity-hellfire-dispatches-feat-feat-8823)\n- 10 · [Blade of Law](/feat/blade-of-law-hellfire-dispatches-feat-feat-8824)\n- 10 · [Gaze of Veracity](/feat/gaze-of-veracity-hellfire-dispatches-feat-feat-8825)\n- 10 · [Masked Adept's Sight](/feat/masked-adept-s-sight-hellfire-dispatches)\n- 12 · [Advanced Order Training](/feat/advanced-order-training-hellfire-dispatches-feat-feat-8827)\n- 12 · [Conjure Infernal Fire](/feat/conjure-infernal-fire-hellfire-dispatches)\n- 12 · [Infernal Armaments](/feat/infernal-armaments-hellfire-dispatches)\n- 12 · [Order Cross-Training](/feat/order-cross-training-hellfire-dispatches-feat-feat-8830)\n- 14 · [March of Law](/feat/march-of-law-hellfire-dispatches-feat-feat-8831)\n- 14 · [Unfetter Sight](/feat/unfetter-sight-hellfire-dispatches-feat-feat-8832)\n- 16 · [Branding Spell](/feat/branding-spell-hellfire-dispatches-feat-feat-8834)\n- 16 · [Infernal Interference](/feat/infernal-interference-hellfire-dispatches-feat-feat-8833)",
+    "data": {
+      "rarity": "uncommon",
+      "traits": [],
+      "level": 2,
+      "prerequisites": "trained by a Infernal Knight Order",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "hellfire-dispatches",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "hellfire-dispatches",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Hellfire Dispatches",
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=372",
+        "page": 24
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "82340DD5-0577-5E32-89EF-3DFFB7903EED",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Legion Shieldbearer",
+    "slug": "legion-shieldbearer-hellfire-dispatches",
+    "descr": "**Access** You're invited by a current member of the Liberty Knights or the designated council.\n\n**Dedication** [Legion Shieldbearer Dedication](/feat/legion-shieldbearer-dedication-hellfire-dispatches)\n\n**Related feats**\n- 6 · [Commitment to Protection](/feat/commitment-to-protection-hellfire-dispatches-feat-feat-8836)\n- 6 · [Legion's Aim](/feat/legion-s-aim-hellfire-dispatches-feat-feat-8837)\n- 6 · [Polished Distraction](/feat/polished-distraction-hellfire-dispatches-feat-feat-8838)\n- 8 · [Armed and Armored](/feat/armed-and-armored-hellfire-dispatches-feat-feat-8839)\n- 8 · [Commitment to Valor](/feat/commitment-to-valor-hellfire-dispatches-feat-feat-8840)\n- 10 · [Crack Retort](/feat/crack-retort-hellfire-dispatches-feat-feat-8841)\n- 10 · [Infernal Lancer Shot](/feat/infernal-lancer-shot-hellfire-dispatches)\n- 10 · [Lasting Protection](/feat/lasting-protection-hellfire-dispatches-feat-feat-8843)\n- 14 · [Commitment to Vigilance](/feat/commitment-to-vigilance-hellfire-dispatches-feat-feat-8844)\n- 14 · [Watch Your Back](/feat/watch-your-back-hellfire-dispatches-feat-feat-8845)\n- 16 · [Officer's Protection](/feat/officer-s-protection-hellfire-dispatches-feat-feat-8846)\n- 18 · [No Need to Fear](/feat/no-need-to-fear-hellfire-dispatches-feat-feat-8847)",
+    "data": {
+      "rarity": "uncommon",
+      "traits": [],
+      "level": 4,
+      "prerequisites": "trained in heavy armor",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "hellfire-dispatches",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "hellfire-dispatches",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Hellfire Dispatches",
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=373",
+        "page": 32
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "A38B37EC-70A2-5EEA-87BC-8463DDA4A8EF",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Liberty Envoy",
+    "slug": "liberty-envoy-hellfire-dispatches",
+    "descr": "**Access** You're invited by a current member of the Liberty Knights or the designated council.\n\n**Dedication** [Liberty Envoy Dedication](/feat/liberty-envoy-dedication-hellfire-dispatches)\n\n**Related feats**\n- 6 · [Denounce Tyranny](/feat/denounce-tyranny-hellfire-dispatches-feat-feat-8849)\n- 6 · [Liberty's Promise](/feat/liberty-s-promise-hellfire-dispatches-feat-feat-8851)\n- 6 · [Privateer Training](/feat/privateer-training-hellfire-dispatches)\n- 8 · [Salt Kissed](/feat/salt-kissed-hellfire-dispatches-feat-feat-8852)\n- 8 · [Uncanny Prediction](/feat/uncanny-prediction-hellfire-dispatches-feat-feat-8853)\n- 10 · [Eye for Smugglers](/feat/eye-for-smugglers-hellfire-dispatches-feat-feat-8854)\n- 12 · [Liberty's Devotion](/feat/liberty-s-devotion-hellfire-dispatches-feat-feat-8855)\n- 14 · [Perplex](/feat/perplex-hellfire-dispatches-feat-feat-8856)\n- 16 · [Frightening Indignation](/feat/frightening-indignation-hellfire-dispatches-feat-feat-8857)",
+    "data": {
+      "rarity": "uncommon",
+      "traits": [],
+      "level": 4,
+      "prerequisites": "Expert in Diplomacy",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "hellfire-dispatches",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "hellfire-dispatches",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Hellfire Dispatches",
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=374",
+        "page": 34
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "ACB28665-7D52-5138-A835-CF31F7052C29",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Rebellion Warden",
+    "slug": "rebellion-warden-hellfire-dispatches",
+    "descr": "**Dedication** [Rebellion Warden Dedication](/feat/rebellion-warden-dedication-hellfire-dispatches)\n\n**Patron** Worship the specific patron on p. 84. Oppose oppression, defend ordinary people and overcome despair. Abandoning people in need, enslaving or oppressing anyone, or harming the innocent even inadvertently is anathema.\n\n**Related feats**\n- 4 · [Blessed Thorn Strike](/feat/blessed-thorn-strike-hellfire-dispatches-feat-feat-8907)\n- 4 · [Holy Bloom](/feat/holy-bloom-hellfire-dispatches-feat-feat-8908)\n- 6 · [Unbalancing Appearance](/feat/unbalancing-appearance-hellfire-dispatches-feat-feat-8909)\n- 6 · [Unfettering Strike](/feat/unfettering-strike-hellfire-dispatches-feat-feat-8910)\n- 8 · [Liberated Mind](/feat/liberated-mind-hellfire-dispatches-feat-feat-8911)\n- 8 · [Wall of Roses](/feat/wall-of-roses-hellfire-dispatches-feat-feat-8912)\n- 10 · [Holy Flower](/feat/holy-flower-hellfire-dispatches-feat-feat-8913)\n- 12 · [Rise Up!](/feat/rise-up-hellfire-dispatches-feat-feat-8914)",
+    "data": {
+      "rarity": "uncommon",
+      "traits": [],
+      "level": 2,
+      "prerequisites": "Trained in Stealth; you worship the specified patron of liberation",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "hellfire-dispatches",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "hellfire-dispatches",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Hellfire Dispatches",
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=378",
+        "page": 84
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "77BCEEE3-4363-50B4-9DA2-BAEE4115994E",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Secular Enforcer",
+    "slug": "secular-enforcer-hellfire-dispatches",
+    "descr": "**Dedication** [Secular Enforcer Dedication](/feat/secular-enforcer-dedication-hellfire-dispatches)\n\n**Related feats**\n- 2 · [Godless Healing](/feat/godless-healing-hellfire-dispatches-feat-feat-8888)\n- 2 · [Mortal Healing](/feat/mortal-healing-hellfire-dispatches-feat-feat-8889)\n- 7 · [Paragon Battle Medicine](/feat/paragon-battle-medicine-hellfire-dispatches-feat-feat-8890)\n- 8 · [Edict of Mortality](/feat/edict-of-mortality-hellfire-dispatches-feat-feat-8892)\n- 8 · [Unassailable Enforcer](/feat/unassailable-enforcer-hellfire-dispatches-feat-feat-8893)\n- 10 · [No Gods, Only Mortals!](/feat/no-gods-only-mortals-hellfire-dispatches-feat-feat-8894)\n- 10 · [Traces of the Divine](/feat/traces-of-the-divine-hellfire-dispatches-feat-feat-8895)\n- 12 · [Shake Off the Gods](/feat/shake-off-the-gods-hellfire-dispatches-feat-feat-8896)\n- 14 · [Throttle the Divine](/feat/throttle-the-divine-hellfire-dispatches-feat-feat-8897)\n- 16 · [Wrath Against the Divine](/feat/wrath-against-the-divine-hellfire-dispatches-feat-feat-8898)\n- 18 · [Repelling Enforcer](/feat/repelling-enforcer-hellfire-dispatches-feat-feat-8899)\n- 20 · [Mortal Possibility](/feat/mortal-possibility-hellfire-dispatches-feat-feat-8900)",
+    "data": {
+      "rarity": "uncommon",
+      "traits": [],
+      "level": 6,
+      "prerequisites": "member of the specified secular legion",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "hellfire-dispatches",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "hellfire-dispatches",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Hellfire Dispatches",
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=377",
+        "page": 60
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "D58FAF05-21FB-584A-A9ED-BAC2E7DE023C",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Shadow Horselord",
+    "slug": "shadow-horselord-hellfire-dispatches",
+    "descr": "**Access** You’re from the specified country.\n\n**Dedication** [Shadow Horselord Dedication](/feat/shadow-horselord-dedication-hellfire-dispatches)\n\n**Related feats**\n- 4 · [Face Your Fears](/feat/face-your-fears-hellfire-dispatches-feat-feat-8938)\n- 4 · [Repel Darkness](/feat/repel-darkness-hellfire-dispatches-feat-feat-8939)\n- 6 · [Fear No Pain!](/feat/fear-no-pain-hellfire-dispatches-feat-feat-8940)\n- 6 · [Swift Support](/feat/swift-support-hellfire-dispatches-feat-feat-8941)\n- 8 · [Dismounting Strike](/feat/dismounting-strike-hellfire-dispatches-feat-feat-8942)\n- 8 · [Swallow Pain](/feat/swallow-pain-hellfire-dispatches-feat-feat-8943)\n- 10 · [Horselord's Bond](/feat/horselord-s-bond-hellfire-dispatches-feat-feat-8944)\n- 12 · [Shadowpiercing Charge](/feat/shadowpiercing-charge-hellfire-dispatches-feat-feat-8945)\n- 14 · [Defy Chains](/feat/defy-chains-hellfire-dispatches-feat-feat-8946)\n- 16 · [Gallop Across Shadow](/feat/gallop-across-shadow-hellfire-dispatches-feat-feat-8947)",
+    "data": {
+      "rarity": "uncommon",
+      "traits": [],
+      "level": 2,
+      "prerequisites": "Trained in Nature; horse animal companion",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "hellfire-dispatches",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "hellfire-dispatches",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Hellfire Dispatches",
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=381",
+        "page": 120
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "28C4C2C4-4187-5B5C-9A36-D553796D3423",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Undercover Agent",
+    "slug": "undercover-agent-hellfire-dispatches",
+    "descr": "**Access** You're invited by a current member of the Undercover Agents.\n\n**Dedication** [Undercover Agent Dedication](/feat/undercover-agent-dedication-hellfire-dispatches)\n\n**Related feats**\n- 6 · [Make Do](/feat/make-do-hellfire-dispatches-feat-feat-8860)\n- 6 · [Talon's Mark](/feat/talon-s-mark-hellfire-dispatches-feat-feat-8859)\n- 7 · [Fabricated Credentials](/feat/fabricated-credentials-hellfire-dispatches-feat-feat-8861)\n- 8 · [Deceptive Deduction](/feat/deceptive-deduction-hellfire-dispatches-feat-feat-8862)\n- 10 · [Hidden Intentions](/feat/hidden-intentions-hellfire-dispatches-feat-feat-8863)\n- 10 · [Inked Cache](/feat/inked-cache-hellfire-dispatches-feat-feat-8864)\n- 12 · [Feign Innocence](/feat/feign-innocence-hellfire-dispatches-feat-feat-8865)\n- 14 · [Instant Credentials](/feat/instant-credentials-hellfire-dispatches-feat-feat-8866)\n- 18 · [Burn Identity](/feat/burn-identity-hellfire-dispatches-feat-feat-8867)",
+    "data": {
+      "rarity": "uncommon",
+      "traits": [],
+      "level": 4,
+      "prerequisites": "Expert in Deception",
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "hellfire-dispatches",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "hellfire-dispatches",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Hellfire Dispatches",
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=375",
+        "page": 36
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "2C7308F0-D8EA-5D1A-8502-54661AABDDC3",
     "kind": "Archetype",
     "system": "pf2e",
@@ -29,6 +316,41 @@
         "name": "Hellfire Dispatches",
         "url": "https://2e.aonprd.com/Archetypes.aspx?ID=379",
         "page": 96
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "0861D44C-F608-5DC2-B635-11C359A6C4FA",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Vengeance Sister",
+    "slug": "vengeance-sister-hellfire-dispatches",
+    "descr": "**Access** You're from the specified country or a member of the designated sisterhood.\n\n**Dedication** [Vengeance Sister Dedication](/feat/vengeance-sister-dedication-hellfire-dispatches)\n\n**Related feats**\n- 4 · [Eye for Weakness](/feat/eye-for-weakness-hellfire-dispatches-feat-feat-8931)\n- 4 · [Vengeance Stance](/feat/vengeance-stance-hellfire-dispatches)\n- 6 · [Fiendish Brand](/feat/fiendish-brand-hellfire-dispatches-feat-feat-8932)\n- 6 · [Vengeance Strike](/feat/vengeance-strike-hellfire-dispatches-feat-feat-8933)\n- 8 · [Cruel Piercing](/feat/cruel-piercing-hellfire-dispatches-feat-feat-8934)\n- 10 · [Promise of Pain](/feat/promise-of-pain-hellfire-dispatches-feat-feat-8935)\n- 12 · [Wrathful Presence](/feat/wrathful-presence-hellfire-dispatches-feat-feat-8936)",
+    "data": {
+      "rarity": "uncommon",
+      "traits": [],
+      "level": 2,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "hellfire-dispatches",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "hellfire-dispatches",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Hellfire Dispatches",
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=380",
+        "page": 108
       }
     ],
     "modifiers": [],

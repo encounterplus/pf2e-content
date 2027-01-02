@@ -693,6 +693,48 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "58241853-8B84-568E-8510-29A2C4EBA480",
+    "kind": "Trait",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Angel",
+    "slug": "angel",
+    "descr": "Angels are a family of [celestials](/trait/celestial). Effects that single out angels apply to this family.",
+    "data": {
+      "type": "monster",
+      "rarity": "common",
+      "traits": [],
+      "code": "angel",
+      "aonGroups": [
+        "Monster"
+      ],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "aonGroups": [
+        "Monster"
+      ],
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "monster",
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Player Core",
+        "page": 452,
+        "url": "https://2e.aonprd.com/Traits.aspx?ID=530"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "0762F312-28D4-5161-B4D0-B3418C8AAA71",
     "kind": "Trait",
     "system": "pf2e",
@@ -1539,6 +1581,48 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "EF3D9E99-423F-57C3-84DE-2146F384FC45",
+    "kind": "Trait",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Azata",
+    "slug": "azata",
+    "descr": "Azatas are a family of [celestials](/trait/celestial).",
+    "data": {
+      "type": "monster",
+      "rarity": "common",
+      "traits": [],
+      "code": "azata",
+      "aonGroups": [
+        "Monster"
+      ],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "aonGroups": [
+        "Monster"
+      ],
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "monster",
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Player Core",
+        "page": 453,
+        "url": "https://2e.aonprd.com/Traits.aspx?ID=543"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "0B845261-1A9D-5EDE-B633-4B9D57A111EE",
     "kind": "Trait",
     "system": "pf2e",
@@ -2347,6 +2431,49 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "6B141EF5-D008-57AC-82FE-C5D4690B8744",
+    "kind": "Trait",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Celestial",
+    "slug": "celestial",
+    "descr": "A celestial comes from, or is closely tied to, a holy plane. Celestials survive the ordinary environmental effects of the outer planar realms.",
+    "data": {
+      "type": "creature",
+      "rarity": "common",
+      "traits": [],
+      "code": "celestial",
+      "aonGroups": [
+        "Creature Type"
+      ],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "aonGroups": [
+        "Creature Type"
+      ],
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "creature",
+      "creature-type",
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Player Core",
+        "page": 453,
+        "url": "https://2e.aonprd.com/Traits.aspx?ID=551"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "9D1B57C4-D49B-54A5-B0F9-7A762D239716",
     "kind": "Trait",
     "system": "pf2e",
@@ -2787,7 +2914,7 @@
     "systemVersion": "1.2.10",
     "name": "Combination",
     "slug": "combination",
-    "descr": "Combination weapons combine the functionality of melee weapons and ranged weapons in unique or unusual ways. A combination weapon has a ranged form or usage and a melee weapon form or usage. The combination weapons table lists the ranged weapon statistics first and the melee weapon statistics indented beneath, just above the ammunition. Switching between the melee weapon usage and the ranged weapon usage requires an [Interact](/action/interact-player-core) action. However, if your last action was a successful melee Strike against a foe using a combination weapon, you can make a ranged Strike with the combination weapon against that foe without fully switching to the ranged weapon usage, firing the ranged weapon just as you hit with the melee attack. In this case, the combination weapon returns to its melee usage after the ranged weapon Strike.\n\n Since a combination weapon is one weapon with two usages, both usages share any fundamental runes. You can put a property rune on a combination weapon as long as it's appropriate for either of the two usages, but if only one of the usages meets the property rune's requirements, the effects of the property rune only apply for that usage. For instance, a _[vorpal](/item/vorpal-gm-core) axe musket_ only applies the _vorpal_ property rune when you're using it as an axe. Due to their complexity, combination weapons can't have another weapon, such as a [bayonet](/item/bayonet-guns-and-gears-remastered) or [reinforced stock](/item/reinforced-stock-guns-and-gears-remastered), attached to them.",
+    "descr": "Combination weapons combine the functionality of melee weapons and ranged weapons in unique or unusual ways. A combination weapon has a ranged form or usage and a melee weapon form or usage. The combination weapons table lists the ranged weapon statistics first and the melee weapon statistics indented beneath, just above the ammunition. Switching between the melee weapon usage and the ranged weapon usage requires an [Interact](/action/interact-player-core) action. However, if your last action was a successful melee Strike against a foe using a combination weapon, you can make a ranged Strike with the combination weapon against that foe without fully switching to the ranged weapon usage, firing the ranged weapon just as you hit with the melee attack. In this case, the combination weapon returns to its melee usage after the ranged weapon Strike.\n\n Since a combination weapon is one weapon with two usages, both usages share any fundamental runes. You can put a property rune on a combination weapon as long as it's appropriate for either of the two usages, but if only one of the usages meets the property rune's requirements, the effects of the property rune only apply for that usage. For instance, a _[vorpal](/item/vorpal-gm-core) [axe musket](/item/axe-musket-guns-and-gears-remastered)_ only applies the _vorpal_ property rune when you're using it as an axe. Due to their complexity, combination weapons can't have another weapon, such as a [bayonet](/item/bayonet-guns-and-gears-remastered) or [reinforced stock](/item/reinforced-stock-guns-and-gears-remastered), attached to them.",
     "data": {
       "type": "weapon",
       "rarity": "common",
@@ -3584,6 +3711,48 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "E489DF4F-C61F-5296-A7EC-551ED2C4356F",
+    "kind": "Trait",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Daemon",
+    "slug": "daemon",
+    "descr": "Daemons form a distinct family of [fiends](/trait/fiend), separate from demons and devils.",
+    "data": {
+      "type": "monster",
+      "rarity": "common",
+      "traits": [],
+      "code": "daemon",
+      "aonGroups": [
+        "Monster"
+      ],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "aonGroups": [
+        "Monster"
+      ],
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "monster",
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Player Core",
+        "page": 454,
+        "url": "https://2e.aonprd.com/Traits.aspx?ID=568"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "395A7527-B502-54FF-BD3D-DB99EDE792DF",
     "kind": "Trait",
     "system": "pf2e",
@@ -3619,6 +3788,48 @@
         "name": "Player Core",
         "page": 454,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=569"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "FC88C9E2-977B-5888-BA81-47700813C32A",
+    "kind": "Trait",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Darvakka",
+    "slug": "darvakka",
+    "descr": "Darvakkas are [undead](/trait/undead) shaped by entropy, shadow and void energy.",
+    "data": {
+      "type": "monster",
+      "rarity": "common",
+      "traits": [],
+      "code": "darvakka",
+      "aonGroups": [
+        "Monster"
+      ],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "aonGroups": [
+        "Monster"
+      ],
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "monster",
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Monster Core 2",
+        "page": 364,
+        "url": "https://2e.aonprd.com/Traits.aspx?ID=875"
       }
     ],
     "modifiers": [],
@@ -3779,6 +3990,48 @@
         "name": "Treasure Vault (Remastered)",
         "page": 218,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=473"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "7679B48A-BE79-59BF-BCE6-1142012AEBCC",
+    "kind": "Trait",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Demon",
+    "slug": "demon",
+    "descr": "Demons are [fiends](/trait/fiend) associated with sin.",
+    "data": {
+      "type": "monster",
+      "rarity": "common",
+      "traits": [],
+      "code": "demon",
+      "aonGroups": [
+        "Monster"
+      ],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "aonGroups": [
+        "Monster"
+      ],
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "monster",
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Player Core",
+        "page": 455,
+        "url": "https://2e.aonprd.com/Traits.aspx?ID=573"
       }
     ],
     "modifiers": [],
@@ -4427,6 +4680,49 @@
         "name": "Player Core 2",
         "page": 317,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=794"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "D81BEEEC-24BE-588C-A744-06819B795947",
+    "kind": "Trait",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Dream",
+    "slug": "dream",
+    "descr": "Creatures native to the plane of dreams have varied abilities. Those tied to its nightmare realm are almost always unholy and immune to the freezing temperatures of that realm. Neither benefit is universal to dream creatures.",
+    "data": {
+      "type": "creature",
+      "rarity": "common",
+      "traits": [],
+      "code": "dream",
+      "aonGroups": [
+        "Creature Type"
+      ],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "aonGroups": [
+        "Creature Type"
+      ],
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "creature",
+      "creature-type",
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 328,
+        "url": "https://2e.aonprd.com/Traits.aspx?ID=582"
       }
     ],
     "modifiers": [],
@@ -5382,6 +5678,92 @@
         "name": "Monster Core 2",
         "page": 364,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=876"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "E954141E-2CD2-5CD1-B24A-593ECE37E9B0",
+    "kind": "Trait",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Fey",
+    "slug": "fey",
+    "descr": "Fey are creatures originating in the primordial realm of the fey.",
+    "data": {
+      "type": "creature",
+      "rarity": "common",
+      "traits": [],
+      "code": "fey",
+      "aonGroups": [
+        "Creature Type"
+      ],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "aonGroups": [
+        "Creature Type"
+      ],
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "creature",
+      "creature-type",
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Player Core",
+        "page": 456,
+        "url": "https://2e.aonprd.com/Traits.aspx?ID=599"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "C1CE6926-77BB-599E-9556-C550EE567ED9",
+    "kind": "Trait",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Fiend",
+    "slug": "fiend",
+    "descr": "A fiend comes from, or is closely tied to, an unholy plane. Fiends survive the ordinary environmental effects of the outer planar realms.",
+    "data": {
+      "type": "creature",
+      "rarity": "common",
+      "traits": [],
+      "code": "fiend",
+      "aonGroups": [
+        "Creature Type"
+      ],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "aonGroups": [
+        "Creature Type"
+      ],
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "creature",
+      "creature-type",
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Player Core",
+        "page": 456,
+        "url": "https://2e.aonprd.com/Traits.aspx?ID=600"
       }
     ],
     "modifiers": [],
@@ -6507,7 +6889,7 @@
     "systemVersion": "1.2.10",
     "name": "Graveknight",
     "slug": "graveknight",
-    "descr": "Graveknights are [undead](/trait/undead) warriors granted unlife by a cursed suit of armor.",
+    "descr": "[Graveknights](/creature/graveknight-monster-core) are [undead](/trait/undead) warriors granted unlife by a cursed suit of armor.",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -8112,7 +8494,7 @@
     "systemVersion": "1.2.10",
     "name": "Kaiju",
     "slug": "kaiju",
-    "descr": "A massive, rampaging monster with a unique name and legendary reputation.\n\nIncarnate Kaiju",
+    "descr": "A massive, rampaging monster with a unique name and legendary reputation.\n\n[Incarnate Kaiju](/spell/incarnate-kaiju-impossible-magic-spell-spell-2741)",
     "data": {
       "type": "monster",
       "rarity": "common",
@@ -9343,6 +9725,49 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "8434E944-BBD9-52E5-AFF7-C529B01CFFE5",
+    "kind": "Trait",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Monitor",
+    "slug": "monitor",
+    "descr": "Monitors are outsiders tied to the planes of absolute law, the judgment of souls, or primordial chaos. They survive the ordinary environmental effects of the outer planar realms.",
+    "data": {
+      "type": "creature",
+      "rarity": "common",
+      "traits": [],
+      "code": "monitor",
+      "aonGroups": [
+        "Creature Type"
+      ],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "aonGroups": [
+        "Creature Type"
+      ],
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "creature",
+      "creature-type",
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Player Core",
+        "page": 458,
+        "url": "https://2e.aonprd.com/Traits.aspx?ID=655"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "270BE5A3-30EA-5984-AE52-E1B9080C8EBE",
     "kind": "Trait",
     "system": "pf2e",
@@ -9759,6 +10184,51 @@
         "name": "Monster Core 2",
         "page": 365,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=870"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "B93CA420-E53E-5FFF-909A-55121BFEE7EC",
+    "kind": "Trait",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Nagaji",
+    "slug": "nagaji",
+    "descr": "A nagaji is a scaled [humanoid](/trait/humanoid) with a serpentine head. An option with this trait is associated with the nagaji ancestry.",
+    "data": {
+      "type": "monster",
+      "rarity": "common",
+      "traits": [],
+      "code": "nagaji",
+      "aonGroups": [
+        "Monster",
+        "Ancestry"
+      ],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "aonGroups": [
+        "Monster",
+        "Ancestry"
+      ],
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "ancestry",
+      "monster",
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Monster Core 2",
+        "page": 365,
+        "url": "https://2e.aonprd.com/Traits.aspx?ID=881"
       }
     ],
     "modifiers": [],
@@ -10362,6 +10832,48 @@
         "name": "Player Core",
         "page": 282,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=667"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "CB0FFF37-09AD-52CF-A4F9-C5CB06099E85",
+    "kind": "Trait",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Phantom",
+    "slug": "phantom",
+    "descr": "A phantom is a soul that left the procession of souls on the ethereal plane before judgment. Most remember their former lives. Phantoms are not [undead](/trait/undead).",
+    "data": {
+      "type": "monster",
+      "rarity": "common",
+      "traits": [],
+      "code": "phantom",
+      "aonGroups": [
+        "Monster"
+      ],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "aonGroups": [
+        "Monster"
+      ],
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "monster",
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Monster Core",
+        "page": 363,
+        "url": "https://2e.aonprd.com/Traits.aspx?ID=766"
       }
     ],
     "modifiers": [],
@@ -12105,6 +12617,52 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "1CEE246A-C9DE-540A-B81C-3C920472F437",
+    "kind": "Trait",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Shadow",
+    "slug": "shadow",
+    "descr": "Shadow magic draws on shadows or the energy of the plane of shadow.\n\n**Planes** Dim, murky illumination is typical. On the plane of shadow itself, halve the radius of light sources and the areas of spells with the [light](/trait/light) trait. See [Planar Essence Traits](/rule/planar-essence-traits-rules-3020).",
+    "data": {
+      "type": "planar",
+      "rarity": "common",
+      "traits": [],
+      "code": "shadow",
+      "aonGroups": [
+        "Planar"
+      ],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "aonGroups": [
+        "Planar"
+      ],
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "planar",
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Player Core",
+        "page": 460,
+        "url": "https://2e.aonprd.com/Traits.aspx?ID=693"
+      },
+      {
+        "name": "GM Core",
+        "page": 173
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "A4F67598-4464-5892-A577-858ED2CB18FC",
     "kind": "Trait",
     "system": "pf2e",
@@ -12182,6 +12740,47 @@
         "name": "Player Core",
         "page": 283,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=694"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "24B0E5D9-5C4A-5AC7-9552-BEB495824D7F",
+    "kind": "Trait",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Shrieker Humanoid",
+    "slug": "shrieker-humanoid-player-core",
+    "descr": "An ancestry trait for the mandrill-like humanoids represented by the shrieker crew.",
+    "data": {
+      "type": "monster",
+      "rarity": "common",
+      "traits": [],
+      "code": "shrieker-humanoid",
+      "aonGroups": [
+        "Monster"
+      ],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "aonGroups": [
+        "Monster"
+      ],
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "monster",
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Battlecry!",
+        "page": 218
       }
     ],
     "modifiers": [],
@@ -13883,6 +14482,49 @@
         "name": "Player Core",
         "page": 283,
         "url": "https://2e.aonprd.com/Traits.aspx?ID=711"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "5A64B644-07E6-5658-ABAB-5F687FB1BC4C",
+    "kind": "Trait",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Time",
+    "slug": "time",
+    "descr": "Creatures native to the dimension of time do not age and need neither food nor drink to survive, even if they experience supernatural hunger. They survive the ordinary environmental effects of their home dimension.",
+    "data": {
+      "type": "creature",
+      "rarity": "common",
+      "traits": [],
+      "code": "time",
+      "aonGroups": [
+        "Creature Type"
+      ],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "aonGroups": [
+        "Creature Type"
+      ],
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "creature",
+      "creature-type",
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 334,
+        "url": "https://2e.aonprd.com/Traits.aspx?ID=712"
       }
     ],
     "modifiers": [],

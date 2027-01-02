@@ -1143,6 +1143,78 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "6BAFCC1F-C853-5A35-B660-FDD6248F8762",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Avatar",
+    "slug": "avatar-player-core",
+    "descr": "You transform into an avatar of your deity, assuming a Huge battle form. You have hands in this battle form and can take manipulate actions. You can Dismiss this spell. You gain the following statistics and abilities regardless of which deity's battle form you assume:\n\nAC = 25 + your level. Ignore your armor's check penalty and Speed reduction.\n30 temporary Hit Points.\nDarkvision.\nOne or more attacks specific to your deity's battle form, which are the only attacks you can [Strike](/action/strike-player-core) with. You're trained with them. Your attack modifier is +33, and you use the listed damage. Melee attacks are Strength based (for the purposes of the [Enfeebled](/condition/enfeebled-player-core) condition, for example) unless they have the [finesse](/trait/finesse) trait, and all ranged attacks are Dexterity based.\nAthletics modifier of +35, unless your own is higher.\n\nUse the form for your patron, not a free choice. Match the book and position in the spell’s linked source. The labels below identify attacks.\n\n## Player Core\n\n**1. Crossbow** · Speed 50 feet, burrow 30 feet, immune to immobilized; **Ranged** (1 action) crossbow (range increment 120 feet, reload 1), **Damage** 6d10+3 piercing.\n\n**2. Mace** · Speed 70 feet, fly 70 feet; Melee (1 action) mace (reach 15 feet), **Damage** 6d10+6 bludgeoning; **Ranged** (1 action) hellfire (range 120 feet), **Damage** 6d6+3 fire.\n\n**3. Whip** · Speed 30 feet, fly 70 feet; **Melee** (1 action) whip (disarm, finesse, nonlethal, reach 20 feet), **Damage** 6d4+6 slashing; **Ranged** (1 action) savored sting (range 60 feet), **Damage** 6d6+3 poison.\n\n**4. Rapier** · Speed 70 feet, fly 70 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action) rapier (deadly 3d8, reach 15 feet), **Damage** 6d6+6 piercing; **Ranged** (1 action) ale splash (range 120 feet), **Damage** 6d6+3 poison.\n\n**5. Starknife** · Speed 30 feet, fly 70 feet; **Melee** (1 action) starknife (agile, deadly 3d4, finesse, reach 15 feet, silver, thrown 60 feet), **Damage** 6d4+6 piercing; **Ranged** (1 action) moonbeam (range 120 feet, silver), **Damage** 6d6+3 fire.\n\n**6. Longbow** · Speed 70 feet, fly 70 feet, ignore difficult terrain and greater difficult terrain; **Ranged** (1 action) longbow (deadly 3d8, range increment 150 feet), **Damage** 6d8+3 piercing.\n\n**7. Greatsword** · Speed 70 feet, immune to immobilized; **Melee** (1 action) greatsword (versatile P, reach 15 feet), **Damage** 6d12+6 slashing.\n\n**8. Waves** · no land Speed, fly 70 feet, swim 70 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action) waves (reach 15 feet, shove, thrown 20 feet), **Damage** 6d8+6 bludgeoning; **Ranged** (1 action) wind (versatile electricity, range 120 feet), **Damage** 6d6+3 bludgeoning.\n\n**9. Longsword** · Speed 70 feet, fly 70 feet; shield (Hardness 15, can't be damaged); **Melee** (1 action) longsword (versatile P, reach 15 feet), **Damage** 6d8+6 slashing.\n\n**10. Unfettered strike** · Speed 80 feet, fly 80 feet; **Melee** (1 action) unfettered strike (agile, versatile P or S, finesse, reach 15 feet), **Damage** 6d8+6 bludgeoning; **Ranged** (1 action) wind strike (range 60 feet), **Damage** 6d4+6 bludgeoning.\n\n**11. Falchion** · Speed 30 feet, fly 70 feet; **Melee** (1 action) falchion (forceful, reach 15 feet), **Damage** 6d10+6 slashing; **Ranged** (1 action) corrupting waters (range 120 feet), **Damage** 6d6+3 poison.\n\n**12. Raw magic** · Speed 70 feet, fly; **Ranged** (1 action) raw magic (range 120 feet; versatile cold, electricity, or fire), **Damage** 6d6 force.\n\n**13. Shortsword** · Speed 70 feet, fly 70 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action) shortsword (agile, finesse, versatile S, reach 15 feet), **Damage** 6d6+6 piercing; **Ranged** (1 action) poison toss (range 120 feet), **Damage** 6d6+3 poison.\n\n**14. Dagger** · Speed 70 feet, fly 70 feet; **Melee** (1 action) dagger (agile, finesse, reach 15 feet, thrown 40 feet), **Damage** 6d6+6 slashing; **Ranged** (1 action) spiral blast (range 120 feet, damages only undead), **Damage** 6d8+3 vitality.\n\n**15. Jaws** · Speed 50 feet, burrow 30 feet, immune to immobilized; **Melee** (1 action) jaws (reach 15 feet), **Damage** 6d12+6 piercing; **Melee** (1 action) leg (agile, versatile P, reach 15 feet), **Damage** 6d8+6 bludgeoning.\n\n**16. Scimitar** · Speed 30 feet, fly 70 feet; **Melee** (1 action) scimitar (forceful, nonlethal, reach 15 feet), **Damage** 6d6+6 slashing; **Ranged** (1 action) everflame (nonlethal, range 120 feet), **Damage** 6d6+3 fire.\n\n**17. Glaive** · Speed 70 feet, fly 70 feet, ignore difficult terrain and greater difficult terrain; Melee (1 action) glaive (deadly 3d8, nonlethal, reach 20 feet), **Damage** 6d8+6 slashing; **Ranged** (1 action) melody of inner beauty, (nonlethal, range 120 feet), **Damage** 6d6+3 sonic.\n\n**18. Warhammer** · Speed 50 feet, burrow 30 feet, immune to immobilized; shield (Hardness 15, can't be damaged); **Melee** (1 action) warhammer (reach 15 feet, shove), **Damage** 6d8+6 bludgeoning.\n\n**19. Scythe** · Speed 70 feet, fly 70 feet; Melee (1 action) scythe (deadly 3d10, trip, reach 15 feet), **Damage** 6d10+6 slashing; **Ranged** (1 action) pallid plague (range 120 feet), **Damage** 6d6+3 void.\n\n**20. Spiked chain** · Speed 70 feet, fly 70 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action) spiked chain (disarm, trip, reach 15 feet), Damage 6d8+6 slashing; Ranged (1 action) midnight pain (mental, nonlethal, range 120 feet), Damage 6d6+3 mental.\n\n## Tian Xia World Guide\n\n**1. Katana** · Speed 70 feet, fly 70 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action)  katana (deadly 3d8, two-hand d10, reach 15 feet, versatile P), **Damage** 6d8+6 slashing; **Ranged** (1 action) tiger's piercing gaze (range 120 feet, mental), **Damage** 6d6+3 mental\n\n**2. Sweeping leg** · Speed 60, fly 70 feet; **Melee** (1 action) sweeping leg (agile, finesse, reach 15 feet), **Damage** 6d8+6 bludgeoning; **Ranged** (1 action) echo of bells (range 120), **Damage** 6d6+6 sonic\n\n**3. Thousand grasping hands** · Speed 60 feet, fly 60 feet; **Melee** (1 action) thousand grasping hands (deadly d8, reach 15 feet), **Damage** 6d6+6 bludgeoning; **Ranged** (1 action) grudge of the downtrodden (range 120 feet), Damage 6d6+3 mental\n\n**4. Six-part weapon** · Speed 60 feet, swim 120 feet, immune to immobilized; **Melee** (1 action) six-part weapon (agile, deadly 1d10, reach 30 feet, versatile B, P), **Damage** 6d10+5 slashing\n\n**5. Glaive** · Speed 70 feet, fly 70 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action) glaive (deadly d8, reach 20 feet), Damage 6d8+6 slashing; **Ranged** (1 action) chilling revelation (range 120 feet, versatile cold), **Damage** 6d6+3 mental\n\n**6. Flail** · Speed 60 feet, ignore difficult terrain, immune to immobilized; **Melee** (1 action) flail (reach 15 feet), **Damage** 6d8+6 bludgeoning; **Ranged** (1 action) spectral foxfire (range 120 feet), **Damage** 6d6+6 mental\n\n**7. Vengeful naginata** · Speed 60 feet, burrow 40 feet, fly 60 feet; **Melee** (1 action) vengeful naginata (deadly 1d8, reach 20 feet, versatile P), **Damage** 6d8+6 slashing; **Ranged** (1 action) life-draining stare (range 120 feet), **Damage** 6d6 void + caster gains 5 temporary Hit Points\n\n**8. Katana** · Speed 50 feet, fly 50 feet (when mounted); **Melee** (1 action) katana (deadly 3d8, two-hand d10, reach 15 feet, versatile P), **Damage** 6d8+8 slashing; **Ranged** (1 action) longbow (range 120 ft), **Damage** 6d6+3 piercing\n\n**9. Smashing flop** · Speed 30 feet, swim 60 feet, ignore difficult terrain and greater difficult terrain, can breathe underwater; **Melee** (1 action) smashing flop (backswing, reach 15 feet, shove), **Damage** 6d8+6 bludgeoning; **Ranged** (1 action) mighty splash (range 60 feet), **Damage** 4d6+3 bludgeoning plus 1d6 bludgeoning splash damage. The caster is immune to this splash damage.\n\n**10. Walking staff** · Speed 70 feet, fly 70 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action) walking staff (reach 15 feet, two-handed d8), **Damage** 6d4+6 bludgeoning; **Ranged** (1 action) springing jindo bite (range 60 feet), **Damage** 5d6+3 piercing plus 1d6 persistent bleed\n\n**11. Lotus fan** · Speed 50 feet, fly 50 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action) lotus fan (deadly 3d6, finesse, nonlethal, reach 15 feet), **Damage** 6d6+6 slashing; **Ranged** (1 action) cascading twilight curtain (nonlethal, range 120 feet), **Damage** 6d6+3 mental\n\n**12. Destructive warhammer** · Speed 70 feet, fly 70 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action) destructive warhammer (disarm, reach 15 feet, sweep, trip), **Damage** 6d8+6 bludgeoning; **Ranged** (1 action) sufferable storm surge (air, electricity, range 120 feet, water), **Damage** 4d6 bludgeoning plus 1d6 electricity splash damage. The caster is immune to this splash damage.\n\n**13. Bite** · Speed 70 feet, climb 70 feet, immune to frightened; **Melee** (1 action) bite (reach 15 feet), **Damage** 6d8+6 piercing; **Ranged** (1 action) nightmare rat swarm (range 120 feet), Damage 3d6+2 piercing plus 3d6+2 mental\n\n**14. Tail swipe** · Speed 70 feet; **Melee** (1 action) tail swipe (finesse, reach 15 feet), **Damage** 6d8 bludgeoning; **Ranged** (1 action) venom spit (range 30 feet), **Damage** 5d6 poison plus 1d6 persistent poison\n\n**15. Mace** · Speed 50 feet, ignore difficult terrain; **Melee** (1 action) mace (nonlethal, reach 15), **Damage** 6d6 + 6 bludgeoning; Ranged (1 action) acupoint strike (nonlethal, range 120 ft), **Damage** 6d6+3 piercing\n\n**16. Extending cudgel** · Speed 70 feet, fly 60 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action) extending cudgel (backswing, finesse, forceful, reach 30 feet, sweep), **Damage** 6d8+8 bludgeoning\n\n**17. Hidden blade** · Speed 70 feet, immune to immobilized; **Melee** (1 action) hidden blade (agile, reach 15 feet, versatile P), **Damage** 4d6 slashing plus 2d6 persistent bleed; **Ranged** (1 action) bo-shuriken (reach 50 feet, versatile P), **Damage** 6d6+3 slashing\n\n**18. Greatclub** · Speed 50 feet; **Melee** (1 action) greatclub (backswing, reach 15), **Damage** 6d6+8 bludgeoning; **Ranged** (1 action) molten boulder (range 80 feet), **Damage** 3d6+3 bludgeoning and 3d6 fire\n\n## Divine Mysteries\n\n**1. Mantis claw** · Speed 70 feet, climb Speed 50 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action) mantis claw (agile, finesse, reach 15 feet, versatile P), **Damage** 6d8+6 slashing; **Ranged** (1 action) spine volley (range 60 feet), **damage** 6d6+3 piercing.\n\n**2. Macuahuitl** · Speed 70 feet, fly Speed 70 feet, Melee (1 action) macuahuitl (backswing, reach 15 feet, tearing, versatile B), **Damage** 6d6+6 slashing; **Ranged** (1 action) tormenting glance (range 120 feet, visual), **Damage** 6d6+3 mental.\n\n**3. Dark embrace** · Speed 30 feet, fly Speed 70 feet, automatically succeeds at all flat checks to attack a hidden or concealed creature; **Melee** (1 action) dark embrace (grapple, reach 15 feet, versatile B), **Damage** 6d8+6 cold; **Ranged** (1 action) shroud of mystery (nonlethal, range 120 feet), **Damage** 6d6+3 mental\n\n**4. Dagger** · Speed 40 feet, dimensional Speed 60 feet; **Melee** (1 action) dagger (agile, finesse, reach 15 feet, thrown 40 feet, versatile P), **Damage** 6d6+6 piercing, **Ranged** (1 action) portal toss (range 120 feet), **Damage** 6d6+3 bludgeoning.\n\n**5. Claw** · Speed 50 feet, fly Speed 70 feet, **Melee** (1 action) claw (agile, reach 10 feet), **Damage** 6d10+6 slashing; **Ranged** (1 action) destructive breath (range 60 feet), **Damage** 6d6+3 force.\n\n**6. Rapier** · Speed 70 feet, fly Speed 70 feet; **Melee** (1 action) rapier (deadly 3d8, reach 15 feet), **Damage** 6d8+6 piercing, **Ranged** (1 action) call blood (range 120 feet), **Damage** 6d6 persistent bleed damage.\n\n**7. Hair and claws** · Speed 30 feet, fly Speed 70 feet; **Melee** (1 action) hair and claws (agile, finesse, reach 15 feet, versatile B or S), **Damage** 6d6+3 poison; **Ranged** (1 action) dream-borne scream (agile, range 120 feet), **Damage** 6d6+6 mental.\n\n**8. Rapier** · Speed 40 feet, swim Speed 70 feet, immune to immobilized; **Melee** (1 action) rapier (deadly 3d8, disarm, finesse, reach 15 feet), **Damage** 6d6+6 piercing; **Ranged** (1 action) ship’s cannon (range 120 feet), **Damage** 6d6+3 bludgeoning.\n\n**9. Light hammer** · Speed 60 feet, fly Speed 60 feet, immune to immobilized; **Melee** (1 action) light hammer (agile, reach 15 feet,thrown 40 feet), **Damage** 6d6+6 bludgeoning; **Ranged** (1 action) bolt of molten bronze (range 120 feet), **Damage** 6d6+3 fire.\n\n**10. Bloody fangs** · Speed 30 feet, fly Speed 70 feet, echolocation 60 feet; **Melee** (1 action) bloody fangs (reach 15 feet), **Damage** 6d8+6 piercing plus 3d6 persistent bleed.\n\n**11. Polytool** · Speed 70 feet, fly Speed 70 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action) polytool (agile; modular B, P, or S; reach 15 feet), **Damage** 6d6+6 slashing; **Ranged** (1 action) logic blast (range 120 feet), **Damage** 6d6+3 mental.\n\n**12. Shortsword** · Speed 70 feet, fly Speed 70 feet, immune to immobilized; **Melee** (1 action) shortsword (agile, finesse, reach 15 feet, versatile S), **Damage** 6d6+6 piercing; **Ranged** (1 action) fistful of buttons (nonlethal, range 120 feet), **Damage** 6d6+3 bludgeoning.\n\n**13. Burning claws** · Speed 50 feet, fly Speed 70 feet, **Melee** burning claws (agile, reach 10 feet), **Damage** 6d6+6 slashing plus 1d6 persistent fire; **Ranged** column of dragon’s fire (range 120 feet), **Damage** 5d6+3 fire plus 1d6 persistent fire.\n\n**14. Lion shadow jaws** · Speed 70 feet, fly Speed 70 feet; **Melee** (1 action) lion shadow jaws (reach 15 feet), **Damage** 6d8+6 piercing; **Ranged** (1 action) eclipse blast (range 120 feet), 3d6+3 fire plus 3d6+3 cold.\n\n**15. Obliterating touch** · Speed 50 feet, fly Speed 50 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action) obliterating touch (agile, reach 15 feet), **Damage** 6d8+6 force; **Ranged** (1 action) event horizon (range 120 feet), **Damage** 6d6+3 force.\n\n**16. Water knife** · Speed 70 feet, immune to immobilized, _water walk_; **Melee** (1 action) water knife (agile, reach 15 feet, thrown 60 feet, versatile S, water), **Damage** 6d4+6 piercing; **Ranged** (1 action) crushing stillness (range 120 feet), **Damage** 6d6+3 bludgeoning.\n\n**17. Mighty pan** · Speed 60 feet, fly Speed 60 feet; **Melee** (1 action) mighty pan (fatal d8, reach 15 feet), **Damage** 6d6+6 bludgeoning; **Ranged** (1 action) communal impact (range 60 feet), **Damage** 6d6+3 bludgeoning.\n\n**18. Bladed gauntlet** · Speed 60 feet, fly Speed 60 feet; **Melee** (1 action) bladed gauntlet (agile; finesse; free-hand; modular B, P, or S; reach 15 feet), **Damage** 6d4+6 bludgeoning; **Ranged** (1 action) tactical barrage (range 120 feet), **Damage** 5d6 acid, cold, electricity, fire, or sonic plus 6 splash damage of the chosen type.\n\n**19. Proboscis** · Speed 30 feet, fly Speed 70 feet; **Melee** (1 action) proboscis (agile, reach 20 feet), **Damage** 6d6+6 piercing plus 3d6 persistent bleed damage.\n\n**20. Leg** · Speed 70 feet, climb Speed 70 feet, immune to immobilized; **Melee** (1 action) leg (deadly 3d8, finesse, reach 15 feet, versatile P), **Damage** 6d6+6 bludgeoning; **Ranged** (1 action) venom web (range 120 feet), **Damage** 6d6+3 poison.\n\n**21. War flail** · Speed 70 feet, fly Speed 70 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action) war flail (disarm, reach 15 feet, sweep, trip), **Damage** 6d10+6 bludgeoning; **Ranged** (1 action) dreadful thought (range 120 feet), **Damage** 6d6+3 mental.\n\n**22. Fist** · Speed 50 feet, fly Speed 70 feet; **Melee** (1 action) fist (agile, finesse, nonlethal, reach 15 feet), **Damage** 6d6+6 bludgeoning; **Ranged** (1 action) arrow of enlightenment (deadly 3d10, range increment 120 feet), **Damage** 6d6+3 piercing.\n\n**23. Trident of the currents** · Speed 70 feet, _water walk_, immune to immobilized; **Melee** (1 action) trident of the currents (thrown 40 feet, water), **Damage** 6d8+6 cold; **Ranged** (1 action) flood of rats (range 120 feet); **Damage** 5d6+3 piercing plus 1d6 persistent bleed.\n\n**24. Drunken sword** · Speed 70 feet, fly Speed 70 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action) drunken sword (reach 15 feet, sweep), **Damage** 4d6+6 slashing plus 1d6 electricity splash damage; **Ranged** (1 action) storm surge (air, range 120 feet, water), **Damage** 4d6+3 bludgeoning plus 1d6 electricity splash damage. The caster is immune to this splash damage.\n\n**25. Vital strike** · Speed 60 feet; immune to fatigue, _water walk_; vaporsight; **Melee** (1 action) vital strike (forceful, nonlethal, reach 15 feet), **Damage** 6d6+6 bludgeoning; **Ranged** (1 action) geyser (range 120 feet, water), **Damage** 3d6+3 bludgeoning plus 3d6 fire.\n\n**26. Long arm of the law** · Speed 70 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action) long arm of the law (reach 20 feet), **Damage** 6d6+6 bludgeoning; **Ranged** (1 action) star gun (fatal d8, range 240 feet, reload 0), **Damage** 6d6+3 force.\n\n**27. Machete** · Speed 70 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action) machete (deadly 3d8, reach 15 feet, sweep), **Damage** 6d6+6 slashing; **Ranged** (1 action) jaguar pounce (range 60 feet), **Damage** 5d6+3 piercing plus 1d6 persistent bleed.\n\n**28. Lashing chain** · Speed 70 feet, climb Speed 50 feet, swim Speed 50 feet, immune to immobilized; **Melee** (1 action) lashing chain (disarm, reach 20 feet, trip), **Damage** 6d6+6 bludgeoning; **Ranged** (1 action) javelin (range increment 60 feet, thrown); **Damage** 6d6+3 piercing.\n\n**29. Morningstar** · Speed 50 feet, fly Speed 70 feet; shield (15 Hardness, can’t be damaged); **Melee** (1 action) morningstar (reach 15 feet, versatile P), **Damage** 6d8+6 bludgeoning.\n\n**30. Vampire fangs** · Speed 50 feet, fly Speed 70 feet; **Melee** (1 action) vampire fangs (fatal d8, grapple, reach 15 feet, unarmed), **Damage** 6d6+6 piercing; **Ranged** (1 action) swarming bats (fatal d8, range 60 feet), **Damage** 6d6+3 piercing.\n\n**31. Returning light hammer** · Speed 60 feet, burrow Speed 30 feet, immune to immobilized; **Melee** (1 action) _returning light hammer_ (agile, thrown 60 feet), **Damage** 6d6+6 bludgeoning.\n\n**32. Tail blades** · Speed 30 feet, fly Speed 70 feet; **Melee** (1 action) tail blades (agile, finesse, reach 15 feet), **Damage** 6d6+6 slashing; Ranged (1 action) magnanimous smile (nonlethal, range 120 feet, visual), **Damage** 6d8+3 mental.\n\n**33. Crashing wave** · Speed 50 feet, swim Speed 70 feet, ignores difficult and greater difficult terrain in water; **Melee** (1 action) crashing wave (razing, reach 15 feet, shove, water), **Damage** 6d6+6 bludgeoning; **Ranged** (1 action) sudden storm (range 120 feet), **Damage** 5d6+3 slashing plus 6 electricity splash damage. The caster is immune to this splash damage.\n\n**34. Katana** · Speed 70 feet, fly Speed 70 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action) katana (deadly 3d8, reach 15 feet, two-hand d10, versatile P), **Damage** 6d6+6 slashing; **Ranged** (1 action) sunbolt arrow (range 120 feet), **Damage** 6d6+3 fire.\n\n**35. Bladed scarf** · Speed 70 feet, fly Speed 70 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action) bladed scarf (disarm, finesse, reach 15 feet, trip), **Damage** 6d8+6 slashing; **Ranged** (1 action) mirror shards (range 120 feet), **Damage** 6d6+3 piercing.\n\n**36. Jaws** · Speed 50 feet, fly Speed 70 feet; **Melee** (1 action) jaws (agile, reach 15 feet), **Damage** 6d8+6 piercing; **Ranged** (1 action) corrupting pulse (range increment 120 feet); **Damage** 6d6+3 poison.\n\n**37. Longspear** · Speed 70 feet, fly Speed 70 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action) longspear (reach 20 feet), **Damage** 6d8+6 piercing; **Ranged** (1 action) moonbeam (nonlethal, range 120 feet, silver), **Damage** 6d6+3 mental.\n\n**38. Embracing arms** · Speed 70 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action) embracing arms (grapple, reach 15 feet), **Damage** 6d8+6 bludgeoning; **Ranged** (1 action) stunning glare (mental, nonlethal, range 120 feet), **Damage** 6d6+3 mental.\n\n**39. Everyweapon** · Speed 50 feet, fly Speed 70 feet; **Melee** (1 action) everyweapon (fatal d8, versatile P or S, reach 15 feet), **Damage** 6d6+6 bludgeoning; **Ranged** (1 action) everyweapon (fatal d8, range 120 feet, reload 0, versatile P or S), **Damage** 6d6+3 bludgeoning.\n\n**40. Scythe** · Speed 60 feet, fly Speed 60 feet; **Melee** (1 action) scythe (deadly 3d10, reach 15 feet, trip), **Damage** 4d6+6 slashing plus 2d6 persistent bleed; **Ranged** (1 action) deadly accident (range increment 120 feet, versatile P or S); **Damage** 6d6+3 bludgeoning (in the form of a sudden and unexpected fall, toppling objects, collisions, or the like).\n\n## Draconic Codex\n\n**1. Starknife** · Speed 50 feet, fly Speed 50 feet; **Melee** (1 action) starknife (agile, deadly 3d4, finesse, reach 15 feet, silver, thrown 60 feet), **Damage** 6d4+6 piercing; **Ranged** (1 action) wrath of the wyrd (range 60 feet), **Damage** 6d6+3 void\n\n**2. Claw** · Speed 50 feet, fly Speed 70 feet; **Melee** (1 action) claw (agile, reach 10 feet), **Damage** 6d10+6 slashing; **Ranged** (1 action) masonry launch (range 60 feet), **Damage** 6d6+3 bludgeoning\n\n**3. Claw** · Speed 50 feet, fly Speed 70 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action) claw (agile, reach 10 feet), **Damage** 6d10+6 slashing; **Ranged** (1 action) tail spike (range 60 feet), **Damage** 6d6+3 piercing\n\n**4. Touch of nihilism** · Speed 70 feet, fly Speed 50 feet; **Melee** (1 action) touch of nihilism (agile, reach 10 feet), **Damage** 6d10+6 void; **Ranged** (1 action) glimpse of unmaking (range 60 feet), **Damage** 6d6+3 spirit\n\n**5. Song of all triumphs and tragedy** · Speed 60 feet, fly 70 feet, immune to immobilized; **Ranged** (1 action) song of all triumphs and tragedy (range 120 feet), **Damage** 6d10+3 spirit\n\n**6. Claws** · Speed 60 feet; **Melee** (1 action) claws (reach 10 feet), **Damage** 6d10+6 slashing; **Ranged** (1 action) spirit siphon (range 60 feet), **Damage** 6d6+3 spirit\n\n**7. Khakkara** · Speed 70 feet, fly 70 feet; **Melee** (1 action) khakkara (reach 15 feet, shove, two-hand d10, versatile P), **Damage** 6d6+6 bludgeoning; **Ranged** (1 action) arcane blast (range 120 feet), **Damage** 6d6+3 force\n\n## Feybound\n\n**1. Rapier** · Speed 70 feet, fly 70 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action) rapier (deadly 3d8, disarm, finesse, reach 15 feet), **Damage** 6d6+6 piercing; **Ranged** (1 action) shadow bolt (range 120 feet), **Damage** 6d6+3 cold\n\n**2. Branch** · Speed 50 feet, burrow 30 feet, immune to immobilized; **Melee** (1 action) branch (reach 15 feet, shove), **Damage** 6d8+6 bludgeoning; **Ranged** (1 action) thorn volley (range 60 feet, versatile poison), **Damage** 6d4+3 piercing\n\n**3. Stone fist** · Speed 70 feet, fly 70 feet; **Melee** (1 action) stone fist (reach 15 feet), **Damage** 6d6+6 bludgeoning\n\n**4. Laughing light** · Speed 30 feet, fly 70 feet; **Ranged** (1 action) laughing light (range 120 feet, versatile fire or vitality), **Damage** 6d6 force\n\n**5. Staff** · Speed 70 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action) staff (reach 15 feet, two-hand d8), **Damage** 6d4+6 bludgeoning; **Ranged** (1 action) melancholy sob (nonlethal, range 120 feet), **Damage** 6d6+3 sonic\n\n**6. Scythe** · Speed 70 feet, fly 70 feet; **Melee** (1 action) scythe (deadly 3d10, reach 15 feet, trip), **Damage** 6d10+6 slashing; **Ranged** (1 action) cryptic riddle (mental, nonlethal, range 120 feet), **Damage** 6d8+3 mental\n\n**7. Gauntlet** · Speed 70 feet, immune to immobilized; **Melee** (1 action) gauntlet (agile, free-hand, reach 15 feet), **Damage** 6d4+6 bludgeoning; **Ranged** (1 action) seasonal wind (versatile cold or fire, range 120 feet), **Damage** 6d6+3 bludgeoning\n\n**8. Tail** · Speed 50 feet, swim 70 feet, immune to immobilized; **Melee** (1 action) tail (reach 15 feet), **Damage** 6d8+6 bludgeoning; **Ranged** (1 action) briny blast (range 120 feet), **Damage** 6d6+3 bludgeoning\n\n**9. Light mace** · Speed 70 feet, fly 70 feet, ignore difficult terrain and greater difficult terrain; **Melee** (1 action) light mace (agile, finesse, shove), **Damage** 6d4+6 bludgeoning; **Ranged** (1 action) hourglass sandstorm (range 120 feet, versatile void), **Damage** 6d6+3 slashing",
+    "data": {
+      "rank": 10,
+      "rarity": "common",
+      "traits": [
+        "concentrate",
+        "manipulate",
+        "polymorph"
+      ],
+      "cost": "",
+      "cast": "2",
+      "range": "",
+      "targets": "",
+      "requirements": "",
+      "traditions": [
+        "divine"
+      ],
+      "traditionsText": "Divine",
+      "type": "spell",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "polymorph",
+          "slug": "polymorph"
+        }
+      ],
+      "durationText": "1 minute",
+      "duration": 1,
+      "durationType": "time",
+      "durationUnit": "minute"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "concentrate",
+      "manipulate",
+      "player-core",
+      "polymorph",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Player Core",
+        "page": 316,
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=1446"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "1670D7D4-963B-5E9E-ACBC-10336E272474",
     "kind": "Spell",
     "system": "pf2e",
@@ -3547,7 +3619,7 @@
         },
         {
           "label": "shadow",
-          "slug": ""
+          "slug": "shadow"
         }
       ],
       "durationText": "1 minute",
@@ -16959,7 +17031,7 @@
         },
         {
           "label": "shadow",
-          "slug": ""
+          "slug": "shadow"
         },
         {
           "label": "witch",
@@ -22487,6 +22559,72 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "C2894651-B4FB-565C-BB9F-AA20269E961A",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Raise Dead",
+    "slug": "raise-dead-player-core",
+    "descr": "You attempt to call forth the dead creature's soul, requiring the creature's body to be present and relatively intact. The creature must have died within the past 3 days. If the deity who judges the dead has decided that the creature's time has come (at the GM's discretion), or if the creature doesn't wish to return to life, this spell automatically fails, but the cost isn't consumed in the casting.\n\nIf the spell is successful, the creature returns to life with 1 Hit Point, no spells prepared or spell slots available, no points in any pools or any other daily resources, and still with any long-term debilitations of the old body. The time spent in the realm of judgment leaves the target temporarily debilitated, making it [Clumsy 2](/condition/clumsy-player-core), [Drained 2](/condition/drained-player-core), and [Enfeebled 2](/condition/enfeebled-player-core) for 1 week; these conditions can't be removed or reduced by any means until the week has passed. The creature is also permanently changed by its time in the afterlife, such as a slight personality shift, a streak of white in the hair, or a strange new birthmark.\n\n---\n\n**Heightened (7th)** The maximum level of the target increases to 15. The cost increases to the target's level (minimum 1) × 400 gp.\n\n**Heightened (8th)** The maximum level of the target increases to 17. The cost increases to the target's level (minimum 1) × 800 gp.\n\n**Heightened (9th)** The maximum level of the target increases to 19. The cost increases to the target's level (minimum 1) × 1,600 gp.\n\n**Heightened (10th)** The maximum level of the target increases to 21. The cost increases to the target's level (minimum 1) × 3,200 gp.",
+    "data": {
+      "rank": 6,
+      "rarity": "uncommon",
+      "traits": [
+        "concentrate",
+        "healing",
+        "manipulate"
+      ],
+      "cost": "gemstones worth a total value of the target's level (minimum 1) × 200 gp",
+      "cast": "10 minutes",
+      "range": "10 feet",
+      "targets": "1 dead creature of 13th level or lower",
+      "requirements": "",
+      "traditions": [
+        "divine"
+      ],
+      "traditionsText": "Divine",
+      "type": "spell",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "healing",
+          "slug": "healing"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        }
+      ],
+      "durationText": "",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "concentrate",
+      "healing",
+      "manipulate",
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Player Core",
+        "page": 352,
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=1645"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "5D11467E-3F63-5A23-8D4C-638EB828ADBD",
     "kind": "Spell",
     "system": "pf2e",
@@ -24790,7 +24928,7 @@
         },
         {
           "label": "shadow",
-          "slug": ""
+          "slug": "shadow"
         }
       ],
       "durationText": "",
@@ -25757,7 +25895,7 @@
         },
         {
           "label": "shadow",
-          "slug": ""
+          "slug": "shadow"
         }
       ],
       "areaEffectShape": "sphere",
@@ -28374,7 +28512,7 @@
     "systemVersion": "1.2.10",
     "name": "Summon Fey",
     "slug": "summon-fey-player-core",
-    "descr": "You summon a creature that has the fey trait and whose level is –1 to fight for you.\n\n---\n\n**Heightened** As listed in the [summon](/trait/summon) trait.",
+    "descr": "You summon a creature that has the [fey](/trait/fey) trait and whose level is –1 to fight for you.\n\n---\n\n**Heightened** As listed in the [summon](/trait/summon) trait.",
     "data": {
       "rank": 1,
       "rarity": "common",
@@ -28446,7 +28584,7 @@
     "systemVersion": "1.2.10",
     "name": "Summon Fiend",
     "slug": "summon-fiend-player-core",
-    "descr": "You summon a creature that has the fiend trait and whose level is 5 or lower to fight for you. The GM might determine your deity restricts the specific types of fiends you can summon in certain cases. For instance, archdevils typically allow their followers to summon devils, but not other fiends.\n\n---\n\n**Heightened** As listed in the [summon](/trait/summon) trait.",
+    "descr": "You summon a creature that has the [fiend](/trait/fiend) trait and whose level is 5 or lower to fight for you. The GM might determine your deity restricts the specific types of fiends you can summon in certain cases. For instance, archdevils typically allow their followers to summon devils, but not other fiends.\n\n---\n\n**Heightened** As listed in the [summon](/trait/summon) trait.",
     "data": {
       "rank": 5,
       "rarity": "common",
@@ -31501,6 +31639,80 @@
     "sources": [
       {
         "name": "Player Core"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "8FF3FB95-08B0-5302-AC33-FDC73DBF5AFC",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Umbral Journey",
+    "slug": "umbral-journey-player-core",
+    "descr": "You move partially into the plane of shadow, using its warped nature to speed your travels. Each hour, you cover roughly as much ground as you normally would in 3 days. The landmarks are vague and symbolic rather than concrete, leaving you within a mile of your intended destination when you Dismiss the spell or its duration ends.",
+    "data": {
+      "rank": 5,
+      "rarity": "uncommon",
+      "traits": [
+        "concentrate",
+        "manipulate",
+        "shadow",
+        "teleportation"
+      ],
+      "cost": "",
+      "cast": "1 minute",
+      "range": "touch",
+      "targets": "you and up to 10 willing creatures touched",
+      "requirements": "",
+      "traditions": [
+        "arcane",
+        "occult"
+      ],
+      "traditionsText": "Arcane, Occult",
+      "type": "spell",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "shadow",
+          "slug": "shadow"
+        },
+        {
+          "label": "teleportation",
+          "slug": "teleportation"
+        }
+      ],
+      "durationText": "8 hours",
+      "duration": 8,
+      "durationType": "time",
+      "durationUnit": "hour"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "concentrate",
+      "manipulate",
+      "player-core",
+      "remaster",
+      "shadow",
+      "teleportation"
+    ],
+    "sources": [
+      {
+        "name": "Player Core",
+        "page": 364
       }
     ],
     "modifiers": [],

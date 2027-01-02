@@ -933,7 +933,7 @@
     "name": "Ancestry",
     "slug": "ancestry-rules-3286",
     "type": "other",
-    "descr": "An ancestry is the broad family of people that a character belongs to. Ancestry determines a character's starting [Hit Points](/rule/hit-points-rules-2320), languages, [senses](/rule/senses-rules-2405), and [Speed](/rule/speed-rules-2347), and it grants access to ancestry feats. Ancestries can be found in [Chapter 2](/rule/chapter-2-ancestries-backgrounds-rules-2074).",
+    "descr": "An ancestry is the broad family of people that a character belongs to. Ancestry determines a character's starting [Hit Points](/rule/hit-points-rules-2320), [languages](/rule/languages-rules-2095), [senses](/rule/senses-rules-2405), and [Speed](/rule/speed-rules-2347), and it grants access to ancestry feats. Ancestries can be found in [Chapter 2](/rule/chapter-2-ancestries-backgrounds-rules-2074).",
     "data": {
       "type": "other",
       "breadcrumbs": [
@@ -1085,6 +1085,49 @@
         "name": "Player Core",
         "page": 92,
         "url": "https://2e.aonprd.com/Rules.aspx?ID=2111"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "220AF604-C12A-593F-B910-9E330E763697",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Ancestry, Background, Class, or Details",
+    "slug": "ancestry-background-class-or-details-rules-2029",
+    "type": "other",
+    "descr": "Start with an ancestry, background, class or personal detail. Choose a heritage and training that support that concept. Your class defines capabilities; it need not determine the character’s personality, profession or priorities.",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [
+        "Chapter 1: Introduction",
+        "Character Creation",
+        "Step 1: Create a Concept"
+      ],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=2029"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "chapter-1-introduction",
+      "character-creation",
+      "other",
+      "player-core",
+      "remaster",
+      "rule",
+      "step-1-create-a-concept"
+    ],
+    "sources": [
+      {
+        "name": "Player Core",
+        "page": 18,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=2029"
       }
     ],
     "modifiers": [],
@@ -5715,7 +5758,7 @@
     "name": "Death",
     "slug": "death-rules-2329",
     "type": "condition",
-    "descr": "After you die, you can’t act or regain actions, can’t be affected by spells that target creatures (unless they specifically target dead creatures), and for all other purposes, you’re an object. When you die, you’re reduced to 0 Hit Points if you had a different amount, and you can’t be brought above 0 Hit Points as long as you remain dead. Some magic can bring creatures back to life, such as the _resurrect_ ritual or the _raise dead_ spell, though these abilities aren’t without their risks or effects, and rare artifacts and powers can even interfere with them.",
+    "descr": "After you die, you can’t act or regain actions, can’t be affected by spells that target creatures (unless they specifically target dead creatures), and for all other purposes, you’re an object. When you die, you’re reduced to 0 Hit Points if you had a different amount, and you can’t be brought above 0 Hit Points as long as you remain dead. Some magic can bring creatures back to life, such as the [_resurrect_](/ritual/resurrect-player-core) ritual or the [_raise dead_](/spell/raise-dead-player-core) spell, though these abilities aren’t without their risks or effects, and rare artifacts and powers can even interfere with them.",
     "data": {
       "type": "condition",
       "breadcrumbs": [
@@ -10666,7 +10709,7 @@
     "name": "Languages",
     "slug": "languages-rules-2080",
     "type": "other",
-    "descr": "This tells you the languages that members of the ancestry speak at 1st level. If your Intelligence modifier is +1 or higher, you can select more languages from a list given here. More about languages can be found here.",
+    "descr": "This tells you the languages that members of the ancestry speak at 1st level. If your Intelligence modifier is +1 or higher, you can select more languages from a list given here. More about languages can be found [here](/rule/languages-rules-2095).",
     "data": {
       "type": "other",
       "breadcrumbs": [
@@ -10693,6 +10736,45 @@
         "name": "Player Core",
         "page": 41,
         "url": "https://2e.aonprd.com/Rules.aspx?ID=2080"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "23839527-683E-599B-B7DD-4EE1085FDDA9",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Languages",
+    "slug": "languages-rules-2095",
+    "type": "other",
+    "descr": "**Starting languages** Your ancestry lists the languages you know at 1st level. You can normally speak and read them. A positive Intelligence modifier gives you that many additional languages. Choose from your ancestry’s list and those available through your region or ethnicity. Ask the GM before choosing outside these lists.\n\n**Later changes** Adjust the number of languages if your Intelligence changes. [Multilingual](/feat/multilingual-player-core) grants two additional languages. Other abilities can grant access to common or uncommon languages as they specify. Rare and secret languages must be discovered during play.\n\n**Rarity** Common languages are widely spoken. Uncommon ones are more often used by native speakers and specialists. See [Regional Languages](/rule/regional-languages-rules-2070) and [Sign Language](/rule/sign-language-rules-2097).\n\n## Common Languages\n\n| **Language** | **Speakers** |\n| --- | --- |\n| [Common](/language/common) | Humans, dwarves, elves, halflings, and other common ancestries |\n| [Draconic](/language/draconic) | Dragons, reptilian humanoids |\n| [Dwarven](/language/dwarven) | Dwarves |\n| [Elven](/language/elven) | Elves, aiuvarins |\n| [Fey](/language/fey) | Fey, centaurs, plant and fungus creatures |\n| [Gnomish](/language/gnomish) | Gnomes |\n| [Goblin](/language/goblin) | Goblins, hobgoblins, bugbears |\n| [Halfling](/language/halfling) | Halflings |\n| [Jotun](/language/jotun) | Giants, ogres, trolls, ettins, cyclopes |\n| [Orcish](/language/orcish) | Orcs, dromaars |\n| [Sakvroth](/language/sakvroth) | Subterranean civilizations, serpentfolk |\n\n## Uncommon Languages\n\n| Language | Speakers |\n| --- | --- |\n| [Aklo](/language/aklo) | Evil fey, otherworldly monsters |\n| [Chthonian](/language/chthonian) | Demons |\n| [Diabolic](/language/diabolic) | Devils |\n| [Empyrean](/language/empyrean) | Angels and other celestials |\n| [Kholo](/language/kholo) | The hyena-like kholos |\n| [Necril](/language/necril) | Ghouls, intelligent undead |\n| [Petran](/language/petran) | Earth elemental creatures |\n| [Pyric](/language/pyric) | Fire elemental creatures |\n| [Shadowtongue](/language/shadowtongue) | Inhabitants of the plane of shadow and some mortal communities |\n| [Sussuran](/language/sussuran) | Air elemental creatures, flying creatures |\n| [Thalassic](/language/thalassic) | Aquatic creatures, water elemental creatures |\n| [Muan](/language/muan) | Wood elemental creatures |\n| [Talican](/language/talican) | Metal elemental creatures |",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [
+        "Chapter 2: Ancestries & Backgrounds"
+      ],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=2095"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "chapter-2-ancestries-backgrounds",
+      "other",
+      "player-core",
+      "remaster",
+      "rule"
+    ],
+    "sources": [
+      {
+        "name": "Player Core",
+        "page": 89,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=2095"
       }
     ],
     "modifiers": [],
@@ -14101,6 +14183,45 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "97A31A31-721B-510E-B931-33EE12CA043B",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Regional Languages",
+    "slug": "regional-languages-rules-2070",
+    "type": "other",
+    "descr": "Regional languages are uncommon outside their places of origin. A character from a listed region automatically has access to choose its language. This is a choice, not an extra free language. For the region-to-language list, use Player Core, p. 34. The local shared tongue serves as [Common](/language/common).\n\n**Regional choices** [Hallit](/language/hallit), [Kelish](/language/kelish), [Mwangi](/language/mwangi), [Osiriani](/language/osiriani), [Shoanti](/language/shoanti), [Skald](/language/skald), [Tien](/language/tien), [Varisian](/language/varisian), [Vudrani](/language/vudrani).\n\nSee [Languages](/rule/languages-rules-2095) for the number of choices and [regional access](/rule/regional-languages-rules-2096) for GM guidance.",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [
+        "Chapter 1: Introduction"
+      ],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=2070"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "chapter-1-introduction",
+      "other",
+      "player-core",
+      "remaster",
+      "rule"
+    ],
+    "sources": [
+      {
+        "name": "Player Core",
+        "page": 34,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=2070"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "D6B7D853-F39F-5BFD-8828-E81FC67EE242",
     "kind": "Rule",
     "system": "pf2e",
@@ -14178,6 +14299,45 @@
         "name": "Player Core",
         "page": 268,
         "url": "https://2e.aonprd.com/Rules.aspx?ID=2152"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "21E216A6-45B4-5B5A-9292-B1211F858141",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Religion",
+    "slug": "religion-rules-2071",
+    "type": "other",
+    "descr": "Record the character’s faith or philosophy if relevant. A cleric’s choice of deity affects class features. Other characters can follow an individual deity, a pantheon or a philosophy; check the specific requirements of any option that depends on worship.",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [
+        "Chapter 1: Introduction"
+      ],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=2071"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "chapter-1-introduction",
+      "other",
+      "player-core",
+      "remaster",
+      "rule"
+    ],
+    "sources": [
+      {
+        "name": "Player Core",
+        "page": 35,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=2071"
       }
     ],
     "modifiers": [],
@@ -18746,6 +18906,47 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "7789F89A-CCB0-59AA-AC3A-3A3884A33896",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "The Flow of the Game",
+    "slug": "the-flow-of-the-game-rules-1997",
+    "type": "other",
+    "descr": "The GM describes the situation. Players say what their characters do. The GM resolves uncertain results using the applicable checks and describes what changes. Repeat as play shifts between exploration, encounters and downtime.",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [
+        "Chapter 1: Introduction",
+        "What is a Roleplaying Game?"
+      ],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=1997"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "chapter-1-introduction",
+      "other",
+      "player-core",
+      "remaster",
+      "rule",
+      "what-is-a-roleplaying-game"
+    ],
+    "sources": [
+      {
+        "name": "Player Core",
+        "page": 5,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=1997"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "9924FE75-F08C-5FE7-A498-E500F5A0600E",
     "kind": "Rule",
     "system": "pf2e",
@@ -18860,6 +19061,47 @@
         "name": "Player Core",
         "page": 5,
         "url": "https://2e.aonprd.com/Rules.aspx?ID=1998"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "D6BF43CC-5A8C-515C-B0D6-1D7CE8E632D4",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Tools of Play",
+    "slug": "tools-of-play-rules-2001",
+    "type": "other",
+    "descr": "A group needs character sheets, a way to record changes and a set of dice. A grid and tokens can help track positions.\n\n**Dice** The number after d is the number of sides: d4, d6, d8, d10, d12 or d20. The number before d tells you how many to roll. For example, roll four six-sided dice for 4d6.\n\n**Percentile dice (d%)** Roll two d10s, assigning one to tens and the other to units before rolling. Read 00 as 100 for a result from 1 to 100.",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [
+        "Chapter 1: Introduction",
+        "What is a Roleplaying Game?"
+      ],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=2001"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "chapter-1-introduction",
+      "other",
+      "player-core",
+      "remaster",
+      "rule",
+      "what-is-a-roleplaying-game"
+    ],
+    "sources": [
+      {
+        "name": "Player Core",
+        "page": 6,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=2001"
       }
     ],
     "modifiers": [],

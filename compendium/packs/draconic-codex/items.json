@@ -998,6 +998,81 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
+    "id": "5B1E1DDD-78B7-5896-986B-9B2416DA4A18",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Pact of the Agonized Destroyer",
+    "slug": "pact-of-the-agonized-destroyer-draconic-codex-equipment-equipment-4020",
+    "descr": "You accept the lingering influence of the draconic patron specified in the pact. You gain the Scream of Unending Destruction activity. In exchange, the dragon who bound you to this pact is now free from the influences of the specified patron of draconic destruction, losing any boons or abilities that might have been granted if they were a follower of the specified patron of draconic destruction and gaining a +2 item bonus on saving throws against any spells or abilities cast by followers of the specified patron of draconic destruction.",
+    "data": {
+      "level": 18,
+      "rarity": "rare",
+      "traits": [
+        "contract",
+        "invested",
+        "magical"
+      ],
+      "category": "other",
+      "traitLinks": [
+        {
+          "label": "contract",
+          "slug": "contract"
+        },
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "two",
+          "traits": [
+            "auditory",
+            "concentrate",
+            "emotion",
+            "fear",
+            "incapacitation",
+            "mental",
+            "unholy"
+          ],
+          "name": "Scream of Unending Destruction",
+          "text": "**Frequency** once per day; **Effect** Attempt an Intimidation check against the Will DC of each creature in a 30-foot [emanation](/rule/emanation-rules-2387) that you observe and that observes you.\n\n**Critical Success** The target must attempt a Fortitude save against your Intimidation DC. On a critical failure, it dies in an explosion of hellfire that deals 6d6 fire damage to each creature in a 5-foot emanation. On any other result, the creature becomes [frightened](/condition/frightened-player-core) 3 and is [fleeing](/condition/fleeing-player-core) for 1 round. The critical failure effect has the [death](/trait/death) trait.\n\n**Success** The target becomes frightened 3 and takes 4d6 fire damage.\n\n**Failure** The target becomes frightened 2.\n\n**Critical Failure** The target is unaffected.\n\n---\n\n**Oathbreaker’s Calamity** The souls of both parties begin to become consumed by the agony of the specified patron of draconic destruction. At the end of each day, you and your dragon become [doomed](/condition/doomed-player-core) 1 (or increase your doomed values by 1 if you’re already doomed) unless both of you acted in service to the specified patron of draconic destruction that day. If you or your bound dragon die while under this effect, both of you explode in a catastrophe of hellfire and pitch, dealing 16d6 fire damage to all creatures in a 30-foot emanation; this effect has the [divine](/trait/divine) and unholy traits. If the creature who didn’t die also survives this blast, the pact of the agonized destroyer ends.",
+          "effect": "Attempt an Intimidation check against the Will DC of each creature in a 30-foot [emanation](/rule/emanation-rules-2387) that you observe and that observes you.\n\n**Critical Success** The target must attempt a Fortitude save against your Intimidation DC. On a critical failure, it dies in an explosion of hellfire that deals 6d6 fire damage to each creature in a 5-foot emanation. On any other result, the creature becomes [frightened](/condition/frightened-player-core) 3 and is [fleeing](/condition/fleeing-player-core) for 1 round. The critical failure effect has the [death](/trait/death) trait.\n\n**Success** The target becomes frightened 3 and takes 4d6 fire damage.\n\n**Failure** The target becomes frightened 2.\n\n**Critical Failure** The target is unaffected.\n\n---\n\n**Oathbreaker’s Calamity** The souls of both parties begin to become consumed by the agony of the specified patron of draconic destruction. At the end of each day, you and your dragon become [doomed](/condition/doomed-player-core) 1 (or increase your doomed values by 1 if you’re already doomed) unless both of you acted in service to the specified patron of draconic destruction that day. If you or your bound dragon die while under this effect, both of you explode in a catastrophe of hellfire and pitch, dealing 16d6 fire damage to all creatures in a 30-foot emanation; this effect has the [divine](/trait/divine) and unholy traits. If the creature who didn’t die also survives this blast, the pact of the agonized destroyer ends.",
+          "description": "**Frequency** once per day"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "draconic-codex",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "contract",
+      "draconic-codex",
+      "equipment",
+      "invested",
+      "magical",
+      "other",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Draconic Codex",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=4020",
+        "page": 227
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "97FF41D9-3BA8-58F4-85FB-BE366F1341F5",
     "kind": "Item",
     "system": "pf2e",

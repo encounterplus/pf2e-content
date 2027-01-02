@@ -1,5 +1,39 @@
 [
   {
+    "id": "FA252857-F570-5818-926D-B814F4E39D07",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Academy Swordmaster (Temporary Hit Points)",
+    "slug": "effect-academy-swordmaster-temporary-hit-points-battlecry",
+    "descr": "Granted by [Academy Swordmaster](/feat/academy-swordmaster-battlecry)\n\nWhenever you successfully [Strike](/action/strike-player-core) a creature with an [Academy Dueling Sword](/item/academy-dueling-sword-battlecry), you gain 5 temporary Hit Points (or 10 temporary Hit Points on a critical success) that last for 1 round.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "battlecry",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "battlecry",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Battlecry!",
+        "page": 55
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "1BCDF201-8449-5E5A-A2B8-B485276357EA",
     "kind": "StatusEffect",
     "system": "pf2e",
@@ -1089,6 +1123,40 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "9FCFB099-7B8E-5D4C-AA62-DE9945A6E3AD",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Defense of Liberty",
+    "slug": "effect-defense-of-liberty-battlecry",
+    "descr": "Granted by [Talonstrike Blade](/item/talonstrike-blade-battlecry), [Talonstrike Blade (Greater)](/item/talonstrike-blade-greater-battlecry)\n\nYou or your mount gain a +2 circumstance bonus to AC against the triggering attack.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": -1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "battlecry",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "battlecry",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Battlecry!",
+        "page": 131
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "CA1DAC1F-F759-5805-929F-A4EE9CE490FE",
     "kind": "StatusEffect",
     "system": "pf2e",
@@ -2171,6 +2239,74 @@
     "sources": [
       {
         "name": "Battlecry!"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "162F17CE-274A-5D3A-857A-E37A58567BB3",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Lesson of the Broken Wing",
+    "slug": "effect-lesson-of-the-broken-wing-battlecry",
+    "descr": "Granted by [Lesson Of The Broken Wing](/feat/lesson-of-the-broken-wing-battlecry)\n\nYou take a –1 penalty to your AC against that creature's Strikes until the beginning of your next turn, and your student gains a +1 circumstance bonus to their Strikes against the target creature during that time.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "battlecry",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "battlecry",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Battlecry!",
+        "page": 62
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "EB3E216F-3786-54F5-AA3E-53A8301D10BA",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Lesson of the Splintered Aegis",
+    "slug": "effect-lesson-of-the-splintered-aegis-battlecry",
+    "descr": "Granted by [Lesson Of The Splintered Aegis](/feat/lesson-of-the-splintered-aegis-battlecry)\n\nBefore the beginning of your next turn, your student can roll their next Strike or spell attack roll against that same enemy twice and take the better result.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "battlecry",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "battlecry",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Battlecry!",
+        "page": 63
       }
     ],
     "modifiers": [],
@@ -4118,6 +4254,40 @@
     "sources": [
       {
         "name": "Battlecry!"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "9804DCE6-1FE0-54E4-9E08-F25A3ABBE388",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Stance: Duelist's Form",
+    "slug": "stance-duelist-s-form-battlecry",
+    "descr": "Granted by [Duelist's Form](/feat/duelist-s-form-battlecry)\n\nWhile in this stance, you are [Quickened](/condition/quickened-player-core). You can use this extra action only to [Step](/action/step-player-core) or use a single-action activity gained from the [School Duelist](/archetype/school-duelist-battlecry) archetype. If you use your free hand for anything, this stance ends. When this stance ends, you become [fatigued](/condition/fatigued-player-core) until you rest for at least 10 minutes.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": -1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "battlecry",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "battlecry",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Battlecry!",
+        "page": 55
       }
     ],
     "modifiers": [],

@@ -2280,7 +2280,7 @@
         },
         {
           "label": "shadow",
-          "slug": ""
+          "slug": "shadow"
         },
         {
           "label": "stance",
@@ -9827,6 +9827,77 @@
     "sources": [
       {
         "name": "Player Core 2"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "7A8CD6DD-88EF-5632-83A2-F97833410538",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Summon Lesser Servitor",
+    "slug": "summon-lesser-servitor-player-core-2",
+    "descr": "While deities jealously guard their most powerful servants from the summoning spells of those who aren't steeped in the faith, this spell allows you to conjure an inhabitant of the outer planar realms with or without the deity's permission. You summon a common celestial, fiend, or monitor of level –1. You can choose to instead summon a common animal of level –1 that hails from the outer planar realms; you can choose for this animal to gain the celestial and [holy](/trait/holy) traits, the fiend and [unholy](/trait/unholy) traits, or the [monitor](/trait/monitor) trait. It's anathema to summon a servitor if it has a holy or unholy trait that isn't allowed for your deity's sanctification. The GM might determine that your deity restricts specific types of creatures further, making it anathema to summon them as well.\n\n---\n\n**Heightened (2nd)** The creature can be level 1 or lower.\n\n**Heightened (3rd)** The creature can be level 2 or lower.\n\n**Heightened (4th)** The creature can be level 3 or lower.",
+    "data": {
+      "rank": 1,
+      "rarity": "common",
+      "traits": [
+        "concentrate",
+        "manipulate",
+        "summon"
+      ],
+      "cost": "",
+      "cast": "3",
+      "range": "30 feet",
+      "targets": "",
+      "requirements": "",
+      "traditions": [
+        "divine"
+      ],
+      "traditionsText": "Divine",
+      "type": "spell",
+      "castActions": [
+        "three"
+      ],
+      "actions": "three",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "summon",
+          "slug": "summon"
+        }
+      ],
+      "durationText": "sustained up to 1 minute",
+      "duration": 1,
+      "durationType": "time",
+      "durationUnit": "minute"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core-2",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "concentrate",
+      "manipulate",
+      "player-core-2",
+      "remaster",
+      "summon"
+    ],
+    "sources": [
+      {
+        "name": "Player Core 2",
+        "page": 253
       }
     ],
     "modifiers": [],

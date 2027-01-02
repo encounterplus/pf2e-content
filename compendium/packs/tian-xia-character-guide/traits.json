@@ -210,6 +210,48 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
+    "id": "5E7C5FAD-50FC-50BD-A307-9F844E06DCD1",
+    "kind": "Trait",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Yaksha",
+    "slug": "yaksha",
+    "descr": "Yakshas are divine spirits originally from the realm of the [fey](/trait/fey).",
+    "data": {
+      "rarity": "common",
+      "traits": [
+        "yaksha"
+      ],
+      "traitLinks": [
+        {
+          "label": "yaksha",
+          "slug": "yaksha"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "tian-xia-character-guide",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "tian-xia-character-guide",
+      "trait",
+      "yaksha"
+    ],
+    "sources": [
+      {
+        "name": "Tian Xia Character Guide",
+        "url": "https://2e.aonprd.com/Traits.aspx?ID=832",
+        "page": 134
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "A0A6F896-E72A-594D-9E0E-C4CF00FCE3CA",
     "kind": "Trait",
     "system": "pf2e",

@@ -1236,6 +1236,39 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "E59393E4-4683-5FCE-8C78-CAA11A320CCE",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Stormtossed Tengu",
+    "slug": "stormtossed-tengu-player-core-2",
+    "descr": "You gain electricity resistance equal to half your level (minimum 1). You automatically succeed at the flat check to target a [Concealed](/condition/concealed-player-core) creature if that creature is concealed only by rain or fog.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core-2",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "player-core-2",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Player Core 2",
+        "page": 33,
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=358"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "416CEFAB-71D2-51D3-8E23-3DE911FB1468",
     "kind": "Heritage",
     "system": "pf2e",

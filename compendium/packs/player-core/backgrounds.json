@@ -992,6 +992,39 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "40DF8E15-4A70-51D3-8EC6-736C00BE2955",
+    "kind": "Background",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Raised by Belief",
+    "slug": "raised-by-belief-player-core",
+    "descr": "Choose two attribute boosts. One must be to an attribute specified in your deity's **Divine Attribute**, and the other is a free attribute boost.\n\nYou're trained in the deity's listed Divine Skill and gain the [Assurance](/feat/assurance-player-core) feat with that skill. You gain a Lore skill related to your deity.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Player Core",
+        "page": 88,
+        "url": "https://2e.aonprd.com/Backgrounds.aspx?ID=438"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "DFFD5928-A8BC-545F-B8F4-CFBC3DC09D83",
     "kind": "Background",
     "system": "pf2e",

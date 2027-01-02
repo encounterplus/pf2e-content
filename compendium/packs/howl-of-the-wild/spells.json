@@ -1736,6 +1736,74 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "A3F051BF-7B37-5DBF-9FED-0341204BC6C1",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Sacred Beasts",
+    "slug": "sacred-beasts-howl-of-the-wild",
+    "descr": "You call out to the creatures of the wild favored by your deity. You quickly summon your deity's sacred animal (or a small swarm of them if the animal is usually Tiny). If your deity doesn't have a known sacred animal, work with the GM to find a thematic one. The animal or swarm assaults all creatures in the area, dealing 2d6 damage. The damage is either bludgeoning, piercing, or slashing based on the animal that was conjured, as determined by the GM. After their attacks, the animals return to your deity's plane.\n\n---\n\n**Heightened (+1)** The damage increases by 2d6.",
+    "data": {
+      "rank": 1,
+      "rarity": "common",
+      "traits": [
+        "concentrate",
+        "manipulate"
+      ],
+      "cost": "",
+      "cast": "2",
+      "range": "30 feet",
+      "targets": "",
+      "requirements": "You worship a deity.",
+      "area": "5-foot burst",
+      "defense": "basicreflex",
+      "traditions": [
+        "divine",
+        "primal"
+      ],
+      "traditionsText": "Divine, Primal",
+      "type": "spell",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        }
+      ],
+      "areaEffectShape": "sphere",
+      "areaEffectSize": 5,
+      "durationText": "",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "howl-of-the-wild",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "concentrate",
+      "howl-of-the-wild",
+      "manipulate",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Howl of the Wild",
+        "page": 87
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "94362CC5-37C4-527D-B3C1-C823EFA996D0",
     "kind": "Spell",
     "system": "pf2e",

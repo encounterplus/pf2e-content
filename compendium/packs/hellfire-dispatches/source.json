@@ -5,11 +5,13 @@
   "license": "ORC-1.0a",
   "verification": "Printed ORC notice checked on p. 126 (PDF p. 127). All 11 authors are listed in notice order. Proper nouns and derived terms are reserved. No additional material is expressly designated.",
   "counts": {
-    "Archetype": 1,
-    "Creature": 2,
-    "Feat": 17,
-    "Item": 6,
-    "Vehicle": 5
+    "Archetype": 10,
+    "Creature": 14,
+    "Feat": 136,
+    "Item": 7,
+    "Vehicle": 7,
+    "Action": 2,
+    "Rule": 7
   },
   "excludedReservedMaterialRecords": 0
 }

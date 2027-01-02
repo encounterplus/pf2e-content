@@ -1,12 +1,80 @@
 [
   {
+    "id": "D1A12B47-7EFF-50D2-A6C1-C94396F3A1FE",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Aura of Confidence",
+    "slug": "effect-aura-of-confidence-shining-kingdoms",
+    "descr": "Granted by [Aura Of Confidence](/feat/aura-of-confidence-shining-kingdoms)\n\nYou and all allies within 15 feet gain a +2 status bonus to saving throws against mental effects.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": -1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "shining-kingdoms",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "shining-kingdoms"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Shining Kingdoms",
+        "page": 51
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "6D7A156C-3DA5-5878-8025-6161F9484A2C",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Close Contract",
+    "slug": "effect-close-contract-shining-kingdoms",
+    "descr": "Granted by [Close Contract](/feat/close-contract-shining-kingdoms)\n\nYou Dismiss your current course of action and gain 15 temporary Hit Points that last for 1 hour. The number of temporary Hit Points increases by 5 at 12th level and every 2 levels thereafter.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "shining-kingdoms",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "shining-kingdoms"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Shining Kingdoms",
+        "page": 77
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "E9F5F3CC-E485-5BE2-BCB7-4969D60101F7",
     "kind": "StatusEffect",
     "system": "pf2e",
     "systemVersion": "1.2.10",
     "name": "Effect: Crimson Godsblood Serum",
     "slug": "effect-crimson-godsblood-serum-shining-kingdoms",
-    "descr": "Granted by Crimson Godsblood Serum (Lesser), Crimson Godsblood Serum (Moderate), Crimson Godsblood Serum (Greater)\n\nYou gain a status bonus to physical damage rolls.",
+    "descr": "Granted by [Crimson Godsblood Serum (Lesser)](/item/crimson-godsblood-serum-lesser-shining-kingdoms), [Crimson Godsblood Serum (Moderate)](/item/crimson-godsblood-serum-moderate-shining-kingdoms), [Crimson Godsblood Serum (Greater)](/item/crimson-godsblood-serum-greater-shining-kingdoms)\n\nYou gain a status bonus to physical damage rolls.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -26,6 +94,40 @@
     "sources": [
       {
         "name": "Lost Omens: Shining Kingdoms"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "99482256-2617-580A-86BA-9D9618DAB146",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Defender's Grit",
+    "slug": "effect-defender-s-grit-shining-kingdoms",
+    "descr": "Granted by [Defender'S Grit](/feat/defender-s-grit-shining-kingdoms)\n\nIf you start your turn adjacent to your designated ally, you gain a number of temporary Hit Points equal to half your level that lasts until the beginning of your next turn.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "shining-kingdoms",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "shining-kingdoms"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Shining Kingdoms",
+        "page": 172
       }
     ],
     "modifiers": [],
@@ -66,6 +168,40 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "958FA106-4173-5B4D-A8E8-CB193A9560AE",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Even the Odds (Liberty Knight)",
+    "slug": "effect-even-the-odds-liberty-knight-shining-kingdoms",
+    "descr": "Granted by [Even the Odds (Liberty Knight)](/feat/even-the-odds-liberty-knight-shining-kingdoms)\n\nIf your next action is to use [Commitment to Equality](/feat/commitment-to-equality-shining-kingdoms), you roll the Diplomacy check twice and take the higher result. If you succeed, the target also gains 25 temporary Hit Points that last for 1 minute.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "shining-kingdoms",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "shining-kingdoms"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Shining Kingdoms",
+        "page": 51
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "D5B6D40F-C635-5F63-9CEB-63E898C93CD7",
     "kind": "StatusEffect",
     "system": "pf2e",
@@ -92,6 +228,41 @@
     "sources": [
       {
         "name": "Lost Omens: Shining Kingdoms"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "94E510BA-6AD4-5677-919F-998F9962D580",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Guardian Filigree",
+    "slug": "effect-guardian-filigree-shining-kingdoms",
+    "descr": "Granted by [Guardian Filigree](/item/guardian-filigree-shining-kingdoms), [Guardian Filigree (Greater)](/item/guardian-filigree-greater-shining-kingdoms)\n\nYou gain a bonus to Armor Class.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "shining-kingdoms",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "shining-kingdoms"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Shining Kingdoms",
+        "page": 101,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3771"
       }
     ],
     "modifiers": [],
@@ -165,6 +336,40 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "FDCBF825-469D-53C8-839C-D77BF8A1C3AB",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Inspiring Recitation",
+    "slug": "effect-inspiring-recitation-shining-kingdoms",
+    "descr": "Granted by [Inspiring Recitation](/feat/inspiring-recitation-shining-kingdoms)\n\nYou gain a +1 status bonus to one skill of your choice until the beginning of your next turn. You can Sustain this effect for up to 1 minute. If you're an expert in Performance, the bonus increases to +2. If you're a master in Performance, the bonus is +3, and if you're legendary, the bonus is +4.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "shining-kingdoms",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "shining-kingdoms"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Shining Kingdoms",
+        "page": 170
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "637DB923-4FA9-58FE-A96F-77C39B73485D",
     "kind": "StatusEffect",
     "system": "pf2e",
@@ -191,6 +396,108 @@
     "sources": [
       {
         "name": "Lost Omens: Shining Kingdoms"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "AE8D8B1A-B8DF-5444-8544-A2B1BD82D642",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Lead by Example",
+    "slug": "effect-lead-by-example-shining-kingdoms",
+    "descr": "Granted by [Lead By Example](/feat/lead-by-example-shining-kingdoms)\n\nOn a hit, the next ally to target the same creature with a Strike gains a +2 circumstance bonus to their attack roll. On a critical hit, the bonus applies to any allies who act before the start of your next turn.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "shining-kingdoms",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "shining-kingdoms"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Shining Kingdoms",
+        "page": 76
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "31D8CD0E-3DB2-59D0-9AD7-F21073AB5EE8",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Lost in the Crowd",
+    "slug": "effect-lost-in-the-crowd-shining-kingdoms",
+    "descr": "Granted by [Lost In The Crowd](/feat/lost-in-the-crowd-shining-kingdoms)\n\nYou gain a +2 circumstance bonus on your Stealth check when in a crowd of at least 10 creatures or a +4 circumstance bonus when in a crowd of at least 100 creatures.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": -1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "shining-kingdoms",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "shining-kingdoms"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Shining Kingdoms",
+        "page": 170
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "F988D4F8-078A-5A9F-8EB4-0852E1027048",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Nothing Personal",
+    "slug": "effect-nothing-personal-shining-kingdoms",
+    "descr": "Granted by [Nothing Personal](/feat/nothing-personal-shining-kingdoms)\n\nThe first time you Strike your impediment in a round, you deal an extra die of weapon damage. At 14th level, this increases to two extra dice, and at 20th level, this increases to three extra dice.\n\nYou can have only one creature designated as an impediment at a time. If you use Nothing Personal against a creature when you already have a creature designated, the prior creature loses the designation, and the new impediment gains the designation. Otherwise, your designation lasts for 1 hour.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "shining-kingdoms",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "shining-kingdoms"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Shining Kingdoms",
+        "page": 77
       }
     ],
     "modifiers": [],
@@ -257,6 +564,40 @@
     "sources": [
       {
         "name": "Lost Omens: Shining Kingdoms"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "ADD9966A-4AD2-5DAB-A912-C88E7D200FA8",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Soul Oubliette",
+    "slug": "effect-soul-oubliette-shining-kingdoms",
+    "descr": "Granted by [Soul Oubliette](/feat/soul-oubliette-shining-kingdoms)\n\nWhile your splinter of finality contains a trapped soul, you gain fast healing 15.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 24,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "shining-kingdoms",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "shining-kingdoms"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Shining Kingdoms",
+        "page": 125
       }
     ],
     "modifiers": [],

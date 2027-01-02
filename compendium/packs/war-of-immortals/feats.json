@@ -7237,6 +7237,52 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "C842516B-9CF7-56E9-9CDA-AF369858B21B",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Fiend Eternal",
+    "slug": "fiend-eternal-war-of-immortals",
+    "descr": "Through all your machinations and accumulation of power, you have completed your apotheosis and become a true archfiend. You gain the fiend and [unholy](/trait/unholy) traits and are immune to your realm's damage type. You don't age. Your planned realm becomes a complete reality, forming within a section of Hell, the demonic home plane, the plane of shadow, its own fiendish demiplane, or some other planar space of your choosing. If you have the [Seat Of Power](/feat/seat-of-power-war-of-immortals) feat, that seat of power is grafted onto your realm and the [Enter Seat Of Power](/action/enter-seat-of-power-war-of-immortals) activity transports you to any place within your realm; otherwise, you can enter and exit your realm in a similar fashion with a brief ritual that takes 10 minutes (though you can't bring anyone with you).\n\nWhenever you would die, you are instead reduced to 0 Hit Points, become [Unconscious](/condition/unconscious-player-core), and are immediately transported to your seat of power within your realm. After 1 hour (or 1 round if you have the Seat of Power feat), you regain 5 Hit Points and reawaken. You can't leave your realm until you're fully healed or 1 week passes (whichever comes first).\n\nIn addition, you gain a small group of fiendish followers who reside in your realm. They never leave your realm (though one might occasionally come to your aid if you have the [Marshall Fiendish Forces](/feat/marshall-fiendish-forces-war-of-immortals) feat), but they constantly spy on the mortal world to keep you informed. You are telepathically linked to these followers and can choose to speak with the group, or a specific fiend, as a three-action activity that has the [concentrate](/trait/concentrate) trait. In doing so, you can avail yourself of the fiends' surveillance to learn about the world or current events. You can either [Recall Knowledge](/action/recall-knowledge-player-core) on any topic or [Gather Information](/action/gather-information-player-core). If you critically fail to do either, you get a failure instead.",
+    "data": {
+      "level": 20,
+      "rarity": "common",
+      "traits": [
+        "mythic"
+      ],
+      "prerequisites": "Archfiend Dedication",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "Through all your machinations and accumulation of power, you have completed your apotheosis and become a true archfiend. You gain the fiend and unholy traits and are immune to your realm's damage type. You don't age. Your planned realm becomes a complete reality, forming within a section of Hell, the demonic home plane, the plane of shadow, its own fiendish demiplane, or some other planar space of your choosing. If you have the Seat Of Power feat, that seat of power is grafted onto your realm and the Enter Seat Of Power activity transports you to any place within your realm; otherwise, you can enter and exit your realm in a similar fashion with a brief ritual that takes 10 minutes (though you can't bring anyone with you).\n\nWhenever you would die, you are instead reduced to 0 Hit Points, become Unconscious, and are immediately transported to your seat of power within your realm. After 1 hour (or 1 round if you have the Seat of Power feat), you regain 5 Hit Points and reawaken. You can't leave your realm until you're fully healed or 1 week passes (whichever comes first).\n\nIn addition, you gain a small group of fiendish followers who reside in your realm. They never leave your realm (though one might occasionally come to your aid if you have the Marshall Fiendish Forces feat), but they constantly spy on the mortal world to keep you informed. You are telepathically linked to these followers and can choose to speak with the group, or a specific fiend, as a three-action activity that has the concentrate trait. In doing so, you can avail yourself of the fiends' surveillance to learn about the world or current events. You can either Recall Knowledge on any topic or Gather Information. If you critically fail to do either, you get a failure instead.",
+      "traitLinks": [
+        {
+          "label": "mythic",
+          "slug": "mythic"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "war-of-immortals",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "mythic",
+      "remaster",
+      "war-of-immortals"
+    ],
+    "sources": [
+      {
+        "name": "War of Immortals",
+        "page": 113
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "2E5E53E0-CCC0-55A7-A987-EE27CF531914",
     "kind": "Feat",
     "system": "pf2e",
@@ -10453,6 +10499,52 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "89DA42C4-11B7-5D2C-8FDE-5890C7D792B6",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Living Epic",
+    "slug": "living-epic-war-of-immortals",
+    "descr": "You are a living legend, a being who cannot be claimed by death, as death has already passed you. You are beyond whatever they wish to make you. When you would be killed, you instead disappear. You reappear anywhere where your name is spoken in the next week. Your name must be said in the context of recounting one of your exploits, including your death. If the person speaking your name is a close ally (such as another PC), you return to life with only 1 Hit Point. However, if a stranger speaks your name, you return to life with full Hit Points and you gain a +1 status bonus to attack rolls, Perception, saving throws, and skill checks for 1 week.\n\nEffect: Living Epic\n\nIf no one speaks your name within a week of your death, your soul enters the procession of souls to judgment, and you can be brought back to life using other means.",
+    "data": {
+      "level": 20,
+      "rarity": "common",
+      "traits": [
+        "mythic"
+      ],
+      "prerequisites": "Eternal Legend Dedication",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "You are a living legend, a being who cannot be claimed by death, as death has already passed you. You are beyond whatever they wish to make you. When you would be killed, you instead disappear. You reappear anywhere where your name is spoken in the next week. Your name must be said in the context of recounting one of your exploits, including your death. If the person speaking your name is a close ally (such as another PC), you return to life with only 1 Hit Point. However, if a stranger speaks your name, you return to life with full Hit Points and you gain a +1 status bonus to attack rolls, Perception, saving throws, and skill checks for 1 week.\n\nEffect: Living Epic\n\nIf no one speaks your name within a week of your death, your soul enters the procession of souls to judgment, and you can be brought back to life using other means.",
+      "traitLinks": [
+        {
+          "label": "mythic",
+          "slug": "mythic"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "war-of-immortals",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "mythic",
+      "remaster",
+      "war-of-immortals"
+    ],
+    "sources": [
+      {
+        "name": "War of Immortals",
+        "page": 129
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "4450CBE0-703B-5B17-9B93-3D005F805B41",
     "kind": "Feat",
     "system": "pf2e",
@@ -10552,6 +10644,52 @@
       {
         "name": "War of Immortals",
         "page": 125
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "F4231890-C7F0-5111-A963-54D748E8166E",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Lurker in Devouring Dark",
+    "slug": "lurker-in-devouring-dark-war-of-immortals",
+    "descr": "**Apparition Skills** Ocean Lore, Sailing Lore\n\n**Apparition Spells**\n\n**Cantrip** [Caustic Blast](/spell/caustic-blast-player-core)\n\n**1st** [Grim Tendrils](/spell/grim-tendrils-player-core)\n\n**2nd** [Acid Grip](/spell/acid-grip-player-core)\n\n**3rd** [Aqueous Orb](/spell/aqueous-orb-player-core)\n\n**4th** [Grasp Of The Deep](/spell/grasp-of-the-deep-rage-of-elements)\n\n**5th** [Wall Of Ice](/spell/wall-of-ice-player-core)\n\n**6th** [Frost Pillar](/spell/frost-pillar-rage-of-elements)\n\n**7th** [Hungry Depths](/spell/hungry-depths-rage-of-elements)\n\n**8th** [Arctic Rift](/spell/arctic-rift-player-core)\n\n**9th** [Implosion](/spell/implosion-player-core)\n\n**Vessel Spell** [Devouring Dark Form](/spell/devouring-dark-form-war-of-immortals)\n\n**Avatar** *Tentacles from the Dark* Speed 70 feet, swim Speed 70 feet\n\n**Melee** 1 grasping tentacles (reach 30 feet), **Damage** 6d10+6 bludgeoning plus Grab",
+    "data": {
+      "level": 1,
+      "rarity": "common",
+      "traits": [
+        "animist"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Apparition Skills** Ocean Lore, Sailing Lore\n\n**Apparition Spells**\n\n**Cantrip** Caustic Blast\n\n**1st** Grim Tendrils\n\n**2nd** Acid Grip\n\n**3rd** Aqueous Orb\n\n**4th** Grasp Of The Deep\n\n**5th** Wall Of Ice\n\n**6th** Frost Pillar\n\n**7th** Hungry Depths\n\n**8th** Arctic Rift\n\n**9th** Implosion\n\n**Vessel Spell** Devouring Dark Form\n\n**Avatar** *Tentacles from the Dark* Speed 70 feet, swim Speed 70 feet\n\n**Melee** 1 grasping tentacles (reach 30 feet), **Damage** 6d10+6 bludgeoning plus Grab",
+      "traitLinks": [
+        {
+          "label": "animist",
+          "slug": "animist"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "war-of-immortals",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "animist",
+      "remaster",
+      "war-of-immortals"
+    ],
+    "sources": [
+      {
+        "name": "War of Immortals",
+        "page": 19
       }
     ],
     "modifiers": [],
@@ -10896,7 +11034,7 @@
     "systemVersion": "1.2.10",
     "name": "Medium",
     "slug": "medium-war-of-immortals",
-    "descr": "You are particularly good at acting as a conduit for spiritual energy and tend to associate more freely with a wide array of apparitions, though you tend not to form the deep bond with a single apparition that other animists often develop.\n\n**Invocation of Unity (1st):** The lines between your body and your apparition are blurry. You gain the [Relinquish Control](/feat/relinquish-control-war-of-immortals) feat.\n\n**Dual Invocation (9th):** You can build powerful bonds with multiple apparitions. You can select two of your attuned apparitions to be your primary apparitions. If you have the [Supreme Incarnation](/feat/supreme-incarnation-war-of-immortals) class feature, you choose which apparition's avatar form you manifest each time you cast the Avatar spell. The number of Focus Points in your focus pool is equal to the number of focus spells you have or the number of primary apparitions you are attuned to, whichever is higher (maximum 3).\n\n**Invocation of Synchronization (17th):** The line between your intentions and those of the apparition possessing you blurs, leaving you better able to support each other in the throes of combat. While you have Relinquished Control to an apparition, you gain the following additional benefits:\n\nOnce per round, you can attempt a Recall Knowledge check as a free action.All Strikes you make with a weapon or unarmed attack deal an additional 2 points of spirit damage.You gain resistance equal to half your level against all physical damage, but have weakness equal to your level to spirit damage.",
+    "descr": "You are particularly good at acting as a conduit for spiritual energy and tend to associate more freely with a wide array of apparitions, though you tend not to form the deep bond with a single apparition that other animists often develop.\n\n**Invocation of Unity (1st):** The lines between your body and your apparition are blurry. You gain the [Relinquish Control](/feat/relinquish-control-war-of-immortals) feat.\n\n**Dual Invocation (9th):** You can build powerful bonds with multiple apparitions. You can select two of your attuned apparitions to be your primary apparitions. If you have the [Supreme Incarnation](/feat/supreme-incarnation-war-of-immortals) class feature, you choose which apparition's avatar form you manifest each time you cast the [Avatar](/spell/avatar-player-core) spell. The number of Focus Points in your focus pool is equal to the number of focus spells you have or the number of primary apparitions you are attuned to, whichever is higher (maximum 3).\n\n**Invocation of Synchronization (17th):** The line between your intentions and those of the apparition possessing you blurs, leaving you better able to support each other in the throes of combat. While you have Relinquished Control to an apparition, you gain the following additional benefits:\n\nOnce per round, you can attempt a Recall Knowledge check as a free action.All Strikes you make with a weapon or unarmed attack deal an additional 2 points of spirit damage.You gain resistance equal to half your level against all physical damage, but have weakness equal to your level to spirit damage.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -12371,6 +12509,52 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "BBAF9349-3085-5EB9-883F-5EB2796291DF",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Once and Future",
+    "slug": "once-and-future-war-of-immortals",
+    "descr": "Though foul treachery might lay you low or dark magic still your heart, when the people cry out for you in desperate need, you shall rise to protect them. You can't die except due to old age as long as one of your knights is alive and within 30 feet; if your dying or [doomed](/condition/doomed-player-core) condition would increase to a high enough value to kill you, it doesn't increase, and any effect that would instantly kill you instead just reduces you to 0 Hit Points. The first time each year you would die for any reason other than old age, you instead return to life and consciousness with a number of Hit Points equal to twice your level and gain a Mythic Point. If you ever truly die and aren't returned to life within 1 year, you're reborn as a child into a new mortal body somewhere in the world where stories of your accomplishments are still told. You don't complete your journey along the procession of souls to judgment until all mortal memory of you has vanished.",
+    "data": {
+      "level": 20,
+      "rarity": "common",
+      "traits": [
+        "mythic"
+      ],
+      "prerequisites": "Prophesied Monarch Dedication",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "Though foul treachery might lay you low or dark magic still your heart, when the people cry out for you in desperate need, you shall rise to protect them. You can't die except due to old age as long as one of your knights is alive and within 30 feet; if your dying or doomed condition would increase to a high enough value to kill you, it doesn't increase, and any effect that would instantly kill you instead just reduces you to 0 Hit Points. The first time each year you would die for any reason other than old age, you instead return to life and consciousness with a number of Hit Points equal to twice your level and gain a Mythic Point. If you ever truly die and aren't returned to life within 1 year, you're reborn as a child into a new mortal body somewhere in the world where stories of your accomplishments are still told. You don't complete your journey along the procession of souls to judgment until all mortal memory of you has vanished.",
+      "traitLinks": [
+        {
+          "label": "mythic",
+          "slug": "mythic"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "war-of-immortals",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "mythic",
+      "remaster",
+      "war-of-immortals"
+    ],
+    "sources": [
+      {
+        "name": "War of Immortals",
+        "page": 137
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "1FC2495A-7E3A-5F2E-A15E-30A7CFC02B8D",
     "kind": "Feat",
     "system": "pf2e",
@@ -12410,6 +12594,52 @@
       {
         "name": "War of Immortals",
         "page": 108
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "D8A4D6D3-3914-5210-BB47-1B7163633632",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "One Life, Two Vessels",
+    "slug": "one-life-two-vessels-war-of-immortals",
+    "descr": "The minds of you and your companion are so intertwined that, so long as one of you lives, the other continues to exist in the living one's mind. If your united companion ever dies or is destroyed and it is within 30 feet of you, its consciousness is drawn into your mind, where it can communicate with you normally and remains there until your next daily preparations. During your next daily preparations, you can call upon your union to restore your companion to life again in a ritual that takes 1 hour. Your restored united companion returns whole-bodied, at their maximum Hit Point total, and cured of any afflictions that may have been afflicting it when it died.\n\nIf you would ever die or be destroyed and you are within 30 feet of your united companion, you consciousness flows into your companion for 3 days. During this time, you can [perform](/action/perform-player-core) actions as if you are your united companion using its abilities and characteristics for any actions you perform. After spending 3 days in this state, you are returned to life with a number of Hit Points equal to twice your level and regain a Mythic Point.\n\nIf you or your united companion die while sharing your body with the other's consciousness, you truly die, but if you are not returned to life within 1 year, you are both reincarnated as children (or in a similarly immature state) in a location near where you first became companions. Neither you nor your companion complete your journeys along the procession of souls to judgment, nor do you possess any knowledge of the other's reincarnated form. However, you both feel an inkling of your former connection, should you ever meet. If either of you are killed before you are together again as companions, the cycle of reincarnation is broken, and you can both die as normal.",
+    "data": {
+      "level": 20,
+      "rarity": "common",
+      "traits": [
+        "mythic"
+      ],
+      "prerequisites": "Beast Lord Dedication",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "The minds of you and your companion are so intertwined that, so long as one of you lives, the other continues to exist in the living one's mind. If your united companion ever dies or is destroyed and it is within 30 feet of you, its consciousness is drawn into your mind, where it can communicate with you normally and remains there until your next daily preparations. During your next daily preparations, you can call upon your union to restore your companion to life again in a ritual that takes 1 hour. Your restored united companion returns whole-bodied, at their maximum Hit Point total, and cured of any afflictions that may have been afflicting it when it died.\n\nIf you would ever die or be destroyed and you are within 30 feet of your united companion, you consciousness flows into your companion for 3 days. During this time, you can perform actions as if you are your united companion using its abilities and characteristics for any actions you perform. After spending 3 days in this state, you are returned to life with a number of Hit Points equal to twice your level and regain a Mythic Point.\n\nIf you or your united companion die while sharing your body with the other's consciousness, you truly die, but if you are not returned to life within 1 year, you are both reincarnated as children (or in a similarly immature state) in a location near where you first became companions. Neither you nor your companion complete your journeys along the procession of souls to judgment, nor do you possess any knowledge of the other's reincarnated form. However, you both feel an inkling of your former connection, should you ever meet. If either of you are killed before you are together again as companions, the cycle of reincarnation is broken, and you can both die as normal.",
+      "traitLinks": [
+        {
+          "label": "mythic",
+          "slug": "mythic"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "war-of-immortals",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "mythic",
+      "remaster",
+      "war-of-immortals"
+    ],
+    "sources": [
+      {
+        "name": "War of Immortals",
+        "page": 121
       }
     ],
     "modifiers": [],
@@ -17186,7 +17416,7 @@
     "systemVersion": "1.2.10",
     "name": "Supreme Incarnation",
     "slug": "supreme-incarnation-war-of-immortals",
-    "descr": "You become a nexus between the mortal and spiritual realms through which your apparition can embody its full might. You gain a 10th-rank apparition spell slot. In addition to heightened versions of your apparition spells, you can use this slot to cast Avatar. When you cast *avatar* in this way, you do not become an avatar of a deity; rather, your primary attuned apparition incarnates itself using your body, transforming you into the avatar described in your primary attuned apparition's entry.",
+    "descr": "You become a nexus between the mortal and spiritual realms through which your apparition can embody its full might. You gain a 10th-rank apparition spell slot. In addition to heightened versions of your apparition spells, you can use this slot to cast [Avatar](/spell/avatar-player-core). When you cast *avatar* in this way, you do not become an avatar of a deity; rather, your primary attuned apparition incarnates itself using your body, transforming you into the avatar described in your primary attuned apparition's entry.",
     "data": {
       "level": 19,
       "rarity": "common",

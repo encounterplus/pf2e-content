@@ -1220,6 +1220,85 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "E5181E7E-396B-595C-B9AC-F53CC5053DF0",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Hero's Axes",
+    "slug": "hero-s-axes-rival-academies",
+    "descr": "The tale you tell and the number of actions you spend determine the effect.\n\n**1 action** The target gains a +1 status bonus to attack rolls for the spell's duration.\n\n**2 actions** For the spell's duration, when the target is damaged by a creature's attack, the target gains a +2 circumstance bonus to damage against that creature for 1 round.\n\n[Spell Effect: Hero's Axes](/condition/spell-effect-hero-s-axes-rival-academies)",
+    "data": {
+      "rank": 2,
+      "rarity": "uncommon",
+      "traits": [
+        "auditory",
+        "concentrate",
+        "linguistic",
+        "manipulate"
+      ],
+      "cost": "",
+      "cast": "1 or 2",
+      "range": "30 feet",
+      "targets": "1 creature",
+      "requirements": "",
+      "traditions": [
+        "arcane",
+        "occult"
+      ],
+      "traditionsText": "Arcane, Occult",
+      "type": "spell",
+      "castActions": [
+        "one",
+        "two"
+      ],
+      "traitLinks": [
+        {
+          "label": "auditory",
+          "slug": "auditory"
+        },
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "linguistic",
+          "slug": "linguistic"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        }
+      ],
+      "durationText": "1 minute",
+      "duration": 1,
+      "durationType": "time",
+      "durationUnit": "minute"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "auditory",
+      "concentrate",
+      "linguistic",
+      "manipulate",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 71,
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2308"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "447F70D0-1C7B-5050-9323-6B6ECD4643C2",
     "kind": "Spell",
     "system": "pf2e",
@@ -1750,6 +1829,102 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "3A0BF3E8-B3AF-5D63-888B-46000FA5A78F",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Petrifying Circle",
+    "slug": "petrifying-circle-rival-academies",
+    "descr": "When you Cast this Spell, every square adjacent to the target becomes difficult terrain from the sudden eruption of plant life for 1 minute. The target also attempts a Fortitude save.\n\n---\n\n**Critical Success** The target is unaffected.\n\n**Success** The target is [Clumsy 1](/condition/clumsy-player-core) as their feet are bound within stone. This condition lasts until they move from their current position.\n\n**Failure** The target is Clumsy 2 and [Immobilized](/condition/immobilized-player-core) as their legs are encased in rock. The clumsy condition lasts until they move from their current position, and they can [Escape](/action/escape-player-core) from being immobilized with a check against your spell DC.\n\n**Critical Failure** The target is clumsy 2 and [Restrained](/condition/restrained-player-core) as nearly their entire body is covered in basalt. The clumsy condition lasts until they move from their current position, and they can Escape from being restrained with a successful check against your spell DC.",
+    "data": {
+      "rank": 4,
+      "rarity": "uncommon",
+      "traits": [
+        "auditory",
+        "concentrate",
+        "earth",
+        "linguistic",
+        "manipulate",
+        "plant",
+        "wood"
+      ],
+      "cost": "",
+      "cast": "2",
+      "range": "30 feet",
+      "targets": "1 creature",
+      "requirements": "",
+      "defense": "fortitude",
+      "traditions": [
+        "arcane",
+        "primal"
+      ],
+      "traditionsText": "Arcane, Primal",
+      "type": "spell",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "auditory",
+          "slug": "auditory"
+        },
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "earth",
+          "slug": "earth"
+        },
+        {
+          "label": "linguistic",
+          "slug": "linguistic"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "plant",
+          "slug": "plant"
+        },
+        {
+          "label": "wood",
+          "slug": "wood"
+        }
+      ],
+      "durationText": "varies",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "auditory",
+      "concentrate",
+      "earth",
+      "linguistic",
+      "manipulate",
+      "plant",
+      "remaster",
+      "rival-academies",
+      "wood"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 71,
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2310"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "EC340E20-DB7C-5199-B896-C6B96B3EAB2B",
     "kind": "Spell",
     "system": "pf2e",
@@ -2113,6 +2288,88 @@
     "sources": [
       {
         "name": "Lost Omens: Rival Academies"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "024E549B-2511-57F5-844B-9307B58B8DE4",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Shared Harvest",
+    "slug": "shared-harvest-rival-academies",
+    "descr": "The tale you tell and the number of actions you spend determine the effect.\n\n**1 action** One willing target you can touch gains 10 temporary Hit Points that last 1 minute.\n\n**2 actions** Two willing targets within 20 feet each gain 10 temporary Hit Points that last 1 minute.\n\n**3 actions** All creatures within a 10-foot emanation are affected by the tale. Choose one creature in the emanation to take 2d8 mental damage (basic Will save), while each other creature in the emanation gains 5 temporary Hit Points that last 1 minute.\n\n---\n\n**Heightened (+1)** The temporary Hit Points increase by 3 and the mental damage for the 3-action version increases by 1d8.\n\n[Spell Effect: Shared Harvest](/condition/spell-effect-shared-harvest-rival-academies)",
+    "data": {
+      "rank": 3,
+      "rarity": "uncommon",
+      "traits": [
+        "auditory",
+        "concentrate",
+        "linguistic",
+        "manipulate"
+      ],
+      "cost": "",
+      "cast": "1 to 3",
+      "range": "varies",
+      "targets": "1 or more creatures",
+      "requirements": "",
+      "area": "10-foot emanation",
+      "defense": "basicwill",
+      "traditions": [
+        "arcane",
+        "primal"
+      ],
+      "traditionsText": "Arcane, Primal",
+      "type": "spell",
+      "castActions": [
+        "one",
+        "two",
+        "three"
+      ],
+      "traitLinks": [
+        {
+          "label": "auditory",
+          "slug": "auditory"
+        },
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "linguistic",
+          "slug": "linguistic"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        }
+      ],
+      "areaEffectShape": "sphere",
+      "areaEffectSize": 10,
+      "durationText": "",
+      "durationUnit": "round"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "auditory",
+      "concentrate",
+      "linguistic",
+      "manipulate",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 70,
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2307"
       }
     ],
     "modifiers": [],
@@ -2862,6 +3119,92 @@
     "sources": [
       {
         "name": "Lost Omens: Rival Academies"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "7178D3AB-2C6E-5134-B22D-50BC7721CBCE",
+    "kind": "Spell",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Water Guardian's Defense",
+    "slug": "water-guardian-s-defense-rival-academies",
+    "descr": "When you Cast this Spell, a watery replica of the eidolon the water guardian appears in front of each of the targets, granting them a +1 circumstance bonus to AC and fire resistance 5.\n\n[Spell Effect: Water Guardian's Defense](/condition/spell-effect-water-guardian-s-defense-rival-academies)\n\nWhile the replica persists, a target can use the [Shield Block](/action/shield-block-monster-core) reaction with the replica. The replica has Hardness 15 (or Hardness 20 against fire damage). They can use this reaction to reduce damage from any spell or magical effect, even if it doesn't deal physical damage. After a target uses Shield Block, the replica dissipates. The spell ends when you no longer Sustain it or if all three replicas have dissipated, whichever happens first.",
+    "data": {
+      "rank": 5,
+      "rarity": "uncommon",
+      "traits": [
+        "auditory",
+        "concentrate",
+        "linguistic",
+        "manipulate",
+        "water"
+      ],
+      "cost": "",
+      "cast": "2",
+      "range": "120 feet",
+      "targets": "up to 3 creatures",
+      "requirements": "",
+      "traditions": [
+        "arcane",
+        "divine",
+        "primal"
+      ],
+      "traditionsText": "Arcane, Divine, Primal",
+      "type": "spell",
+      "castActions": [
+        "two"
+      ],
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "auditory",
+          "slug": "auditory"
+        },
+        {
+          "label": "concentrate",
+          "slug": "concentrate"
+        },
+        {
+          "label": "linguistic",
+          "slug": "linguistic"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        },
+        {
+          "label": "water",
+          "slug": "water"
+        }
+      ],
+      "durationText": "sustained up to 1 minute",
+      "duration": 1,
+      "durationType": "time",
+      "durationUnit": "minute"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "auditory",
+      "concentrate",
+      "linguistic",
+      "manipulate",
+      "remaster",
+      "rival-academies",
+      "water"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 70,
+        "url": "https://2e.aonprd.com/Spells.aspx?ID=2305"
       }
     ],
     "modifiers": [],

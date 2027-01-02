@@ -8695,6 +8695,53 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "826B3097-BF83-5F62-A3C2-52752461C149",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Call of Judgment",
+    "slug": "call-of-judgment-player-core-2",
+    "descr": "You have a powerful connection to the plane of judgment and its courts, granting you the ability to travel to and from the plane of judgment. You can cast [Interplanar Teleport](/spell/interplanar-teleport-player-core) as a divine innate spell twice per week. This can be used only to travel to the plane of judgment or from the plane of judgment to the Universe. Due to your unique connection to the plane of judgment, your body serves as the locus, and you don't require a planar key.",
+    "data": {
+      "level": 17,
+      "rarity": "uncommon",
+      "traits": [
+        "duskwalker"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "You have a powerful connection to the plane of judgment and its courts, granting you the ability to travel to and from the plane of judgment. You can cast Interplanar Teleport as a divine innate spell twice per week. This can be used only to travel to the plane of judgment or from the plane of judgment to the Universe. Due to your unique connection to the plane of judgment, your body serves as the locus, and you don't require a planar key.",
+      "traitLinks": [
+        {
+          "label": "duskwalker",
+          "slug": "duskwalker"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core-2",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "duskwalker",
+      "player-core-2",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Player Core 2",
+        "page": 49,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=5759"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "02AAFB68-181F-502D-9653-6F7BD853A40F",
     "kind": "Feat",
     "system": "pf2e",
@@ -9454,6 +9501,71 @@
     "sources": [
       {
         "name": "Player Core 2"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "DC2CD24B-7951-5A4C-9D90-40EB06A20FB8",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Cavalier's Banner",
+    "slug": "cavalier-s-banner-player-core-2",
+    "descr": "**Requirements** You have pledged your service to a specific organization or ideal (see Cavalier Pledges, below).\n\n---\n\nYou fly the banner of your pledge from your mount, raising your allies' spirits. You and all allies within 30 feet gain a +1 circumstance bonus to Will saves and DCs against fear effects. If your banner is destroyed or removed, allies within 30 feet become [Frightened 1](/condition/frightened-player-core).\n\nEffect: Cavalier'S Banner\n\n---\n\n**CAVALIER PLEDGES**\n\nMany cavaliers pledge themselves in service to a specific organization or individual, such as a noble family or sovereign ruler, a knightly order or another organization, or a particular ideal. A cavalier pledged to an order or ideal must uphold its edicts and is beholden to any anathema it has. If you pledge yourself to an entity or cause without a stated anathema, you should work with your GM to determine the edicts and anathema associated with your pledge.\n\nCavaliers who have pledged themselves can gain access to certain abilities related to that pledge, such as Cavalier's Banner. If you violate the anathema of your pledge, you lose access to those feats until you benefit from an [Atone](/ritual/atone-player-core) ritual. Changing the subject of your pledge is equivalent to retraining a class feature.",
+    "data": {
+      "level": 4,
+      "rarity": "uncommon",
+      "traits": [
+        "archetype",
+        "emotion",
+        "mental",
+        "visual"
+      ],
+      "prerequisites": "Cavalier Dedication",
+      "frequency": "",
+      "requirements": "You have pledged your service to a specific organization or ideal (see Cavalier Pledges, below)",
+      "trigger": "",
+      "benefits": "**Requirements** You have pledged your service to a specific organization or ideal (see Cavalier Pledges, below).\n\n---\n\nYou fly the banner of your pledge from your mount, raising your allies' spirits. You and all allies within 30 feet gain a +1 circumstance bonus to Will saves and DCs against fear effects. If your banner is destroyed or removed, allies within 30 feet become Frightened 1.\n\nEffect: Cavalier'S Banner\n\n---\n\n**CAVALIER PLEDGES**\n\nMany cavaliers pledge themselves in service to a specific organization or individual, such as a noble family or sovereign ruler, a knightly order or another organization, or a particular ideal. A cavalier pledged to an order or ideal must uphold its edicts and is beholden to any anathema it has. If you pledge yourself to an entity or cause without a stated anathema, you should work with your GM to determine the edicts and anathema associated with your pledge.\n\nCavaliers who have pledged themselves can gain access to certain abilities related to that pledge, such as Cavalier's Banner. If you violate the anathema of your pledge, you lose access to those feats until you benefit from an Atone ritual. Changing the subject of your pledge is equivalent to retraining a class feature.",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "emotion",
+          "slug": "emotion"
+        },
+        {
+          "label": "mental",
+          "slug": "mental"
+        },
+        {
+          "label": "visual",
+          "slug": "visual"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core-2",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "emotion",
+      "mental",
+      "player-core-2",
+      "remaster",
+      "visual"
+    ],
+    "sources": [
+      {
+        "name": "Player Core 2",
+        "page": 192,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=6287"
       }
     ],
     "modifiers": [],
@@ -17111,6 +17223,52 @@
     "sources": [
       {
         "name": "Player Core 2"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "6AA45D05-07F1-5D4F-98A9-E10EB6B8358B",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Duskwalker Lore",
+    "slug": "duskwalker-lore-player-core-2",
+    "descr": "You either found another duskwalker who taught you the secrets of your kind, or you managed to research your unusual heritage. You gain the trained proficiency rank in Medicine and Religion. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the [Additional Lore](/feat/additional-lore-player-core) general feat for Plane of Judgment Lore.",
+    "data": {
+      "level": 1,
+      "rarity": "common",
+      "traits": [
+        "duskwalker"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "You either found another duskwalker who taught you the secrets of your kind, or you managed to research your unusual heritage. You gain the trained proficiency rank in Medicine and Religion. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.\n\nYou also gain the Additional Lore general feat for Plane of Judgment Lore.",
+      "traitLinks": [
+        {
+          "label": "duskwalker",
+          "slug": "duskwalker"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core-2",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "duskwalker",
+      "player-core-2",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Player Core 2",
+        "page": 49
       }
     ],
     "modifiers": [],
@@ -41344,7 +41502,7 @@
     "systemVersion": "1.2.10",
     "name": "Resuscitate",
     "slug": "resuscitate-player-core-2",
-    "descr": "**Requirements** You are holding healer's tools or are wearing them and have a hand free.\n\n---\n\nYou resuscitate the dead. Attempt a Medicine DC 40 check to revive a dead creature who has been dead for no more than 3 rounds and whose body is mostly intact. If you succeed, the target returns to life with the effects of Raise Dead, except it still has the wounded condition it had before dying, increased by 1 (or [Wounded 1](/condition/wounded-player-core) if it wasn't wounded before dying). Whether you succeed or fail, the target is temporarily immune to Resuscitate for 1 day.",
+    "descr": "**Requirements** You are holding healer's tools or are wearing them and have a hand free.\n\n---\n\nYou resuscitate the dead. Attempt a Medicine DC 40 check to revive a dead creature who has been dead for no more than 3 rounds and whose body is mostly intact. If you succeed, the target returns to life with the effects of [Raise Dead](/spell/raise-dead-player-core), except it still has the wounded condition it had before dying, increased by 1 (or [Wounded 1](/condition/wounded-player-core) if it wasn't wounded before dying). Whether you succeed or fail, the target is temporarily immune to Resuscitate for 1 day.",
     "data": {
       "level": 16,
       "rarity": "common",
@@ -49840,6 +49998,53 @@
     "sources": [
       {
         "name": "Player Core 2"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "C6BF3EDF-324D-5B98-AA65-F123A971EBEA",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Tempest",
+    "slug": "tempest-player-core-2",
+    "descr": "**Granted Spells**\n\n**cantrip:** [Electric Arc](/spell/electric-arc-player-core)\n\n**1st:** [Thunderstrike](/spell/thunderstrike-player-core)\n\n**4th:** [Hydraulic Torrent](/spell/hydraulic-torrent-player-core)\n\n**6th:** [Chain Lightning](/spell/chain-lightning-player-core)\n\n**Revelation Spells**\n\n**initial:** [Tempest Touch](/spell/tempest-touch-player-core-2)\n\n**advanced:** [Thunderburst](/spell/thunderburst-player-core-2)\n\n**greater:** [Tempest Form](/spell/tempest-form-player-core-2)\n\n**Related Domains** [air](/domain/air), cold, lightning, water\n\n**Mystery Skill** Nature\n\n**Oracle Feat** [Foretell Harm](/feat/foretell-harm-player-core-2)\n\n[Curse Of Inclement Headwinds](/feat/curse-of-inclement-headwinds-player-core-2)",
+    "data": {
+      "level": 1,
+      "rarity": "common",
+      "traits": [
+        "oracle"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Granted Spells**\n\n**cantrip:** Electric Arc**1st:** Thunderstrike**4th:** Hydraulic Torrent**6th:** Chain Lightning\n\n**Revelation Spells**\n\n**initial:** Tempest Touch**advanced:** Thunderburst**greater:** Tempest Form\n\n**Related Domains** air, cold, lightning, water\n\n**Mystery Skill** Nature\n\n**Oracle Feat** Foretell Harm\n\nCurse Of Inclement Headwinds",
+      "traitLinks": [
+        {
+          "label": "oracle",
+          "slug": "oracle"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core-2",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "oracle",
+      "player-core-2",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Player Core 2",
+        "page": 137,
+        "url": "https://2e.aonprd.com/Mysteries.aspx?ID=19"
       }
     ],
     "modifiers": [],

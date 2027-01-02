@@ -49,5 +49,170 @@
     "modifiers": [],
     "created": "2026-09-07T00:00:00Z",
     "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "69A1BD69-0F25-5263-B82F-900E5CA4B41A",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Classical Actor",
+    "slug": "classical-actor-rival-academies",
+    "descr": "**Access** You are from the specified country or have attended the designated drama academy.\n\n**Dedication** [Classical Actor Dedication](/feat/classical-actor-dedication-rival-academies)\n\nYou've studied classic classical theater and learned to embody various roles to a sublime degree. You become trained in Society and in Theater Lore; if you were already trained in either, you become an expert in that skill instead. In addition, when you attempt a Deception or Performance check to portray a famous figure, you gain a +2 circumstance bonus to your check. This bonus changes to +3 at 10th level and +4 at 17th level. However, you don't gain this bonus while Impersonating a figure whose death is common knowledge (as determined by the GM).\n\n**Related feats**\n- 4 · [Animal Actor](/feat/animal-actor-rival-academies)\n- 4 · [Heaven's Step Offense](/feat/heaven-s-step-offense-rival-academies)\n- 6 · [Clean Take](/feat/clean-take-rival-academies)\n- 8 · [Monumental Maestro](/feat/monumental-maestro-rival-academies)\n- 10 · [Stunt Performer Stance](/feat/stunt-performer-stance-rival-academies)\n- 12 · [Bleak Humorist](/feat/bleak-humorist-rival-academies)\n- 12 · [Sympathetic Portrayal](/feat/sympathetic-portrayal-rival-academies)\n- 14 · [Of Lions and Wyrms](/feat/of-lions-and-wyrms-rival-academies)\n- 16 · [Ruthless Orator](/feat/ruthless-orator-rival-academies)",
+    "data": {
+      "level": 2,
+      "rarity": "rare",
+      "traits": [
+        "archetype",
+        "dedication"
+      ],
+      "prerequisites": "trained in Performance",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Access** You are from the specified country or have attended the designated drama academy.\n\n**Dedication** Classical Actor Dedication\n\nYou've studied classic classical theater and learned to embody various roles to a sublime degree. You become trained in Society and in Theater Lore; if you were already trained in either, you become an expert in that skill instead. In addition, when you attempt a Deception or Performance check to portray a famous figure, you gain a +2 circumstance bonus to your check. This bonus changes to +3 at 10th level and +4 at 17th level. However, you don't gain this bonus while Impersonating a figure whose death is common knowledge (as determined by the GM).\n\n**Related feats**\n- 4 · Animal Actor\n- 4 · Heaven's Step Offense\n- 6 · Clean Take\n- 8 · Monumental Maestro\n- 10 · Stunt Performer Stance\n- 12 · Bleak Humorist\n- 12 · Sympathetic Portrayal\n- 14 · Of Lions and Wyrms\n- 16 · Ruthless Orator",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "dedication",
+          "slug": "dedication"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "dedication",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 58,
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=301"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "CA5AD295-1379-5F5E-A24B-81A5357B4510",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Galvanic Surgeon",
+    "slug": "galvanic-surgeon-rival-academies",
+    "descr": "**Dedication** [Galvanic Surgeon Dedication](/feat/galvanic-surgeon-dedication-rival-academies)\n\nBefore everything else, before the blood and the monsters and the galvanic technology and the horror, you are a doctor. You are, in fact, an exceptionally good doctor. You become an expert in Medicine.\n\nWhen you successfully [Administer First Aid](/action/administer-first-aid-player-core) to stabilize a [dying](/condition/dying-player-core) creature that doesn't yet have the [Wounded](/condition/wounded-player-core) condition, it regains 2d8 healing Hit Points; this healing increases by 10 when you are a master of Medicine and by another 10 when you are legendary in Medicine.\n\nWhen you successfully Administer First Aid to stop bleeding, the target rolls the flat check (with lowered DC for an assisted recovery) twice and takes the better result; this is a fortune effect.\n\n[Effect: Galvanic Surgeon Dedication (Stop Bleeding)](/condition/effect-galvanic-surgeon-dedication-stop-bleeding-rival-academies)\n\n**Related feats**\n- 4 · [In Lightning, Life](/feat/in-lightning-life-rival-academies)\n- 4 · [Rise, My Creature!](/feat/rise-my-creature-rival-academies)\n- 6 · [Artery Map](/feat/artery-map-rival-academies)\n- 7 · [Beautiful Knifework](/feat/beautiful-knifework-rival-academies)\n- 12 · [Stand Back, I'm A Doctor!](/feat/stand-back-i-m-a-doctor-rival-academies)",
+    "data": {
+      "level": 2,
+      "rarity": "uncommon",
+      "traits": [
+        "archetype",
+        "dedication"
+      ],
+      "prerequisites": "trained in Medicine; attended the specified university",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Dedication** Galvanic Surgeon Dedication\n\nBefore everything else, before the blood and the monsters and the galvanic technology and the horror, you are a doctor. You are, in fact, an exceptionally good doctor. You become an expert in Medicine.\n\nWhen you successfully Administer First Aid to stabilize a dying creature that doesn't yet have the Wounded condition, it regains 2d8 healing Hit Points; this healing increases by 10 when you are a master of Medicine and by another 10 when you are legendary in Medicine.\n\nWhen you successfully Administer First Aid to stop bleeding, the target rolls the flat check (with lowered DC for an assisted recovery) twice and takes the better result; this is a fortune effect.\n\nEffect: Galvanic Surgeon Dedication (Stop Bleeding)\n\n**Related feats**\n- 4 · In Lightning, Life\n- 4 · Rise, My Creature!\n- 6 · Artery Map\n- 7 · Beautiful Knifework\n- 12 · Stand Back, I'm A Doctor!",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "dedication",
+          "slug": "dedication"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "dedication",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 94,
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=302"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "E5A51CA7-BF0E-5030-9948-0F128F67F168",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Sin Rune Specialist",
+    "slug": "sin-rune-specialist-rival-academies",
+    "descr": "**Dedication** [Sin Rune Specialist Dedication](/feat/sin-rune-specialist-dedication-rival-academies)\n\n**Class archetype** [Sin Rune Specialist](/feat/sin-rune-specialist-rival-academies)\n\nYour connection to your sin suffuses all magic you use. When you contemplate or indulge in your sin to Refocus, you can also exchange one spell you have prepared for one of your curriculum or sin spells of the same rank.\n\nSin Rune Specialist (Class Archetype)\n\n**Related feats**\n- 2 · [Embed Aeon Stone](/feat/embed-aeon-stone-rival-academies)\n- 6 · [Rod of Rule](/feat/rod-of-rule-rival-academies)\n- 6 · [Sinbladed Spell](/feat/sinbladed-spell-rival-academies)\n- 8 · [Sin Reservoir](/feat/sin-reservoir-rival-academies)\n- 10 · [Sin Counterspell](/feat/sin-counterspell-rival-academies)",
+    "data": {
+      "level": 2,
+      "rarity": "rare",
+      "traits": [
+        "archetype",
+        "class",
+        "dedication"
+      ],
+      "prerequisites": "sin rune specialist",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Dedication** Sin Rune Specialist Dedication\n\n**Class archetype** Sin Rune Specialist\n\nYour connection to your sin suffuses all magic you use. When you contemplate or indulge in your sin to Refocus, you can also exchange one spell you have prepared for one of your curriculum or sin spells of the same rank.\n\nSin Rune Specialist (Class Archetype)\n\n**Related feats**\n- 2 · Embed Aeon Stone\n- 6 · Rod of Rule\n- 6 · Sinbladed Spell\n- 8 · Sin Reservoir\n- 10 · Sin Counterspell",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "class",
+          "slug": "class"
+        },
+        {
+          "label": "dedication",
+          "slug": "dedication"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "class",
+      "dedication",
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 114,
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=303"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
   }
 ]

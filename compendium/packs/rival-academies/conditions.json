@@ -66,6 +66,74 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "71F431AD-3E9E-5B7F-8EC3-DBC8B9F901AE",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Galvanic Surgeon Dedication (Stop Bleeding)",
+    "slug": "effect-galvanic-surgeon-dedication-stop-bleeding-rival-academies",
+    "descr": "Granted by [Galvanic Surgeon Dedication](/feat/galvanic-surgeon-dedication-rival-academies)\n\nWhen you successfully [Administer First Aid](/action/administer-first-aid-player-core) to stop bleeding, the target rolls the flat check (with lowered DC for an assisted recovery) twice and takes the better result; this is a [fortune](/trait/fortune) effect.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": -1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 94
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "2D0A652C-E55B-5684-B329-9C3DFCD0451C",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: In Lightning, Life",
+    "slug": "effect-in-lightning-life-rival-academies",
+    "descr": "Granted by [In Lightning, Life](/feat/in-lightning-life-rival-academies)\n\nYou use the coil to gently shock a willing or [Unconscious](/condition/unconscious-player-core) ally within your reach, who gains 2d4 temporary Hit Points from the jolt. These temporary Hit Points last for 1 minute. These temporary Hit Points increase by 1d4 at 8th level and every 4 levels thereafter.\n\nA creature that has resistance or immunity to electricity is immune to this ability, and a creature that received temporary Hit Points from In Lightning, Life is temporarily immune to it for 24 hours.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 94
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "DF1E820F-0C69-53C0-8C24-B080FA584250",
     "kind": "StatusEffect",
     "system": "pf2e",
@@ -92,6 +160,108 @@
     "sources": [
       {
         "name": "Lost Omens: Rival Academies"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "FED6472D-A6CC-5D3B-B989-88C4C48B64A9",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Rod of Rule",
+    "slug": "effect-rod-of-rule-rival-academies",
+    "descr": "Granted by [Rod Of Rule](/feat/rod-of-rule-rival-academies)\n\nIn addition, whenever you critically hit a creature with your arcane bonded weapon, they begin to feel the pull of your sin, imposing a –2 circumstance penalty to saves against any of your curriculum or sin spells until the end of your next turn.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 116
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "60522758-2712-50CA-A78C-652DB09A3E18",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Ruthless Orator",
+    "slug": "effect-ruthless-orator-rival-academies",
+    "descr": "Granted by [Ruthless Orator](/feat/ruthless-orator-rival-academies)\n\nOn a success, any [hostile](/condition/hostile-player-core) creatures within 20 feet take a –2 circumstance penalty to attack rolls and spell attack rolls that target you until the beginning of your next turn, and any allies within 20 feet are [Quickened](/condition/quickened-player-core) until the beginning of your next turn. The additional action can be only used to Strike or Stride.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 59
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "40D3373F-28D4-5780-B3C3-439965BDFA24",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Ruthless Orator (Enemy)",
+    "slug": "effect-ruthless-orator-enemy-rival-academies",
+    "descr": "Granted by [Ruthless Orator](/feat/ruthless-orator-rival-academies)\n\nYou take a -2 circumstance penalty to attack rolls and spell attack rolls against the origin.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 59
       }
     ],
     "modifiers": [],
@@ -363,6 +533,40 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "61106848-D9F1-56BA-9809-001237D0E3E6",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Spell Effect: Hero's Axes",
+    "slug": "spell-effect-hero-s-axes-rival-academies",
+    "descr": "Granted by [Hero's Axes](/spell/hero-s-axes-rival-academies)\n\n1 The target gains a +1 status bonus to attack rolls for the spell's duration.\n\n2 For the spell's duration, when the target is damaged by a creature's attack, the target gains a +2 circumstance bonus to damage against that creature for 1 round.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 71
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "6DA3A226-E650-5C4D-A9F2-BCE430BB17CA",
     "kind": "StatusEffect",
     "system": "pf2e",
@@ -495,6 +699,40 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "86B08BE8-F6D5-5BDD-BD3F-57245C3BDEBE",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Spell Effect: Shared Harvest",
+    "slug": "spell-effect-shared-harvest-rival-academies",
+    "descr": "Granted by [Shared Harvest](/spell/shared-harvest-rival-academies)\n\n1 One willing target you can touch gains 10 temporary Hit Points that last 1 minute.\n\n2 Two willing targets within 20 feet each gain 10 temporary Hit Points that last 1 minute.\n\n3 All creatures within a 10-foot emanation are affected by the tale. Choose one creature in the emanation to take 2d8 mental damage (basic Will save), while each other creature in the emanation gains 5 temporary Hit Points that last 1 minute.\n\n**Heightened (+1)** The temporary Hit Points increase by 3 and the mental damage for the 3-action version increases by 1d8.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 70
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "AEC0D988-50AF-5A97-B313-5B4EA60B6266",
     "kind": "StatusEffect",
     "system": "pf2e",
@@ -594,6 +832,40 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "1B07330D-7CAE-5E4F-8EC9-45054BE1AF6C",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Spell Effect: Water Guardian's Defense",
+    "slug": "spell-effect-water-guardian-s-defense-rival-academies",
+    "descr": "Granted by [Water Guardian's Defense](/spell/water-guardian-s-defense-rival-academies)\n\nYou gain a +1 circumstance bonus to AC and fire resistance 5.\n\nWhile the replica persists, a target can use the [Shield Block](/feat/shield-block-player-core) reaction with the replica. The replica has Hardness 15 (or Hardness 20 against fire damage). They can use this reaction to reduce damage from any spell or magical effect, even if it doesn't deal physical damage. After a target uses [Shield Block](/action/shield-block-monster-core), the replica dissipates. The spell ends when you no longer [Sustain](/action/sustain-player-core) it or if all three replicas have dissipated, whichever happens first.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 70
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "F9F89EDA-87C0-53C5-9224-0B999EB6A714",
     "kind": "StatusEffect",
     "system": "pf2e",
@@ -653,6 +925,40 @@
     "sources": [
       {
         "name": "Lost Omens: Rival Academies"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "CA1431B6-2A34-59A1-BB7F-218373B27025",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Stance: Stunt Performer Stance",
+    "slug": "stance-stunt-performer-stance-rival-academies",
+    "descr": "Granted by [Stunt Performer Stance](/feat/stunt-performer-stance-rival-academies)\n\nWhile in this stance, you gain a +2 circumstance bonus to Reflex saving throws and skill checks to [Escape](/action/escape-player-core), as well as resistance 2 to all physical damage.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": -1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "rival-academies",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "rival-academies"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Rival Academies",
+        "page": 58
       }
     ],
     "modifiers": [],

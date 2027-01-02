@@ -186,7 +186,7 @@
         },
         {
           "label": "fey",
-          "slug": ""
+          "slug": "fey"
         },
         {
           "label": "holy",
@@ -1644,6 +1644,230 @@
       {
         "name": "Howl of the Wild",
         "page": 137
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "0EAC6FCD-B12E-5E60-AC0D-6FC20CB08C34",
+    "kind": "Creature",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Cave Squirrel",
+    "slug": "cave-squirrel-howl-of-the-wild",
+    "descr": "",
+    "data": {
+      "level": 5,
+      "rarity": "common",
+      "size": "medium",
+      "traits": [
+        "animal"
+      ],
+      "attributes": {
+        "str": 4,
+        "dex": 4,
+        "con": 5,
+        "int": -4,
+        "wis": 1,
+        "cha": 2
+      },
+      "perception": 15,
+      "ac": {
+        "value": 21,
+        "details": ""
+      },
+      "hp": {
+        "value": 95,
+        "details": ""
+      },
+      "saves": {
+        "fortitude": 13,
+        "reflex": 15,
+        "will": 9
+      },
+      "skills": {
+        "acrobatics": 11,
+        "athletics": 12,
+        "survival": 13
+      },
+      "languages": [],
+      "senses": "[Low-Light Vision](/action/low-light-vision-monster-core), [Scent](/action/scent-monster-core) ([imprecise](/rule/imprecise-senses-rules-2407)) 60 feet, [Tremorsense](/action/tremorsense-monster-core) ([imprecise](/rule/imprecise-senses-rules-2407)) 40 feet",
+      "immunities": [],
+      "weaknesses": {},
+      "resistances": {},
+      "movement": {
+        "walk": 30,
+        "burrow": 40
+      },
+      "attacks": [
+        {
+          "name": "Jaws",
+          "type": "melee",
+          "actions": "one",
+          "attack": 15,
+          "traits": [
+            "agile"
+          ],
+          "damage": "2d6+4 piercing",
+          "effects": [
+            {
+              "name": "Grab",
+              "reference": "/action/grab-monster-core"
+            }
+          ]
+        },
+        {
+          "name": "Claw",
+          "type": "melee",
+          "actions": "one",
+          "attack": 13,
+          "traits": [
+            "agile"
+          ],
+          "damage": "2d8+4 slashing"
+        },
+        {
+          "name": "Gem Spit",
+          "type": "ranged",
+          "actions": "one",
+          "attack": 15,
+          "traits": [
+            "range-20-feet"
+          ],
+          "damage": "2d8+6 bludgeoning",
+          "effects": [
+            {
+              "name": "Concussive Gem"
+            }
+          ]
+        }
+      ],
+      "abilities": {
+        "interaction": [
+          {
+            "name": "Studded Cheeks",
+            "text": "The cave squirrel can store up to six gems in its cheeks. It typically begins combat with all six, and it loses a gem each time it uses gem spit.",
+            "traits": [],
+            "description": "The cave squirrel can store up to six gems in its cheeks. It typically begins combat with all six, and it loses a gem each time it uses gem spit."
+          }
+        ],
+        "defensive": [
+          {
+            "name": "Defensive Scream",
+            "text": "**Trigger** The cave squirrel rolls initiative or has taken damage before initiative; **Effect** The cave squirrel lets out an ear-piercing shriek, alerting any other cave squirrels in the area to its plight. It uses Screaming Force.",
+            "traits": [
+              "auditory"
+            ],
+            "actions": "reaction",
+            "effect": "The cave squirrel lets out an ear-piercing shriek, alerting any other cave squirrels in the area to its plight. It uses Screaming Force.",
+            "trigger": "The cave squirrel rolls initiative or has taken damage before initiative",
+            "triggerBeforeDescription": true,
+            "description": ""
+          }
+        ],
+        "offensive": [
+          {
+            "name": "Concussive Gem",
+            "text": "On a critical hit on a gem spit [Strike](/action/strike-player-core), the target must succeed at a Fortitude DC 22 save or become [Stunned 1](/condition/stunned-player-core).",
+            "traits": [],
+            "description": "On a critical hit on a gem spit [Strike](/action/strike-player-core), the target must succeed at a Fortitude DC 22 save or become [Stunned 1](/condition/stunned-player-core)."
+          },
+          {
+            "name": "Forage for Gems",
+            "text": "The cave squirrel dives underground in search of gems. The cave squirrel Burrows up to its Speed. It must end its movement back on the surface. During its burrow, it happens upon 1d4 cheap gems (such as salt or quartz), which it stuffs in its cheeks, up to its maximum of 6.",
+            "traits": [],
+            "actions": "two",
+            "description": "The cave squirrel dives underground in search of gems. The cave squirrel Burrows up to its Speed. It must end its movement back on the surface. During its burrow, it happens upon 1d4 cheap gems (such as salt or quartz), which it stuffs in its cheeks, up to its maximum of 6."
+          },
+          {
+            "name": "Natural Speed",
+            "text": "A cave squirrel isn't affected by difficult terrain from [earth](/trait/earth) or stone.",
+            "traits": [],
+            "description": "A cave squirrel isn't affected by difficult terrain from [earth](/trait/earth) or stone."
+          },
+          {
+            "name": "Screaming Force",
+            "text": "The cave squirrel lets out a terrible scream. Non–cave squirrel creatures within 30 feet must succeed at a Fortitude DC 22 save or take 2d10 sonic damage. On a critical failure, a creature is [Deafened](/condition/deafened-player-core) for 1 minute. The cave squirrel can't use Screaming Force again for 1d4 rounds.",
+            "traits": [
+              "auditory",
+              "sonic"
+            ],
+            "actions": "one",
+            "description": "The cave squirrel lets out a terrible scream. Non–cave squirrel creatures within 30 feet must succeed at a Fortitude DC 22 save or take 2d10 sonic damage. On a critical failure, a creature is [Deafened](/condition/deafened-player-core) for 1 minute. The cave squirrel can't use Screaming Force again for 1d4 rounds."
+          }
+        ]
+      },
+      "recallKnowledge": {
+        "dc": 20,
+        "skills": [
+          "nature"
+        ],
+        "subjects": [
+          "animal"
+        ],
+        "entries": [
+          {
+            "subject": "animal",
+            "skills": [
+              "nature"
+            ]
+          }
+        ]
+      },
+      "languagesText": "",
+      "recallKnowledgeText": "DC 20 (Nature)",
+      "traitLinks": [
+        {
+          "label": "animal",
+          "slug": "animal"
+        }
+      ],
+      "senseEntries": [
+        {
+          "name": "Low-Light Vision",
+          "reference": "/action/low-light-vision-monster-core"
+        },
+        {
+          "name": "Scent",
+          "reference": "/action/scent-monster-core",
+          "acuity": "imprecise",
+          "acuityReference": "/rule/imprecise-senses-rules-2407",
+          "details": "60 feet"
+        },
+        {
+          "name": "Tremorsense",
+          "reference": "/action/tremorsense-monster-core",
+          "acuity": "imprecise",
+          "acuityReference": "/rule/imprecise-senses-rules-2407",
+          "details": "40 feet"
+        }
+      ],
+      "skillsEditor": {
+        "skills": {
+          "acrobatics": 11,
+          "athletics": 12,
+          "survival": 13
+        },
+        "loreSkills": []
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "howl-of-the-wild",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "animal",
+      "howl-of-the-wild",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Howl of the Wild",
+        "page": 186,
+        "url": "https://2e.aonprd.com/Monsters.aspx?ID=3315"
       }
     ],
     "modifiers": [],
@@ -5828,7 +6052,7 @@
         },
         {
           "label": "fey",
-          "slug": ""
+          "slug": "fey"
         },
         {
           "label": "holy",
@@ -13605,7 +13829,7 @@
         },
         {
           "label": "fey",
-          "slug": ""
+          "slug": "fey"
         }
       ],
       "senseEntries": [

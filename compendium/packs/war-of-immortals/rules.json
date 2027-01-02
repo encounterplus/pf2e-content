@@ -490,6 +490,47 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "84C9F82B-BDC1-57D0-BACB-B83A64CFD930",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Mythic Callings",
+    "slug": "mythic-callings-rules-3330",
+    "type": "other",
+    "descr": "Choose a Calling with the GM. Consider how you gained mythic power, your nature and the destiny you are pursuing. Your purpose might come from an outside power or arise from within.\n\n**Limit** You can have only one mythic Calling. Characters who gained their power from the same event or source can choose different Callings.",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [
+        "Mythic Rules",
+        "Mythic Progression"
+      ],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=3330"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "war-of-immortals",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "mythic-progression",
+      "mythic-rules",
+      "other",
+      "remaster",
+      "rule",
+      "war-of-immortals"
+    ],
+    "sources": [
+      {
+        "name": "War of Immortals",
+        "page": 78,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=3330"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "78775300-226C-547C-B3CF-4D3BB839A457",
     "kind": "Rule",
     "system": "pf2e",

@@ -897,7 +897,7 @@
     "systemVersion": "1.2.10",
     "name": "Effect: Codex of Destruction and Renewal",
     "slug": "effect-codex-of-destruction-and-renewal-treasure-vault-remastered",
-    "descr": "Granted by Codex Of Destruction And Renewal\n\nYou gain regeneration 20.",
+    "descr": "Granted by [Codex Of Destruction And Renewal](/item/codex-of-destruction-and-renewal-treasure-vault-remastered)\n\nYou gain regeneration 20.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1214,6 +1214,41 @@
     "sources": [
       {
         "name": "Treasure Vault (Remastered)"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "12DA0E89-A22F-5098-A08B-9635CB0E4719",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Destructive Mud",
+    "slug": "effect-destructive-mud-treasure-vault-remastered",
+    "descr": "Granted by [Destructive Mud](/item/destructive-mud-treasure-vault-remastered), [Destructive Mud (Greater)](/item/destructive-mud-greater-treasure-vault-remastered)\n\nYou have a +2 item bonus to saving throws against incapacitation effects.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 90,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2092"
       }
     ],
     "modifiers": [],
@@ -2542,6 +2577,41 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "69C97FD2-2E58-51E0-B952-C986316CC711",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Mist Mask (Major)",
+    "slug": "effect-mist-mask-major-treasure-vault-remastered",
+    "descr": "Granted by [Mist Mask (Major)](/item/mist-mask-major-treasure-vault-remastered)\n\nYou gain darkvision.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 154,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2348"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "E076F635-C26C-5280-BC18-37C6B0B23028",
     "kind": "StatusEffect",
     "system": "pf2e",
@@ -2647,7 +2717,7 @@
     "systemVersion": "1.2.10",
     "name": "Effect: Ouroboros Buckles",
     "slug": "effect-ouroboros-buckles-treasure-vault-remastered",
-    "descr": "Granted by Ouroboros Buckles\n\nYou gain regeneration 15; fire damage deactivates this regeneration.",
+    "descr": "Granted by [Ouroboros Buckles](/item/ouroboros-buckles-treasure-vault-remastered)\n\nYou gain regeneration 15; fire damage deactivates this regeneration.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -2680,7 +2750,7 @@
     "systemVersion": "1.2.10",
     "name": "Effect: Ouroboros Buckles (Swarm of Snakes)",
     "slug": "effect-ouroboros-buckles-swarm-of-snakes-treasure-vault-remastered",
-    "descr": "Granted by Ouroboros Buckles\n\nYou gain low-light vision, imprecise scent (30 feet), a Speed of 20 feet, a climb Speed of 20 feet, and a swim Speed of 20 feet. You have an AC of 16 + your level and ignore your armor's check penalty and Speed reduction. Also, you gain resistance 5 to physical damage and weakness 5 to area damage and splash damage.",
+    "descr": "Granted by [Ouroboros Buckles](/item/ouroboros-buckles-treasure-vault-remastered)\n\nYou gain low-light vision, imprecise scent (30 feet), a Speed of 20 feet, a climb Speed of 20 feet, and a swim Speed of 20 feet. You have an AC of 16 + your level and ignore your armor's check penalty and Speed reduction. Also, you gain resistance 5 to physical damage and weakness 5 to area damage and splash damage.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -2865,6 +2935,41 @@
     "sources": [
       {
         "name": "Treasure Vault (Remastered)"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "F6BF71A0-8CDA-50E0-B218-88E153CA6ACA",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Reveler's Brew",
+    "slug": "effect-reveler-s-brew-treasure-vault-remastered",
+    "descr": "Granted by [Reveler's Brew](/item/reveler-s-brew-treasure-vault-remastered), [Reveler's Brew (Double)](/item/reveler-s-brew-double-treasure-vault-remastered), [Reveler's Brew (Triple)](/item/reveler-s-brew-triple-treasure-vault-remastered)\n\nYou have a +1 item bonus to saving throws against fear effects.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 88,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2079"
       }
     ],
     "modifiers": [],
@@ -3393,6 +3498,40 @@
     "sources": [
       {
         "name": "Treasure Vault (Remastered)"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "63465801-78BC-5B41-B0E1-04B31272654B",
+    "kind": "StatusEffect",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Effect: Sparkler",
+    "slug": "effect-sparkler-treasure-vault-remastered",
+    "descr": "Granted by [Sparkler](/item/sparkler-treasure-vault-remastered)\n\nThe sparkler emits bright light in a 10-foot radius (and dim light for the next 10 feet). While the sparkler burns, you can use it as an improvised weapon, dealing 1 fire damage on a hit. On a critical hit, you cause the target to become dazzled for 1 round.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "stage": 0,
+      "duration": 1,
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "treasure-vault-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "remaster",
+      "treasure-vault-remastered"
+    ],
+    "sources": [
+      {
+        "name": "Treasure Vault (Remastered)",
+        "page": 55
       }
     ],
     "modifiers": [],

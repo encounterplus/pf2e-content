@@ -462,7 +462,7 @@
     "name": "Classic Firearms",
     "slug": "classic-firearms-rules-1649",
     "type": "other",
-    "descr": "The following rules [cover](/rule/cover-rules-2372) the use of firearms and includes the firearms and ammunition types available. All firearms are subject to misfires if they're not properly maintained, as described in the sidebar.\n\n The clan pistol and dwarven scattergun have the [dwarf](/trait/dwarf) trait, the mithral tree has the [elf](/trait/elf) trait, and the flingflenser has the [goblin](/trait/goblin) trait. However, feats such as [Dwarven Weapon Familiarity](/feat/dwarven-weapon-familiarity-player-core), which normally grants access to all uncommon weapons with the dwarf trait, don't grant access to firearms with the listed traits unless the character separately has access to firearms. For instance, dwarves who've never seen a firearm and then train in traditional dwarven weapons don't have access to clan pistols and dwarven scatterguns. You can find more information on this and other firearm access details on page 148.\n\n## Misfires\n\nFirearms that are improperly maintained or subjected to unusual strain can misfire. If you attempt to fire a firearm that was fired the previous day or earlier and hasn't been cleaned since then, roll a DC 5 flat check before making your attack roll. If you fail this misfire check, the weapon misfires and jams. The attack is an automatic critical failure, and you must use an [Interact](/action/interact-player-core) action to clear the jam before you can reload the weapon and fire again. Once you have spent at least an hour cleaning a weapon, you don't need to roll for a misfire until the next day unless an effect says otherwise. You can clean multiple firearms during this hour, up to a reasonable limit as determined by the GM (typically no more than five).\n\n Some abilities cause a weapon to misfire as part of their effects. If such a misfire happens as a result of an attack (due to an action that causes a misfire on a failed attack, for example), it retroactively makes the attack a critical failure.",
+    "descr": "The following rules [cover](/rule/cover-rules-2372) the use of firearms and includes the firearms and ammunition types available. All firearms are subject to misfires if they're not properly maintained, as described in the sidebar.\n\n The [clan pistol](/feat/clan-pistol-guns-and-gears-remastered) and [dwarven scattergun](/item/dwarven-scattergun-guns-and-gears-remastered) have the [dwarf](/trait/dwarf) trait, the mithral tree has the [elf](/trait/elf) trait, and the [flingflenser](/item/flingflenser-guns-and-gears-remastered) has the [goblin](/trait/goblin) trait. However, feats such as [Dwarven Weapon Familiarity](/feat/dwarven-weapon-familiarity-player-core), which normally grants access to all uncommon weapons with the dwarf trait, don't grant access to firearms with the listed traits unless the character separately has access to firearms. For instance, dwarves who've never seen a firearm and then train in traditional dwarven weapons don't have access to clan pistols and dwarven scatterguns. You can find more information on this and other firearm access details on page 148.\n\n## Misfires\n\nFirearms that are improperly maintained or subjected to unusual strain can misfire. If you attempt to fire a firearm that was fired the previous day or earlier and hasn't been cleaned since then, roll a DC 5 flat check before making your attack roll. If you fail this misfire check, the weapon misfires and jams. The attack is an automatic critical failure, and you must use an [Interact](/action/interact-player-core) action to clear the jam before you can reload the weapon and fire again. Once you have spent at least an hour cleaning a weapon, you don't need to roll for a misfire until the next day unless an effect says otherwise. You can clean multiple firearms during this hour, up to a reasonable limit as determined by the GM (typically no more than five).\n\n Some abilities cause a weapon to misfire as part of their effects. If such a misfire happens as a result of an attack (due to an action that causes a misfire on a failed attack, for example), it retroactively makes the attack a critical failure.",
     "data": {
       "type": "other",
       "breadcrumbs": [
@@ -583,7 +583,7 @@
     "name": "Combination Weapons",
     "slug": "combination-weapons-rules-1654",
     "type": "other",
-    "descr": "With the advent of firearms, there have been a number of gunslingers, inventors, and alchemists who have created a variety of combination weapons using black powder. The explosive dogslicer, gnome amalgam musket, and three peaked tree all have traits corresponding to an ancestry. However, feats such as [Elven Weapon Familiarity](/feat/elven-weapon-familiarity-player-core), which normally grants access to all uncommon weapons with the [elf](/trait/elf) trait, do not grant access to firearms with the given trait unless the character separately has access to firearms. You can find more information on this and other firearm access details on page 148.",
+    "descr": "With the advent of firearms, there have been a number of gunslingers, inventors, and alchemists who have created a variety of combination weapons using black powder. The [explosive dogslicer](/item/explosive-dogslicer-guns-and-gears-remastered), [gnome amalgam musket](/item/gnome-amalgam-musket-guns-and-gears-remastered), and [three peaked tree](/item/three-peaked-tree-guns-and-gears-remastered) all have traits corresponding to an ancestry. However, feats such as [Elven Weapon Familiarity](/feat/elven-weapon-familiarity-player-core), which normally grants access to all uncommon weapons with the [elf](/trait/elf) trait, do not grant access to firearms with the given trait unless the character separately has access to firearms. You can find more information on this and other firearm access details on page 148.",
     "data": {
       "type": "other",
       "breadcrumbs": [
@@ -779,6 +779,81 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "F74238AC-175D-5C87-ABD0-55AC813F1533",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Gadgets",
+    "slug": "gadgets-rules-1621",
+    "type": "other",
+    "descr": "A [gadget](/trait/gadget) is a consumable device. Some are held, others worn or attached. Check the item for time needed to equip or remove it.\n\n**Access** Gadgets are [uncommon](/trait/uncommon) or [rare](/trait/rare). Inventors and characters from [regions with inventor access](/rule/gears-characters-rules-1599) have access to uncommon gadgets. This does not grant rare gadgets.\n\n**Crafting** You need not be an inventor to [Craft](/action/craft-player-core) a gadget. You still need the required knowledge, skill, time and resources. Some inventor abilities allow temporary gadgets to be assembled each day from spare parts without the usual extra time or expense.",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [
+        "Gears Equipment"
+      ],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=1621"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "guns-and-gears-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "gears-equipment",
+      "guns-and-gears-remastered",
+      "other",
+      "remaster",
+      "rule"
+    ],
+    "sources": [
+      {
+        "name": "Guns & Gears (Remastered)",
+        "page": 66,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=1621"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "04788CFF-C665-501F-A6B3-FFC7825C75EC",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Gears Characters",
+    "slug": "gears-characters-rules-1599",
+    "type": "other",
+    "descr": "**Access by origin** Check the character’s origin against the relevant list in Guns & Gears (Remastered), pp. 12–13. These lists are separate. The GM can adjust regional availability for the campaign. See [Access Entries](/rule/access-entries-rules-1637).\n\n**Clockwork** Origins listed for [clockwork technology](/rule/clockwork-technology-rules-1618) give access to the [inventor](/class/inventor-guns-and-gears-remastered) class and to uncommon clockwork options from chapters 1 and 2.\n\n**Magitechnology** The separate list includes qualifying origins, peoples and automatons retaining the specified memories. These grant inventor access and uncommon magitechnology options from chapters 1 and 2.\n\n**Electrical technology** The origin listed for this technology gives inventor access only. No origin automatically grants this technology. A player and GM can establish access through an appropriate association, workshop or school.\n\nSee also [Gadgets](/rule/gadgets-rules-1621).",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=1599"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "guns-and-gears-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "guns-and-gears-remastered",
+      "other",
+      "remaster",
+      "rule"
+    ],
+    "sources": [
+      {
+        "name": "Guns & Gears (Remastered)",
+        "page": 12,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=1599"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "AA4A7DE4-CE88-53E6-A5A3-653430572C2E",
     "kind": "Rule",
     "system": "pf2e",
@@ -847,6 +922,78 @@
         "name": "Guns & Gears (Remastered)",
         "page": 5,
         "url": "https://2e.aonprd.com/Rules.aspx?ID=1635"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "C0838F70-376A-568B-98DC-FDBDF556A91F",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Guns Characters",
+    "slug": "guns-characters-rules-1646",
+    "type": "other",
+    "descr": "**Proficiency** A firearm is a simple, martial or advanced weapon. Use the proficiency you have for its category unless a specific ability says otherwise. [Access to firearms](/rule/guns-equipment-rules-1648) does not grant proficiency.\n\n**Character options** Many options in this chapter also work with crossbows. Check the weapons each ability specifies.",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=1646"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "guns-and-gears-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "guns-and-gears-remastered",
+      "other",
+      "remaster",
+      "rule"
+    ],
+    "sources": [
+      {
+        "name": "Guns & Gears (Remastered)",
+        "page": 103,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=1646"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "831A1D6C-449A-58D8-AC05-846110579AE1",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Guns Equipment",
+    "slug": "guns-equipment-rules-1648",
+    "type": "other",
+    "descr": "**Firearms and access** Characters from the origins listed for firearms in Guns & Gears (Remastered), pp. 103 and 147–148, have access to firearms and the [gunslinger](/class/gunslinger-guns-and-gears-remastered) class. Check any additional restriction in the individual option. This is separate from [weapon proficiency](/rule/guns-characters-rules-1646).\n\n**Black powder siege weapons** Only if the GM allows [siege weapons](/rule/siege-weapons-rules-1622) in this campaign do those origins also grant access to black powder siege weapons. Exclude the listed region whose firearms use no black powder. Its characters still have access to firearms and the class.\n\n[Classic Firearms](/rule/classic-firearms-rules-1649) · [Cobbled Firearms](/rule/cobbled-firearms-rules-1653) · [Combination Weapons](/rule/combination-weapons-rules-1654) · [Ammunition](/rule/ammunition-rules-1650)",
+    "data": {
+      "type": "other",
+      "breadcrumbs": [],
+      "referenceUrl": "https://2e.aonprd.com/Rules.aspx?ID=1648"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "guns-and-gears-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "guns-and-gears-remastered",
+      "other",
+      "remaster",
+      "rule"
+    ],
+    "sources": [
+      {
+        "name": "Guns & Gears (Remastered)",
+        "page": 146,
+        "url": "https://2e.aonprd.com/Rules.aspx?ID=1648"
       }
     ],
     "modifiers": [],

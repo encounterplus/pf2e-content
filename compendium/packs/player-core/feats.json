@@ -3027,7 +3027,7 @@
     "systemVersion": "1.2.10",
     "name": "Avatar's Protection",
     "slug": "avatar-s-protection-player-core",
-    "descr": "**Trigger** You are critically hit by an enemy.\n\n**Requirements** You have an Avatar spell prepared.\n\n---\n\nIn moments of danger, you can call upon your god's form in an instant. You cast *avatar* from your spell slots. The triggering critical hit is reduced to a normal hit, and its damage is applied after gaining the *avatar* spell's temporary Hit Points.",
+    "descr": "**Trigger** You are critically hit by an enemy.\n\n**Requirements** You have an [Avatar](/spell/avatar-player-core) spell prepared.\n\n---\n\nIn moments of danger, you can call upon your god's form in an instant. You cast *avatar* from your spell slots. The triggering critical hit is reduced to a normal hit, and its damage is applied after gaining the *avatar* spell's temporary Hit Points.",
     "data": {
       "level": 20,
       "rarity": "common",
@@ -15662,6 +15662,100 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "C31A7A83-C635-5E27-916E-499169EADBAF",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Fey Realm Adept",
+    "slug": "fey-realm-adept-player-core",
+    "descr": "**Prerequisites** at least one primal innate spell\n\nOver time your fey magic has grown stronger. You gain [Invisibility](/spell/invisibility-player-core) and [Revealing Light](/spell/revealing-light-player-core) as 2nd-rank primal innate spells. You can cast each of these primal innate spells once per day.",
+    "data": {
+      "level": 9,
+      "rarity": "common",
+      "traits": [
+        "gnome"
+      ],
+      "prerequisites": "at least one primal innate spell",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** at least one primal innate spell\n\nOver time your fey magic has grown stronger. You gain Invisibility and Revealing Light as 2nd-rank primal innate spells. You can cast each of these primal innate spells once per day.",
+      "traitLinks": [
+        {
+          "label": "gnome",
+          "slug": "gnome"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "gnome",
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Player Core",
+        "page": 53,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=4433"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "3CF066FE-4764-519D-AADD-972EC2C79F53",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Fey Realm Magic",
+    "slug": "fey-realm-magic-player-core",
+    "descr": "Your connection to the primordial plane of the fey grants you a primal innate spell, much like those of the fey. Choose one cantrip from the primal spell list. You can cast this spell as a primal innate spell at will. A cantrip is heightened to a spell rank equal to half your level rounded up.",
+    "data": {
+      "level": 1,
+      "rarity": "common",
+      "traits": [
+        "gnome"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "Your connection to the primordial plane of the fey grants you a primal innate spell, much like those of the fey. Choose one cantrip from the primal spell list. You can cast this spell as a primal innate spell at will. A cantrip is heightened to a spell rank equal to half your level rounded up.",
+      "traitLinks": [
+        {
+          "label": "gnome",
+          "slug": "gnome"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "gnome",
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Player Core",
+        "page": 52,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=4425"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "3C1D80C1-53FA-56D9-9566-94028BBEB008",
     "kind": "Feat",
     "system": "pf2e",
@@ -20017,6 +20111,52 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "09E895A5-0959-5EFB-AF54-49448702DE43",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Homeward Bound",
+    "slug": "homeward-bound-player-core",
+    "descr": "**Frequency** twice per week\n\n---\n\nThe connection between you and the primordial realm of the fey resonates within your body stronger than it does for most gnomes, allowing you to cross the threshold between the Universe and the primordial realm of the fey. You gain [Interplanar Teleport](/spell/interplanar-teleport-player-core) as a primal innate spell. You can cast it twice per week. This can be used only to travel back and forth between the primordial realm of the fey and the Universe. Due to your body's natural resonance, you can act as a locus for the spell, and you don't require a specially attuned planar key.",
+    "data": {
+      "level": 17,
+      "rarity": "uncommon",
+      "traits": [
+        "gnome"
+      ],
+      "prerequisites": "",
+      "frequency": "twice per week",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Frequency** twice per week\n\n---\n\nThe connection between you and the primordial realm of the fey resonates within your body stronger than it does for most gnomes, allowing you to cross the threshold between the Universe and the primordial realm of the fey. You gain Interplanar Teleport as a primal innate spell. You can cast it twice per week. This can be used only to travel back and forth between the primordial realm of the fey and the Universe. Due to your body's natural resonance, you can act as a locus for the spell, and you don't require a specially attuned planar key.",
+      "traitLinks": [
+        {
+          "label": "gnome",
+          "slug": "gnome"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "gnome",
+      "player-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Player Core",
+        "page": 53
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "75E4999A-EE4A-54C3-B0C9-BDC056514893",
     "kind": "Feat",
     "system": "pf2e",
@@ -23923,7 +24063,7 @@
     "systemVersion": "1.2.10",
     "name": "Lesson of Death",
     "slug": "lesson-of-death-player-core",
-    "descr": "You gain the [Curse Of Death](/spell/curse-of-death-player-core) hex, and your familiar learns Raise Dead.",
+    "descr": "You gain the [Curse Of Death](/spell/curse-of-death-player-core) hex, and your familiar learns [Raise Dead](/spell/raise-dead-player-core).",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -40915,6 +41055,53 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "486C417D-6A07-5E13-8628-B8780815BA7B",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Spinner of Threads",
+    "slug": "spinner-of-threads-player-core",
+    "descr": "**Spell List** occult\n\n**Patron Skill** Occultism\n\n**Lesson of Fate's Vicissitudes** Your patron's harsh lesson is that fate spares no one, rising and falling in turn for all. You gain the [Nudge Fate](/spell/nudge-fate-player-core) hex cantrip and your familiar learns [Sure Strike](/spell/sure-strike-player-core).\n\n**Familiar of Balanced Luck** Your familiar has a spot on its body that looks like a good luck charm or a bad omen, depending on the angle. When you Cast or Sustain a hex, one creature within 15 feet of your familiar gets your choice of either a +1 status bonus to its AC or a –1 status penalty to its AC until the start of your next turn.",
+    "data": {
+      "level": 1,
+      "rarity": "common",
+      "traits": [
+        "witch"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Spell List** occult\n\n**Patron Skill** Occultism\n\n**Lesson of Fate's Vicissitudes** Your patron's harsh lesson is that fate spares no one, rising and falling in turn for all. You gain the Nudge Fate hex cantrip and your familiar learns Sure Strike.\n\n**Familiar of Balanced Luck** Your familiar has a spot on its body that looks like a good luck charm or a bad omen, depending on the angle. When you Cast or Sustain a hex, one creature within 15 feet of your familiar gets your choice of either a +1 status bonus to its AC or a –1 status penalty to its AC until the start of your next turn.",
+      "traitLinks": [
+        {
+          "label": "witch",
+          "slug": "witch"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "player-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "player-core",
+      "remaster",
+      "witch"
+    ],
+    "sources": [
+      {
+        "name": "Player Core",
+        "page": 185,
+        "url": "https://2e.aonprd.com/Patrons.aspx?ID=16"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "1CF97FC7-E119-5BD9-89E3-11A0D9FD6A8B",
     "kind": "Feat",
     "system": "pf2e",
@@ -48677,7 +48864,7 @@
     "systemVersion": "1.2.10",
     "name": "Witch Lessons",
     "slug": "witch-lessons-player-core",
-    "descr": "A witch's knowledge from their patron comes in the form of lessons, which you can learn by selecting feats like Basic Lesson. Each lesson grants you a hex and teaches your familiar a new spell, adding it to the spells you can prepare using your witch spellcasting. You gain this spell even if it's not on your tradition's spell list.\n\n#### **BASIC LESSONS**\n\nYou can select from these lessons when a feat or another effect grants you a basic lesson.\n\n**Lesson of Dreams** You gain the [Veil Of Dreams](/spell/veil-of-dreams-player-core) hex, and your familiar learns [Sleep](/spell/sleep-player-core).\n\n**Lesson of the Elements** You gain the [Elemental Betrayal](/spell/elemental-betrayal-player-core) hex. Your familiar learns your choice of [Breathe Fire](/spell/breathe-fire-player-core), [Air Bubble](/spell/air-bubble-player-core), [Hydraulic Push](/spell/hydraulic-push-player-core), or [Pummeling Rubble](/spell/pummeling-rubble-player-core).\n\n**Lesson of Life** You gain the [Life Boost](/spell/life-boost-player-core) hex, and your familiar learns [Spirit Link](/spell/spirit-link-player-core).\n\n**Lesson of Protection** You gain the [Blood Ward](/spell/blood-ward-player-core) hex; your familiar learns [Mystic Armor](/spell/mystic-armor-player-core).\n\n**Lesson of Vengeance** You gain the [Needle Of Vengeance](/spell/needle-of-vengeance-player-core) hex, and your familiar learns [Phantom Pain](/spell/phantom-pain-player-core).\n\nUncommon\n\n**Lesson of Calamity:** You gain the Stumbling Curse hex, and your familiar learns [Ill Omen](/spell/ill-omen-player-core).\n\n#### **GREATER LESSONS**\n\nYou can select from these lessons when a feat or other effect grants you a greater lesson.\n\n**Lesson of Mischief** You gain the [Deceiver'S Cloak](/spell/deceiver-s-cloak-player-core) hex, and your familiar learns [Mad Monkeys](/spell/mad-monkeys-player-core).\n\n**Lesson of Shadow** You gain the [Malicious Shadow](/spell/malicious-shadow-player-core) hex, and your familiar learns [Chilling Darkness](/spell/chilling-darkness-player-core).\n\n**Lesson of Snow** You gain the [Personal Blizzard](/spell/personal-blizzard-player-core) hex, and your familiar learns [Wall Of Wind](/spell/wall-of-wind-player-core).\n\n**Lesson of Favors** You gain the [Return The Favor](/spell/return-the-favor-dark-archive) hex, and your familiar learns [Mind Of Menace](/spell/mind-of-menace-impossible-magic-spell-spell-2769).\n\n**Lesson of Decay** All living things eventually decay, feeding fungus and insect. You gain the [Mycological Malady](/spell/mycological-malady-howl-of-the-wild) hex, and your familiar learns [Insect Form](/spell/insect-form-player-core).\n\n**Lesson of the Flock** Power flows when many work as one. You gain the [Sheltering Wings](/spell/sheltering-wings-howl-of-the-wild) hex, and your familiar learns [Levitate](/spell/levitate-player-core).\n\n**Lesson of the Shark** Learn the ways of this deadly oceanic predator. You gain the [Blood In The Water](/spell/blood-in-the-water-howl-of-the-wild) hex, and your familiar learns [Feet To Fins](/spell/feet-to-fins-player-core).\n\n#### **MAJOR LESSONS**\n\nYou can select from these lessons when a feat or other effect grants you a major lesson.\n\n**Lesson of Bargains** You gain the [Over The Coals](/spell/over-the-coals-dark-archive) hex, and your familiar learns [Subconscious Suggestion](/spell/subconscious-suggestion-player-core).\n\n**Lesson of Death** You gain the [Curse Of Death](/spell/curse-of-death-player-core) hex, and your familiar learns Raise Dead.\n\n**Lesson of Renewal** You gain the [Restorative Moment](/spell/restorative-moment-player-core) hex, and your familiar learns [Field Of Life](/spell/field-of-life-player-core).\n\nRare\n\n**Lesson of Frozen Queen** You gain the Glacial Heart hex and your familiar learns [Wall Of Ice](/spell/wall-of-ice-player-core).",
+    "descr": "A witch's knowledge from their patron comes in the form of lessons, which you can learn by selecting feats like Basic Lesson. Each lesson grants you a hex and teaches your familiar a new spell, adding it to the spells you can prepare using your witch spellcasting. You gain this spell even if it's not on your tradition's spell list.\n\n#### **BASIC LESSONS**\n\nYou can select from these lessons when a feat or another effect grants you a basic lesson.\n\n**Lesson of Dreams** You gain the [Veil Of Dreams](/spell/veil-of-dreams-player-core) hex, and your familiar learns [Sleep](/spell/sleep-player-core).\n\n**Lesson of the Elements** You gain the [Elemental Betrayal](/spell/elemental-betrayal-player-core) hex. Your familiar learns your choice of [Breathe Fire](/spell/breathe-fire-player-core), [Air Bubble](/spell/air-bubble-player-core), [Hydraulic Push](/spell/hydraulic-push-player-core), or [Pummeling Rubble](/spell/pummeling-rubble-player-core).\n\n**Lesson of Life** You gain the [Life Boost](/spell/life-boost-player-core) hex, and your familiar learns [Spirit Link](/spell/spirit-link-player-core).\n\n**Lesson of Protection** You gain the [Blood Ward](/spell/blood-ward-player-core) hex; your familiar learns [Mystic Armor](/spell/mystic-armor-player-core).\n\n**Lesson of Vengeance** You gain the [Needle Of Vengeance](/spell/needle-of-vengeance-player-core) hex, and your familiar learns [Phantom Pain](/spell/phantom-pain-player-core).\n\nUncommon\n\n**Lesson of Calamity:** You gain the Stumbling Curse hex, and your familiar learns [Ill Omen](/spell/ill-omen-player-core).\n\n#### **GREATER LESSONS**\n\nYou can select from these lessons when a feat or other effect grants you a greater lesson.\n\n**Lesson of Mischief** You gain the [Deceiver'S Cloak](/spell/deceiver-s-cloak-player-core) hex, and your familiar learns [Mad Monkeys](/spell/mad-monkeys-player-core).\n\n**Lesson of Shadow** You gain the [Malicious Shadow](/spell/malicious-shadow-player-core) hex, and your familiar learns [Chilling Darkness](/spell/chilling-darkness-player-core).\n\n**Lesson of Snow** You gain the [Personal Blizzard](/spell/personal-blizzard-player-core) hex, and your familiar learns [Wall Of Wind](/spell/wall-of-wind-player-core).\n\n**Lesson of Favors** You gain the [Return The Favor](/spell/return-the-favor-dark-archive) hex, and your familiar learns [Mind Of Menace](/spell/mind-of-menace-impossible-magic-spell-spell-2769).\n\n**Lesson of Decay** All living things eventually decay, feeding fungus and insect. You gain the [Mycological Malady](/spell/mycological-malady-howl-of-the-wild) hex, and your familiar learns [Insect Form](/spell/insect-form-player-core).\n\n**Lesson of the Flock** Power flows when many work as one. You gain the [Sheltering Wings](/spell/sheltering-wings-howl-of-the-wild) hex, and your familiar learns [Levitate](/spell/levitate-player-core).\n\n**Lesson of the Shark** Learn the ways of this deadly oceanic predator. You gain the [Blood In The Water](/spell/blood-in-the-water-howl-of-the-wild) hex, and your familiar learns [Feet To Fins](/spell/feet-to-fins-player-core).\n\n#### **MAJOR LESSONS**\n\nYou can select from these lessons when a feat or other effect grants you a major lesson.\n\n**Lesson of Bargains** You gain the [Over The Coals](/spell/over-the-coals-dark-archive) hex, and your familiar learns [Subconscious Suggestion](/spell/subconscious-suggestion-player-core).\n\n**Lesson of Death** You gain the [Curse Of Death](/spell/curse-of-death-player-core) hex, and your familiar learns [Raise Dead](/spell/raise-dead-player-core).\n\n**Lesson of Renewal** You gain the [Restorative Moment](/spell/restorative-moment-player-core) hex, and your familiar learns [Field Of Life](/spell/field-of-life-player-core).\n\nRare\n\n**Lesson of Frozen Queen** You gain the Glacial Heart hex and your familiar learns [Wall Of Ice](/spell/wall-of-ice-player-core).",
     "data": {
       "level": 1,
       "rarity": "common",

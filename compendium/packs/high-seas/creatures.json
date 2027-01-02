@@ -1,5 +1,313 @@
 [
   {
+    "id": "D9C79197-712D-570B-91E2-30C52A843BB0",
+    "kind": "Creature",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Bone Ship",
+    "slug": "bone-ship-high-seas-creature-creature-4838",
+    "descr": "",
+    "data": {
+      "level": 18,
+      "rarity": "rare",
+      "size": "gargantuan",
+      "traits": [
+        "undead",
+        "unholy"
+      ],
+      "attributes": {
+        "str": 9,
+        "dex": 5,
+        "con": 9,
+        "int": 1,
+        "wis": 6,
+        "cha": 5
+      },
+      "perception": 32,
+      "ac": {
+        "value": 42,
+        "details": ""
+      },
+      "hp": {
+        "value": 415,
+        "details": ""
+      },
+      "saves": {
+        "fortitude": 33,
+        "reflex": 27,
+        "will": 30,
+        "details": "all-around vision"
+      },
+      "skills": {
+        "athletics": 33,
+        "intimidation": 31
+      },
+      "loreSkills": [
+        {
+          "name": "Sailing Lore",
+          "value": 37
+        }
+      ],
+      "languages": [
+        "common",
+        "necril"
+      ],
+      "senses": "[darkvision](/action/darkvision-monster-core)",
+      "immunities": [
+        "bleed",
+        "[death effects](/rule/death-effects-rules-2331)",
+        "[disease](/trait/disease)",
+        "[paralyzed](/condition/paralyzed-player-core)",
+        "[poison](/trait/poison)",
+        "skeleton crew",
+        "[unconscious](/condition/unconscious-player-core)"
+      ],
+      "weaknesses": {},
+      "resistances": {
+        "cold": 10,
+        "electricity": 10,
+        "fire": 10,
+        "piercing": 10,
+        "slashing": 10
+      },
+      "movement": {
+        "swim": 40
+      },
+      "attacks": [
+        {
+          "name": "hull",
+          "type": "melee",
+          "actions": "one",
+          "attack": 35,
+          "traits": [
+            "reach-20"
+          ],
+          "damage": "3d10+17 bludgeoning plus 2d10 void"
+        },
+        {
+          "name": "skeleton crew",
+          "type": "melee",
+          "actions": "one",
+          "attack": 35,
+          "traits": [
+            "agile"
+          ],
+          "damage": "3d6+17 slashing plus 2d10 void"
+        },
+        {
+          "name": "bone cannon",
+          "type": "ranged",
+          "actions": "one",
+          "attack": 35,
+          "traits": [
+            "brutal",
+            "divine",
+            "range-increment-100",
+            "void"
+          ],
+          "damage": "2d12+12 bludgeoning damage plus 2d10 void"
+        }
+      ],
+      "abilities": {
+        "interaction": [],
+        "defensive": [
+          {
+            "name": "Blood Wake",
+            "text": "30 feet. The churning water around the bone ship tinges red with seeping blood. A living creature that enters water in the aura sees visions of itself drowning in the blood and must attempt a DC 37 Will save. On a failure, the creature becomes frightened 2 (frightened 4 on a critical failure) and stunned 1, and it takes a –4 status penalty to Athletics checks to [Swim](/action/swim-player-core). Regardless of the result of its saving throw, the creature is temporarily immune for 1 hour.",
+            "traits": [
+              "aura",
+              "divine",
+              "emotion",
+              "fear",
+              "mental"
+            ],
+            "description": "30 feet. The churning water around the bone ship tinges red with seeping blood. A living creature that enters water in the aura sees visions of itself drowning in the blood and must attempt a DC 37 Will save. On a failure, the creature becomes frightened 2 (frightened 4 on a critical failure) and stunned 1, and it takes a –4 status penalty to Athletics checks to [Swim](/action/swim-player-core). Regardless of the result of its saving throw, the creature is temporarily immune for 1 hour."
+          },
+          {
+            "name": "Skeleton Crew",
+            "text": "The bone ship is compelled not by a single mind but by the collective consciousness of dead sailors' souls. The ship is immune to mental effects that target only a specific number of creatures. It's still subject to mental effects that affect all creatures in an area. Any creature that tries to communicate with the ship via telepathy or read its thoughts hears the dying screams and gasps of the crew, and is targeted with a 9th-rank _warp mind_spell (DC 41).\nThe ship animates skeletal crew members out of its own bones, arming them with rusty old cutlasses or other armaments so they can attack anyone who comes next to the ship. These entities have appearances matching those the bound souls had in life but aren't truly individuals; anything that targets them targets the bone ship they're a part of.\nHundreds of soul gems decorate the ship's exterior, each holding one soul. These gems can hold souls of creatures whose level was 16th or lower, and they have no value. If the ship is destroyed, all these gems shatter, freeing the souls within.",
+            "traits": [
+              "divine",
+              "unholy"
+            ],
+            "description": "The bone ship is compelled not by a single mind but by the collective consciousness of dead sailors' souls. The ship is immune to mental effects that target only a specific number of creatures. It's still subject to mental effects that affect all creatures in an area. Any creature that tries to communicate with the ship via telepathy or read its thoughts hears the dying screams and gasps of the crew, and is targeted with a 9th-rank _warp mind_spell (DC 41).\nThe ship animates skeletal crew members out of its own bones, arming them with rusty old cutlasses or other armaments so they can attack anyone who comes next to the ship. These entities have appearances matching those the bound souls had in life but aren't truly individuals; anything that targets them targets the bone ship they're a part of.\nHundreds of soul gems decorate the ship's exterior, each holding one soul. These gems can hold souls of creatures whose level was 16th or lower, and they have no value. If the ship is destroyed, all these gems shatter, freeing the souls within."
+          }
+        ],
+        "offensive": [
+          {
+            "name": "Cannonade",
+            "text": "The bone ship makes four bone cannon Strikes, each targeting a different creature.",
+            "traits": [],
+            "actions": "two",
+            "description": "The bone ship makes four bone cannon Strikes, each targeting a different creature."
+          },
+          {
+            "name": "Chain Shot",
+            "text": "The bone ship makes a special bone cannon [Strike](/action/strike-player-core), firing a chain made of bones. A creature hit by this Strike is grabbed by the chain ([Escape](/action/escape-player-core) DC 41). The bone ship can use [Interact](/action/interact-player-core) actions to reel in a grabbed creature 50 feet per action spent, and when the ship moves, it pulls the grabbed creature along with it.",
+            "traits": [],
+            "actions": "one",
+            "description": "The bone ship makes a special bone cannon [Strike](/action/strike-player-core), firing a chain made of bones. A creature hit by this Strike is grabbed by the chain ([Escape](/action/escape-player-core) DC 41). The bone ship can use [Interact](/action/interact-player-core) actions to reel in a grabbed creature 50 feet per action spent, and when the ship moves, it pulls the grabbed creature along with it."
+          },
+          {
+            "name": "Crew's Call",
+            "text": "The crew lets out an anguished cry in unison. This is a _wails of the damned_ spell in a 100-foot emanation (DC 39). In addition, any creature within 5 feet of the ship is automatically grabbed by the crew. The ship can't use Crew's Call again for 1d4+1 rounds.",
+            "traits": [
+              "divine"
+            ],
+            "actions": "two",
+            "description": "The crew lets out an anguished cry in unison. This is a _wails of the damned_ spell in a 100-foot emanation (DC 39). In addition, any creature within 5 feet of the ship is automatically grabbed by the crew. The ship can't use Crew's Call again for 1d4+1 rounds."
+          },
+          {
+            "name": "Keelhaul",
+            "text": "As Trample (Huge or smaller, hull, DC 43), but the bone ship Swims up to double its [swim Speed](/rule/swim-speed-rules-2351) instead of Striding, and each creature that fails its save is also dragged under the ship. The GM places each creature dragged along in an underwater space adjacent to the bone ship at the end of the ship's movement.",
+            "traits": [],
+            "actions": "three",
+            "description": "As Trample (Huge or smaller, hull, DC 43), but the bone ship Swims up to double its [swim Speed](/rule/swim-speed-rules-2351) instead of Striding, and each creature that fails its save is also dragged under the ship. The GM places each creature dragged along in an underwater space adjacent to the bone ship at the end of the ship's movement."
+          },
+          {
+            "name": "Press-Gang Soul",
+            "text": "The bone ship casts _seize soul_. The target must have died due to the bone ship's assault or from drowning. The creature's soul becomes part of the ghostly crew. A new soul gem grows on the ship, and the bone ship is quickened for 1 minute. It can use the extra action only to [Strike](/action/strike-player-core) or [Swim](/action/swim-player-core).",
+            "traits": [
+              "divine"
+            ],
+            "actions": "one",
+            "description": "The bone ship casts _seize soul_. The target must have died due to the bone ship's assault or from drowning. The creature's soul becomes part of the ghostly crew. A new soul gem grows on the ship, and the bone ship is quickened for 1 minute. It can use the extra action only to [Strike](/action/strike-player-core) or [Swim](/action/swim-player-core)."
+          },
+          {
+            "name": "Trawl for Bones",
+            "text": "The bone ship spends 1 day scavenging bones from the sea and restores itself to full Hit Points.\n\n## Piloting a Bone Ship\n\nWhen a bone ship is defeated without being destroyed, or is commandeered by a more powerful undead, it can be used as a vehicle. It uses its normal Speed and defenses, and adds the following statistics.\n **Space** 100 feet long, 20 feet wide, 25 feet high\n **Crew** 1 pilot, 12 crew\n **Passengers** 12\n **Piloting Check** Sailing Lore (DC 40), Religion (DC 38); the ship's propulsion is wind if Sailing Lore is used, or magical if Religion is used\n **Collision** 9d10 bludgeoning plus 5d6 void (DC 38)",
+            "traits": [
+              "downtime"
+            ],
+            "description": "The bone ship spends 1 day scavenging bones from the sea and restores itself to full Hit Points.\n\n## Piloting a Bone Ship\n\nWhen a bone ship is defeated without being destroyed, or is commandeered by a more powerful undead, it can be used as a vehicle. It uses its normal Speed and defenses, and adds the following statistics.\n **Space** 100 feet long, 20 feet wide, 25 feet high\n **Crew** 1 pilot, 12 crew\n **Passengers** 12\n **Piloting Check** Sailing Lore (DC 40), Religion (DC 38); the ship's propulsion is wind if Sailing Lore is used, or magical if Religion is used\n **Collision** 9d10 bludgeoning plus 5d6 void (DC 38)"
+          }
+        ]
+      },
+      "recallKnowledge": {
+        "dc": 43,
+        "skills": [
+          "religion"
+        ],
+        "subjects": [
+          "undead"
+        ],
+        "entries": [
+          {
+            "subject": "undead",
+            "skills": [
+              "religion"
+            ]
+          }
+        ]
+      },
+      "recallKnowledgeText": "DC 43 (Religion)",
+      "languagesText": "Common, Necril",
+      "traitLinks": [
+        {
+          "label": "undead",
+          "slug": "undead"
+        },
+        {
+          "label": "unholy",
+          "slug": "unholy"
+        }
+      ],
+      "senseEntries": [
+        {
+          "name": "darkvision",
+          "reference": "/action/darkvision-monster-core"
+        }
+      ],
+      "immunityEditor": {
+        "entries": [
+          {
+            "name": "bleed"
+          },
+          {
+            "name": "death effects",
+            "reference": "/rule/death-effects-rules-2331"
+          },
+          {
+            "name": "disease",
+            "reference": "/trait/disease"
+          },
+          {
+            "name": "paralyzed",
+            "reference": "/condition/paralyzed-player-core"
+          },
+          {
+            "name": "poison",
+            "reference": "/trait/poison"
+          },
+          {
+            "name": "skeleton crew"
+          },
+          {
+            "name": "unconscious",
+            "reference": "/condition/unconscious-player-core"
+          }
+        ]
+      },
+      "skillsEditor": {
+        "skills": {
+          "athletics": 33,
+          "intimidation": 31
+        },
+        "loreSkills": [
+          {
+            "name": "Sailing Lore",
+            "value": 37
+          }
+        ]
+      },
+      "resistanceEntries": [
+        {
+          "type": "cold",
+          "value": 10
+        },
+        {
+          "type": "electricity",
+          "value": 10
+        },
+        {
+          "type": "fire",
+          "value": 10
+        },
+        {
+          "type": "piercing",
+          "value": 10
+        },
+        {
+          "type": "slashing",
+          "value": 10
+        }
+      ],
+      "languagesDetails": "(can't speak any language)"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "high-seas",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "creature",
+      "high-seas",
+      "remaster",
+      "undead",
+      "unholy"
+    ],
+    "sources": [
+      {
+        "name": "High Seas",
+        "url": "https://2e.aonprd.com/Monsters.aspx?ID=4838",
+        "page": 112
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "3DDC0AF6-BC96-50FD-BF53-AC430565FDFD",
     "kind": "Creature",
     "system": "pf2e",
@@ -648,11 +956,11 @@
         },
         {
           "label": "demon",
-          "slug": ""
+          "slug": "demon"
         },
         {
           "label": "fiend",
-          "slug": ""
+          "slug": "fiend"
         },
         {
           "label": "unholy",
@@ -1898,11 +2206,11 @@
         },
         {
           "label": "daemon",
-          "slug": ""
+          "slug": "daemon"
         },
         {
           "label": "fiend",
-          "slug": ""
+          "slug": "fiend"
         },
         {
           "label": "unholy",

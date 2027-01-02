@@ -188,6 +188,148 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
+    "id": "EA4A3C42-BB53-5395-BC37-B62897947D5B",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Fascinating Flutter",
+    "slug": "fascinating-flutter-high-seas-familiar-ability-familiar-ability-192",
+    "descr": "**Actions** 2\n\n**Ability Type** Specific Familiar — [Royal Gull](/rule/royal-gull-high-seas-familiar-specific-familiar-specific-58)\n\nThe royal gull flaps its wings releasing iridescent dust in a 10-foot [cone](/rule/cone-rules-2386). Each creature in the area must attempt a Will save against your class DC or spell DC, whichever is higher. A creature that fails its save is [dazzled](/condition/dazzled-player-core) for 1 round; on a critical failure, the duration is 1 minute.",
+    "data": {
+      "type": "other",
+      "category": "Familiar Ability",
+      "breadcrumbs": [],
+      "referenceUrl": "https://2e.aonprd.com/Familiars.aspx?ID=192"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "high-seas",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "familiar-ability",
+      "high-seas",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "High Seas",
+        "url": "https://2e.aonprd.com/Familiars.aspx?ID=192",
+        "page": 51
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "8B7BADD8-2B85-5CEF-80C6-C7CFEE7B1386",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Fruity Ambrosia",
+    "slug": "fruity-ambrosia-high-seas-familiar-ability-familiar-ability-193",
+    "descr": "**Ability Type** Specific Familiar — [Wildtwig](/rule/wildtwig-high-seas-familiar-specific-familiar-specific-59)\n\nThe peach growing from a wildtwig’s horn is magical, tasting like the favorite fruit of the one who consumes it, providing them some temporary rejuvenation. A single fruit lasts for 8 hours after picked. When consumed as an [Interact](/action/interact-player-core) action, the peach provides [temporary Hit Points](/rule/temporary-hit-points-rules-2321) equal to the creature’s level for 1 hour. Eating a second fruit within an hour provides no benefits, instead making the creature [sickened](/condition/sickened-player-core) 1 for 10 minutes. It takes 10 minutes for the wildtwig to grown another, and during this time, they must remain calm and focused on producing the fruit; they are unable to perform any other actions.",
+    "data": {
+      "type": "other",
+      "category": "Familiar Ability",
+      "breadcrumbs": [],
+      "referenceUrl": "https://2e.aonprd.com/Familiars.aspx?ID=193"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "high-seas",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "familiar-ability",
+      "high-seas",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "High Seas",
+        "url": "https://2e.aonprd.com/Familiars.aspx?ID=193",
+        "page": 51
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "16A44745-F51E-5374-A6AD-06A88BC70760",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Gold Scent",
+    "slug": "gold-scent-high-seas-familiar-ability-familiar-ability-190",
+    "descr": "**Ability Type** Specific Familiar — [Golden Ermine](/rule/golden-ermine-high-seas-familiar-specific-familiar-specific-57)\n\nYour golden stoat familiar gains an [imprecise sense](/rule/imprecise-senses-rules-2407) with a range of 30 feet that enables it to smell objects made of gold.",
+    "data": {
+      "type": "other",
+      "category": "Familiar Ability",
+      "breadcrumbs": [],
+      "referenceUrl": "https://2e.aonprd.com/Familiars.aspx?ID=190"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "high-seas",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "familiar-ability",
+      "high-seas",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "High Seas",
+        "url": "https://2e.aonprd.com/Familiars.aspx?ID=190",
+        "page": 51
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "C1CDB376-1B34-5F77-BB95-AF981557BA8A",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Golden Ermine",
+    "slug": "golden-ermine-high-seas-familiar-specific-familiar-specific-57",
+    "descr": "**Access** You must be from the island specified for this familiar in High Seas, p. 50.\n\n**Required Number of Abilities** 4\n\n**Granted Abilities** [Climber](/action/climber-player-core), [Darkvision](/action/darkvision-player-core), [Touch Telepathy](/action/touch-telepathy-player-core), [Valet](/action/valet-player-core)\n\n[Gold Scent](/rule/gold-scent-high-seas-familiar-ability-familiar-ability-190), [Twinkle Tail](/rule/twinkle-tail-high-seas-familiar-ability-familiar-ability-191)",
+    "data": {
+      "type": "other",
+      "category": "Specific Familiar",
+      "breadcrumbs": [],
+      "referenceUrl": "https://2e.aonprd.com/Familiars.aspx?ID=57&Specific=true"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "high-seas",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "beast",
+      "familiar-specific",
+      "high-seas",
+      "remaster",
+      "specific-familiar"
+    ],
+    "sources": [
+      {
+        "name": "High Seas",
+        "url": "https://2e.aonprd.com/Familiars.aspx?ID=57&Specific=true",
+        "page": 50
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "D7F8833B-3965-54BF-A81F-54D73404B212",
     "kind": "Rule",
     "system": "pf2e",
@@ -524,6 +666,43 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
+    "id": "5E58840B-2627-57FA-B6F1-6751C3546A50",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Royal Gull",
+    "slug": "royal-gull-high-seas-familiar-specific-familiar-specific-58",
+    "descr": "**Access** You must be from the island specified for this familiar in High Seas, p. 51.\n\n**Required Number of Abilities** 2\n\n**Granted Abilities** [Flier](/action/flier-player-core), [Speech](/action/speech-player-core)\n\n[Fascinating Flutter](/rule/fascinating-flutter-high-seas-familiar-ability-familiar-ability-192)",
+    "data": {
+      "type": "other",
+      "category": "Specific Familiar",
+      "breadcrumbs": [],
+      "referenceUrl": "https://2e.aonprd.com/Familiars.aspx?ID=58&Specific=true"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "high-seas",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "beast",
+      "familiar-specific",
+      "high-seas",
+      "remaster",
+      "specific-familiar"
+    ],
+    "sources": [
+      {
+        "name": "High Seas",
+        "url": "https://2e.aonprd.com/Familiars.aspx?ID=58&Specific=true",
+        "page": 51
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "C934E36E-5A6F-5782-AA99-494F6BB141F5",
     "kind": "Rule",
     "system": "pf2e",
@@ -750,6 +929,41 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
+    "id": "C1898DCC-4F04-5756-9D57-60F9FD03801B",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Twinkle Tail",
+    "slug": "twinkle-tail-high-seas-familiar-ability-familiar-ability-191",
+    "descr": "**Actions** 1\n\n**Ability Type** Specific Familiar — [Golden Ermine](/rule/golden-ermine-high-seas-familiar-specific-familiar-specific-57)\n\nThe golden stoat shakes its tail and grants a good fortune boon to a willing target within 30 feet of it. The boon allows the target to roll an attack roll or saving throw twice and use the higher result. The target chooses which roll to use the boon on before rolling. Once the target uses the boon, or after 1 minute, it fades away.",
+    "data": {
+      "type": "other",
+      "category": "Familiar Ability",
+      "breadcrumbs": [],
+      "referenceUrl": "https://2e.aonprd.com/Familiars.aspx?ID=191"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "high-seas",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "familiar-ability",
+      "high-seas",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "High Seas",
+        "url": "https://2e.aonprd.com/Familiars.aspx?ID=191",
+        "page": 51
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "69BF5338-1059-5C4B-BBE8-D7142CB53707",
     "kind": "Rule",
     "system": "pf2e",
@@ -781,6 +995,43 @@
         "name": "High Seas",
         "url": "https://2e.aonprd.com/Rules.aspx?ID=3678",
         "page": 37
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "7E35304D-1002-5CDE-902C-97C02204654F",
+    "kind": "Rule",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Wildtwig",
+    "slug": "wildtwig-high-seas-familiar-specific-familiar-specific-59",
+    "descr": "**Access** You must be from the island specified for this familiar in High Seas, p. 51.\n\n**Required Number of Abilities** 6\n\n**Granted Abilities** [Darkvision](/action/darkvision-player-core), [Plant](/action/plant-player-core), [Plant Form](/action/plant-form-player-core), [resistance](/action/resistance-player-core) (poison), [Speech](/action/speech-player-core), [Tough](/action/tough-player-core)\n\n[Fruity Ambrosia](/rule/fruity-ambrosia-high-seas-familiar-ability-familiar-ability-193)",
+    "data": {
+      "type": "other",
+      "category": "Specific Familiar",
+      "breadcrumbs": [],
+      "referenceUrl": "https://2e.aonprd.com/Familiars.aspx?ID=59&Specific=true"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "high-seas",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "beast",
+      "familiar-specific",
+      "high-seas",
+      "remaster",
+      "specific-familiar"
+    ],
+    "sources": [
+      {
+        "name": "High Seas",
+        "url": "https://2e.aonprd.com/Familiars.aspx?ID=59&Specific=true",
+        "page": 51
       }
     ],
     "modifiers": [],

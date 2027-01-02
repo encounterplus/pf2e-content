@@ -490,6 +490,126 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
+    "id": "9F831122-FC74-5C6A-B8B2-20C4EB33DEB0",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Chilled Fire Noodles",
+    "slug": "chilled-fire-noodles-tian-xia-character-guide-equipment-equipment-3458",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n**Access** Origin in the continent covered by Tian Xia Character Guide.\n\n---\n\nThese cool noodles are served with dark fermented sauces and vinegars before finally being tossed with spicy chili oil. When you consume the noodles, you temporarily ignore the -1 status penalty to AC and saving throws caused by the [fatigued](/condition/fatigued-player-core) condition for 1 hour.",
+    "data": {
+      "level": 1,
+      "rarity": "uncommon",
+      "traits": [
+        "consumable",
+        "magical"
+      ],
+      "category": "consumable",
+      "price": "3 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "tian-xia-character-guide",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "consumable",
+      "equipment",
+      "magical",
+      "remaster",
+      "tian-xia-character-guide"
+    ],
+    "sources": [
+      {
+        "name": "Tian Xia Character Guide",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3458",
+        "page": 105
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "AC329A7E-AE74-52E3-A07A-07A1F857D4C5",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Chilled Fire Noodles (Greater)",
+    "slug": "chilled-fire-noodles-greater-tian-xia-character-guide-equipment-equipment-3458-3356",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n**Access** Origin in the continent covered by Tian Xia Character Guide.\n\n---\n\nThese cool noodles are served with dark fermented sauces and vinegars before finally being tossed with spicy chili oil. When you consume the noodles, you temporarily ignore the -1 status penalty to AC and saving throws caused by the [fatigued](/condition/fatigued-player-core) condition for 4 hours.",
+    "data": {
+      "level": 4,
+      "rarity": "uncommon",
+      "traits": [
+        "consumable",
+        "magical"
+      ],
+      "category": "consumable",
+      "price": "15 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "tian-xia-character-guide",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "consumable",
+      "equipment",
+      "magical",
+      "remaster",
+      "tian-xia-character-guide"
+    ],
+    "sources": [
+      {
+        "name": "Tian Xia Character Guide",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3458",
+        "page": 105
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "11E9D495-2387-5316-802D-91DAF57E1A67",
     "kind": "Item",
     "system": "pf2e",
@@ -550,6 +670,126 @@
         "name": "Tian Xia Character Guide",
         "url": "https://2e.aonprd.com/Equipment.aspx?ID=3463",
         "page": 128
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "A369D025-070C-57C5-B50D-8EAF17075292",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Cloud Buns",
+    "slug": "cloud-buns-tian-xia-character-guide-equipment-equipment-3459",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n**Access** Origin in the continent covered by Tian Xia Character Guide.\n\n---\n\nWhite, pillowy dough surrounds an interior containing minced meats, spices, and herbs. The dough is steamed with elemental magic to make it light and airy while keeping the meaty center moist. When you consume a bun, a set of small clouds form around your feet that grant you a fly Speed of 30 feet or your speed, whichever is lower, for 1 round.",
+    "data": {
+      "level": 4,
+      "rarity": "uncommon",
+      "traits": [
+        "consumable",
+        "magical"
+      ],
+      "category": "consumable",
+      "price": "17 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "tian-xia-character-guide",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "consumable",
+      "equipment",
+      "magical",
+      "remaster",
+      "tian-xia-character-guide"
+    ],
+    "sources": [
+      {
+        "name": "Tian Xia Character Guide",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3459",
+        "page": 105
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "F2B5CBFA-D690-5A4A-9FCA-9103CCB7D7E3",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Cloud Buns (Greater)",
+    "slug": "cloud-buns-greater-tian-xia-character-guide-equipment-equipment-3459-3358",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n**Access** Origin in the continent covered by Tian Xia Character Guide.\n\n---\n\nWhite, pillowy dough surrounds an interior containing minced meats, spices, and herbs. The dough is steamed with elemental magic to make it light and airy while keeping the meaty center moist. When you consume a bun, a set of small clouds form around your feet that grant you a fly Speed of 30 feet or your speed, whichever is lower, for 1 minute. You also gain a +2 item bonus to Acrobatics checks to [Maneuver in Flight](/action/maneuver-in-flight-player-core).",
+    "data": {
+      "level": 9,
+      "rarity": "uncommon",
+      "traits": [
+        "consumable",
+        "magical"
+      ],
+      "category": "consumable",
+      "price": "150 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "tian-xia-character-guide",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "consumable",
+      "equipment",
+      "magical",
+      "remaster",
+      "tian-xia-character-guide"
+    ],
+    "sources": [
+      {
+        "name": "Tian Xia Character Guide",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3459",
+        "page": 105
       }
     ],
     "modifiers": [],
@@ -783,6 +1023,86 @@
         "name": "Tian Xia Character Guide",
         "url": "https://2e.aonprd.com/Equipment.aspx?ID=3482",
         "page": 105
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "BBDF669E-E68A-540B-A041-E9722B9EAF22",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Extending Iron Staff",
+    "slug": "extending-iron-staff-tian-xia-character-guide",
+    "descr": "**Usage** held in 2 hands\n\n**Bulk** 2\n\n**Base Weapon** [Bo Staff](/item/bo-staff-tian-xia-character-guide-weapon-weapon-372)\n\n---\n\nThis +3 [major striking](/item/striking-gm-core) greater extending [grievous](/item/grievous-gm-core) bo staff is a legendary artifact. Unlike normal bo staves, the Extending Iron Staff is made of solid iron with two brilliant gold bands at either end.",
+    "data": {
+      "level": 20,
+      "rarity": "unique",
+      "traits": [
+        "artifact",
+        "divine"
+      ],
+      "category": "weapon",
+      "usage": "held in 2 hands",
+      "bulk": "2",
+      "traitLinks": [
+        {
+          "label": "artifact",
+          "slug": "artifact"
+        },
+        {
+          "label": "divine",
+          "slug": "divine"
+        }
+      ],
+      "activation": {
+        "actions": "free",
+        "text": "Close at Hand; **Effect** It’s said that the specified staff-wielding patron tucked this magical staff behind his ear during his travels. When not in use, the Extending Iron Staff shrinks to the size and weight of a needle or toothpick, making it highly concealable (+4 circumstance bonus to Stealth checks to hide it from sight). In this form, the item has negligible Bulk. You can Activate this ability again to return the staff to its normal size."
+      },
+      "activations": [
+        {
+          "actions": "one",
+          "traits": [
+            "concentrate",
+            "manipulate"
+          ],
+          "name": "Meteor Slam",
+          "text": "**Frequency** once per day; **Effect** You extend the staff with the force of a meteor, dealing 10d10 bludgeoning damage to a single creature within 120 feet and making it [enfeebled](/condition/enfeebled-player-core) 1 for 1 day. All other creatures within 10 feet of the target (except the staff’s wielder) take 8d10 [sonic](/trait/sonic) damage (DC 43 basic Reflex save).",
+          "effect": "You extend the staff with the force of a meteor, dealing 10d10 bludgeoning damage to a single creature within 120 feet and making it [enfeebled](/condition/enfeebled-player-core) 1 for 1 day. All other creatures within 10 feet of the target (except the staff’s wielder) take 8d10 [sonic](/trait/sonic) damage (DC 43 basic Reflex save).",
+          "description": "**Frequency** once per day"
+        },
+        {
+          "actions": "one",
+          "traits": [
+            "manipulate"
+          ],
+          "name": "Cloud Somersault",
+          "text": "**Effect** You use the shapeshifting capabilities of this relic to propel yourself great distances. You [Leap](/action/leap-player-core) up to 50 feet in any direction.\n\n**Destruction** Despite being made of iron and gold, mundane heat sources can’t damage the Extending Iron Staff. Magical fire similarly has no effect on this relic. The only way to destroy this item is to expose it to the intense heat of a specific volcano in the depths of the Songil Sea (though which volcano remains shrouded in myth).",
+          "effect": "You use the shapeshifting capabilities of this relic to propel yourself great distances. You [Leap](/action/leap-player-core) up to 50 feet in any direction.\n\n**Destruction** Despite being made of iron and gold, mundane heat sources can’t damage the Extending Iron Staff. Magical fire similarly has no effect on this relic. The only way to destroy this item is to expose it to the intense heat of a specific volcano in the depths of the Songil Sea (though which volcano remains shrouded in myth).",
+          "description": ""
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "tian-xia-character-guide",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "artifact",
+      "divine",
+      "equipment",
+      "remaster",
+      "tian-xia-character-guide",
+      "weapon"
+    ],
+    "sources": [
+      {
+        "name": "Tian Xia Character Guide",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3481",
+        "page": 131
       }
     ],
     "modifiers": [],
@@ -1332,6 +1652,66 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
+    "id": "048FC5AA-C9FA-507F-99FE-F940E25F9756",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Ghost Fowl Porridge",
+    "slug": "ghost-fowl-porridge-tian-xia-character-guide-equipment-equipment-3460",
+    "descr": "**Price** 140 gp\n\n**Usage** held in 1 hand\n\n**Bulk** L\n\n**Access** Origin in the continent covered by Tian Xia Character Guide.\n\n---\n\nThis robust porridge—made from a cockatrice distilled into a broth, hot peppers from a demonic source, and various toppings—causes diners to utter a ghostly wail from the intense heat. Consuming the porridge grants you a +2 item bonus to saving throws against being petrified for 1 hour. You also gain resistance 3 against physical damage for the duration.",
+    "data": {
+      "level": 9,
+      "rarity": "uncommon",
+      "traits": [
+        "consumable",
+        "magical"
+      ],
+      "category": "consumable",
+      "price": "140 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "tian-xia-character-guide",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "consumable",
+      "equipment",
+      "magical",
+      "remaster",
+      "tian-xia-character-guide"
+    ],
+    "sources": [
+      {
+        "name": "Tian Xia Character Guide",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3460",
+        "page": 105
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "FC18E936-2F52-582F-A9DF-AE0FA078804C",
     "kind": "Item",
     "system": "pf2e",
@@ -1589,6 +1969,73 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
+    "id": "DEB189F6-2D7E-573B-94D6-BB041206AB02",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Iron Wine",
+    "slug": "iron-wine-tian-xia-character-guide-equipment-equipment-3455",
+    "descr": "**Price** 3 gp\n\n**Usage** held in 1 hand\n\n**Bulk** L\n\n**Access** Origin in the continent covered by Tian Xia Character Guide.\n\n---\n\nThis strong, clear liquor is made from fermented rice. When you drink a cup of iron wine, your sweat becomes highly combustive for the next 10 minutes, igniting with the slightest bit of friction. This causes your [unarmed](/trait/unarmed) attacks to deal an additional 1d4 [fire](/trait/fire) damage for the duration of the effect. Drinking more than one cup of iron wine in a single day gives you [weakness](/rule/diagonal-movement-rules-2357) 5 to fire until your next daily preparations.",
+    "data": {
+      "level": 1,
+      "rarity": "uncommon",
+      "traits": [
+        "alchemical",
+        "consumable",
+        "elixir"
+      ],
+      "category": "held",
+      "price": "3 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "alchemical",
+          "slug": "alchemical"
+        },
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "elixir",
+          "slug": "elixir"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "tian-xia-character-guide",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "alchemical",
+      "consumable",
+      "elixir",
+      "equipment",
+      "held",
+      "remaster",
+      "tian-xia-character-guide"
+    ],
+    "sources": [
+      {
+        "name": "Tian Xia Character Guide",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3455",
+        "page": 104
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "7AD8C0BD-B674-5161-881F-D819C1299909",
     "kind": "Item",
     "system": "pf2e",
@@ -1693,6 +2140,64 @@
       {
         "name": "Tian Xia Character Guide",
         "url": "https://2e.aonprd.com/Weapons.aspx?ID=288",
+        "page": 127
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "D42CF4D7-67B4-5AF5-9307-2E9B0FBCA464",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Kalis",
+    "slug": "kalis-tian-xia-character-guide-weapon-weapon-263",
+    "descr": "**Access** Origin in either region listed for this weapon (Tian Xia Character Guide, p. 127).\n\n**Price** 3 gp\n\n**Damage** 1d8 S\n\n**Bulk** 1\n\n**Hands** 1\n\n**Type** Melee\n\n**Category** Advanced\n\n**Group** Sword\n\n---\n\nA larger version of the asymmetrical, wavy-bladed kris, this double-edged sword is effective at creating grievous injuries.\n\n[Critical Specialization Effects](/rule/critical-specialization-rules-2203)",
+    "data": {
+      "level": 0,
+      "rarity": "uncommon",
+      "traits": [
+        "deadly-d8",
+        "versatile-p"
+      ],
+      "category": "weapon",
+      "price": "3 gp",
+      "bulk": "1",
+      "damage": "1d8 slashing",
+      "hands": "one",
+      "weaponType": "melee",
+      "weaponCategory": "advanced",
+      "weaponGroup": "sword",
+      "traitLinks": [
+        {
+          "label": "deadly-d8",
+          "slug": "deadly"
+        },
+        {
+          "label": "versatile-p",
+          "slug": "versatile"
+        }
+      ],
+      "usage": "held-in-one-hand"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "tian-xia-character-guide",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "deadly-d8",
+      "remaster",
+      "tian-xia-character-guide",
+      "versatile-p",
+      "weapon"
+    ],
+    "sources": [
+      {
+        "name": "Tian Xia Character Guide",
+        "url": "https://2e.aonprd.com/Weapons.aspx?ID=263",
         "page": 127
       }
     ],
@@ -2357,6 +2862,82 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
+    "id": "58D247F5-A0D2-50D4-853D-05641CDA76D8",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Liuyedao",
+    "slug": "liuyedao-tian-xia-character-guide-weapon-weapon-491",
+    "descr": "**Access** Origin in the continent covered by Tian Xia Character Guide.\n\n**Price** 3 gp\n\n**Damage** 1d4 S\n\n**Bulk** L\n\n**Hands** 1\n\n**Type** Melee\n\n**Category** Martial\n\n**Group** Sword\n\n---\n\nThe liuyedao, or willow-leaf saber, is a common, one-handed military saber with a moderately curved blade designed for slashing and chopping attacks.\n\n[Critical Specialization Effects](/rule/critical-specialization-rules-2203)",
+    "data": {
+      "level": 0,
+      "rarity": "common",
+      "traits": [
+        "agile",
+        "deadly-d4",
+        "finesse",
+        "sweep",
+        "versatile-p"
+      ],
+      "category": "weapon",
+      "price": "3 gp",
+      "bulk": "L",
+      "damage": "1d4 slashing",
+      "hands": "one",
+      "weaponType": "melee",
+      "weaponCategory": "martial",
+      "weaponGroup": "sword",
+      "traitLinks": [
+        {
+          "label": "agile",
+          "slug": "agile"
+        },
+        {
+          "label": "deadly-d4",
+          "slug": "deadly"
+        },
+        {
+          "label": "finesse",
+          "slug": "finesse"
+        },
+        {
+          "label": "sweep",
+          "slug": "sweep"
+        },
+        {
+          "label": "versatile-p",
+          "slug": "versatile"
+        }
+      ],
+      "usage": "held-in-one-hand"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "tian-xia-character-guide",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "agile",
+      "deadly-d4",
+      "finesse",
+      "remaster",
+      "sweep",
+      "tian-xia-character-guide",
+      "versatile-p",
+      "weapon"
+    ],
+    "sources": [
+      {
+        "name": "Tian Xia Character Guide",
+        "url": "https://2e.aonprd.com/Weapons.aspx?ID=491",
+        "page": 127
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "159264BD-2C03-57A2-ABBC-7E0145EA6D7A",
     "kind": "Item",
     "system": "pf2e",
@@ -2420,6 +3001,66 @@
         "name": "Tian Xia Character Guide",
         "url": "https://2e.aonprd.com/Weapons.aspx?ID=296",
         "page": 127
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "57CC03F9-339D-5B56-AFB0-065576B26183",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Mounted Hornbow",
+    "slug": "mounted-hornbow-tian-xia-character-guide",
+    "descr": "**Access** Characters of the specific origin on the cited page have access.\n\n**Price** 11 gp\n\n**Damage** 1d8 P\n\n**Bulk** 2\n\n**Hands** 1+\n\n**Range** 40 ft.\n\n**Reload** 0\n\n**Type** Ranged\n\n**Category** Advanced\n\n**Group** Bow\n\nThis bow can be used from horseback.\n\n## Critical Specialization Effects\n\nCertain feats, class features, weapon runes, and other effects can grant you additional benefits when you make a Strike with certain weapons and get a critical success. This is called a critical specialization effect. The exact effect depends on which weapon group your weapon belongs to, as listed below. You can always decide not to add the critical specialization effect of your weapon.\n\n[Critical Specialization Effects](/rule/critical-specialization-rules-2203).",
+    "data": {
+      "level": 0,
+      "rarity": "uncommon",
+      "traits": [
+        "deadly-d6",
+        "propulsive"
+      ],
+      "category": "weapon",
+      "price": "11 gp",
+      "bulk": "2",
+      "damage": "1d8 piercing",
+      "range": 40,
+      "hands": "one-pluss",
+      "weaponType": "ranged",
+      "weaponCategory": "advanced",
+      "weaponGroup": "bow",
+      "traitLinks": [
+        {
+          "label": "deadly-d6",
+          "slug": "deadly"
+        },
+        {
+          "label": "propulsive",
+          "slug": "propulsive"
+        }
+      ],
+      "usage": "held-in-one-plus-hands",
+      "reload": "0"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "tian-xia-character-guide",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "deadly-d6",
+      "propulsive",
+      "remaster",
+      "tian-xia-character-guide",
+      "weapon"
+    ],
+    "sources": [
+      {
+        "name": "Tian Xia Character Guide",
+        "url": "https://2e.aonprd.com/Weapons.aspx?ID=238",
+        "page": 128
       }
     ],
     "modifiers": [],
@@ -3223,6 +3864,201 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
+    "id": "92E004C3-8A87-5B7F-A827-B06652C6F620",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Preserved Moonflower",
+    "slug": "preserved-moonflower-tian-xia-character-guide-equipment-equipment-3457",
+    "descr": "**Price** 60 gp\n\n**Usage** held in 1 hand\n\n**Bulk** L\n\n**Access** Origin in the continent covered by Tian Xia Character Guide.\n\n---\n\nThough these preserved vegetables aren't actual moonflowers, they're made using a moonflower-distilled vinegar. When consumed, tendrils sprout from your veins and curl around you, granting you a +2 status bonus to saves against [void](/trait/void) effects for 10 minutes and reducing your [wounded](/condition/wounded-player-core) condition by up to 2. Eating more than one preserved moonflower dish in a day doesn't grant further benefits and makes you [drained](/condition/drained-player-core) 1.",
+    "data": {
+      "level": 7,
+      "rarity": "uncommon",
+      "traits": [
+        "alchemical",
+        "consumable"
+      ],
+      "category": "held",
+      "price": "60 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "alchemical",
+          "slug": "alchemical"
+        },
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "tian-xia-character-guide",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "alchemical",
+      "consumable",
+      "equipment",
+      "held",
+      "remaster",
+      "tian-xia-character-guide"
+    ],
+    "sources": [
+      {
+        "name": "Tian Xia Character Guide",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3457",
+        "page": 105
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "CB6571A6-DA00-527F-BFD2-1ADD08AF050D",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Rainbow Vinegar",
+    "slug": "rainbow-vinegar-tian-xia-character-guide-equipment-equipment-3456",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n**Access** Origin in the continent covered by Tian Xia Character Guide.\n\n---\n\nBlack swill with multicolored ribbons makes this vinegar look like an oil spill. Ingesting a dose of rainbow vinegar makes your sweat acidic and nonconductive for 10 minutes. During this time, your unarmed attacks deal an additional 1d4 acid damage, and you have resistance 10 to electricity. Vampires find this vinegar particularly harmful and take an additional 2d4 acid damage instead. Taking more than one dose of rainbow vinegar in a single day gives you weakness 5 to acid until your next daily preparations.",
+    "data": {
+      "level": 4,
+      "rarity": "uncommon",
+      "traits": [
+        "alchemical",
+        "consumable",
+        "elixir"
+      ],
+      "category": "held",
+      "price": "15 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "alchemical",
+          "slug": "alchemical"
+        },
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "elixir",
+          "slug": "elixir"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "tian-xia-character-guide",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "alchemical",
+      "consumable",
+      "elixir",
+      "equipment",
+      "held",
+      "remaster",
+      "tian-xia-character-guide"
+    ],
+    "sources": [
+      {
+        "name": "Tian Xia Character Guide",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3456",
+        "page": 105
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "2F089F5D-6A9D-5148-B73C-2801218F2827",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Rainbow Vinegar (Greater)",
+    "slug": "rainbow-vinegar-greater-tian-xia-character-guide-equipment-equipment-3456-3354",
+    "descr": "**Usage** held in 1 hand\n\n**Bulk** L\n\n**Access** Origin in the continent covered by Tian Xia Character Guide.\n\n---\n\nBlack swill with multicolored ribbons makes this vinegar look like an oil spill. Ingesting a dose of rainbow vinegar makes your sweat acidic and nonconductive for 10 minutes. During this time, your unarmed attacks deal an additional 1d8 acid damage, and you have resistance 15 to electricity. Vampires find this vinegar particularly harmful and take an additional 2d8 acid damage instead. Taking more than one dose of rainbow vinegar in a single day gives you weakness 5 to acid until your next daily preparations.",
+    "data": {
+      "level": 12,
+      "rarity": "uncommon",
+      "traits": [
+        "alchemical",
+        "consumable",
+        "elixir"
+      ],
+      "category": "held",
+      "price": "110 gp",
+      "usage": "held in 1 hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "alchemical",
+          "slug": "alchemical"
+        },
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "elixir",
+          "slug": "elixir"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "tian-xia-character-guide",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "alchemical",
+      "consumable",
+      "elixir",
+      "equipment",
+      "held",
+      "remaster",
+      "tian-xia-character-guide"
+    ],
+    "sources": [
+      {
+        "name": "Tian Xia Character Guide",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3456",
+        "page": 105
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "24C24161-EB40-5559-BDC5-7C4EACD55C68",
     "kind": "Item",
     "system": "pf2e",
@@ -3472,6 +4308,76 @@
         "name": "Tian Xia Character Guide",
         "url": "https://2e.aonprd.com/Weapons.aspx?ID=437",
         "page": 128
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "DA8D5714-EEFC-565C-BE45-6BCB76798E3B",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Shuan Ji",
+    "slug": "shuan-ji-tian-xia-character-guide-weapon-weapon-492",
+    "descr": "**Access** Origin in the continent covered by Tian Xia Character Guide.\n\n**Price** 3 gp\n\n**Damage** 1d6 S\n\n**Bulk** 2\n\n**Hands** 2\n\n**Type** Melee\n\n**Category** Martial\n\n**Group** Polearm\n\n---\n\nThe shuan ji is a polearm featuring a long spear point on one end and two crescent-shaped blades that allow the wielder to strike with either side of the weapon.\n\n[Critical Specialization Effects](/rule/critical-specialization-rules-2203)",
+    "data": {
+      "level": 0,
+      "rarity": "uncommon",
+      "traits": [
+        "backswing",
+        "forceful",
+        "reach",
+        "versatile-p"
+      ],
+      "category": "weapon",
+      "price": "3 gp",
+      "bulk": "2",
+      "damage": "1d6 slashing",
+      "hands": "twos",
+      "weaponType": "melee",
+      "weaponCategory": "martial",
+      "weaponGroup": "polearm",
+      "traitLinks": [
+        {
+          "label": "backswing",
+          "slug": "backswing"
+        },
+        {
+          "label": "forceful",
+          "slug": "forceful"
+        },
+        {
+          "label": "reach",
+          "slug": "reach"
+        },
+        {
+          "label": "versatile-p",
+          "slug": "versatile"
+        }
+      ],
+      "usage": "held-in-two-hands"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "tian-xia-character-guide",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "backswing",
+      "forceful",
+      "reach",
+      "remaster",
+      "tian-xia-character-guide",
+      "versatile-p",
+      "weapon"
+    ],
+    "sources": [
+      {
+        "name": "Tian Xia Character Guide",
+        "url": "https://2e.aonprd.com/Weapons.aspx?ID=492",
+        "page": 127
       }
     ],
     "modifiers": [],
@@ -3791,6 +4697,66 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
+    "id": "1C848900-D5E1-5B8C-BF15-F0CDBB6C6975",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Sun Herald's Stylus",
+    "slug": "sun-herald-s-stylus-tian-xia-character-guide-equipment-equipment-3473",
+    "descr": "**Price** 4,000 gp\n\n**Usage** held in 1 hand\n\n**Bulk** 1\n\n---\n\nWhile you hold it, you gain a +2 item bonus to Calligraphy Lore and Medicine checks.",
+    "data": {
+      "level": 14,
+      "rarity": "common",
+      "traits": [
+        "magical"
+      ],
+      "category": "held",
+      "price": "4,000 gp",
+      "usage": "held in 1 hand",
+      "bulk": "1",
+      "traitLinks": [
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "two",
+          "traits": [
+            "manipulate"
+          ],
+          "name": "Rejuvenating Ink",
+          "text": "**Frequency** once per day; **Effect** Drawing a circle on the ground with your stylus, you cast [_field of life_](/spell/field-of-life-player-core) centered on yourself.",
+          "effect": "Drawing a circle on the ground with your stylus, you cast [_field of life_](/spell/field-of-life-player-core) centered on yourself.",
+          "description": "**Frequency** once per day"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "tian-xia-character-guide",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "equipment",
+      "held",
+      "magical",
+      "remaster",
+      "tian-xia-character-guide"
+    ],
+    "sources": [
+      {
+        "name": "Tian Xia Character Guide",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3473",
+        "page": 130
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "F04E5D1C-0FA7-5719-8B8E-47D8D96A83EB",
     "kind": "Item",
     "system": "pf2e",
@@ -4057,6 +5023,70 @@
       {
         "name": "Tian Xia Character Guide",
         "url": "https://2e.aonprd.com/Weapons.aspx?ID=479",
+        "page": 127
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "EE62A4E3-1761-5D2C-BCEE-3C7609F4C2C1",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Tetsubo",
+    "slug": "tetsubo-tian-xia-character-guide-weapon-weapon-493",
+    "descr": "**Access** Origin in the continent covered by Tian Xia Character Guide.\n\n**Price** 3 gp\n\n**Damage** 1d10 B\n\n**Bulk** 3\n\n**Hands** 2\n\n**Type** Melee\n\n**Category** Martial\n\n**Group** Club\n\n---\n\nThe tetsubo is a war club constructed out of heavy wood shod with iron studs, designed for smashing through armor and defenses. A tetsubo made entirely out of metal might also be referred to as a kanabo.\n\n[Critical Specialization Effects](/rule/critical-specialization-rules-2203)",
+    "data": {
+      "level": 0,
+      "rarity": "uncommon",
+      "traits": [
+        "razing",
+        "shove",
+        "sweep"
+      ],
+      "category": "weapon",
+      "price": "3 gp",
+      "bulk": "3",
+      "damage": "1d10 bludgeoning",
+      "hands": "twos",
+      "weaponType": "melee",
+      "weaponCategory": "martial",
+      "weaponGroup": "club",
+      "traitLinks": [
+        {
+          "label": "razing",
+          "slug": "razing"
+        },
+        {
+          "label": "shove",
+          "slug": "shove"
+        },
+        {
+          "label": "sweep",
+          "slug": "sweep"
+        }
+      ],
+      "usage": "held-in-two-hands"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "tian-xia-character-guide",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "razing",
+      "remaster",
+      "shove",
+      "sweep",
+      "tian-xia-character-guide",
+      "weapon"
+    ],
+    "sources": [
+      {
+        "name": "Tian Xia Character Guide",
+        "url": "https://2e.aonprd.com/Weapons.aspx?ID=493",
         "page": 127
       }
     ],
@@ -5067,8 +6097,8 @@
             "manipulate"
           ],
           "name": "Chimes of Command",
-          "text": "**Frequency** once per day; **Effect** You call upon beings of this plane or another to hear your call. Choose _summon lesser servitor_ or [_command_](/spell/command-player-core). You [Cast the chosen Spell](/action/cast-a-spell-player-core) at 1st rank (DC 19). When casting summon lesser servitor in this way, you must choose to summon a [magical](/trait/magical) [animal](/trait/animal).",
-          "effect": "You call upon beings of this plane or another to hear your call. Choose _summon lesser servitor_ or [_command_](/spell/command-player-core). You [Cast the chosen Spell](/action/cast-a-spell-player-core) at 1st rank (DC 19). When casting summon lesser servitor in this way, you must choose to summon a [magical](/trait/magical) [animal](/trait/animal).",
+          "text": "**Frequency** once per day; **Effect** You call upon beings of this plane or another to hear your call. Choose [_summon lesser servitor_](/spell/summon-lesser-servitor-player-core-2) or [_command_](/spell/command-player-core). You [Cast the chosen Spell](/action/cast-a-spell-player-core) at 1st rank (DC 19). When casting summon lesser servitor in this way, you must choose to summon a [magical](/trait/magical) [animal](/trait/animal).",
+          "effect": "You call upon beings of this plane or another to hear your call. Choose [_summon lesser servitor_](/spell/summon-lesser-servitor-player-core-2) or [_command_](/spell/command-player-core). You [Cast the chosen Spell](/action/cast-a-spell-player-core) at 1st rank (DC 19). When casting summon lesser servitor in this way, you must choose to summon a [magical](/trait/magical) [animal](/trait/animal).",
           "description": "**Frequency** once per day"
         }
       ]
@@ -5127,8 +6157,8 @@
             "manipulate"
           ],
           "name": "Chimes of Command",
-          "text": "**Frequency** once per day; **Effect** You call upon beings of this plane or another to hear your call. Choose _summon lesser servitor_ or [_command_](/spell/command-player-core). You [Cast the chosen Spell](/action/cast-a-spell-player-core) at 1st rank (DC 19). When casting summon lesser servitor in this way, you must choose to summon a [magical](/trait/magical) [animal](/trait/animal).",
-          "effect": "You call upon beings of this plane or another to hear your call. Choose _summon lesser servitor_ or [_command_](/spell/command-player-core). You [Cast the chosen Spell](/action/cast-a-spell-player-core) at 1st rank (DC 19). When casting summon lesser servitor in this way, you must choose to summon a [magical](/trait/magical) [animal](/trait/animal).",
+          "text": "**Frequency** once per day; **Effect** You call upon beings of this plane or another to hear your call. Choose [_summon lesser servitor_](/spell/summon-lesser-servitor-player-core-2) or [_command_](/spell/command-player-core). You [Cast the chosen Spell](/action/cast-a-spell-player-core) at 1st rank (DC 19). When casting summon lesser servitor in this way, you must choose to summon a [magical](/trait/magical) [animal](/trait/animal).",
+          "effect": "You call upon beings of this plane or another to hear your call. Choose [_summon lesser servitor_](/spell/summon-lesser-servitor-player-core-2) or [_command_](/spell/command-player-core). You [Cast the chosen Spell](/action/cast-a-spell-player-core) at 1st rank (DC 19). When casting summon lesser servitor in this way, you must choose to summon a [magical](/trait/magical) [animal](/trait/animal).",
           "description": "**Frequency** once per day"
         }
       ]
@@ -5187,8 +6217,8 @@
             "manipulate"
           ],
           "name": "Chimes of Command",
-          "text": "**Frequency** once per day; **Effect** You call upon beings of this plane or another to hear your call. Choose _summon lesser servitor_ or [_command_](/spell/command-player-core). You [Cast the chosen Spell](/action/cast-a-spell-player-core) at 1st rank (DC 19). When casting summon lesser servitor in this way, you must choose to summon a [magical](/trait/magical) [animal](/trait/animal).",
-          "effect": "You call upon beings of this plane or another to hear your call. Choose _summon lesser servitor_ or [_command_](/spell/command-player-core). You [Cast the chosen Spell](/action/cast-a-spell-player-core) at 1st rank (DC 19). When casting summon lesser servitor in this way, you must choose to summon a [magical](/trait/magical) [animal](/trait/animal).",
+          "text": "**Frequency** once per day; **Effect** You call upon beings of this plane or another to hear your call. Choose [_summon lesser servitor_](/spell/summon-lesser-servitor-player-core-2) or [_command_](/spell/command-player-core). You [Cast the chosen Spell](/action/cast-a-spell-player-core) at 1st rank (DC 19). When casting summon lesser servitor in this way, you must choose to summon a [magical](/trait/magical) [animal](/trait/animal).",
+          "effect": "You call upon beings of this plane or another to hear your call. Choose [_summon lesser servitor_](/spell/summon-lesser-servitor-player-core-2) or [_command_](/spell/command-player-core). You [Cast the chosen Spell](/action/cast-a-spell-player-core) at 1st rank (DC 19). When casting summon lesser servitor in this way, you must choose to summon a [magical](/trait/magical) [animal](/trait/animal).",
           "description": "**Frequency** once per day"
         }
       ]
@@ -5210,6 +6240,76 @@
         "name": "Tian Xia Character Guide",
         "url": "https://2e.aonprd.com/Equipment.aspx?ID=3477",
         "page": 131
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "D14E36FD-166F-5ECA-AC96-02F9DC3A26BB",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Zhuazhi Bang",
+    "slug": "zhuazhi-bang-tian-xia-character-guide-weapon-weapon-494",
+    "descr": "**Access** Origin in the continent covered by Tian Xia Character Guide.\n\n**Price** 1 gp\n\n**Damage** 1d6 P\n\n**Bulk** L\n\n**Hands** 1\n\n**Type** Melee\n\n**Category** Martial\n\n**Group** Flail\n\n---\n\nThis niche close-combat weapon resembles a flail with articulated talons used to hook onto an opponent’s clothing or armor.\n\n[Critical Specialization Effects](/rule/critical-specialization-rules-2203)",
+    "data": {
+      "level": 0,
+      "rarity": "uncommon",
+      "traits": [
+        "disarm",
+        "grapple",
+        "razing",
+        "trip"
+      ],
+      "category": "weapon",
+      "price": "1 gp",
+      "bulk": "L",
+      "damage": "1d6 piercing",
+      "hands": "one",
+      "weaponType": "melee",
+      "weaponCategory": "martial",
+      "weaponGroup": "flail",
+      "traitLinks": [
+        {
+          "label": "disarm",
+          "slug": "disarm"
+        },
+        {
+          "label": "grapple",
+          "slug": "grapple"
+        },
+        {
+          "label": "razing",
+          "slug": "razing"
+        },
+        {
+          "label": "trip",
+          "slug": "trip"
+        }
+      ],
+      "usage": "held-in-one-hand"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "tian-xia-character-guide",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "disarm",
+      "grapple",
+      "razing",
+      "remaster",
+      "tian-xia-character-guide",
+      "trip",
+      "weapon"
+    ],
+    "sources": [
+      {
+        "name": "Tian Xia Character Guide",
+        "url": "https://2e.aonprd.com/Weapons.aspx?ID=494",
+        "page": 127
       }
     ],
     "modifiers": [],

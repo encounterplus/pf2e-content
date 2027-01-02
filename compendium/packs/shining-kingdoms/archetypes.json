@@ -1,0 +1,320 @@
+[
+  {
+    "id": "89C22290-84E9-58E7-8612-82EAF4EAEF7B",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Contract Mercenary",
+    "slug": "contract-mercenary-shining-kingdoms",
+    "descr": "**Access** You're from the designated nation.\n\n**Dedication** [Contract Mercenary Dedication](/feat/contract-mercenary-dedication-shining-kingdoms)\n\nYou have entered the ranks of the designated mercenary league and now wear the black uniform that's the source of the organization's popular epithet. You become trained in Intimidation; if you were already trained, you become an expert instead. You gain the [Additional Lore](/feat/additional-lore-player-core) skill feat for Warfare Lore; if you were already trained in Warfare Lore, you also become trained in a Lore skill of your choice. While wearing medium or heavy armor, you gain a +1 circumstance bonus to Intimidation checks.\n\n**Related feats**\n- 4 · [Belay That!](/feat/belay-that-shining-kingdoms)\n- 4 · [Mercenary Motivation](/feat/mercenary-motivation-shining-kingdoms)\n- 6 · [Battlefield Agility](/feat/battlefield-agility-shining-kingdoms)\n- 8 · [Lead by Example](/feat/lead-by-example-shining-kingdoms)\n- 10 · [Opportune Opening](/feat/opportune-opening-shining-kingdoms)",
+    "data": {
+      "level": 2,
+      "rarity": "uncommon",
+      "traits": [
+        "archetype",
+        "dedication"
+      ],
+      "prerequisites": "trained in medium armor and martial weapons",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Access** You're from the designated nation.\n\n**Dedication** Contract Mercenary Dedication\n\nYou have entered the ranks of the designated mercenary league and now wear the black uniform that's the source of the organization's popular epithet. You become trained in Intimidation; if you were already trained, you become an expert instead. You gain the Additional Lore skill feat for Warfare Lore; if you were already trained in Warfare Lore, you also become trained in a Lore skill of your choice. While wearing medium or heavy armor, you gain a +1 circumstance bonus to Intimidation checks.\n\n**Related feats**\n- 4 · Belay That!\n- 4 · Mercenary Motivation\n- 6 · Battlefield Agility\n- 8 · Lead by Example\n- 10 · Opportune Opening",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "dedication",
+          "slug": "dedication"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "shining-kingdoms",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "dedication",
+      "remaster",
+      "shining-kingdoms"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Shining Kingdoms",
+        "page": 76,
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=316"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "FE4DF55B-5ABD-5F9D-B2BA-078BC9940C7A",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Court Spy",
+    "slug": "court-spy-shining-kingdoms",
+    "descr": "**Access** You're from the specified country.\n\n**Dedication** [Court Spy Dedication](/feat/court-spy-dedication-shining-kingdoms)\n\nYour Court Spy spy training helps you conceal yourself and your identity. You become trained in your choice of Deception or Stealth; if you were already trained in that skill, you become an expert instead. You also gain the [Additional Lore](/feat/additional-lore-player-core) skill feat for Espionage Lore. If you were already trained in Espionage Lore, you also become trained in a Lore skill of your choice.\n\nYou never take circumstance penalties for attempting to take a disguise of a different ancestry, age, and so on, as long as the disguised form is appropriate for your size.\n\n**Related feats**\n- 4 · [Inspiring Recitation](/feat/inspiring-recitation-shining-kingdoms)\n- 4 · [Lost in the Crowd](/feat/lost-in-the-crowd-shining-kingdoms)\n- 6 · [Expeditious Advance](/feat/expeditious-advance-shining-kingdoms)\n- 8 · [Lion's Magic](/feat/lion-s-magic-shining-kingdoms)\n- 10 · [Spy's Countermeasures](/feat/spy-s-countermeasures-shining-kingdoms)\n- 12 · [Flickering Twirl](/feat/flickering-twirl-shining-kingdoms)\n- 12 · [Slowing Strike](/feat/slowing-strike-shining-kingdoms)\n- 14 · [Stunning Surprise](/feat/stunning-surprise-shining-kingdoms)",
+    "data": {
+      "level": 2,
+      "rarity": "uncommon",
+      "traits": [
+        "archetype",
+        "dedication"
+      ],
+      "prerequisites": "member of the Court Spys; trained in Performance",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Access** You're from the specified country.\n\n**Dedication** Court Spy Dedication\n\nYour Court Spy spy training helps you conceal yourself and your identity. You become trained in your choice of Deception or Stealth; if you were already trained in that skill, you become an expert instead. You also gain the Additional Lore skill feat for Espionage Lore. If you were already trained in Espionage Lore, you also become trained in a Lore skill of your choice.\n\nYou never take circumstance penalties for attempting to take a disguise of a different ancestry, age, and so on, as long as the disguised form is appropriate for your size.\n\n**Related feats**\n- 4 · Inspiring Recitation\n- 4 · Lost in the Crowd\n- 6 · Expeditious Advance\n- 8 · Lion's Magic\n- 10 · Spy's Countermeasures\n- 12 · Flickering Twirl\n- 12 · Slowing Strike\n- 14 · Stunning Surprise",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "dedication",
+          "slug": "dedication"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "shining-kingdoms",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "dedication",
+      "remaster",
+      "shining-kingdoms"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Shining Kingdoms",
+        "page": 170,
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=319"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "B86D5721-FEF2-50F2-B791-326F1F4F521A",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Fiend Warden",
+    "slug": "fiend-warden-shining-kingdoms",
+    "descr": "**Access** You're from the specified nation.\n\n**Dedication** [Fiend Warden Dedication](/feat/fiend-warden-dedication-shining-kingdoms)\n\nYou're primed to face off against threats from the demonic home plane. You gain the [Additional Lore](/feat/additional-lore-player-core) skill feat for Demon Lore. If you were already trained in Demon Lore, you also become trained in a Lore skill of your choice. You gain a +1 circumstance bonus to initiative rolls in encounters against fiends, and if you tie with a fiend's initiative roll, you go first.\n\nCertain fiend warden feats give you focus spells. When you gain your first fiend warden focus spell, you become trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for the fiend warden archetype spells is Wisdom, and they're primal spells. You can Refocus by celebrating life or spending time in nature.\n\n**Related feats**\n- 4 · [Demon-Hunting Companion](/feat/demon-hunting-companion-shining-kingdoms)\n- 4 · [Wyldsinger](/feat/wyldsinger-shining-kingdoms)\n- 6 · [Blessed Sentinel](/feat/blessed-sentinel-shining-kingdoms)\n- 12 · [Wild Dance](/feat/wild-dance-shining-kingdoms)\n- 16 · [Fiend Slayer](/feat/fiend-slayer-shining-kingdoms)\n- 18 · [Sacred Weapon](/feat/sacred-weapon-shining-kingdoms)",
+    "data": {
+      "level": 2,
+      "rarity": "uncommon",
+      "traits": [
+        "archetype",
+        "dedication"
+      ],
+      "prerequisites": "member of the Fiend Wardens",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Access** You're from the specified nation.\n\n**Dedication** Fiend Warden Dedication\n\nYou're primed to face off against threats from the demonic home plane. You gain the Additional Lore skill feat for Demon Lore. If you were already trained in Demon Lore, you also become trained in a Lore skill of your choice. You gain a +1 circumstance bonus to initiative rolls in encounters against fiends, and if you tie with a fiend's initiative roll, you go first.\n\nCertain fiend warden feats give you focus spells. When you gain your first fiend warden focus spell, you become trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for the fiend warden archetype spells is Wisdom, and they're primal spells. You can Refocus by celebrating life or spending time in nature.\n\n**Related feats**\n- 4 · Demon-Hunting Companion\n- 4 · Wyldsinger\n- 6 · Blessed Sentinel\n- 12 · Wild Dance\n- 16 · Fiend Slayer\n- 18 · Sacred Weapon",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "dedication",
+          "slug": "dedication"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "shining-kingdoms",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "dedication",
+      "remaster",
+      "shining-kingdoms"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Shining Kingdoms",
+        "page": 146,
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=318"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "A67D4009-E684-5E29-B823-BB448C2F6885",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Liberty Knight",
+    "slug": "liberty-knight-shining-kingdoms",
+    "descr": "**Access** You're invited by a current member of the Liberty Knights or the designated council.\n\n**Dedication** [Liberty Knight Dedication](/feat/liberty-knight-dedication-shining-kingdoms)\n\nLiberty Knights are the marshals and envoys of the specified republic and are committed to keeping the peace. On the first round of combat, if you roll [Diplomacy](/rule/diplomacy-skill-player-core) for initiative, creatures that haven't acted are [Off Guard](/condition/off-guard-player-core) to you. You gain the [Additional Lore](/feat/additional-lore-player-core) skill feat for [Politics Lore](/rule/lore-skill-player-core). If you were already trained in Politics Lore, you also become trained in a Lore skill of your choice. You can use Politics Lore to [Make an Impression](/action/make-an-impression-player-core) on or make a [Request](/action/request-player-core) of government officials (or similar figures) or to Gather Information about them. If you critically succeed at a check to [Gather Information](/action/gather-information-player-core) with Politics Lore, you know the information without having to spend any time gathering it.\n\n**Related feats**\n- 4 · [Commitment to Equality](/feat/commitment-to-equality-shining-kingdoms)\n- 4 · [Interpose](/feat/interpose-shining-kingdoms)\n- 4 · [Legion Shieldbearer Dedication](/feat/legion-shieldbearer-dedication-hellfire-dispatches)\n- 4 · [Liberty Envoy Dedication](/feat/liberty-envoy-dedication-hellfire-dispatches)\n- 4 · [Undercover Agent Dedication](/feat/undercover-agent-dedication-hellfire-dispatches)\n- 6 · [Commitment to Justice](/feat/commitment-to-justice-shining-kingdoms)\n- 6 · [Commitment to Liberty](/feat/commitment-to-liberty-shining-kingdoms)\n- 6 · [Privateer Training](/feat/privateer-training-hellfire-dispatches)\n- 8 · [Bolster Ally](/feat/bolster-ally-shining-kingdoms)\n- 10 · [Stir Allies](/feat/stir-allies-shining-kingdoms)\n- 12 · [Aura of Confidence](/feat/aura-of-confidence-shining-kingdoms)\n- 12 · [Liberator's Shout](/feat/liberator-s-shout-shining-kingdoms)\n- 14 · [Even the Odds (Liberty Knight)](/feat/even-the-odds-liberty-knight-shining-kingdoms)\n- 14 · [Immediate Rebuke](/feat/immediate-rebuke-shining-kingdoms)",
+    "data": {
+      "level": 2,
+      "rarity": "uncommon",
+      "traits": [
+        "archetype",
+        "dedication"
+      ],
+      "prerequisites": "trained in Diplomacy and Society",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Access** You're invited by a current member of the Liberty Knights or the designated council.\n\n**Dedication** Liberty Knight Dedication\n\nLiberty Knights are the marshals and envoys of the specified republic and are committed to keeping the peace. On the first round of combat, if you roll Diplomacy for initiative, creatures that haven't acted are Off Guard to you. You gain the Additional Lore skill feat for Politics Lore. If you were already trained in Politics Lore, you also become trained in a Lore skill of your choice. You can use Politics Lore to Make an Impression on or make a Request of government officials (or similar figures) or to Gather Information about them. If you critically succeed at a check to Gather Information with Politics Lore, you know the information without having to spend any time gathering it.\n\n**Related feats**\n- 4 · Commitment to Equality\n- 4 · Interpose\n- 4 · Legion Shieldbearer Dedication\n- 4 · Liberty Envoy Dedication\n- 4 · Undercover Agent Dedication\n- 6 · Commitment to Justice\n- 6 · Commitment to Liberty\n- 6 · Privateer Training\n- 8 · Bolster Ally\n- 10 · Stir Allies\n- 12 · Aura of Confidence\n- 12 · Liberator's Shout\n- 14 · Even the Odds (Liberty Knight)\n- 14 · Immediate Rebuke",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "dedication",
+          "slug": "dedication"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "shining-kingdoms",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "dedication",
+      "remaster",
+      "shining-kingdoms"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Shining Kingdoms",
+        "page": 50,
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=314"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "A2EC0975-0E0C-58F1-9E27-C088B4629928",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Prosperity Prophet",
+    "slug": "prosperity-prophet-shining-kingdoms",
+    "descr": "**Access** You're from the designated nation\n\n**Dedication** [Prosperity Prophet Dedication](/feat/prosperity-prophet-dedication-shining-kingdoms)\n\nAfter induction into the ranks of the Kalistocrats, you learned the skills necessary to succeed in business and rise above others by following a set of detailed strictures. Unless you take measures to hide your affiliation, anyone who has heard of the Prophets of the designated prosperity doctrine will know you're one of them when they see you. You become an expert in Society and can use Society instead of Diplomacy to [Make An Impression](/action/make-an-impression-player-core) on merchants and traders.\n\nAdditionally, if you don't already cast spells from spell slots, you learn to cast spontaneous spells and gain the Cast a Spell activity. You gain a spell repertoire with two common occult cantrips, plus either [Prestidigitation](/spell/prestidigitation-player-core) or [Read Aura](/spell/read-aura-player-core). You're trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for these spells is Charisma, and they're occult spells.\n\n**Related feats**\n- 4 · [Basic Prophet Spellcasting](/feat/basic-prophet-spellcasting-shining-kingdoms)\n- 4 · [Smile at Failure](/feat/smile-at-failure-shining-kingdoms)\n- 6 · [Fortune's Favor](/feat/fortune-s-favor-shining-kingdoms)\n- 8 · [Prolific Prophet Spellcasting](/feat/prolific-prophet-spellcasting-shining-kingdoms)\n- 10 · [Prophet's Lockbox](/feat/prophet-s-lockbox-shining-kingdoms)\n- 14 · [Master Merchant](/feat/master-merchant-shining-kingdoms)",
+    "data": {
+      "level": 2,
+      "rarity": "uncommon",
+      "traits": [
+        "archetype",
+        "dedication"
+      ],
+      "prerequisites": "trained in Mercantile Lore and Society; Charisma +2",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Access** You're from the designated nation\n\n**Dedication** Prosperity Prophet Dedication\n\nAfter induction into the ranks of the Kalistocrats, you learned the skills necessary to succeed in business and rise above others by following a set of detailed strictures. Unless you take measures to hide your affiliation, anyone who has heard of the Prophets of the designated prosperity doctrine will know you're one of them when they see you. You become an expert in Society and can use Society instead of Diplomacy to Make An Impression on merchants and traders.\n\nAdditionally, if you don't already cast spells from spell slots, you learn to cast spontaneous spells and gain the Cast a Spell activity. You gain a spell repertoire with two common occult cantrips, plus either Prestidigitation or Read Aura. You're trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for these spells is Charisma, and they're occult spells.\n\n**Related feats**\n- 4 · Basic Prophet Spellcasting\n- 4 · Smile at Failure\n- 6 · Fortune's Favor\n- 8 · Prolific Prophet Spellcasting\n- 10 · Prophet's Lockbox\n- 14 · Master Merchant",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "dedication",
+          "slug": "dedication"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "shining-kingdoms",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "dedication",
+      "remaster",
+      "shining-kingdoms"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Shining Kingdoms",
+        "page": 74,
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=315"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "5C4C6B79-D4E6-59C4-BBF4-339A40317FA9",
+    "kind": "Archetype",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Sworn Bodyguard",
+    "slug": "sworn-bodyguard-shining-kingdoms",
+    "descr": "**Access** At least one of your parents is of the specified heritage.\n\n**Dedication** [Sworn Bodyguard Dedication](/feat/sworn-bodyguard-dedication-shining-kingdoms)\n\nCentral to your Sworn Bodyguard training is the ability to protect an ally. You gain the [Additional Lore](/feat/additional-lore-player-core) skill feat for Warfare Lore. If you were already trained in Warfare Lore, you also become trained in a Lore skill of your choice. You gain the [Designate Ally](/action/designate-ally-shining-kingdoms) action.\n\nIt's anathema for you to abandon your designated ally or allow your designated ally to die when you can prevent it. If you violate this anathema, you lose the ability to Designate Ally and any feats that use this ability until you spend 1 day of downtime reaffirming your dedication to your allies.\n\n**Related feats**\n- 4 · [Defender's Grit](/feat/defender-s-grit-shining-kingdoms)\n- 4 · [Guard's Fury](/feat/guard-s-fury-shining-kingdoms)\n- 6 · [Guarded Mind](/feat/guarded-mind-shining-kingdoms)\n- 6 · [Wounded Party](/feat/wounded-party-shining-kingdoms)\n- 8 · [Tight Follower](/feat/tight-follower-shining-kingdoms)\n- 10 · [Protective Strike](/feat/protective-strike-shining-kingdoms)",
+    "data": {
+      "level": 2,
+      "rarity": "uncommon",
+      "traits": [
+        "archetype",
+        "dedication"
+      ],
+      "prerequisites": "member of the Sworn Bodyguard, trained in Athletics and Intimidation",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Access** At least one of your parents is of the specified heritage.\n\n**Dedication** Sworn Bodyguard Dedication\n\nCentral to your Sworn Bodyguard training is the ability to protect an ally. You gain the Additional Lore skill feat for Warfare Lore. If you were already trained in Warfare Lore, you also become trained in a Lore skill of your choice. You gain the Designate Ally action.\n\nIt's anathema for you to abandon your designated ally or allow your designated ally to die when you can prevent it. If you violate this anathema, you lose the ability to Designate Ally and any feats that use this ability until you spend 1 day of downtime reaffirming your dedication to your allies.\n\n**Related feats**\n- 4 · Defender's Grit\n- 4 · Guard's Fury\n- 6 · Guarded Mind\n- 6 · Wounded Party\n- 8 · Tight Follower\n- 10 · Protective Strike",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        },
+        {
+          "label": "dedication",
+          "slug": "dedication"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "shining-kingdoms",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "dedication",
+      "remaster",
+      "shining-kingdoms"
+    ],
+    "sources": [
+      {
+        "name": "Lost Omens: Shining Kingdoms",
+        "page": 172,
+        "url": "https://2e.aonprd.com/Archetypes.aspx?ID=320"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  }
+]

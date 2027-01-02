@@ -9893,6 +9893,80 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "BE9AD0C2-196D-5413-9532-66A8921A1866",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Divine Vault Shot",
+    "slug": "divine-vault-shot-gm-core",
+    "descr": "When you pick up a *Divine Vault Shot*, it immediately reshapes itself to function with any ranged weapon and establishes you as its owner until another creature picks it up. As its owner, you can use the shot's single-action activation after shooting it.\n\nInstead of rolling weapon damage dice, a *Divine Vault Shot* deals 25 damage plus any bonuses or additional damage as if 25 were the result of the weapon's damage dice; the damage type matches that normally dealt by the weapon. Upon damaging a creature, the *Divine Vault Shot* shatters, and the fragments ricochet to hit any other enemies within 30 feet, making attack rolls with the same attack bonus. The shattered fragments remain lodged in the creatures they damage; the creatures are [Clumsy 2](/condition/clumsy-player-core) while the fragments remain in place. A total of 3 [Interact](/action/interact-player-core) actions are required to remove the fragments from yourself or an adjacent creature; alternatively, a single action and a successful Medicine DC 30 check can be used. A critical failure on this Medicine check deals 10 persistent bleed damage to the creature with the embedded fragment.",
+    "data": {
+      "level": 23,
+      "rarity": "rare",
+      "traits": [
+        "artifact",
+        "divine"
+      ],
+      "category": "other",
+      "price": "",
+      "usage": "other",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "artifact",
+          "slug": "artifact"
+        },
+        {
+          "label": "divine",
+          "slug": "divine"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "one",
+          "traits": [
+            "concentrate"
+          ],
+          "name": "Reload Order",
+          "text": "---\n\n**Effect** You recall the *Divine Vault Shot*, which automatically reloads itself into your weapon. If the shot had fragmented, the fragments violently dislodge themselves, dealing 15 persistent bleed damage to each creature in which they were embedded. The fragments then unite to re-form the *Divine Vault Shot*, which automatically reloads itself into your weapon.",
+          "effect": "You recall the *Divine Vault Shot*, which automatically reloads itself into your weapon. If the shot had fragmented, the fragments violently dislodge themselves, dealing 15 persistent bleed damage to each creature in which they were embedded. The fragments then unite to re-form the *Divine Vault Shot*, which automatically reloads itself into your weapon.",
+          "description": "---"
+        },
+        {
+          "actions": "three",
+          "traits": [
+            "manipulate"
+          ],
+          "name": "Vault Deposit",
+          "text": "**Requirements** The shot is loaded in your ranged weapon, or at hand if your ranged weapon has a reload of 0\n\n---\n\n**Effect** You line up a perfectly aimed attack directly toward the divine vault. You Strike a creature, then the *Divine Vault Shot* attempts to bring your target with it as it returns to the divine vault. Unless your attack roll is a critical failure, the creature must attempt a Reflex DC 45 save; this effect has the [incapacitation](/trait/incapacitation) trait. Regardless, the *Divine Vault Shot* returns to the divine vault.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is moved 1d20×50 feet in the direction you fired. If this causes it to hit a solid object, it takes 50 bludgeoning damage.\n\n**Failure** The creature is transported to a random location on the plane of plane of absolute law.\n\n**Critical Failure** The creature is transported to the divine vault. Unless it is capable of eluding the specified patron of commerce's precautions, it is likely unable to escape the Vault on its own.\n\n**Destruction** If 10 *shots of the divine vault* are all fired at the same group of keketar or izfiitar proteans within 1 minute of each other, each shot was a hit, and the shots are then recalled, the shots collide as they attempt to re-form and crumble to dust.",
+          "effect": "You line up a perfectly aimed attack directly toward the divine vault. You Strike a creature, then the *Divine Vault Shot* attempts to bring your target with it as it returns to the divine vault. Unless your attack roll is a critical failure, the creature must attempt a Reflex DC 45 save; this effect has the [incapacitation](/trait/incapacitation) trait. Regardless, the *Divine Vault Shot* returns to the divine vault.\n\n---\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature is moved 1d20×50 feet in the direction you fired. If this causes it to hit a solid object, it takes 50 bludgeoning damage.\n\n**Failure** The creature is transported to a random location on the plane of plane of absolute law.\n\n**Critical Failure** The creature is transported to the divine vault. Unless it is capable of eluding the specified patron of commerce's precautions, it is likely unable to escape the Vault on its own.\n\n**Destruction** If 10 *shots of the divine vault* are all fired at the same group of keketar or izfiitar proteans within 1 minute of each other, each shot was a hit, and the shots are then recalled, the shots collide as they attempt to re-form and crumble to dust.",
+          "description": "**Requirements** The shot is loaded in your ranged weapon, or at hand if your ranged weapon has a reload of 0\n\n---"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "artifact",
+      "divine",
+      "gm-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 303,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3124"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "66DEDFEA-BB35-58D0-85B5-B1D5F17DAE16",
     "kind": "Item",
     "system": "pf2e",
@@ -13453,7 +13527,399 @@
     ],
     "sources": [
       {
-        "name": "GM Core"
+        "name": "GM Core",
+        "page": 273,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3020"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "6771D184-F6CF-59A9-B713-4F48AE638737",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Eternal Eruption (Level 11)",
+    "slug": "eternal-eruption-level-11-gm-core",
+    "descr": "Resembling *frozen lava*, an eternal eruption is made with the same type of time magic, but is built to loop through time, reforming itself after it's used. Determining the difference between the two requires a close examination to see a faint, repeating pattern of red runes.",
+    "data": {
+      "level": 11,
+      "rarity": "common",
+      "traits": [
+        "fire",
+        "magical"
+      ],
+      "category": "held",
+      "price": "1400 gp",
+      "usage": "held-in-one-hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "fire",
+          "slug": "fire"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "two",
+          "traits": [
+            "concentrate",
+            "manipulate"
+          ],
+          "name": "Lava Bomb",
+          "text": "---\n\n**Effect** You fling the *eternal eruption*, with the effect of *Frozen Lava (Level 11)*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption (Level 11)* deals 11d6 fire on a basic Reflex DC 30.",
+          "effect": "You fling the *eternal eruption*, with the effect of *Frozen Lava (Level 11)*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption (Level 11)* deals 11d6 fire on a basic Reflex DC 30.",
+          "description": "---"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "fire",
+      "gm-core",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 273,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3020"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "406AE18E-2E35-5B3B-B89C-EA8CE6DB2798",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Eternal Eruption (Level 13)",
+    "slug": "eternal-eruption-level-13-gm-core",
+    "descr": "Resembling *frozen lava*, an eternal eruption is made with the same type of time magic, but is built to loop through time, reforming itself after it's used. Determining the difference between the two requires a close examination to see a faint, repeating pattern of red runes.",
+    "data": {
+      "level": 13,
+      "rarity": "common",
+      "traits": [
+        "fire",
+        "magical"
+      ],
+      "category": "held",
+      "price": "3000 gp",
+      "usage": "held-in-one-hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "fire",
+          "slug": "fire"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "two",
+          "traits": [
+            "concentrate",
+            "manipulate"
+          ],
+          "name": "Lava Bomb",
+          "text": "---\n\n**Effect** You fling the *eternal eruption*, with the effect of *Frozen Lava (Level 13)*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption (Level 13)* deals 13d6 fire on a basic Reflex DC 32.",
+          "effect": "You fling the *eternal eruption*, with the effect of *Frozen Lava (Level 13)*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption (Level 13)* deals 13d6 fire on a basic Reflex DC 32.",
+          "description": "---"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "fire",
+      "gm-core",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 273,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3020"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "26F59305-2483-59D5-BC6A-7FBAADA327AD",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Eternal Eruption (Level 17)",
+    "slug": "eternal-eruption-level-17-gm-core",
+    "descr": "Resembling *frozen lava*, an eternal eruption is made with the same type of time magic, but is built to loop through time, reforming itself after it's used. Determining the difference between the two requires a close examination to see a faint, repeating pattern of red runes.",
+    "data": {
+      "level": 17,
+      "rarity": "common",
+      "traits": [
+        "fire",
+        "magical"
+      ],
+      "category": "held",
+      "price": "15000 gp",
+      "usage": "held-in-one-hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "fire",
+          "slug": "fire"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "two",
+          "traits": [
+            "concentrate",
+            "manipulate"
+          ],
+          "name": "Lava Bomb",
+          "text": "---\n\n**Effect** You fling the *eternal eruption*, with the effect of *Frozen Lava (Level 17)*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption (Level 17)* deals 17d6 fire on a basic Reflex DC 39.",
+          "effect": "You fling the *eternal eruption*, with the effect of *Frozen Lava (Level 17)*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption (Level 17)* deals 17d6 fire on a basic Reflex DC 39.",
+          "description": "---"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "fire",
+      "gm-core",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 273,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3020"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "0A25D8F8-C127-57C0-96EA-157F12F48DE0",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Eternal Eruption (Level 19)",
+    "slug": "eternal-eruption-level-19-gm-core",
+    "descr": "Resembling *frozen lava*, an eternal eruption is made with the same type of time magic, but is built to loop through time, reforming itself after it's used. Determining the difference between the two requires a close examination to see a faint, repeating pattern of red runes.",
+    "data": {
+      "level": 19,
+      "rarity": "common",
+      "traits": [
+        "fire",
+        "magical"
+      ],
+      "category": "held",
+      "price": "40000 gp",
+      "usage": "held-in-one-hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "fire",
+          "slug": "fire"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "two",
+          "traits": [
+            "concentrate",
+            "manipulate"
+          ],
+          "name": "Lava Bomb",
+          "text": "---\n\n**Effect** You fling the *eternal eruption*, with the effect of *Frozen Lava (Level 19)*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption (Level 19)* deals 19d6 fire on a basic Reflex DC 43.",
+          "effect": "You fling the *eternal eruption*, with the effect of *Frozen Lava (Level 19)*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption (Level 19)* deals 19d6 fire on a basic Reflex DC 43.",
+          "description": "---"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "fire",
+      "gm-core",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 273,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3020"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "1D49F607-BE5B-5C31-B9BC-DACB172F5F47",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Eternal Eruption (Level 7)",
+    "slug": "eternal-eruption-level-7-gm-core",
+    "descr": "Resembling *frozen lava*, an eternal eruption is made with the same type of time magic, but is built to loop through time, reforming itself after it's used. Determining the difference between the two requires a close examination to see a faint, repeating pattern of red runes.",
+    "data": {
+      "level": 7,
+      "rarity": "common",
+      "traits": [
+        "fire",
+        "magical"
+      ],
+      "category": "held",
+      "price": "360 gp",
+      "usage": "held-in-one-hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "fire",
+          "slug": "fire"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "two",
+          "traits": [
+            "concentrate",
+            "manipulate"
+          ],
+          "name": "Lava Bomb",
+          "text": "---\n\n**Effect** You fling the *eternal eruption*, with the effect of a *Frozen Lava (Level 7)*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption (Level 7)* deals 7d6 fire on a basic Reflex DC 25.",
+          "effect": "You fling the *eternal eruption*, with the effect of a *Frozen Lava (Level 7)*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption (Level 7)* deals 7d6 fire on a basic Reflex DC 25.",
+          "description": "---"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "fire",
+      "gm-core",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 273,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3020"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "C07A5C36-7943-5E57-A50C-02995A5B33BF",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Eternal Eruption (Level 9)",
+    "slug": "eternal-eruption-level-9-gm-core",
+    "descr": "Resembling *frozen lava*, an eternal eruption is made with the same type of time magic, but is built to loop through time, reforming itself after it's used. Determining the difference between the two requires a close examination to see a faint, repeating pattern of red runes.",
+    "data": {
+      "level": 9,
+      "rarity": "common",
+      "traits": [
+        "fire",
+        "magical"
+      ],
+      "category": "held",
+      "price": "700 gp",
+      "usage": "held-in-one-hand",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "fire",
+          "slug": "fire"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "two",
+          "traits": [
+            "concentrate",
+            "manipulate"
+          ],
+          "name": "Lava Bomb",
+          "text": "---\n\n**Effect** You fling the *eternal eruption*, with the effect of *Frozen Lava (Level 9)*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption (Level 9)* deals 9d6 fire on a basic Reflex DC 27.",
+          "effect": "You fling the *eternal eruption*, with the effect of *Frozen Lava (Level 9)*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption (Level 9)* deals 9d6 fire on a basic Reflex DC 27.",
+          "description": "---"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "fire",
+      "gm-core",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 273,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3020"
       }
     ],
     "modifiers": [],
@@ -13465,7 +13931,7 @@
     "kind": "Item",
     "system": "pf2e",
     "systemVersion": "1.2.10",
-    "name": "Eternal Eruption of Ka",
+    "name": "Eternal Eruption (Level 15)",
     "slug": "eternal-eruption-of-ka-gm-core",
     "descr": "Resembling *[frozen lava](/item/frozen-lava-gm-core)*, an eternal eruption is made with the same type of time magic, but is built to loop through time, reforming itself after it's used. Determining the difference between the two requires a close examination to see a faint, repeating pattern of red runes.",
     "data": {
@@ -13497,8 +13963,8 @@
             "manipulate"
           ],
           "name": "Lava Bomb",
-          "text": "---\n\n**Effect** You fling the *eternal eruption*, with the effect of *Frozen Lava Of Ka*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption of Ka* deals 15d6 fire on a basic Reflex DC 36.",
-          "effect": "You fling the *eternal eruption*, with the effect of *Frozen Lava Of Ka*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption of Ka* deals 15d6 fire on a basic Reflex DC 36.",
+          "text": "---\n\n**Effect** You fling the *eternal eruption*, with the effect of *Frozen Lava (Level 15)*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption (Level 15)* deals 15d6 fire on a basic Reflex DC 36.",
+          "effect": "You fling the *eternal eruption*, with the effect of *Frozen Lava (Level 15)*. After 2d4 hours, the *eternal eruption* reforms itself in a container on your person, typically the one you most recently stored it in.\n\n---\n\n*Eternal Eruption (Level 15)* deals 15d6 fire on a basic Reflex DC 36.",
           "description": "---"
         }
       ]
@@ -13516,7 +13982,9 @@
     ],
     "sources": [
       {
-        "name": "GM Core"
+        "name": "GM Core",
+        "page": 273,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3020"
       }
     ],
     "modifiers": [],
@@ -13932,6 +14400,74 @@
     "sources": [
       {
         "name": "GM Core"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "8BC1E8D0-DC75-5B3F-92F5-A85196671272",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Eye of Fortune",
+    "slug": "eye-of-fortune-gm-core",
+    "descr": "An *eye of fortune* has a jeweled eye symbol on its front, allowing you to magically see through the eye patch as though it were transparent.",
+    "data": {
+      "level": 13,
+      "rarity": "common",
+      "traits": [
+        "invested",
+        "magical"
+      ],
+      "category": "worn",
+      "price": "2700 gp",
+      "usage": "worneyepiece",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "free",
+          "traits": [
+            "concentrate",
+            "fortune"
+          ],
+          "name": "Luck Beyond Sight",
+          "text": "**Trigger** You attack a concealed or [hidden](/condition/hidden-player-core) creature and haven't attempted the flat check yet\n\n---\n\n**Effect** You can roll the flat check for the concealed or hidden condition twice and use the higher result.",
+          "effect": "You can roll the flat check for the concealed or hidden condition twice and use the higher result.",
+          "trigger": "You attack a concealed or [hidden](/condition/hidden-player-core) creature and haven't attempted the flat check yet",
+          "triggerBeforeDescription": true,
+          "triggerParagraphBreak": true,
+          "description": "---"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "gm-core",
+      "invested",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 289,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3083"
       }
     ],
     "modifiers": [],
@@ -15002,6 +15538,70 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "ED8D728E-5757-5D58-9827-AA414A500B2B",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Forge Warden",
+    "slug": "forge-warden-gm-core",
+    "descr": "The religious symbol of the specified forge patron, the forge god-an ornate hammer of dwarven construction-adorns the face of this *lesser reinforcing steel shield* (Hardness 8, HP 72, BT 36). The shield is a religious symbol of the specified forge patron.\n\nYou and any adjacent allies have fire resistance 5 while you have the shield raised. When used for a [Shield Block](/action/shield-block-monster-core), the *forge warden* rings out like the hammer strike of a blacksmith, and the symbol glows as if lit by the fires of a furnace.",
+    "data": {
+      "level": 10,
+      "rarity": "uncommon",
+      "traits": [
+        "magical"
+      ],
+      "category": "shield",
+      "price": "975 gp",
+      "usage": "",
+      "bulk": "1",
+      "ac": 2,
+      "hardness": 10,
+      "hp": 40,
+      "traitLinks": [
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "free",
+          "traits": [
+            "concentrate",
+            "fire"
+          ],
+          "name": "Forge Fires",
+          "text": "**Trigger** You use the *forge warden* to Shield Block an adjacent creature's attack and the shield takes damage\n\n**Effect** The attacking creature takes 2d6 fire damage.",
+          "effect": "The attacking creature takes 2d6 fire damage.",
+          "trigger": "You use the *forge warden* to Shield Block an adjacent creature's attack and the shield takes damage",
+          "triggerBeforeDescription": true,
+          "description": ""
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "gm-core",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 234,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=2821"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "75FA832B-7304-5539-8C58-FC21090CDB62",
     "kind": "Item",
     "system": "pf2e",
@@ -15245,7 +15845,399 @@
     ],
     "sources": [
       {
-        "name": "GM Core"
+        "name": "GM Core",
+        "page": 268,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3000"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "15BB84F0-B0D6-5207-87CF-737311CEB224",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Frozen Lava (Level 11)",
+    "slug": "frozen-lava-level-11-gm-core",
+    "descr": "This blueberry-sized bead appears to be a sphere of glass with a flickering light at its core. In truth, the \"glass\" is a bubble of solidified time magic, containing suspended lava at the exact point before a volcanic eruption. When activated, it becomes a tiny beacon of bright light before unleashing its power. After you Activate *frozen lava*, it quickly heats up. If you or anyone else hurls it (an [Interact](/action/interact-player-core) action), it detonates as a Fireball where it lands. Your toss can place the center of the fireball anywhere within 70 feet, though at the GM's discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the bead by the start of your next turn, it pops like an ostentatious but harmless firework.\n\n\n\n---\n\n*Frozen Lava (Level 11)* deals 11d6 fire on a basic Reflex DC 30.",
+    "data": {
+      "level": 11,
+      "rarity": "common",
+      "traits": [
+        "consumable",
+        "fire",
+        "magical"
+      ],
+      "category": "consumable",
+      "price": "300 gp",
+      "usage": "held-in-one-hand",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "fire",
+          "slug": "fire"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "consumable",
+      "fire",
+      "gm-core",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 268,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3000"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "D9FA04F3-BEED-5BF7-8494-1F453902118B",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Frozen Lava (Level 13)",
+    "slug": "frozen-lava-level-13-gm-core",
+    "descr": "This blueberry-sized bead appears to be a sphere of glass with a flickering light at its core. In truth, the \"glass\" is a bubble of solidified time magic, containing suspended lava at the exact point before a volcanic eruption. When activated, it becomes a tiny beacon of bright light before unleashing its power. After you Activate *frozen lava*, it quickly heats up. If you or anyone else hurls it (an [Interact](/action/interact-player-core) action), it detonates as a Fireball where it lands. Your toss can place the center of the fireball anywhere within 70 feet, though at the GM's discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the bead by the start of your next turn, it pops like an ostentatious but harmless firework.\n\n\n\n---\n\n*Frozen Lava (Level 13)* deals 13d6 fire on a basic Reflex DC 32.",
+    "data": {
+      "level": 13,
+      "rarity": "common",
+      "traits": [
+        "consumable",
+        "fire",
+        "magical"
+      ],
+      "category": "consumable",
+      "price": "600 gp",
+      "usage": "held-in-one-hand",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "fire",
+          "slug": "fire"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "consumable",
+      "fire",
+      "gm-core",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 268,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3000"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "C0D3AC6F-CC24-5B1A-BDD2-445A50AF220E",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Frozen Lava (Level 17)",
+    "slug": "frozen-lava-level-17-gm-core",
+    "descr": "This blueberry-sized bead appears to be a sphere of glass with a flickering light at its core. In truth, the \"glass\" is a bubble of solidified time magic, containing suspended lava at the exact point before a volcanic eruption. When activated, it becomes a tiny beacon of bright light before unleashing its power. After you Activate *frozen lava*, it quickly heats up. If you or anyone else hurls it (an [Interact](/action/interact-player-core) action), it detonates as a Fireball where it lands. Your toss can place the center of the fireball anywhere within 70 feet, though at the GM's discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the bead by the start of your next turn, it pops like an ostentatious but harmless firework.\n\n\n\n---\n\n*Frozen Lava (Level 17)* deals 17d6 fire on a basic Reflex DC 39.",
+    "data": {
+      "level": 17,
+      "rarity": "common",
+      "traits": [
+        "consumable",
+        "fire",
+        "magical"
+      ],
+      "category": "consumable",
+      "price": "3000 gp",
+      "usage": "held-in-one-hand",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "fire",
+          "slug": "fire"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "consumable",
+      "fire",
+      "gm-core",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 268,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3000"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "820F97C0-CAB3-557C-AF9A-52A3C092E902",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Frozen Lava (Level 19)",
+    "slug": "frozen-lava-level-19-gm-core",
+    "descr": "This blueberry-sized bead appears to be a sphere of glass with a flickering light at its core. In truth, the \"glass\" is a bubble of solidified time magic, containing suspended lava at the exact point before a volcanic eruption. When activated, it becomes a tiny beacon of bright light before unleashing its power. After you Activate *frozen lava*, it quickly heats up. If you or anyone else hurls it (an [Interact](/action/interact-player-core) action), it detonates as a Fireball where it lands. Your toss can place the center of the fireball anywhere within 70 feet, though at the GM's discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the bead by the start of your next turn, it pops like an ostentatious but harmless firework.\n\n\n\n---\n\n*Frozen Lava (Level 19)* deals 19d6 fire on a basic Reflex DC 43.",
+    "data": {
+      "level": 19,
+      "rarity": "common",
+      "traits": [
+        "consumable",
+        "fire",
+        "magical"
+      ],
+      "category": "consumable",
+      "price": "8000 gp",
+      "usage": "held-in-one-hand",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "fire",
+          "slug": "fire"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "consumable",
+      "fire",
+      "gm-core",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 268,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3000"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "E80C1558-BFF1-57B1-9FA8-2AC84E7B9E2B",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Frozen Lava (Level 7)",
+    "slug": "frozen-lava-level-7-gm-core",
+    "descr": "This blueberry-sized bead appears to be a sphere of glass with a flickering light at its core. In truth, the \"glass\" is a bubble of solidified time magic, containing suspended lava at the exact point before a volcanic eruption. When activated, it becomes a tiny beacon of bright light before unleashing its power. After you Activate *frozen lava*, it quickly heats up. If you or anyone else hurls it (an [Interact](/action/interact-player-core) action), it detonates as a Fireball where it lands. Your toss can place the center of the fireball anywhere within 70 feet, though at the GM's discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the bead by the start of your next turn, it pops like an ostentatious but harmless firework.\n\n\n\n---\n\n*Frozen Lava (Level 7)* deals 7d6 fire on a basic Reflex DC 25.",
+    "data": {
+      "level": 7,
+      "rarity": "common",
+      "traits": [
+        "consumable",
+        "fire",
+        "magical"
+      ],
+      "category": "consumable",
+      "price": "70 gp",
+      "usage": "held-in-one-hand",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "fire",
+          "slug": "fire"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "consumable",
+      "fire",
+      "gm-core",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 268,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3000"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "C8777D3C-B684-5E7F-A695-A39D5DC56E89",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Frozen Lava (Level 9)",
+    "slug": "frozen-lava-level-9-gm-core",
+    "descr": "This blueberry-sized bead appears to be a sphere of glass with a flickering light at its core. In truth, the \"glass\" is a bubble of solidified time magic, containing suspended lava at the exact point before a volcanic eruption. When activated, it becomes a tiny beacon of bright light before unleashing its power. After you Activate *frozen lava*, it quickly heats up. If you or anyone else hurls it (an [Interact](/action/interact-player-core) action), it detonates as a Fireball where it lands. Your toss can place the center of the fireball anywhere within 70 feet, though at the GM's discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the bead by the start of your next turn, it pops like an ostentatious but harmless firework.\n\n\n\n---\n\n*Frozen Lava (Level 9)* deals 9d6 fire on a basic Reflex DC 27.",
+    "data": {
+      "level": 9,
+      "rarity": "common",
+      "traits": [
+        "consumable",
+        "fire",
+        "magical"
+      ],
+      "category": "consumable",
+      "price": "150 gp",
+      "usage": "held-in-one-hand",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "fire",
+          "slug": "fire"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "manipulate"
+        ],
+        "text": ""
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "consumable",
+      "fire",
+      "gm-core",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 268,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3000"
       }
     ],
     "modifiers": [],
@@ -15257,9 +16249,9 @@
     "kind": "Item",
     "system": "pf2e",
     "systemVersion": "1.2.10",
-    "name": "Frozen Lava of Ka",
+    "name": "Frozen Lava (Level 15)",
     "slug": "frozen-lava-of-ka-gm-core",
-    "descr": "---\n\nThis blueberry-sized bead appears to be a sphere of glass with a flickering light at its core. In truth, the \"glass\" is a bubble of solidified time magic, containing suspended lava at the exact point before a volcanic eruption. When activated, it becomes a tiny beacon of bright light before unleashing its power. After you Activate *frozen lava*, it quickly heats up. If you or anyone else hurls it (an [Interact](/action/interact-player-core) action), it detonates as a Fireball where it lands. Your toss can place the center of the fireball anywhere within 70 feet, though at the GM's discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the bead by the start of your next turn, it pops like an ostentatious but harmless firework.\n\n*Frozen lava* comes in many varieties, made of lava taken from notable volcanoes.\n\n---\n\n*Frozen lava of Ka* deals 15d6 fire on a basic Reflex DC 36.",
+    "descr": "---\n\nThis blueberry-sized bead appears to be a sphere of glass with a flickering light at its core. In truth, the \"glass\" is a bubble of solidified time magic, containing suspended lava at the exact point before a volcanic eruption. When activated, it becomes a tiny beacon of bright light before unleashing its power. After you Activate *frozen lava*, it quickly heats up. If you or anyone else hurls it (an [Interact](/action/interact-player-core) action), it detonates as a Fireball where it lands. Your toss can place the center of the fireball anywhere within 70 feet, though at the GM's discretion, you might need to make an attack roll if the throw is unusually challenging. If no one hurls the bead by the start of your next turn, it pops like an ostentatious but harmless firework.\n\n*Frozen lava* comes in many varieties, made of lava taken from notable volcanoes.\n\n---\n\n*Frozen lava (Level 15)* deals 15d6 fire on a basic Reflex DC 36.",
     "data": {
       "level": 15,
       "rarity": "common",
@@ -15308,7 +16300,9 @@
     ],
     "sources": [
       {
-        "name": "GM Core"
+        "name": "GM Core",
+        "page": 268,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3000"
       }
     ],
     "modifiers": [],
@@ -17568,6 +18562,86 @@
     "sources": [
       {
         "name": "GM Core"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "78B338D3-94DF-5408-A4A3-3D28C2FF5F55",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Holy Transforming Blade",
+    "slug": "holy-transforming-blade-gm-core",
+    "descr": "**Perception** +28; normal vision and hearing within 60 feet\n\n**Communication** empathy (partner only)\n\n**Skills** the ascended patron of valor Lore +29, Religion +26, the designated patron of pain Lore +29\n\n**Int** +2, **Wis** +1, **Cha** +2\n\n**Will** +30\n\n---\n\nShe is an intelligent *+4 major striking holy bastard sword*. Although the sword is made of steel, *Holy Transforming Blade* is also treated as cold iron and silver, allowing her to deal more damage to certain supernatural creatures. She glows as bright as a torch, but you or *Holy Transforming Blade* can suppress or resume this glow as a single action, which has the [concentrate](/trait/concentrate) trait. In addition, Strikes with *Holy Transforming Blade* deal an additional 2d6 damage against creatures that are worshippers of the designated patron of pain. While wielding *Holy Transforming Blade*, against effects created by followers of the designated patron of pain you gain the benefit of [Unfettered Movement](/spell/unfettered-movement-player-core), a +4 status bonus to saves against death and void effects, void resistance 10, and suppress the [Doomed](/condition/doomed-player-core) condition.\n\n*Holy Transforming Blade* was forged as a bastard sword, and she reverts to this shape when no one wields her, but she can also detect what sort of blade her current wielder prefers and transform into it (choosing from dagger, shortsword, longsword, scimitar, falchion, greatsword, rapier, or bastard sword) using an action, which she does when first held. The wielder can empathically tell *Holy Transforming Blade* to transform at any time by using a single action, which has the concentrate trait, after which *Holy Transforming Blade* uses an action to transform.\n\n*Holy Transforming Blade* is willing to work with almost any partner as long as they are dedicated to defeating the great wyrm Kazavon and the forces of the designated patron of pain. If you ignore those threats and pursue your own agenda instead, before long *Holy Transforming Blade* attempts to seize control of your body (Will DC 45 save to resist her control), though she typically remains in control for only long enough to find a more worthy partner. You can attempt a new Will save each day to retake control of your body.",
+    "data": {
+      "level": 23,
+      "rarity": "unique",
+      "traits": [
+        "artifact",
+        "divine",
+        "intelligent",
+        "two-hand-d12"
+      ],
+      "category": "weapon",
+      "price": "",
+      "usage": "held-in-one-hand",
+      "bulk": "1",
+      "damage": "1d8 slashing",
+      "hands": "one",
+      "weaponType": "melee",
+      "weaponCategory": "martial",
+      "weaponGroup": "sword",
+      "traitLinks": [
+        {
+          "label": "artifact",
+          "slug": "artifact"
+        },
+        {
+          "label": "divine",
+          "slug": "divine"
+        },
+        {
+          "label": "intelligent",
+          "slug": "intelligent"
+        },
+        {
+          "label": "two-hand-d12",
+          "slug": "two-hand"
+        }
+      ],
+      "activations": [
+        {
+          "traits": [
+            "concentrate"
+          ],
+          "name": "Grace of the patron of valor",
+          "text": "**Frequency** once per hour\n\n**Effect** *Holy Transforming Blade* spends the appropriate number of actions and casts a 9th-rank [Heal](/spell/heal-player-core) or [Ring Of Truth](/spell/ring-of-truth-player-core) spell (DC 45 for either of the two spells).\n\n---\n\n**Destruction** If Kazavon or a great wyrm shadow dragon who is a worshipper of the designated patron of pain uses its dragon breath on *Holy Transforming Blade* while she is unattended, the sword melts into a pool of mundane iron.",
+          "effect": "*Holy Transforming Blade* spends the appropriate number of actions and casts a 9th-rank [Heal](/spell/heal-player-core) or [Ring Of Truth](/spell/ring-of-truth-player-core) spell (DC 45 for either of the two spells).\n\n---\n\n**Destruction** If Kazavon or a great wyrm shadow dragon who is a worshipper of the designated patron of pain uses its dragon breath on *Holy Transforming Blade* while she is unattended, the sword melts into a pool of mundane iron.",
+          "description": "**Frequency** once per hour"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "artifact",
+      "divine",
+      "gm-core",
+      "intelligent",
+      "remaster",
+      "two-hand-d12"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 302,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3123"
       }
     ],
     "modifiers": [],
@@ -20895,6 +21969,61 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "F3B07A65-0266-5834-AC6A-9B685D963DDE",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Martyr's Shield",
+    "slug": "martyr-s-shield-gm-core",
+    "descr": "**Perception** +12; precise vision 30 feet, imprecise hearing 30 feet\n\n**Communication** speech (Common and Empyrean)\n\n**Skills** Diplomacy +15, Religion +13\n\n**Int** +0, **Wis** +2, **Cha** +4\n\n**Will** +15\n\n---\n\nA *martyr's shield* is a *lesser sturdy shield* imbued with the compassion of a devout champion of a righteous deity, who sacrificed themself to save an ally. In addition to good-naturedly attempting to convert you to its religion, the *martyr's shield* can use 1 reaction each round that, when raised, it uses to Shield Block to protect an ally adjacent to you. This follows the rules for Shield Block, but protects your ally instead. The *martyr's shield* uses this reaction whether you would prefer it did so or not. The *martyr's shield* can be upgraded to a stronger form of *sturdy shield* by paying the difference in cost between its current type of *sturdy shield* and the new type.",
+    "data": {
+      "level": 7,
+      "rarity": "rare",
+      "traits": [
+        "divine",
+        "intelligent"
+      ],
+      "category": "shield",
+      "price": "",
+      "usage": "",
+      "bulk": "1",
+      "ac": 2,
+      "hardness": 10,
+      "hp": 80,
+      "traitLinks": [
+        {
+          "label": "divine",
+          "slug": "divine"
+        },
+        {
+          "label": "intelligent",
+          "slug": "intelligent"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "divine",
+      "gm-core",
+      "intelligent",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 305,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3126"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "6E23DDC8-5A91-55AD-9588-D90549FD746D",
     "kind": "Item",
     "system": "pf2e",
@@ -21984,6 +23113,86 @@
     "sources": [
       {
         "name": "GM Core"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "002A5166-7393-5A75-8347-86B35C0FD3B9",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Mirror of Desire",
+    "slug": "mirror-of-desire-gm-core",
+    "descr": "The *Mirror of Desire* can form a bond with a spellcaster who has legendary proficiency in Arcana or Occultism, who becomes the mirror's owner. Regardless of where the mirror is, as long as the bond remains, the owner is aware of everything the mirror is currently reflecting and can use the mirror's activations.\n\nWhenever an intelligent creature looks in the mirror, they see an image of a person, creature, or item they find powerfully enticing in some way. The specific image varies depending on the observer, even when more than one creature is looking into the mirror at the same time. Observers are [Fascinated](/condition/fascinated-player-core) by the images in the mirror unless they succeed at a Will DC 35 save each round. On a failure, they stare blankly at the mirror for as long as it remains in view, and if it leaves their view, they stare toward the last place they saw the mirror for several minutes thereafter. This is an emotion, incapacitation, and visual effect. Creatures that are fascinated by the mirror are so deeply entranced that they don't end their fascinated condition automatically even if a creature uses hostile actions against them or their allies; instead, they can attempt a Will DC 30 save to end the fascination. At the GM's discretion, a truly innocent creature or a creature that has renounced all worldly pleasures might be immune to the mirror's fascination.",
+    "data": {
+      "level": 25,
+      "rarity": "unique",
+      "traits": [
+        "artifact",
+        "magical"
+      ],
+      "category": "other",
+      "price": "",
+      "usage": "bonded",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "artifact",
+          "slug": "artifact"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "two",
+          "traits": [
+            "concentrate",
+            "emotion",
+            "incapacitation",
+            "visual"
+          ],
+          "name": "Second Glance",
+          "text": "---\n\n**Effect** You force a creature looking at the mirror to attempt an additional Will save against the mirror's fascination effect, even if they succeeded at their save.",
+          "effect": "You force a creature looking at the mirror to attempt an additional Will save against the mirror's fascination effect, even if they succeeded at their save.",
+          "description": "---"
+        },
+        {
+          "actions": "three",
+          "traits": [
+            "concentrate",
+            "emotion",
+            "incapacitation",
+            "mental"
+          ],
+          "name": "Irresistible Desire",
+          "text": "**Requirements** The target must be fascinated by the mirror\n\n---\n\n**Effect** You control the target for 30 days, with the effect of a critically failed saving throw against [Dominate](/spell/dominate-player-core). If the victim sees the mirror again at any point before this duration expires, the control extends for an additional 30 days from the moment it looked at the mirror again. While there is no initial saving throw, the DC to break free due to commands against the creature's nature is 35.\n\n**Destruction** The *Mirror of Desire* shatters into a thousand pieces if an intelligent but completely innocent creature resists the mirror's attraction and then accidentally drops it.",
+          "effect": "You control the target for 30 days, with the effect of a critically failed saving throw against [Dominate](/spell/dominate-player-core). If the victim sees the mirror again at any point before this duration expires, the control extends for an additional 30 days from the moment it looked at the mirror again. While there is no initial saving throw, the DC to break free due to commands against the creature's nature is 35.\n\n**Destruction** The *Mirror of Desire* shatters into a thousand pieces if an intelligent but completely innocent creature resists the mirror's attraction and then accidentally drops it.",
+          "description": "**Requirements** The target must be fascinated by the mirror\n\n---"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "artifact",
+      "gm-core",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 301,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3121"
       }
     ],
     "modifiers": [],
@@ -30358,6 +31567,94 @@
     "sources": [
       {
         "name": "GM Core"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "01C27079-313C-5C7E-A375-477BF81F1182",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Seal of the Forge",
+    "slug": "seal-of-the-forge-gm-core",
+    "descr": "Some variants change the spell used for the reaction. For example, the sun patron’s variant casts sunburst rather than earthquake.\n\nA seal constantly rings with the quiet sound of a hammer striking an anvil when etched onto a *runestone*. A *Seal of the Forge* can be etched only onto armor that can bear two or more property runes, and it is so powerful that it takes the place of two property runes. While wearing armor etched with a *Seal of the Forge*, you gain fire resistance 40. You ignore the armor's check penalty and Speed penalty (if any); if the armor is light or medium, increase its item bonus to AC by 1. In addition, any shield you wield automatically recovers 10 Hit Points at the start of your turn each round.\n\nEffect: Seal of the Forge",
+    "data": {
+      "level": 24,
+      "rarity": "rare",
+      "traits": [
+        "artifact",
+        "divine"
+      ],
+      "category": "other",
+      "price": "",
+      "usage": "etched-onto-armor",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "artifact",
+          "slug": "artifact"
+        },
+        {
+          "label": "divine",
+          "slug": "divine"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "reaction",
+          "traits": [
+            "manipulate"
+          ],
+          "name": "Retributive Rebuff",
+          "text": "**Frequency** once per hour\n\n**Trigger** You are hit by an attack\n\n**Effect** The *Seal of the Forge* glows and your armor shakes as it absorbs the blow. The attack's damage is reduced by 100 and you cast [Earthquake](/spell/earthquake-player-core) (DC 40), centered directly on the triggering creature. You decide the area of the *earthquake* when you Cast the Spell, from as small as the size of the creature and up to a 60-foot burst.\n\n---",
+          "effect": "The *Seal of the Forge* glows and your armor shakes as it absorbs the blow. The attack's damage is reduced by 100 and you cast [Earthquake](/spell/earthquake-player-core) (DC 40), centered directly on the triggering creature. You decide the area of the *earthquake* when you Cast the Spell, from as small as the size of the creature and up to a 60-foot burst.\n\n---",
+          "trigger": "You are hit by an attack",
+          "triggerBeforeDescription": false,
+          "description": "**Frequency** once per hour"
+        },
+        {
+          "actions": "three",
+          "traits": [
+            "manipulate"
+          ],
+          "name": "Seal of Mending",
+          "text": "**Frequency** once per day\n\n**Effect** You call upon on the restorative powers of the seal to repair an item within reach. The rune instantly restores the item to full Hit Points, even if the item was destroyed, using the effects of the [Remake](/spell/remake-player-core) spell, so long as the majority of the item is available for the repair. The seal can restore even magic items and artifacts of its level or lower. Once you have used this ability, the seal's ability to automatically repair shields becomes inactive until the next time you make your daily preparations.\n\n---",
+          "effect": "You call upon on the restorative powers of the seal to repair an item within reach. The rune instantly restores the item to full Hit Points, even if the item was destroyed, using the effects of the [Remake](/spell/remake-player-core) spell, so long as the majority of the item is available for the repair. The seal can restore even magic items and artifacts of its level or lower. Once you have used this ability, the seal's ability to automatically repair shields becomes inactive until the next time you make your daily preparations.\n\n---",
+          "description": "**Frequency** once per day"
+        },
+        {
+          "actions": "free",
+          "traits": [
+            "concentrate"
+          ],
+          "name": "Stalwart Sacrifice",
+          "text": "**Trigger** You have not acted yet on your turn\n\n**Effect** You call upon the specified forge patron to defend your allies and those around you, sacrificing yourself in the process. Creatures of your choosing within 60 feet recover all their Hit Points. If any of the creatures are dead, they are instead brought back to life with half of their maximum Hit Points. The chosen creatures also gain a +4 status bonus to AC and saving throws, and fast healing 15 for 1 hour. You can use this ability to bring back to life a creature that requires a [Wish](/ritual/wish-player-core) ritual or divine intervention to raise from the dead, as long as you choose no other creatures within 60 feet to recover. Once you use this activation, you are turned into a perfect statue made from stone or metal that depicts you in a glorious pose honoring your sacrifice, and you can never be restored. The *Seal of the Forge* remains on this statue and can be transferred to another suit of armor or a runestone as normal.\n\nEffect: Seal of the Forge (Stalwart Sacrifice)\n\n---\n\n**Destruction** Using the *Seal of the Forge* ability to bring the dead back to life on an evil demigod causes it to shatter in a violent explosion that destroys the seal and the statue made as part of the sacrifice, erasing all knowledge of the user from existence. It does, however, bring the evil demigod back to life.",
+          "effect": "You call upon the specified forge patron to defend your allies and those around you, sacrificing yourself in the process. Creatures of your choosing within 60 feet recover all their Hit Points. If any of the creatures are dead, they are instead brought back to life with half of their maximum Hit Points. The chosen creatures also gain a +4 status bonus to AC and saving throws, and fast healing 15 for 1 hour. You can use this ability to bring back to life a creature that requires a [Wish](/ritual/wish-player-core) ritual or divine intervention to raise from the dead, as long as you choose no other creatures within 60 feet to recover. Once you use this activation, you are turned into a perfect statue made from stone or metal that depicts you in a glorious pose honoring your sacrifice, and you can never be restored. The *Seal of the Forge* remains on this statue and can be transferred to another suit of armor or a runestone as normal.\n\nEffect: Seal of the Forge (Stalwart Sacrifice)\n\n---\n\n**Destruction** Using the *Seal of the Forge* ability to bring the dead back to life on an evil demigod causes it to shatter in a violent explosion that destroys the seal and the statue made as part of the sacrifice, erasing all knowledge of the user from existence. It does, however, bring the evil demigod back to life.",
+          "trigger": "You have not acted yet on your turn",
+          "triggerBeforeDescription": true,
+          "description": ""
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "artifact",
+      "divine",
+      "gm-core",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 300,
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=3120"
       }
     ],
     "modifiers": [],
@@ -40738,6 +42035,68 @@
     "sources": [
       {
         "name": "GM Core"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "EF033843-D6AA-5ECE-84D1-D3DED57CAB4F",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Wayfinder",
+    "slug": "wayfinder-gm-core",
+    "descr": "**Access** Membership in the organization specified for this item (GM Core, p. 297).\n\n---\n\nThis compact compass repurposes ancient technology to draw fantastic powers from the mysterious magical items called *aeon stones*. A *wayfinder* functions as a [compass](/item/compass-player-core).\n\nAn indentation in the middle of the *wayfinder* can hold a single *aeon stone*. Placing an *aeon stone* in this indentation provides you all the benefits of having the *aeon stone* orbiting your head, but it protects the stone from being noticed or stolen as easily. You invest a *wayfinder* and the *aeon stone* within it simultaneously, and they count as only one item toward your investiture limit. An invested *aeon stone* slotted in a *wayfinder* also grants its resonant power.\n\nIf you have more than one *wayfinder* with an invested *aeon stone* on your person at a given time, destructive interference from their resonance prevents you from gaining benefits from any of them. You can still benefit from additional *aeon stones* orbiting your head, just not in *wayfinders*.",
+    "data": {
+      "level": 2,
+      "rarity": "uncommon",
+      "traits": [
+        "invested",
+        "magical"
+      ],
+      "category": "worn",
+      "price": "28 gp",
+      "usage": "worn",
+      "bulk": "—",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "one",
+          "traits": [
+            "concentrate"
+          ],
+          "name": "Light",
+          "text": "**Effect** The *wayfinder* is targeted by a 1st-rank [Light](/spell/light-player-core) spell.",
+          "effect": "The *wayfinder* is targeted by a 1st-rank [Light](/spell/light-player-core) spell."
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "gm-core",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "gm-core",
+      "invested",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "GM Core",
+        "page": 297
       }
     ],
     "modifiers": [],

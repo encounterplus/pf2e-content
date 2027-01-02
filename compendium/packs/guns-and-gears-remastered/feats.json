@@ -1,5 +1,51 @@
 [
   {
+    "id": "C6165F14-0882-5335-A43C-A75ED425BBF7",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Adaptive Vision",
+    "slug": "adaptive-vision-guns-and-gears-remastered",
+    "descr": "**Access** You come from either of the two gunmaking communities listed for this feat (Guns & Gears (Remastered), p. 200).\n\n---\n\nAfter years of using black powder weaponry in dimly lit spaces, you've become accustomed to dazzling flashes of light and sudden shifts in illumination. You gain a +1 circumstance bonus to saving throws against visual effects. If you roll a success on a saving throw against a visual effect, you get a critical success instead.",
+    "data": {
+      "level": 1,
+      "rarity": "uncommon",
+      "traits": [
+        "dwarf"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Access** You come from either of the two gunmaking communities listed for this feat (Guns & Gears (Remastered), p. 200).\n\n---\n\nAfter years of using black powder weaponry in dimly lit spaces, you've become accustomed to dazzling flashes of light and sudden shifts in illumination. You gain a +1 circumstance bonus to saving throws against visual effects. If you roll a success on a saving throw against a visual effect, you get a critical success instead.",
+      "traitLinks": [
+        {
+          "label": "dwarf",
+          "slug": "dwarf"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "guns-and-gears-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "dwarf",
+      "guns-and-gears-remastered",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Guns & Gears (Remastered)",
+        "page": 200
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "07F00300-73CD-542D-881E-B36556DDFCD4",
     "kind": "Feat",
     "system": "pf2e",
@@ -1245,6 +1291,52 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "F1518E4A-D2E4-5669-A7B8-79DA091C662F",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Axial Recall",
+    "slug": "axial-recall-guns-and-gears-remastered",
+    "descr": "You have reconfigured the magical resonance of your core to attune to the planar energies of the plane of absolute law, enabling instantaneous travel to that plane. You can cast [Interplanar Teleport](/spell/interplanar-teleport-player-core) twice per week as an arcane innate spell that can only target yourself; you can travel only to the plane of absolute law or the Universe, and your body serves as the focus component.",
+    "data": {
+      "level": 17,
+      "rarity": "uncommon",
+      "traits": [
+        "automaton"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "You have reconfigured the magical resonance of your core to attune to the planar energies of the plane of absolute law, enabling instantaneous travel to that plane. You can cast Interplanar Teleport twice per week as an arcane innate spell that can only target yourself; you can travel only to the plane of absolute law or the Universe, and your body serves as the focus component.",
+      "traitLinks": [
+        {
+          "label": "automaton",
+          "slug": "automaton"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "guns-and-gears-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "automaton",
+      "guns-and-gears-remastered",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Guns & Gears (Remastered)",
+        "page": 43
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "A619FC6C-F869-51DD-A614-6753097A8001",
     "kind": "Feat",
     "system": "pf2e",
@@ -1464,6 +1556,53 @@
     "sources": [
       {
         "name": "Guns & Gears (Remastered)"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "CFFF0156-D0A1-51C6-9002-6F182340E6B8",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Beast Dynamo Howl",
+    "slug": "beast-dynamo-howl-guns-and-gears-remastered",
+    "descr": "**Access** You come from the region listed for this feat (Guns & Gears (Remastered), p. 53).\n\n---\n\nYou've incorporated regional beast technology into your dynamo, adding in components from various terrifying creatures to enhance your prosthesis's capabilities. The beast parts can unleash a disturbing howl as you make a powerful attack with your dynamo. Attempt Intimidation checks to [Demoralize](/action/demoralize-player-core) against each enemy within 30 feet; you don't take a penalty when you attempt to Demoralize a creature that doesn't understand your language. Then, make a dynamo Strike. Reduce the operational time of your sterling dynamo by 1 hour.",
+    "data": {
+      "level": 10,
+      "rarity": "uncommon",
+      "traits": [
+        "archetype"
+      ],
+      "prerequisites": "Sterling Dynamo Dedication",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Access** You come from the region listed for this feat (Guns & Gears (Remastered), p. 53).\n\n---\n\nYou've incorporated regional beast technology into your dynamo, adding in components from various terrifying creatures to enhance your prosthesis's capabilities. The beast parts can unleash a disturbing howl as you make a powerful attack with your dynamo. Attempt Intimidation checks to Demoralize against each enemy within 30 feet; you don't take a penalty when you attempt to Demoralize a creature that doesn't understand your language. Then, make a dynamo Strike. Reduce the operational time of your sterling dynamo by 1 hour.",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        }
+      ],
+      "actions": "two"
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "guns-and-gears-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "guns-and-gears-remastered",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Guns & Gears (Remastered)",
+        "page": 53
       }
     ],
     "modifiers": [],
@@ -1765,6 +1904,52 @@
       {
         "name": "Guns & Gears (Remastered)",
         "page": 112
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "EDD10043-A1F9-5897-AB3A-92F341AD4D8B",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Blast Resistance",
+    "slug": "blast-resistance-guns-and-gears-remastered",
+    "descr": "**Access** You come from either of the two gunmaking communities listed for this feat (Guns & Gears (Remastered), p. 200).\n\n---\n\nYou're used to the clamor of steel, the crack of a firearm, and the thunderous blast of explosions. You gain resistance 3 to fire and sonic. If you roll a success on a saving throw against an effect that causes the [Dazzled](/condition/dazzled-player-core) or [Deafened](/condition/deafened-player-core) conditions, you get a critical success instead.",
+    "data": {
+      "level": 5,
+      "rarity": "uncommon",
+      "traits": [
+        "dwarf"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Access** You come from either of the two gunmaking communities listed for this feat (Guns & Gears (Remastered), p. 200).\n\n---\n\nYou're used to the clamor of steel, the crack of a firearm, and the thunderous blast of explosions. You gain resistance 3 to fire and sonic. If you roll a success on a saving throw against an effect that causes the Dazzled or Deafened conditions, you get a critical success instead.",
+      "traitLinks": [
+        {
+          "label": "dwarf",
+          "slug": "dwarf"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "guns-and-gears-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "dwarf",
+      "guns-and-gears-remastered",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Guns & Gears (Remastered)",
+        "page": 200
       }
     ],
     "modifiers": [],
@@ -2614,6 +2799,52 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "85DEE585-BCF3-5D46-B8B8-74C0A3CC2691",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Clan Pistol",
+    "slug": "clan-pistol-guns-and-gears-remastered",
+    "descr": "**Access** You come from either of the two gunmaking communities listed for this feat (Guns & Gears (Remastered), p. 200).\n\n---\n\nYou display your lineage with a clan pistol, rather than a clan dagger. You get one clan pistol of your clan for free, as it was given to you at birth. This replaces your clan dagger. Selling this pistol is a terrible taboo and earns you the disdain of other dwarves. You are trained with the clan pistol. In addition, when your clan pistol is visible, you gain a +1 circumstance bonus on checks to [Gather Information](/action/gather-information-player-core) or [Make An Impression](/action/make-an-impression-player-core) when interacting with citizens of either listed community or their allies.",
+    "data": {
+      "level": 1,
+      "rarity": "uncommon",
+      "traits": [
+        "dwarf"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Access** You come from either of the two gunmaking communities listed for this feat (Guns & Gears (Remastered), p. 200).\n\n---\n\nYou display your lineage with a clan pistol, rather than a clan dagger. You get one clan pistol of your clan for free, as it was given to you at birth. This replaces your clan dagger. Selling this pistol is a terrible taboo and earns you the disdain of other dwarves. You are trained with the clan pistol. In addition, when your clan pistol is visible, you gain a +1 circumstance bonus on checks to Gather Information or Make An Impression when interacting with citizens of either listed community or their allies.",
+      "traitLinks": [
+        {
+          "label": "dwarf",
+          "slug": "dwarf"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "guns-and-gears-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "dwarf",
+      "guns-and-gears-remastered",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Guns & Gears (Remastered)",
+        "page": 200
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "738E1535-A441-53D8-84B5-D5B8E6C8AC90",
     "kind": "Feat",
     "system": "pf2e",
@@ -3009,6 +3240,52 @@
       {
         "name": "Guns & Gears (Remastered)",
         "page": 139
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "56E4A828-A677-519A-9383-C9982B3DB51D",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Construct Dynamo",
+    "slug": "construct-dynamo-guns-and-gears-remastered",
+    "descr": "**Access** You are an automaton or otherwise hail from the ancient empire named in this feat (Guns & Gears (Remastered), p. 53).\n\n---\n\nYou've learned the secrets of ancient construct prostheses, allowing you to incorporate construct components into your dynamo and gain a portion of their magic. You gain a +1 status bonus to saving throws against magic, and your dynamo Strikes become magical.",
+    "data": {
+      "level": 12,
+      "rarity": "uncommon",
+      "traits": [
+        "archetype"
+      ],
+      "prerequisites": "Sterling Dynamo Dedication",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Access** You are an automaton or otherwise hail from the ancient empire named in this feat (Guns & Gears (Remastered), p. 53).\n\n---\n\nYou've learned the secrets of ancient construct prostheses, allowing you to incorporate construct components into your dynamo and gain a portion of their magic. You gain a +1 status bonus to saving throws against magic, and your dynamo Strikes become magical.",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "guns-and-gears-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "guns-and-gears-remastered",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Guns & Gears (Remastered)",
+        "page": 53
       }
     ],
     "modifiers": [],
@@ -3586,6 +3863,59 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "E56561F5-B8BE-5B7E-BFC4-EFB937111EDF",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Crafter's Instinct",
+    "slug": "crafter-s-instinct-guns-and-gears-remastered",
+    "descr": "**Access** You come from either of the two gunmaking communities listed for this feat (Guns & Gears (Remastered), p. 201).\n\n**Frequency** once per day\n\n**Trigger** You misfire with a firearm or you roll a failure on a Strike with a ranged weapon.\n\n---\n\nYou sense a minor flaw in the weapon as you fire it, and quickly adjust your aim on the fly to avoid the flaw. If the triggering Strike was a misfire, you get a normal failure instead. If the triggering Strike was a failure, it becomes a glancing blow that deals minimum damage for the Strike (adding any bonuses as normal but getting a result of 1 for all damage dice that would be rolled on a success). The glancing blow does not apply other effects that would normally happen only on a hit.",
+    "data": {
+      "level": 13,
+      "rarity": "uncommon",
+      "traits": [
+        "dwarf",
+        "fortune"
+      ],
+      "prerequisites": "master in Crafting",
+      "frequency": "once per day",
+      "requirements": "",
+      "trigger": "You misfire with a firearm or you roll a failure on a Strike with a ranged weapon",
+      "benefits": "**Access** You come from either of the two gunmaking communities listed for this feat (Guns & Gears (Remastered), p. 201).\n\n**Frequency** once per day\n\n**Trigger** You misfire with a firearm or you roll a failure on a Strike with a ranged weapon.\n\n---\n\nYou sense a minor flaw in the weapon as you fire it, and quickly adjust your aim on the fly to avoid the flaw. If the triggering Strike was a misfire, you get a normal failure instead. If the triggering Strike was a failure, it becomes a glancing blow that deals minimum damage for the Strike (adding any bonuses as normal but getting a result of 1 for all damage dice that would be rolled on a success). The glancing blow does not apply other effects that would normally happen only on a hit.",
+      "actions": "reaction",
+      "traitLinks": [
+        {
+          "label": "dwarf",
+          "slug": "dwarf"
+        },
+        {
+          "label": "fortune",
+          "slug": "fortune"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "guns-and-gears-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "dwarf",
+      "fortune",
+      "guns-and-gears-remastered",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Guns & Gears (Remastered)",
+        "page": 201
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "39DD145E-CAB2-58DF-90DA-BCFD004D23BE",
     "kind": "Feat",
     "system": "pf2e",
@@ -3979,6 +4309,52 @@
       {
         "name": "Guns & Gears (Remastered)",
         "page": 116
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "AD5CB3B7-7533-5ABD-84A3-56AB74F10290",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Demolitionist",
+    "slug": "demolitionist-guns-and-gears-remastered",
+    "descr": "**Access** You come from either of the two gunmaking communities listed for this feat (Guns & Gears (Remastered), p. 201).\n\n---\n\nYou know how to destroy objects with a well-placed explosion. Whenever you hit with a bomb Strike against a trap or an unattended object, you ignore the first 5 points of the object's Hardness.",
+    "data": {
+      "level": 9,
+      "rarity": "uncommon",
+      "traits": [
+        "dwarf"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Access** You come from either of the two gunmaking communities listed for this feat (Guns & Gears (Remastered), p. 201).\n\n---\n\nYou know how to destroy objects with a well-placed explosion. Whenever you hit with a bomb Strike against a trap or an unattended object, you ignore the first 5 points of the object's Hardness.",
+      "traitLinks": [
+        {
+          "label": "dwarf",
+          "slug": "dwarf"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "guns-and-gears-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "dwarf",
+      "guns-and-gears-remastered",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Guns & Gears (Remastered)",
+        "page": 201
       }
     ],
     "modifiers": [],
@@ -5469,6 +5845,52 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "AA0DD776-27E3-5AFB-85C0-3DB529D40E09",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Explosive Expert",
+    "slug": "explosive-expert-guns-and-gears-remastered",
+    "descr": "**Access** You come from either of the two gunmaking communities listed for this feat (Guns & Gears (Remastered), p. 201).\n\n---\n\nThrough your extensive training with volatile weapons, you've built up a fair bit of tolerance to your own black powder explosions. You are immune to splash damage caused by your own Strikes with bombs and firearms (such as the splash damage from the scatter trait).",
+    "data": {
+      "level": 13,
+      "rarity": "uncommon",
+      "traits": [
+        "dwarf"
+      ],
+      "prerequisites": "Explosive Savant",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Access** You come from either of the two gunmaking communities listed for this feat (Guns & Gears (Remastered), p. 201).\n\n---\n\nThrough your extensive training with volatile weapons, you've built up a fair bit of tolerance to your own black powder explosions. You are immune to splash damage caused by your own Strikes with bombs and firearms (such as the splash damage from the scatter trait).",
+      "traitLinks": [
+        {
+          "label": "dwarf",
+          "slug": "dwarf"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "guns-and-gears-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "dwarf",
+      "guns-and-gears-remastered",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Guns & Gears (Remastered)",
+        "page": 201
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "6A9BDF1E-6EA3-5187-8D8C-D44AC4482DE7",
     "kind": "Feat",
     "system": "pf2e",
@@ -5573,6 +5995,52 @@
       {
         "name": "Guns & Gears (Remastered)",
         "page": 31
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "5AD4B784-408E-5C89-AEF8-C25C4D130941",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Explosive Savant",
+    "slug": "explosive-savant-guns-and-gears-remastered",
+    "descr": "**Access** You come from either of the two gunmaking communities listed for this feat (Guns & Gears (Remastered), p. 200).\n\n---\n\nYou've spent a lifetime wielding guns and explosive ordinance. You have familiarity with bombs and firearms; for the purposes of proficiency you treat bombs and martial firearms as simple weapons, and advanced firearms as martial weapons.",
+    "data": {
+      "level": 1,
+      "rarity": "uncommon",
+      "traits": [
+        "dwarf"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Access** You come from either of the two gunmaking communities listed for this feat (Guns & Gears (Remastered), p. 200).\n\n---\n\nYou've spent a lifetime wielding guns and explosive ordinance. You have familiarity with bombs and firearms; for the purposes of proficiency you treat bombs and martial firearms as simple weapons, and advanced firearms as martial weapons.",
+      "traitLinks": [
+        {
+          "label": "dwarf",
+          "slug": "dwarf"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "guns-and-gears-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "dwarf",
+      "guns-and-gears-remastered",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Guns & Gears (Remastered)",
+        "page": 200
       }
     ],
     "modifiers": [],
@@ -5916,6 +6384,52 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "8A0A0CE9-36B7-52E2-B3E7-6C7B6A9BA922",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Fire Savvy",
+    "slug": "fire-savvy-guns-and-gears-remastered",
+    "descr": "**Access** You come from either of the two gunmaking communities listed for this feat (Guns & Gears (Remastered), p. 200).\n\n---\n\nYou've grown up around a forge and are well-suited to dealing with smoke and flame. Your flat check to remove persistent fire damage is DC 10 instead of DC 15, which is reduced to DC 5 with appropriate assistance. In addition, if you roll a success on a saving throw against suffocation or choking due to smoke or ash, you get a critical success instead.",
+    "data": {
+      "level": 1,
+      "rarity": "uncommon",
+      "traits": [
+        "dwarf"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Access** You come from either of the two gunmaking communities listed for this feat (Guns & Gears (Remastered), p. 200).\n\n---\n\nYou've grown up around a forge and are well-suited to dealing with smoke and flame. Your flat check to remove persistent fire damage is DC 10 instead of DC 15, which is reduced to DC 5 with appropriate assistance. In addition, if you roll a success on a saving throw against suffocation or choking due to smoke or ash, you get a critical success instead.",
+      "traitLinks": [
+        {
+          "label": "dwarf",
+          "slug": "dwarf"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "guns-and-gears-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "dwarf",
+      "guns-and-gears-remastered",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Guns & Gears (Remastered)",
+        "page": 200
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "AF517B7E-EA49-5969-A71E-DD75AB990A31",
     "kind": "Feat",
     "system": "pf2e",
@@ -6062,6 +6576,60 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "5CDF93D8-044A-5987-8F2D-6E74D7684564",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Forge-Blessed Shot",
+    "slug": "forge-blessed-shot-guns-and-gears-remastered",
+    "descr": "**Prerequisites** worshipper of either of the two specific dwarven patrons listed on p. 201\n\n**Access** You are from one of the two listed gunmaking communities.\n\n**Frequency** once per day\n\n**Trigger** You attempt a ranged Strike.\n\n---\n\nYou intone a prayer to the dwarven deities either of the two listed dwarven patrons, willing a higher power to guide your aim in the heat of battle. On your next Strike with a ranged weapon before the end of your turn, you gain a +2 circumstance bonus to your attack roll and ignore your target's [Concealed](/condition/concealed-player-core) condition, as well as your target's lesser, standard, and greater cover.",
+    "data": {
+      "level": 17,
+      "rarity": "uncommon",
+      "traits": [
+        "divine",
+        "dwarf"
+      ],
+      "prerequisites": "worshipper of either of the two specific dwarven patrons listed on p. 201",
+      "frequency": "once per day",
+      "requirements": "",
+      "trigger": "You attempt a ranged Strike",
+      "benefits": "**Prerequisites** worshipper of either of the two specific dwarven patrons listed on p. 201\n\n**Access** You are from one of the two listed gunmaking communities.\n\n**Frequency** once per day\n\n**Trigger** You attempt a ranged Strike.\n\n---\n\nYou intone a prayer to the dwarven deities either of the two listed dwarven patrons, willing a higher power to guide your aim in the heat of battle. On your next Strike with a ranged weapon before the end of your turn, you gain a +2 circumstance bonus to your attack roll and ignore your target's Concealed condition, as well as your target's lesser, standard, and greater cover.",
+      "actions": "free",
+      "traitLinks": [
+        {
+          "label": "divine",
+          "slug": "divine"
+        },
+        {
+          "label": "dwarf",
+          "slug": "dwarf"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "guns-and-gears-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "divine",
+      "dwarf",
+      "guns-and-gears-remastered",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Guns & Gears (Remastered)",
+        "page": 201,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=3292"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "0532879D-246F-54EF-BE93-BE021F99A47A",
     "kind": "Feat",
     "system": "pf2e",
@@ -6199,6 +6767,54 @@
     "sources": [
       {
         "name": "Guns & Gears (Remastered)"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "1106076B-B9D7-5FD5-B4D6-B9CB7C18C3DA",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Galvanic Smash",
+    "slug": "galvanic-smash-guns-and-gears-remastered",
+    "descr": "**Prerequisites** Sterling Dynamo Dedication\n\n**Access** You are from the specified region.\n\n---\n\nYou've modified your dynamo with galvanic coils, allowing you to make a powerful attack that crackles with electricity. Make a dynamo Strike. On a success, the Strike deals an additional 1d12 electricity damage to the target, as well as 1d4 electricity damage to up to two other foes within 10 feet as sparks leap across the gaps. If you critically fail your dynamo Strike, you take 1d12 electricity damage. This counts as two attacks when calculating your multiple attack penalty. At 18th level, the additional electricity damage to the target increases to 2d12, and the additional electricity damage to the other foes increases to 2d4. Reduce the operational time of your sterling dynamo by 1 hour.",
+    "data": {
+      "level": 8,
+      "rarity": "uncommon",
+      "traits": [
+        "archetype"
+      ],
+      "prerequisites": "Sterling Dynamo Dedication",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Prerequisites** Sterling Dynamo Dedication\n\n**Access** You are from the specified region.\n\n---\n\nYou've modified your dynamo with galvanic coils, allowing you to make a powerful attack that crackles with electricity. Make a dynamo Strike. On a success, the Strike deals an additional 1d12 electricity damage to the target, as well as 1d4 electricity damage to up to two other foes within 10 feet as sparks leap across the gaps. If you critically fail your dynamo Strike, you take 1d12 electricity damage. This counts as two attacks when calculating your multiple attack penalty. At 18th level, the additional electricity damage to the target increases to 2d12, and the additional electricity damage to the other foes increases to 2d4. Reduce the operational time of your sterling dynamo by 1 hour.",
+      "actions": "two",
+      "traitLinks": [
+        {
+          "label": "archetype",
+          "slug": "archetype"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "guns-and-gears-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "archetype",
+      "guns-and-gears-remastered",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Guns & Gears (Remastered)",
+        "page": 53,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=3130"
       }
     ],
     "modifiers": [],
@@ -6810,6 +7426,53 @@
     "sources": [
       {
         "name": "Guns & Gears (Remastered)"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "39783330-C993-5A16-ABC4-62BA43614099",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Gunworks Education",
+    "slug": "gunworks-education-guns-and-gears-remastered",
+    "descr": "**Access** You are from one of the two listed gunmaking communities.\n\n---\n\nYou're knowledgeable in trades that are important to your people's survival and commercial interests. Pick two of the following Lore skills: Engineering Lore, Explosive Lore, or Firearm Lore. At 2nd level, you gain expert proficiency in these Lore skills; at 7th level, you gain master proficiency in these Lore skills; and at 15th level, you gain legendary proficiency in them.",
+    "data": {
+      "level": 1,
+      "rarity": "uncommon",
+      "traits": [
+        "dwarf"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Access** You are from one of the two listed gunmaking communities.\n\n---\n\nYou're knowledgeable in trades that are important to your people's survival and commercial interests. Pick two of the following Lore skills: Engineering Lore, Explosive Lore, or Firearm Lore. At 2nd level, you gain expert proficiency in these Lore skills; at 7th level, you gain master proficiency in these Lore skills; and at 15th level, you gain legendary proficiency in them.",
+      "traitLinks": [
+        {
+          "label": "dwarf",
+          "slug": "dwarf"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "guns-and-gears-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "dwarf",
+      "guns-and-gears-remastered",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Guns & Gears (Remastered)",
+        "page": 200,
+        "url": "https://2e.aonprd.com/Feats.aspx?ID=3282"
       }
     ],
     "modifiers": [],
@@ -12185,6 +12848,52 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "BA2BF072-C642-5D84-8A94-D94809F1C61B",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Scrutinizing Gaze",
+    "slug": "scrutinizing-gaze-guns-and-gears-remastered",
+    "descr": "**Access** You come from either of the two gunmaking communities listed for this feat (Guns & Gears (Remastered), p. 201).\n\n---\n\nYour family's traditions of defending against undead have granted you a sixth sense for detecting spirits, haunts, and other restless dead, no matter their form or the strength of their presence. You gain a +2 circumstance bonus to Perception checks to [Sense Motive](/action/sense-motive-player-core) when trying to determine if a creature is possessed or under the influence of an effect that would make them controlled, a +2 circumstance bonus to Perception checks made to see through disguises worn by undead, and a +2 circumstance bonus when using the [Seek](/action/seek-player-core) action to find [Hidden](/condition/hidden-player-core) or undetected haunts or undead within 30 feet of you.\n\nIf you aren't using the Seek action or searching, the GM automatically rolls a secret check for you to notice haunts or undead within 30 feet anyway. This check doesn't gain the usual +2 circumstance bonus, and instead takes a –2 circumstance penalty.",
+    "data": {
+      "level": 13,
+      "rarity": "uncommon",
+      "traits": [
+        "dwarf"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Access** You come from either of the two gunmaking communities listed for this feat (Guns & Gears (Remastered), p. 201).\n\n---\n\nYour family's traditions of defending against undead have granted you a sixth sense for detecting spirits, haunts, and other restless dead, no matter their form or the strength of their presence. You gain a +2 circumstance bonus to Perception checks to Sense Motive when trying to determine if a creature is possessed or under the influence of an effect that would make them controlled, a +2 circumstance bonus to Perception checks made to see through disguises worn by undead, and a +2 circumstance bonus when using the Seek action to find Hidden or undetected haunts or undead within 30 feet of you.\n\nIf you aren't using the Seek action or searching, the GM automatically rolls a secret check for you to notice haunts or undead within 30 feet anyway. This check doesn't gain the usual +2 circumstance bonus, and instead takes a –2 circumstance penalty.",
+      "traitLinks": [
+        {
+          "label": "dwarf",
+          "slug": "dwarf"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "guns-and-gears-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "dwarf",
+      "guns-and-gears-remastered",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Guns & Gears (Remastered)",
+        "page": 201
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "D47077C5-DB8C-50A9-9BBC-2D51FEF48AB5",
     "kind": "Feat",
     "system": "pf2e",
@@ -12757,6 +13466,52 @@
     "modified": "2026-09-07T00:00:00Z"
   },
   {
+    "id": "23926F5F-EE35-576B-92CB-9B605985448F",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Smoke Sight",
+    "slug": "smoke-sight-guns-and-gears-remastered",
+    "descr": "**Access** You come from either of the two gunmaking communities listed for this feat (Guns & Gears (Remastered), p. 201).\n\n---\n\nYou're used to fighting and hiding in a haze of smoke and flame. You automatically succeed at the Flat DC 5 to target a [Concealed](/condition/concealed-player-core) creature if that creature is concealed only by smoke. When you are concealed or [Hidden](/condition/hidden-player-core) in smoke, increase the DC of the flat check to target you to 6 if you're concealed or 12 if you're hidden.",
+    "data": {
+      "level": 9,
+      "rarity": "uncommon",
+      "traits": [
+        "dwarf"
+      ],
+      "prerequisites": "",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Access** You come from either of the two gunmaking communities listed for this feat (Guns & Gears (Remastered), p. 201).\n\n---\n\nYou're used to fighting and hiding in a haze of smoke and flame. You automatically succeed at the Flat DC 5 to target a Concealed creature if that creature is concealed only by smoke. When you are concealed or Hidden in smoke, increase the DC of the flat check to target you to 6 if you're concealed or 12 if you're hidden.",
+      "traitLinks": [
+        {
+          "label": "dwarf",
+          "slug": "dwarf"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "guns-and-gears-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "dwarf",
+      "guns-and-gears-remastered",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Guns & Gears (Remastered)",
+        "page": 201
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
     "id": "E8DF26F5-2DC9-50FE-B1E0-2F860822AD94",
     "kind": "Feat",
     "system": "pf2e",
@@ -12950,6 +13705,65 @@
     "sources": [
       {
         "name": "Guns & Gears (Remastered)"
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "784E77C6-4A67-5E2C-BBD8-A5BDF169F7AE",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Spark Fist",
+    "slug": "spark-fist-guns-and-gears-remastered",
+    "descr": "**Access** You come from either of the two gunmaking communities listed for this feat (Guns & Gears (Remastered), p. 200).\n\n**Frequency** once per minute\n\n---\n\nYou dust explosive black powder on your fist or glove before attacking, which combusts as you hit an opponent. The resulting pops of flame harm both you and your enemy. Until the end of your next turn, your fist loses the [nonlethal](/trait/nonlethal) trait and deals an additional 1 fire damage on a successful Strike. Each time you succeed on a fist Strike, you take 1 fire damage. If your fist would deal more than one weapon damage die, the fire damage dealt on a successful Strike, to both you and your opponent, is equal to the number of weapon damage dice.",
+    "data": {
+      "level": 5,
+      "rarity": "uncommon",
+      "traits": [
+        "dwarf",
+        "fire",
+        "manipulate"
+      ],
+      "prerequisites": "expert in Crafting",
+      "frequency": "once per minute",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "**Access** You come from either of the two gunmaking communities listed for this feat (Guns & Gears (Remastered), p. 200).\n\n**Frequency** once per minute\n\n---\n\nYou dust explosive black powder on your fist or glove before attacking, which combusts as you hit an opponent. The resulting pops of flame harm both you and your enemy. Until the end of your next turn, your fist loses the nonlethal trait and deals an additional 1 fire damage on a successful Strike. Each time you succeed on a fist Strike, you take 1 fire damage. If your fist would deal more than one weapon damage die, the fire damage dealt on a successful Strike, to both you and your opponent, is equal to the number of weapon damage dice.",
+      "actions": "one",
+      "traitLinks": [
+        {
+          "label": "dwarf",
+          "slug": "dwarf"
+        },
+        {
+          "label": "fire",
+          "slug": "fire"
+        },
+        {
+          "label": "manipulate",
+          "slug": "manipulate"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "guns-and-gears-remastered",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "dwarf",
+      "fire",
+      "guns-and-gears-remastered",
+      "manipulate",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Guns & Gears (Remastered)",
+        "page": 200
       }
     ],
     "modifiers": [],

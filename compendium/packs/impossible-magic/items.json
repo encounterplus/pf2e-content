@@ -336,6 +336,144 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
+    "id": "659628B7-7400-5429-9818-ED0B1FF6BAF0",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Arcane Eye Tattoo",
+    "slug": "arcane-eye-tattoo-impossible-magic",
+    "descr": "**Price** 350 gp\n\n**Usage** tattooed on the body\n\n---\n\nWhen you target a [concealed](/condition/concealed-player-core) creature with a magical effect or spell, you reduce the DC of the [flat check](/rule/checks-rules-2278) to 3.",
+    "data": {
+      "level": 7,
+      "rarity": "common",
+      "traits": [
+        "invested",
+        "magical",
+        "tattoo"
+      ],
+      "category": "other",
+      "price": "350 gp",
+      "usage": "tattooed on the body",
+      "traitLinks": [
+        {
+          "label": "invested",
+          "slug": "invested"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        },
+        {
+          "label": "tattoo",
+          "slug": "tattoo"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "one",
+          "traits": [
+            "concentrate",
+            "manipulate"
+          ],
+          "name": "Open the Eye",
+          "text": "**Frequency** once per day; **Effect** For the next 10 minutes, you gain an [imprecise magic sense](/rule/imprecise-senses-rules-2407) with a range of 30 feet. This allows you to detect spells, magical effects, and magical items within range. You also learn the rank or level of such magical effects and their traits. Deceptive illusion magic is not detectable by this magic sense.",
+          "effect": "For the next 10 minutes, you gain an [imprecise magic sense](/rule/imprecise-senses-rules-2407) with a range of 30 feet. This allows you to detect spells, magical effects, and magical items within range. You also learn the rank or level of such magical effects and their traits. Deceptive illusion magic is not detectable by this magic sense.",
+          "description": "**Frequency** once per day"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "impossible-magic",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "equipment",
+      "impossible-magic",
+      "invested",
+      "magical",
+      "other",
+      "remaster",
+      "tattoo"
+    ],
+    "sources": [
+      {
+        "name": "Impossible Magic",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5173",
+        "page": 241
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "0868A8D8-5F59-5B75-894A-F0B8E2458094",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Arcane Master's Codex",
+    "slug": "arcane-master-s-codex-impossible-magic",
+    "descr": "**Price** 38,000 gp\n\n**Bulk** L\n\n---\n\nPossession of an _Arcane Master's Codex_ signifies mastery of powerful magic, and anyone who steals such a tome is sure to find themself hunted across the world—or [the multiverse](/rule/the-multiverse-rules-2988), if necessary—by its owner.",
+    "data": {
+      "level": 19,
+      "rarity": "rare",
+      "traits": [
+        "grimoire",
+        "magical"
+      ],
+      "category": "other",
+      "price": "38,000 gp",
+      "bulk": "L",
+      "traitLinks": [
+        {
+          "label": "grimoire",
+          "slug": "grimoire"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "free",
+          "traits": [
+            "concentrate",
+            "spellshape"
+          ],
+          "name": "Third Eye Rejuvenation",
+          "text": "**Frequency** once per day; **Effect** If your next action is to Cast a prepared 10th-rank arcane spell, the magical energies reinvigorate your spellcasting. You regain access to two spells of 4th rank or lower or one spell of 5th rank or higher that you’ve prepared and already cast today.",
+          "effect": "If your next action is to Cast a prepared 10th-rank arcane spell, the magical energies reinvigorate your spellcasting. You regain access to two spells of 4th rank or lower or one spell of 5th rank or higher that you’ve prepared and already cast today.",
+          "description": "**Frequency** once per day"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "impossible-magic",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "equipment",
+      "grimoire",
+      "impossible-magic",
+      "magical",
+      "other",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Impossible Magic",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5119",
+        "page": 228
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "B9756EB1-5E0D-5C11-91E8-2413C80DDCB5",
     "kind": "Item",
     "system": "pf2e",
@@ -751,7 +889,7 @@
     "systemVersion": "1.2.10",
     "name": "Bane",
     "slug": "bane-impossible-magic-equipment-equipment-4986",
-    "descr": "**Price** 100 gp\n\n**Usage** etched onto a weapon\n\n---\n\nA _bane_ rune grants you improved understanding of creatures of a particular type, allowing you to deal more damage to those creatures. The crafter chooses [aberration](/trait/aberration), [animal](/trait/animal), [beast](/trait/beast), celestial, [construct](/trait/construct), [dragon](/trait/dragon), [elemental](/trait/elemental), fey, fiend, [giant](/trait/giant), monitor, [ooze](/trait/ooze), or both [fungus](/trait/fungus) and [plant](/trait/plant). The weapon deals 1d6 additional damage of the weapon's damage type to creatures with the chosen trait or traits. The benefit doesn't apply against creatures of the chosen type disguised as other creatures. It's up to GM discretion whether the _bane_ rune applies against a creature disguised as a creature of the chosen type. The GM might allow _bane_ runes for other creature traits, such as [astral](/trait/astral), demon, dream, or [vampire](/trait/vampire). However, the [humanoid](/trait/humanoid) trait, the [undead](/trait/undead) trait, and the traits for specific types of humanoids (such as [elf](/ancestry/elf-player-core)) are never a valid option.",
+    "descr": "**Price** 100 gp\n\n**Usage** etched onto a weapon\n\n---\n\nA _bane_ rune grants you improved understanding of creatures of a particular type, allowing you to deal more damage to those creatures. The crafter chooses [aberration](/trait/aberration), [animal](/trait/animal), [beast](/trait/beast), [celestial](/trait/celestial), [construct](/trait/construct), [dragon](/trait/dragon), [elemental](/trait/elemental), [fey](/trait/fey), [fiend](/trait/fiend), [giant](/trait/giant), [monitor](/trait/monitor), [ooze](/trait/ooze), or both [fungus](/trait/fungus) and [plant](/trait/plant). The weapon deals 1d6 additional damage of the weapon's damage type to creatures with the chosen trait or traits. The benefit doesn't apply against creatures of the chosen type disguised as other creatures. It's up to GM discretion whether the _bane_ rune applies against a creature disguised as a creature of the chosen type. The GM might allow _bane_ runes for other creature traits, such as [astral](/trait/astral), [demon](/trait/demon), [dream](/trait/dream), or [vampire](/trait/vampire). However, the [humanoid](/trait/humanoid) trait, the [undead](/trait/undead) trait, and the traits for specific types of humanoids (such as [elf](/ancestry/elf-player-core)) are never a valid option.",
     "data": {
       "level": 4,
       "rarity": "uncommon",
@@ -4541,7 +4679,7 @@
     "systemVersion": "1.2.10",
     "name": "Dreamer's Butterfly",
     "slug": "dreamer-s-butterfly-impossible-magic-equipment-equipment-5176",
-    "descr": "**Price** 150 gp\n\n**Usage** tattooed on the body\n\n---\n\nThese twin tattoos, each depicting the ornate wing of a butterfly or moth, are usually placed upon your palms or wrists. While sleeping, this tattoo crafts lucid dreams that don’t disturb your rest; However, when danger arises, these dreams shift to alert you to trouble and shroud you in camouflaging dream-stuff. As a result, you do not take any penalty to [Perception](/rule/perception-rules-2040) checks when asleep. When asleep, you also gain a +2 circumstance to your Will saves against effects with the dream or [sleep](/trait/sleep) traits.",
+    "descr": "**Price** 150 gp\n\n**Usage** tattooed on the body\n\n---\n\nThese twin tattoos, each depicting the ornate wing of a butterfly or moth, are usually placed upon your palms or wrists. While sleeping, this tattoo crafts lucid dreams that don’t disturb your rest; However, when danger arises, these dreams shift to alert you to trouble and shroud you in camouflaging dream-stuff. As a result, you do not take any penalty to [Perception](/rule/perception-rules-2040) checks when asleep. When asleep, you also gain a +2 circumstance to your Will saves against effects with the [dream](/trait/dream) or [sleep](/trait/sleep) traits.",
     "data": {
       "level": 5,
       "rarity": "common",
@@ -6537,7 +6675,7 @@
     "systemVersion": "1.2.10",
     "name": "Fulu of Concealment",
     "slug": "fulu-of-concealment-impossible-magic-equipment-equipment-5073",
-    "descr": "**Price** 40 gp\n\n**Duration** 1 hour\n\n**Usage** affixed to the ground in four spaces along a 10-foot radius circle\n\n---\n\nThis fulu comes in four pieces, one placed in each cardinal direction. Choose one of the following traits when Activating the fulus: [animal](/trait/animal), [beast](/trait/beast), celestial, fey, fiend, [humanoid](/trait/humanoid), monitor, [plant](/trait/plant), or [undead](/trait/undead). Those within the fulus’ circle upon activation (including the fulus themselves) gain the effects of _[_shared invisibility_](/spell/shared-invisibility-player-core-2)_, except that the area is the fulus’ circle instead of an [emanation](/rule/emanation-rules-2387) and the invisibility is only effective against creatures with the chosen trait. If any of the fulus are moved or destroyed after activation, the effect ends.",
+    "descr": "**Price** 40 gp\n\n**Duration** 1 hour\n\n**Usage** affixed to the ground in four spaces along a 10-foot radius circle\n\n---\n\nThis fulu comes in four pieces, one placed in each cardinal direction. Choose one of the following traits when Activating the fulus: [animal](/trait/animal), [beast](/trait/beast), [celestial](/trait/celestial), [fey](/trait/fey), [fiend](/trait/fiend), [humanoid](/trait/humanoid), [monitor](/trait/monitor), [plant](/trait/plant), or [undead](/trait/undead). Those within the fulus’ circle upon activation (including the fulus themselves) gain the effects of _[_shared invisibility_](/spell/shared-invisibility-player-core-2)_, except that the area is the fulus’ circle instead of an [emanation](/rule/emanation-rules-2387) and the invisibility is only effective against creatures with the chosen trait. If any of the fulus are moved or destroyed after activation, the effect ends.",
     "data": {
       "level": 6,
       "rarity": "common",
@@ -7143,7 +7281,7 @@
         },
         {
           "label": "shadow",
-          "slug": ""
+          "slug": "shadow"
         }
       ],
       "activations": [
@@ -11736,6 +11874,69 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
+    "id": "87FC231E-3449-5412-B0DE-B005417E050E",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Hundred-Moth Caress",
+    "slug": "hundred-moth-caress-impossible-magic-equipment-equipment-5020",
+    "descr": "**Price** 475 gp\n\n**Usage** held in 2 hands\n\n**Bulk** 2\n\n**Base Weapon** [Scythe](/item/scythe-player-core)\n\n---\n\nThis _+1 striking scythe_’s handles are made from a dull gray wood of bone-like consistency, and when you slice with it, a fluttering gust of hundreds of moths’ wingbeats fills the air. If you’re a devotee of the specified patron of undeath, you can use this scythe as a divine locus, and with every Strike, it exudes a pallid cloud of powdery dust.",
+    "data": {
+      "level": 8,
+      "rarity": "common",
+      "traits": [
+        "divine"
+      ],
+      "category": "weapon",
+      "price": "475 gp",
+      "usage": "held in 2 hands",
+      "bulk": "2",
+      "traitLinks": [
+        {
+          "label": "divine",
+          "slug": "divine"
+        }
+      ],
+      "activations": [
+        {
+          "actions": "free",
+          "traits": [
+            "concentrate",
+            "manipulate",
+            "spellshape",
+            "void"
+          ],
+          "name": "Pallid Reaping",
+          "text": "**Frequency** once per round; **Effect** You deal 1d10 void damage to yourself. This damage ignores all resistances and immunities, and you take it even if you would be healed by void effects. If your next action is to Strike with the scythe or to Cast a Spell with the disease or [void](/trait/void) trait, that Strike or spell deals additional void damage equal to the damage you took.",
+          "effect": "You deal 1d10 void damage to yourself. This damage ignores all resistances and immunities, and you take it even if you would be healed by void effects. If your next action is to Strike with the scythe or to Cast a Spell with the disease or [void](/trait/void) trait, that Strike or spell deals additional void damage equal to the damage you took.",
+          "description": "**Frequency** once per round"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "impossible-magic",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "divine",
+      "equipment",
+      "impossible-magic",
+      "remaster",
+      "weapon"
+    ],
+    "sources": [
+      {
+        "name": "Impossible Magic",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5020",
+        "page": 209
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "FA4E752C-2766-579F-BF8B-90DA682D1CFF",
     "kind": "Item",
     "system": "pf2e",
@@ -15425,6 +15626,83 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
+    "id": "3ED82403-389A-51E0-BD9C-DF3D3884BCC5",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Matchmaker Fulu",
+    "slug": "matchmaker-fulu-impossible-magic-equipment-equipment-5080",
+    "descr": "**Price** 10 gp\n\n**Usage** affixed to armor\n\n---\n\nYou get a +2 status bonus to the Diplomacy check, and if you roll a critical failure on the check, you get a failure instead.",
+    "data": {
+      "level": 3,
+      "rarity": "common",
+      "traits": [
+        "consumable",
+        "fortune",
+        "fulu",
+        "magical",
+        "talisman"
+      ],
+      "category": "consumable",
+      "price": "10 gp",
+      "usage": "affixed to armor",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "fortune",
+          "slug": "fortune"
+        },
+        {
+          "label": "fulu",
+          "slug": "fulu"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        },
+        {
+          "label": "talisman",
+          "slug": "talisman"
+        }
+      ],
+      "activation": {
+        "actions": "free",
+        "traits": [
+          "concentrate"
+        ],
+        "text": "**Trigger** You attempt a Diplomacy check to Make an Impression."
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "impossible-magic",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "consumable",
+      "equipment",
+      "fortune",
+      "fulu",
+      "impossible-magic",
+      "magical",
+      "remaster",
+      "talisman"
+    ],
+    "sources": [
+      {
+        "name": "Impossible Magic",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5080",
+        "page": 220
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "20909559-5614-50EA-88B4-16ECD48AB5A9",
     "kind": "Item",
     "system": "pf2e",
@@ -15961,8 +16239,8 @@
             "spellshape"
           ],
           "name": "Shadow Fingers",
-          "text": "**Frequency** once per 10 minutes; **Effect** If your next action is to [Cast a Spell](/action/cast-a-spell-player-core) with the [void](/trait/void) trait, your spell loses the [manipulate](/trait/manipulate) trait and gains the shadow trait, as the tattoo’s shadowy spurs perform the gestures in your stead.",
-          "effect": "If your next action is to [Cast a Spell](/action/cast-a-spell-player-core) with the [void](/trait/void) trait, your spell loses the [manipulate](/trait/manipulate) trait and gains the shadow trait, as the tattoo’s shadowy spurs perform the gestures in your stead.",
+          "text": "**Frequency** once per 10 minutes; **Effect** If your next action is to [Cast a Spell](/action/cast-a-spell-player-core) with the [void](/trait/void) trait, your spell loses the [manipulate](/trait/manipulate) trait and gains the [shadow](/trait/shadow) trait, as the tattoo’s shadowy spurs perform the gestures in your stead.",
+          "effect": "If your next action is to [Cast a Spell](/action/cast-a-spell-player-core) with the [void](/trait/void) trait, your spell loses the [manipulate](/trait/manipulate) trait and gains the [shadow](/trait/shadow) trait, as the tattoo’s shadowy spurs perform the gestures in your stead.",
           "description": "**Frequency** once per 10 minutes"
         }
       ]
@@ -17074,7 +17352,7 @@
     "systemVersion": "1.2.10",
     "name": "Potion of Living Light",
     "slug": "potion-of-living-light-impossible-magic-equipment-equipment-5098",
-    "descr": "**Price** 200 gp\n\n**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nThis glass vial has a dusky purple liquid with a small orb of light suspended in it. It sheds [bright light](/rule/bright-light-rules-2402) in a 5-foot radius. Upon drinking the potion, your skin sheds an aura of bright light in a 20-foot [emanation](/rule/emanation-rules-2387) (and [dim light](/rule/dim-light-rules-2403) for another 20 feet), even through your clothing and armor, for 1 hour. While glowing, you gain a +2 status bonus to saving throws against [darkness](/trait/darkness) and shadow effects. You can [Dismiss](/action/dismiss-player-core) this effect, causing a flash of light that causes every creature in a 20-foot emanation to be [blinded](/condition/blinded-player-core) for 1 round unless they succeed at a DC 27 Fortitude save.",
+    "descr": "**Price** 200 gp\n\n**Usage** held in 1 hand\n\n**Bulk** L\n\n---\n\nThis glass vial has a dusky purple liquid with a small orb of light suspended in it. It sheds [bright light](/rule/bright-light-rules-2402) in a 5-foot radius. Upon drinking the potion, your skin sheds an aura of bright light in a 20-foot [emanation](/rule/emanation-rules-2387) (and [dim light](/rule/dim-light-rules-2403) for another 20 feet), even through your clothing and armor, for 1 hour. While glowing, you gain a +2 status bonus to saving throws against [darkness](/trait/darkness) and [shadow](/trait/shadow) effects. You can [Dismiss](/action/dismiss-player-core) this effect, causing a flash of light that causes every creature in a 20-foot emanation to be [blinded](/condition/blinded-player-core) for 1 round unless they succeed at a DC 27 Fortitude save.",
     "data": {
       "level": 10,
       "rarity": "common",
@@ -17982,6 +18260,71 @@
         "name": "Impossible Magic",
         "url": "https://2e.aonprd.com/Equipment.aspx?ID=5040",
         "page": 213
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "B8E90099-298B-520F-9943-3B5812EE1778",
+    "kind": "Item",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Restful Sleep Fulu",
+    "slug": "restful-sleep-fulu-impossible-magic-equipment-equipment-5082",
+    "descr": "**Price** 32 gp\n\n**Usage** affixed to a creature\n\n---\n\nIf you fall asleep with the fulu attached to you and during the fulu’s duration, you regain double the amount of Hit Points you usually gain from resting. You also gain a +2 status bonus to saves against [mental](/trait/mental) effects that occur in your dreams, such as the _[nightmare](/spell/nightmare-player-core)_ spell, for as long as you remain asleep.",
+    "data": {
+      "level": 6,
+      "rarity": "common",
+      "traits": [
+        "consumable",
+        "fulu",
+        "magical"
+      ],
+      "category": "consumable",
+      "price": "32 gp",
+      "usage": "affixed to a creature",
+      "traitLinks": [
+        {
+          "label": "consumable",
+          "slug": "consumable"
+        },
+        {
+          "label": "fulu",
+          "slug": "fulu"
+        },
+        {
+          "label": "magical",
+          "slug": "magical"
+        }
+      ],
+      "activation": {
+        "actions": "one",
+        "traits": [
+          "concentrate"
+        ],
+        "text": "**Duration** 1 hour"
+      }
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "impossible-magic",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "consumable",
+      "equipment",
+      "fulu",
+      "impossible-magic",
+      "magical",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Impossible Magic",
+        "url": "https://2e.aonprd.com/Equipment.aspx?ID=5082",
+        "page": 220
       }
     ],
     "modifiers": [],

@@ -2183,7 +2183,7 @@
     "systemVersion": "1.2.10",
     "name": "Clone-Risen",
     "slug": "clone-risen-dark-archive",
-    "descr": "You were formed from a clone ritual or alchemical experiment. Created as a vessel for another creature, you can suppress your sentience momentarily, making your mind harder to alter. You gain the [Empty Vessel](/action/empty-vessel-dark-archive) reaction.",
+    "descr": "You were formed from a [clone](/ritual/clone-player-core-2) ritual or alchemical experiment. Created as a vessel for another creature, you can suppress your sentience momentarily, making your mind harder to alter. You gain the [Empty Vessel](/action/empty-vessel-dark-archive) reaction.",
     "data": {
       "level": 1,
       "rarity": "common",
@@ -4784,6 +4784,64 @@
       {
         "name": "Dark Archive (Remastered)",
         "page": 169
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-07T00:00:00Z",
+    "modified": "2026-09-07T00:00:00Z"
+  },
+  {
+    "id": "AEB6B7A6-6C22-553A-B080-D6B3DB402E79",
+    "kind": "Feat",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Fey Life",
+    "slug": "fey-life-dark-archive",
+    "descr": "There are some fates worse than death–and you worked to save a fey from one such fate. In return, your life became bound to theirs. Fey magic has since become a part of you, bringing the vibrant colors of the primordial realm of the fey to you and all that surrounds you. Your skin, hair, all that you touch, and anything within 5 feet of you changes to the most brilliant hues possible, though the colors fade as you cease to touch an object or you move away. You gain the ability to cast [Summon Fey](/spell/summon-fey-player-core) as a 7th-rank primal innate spell once per day. At 18th level the spell heightens to 8th rank, and at 20th level it heightens to 9th rank.\n\nThe first time you die after gaining this feat, the bond you made with the fey invokes the power of the primordial realm of the fey to return you to life. Immediately after dying, you revive, becoming conscious (and wounded as normal) at 27 Hit Points, and you gain the [fey](/trait/fey) trait. Your eyes become a rainbow of colors, and you take on a visual aspect of the fey with whom you are bound, such as by growing wings, horns, or a plantlike body. The change has no mechanical effect; for instance, the wings wouldn't allow you to fly, nor would horns grant a horn unarmed attack.\n\nThe second time you die, you reawaken in the primordial realm of the fey with the full appearance of the fey that was bound to you. You become an NPC, unconcerned with your old mortal life. You can be returned to your previous life in the Universe by having allies spend 3 days building a shrine to the primordial realm of the fey, giving three offerings that hold deep sentimental value for you or another, and holding a raucous, three-day long feast.\n\nAny time that you die after that, you reawaken again in the primordial realm of the fey with no memories of your previous life, and you can only be brought back by powerful magic such as a [Wish](/ritual/wish-player-core) ritual.",
+    "data": {
+      "level": 16,
+      "rarity": "rare",
+      "traits": [
+        "aftermath",
+        "healing",
+        "primal"
+      ],
+      "prerequisites": "You helped to save a fey from a terrible fate; You're not a fey.",
+      "frequency": "",
+      "requirements": "",
+      "trigger": "",
+      "benefits": "There are some fates worse than death–and you worked to save a fey from one such fate. In return, your life became bound to theirs. Fey magic has since become a part of you, bringing the vibrant colors of the primordial realm of the fey to you and all that surrounds you. Your skin, hair, all that you touch, and anything within 5 feet of you changes to the most brilliant hues possible, though the colors fade as you cease to touch an object or you move away. You gain the ability to cast [Summon Fey](/spell/summon-fey-player-core) as a 7th-rank primal innate spell once per day. At 18th level the spell heightens to 8th rank, and at 20th level it heightens to 9th rank.\n\nThe first time you die after gaining this feat, the bond you made with the fey invokes the power of the primordial realm of the fey to return you to life. Immediately after dying, you revive, becoming conscious (and wounded as normal) at 27 Hit Points, and you gain the [fey](/trait/fey) trait. Your eyes become a rainbow of colors, and you take on a visual aspect of the fey with whom you are bound, such as by growing wings, horns, or a plantlike body. The change has no mechanical effect; for instance, the wings wouldn't allow you to fly, nor would horns grant a horn unarmed attack.\n\nThe second time you die, you reawaken in the primordial realm of the fey with the full appearance of the fey that was bound to you. You become an NPC, unconcerned with your old mortal life. You can be returned to your previous life in the Universe by having allies spend 3 days building a shrine to the primordial realm of the fey, giving three offerings that hold deep sentimental value for you or another, and holding a raucous, three-day long feast.\n\nAny time that you die after that, you reawaken again in the primordial realm of the fey with no memories of your previous life, and you can only be brought back by powerful magic such as a [Wish](/ritual/wish-player-core) ritual.",
+      "traitLinks": [
+        {
+          "label": "aftermath",
+          "slug": "aftermath"
+        },
+        {
+          "label": "healing",
+          "slug": "healing"
+        },
+        {
+          "label": "primal",
+          "slug": "primal"
+        }
+      ]
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "dark-archive",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "aftermath",
+      "dark-archive",
+      "healing",
+      "primal",
+      "remaster"
+    ],
+    "sources": [
+      {
+        "name": "Dark Archive (Remastered)",
+        "page": 57
       }
     ],
     "modifiers": [],

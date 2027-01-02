@@ -5,14 +5,14 @@
   "license": "ORC-1.0a",
   "verification": "ORC notice and author list verified on printed page 127. The notice reserves proper names and derived terms and designates no additional Licensed Material.",
   "counts": {
-    "Action": 4,
-    "Archetype": 1,
+    "Action": 5,
+    "Archetype": 4,
     "Background": 9,
-    "StatusEffect": 21,
-    "Feat": 43,
-    "Item": 64,
+    "StatusEffect": 30,
+    "Feat": 87,
+    "Item": 67,
     "Ritual": 1,
-    "Spell": 38
+    "Spell": 42
   },
   "excludedReservedMaterialRecords": 0
 }

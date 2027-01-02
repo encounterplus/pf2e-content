@@ -408,6 +408,40 @@
     "modified": "2026-09-09T00:00:00Z"
   },
   {
+    "id": "76BC817F-FEAD-5303-BF90-736AADAB5AD5",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Disaster Relief Vow",
+    "slug": "disaster-relief-vow-tian-xia-character-guide",
+    "descr": "You swore a vow to release others from natural calamities. Your vow grants you the strength to carry 1 more Bulk than normal before becoming [encumbered](/condition/encumbered-player-core) and up to a maximum of 2 more Bulk, as well as a +1 circumstance bonus to Athletics checks to [Force Open](/action/force-open-player-core) or [Escape](/action/escape-player-core).\n**Additional Edict** do your utmost to aid or rescue those trapped or affected by natural disasters",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "tian-xia-character-guide",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "heritage",
+      "remaster",
+      "tian-xia-character-guide"
+    ],
+    "sources": [
+      {
+        "name": "Tian Xia Character Guide",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=407",
+        "page": 78
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
     "id": "D5F57C31-0EB0-5E54-9C32-2CF455663CD7",
     "kind": "Heritage",
     "system": "pf2e",
@@ -1264,7 +1298,7 @@
     "systemVersion": "1.2.10",
     "name": "Shadow of the Smith",
     "slug": "shadow-of-the-smith-tian-xia-character-guide-heritage-heritage-404",
-    "descr": "Your shadow is thick and liquid, like it could quench the finest ore. You gain the Inscribe Shadow Pamor action.\n\n**Activate—Inscribe Shadow Pamor** **Single Action** ([occult](/trait/occult), shadow) **Frequency** once per minute; **Effect** You plunge your fist or weapon into your shadow, enveloping it in a rippling, damask-like pattern of darkness. If your next action is to Strike, the shadows cling to your foe with your attack, obscuring its vision. On a hit, the target of your Strike becomes dazzled until the start of your next turn. The target can use an [Interact](/action/interact-player-core) action to tear away the clinging shadows and remove the [dazzled](/condition/dazzled-player-core) condition. On a critical hit, the shadows are particularly stubborn and can’t be torn away.",
+    "descr": "Your shadow is thick and liquid, like it could quench the finest ore. You gain the Inscribe Shadow Pamor action.\n\n**Activate—Inscribe Shadow Pamor** **Single Action** ([occult](/trait/occult), [shadow](/trait/shadow)) **Frequency** once per minute; **Effect** You plunge your fist or weapon into your shadow, enveloping it in a rippling, damask-like pattern of darkness. If your next action is to Strike, the shadows cling to your foe with your attack, obscuring its vision. On a hit, the target of your Strike becomes dazzled until the start of your next turn. The target can use an [Interact](/action/interact-player-core) action to tear away the clinging shadows and remove the [dazzled](/condition/dazzled-player-core) condition. On a critical hit, the shadows are particularly stubborn and can’t be torn away.",
     "data": {
       "rarity": "common",
       "traits": [],
@@ -1319,6 +1353,40 @@
         "name": "Tian Xia Character Guide",
         "url": "https://2e.aonprd.com/Heritages.aspx?ID=405",
         "page": 72
+      }
+    ],
+    "modifiers": [],
+    "created": "2026-09-09T00:00:00Z",
+    "modified": "2026-09-09T00:00:00Z"
+  },
+  {
+    "id": "06CFB66C-6380-5C5D-8BB3-0FF001A6C756",
+    "kind": "Heritage",
+    "system": "pf2e",
+    "systemVersion": "1.2.10",
+    "name": "Shimmertongue Nagaji",
+    "slug": "shimmertongue-nagaji-tian-xia-character-guide-heritage-heritage-385",
+    "descr": "You were born with a keen sense for magic, able to taste its unique effects in the air. You gain magicsense as a [vague sense](/rule/vague-senses-rules-2408) that has a range of 30 feet—like all vague senses, it's only about as precise as an average human's sense of smell, meaning you generally can predict only if magic is present; however, each tradition of magic has a unique taste to you, allowing you to identify the tradition of magic present.",
+    "data": {
+      "rarity": "common",
+      "traits": [],
+      "traitLinks": []
+    },
+    "attributes": {
+      "remaster": true,
+      "sourceId": "tian-xia-character-guide",
+      "license": "ORC-1.0a"
+    },
+    "tags": [
+      "heritage",
+      "remaster",
+      "tian-xia-character-guide"
+    ],
+    "sources": [
+      {
+        "name": "Tian Xia Character Guide",
+        "url": "https://2e.aonprd.com/Heritages.aspx?ID=385",
+        "page": 51
       }
     ],
     "modifiers": [],
